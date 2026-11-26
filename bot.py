@@ -10,6 +10,13 @@ SURSE_RSS = [
     {"nume": "TV8", "url": "https://tv8.md/rss"},
     {"nume": "HotNews", "url": "https://www.hotnews.ro/rss"},
     {"nume": "Digi24", "url": "https://www.digi24.ro/rss"},
+    {"nume": "Biziday", "url": "https://www.biziday.ro/feed/"},
+    {"nume": "Libertatea", "url": "https://www.libertatea.ro/feed"},
+    {"nume": "Stirile ProTV", "url": "https://rss.stirileprotv.ro/"},
+    {"nume": "Jurnalul", "url": "https://jurnalul.ro/rss"},
+    {"nume": "Romania Libera", "url": "https://romanialibera.ro/feed"},
+    {"nume": "Cotidianul", "url": "https://cotidianul.ro/feed"},
+    {"nume": "DCNews", "url": "https://dcnews.ro/feed"},
 ]
 
 FISIER_STIRI = "stiri.json"
