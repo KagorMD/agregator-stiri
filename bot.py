@@ -20,7 +20,7 @@ SURSE_RSS = [
 ]
 
 FISIER_STIRI = "stiri.json"
-MAX_STIRI = 60  # Câte știri păstrăm pe site
+MAX_STIRI = 100  # Câte știri păstrăm pe site
 
 # Inițializare client Gemini (cheia va fi luată automat din GitHub Secrets)
 client = genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))
@@ -80,7 +80,7 @@ def ruleaza_bot():
             # Curățăm eventuale tag-uri HTML simple din RSS
             descriere_curata = descriere_bruta.replace("<p>", "").replace("</p>", " ").strip()
 
-            print(f"  -> Procesez cu AI: {titlu[:50]}...")
+            print(f"  -> Procesez cu AI: {titlu[:55]}...")
             rezumat = genereaza_rezumat_ai(titlu, descriere_curata)
             imagine = extrage_imagine(entry)
 
