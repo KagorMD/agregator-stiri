@@ -1,5 +1,989 @@
 [
   {
+    "titlu": "Constantin Toma spune că vrea să fie exclus din PSD înainte de Crăciun: „Sper să-mi facă un cadou”",
+    "rezumat": "Primarul Buzăului, Constantin Toma, a declarat vineri, după ședința Consiliului Local, când a fost întrebat în legătură cu afirmațiile președintelui PSD Buzău despre o posibilă excludere, că și-ar dori să fie exclus din ...",
+    "sursa": "Digi24",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/constantin-toma-spune-ca-vrea-sa-fie-exclus-din-psd-inainte-de-craciun-sper-sa-mi-faca-un-cadou-4055499",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjI3JTJGMzA4OTA1MV8zMDg5/MDUxX016TTBZbUZpTW1OaVlXRmhOR0V3/TWpKa09EWmhNelUyTlRJX3RodW1iXy5q/cGcmaGFzaD03ZTE1YzMyZjJkMDA0OWZmYjc0NzU1MjRjMDVlOWE1NA==.jpg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Cum le răspunde Nicușor Dan celor care refuză invitația la recepția de 1 Decembrie de la Cotroceni",
+    "rezumat": "Președintele Nicușor Dan a comentat vineri, într-o conferință de presă susținută la Bruxelles, decizia unora dintre cei care l-au susținut în campania electorală din 2025 de a refuza invitația la recepția de 1 Decembrie ...",
+    "sursa": "Digi24",
+    "link": "https://www.digi24.ro/stiri/actualitate/cum-le-raspunde-nicusor-dan-celor-care-refuza-invitatia-la-receptia-de-1-decembrie-de-la-cotroceni-4055465",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjI3JTJGMzA4OTAyOV8zMDg5/MDI5X0lEMjY1MDk3LUlOUVVBTS1QSE9U/T1MtR0VPUkdFLUNBTElOLmpwZyZoYXNo/PTQzNjg1MmNhNGNkNzVhMDdiNTVjYzRiMzJiNTc5NDZi.jpg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Atac cibernetic asupra agenției France-Presse. Una dintre platformele sale online a fost închisă de urgență",
+    "rezumat": "Una dintre cele mai mari agenții de presă din lume a oprit de urgență platforma destinată abonaților săi. Atacul a început în noaptea de miercuri spre joi, în jurul orei 01:30, iar Agence France-Presse (AFP) a deconectat...",
+    "sursa": "HotNews",
+    "link": "https://hotnews.ro/atac-cibernetic-asupra-agentiei-france-presse-una-dintre-platformele-sale-online-a-fost-inchisa-de-urgenta-2415593",
+    "imagine": "",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Ministerul Muncii din Regatul Unit, ţinta unui atac cibernetic / Mai multe servicii au fost suspendate",
+    "rezumat": "Ministerul Muncii şi Pensiilor din Regatul Unit a anunţat vineri că a fost ţinta unui atac cibernetic, ceea ce l-a determinat să îşi suspende unele dintre servicii &#8222;ca măsură de precauţie&#8221;, relatează Agerpres...",
+    "sursa": "G4Media",
+    "link": "https://www.g4media.ro/ministerul-muncii-din-regatul-unit-tinta-unui-atac-cibernetic-mai-multe-servicii-au-fost-suspendate.html",
+    "imagine": "https://www.g4media.ro/wp-content/uploads/2021/02/atac-cibernetic-securitate-infromatica-e1613131914972.jpg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "150.000 de rezerviști greci vor fi antrenați de experții militari, în cadrul unui program național lansat de Guvern",
+    "rezumat": "150.000 de rezerviști greci vor fi antrenați de experții militari din Grecia. Asta în cadrul unui program național lansat de Guvern. Rezerviștii vor fi instruiți în noi centre de antrenament amenajate inclusiv în zone tu...",
+    "sursa": "G4Media",
+    "link": "https://www.g4media.ro/150-000-de-rezervisti-greci-vor-fi-antrenati-de-expertii-militari-in-cadrul-unui-program-national-lansat-de-guvern.html",
+    "imagine": "https://www.g4media.ro/wp-content/uploads/2026/04/Ochelari-militari-Theon-Grecia.jpg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Nou secretar de stat la Educație: Oana Fotache Dubălaru, coordonatoarea controversatului curriculum de română acuzat de protocronism, a fost numită secretar de stat",
+    "rezumat": "Oana Fotache Dubălaru, coordonatoarea celei mai contestate programe școlare de liceu, cea de Limba română, a fost numită de premierul Luca Niculescu în funcția de secretar de stat la Ministerul Educației. Decană a Facult...",
+    "sursa": "G4Media",
+    "link": "https://www.g4media.ro/nou-secretar-de-stat-la-educatie-oana-fotache-dubalaru-coordonatoarea-controversatului-curriculum-de-romana-acuzat-de-protocronism-a-fost-numita-secretar-de-stat.html",
+    "imagine": "https://www.g4media.ro/wp-content/uploads/2026/11/Oana-Fotache-Dubalaru-unibuc.jpg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Nicușor Dan explică ce bani va primi România de la Bruxelles și ce taxe noi se pregătesc la nivelul Uniunii Europene",
+    "rezumat": "O parte din veniturile colectate deja de România ar putea ajunge la bugetul UE, a explicat Nicușor Dan în contextul negocierilor privind viitorul buget european.",
+    "sursa": "Adevărul",
+    "link": "https://adevarul.ro/politica/nicusor-dan-explica-ce-bani-va-primi-romania-de-la-2574951.html",
+    "imagine": "https://cdn.adh.reperio.news/image-6/6bcdcc6e-56e1-444a-bb84-21ae35c9a73d/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Nicușor Dan îi răspunde lui George Simion după acuzațiile privind dosarul penal al liderului AUR. Noi explicații despre anularea alegerilor",
+    "rezumat": "Președintele Nicușor Dan a răspuns afirmațiilor lui George Simion potrivit cărora dosarul său ar fi unul politic, cerând probe pentru acuzații. Șeful statului a comentat și comunicatul transmis după raportul AUR, explicâ...",
+    "sursa": "Adevărul",
+    "link": "https://adevarul.ro/politica/nicusor-dan-ii-raspunde-lui-george-simion-dupa-2574940.html",
+    "imagine": "https://cdn.adh.reperio.news/image-4/423550ce-f809-4df9-bdd6-869a3f6ac4bf/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Câte zile libere au românii de 1 Decembrie 2026. Când începe minivacanța și când se întorc la muncă",
+    "rezumat": "Românii se vor bucura de o minivacanță la finalul lunii noiembrie, cu ocazia sărbătorilor de Sfântul Andrei și Ziua Națională a României.&nbsp;",
+    "sursa": "Știrile ProTV",
+    "link": "https://stirileprotv.ro/divers/cate-zile-libere-au-romanii-de-1-decembrie-2026-cand-incepe-minivacanta-si-cand-se-intorc-la-munca.html",
+    "imagine": "https://stirileprotv.ro/img/2026/11/24/123243/shutterstock-2709176289.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C666%2C0%2C0&w=1280",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Ministrul Finanțelor prezintă raportul privind starea finanțelor publice",
+    "rezumat": "Ministrul Finanțelor prezintă vineri execuția bugetară la finalul lunii octombrie, dar și raportul privind starea finanțelor publice.",
+    "sursa": "Știrile ProTV",
+    "link": "https://stirileprotv.ro/stiri/financiar/ministrul-finantelor-prezinta-raportul-privind-starea-finantelor-publice.html",
+    "imagine": "https://stirileprotv.ro/img/2026/10/29/173020/alexandru-nazare-intalnire-la-guvern-govro.jpeg?fm=jpg&q=80&fit=crop&crop=1600%2C1066%2C0%2C0&w=1280",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Reacţia lui Nicuşor Dan la acuzaţiile lui George Simion privind dosarul penal: \"Nu mai trebuie luat în serios\"",
+    "rezumat": "Nicuşor Dan a răspuns vineri la Bruxelles acuzaţiilor lansate de liderul AUR şi fostul său contracandidat la prezidenţiale, George Simion, care susţine că dosarul &icirc;n care este inculpat pentru instigare publică are ...",
+    "sursa": "Observator News (Antena 1)",
+    "link": "https://observatornews.ro/politic/reactia-lui-nicusor-dan-la-acuzatiile-lui-george-simion-privind-dosarul-penal-nu-mai-trebuie-luat-in-serios-673685.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F11%2F27%2F673685%2Fnicusor-dan-la-summitul-european-de-la-bruxelles-2fc4c571.jpg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Reacția lui Nicușor Dan despre cei care boicotează recepția de 1 Decembrie de la Palatul Cotroceni: „Cine vrea vine, cine vrea nu vine”",
+    "rezumat": "Președintele Nicușor Dan a făcut vineri, la Bruxelles, precizări despre refuzul unor persoane care l-au sprijinit în campania prezidențială din 2025 de a participa la recepția organizată de 1 Decembrie la...",
+    "sursa": "Antena 3 CNN",
+    "link": "https://www.antena3.ro/politica/reactia-lui-nicusor-dan-despre-cei-care-boicoteaza-receptia-de-1-decembrie-de-la-palatul-cotroceni-cine-vrea-vine-cine-vrea-nu-vine-812853.html",
+    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/11/27/reactia-lui-nicusor-dan-despre-cei-care-boicoteaza-receptia-de-1-decembrie-de-la-palatul-cotroceni-cine-vrea-vine-cine-vrea-nu-vine-1122851.jpg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Podul care pare să urce spre cer. Cum este posibil să fie traversat de mașini",
+    "rezumat": "Un pod din Japonia a devenit celebru în întreaga lume datorită unei imagini care pare desprinsă dintr-un film. Privit dintr-un anumit unghi, drumul pare atât de abrupt, încât ai impresia că mașinile trebuie să...",
+    "sursa": "Antena 3 CNN",
+    "link": "https://www.antena3.ro/externe/mapamond/podul-care-pare-sa-urce-spre-cer-cum-este-posibil-sa-fie-traversat-de-masini-812814.html",
+    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/11/27/podul-care-pare-sa-urce-spre-cer-cum-este-posibil-sa-fie-traversat-de-masini-1122787.jpg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Premieră în România: 51 de capodopere ale lui Giorgio de Chirico, expuse la Timișoara",
+    "rezumat": "Consiliul Județean Timiș și Muzeul Național de Artă Timișoara au adus în România, pentru prima dată, operele pictorului suprarealist Giorgio de Chirico. Peste 50 de picturi, sculpturi și lucrări pe hârtie au...",
+    "sursa": "Antena 3 CNN",
+    "link": "https://www.antena3.ro/emisiuni/romania-inteligenta/premiera-in-romania-51-de-capodopere-ale-lui-giorgio-de-chirico-expuse-la-timisoara-una-dintre-cele-mai-mari-expozitii-din-europa-812833.html",
+    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/11/27/premiera-in-romania-51-de-capodopere-ale-lui-giorgio-de-chirico-expuse-la-timisoara-una-dintre-cele-mai-mari-expozitii-din-europa-1122836.jpg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Cresc pensiile și salariile în 2027? Nicușor Dan spune că nu poate garanta: „E mult prea devreme să putem să previzionăm”",
+    "rezumat": "„Dezbaterea pe buget abia începe”",
+    "sursa": "Antena 3 CNN",
+    "link": "https://www.antena3.ro/politica/cresc-pensiile-si-salariile-in-2027-nicusor-dan-spune-ca-nu-poate-garanta-e-mult-prea-devreme-sa-putem-sa-previzionam-812845.html",
+    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/11/27/cresc-pensiile-si-salariile-in-2027-nicusor-dan-spune-ca-nu-poate-garanta-e-mult-prea-devreme-sa-putem-sa-previzionam-1122842.jpg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Nicușor Dan, despre acuzațiile primite de George Simion la Parchetul General: Încerc să fiu cât de obiectiv pot",
+    "rezumat": "Nicușor Dan, președintele României, a reacționat la acuzațiile primite de fostul său adversar de la alegerile prezidențiale, George Simion. Șeful statului spune că liderul partidului din opoziție nu este credibil.",
+    "sursa": "Mediafax",
+    "link": "https://www.mediafax.ro/politic/nicusor-dan-despre-acuzatiile-primite-de-george-simion-la-parchetul-general-incerc-sa-fiu-cat-de-obiectiv-pot-23850621",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/8173468-hepta_mediafax_foto-abacapress_hepta-1024x724.jpg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "MotoGP: Campionul Marc Marquez se va retrage la finalul sezonului",
+    "rezumat": "Marc Marquez se va retrage după ultima cursă a sezonului 2026 de la Valencia, a anunţat vineri octuplul campion de MotoGP.",
+    "sursa": "News.ro",
+    "link": "https://www.news.ro/sport/motogp-campionul-marc-marquez-se-va-retrage-la-finalul-sezonului-1922404327232026111223014308",
+    "imagine": "http://i0.1616.ro/media/2/2701/33670/23014308/1/marc-marquez-fb.jpg?width=800",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Un an fără coasigurare: aproape jumătate de milion de femei excluse din sistemul de sănătate, sub pretextul creșterii numărului de contributori la CNAS",
+    "rezumat": "<img src=\"https://img.pressone.ro/uD2khpmUXKoMne7mD1OHrnRYrD8=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F11%2F26163142%2FID37582-INQUAM-PHOTOS-OCTAV-GANEA.jpg\" />Eliminarea coasigurăr...",
+    "sursa": "PressOne",
+    "link": "https://pressone.ro/un-an-fara-coasigurare-aproape-jumatate-de-milion-de-femei-excluse-din-sistemul-de-sanatate-sub-pretextul-cresterii-numarului-de-contributori-la-cnas",
+    "imagine": "",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "OUTSIDER POLITIC #17. Emil Constantinescu: „Am împiedicat România să ajungă lângă Rusia. Așa voi rămâne în istorie”",
+    "rezumat": "De ce nu a candidat Emil Constantinescu pentru al doilea mandat? De ce nu s-a întors Regele Mihai pe tron? De ce au ratat țărăniștii pragul electoral? De ce, chiar și azi, foști securiști sunt la conducerea serviciilor s...",
+    "sursa": "Recorder",
+    "link": "https://recorder.ro/outsider-politic-17-emil-constantinescu-am-impiedicat-romania-sa-ajunga-langa-rusia-asa-voi-ramane-in-istorie/",
+    "imagine": "",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Ce ne enervează #67 – Iartă-ne tu pe noi!",
+    "rezumat": "În această ediție, Mihai Radu ne oferă puțină răzbunare. Dacă era altul în locul lui, primeam mai multă, dar atât s-a putut.  \nArticolul <a href=\"https://recorder.ro/ce-ne-enerveaza-67-iarta-ne-tu-pe-noi/\" rel=\"nofollow\"...",
+    "sursa": "Recorder",
+    "link": "https://recorder.ro/ce-ne-enerveaza-67-iarta-ne-tu-pe-noi/",
+    "imagine": "",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "OUTSIDER POLITIC #16. Adriana Săftoiu: „La TVR primești spor și dacă ieși pe poartă”",
+    "rezumat": "După trei mandate de parlamentar, Adriana Săftoiu s-a întors la prima dragoste: presa. A condus TVR timp de un an, până când AUR și CCR au dat-o jos. Nu mai e șef, dar a rămas în conducerea televiziunii publice. Să-i scr...",
+    "sursa": "Recorder",
+    "link": "https://recorder.ro/outsider-politic-16-adriana-saftoiu-la-tvr-primesti-spor-si-daca-iesi-pe-poarta/",
+    "imagine": "",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "PODCAST. Ce se schimbă după alegerile din SUA?",
+    "rezumat": "În acest episod din „Politică la minut by Recorder\", Vlad și Răzvan discută despre ce înseamnă noul echilibru de la Washington pentru relația Uniunii Europene și a României cu Statele Unite, dar și despre panica pe care ...",
+    "sursa": "Recorder",
+    "link": "https://recorder.ro/podcast-ce-se-schimba-dupa-alegerile-din-sua/",
+    "imagine": "",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "OUTSIDER POLITIC #15. Sorin Costreie: „Una-două, copiii scot cuțitul. Avem un caz pe zi de violență în școli”",
+    "rezumat": "În ultimul deceniu, Educația a fost condusă de „ministrul-genunche”, apoi de „ministrul-pamblică”, a preluat ștafeta „ministrul-pepsiglas”, iar de curând și-a încheiat mandatul și un ministru-cabotin, amator de versuri i...",
+    "sursa": "Recorder",
+    "link": "https://recorder.ro/outsider-politic-15-sorin-costreie-una-doua-copiii-scot-cutitul-avem-un-caz-pe-zi-de-violenta-in-scoli/",
+    "imagine": "",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Lista rușinii europene II. Un minister spune oficial că PNRR a eșuat pentru că a fost gândit să fie netransparent, haotic și fără logică",
+    "rezumat": "Am pierdut miliarde de euro de la Uniunea Europeană pentru că planul României de redresare economică, redactat de fostul ministru Cristian Ghinea, a fost netransparent, fără criterii de prioritizare, spune un răspuns ofi...",
+    "sursa": "Context.ro",
+    "link": "https://context.ro/lista-rusinii-europene-ii-un-minister-spune-oficial-ca-pnrr-a-esuat-pentru-ca-a-fost-gandit-sa-fie-netransparent-haotic-si-fara-logica/",
+    "imagine": "https://www.youtube.com/embed/ndwWF79Jcvk",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "FAKE România și alte patru state vor ieși din NATO în 2027, la cererea Rusiei și cu acordul lui Donald Trump",
+    "rezumat": "În realitate, Statele Unite nu pot decide, nici ele și cu atât mai puțin printr-un acord cu Rusia, ieșirea altor țări din NATO, iar ştirea despre presupusa înţelegere dintre Trump şi Putin a fost lansată şi amplificată f...",
+    "sursa": "Context.ro",
+    "link": "https://context.ro/fake-romania-si-alte-patru-state-vor-iesi-din-nato-in-2027-la-cererea-rusiei-si-cu-acordul-lui-donald-trump/",
+    "imagine": "",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Cum racolează prin muzică extremiștii neo-legionari noi adepți pentru Radical Fight Club, din Transilvania până la Chișinău. Episodul 3: Anturajul Radical – locul unde „rock-ul naționalist” se intersectează cu black metalul neo-nazist",
+    "rezumat": "Context.ro arată cum mesajele neo-legionare și violente din muzica unor artiști precum Clasimetric, MENSUR, Razie, Post Soviet Kids sunt folosite de sălile de antrenament afiliate Radical Fight Club pentru a atrage noi a...",
+    "sursa": "Context.ro",
+    "link": "https://context.ro/cum-racoleaza-prin-muzica-extremistii-neo-legionari-noi-adepti-pentru-radical-fight-club-din-transilvania-pana-la-chisinau-episodul-3-anturajul-radical-locul-unde-rock-ul-nationalist/",
+    "imagine": "",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Nicușor Dan lămurește controversa taxelor UE. Ce se schimbă pentru electrocasnice și accizele pe tutun",
+    "rezumat": "Nicușor Dan a precizat, la Bruxelles, că propunerea privind transferul unei părți din veniturile din taxa pe deșeurile electrice și electronice la bugetul UE nu presupune taxe noi sau scumpirea electrocasnicelor. Un meca...",
+    "sursa": "Gândul",
+    "link": "https://www.gandul.ro/international/nicusor-dan-lamureste-controversa-taxe-ue-electrocasnice-tutun-21075646",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/11/8133218-mediafax_foto-alexandru_dobre-1280x854.jpg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Ce spune Nicușor Dan despre creșterea pensiilor și a salariilor",
+    "rezumat": "Președintele României, Nicușor Dan, se află la Bruxelles, pentru a participa la Consiliul European. Dan a organizat o conferință de presă în care s-a întâlnit cu jurnaliștii români. Președintele a fost întrebat dacă a di...",
+    "sursa": "Gândul",
+    "link": "https://www.gandul.ro/actualitate/ce-spune-nicusor-dan-despre-cresterea-pensiilor-si-a-salariilor-21075690",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/11/nicusor-dan-lamureste-controversa-taxelor-ue-ce-se-schimba-pentru-electrocasnice-si-accizele-pe-tutun.png",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Președintele Nicușor Dan, reacție după boicotul recepției de 1 Decembrie",
+    "rezumat": "Președintele Nicușor Dan a reacționat după boicotul recepției de la Cotroceni prilejuită de Ziua Națională a României. Persoane publice care l-au susținut în campania electorală din 2025, acum refuză acum să participe la...",
+    "sursa": "Gândul",
+    "link": "https://www.gandul.ro/actualitate/presedintele-nicusor-dan-reactie-dupa-boicotul-receptiei-de-1-decembrie-21075676",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/09/8158417-mediafax_foto-alexandru_dobre-scaled-e1791012745685-1280x649.jpg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Nicușor Dan: Alegerile prezidențiale nu s-au anulat pentru influență rusă",
+    "rezumat": "Nicușor Dan a afirmat la Bruxelles că au existat trei motive pentru care alegerile prezidențiale din 2024 au fost anulate, dar nu în urma unor interferențe venite din partea Federației Ruse, ci din cauza unor nereguli cu...",
+    "sursa": "Gândul",
+    "link": "https://www.gandul.ro/politica/nicusor-dan-alegeri-prezidentiale-anulare-calin-georgescu-21075669",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/11/whatsapp-image-2026-11-27-at-12-04-27.jpeg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Șanse enorme pentru Universitatea Craiova să prindă primăvara europeană, chiar și după șocul cu Brighton. Calculele supercomputerului",
+    "rezumat": "Universitatea Craiova a suferit o înfrângere usturătoare în Anglia, 0-4 cu Brighton, în etapa a patra a fazei principale din Conference League. În ciuda eșecului, campioana României păstrează șanse foarte mari de a conti...",
+    "sursa": "Jurnalul Național",
+    "link": "https://jurnalul.ro/sport/fotbal-international/sanse-enorme-pentru-universitatea-craiova-sa-prinda-primavara-europeana-chiar-si-dupa-socul-cu-brighton-calculele-supercomputerului-1050650.html",
+    "imagine": "https://jurnalul.ro/thumbs/landscape/2026/11/27/sanse-enorme-pentru-universitatea-craiova-sa-prinda-primavara-europeana-chiar-si-dupa-socul-cu-brighton-calculele-supercomputerului-19037691.jpg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Conferința națională România Inteligentă „LOCUINȚE PROTEJATE, COMUNITĂȚI PREGĂTITE – Responsabilitate și soluții în fața dezastrelor naturale”",
+    "rezumat": "Conferința națională  România Inteligentă „LOCUINȚE PROTEJATE, COMUNITĂȚI PREGĂTITE – Responsabilitate și soluții în fața dezastrelor naturale” va avea loc joi, 3 decembrie 2026, începând cu ora 9:30, la Centrul de Confe...",
+    "sursa": "Jurnalul Național",
+    "link": "https://jurnalul.ro/romania-inteligenta/conferinta-nationala-romania-inteligenta-locuinte-protejate-comunitati-pregatite-responsabilitate-si-solutii-in-fata-dezastrelor-naturale-1050660.html",
+    "imagine": "https://jurnalul.ro/thumbs/landscape/2026/11/27/conferinta-nationala-romania-inteligenta-locuinte-protejate-comunitati-pregatite-responsabilitate-si-solutii-in-fata-dezastrelor-naturale-19037701.jpg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Bagajele de la Aeroportul „Henri Coandă” ar putea fi procesate mai repede. Cum vor funcționa ghișeele de check-in în cele 20 de luni de lucrări",
+    "rezumat": "Lucrările de la Terminalul Plecări Nord vor dura cel mult 20 de luni, iar pe durata lor cel puțin jumătate din capacitatea actuală a sistemului de bagaje va rămâne disponibilă. \nThe post <a href=\"https://www.cotidianul.r...",
+    "sursa": "Cotidianul",
+    "link": "https://www.cotidianul.ro/bagajele-de-la-aeroportul-henri-coanda-ar-putea-fi-procesate-mai-repede-cum-vor-functiona-ghiseele-de-check-in-in-cele-20-de-luni-de-lucrari/",
+    "imagine": "",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Schimbare oficială la vârful Parchetului European. Cine îi ia locul Laurei Codruța Kovesi la conducerea anchetelor de miliarde de euro",
+    "rezumat": "Procurorul german Andrés Ritter preia oficial conducerea Parchetului European, după șapte ani de mandat ai Laurei Codruța Kovesi.  \nThe post <a href=\"https://www.cotidianul.ro/schimbare-oficiala-la-varful-parchetului-eur...",
+    "sursa": "Cotidianul",
+    "link": "https://www.cotidianul.ro/schimbare-oficiala-la-varful-parchetului-european-cine-ii-ia-locul-laurei-codruta-kovesi-la-conducerea-anchetelor-de-miliarde-de-euro/",
+    "imagine": "",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Aceleași iluzii, alți lideri: România între Iliescu–Roman și Georgescu–Simion",
+    "rezumat": "<img alt=\"iliescu-roman\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"427\" src=\"https://www.curentul.info/wp-content/uploads/2026/11/roman-iliescu-simion-georgescu-1024x683.png\" style=\"display: block; margin-bott...",
+    "sursa": "Curentul",
+    "link": "https://www.curentul.info/politic/aceleasi-iluzii-alti-lideri-romania-intre-iliescu-roman-si-georgescu-simion/",
+    "imagine": "",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "George Simion a fost inculpat pentru îndemnul său public la jupuirea membrilor BEC",
+    "rezumat": "<img alt=\"george simion\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"472\" src=\"https://www.curentul.info/wp-content/uploads/2026/11/george-simion-parchet-1024x755.jpg\" style=\"display: block; margin-bottom: 5px; ...",
+    "sursa": "Curentul",
+    "link": "https://www.curentul.info/actualitate/george-simion-a-fost-inculpat-pentru-indemnul-sau-public-la-jupuirea-membrilor-bec/",
+    "imagine": "",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Controalele nu garantează întotdeauna că cheltuielile raportate sunt cu adevărat verzi",
+    "rezumat": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"582\" src=\"https://www.curentul.info/wp-content/uploads/2017/09/comisia_europeana-1.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"596...",
+    "sursa": "Curentul",
+    "link": "https://www.curentul.info/in-lume/controalele-nu-garanteaza-intotdeauna-ca-cheltuielile-raportate-sunt-cu-adevarat-verzi/",
+    "imagine": "",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Terapie intensivă cu like-uri: Cum tratează ministrul Rogobete sistemul sanitar între două postări și o moțiune",
+    "rezumat": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"636\" src=\"https://www.curentul.info/wp-content/uploads/2026/10/rogobete-facebook-1024x1018.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" wi...",
+    "sursa": "Curentul",
+    "link": "https://www.curentul.info/politic/terapie-intensiva-cu-like-uri-cum-trateaza-ministrul-rogobete-sistemul-sanitar-intre-doua-postari-si-o-motiune/",
+    "imagine": "",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "PSD, replică după raportul Finanțelor: Datoria de peste 60% din PIB era cunoscută la învestirea Guvernului Niculescu",
+    "rezumat": "PSD arată că datoria de peste 60% din PIB era știută la învestirea Cabinetului Niculescu. Social-democrații cer aplicarea măsurilor și indexarea pensiilor.",
+    "sursa": "DCNews",
+    "link": "https://www.dcnews.ro/psd-replica-raportul-finantelor-datoria-60-pib-cunoscuta_1099107.html",
+    "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/11/27/psd-replica-raportul-finantelor-datoria-60-pib-cunoscuta-5471598.jpg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Memoriile lui Valentin Uritescu, subiectul săptămânii la „De Ce Citim”",
+    "rezumat": "Cărțile de memorii scrise de regretatul actor Valentin Uritescu (1941-2022) reprezintă subiectul ediției de săptămâna aceasta a emisiunii „De Ce Citim”.",
+    "sursa": "DCNews",
+    "link": "https://www.dcnews.ro/memoriile-valentin-uritescu-subiectul-saptamanii-citim_1099110.html",
+    "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/11/27/memoriile-valentin-uritescu-subiectul-saptamanii-citim-5471595.png",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Nicușor Dan, după raportul AUR: Alegerile nu s-au anulat pentru influență rusă",
+    "rezumat": "Președintele Nicușor Dan a explicat  motivele care au stat la baza anulării alegerilor prezidențiale, iar influența rusă nu se află printre ele.",
+    "sursa": "DCNews",
+    "link": "https://www.dcnews.ro/anularea-alegerilor-nicusor-dan-vine-clarificari-raportul_1099104.html",
+    "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/11/27/anularea-alegerilor-nicusor-dan-vine-clarificari-raportul-5471592.jpeg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Edi Iordănescu, prima conferință de presă ca antrenor la Watford: „Timpul este principalul meu inamic”",
+    "rezumat": "Edi Iordănescu a susținut vineri prima conferință de presă în calitate de antrenor principal al lui Watford. Tehnicianul român a vorbit despre provocarea pe care a acceptat-o în Anglia și despre dificultățile pe care le ...",
+    "sursa": "Aktual24",
+    "link": "https://www.aktual24.ro/edi-iordanescu-prima-conferinta-de-presa-ca-antrenor-la-watford-timpul-este-principalul-meu-inamic/",
+    "imagine": "https://cdn.aktual24.ro/wp-content/uploads/2026/11/edi-iordanescu.png",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Dan, noi precizări: ”Alegerile prezidențiale nu s-au anulat pentru influența rusă”. Cele trei motive care au provocat anularea alegerilor",
+    "rezumat": "Președintele Nicușor Dan a declarat, vineri, la Bruxelles, că își asumă responsabilitatea pentru întârzierea prezentării raportului privind influența rusă în România, fără să precizeze însă când va fi publicat documentul...",
+    "sursa": "Aktual24",
+    "link": "https://www.aktual24.ro/dan-noi-precizari-alegerile-prezidentiale-nu-s-au-anulat-pentru-influenta-rusa-cele-trei-motive-care-au-provocat-anularea-alegerilor/",
+    "imagine": "https://cdn.aktual24.ro/wp-content/uploads/2026/09/nicusor-2-1200x800.jpg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Înșelăciune în numele Netflix: un bărbat din Sebeș a pierdut 1.400 de euro",
+    "rezumat": "Un bărbat de 50 de ani din Sebeș a pierdut 1.400 de euro după ce a accesat un link primit într-un mesaj care părea să fie trimis de Netflix. Victima a fost anunțată că abonamentul nu ar fi fost plătit și că riscă suspend...",
+    "sursa": "Realitatea.net",
+    "link": "https://www.realitatea.net/stiri/locale/inselaciune-in-numele-netflix-un-barbat-din-sebes-a-pierdut-1400-de-euro-kbewf3",
+    "imagine": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/11/netflix-inselatorie-oxFMbH.webp",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "BNS se opune înghețării veniturilor până în 2031. Mesaj tranșant, pe Facebook: „Milioane de români suportă costurile austerității”",
+    "rezumat": "Blocul Național Sindical (BNS) respinge perspectiva menținerii înghețării veniturilor până în 2031. Organizația sindicală consideră că o asemenea măsură ar transfera în continuare povara echilibrării finanțelor publice a...",
+    "sursa": "Realitatea.net",
+    "link": "https://www.realitatea.net/stiri/social/bns-se-opune-inghetarii-veniturilor-pana-in-2031-mesaj-transant-pe-facebook-milioane-de-romani-suporta-costurile-austeritatii-hjcdck",
+    "imagine": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/07/bani-profimedia-R1yj4L.webp",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "PSD îi cere lui Nazare să dezvăluie situația financiară lăsată de Bolojan: Programul de guvernare nu este un document orientativ și nici un catalog de intenții",
+    "rezumat": "PSD a transmis vineri, 27 noiembrie, că depășirea pragului de 60% din PIB pentru datoria publică s-a produs în timpul guvernării lui Ilie Bolojan și i-a cerut ministrului Finanțelor, Alexandru Nazare, să prezinte situați...",
+    "sursa": "România TV",
+    "link": "https://www.romaniatv.net/psd-ii-cere-lui-nazare-sa-dezvaluie-situatia-financiara-lasata-de-bolojan-programul-de-guvernare-nu-este-un-document-orientativ-si-nici-un-catalog-de-intentii_9945670.html",
+    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/10/grindeanu-nazare.jpg",
+    "data": "27.11.2026 10:51"
+  },
+  {
+    "titlu": "Nicușor Dan anunță că raportul privind anularea alegerilor va conține detalii despre rețeaua rusă din România din ultimii zece ani: „Aici sunt elemente foarte foarte puternice, inclusiv pe momentul 24 noiembrie”",
+    "rezumat": "Nicușor Dan își asumă întârzierea documentului promis de la Cotroceni și anunță că acesta va scoate la iveală acțiuni de război hibrid și rețele de influență rusească active pe teritoriul României în ultimul deceniu. \nAr...",
+    "sursa": "România TV",
+    "link": "https://www.romaniatv.net/nicusor-dan-anunta-ca-raportul-privind-anularea-alegerilor-va-contine-detalii-despre-reteaua-rusa-din-romania-din-ultimii-zece-ani-aici-sunt-elemente-foarte-foarte-puternice-inclusiv-pe-mom_9945598.html",
+    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/11/nicusor-dan-1-6.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Grecia urmează să antreneze 150.000 de rezerviști. Oficialii pregătesc noi centre de instruire",
+    "rezumat": "150.000 de rezerviști din Grecia urmează să fie antrenați de experți militari în cadrul unui program național lansat de Guvern. Aceștia vor fi instruiți în noi centre de antrenament amenajate inclusiv în zone turistice. ...",
+    "sursa": "România TV",
+    "link": "https://www.romaniatv.net/grecia-urmeaza-sa-antreneze-150-000-de-rezervisti-oficialii-pregatesc-noi-centre-de-instruire_9945571.html",
+    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/11/grecia-militari.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Nicușor Dan explică motivele pentru care au fost anulate alegerile prezidențiale din 2024: „Chestiunea anulării alegerilor, din punct de vedere juridic, este lămurită”",
+    "rezumat": "Președintele Nicușor Dan a detaliat vineri, 27 noiembrie, cele trei motive reținute de Curtea Constituțională pentru anularea alegerilor prezidențiale din decembrie 2024, în replică la raportul publicat recent de AUR. \nA...",
+    "sursa": "România TV",
+    "link": "https://www.romaniatv.net/nicusor-dan-explica-motivele-pentru-care-au-fost-anulate-alegerile-prezidentiale-din-2024-chestiunea-anularii-alegerilor-din-punct-de-vedere-juridic-este-lamurita_9945595.html",
+    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/11/nicusor-dan-11.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Daniel Tudose, Ericsson România: Ne aşteptăm ca investiţiile în infrastructura de telecomunicaţii să continue în 2027 într-un ritm bun, dar resimţim presiunea din India în privinţa proiectelor care ajung în ţară. Un număr de trei operatori de telefonie mobilă este „sănătos“ pentru România şi va genera pe termen mediu şi lung investiţii mai mari",
+    "rezumat": "Ericsson România, subsidiara furnizorului suedez de echi­pamente de telecomunicaţii, se aşteaptă ca investiţiile în infrastructura de telecomuni­caţii din România să continue în 2027 într-un ritm bun şi consideră că piaţ...",
+    "sursa": "Ziarul Financiar",
+    "link": "https://www.zf.ro/business-hi-tech/daniel-tudose-ericsson-romania-ne-asteptam-investitiile-infrastructura-telecomunicatii-continue-2027-intr-ritm-bun-resimtim-presiunea-india-privinta-proiectelor-ajung-tara-numar-trei-operatori-23290446",
+    "imagine": "https://storage0.dms.mpinteractiv.ro/media/1/1481/21332/23290446/1/11-daniel-tudose-ericsson-4.jpg?width=700",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Economia Franţei intră în contracţie: PIB-ul a scăzut cu 0,2% în trimestrul al treilea, iar costurile de împrumut ale statului au ajuns la cel mai ridicat nivel din 2002",
+    "rezumat": "",
+    "sursa": "Ziarul Financiar",
+    "link": "https://www.zf.ro/business-international/economia-frantei-intra-in-contractie-pib-ul-a-scazut-cu-0-2-in-trimestrul-al-treilea-iar-costurile-de-imprumut-ale-statului-au-ajuns-la-cel-mai-ridicat-nivel-din-2002-23290931",
+    "imagine": "https://storage0.dms.mpinteractiv.ro/media/1/1481/10368/23290931/1/268960810-l-1.jpg?width=700",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Producătorul de profiluri din aluminiu Alumil Rom Industry a încheiat primele nouă luni din 2026 cu o cifră de afaceri de 86,9 milioane de lei, în scădere cu 4%, şi un profit net de 4,1 milioane de lei, cu 11% mai mic",
+    "rezumat": "",
+    "sursa": "Ziarul Financiar",
+    "link": "https://www.zf.ro/zf-24/producatorul-profiluri-aluminiu-alumil-rom-industry-incheiat-primele-luni-2026-cifra-afaceri-86-9-milioane-lei-scadere-4-profit-net-4-1-milioane-lei-11-mic-23290914",
+    "imagine": "https://storage0.dms.mpinteractiv.ro/media/1/1481/22467/23290914/4/alumil1.jpg?width=700",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Banca Transilvania continuă tradiția poveștilor inspiraționale de ziua națională cu o personalitate-surpriză",
+    "rezumat": "Ca în fiecare an, de 1 Decembrie, Banca Transilvania vrea să transmită românilor un mesaj care merge dincolo de banking. Dacă anul trecut a reunit cinci sportivi cu povești extraordinare, anul acesta aduce o personalitat...",
+    "sursa": "Profit.ro",
+    "link": "https://www.profit.ro/povesti-cu-profit/banca-transilvania-continua-traditia-povestilor-inspirationale-de-ziua-nationala-cu-o-personalitate-surpriza-23014355?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+    "imagine": "https://i0.1616.ro/media/2/2621/33209/23014355/1/800x600-6.png?width=800",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "România a comandat încă 66 vehicule de luptă Lynx de la Rheinmetall, în valoare de 738 milioane euro",
+    "rezumat": "Ministerul Apărării a comandat încă 66 de vehicule de luptă Lynx de la Rheinmetall, în valoare de 738 milioane de euro, în baza unui contract-cadru atribuit în luna mai.",
+    "sursa": "Profit.ro",
+    "link": "https://www.profit.ro/stiri/romania-a-comandat-inca-66-vehicule-de-lupta-lynx-de-la-rheinmetall-in-valoare-de-738-milioane-euro-23014324?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+    "imagine": "https://i0.1616.ro/media/2/2621/33206/23014324/1/lynx-romania-rheinmetall.jpg?width=800",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Investiție în România. Olympus extinde fabrica din Brașov pentru a crește capacitatea de prelucrare a laptelui cu peste 300 de tone pe zi",
+    "rezumat": "Fabrica de Lapte Brașov, compania care operează fabrica de lactate Olympus de la Hălchiu (Brașov) a grupului grec Hellenic Dairies pregătește o investiție de 2 milioane de lei în extinderea fabricii pentru a crește capac...",
+    "sursa": "Profit.ro",
+    "link": "https://www.profit.ro/povesti-cu-profit/investitie-in-romania-olympus-extinde-fabrica-din-brasov-pentru-a-creste-capacitatea-de-prelucrare-a-laptelui-cu-peste-300-de-tone-pe-zi-23013830?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+    "imagine": "https://i0.1616.ro/media/2/2621/33209/23013830/4/fabrica-de-lapte-brasov-olympus-foods-romania.jpg?width=800",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "FOTO McDonald’s investește în România și inaugurează un nou restaurant, în Suceava",
+    "rezumat": "Compania Premier Restaurants România, operatorul lanțului de restaurante McDonald's pe piața locală, deschide un nou restaurant Drive-Thru în Suceava, în urma unei investiții de 4 milioane de lei. Este al treilea restaur...",
+    "sursa": "Profit.ro",
+    "link": "https://www.profit.ro/povesti-cu-profit/foto-mcdonald-s-investeste-in-romania-si-inaugureaza-un-nou-restaurant-in-suceava-23014253?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+    "imagine": "https://i0.1616.ro/media/2/2621/33209/23014253/5/mcdonald-s-suceava-burdujeni-dt-1.jpg?width=800",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "ULTIMA ORĂ Datoriile fostului Guvern Bolojan. Zeci de miliarde lei rămase de plată la 31 octombrie 2026: Datoriile certe neacoperite sunt de 19 miliarde lei, dar cele estimate ajung la aproape 51 miliarde lei",
+    "rezumat": "Datoriile certe rămase de plată la final de octombrie 2026, date care reflectă situația reală a finanțelor publice la momentul schimbării guvernului Ilie Bolojan cu guvernul condus de Luca Niculescu, se situează la 19,1 ...",
+    "sursa": "Profit.ro",
+    "link": "https://www.profit.ro/taxe-si-consultanta/ultima-ora-datoriile-fostului-guvern-bolojan-zeci-miliarde-lei-ramase-plata-31-octombrie-2026-datoriile-certe-neacoperite-19-miliarde-lei-cele-estimate-ajung-aproape-51-miliarde-lei-23014186?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+    "imagine": "https://i0.1616.ro/media/2/2621/33243/23014186/1/instant-conferinta-bolojan-016inquam-photos-octav-ganea.jpg?width=800",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "„Dăm doi euro şi primim trei, dacă vrem să păstrăm fondurile europene” – Ce spune președintele Nicușor Dan despre contribuţia României la noul buget al UE",
+    "rezumat": "România are nevoie ca nivelul fondurilor europene să rămână cel puţin la acelaşi nivel, atât pe agricultură, dar şi pe partea de coeziune, iar pentru acest lucru trebuie să înțelegem că așteptarea este ca ţara noastră es...",
+    "sursa": "Economica.net",
+    "link": "https://www.economica.net/dam-doi-euro-si-primim-trei-daca-vrem-sa-pastram-fondurile-europene-ce-spune-presedintele-nicusor-dan-despre-contributia-romaniei-la-noul-buget-al-ue_999836.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/05/Nicusor-Dan-633x420.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Electrica ia un credit-punte de 500 de milioane de euro, anterior emisiunii de obligațiuni de un miliard de euro",
+    "rezumat": "Electrica a semnat pe 26 noiembrie 2026, în calitate de împrumutat, un contract de facilitate de credit de tip bridge în valoare de până la 500 de milioane de euro, potrivit unui comunicat de presă.",
+    "sursa": "Economica.net",
+    "link": "https://www.economica.net/electrica-ia-un-credit-punte-de-500-de-milioane-de-euro-anterioara-emisiunii-de-obligatiuni-de-un-miliard-de-euro_999829.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/07/electrica-baterie-buna-714x420.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Dubaiul a atras 9,68 milioane de turişti internaţionali în primele zece luni ale anului",
+    "rezumat": "Dubaiul a primit, în luna octombrie, 1,15 milioane de vizitatori internaţionali, care au petrecut cel puţin o noapte în destinaţie, cel mai ridicat număr lunar înregistrat începând din februarie, iar numărul acestora a a...",
+    "sursa": "Economica.net",
+    "link": "https://www.economica.net/dubaiul-a-atras-968-milioane-de-turisti-internationali-in-primele-zece-luni-ale-anului_999815.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/dubai-85858576.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "[P] Pentru știință, calitatea adevărată a cărnii de pui este cea pe care o putem explica. Tu cum o apreciezi?",
+    "rezumat": "Știința ne arată că un piept de pui este bun nu doar pentru că are o anumită culoare, pentru că lasă puțin lichid în tigaie sau pentru că provine de la un brand cunoscut. Fiecare dintre aceste elemente poate spune ceva, ...",
+    "sursa": "StartupCafe",
+    "link": "https://startupcafe.ro/p-pentru-stiinta-calitatea-adevarata-a-carnii-de-pui-este-cea-pe-care-o-putem-explica-tu-cum-o-apreciezi-111043",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Startup Nation 2026: Înscrierile s-au prelungit din nou. Prezență slabă a tinerilor la cursurile de antreprenoriat care deschid calea spre ajutoarele de 250.000 lei pentru mici afaceri",
+    "rezumat": "Ministerul Economiei a prelungit a doua oară sesiunea de înscrieri la cursurile de antreprenoriat care deschid calea către ajutoarele de până la 250.000 lei fiecare, în cadrul sesiunii a doua a programului Startup Nation...",
+    "sursa": "StartupCafe",
+    "link": "https://startupcafe.ro/startup-nation-2026-inscrierile-s-au-prelungit-din-nou-prezenta-slaba-a-tinerilor-la-cursurile-de-antreprenoriat-care-deschid-calea-spre-ajutoarele-de-250-000-lei-pentru-mici-afaceri-111039",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Rețeaua socială X/Twitter lansează funcții de control parental",
+    "rezumat": "Reţeaua socială X, fosta Twitter, deţinută de miliardarul Elon Musk, introduce funcţii de control parental, potrivit News.ro. Noile opţiuni permit părinţilor să controleze şi să gestioneze activitatea adolescenţilor cu v...",
+    "sursa": "StartupCafe",
+    "link": "https://startupcafe.ro/retea-sociala-x-twitter-functii-control-parental-111037",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Cele mai bine plătite domenii de angajare în „era AI” / Salariile românilor nu țin pasul cu prețurile (platformă de recrutare)",
+    "rezumat": "Deși salariile au crescut în 2026, puterea de cumpărare a românilor nu a ținut pasul, pentru că prețurile au urcat mai repede decât veniturile, iar inteligența artificială adâncește diferențele salariale dintre cei care ...",
+    "sursa": "StartupCafe",
+    "link": "https://startupcafe.ro/cele-mai-bine-platite-domenii-angajare-era-ai-salarii-romani-preturi-platforma-recrutare-111035",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "MetaWealth investește 20 mil. euro într-un proiect de stocare a energiei în baterii din județul Mureș – Operarea comercială începe în T3/2027",
+    "rezumat": "MetaWealth, platforma europeană de investiții în imobiliare și energie dezvoltată de familia Topolinski, investește 20 mil. euro într-un proiect de stocare a energiei în baterii în comuna Sânpaul din județul Mureș. Proie...",
+    "sursa": "CursDeGuvernare",
+    "link": "https://cursdeguvernare.ro/metawealth-20-mil-euro-stocare-energiei-baterii-mures.html",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "VIDEO Florian Ciolacu, Clubul Fermierilor Români: Agricultura românească are nevoie de programe naționale integrate pentru a transforma fermierii în antreprenori competitivi",
+    "rezumat": "Transformarea fermierilor în antreprenori competitivi, într-un context marcat de volatilitate economică și riscuri climatice, necesită politici publice coerente, investiții și acces la finanțare, a declarat Florian Ciola...",
+    "sursa": "CursDeGuvernare",
+    "link": "https://cursdeguvernare.ro/video-florian-ciolacu-clubul-fermierilor-romani-agricultura-romaneasca-are-nevoie-de-programe-nationale-integrate-pentru-a-transforma-fermierii-in-antreprenori-competitivi.html",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Premierul Niculescu, în fața mediului de business: Ne-am propus revenirea la perspectiva stabilă a ratingului în cel mult 12 luni – Agențiile de rating vor veni aici în primele luni din 2027",
+    "rezumat": "România și-a propus să revină la o perspectivă stabilă a ratingului suveran în cel mult 12 luni, iar agențiile de rating vor veni în România în primele luni din 2027, după cum a declarat premierul Luca Niculescu, joi, în...",
+    "sursa": "CursDeGuvernare",
+    "link": "https://cursdeguvernare.ro/premierul-niculescu-in-fata-mediului-de-business-revenirea-perspectiva-stabila-a-ratingului.html",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "România preia din experiența Greciei în combaterea evaziunii: Memorandum între ministerele de Finanțe pentru digitalizarea fiscului, combaterea fraudei și reducerea gap-ului de TVA",
+    "rezumat": "Guvernul a aprobat, în ședința de joi, demararea cooperării dintre ministerele de Finanțe din România și Grecia, prin care autoritățile române urmăresc să preia experiența elenă în materie de combatere a evaziunii fiscal...",
+    "sursa": "CursDeGuvernare",
+    "link": "https://cursdeguvernare.ro/romania-preia-din-experienta-greciei-in-combaterea-evaziunii-fiscale-guvernul-a-aprobat-un-memorandum-intre-ministerele-de-finante-pentru-digitalizarea-fiscului-combaterea-fraudei.html",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Cum poți să verifici AI-ul. 7 metode ca să testezi chatboții",
+    "rezumat": "Dacă folosești instrumente cu inteligență artificială pentru documentare, redactare de texte, realizarea de calcule matematice sau interpretarea de date, este important să știi cum poți să verifici AI-ul deoarece aceste ...",
+    "sursa": "CursDeGuvernare",
+    "link": "https://cursdeguvernare.ro/cum-poti-sa-verifici-ai-ul-7-metode-ca-sa-testezi-chatbotii.html",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Fundațiile Tata dau în judecată Tata Sons ca să blocheze un nou mandat al lui Chandrasekaran",
+    "rezumat": "Sir Dorabji Tata Trust, cea mai mare dintre fundațiile din spatele grupului Tata, și R.D. Tata Trust au dat în judecată holdingul Tata Sons și o parte dintre directorii acestuia la Înalta Curte din Bombay, potrivit prese...",
+    "sursa": "Forbes România",
+    "link": "https://www.forbes.ro/fundatiile-tata-dau-in-judecata-tata-sons-ca-sa-blocheze-un-nou-mandat-al-lui-chandrasekaran-534214",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Expedia cumpără Kiwi.com, platforma cehă de bilete de avion, ca să crească în Europa",
+    "rezumat": "Expedia Group a semnat un acord pentru preluarea Kiwi.com, agenția online de călătorii cu sediul la Brno, în Cehia, a anunțat compania americană în această săptămână. Prețul nu a fost făcut public. Tranzacția ar urma să ...",
+    "sursa": "Forbes România",
+    "link": "https://www.forbes.ro/expedia-cumpara-kiwi-com-platforma-ceha-de-bilete-de-avion-ca-sa-creasca-in-europa-534211",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "BYD negociază în exclusivitate cumpărarea fabricii INEOS din Franța – fosta uzină Smart",
+    "rezumat": "BYD a intrat în negocieri exclusive pentru cumpărarea fabricii INEOS Automotive de la Hambach, în estul Franței, au anunțat companiile în această săptămână. Producătorul chinez spune că va păstra uzina în funcțiune și că...",
+    "sursa": "Forbes România",
+    "link": "https://www.forbes.ro/byd-negociaza-in-exclusivitate-cumpararea-fabricii-ineos-din-franta-fosta-uzina-smart-534208",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Inițiativă legislativă pentru reducerea impozitului pe dividende de la 16% la 10% până în 2030",
+    "rezumat": "Un grup de 20 de parlamentari USR a depus la Senat, pe 25 noiembrie, o propunere legislativă care prevede reducerea treptată a impozitului pe dividende, de la 16% în prezent la 10% începând din 2030. Inițiativa, înregist...",
+    "sursa": "Forbes România",
+    "link": "https://www.forbes.ro/initiativa-legislativa-pentru-reducerea-impozitului-pe-dividende-de-la-16-la-10-pana-in-2030-534203",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Dubai Islamic Bank va prelua Emirates Islamic și va forma a doua cea mai mare bancă islamică listată din lume",
+    "rezumat": "Dubai Islamic Bank (DIB) va prelua integral Emirates Islamic de la Emirates NBD, într-o tranzacție plătită exclusiv în acțiuni, au anunțat cele două bănci în această săptămână. Consiliile de administrație au aprobat deja...",
+    "sursa": "Forbes România",
+    "link": "https://www.forbes.ro/dubai-islamic-bank-va-prelua-emirates-islamic-si-va-forma-a-doua-cea-mai-mare-banca-islamica-listata-din-lume-534204",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Jose Mourinho a anunțat ce va face Real Madrid în perioada de MERCATO: \"Ca în Vestul Sălbatic!\"",
+    "rezumat": "Antrenorul lui Real Madrid, Jose Mourinho (63 de ani), a anunțat că nu își dorește modificări în lotul echipei în perioada de mercato din această iarnă.",
+    "sursa": "Digi Sport",
+    "link": "https://www.digisport.ro/fotbal/la-liga/jose-mourinho-a-anuntat-ce-va-face-real-madrid-in-perioada-de-mercato-ca-in-vestul-salbatic-4628415",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTEl/MkYyNSUyRjMwODU2MzJfMzA4NTYzMl9w/cm9maW1lZGlhLTExNTUwNDcwODAtMS5q/cGcmaGFzaD0xNTc4OGI5MmZjNjlhMWIyYmY2MGY1ZmEzZTZkNmVlYQ==.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Premieră TV, de 1 Decembrie: fenomenul Nadia Comăneci și alte producții speciale pe Digi World și Digi Animal World",
+    "rezumat": "Premieră TV, de 1 Decembrie: fenomenul Nadia Comăneci și alte producții speciale pe Digi World și Digi Animal World",
+    "sursa": "Digi Sport",
+    "link": "https://www.digisport.ro/special/premiera-tv-de-1-decembrie-fenomenul-nadia-comaneci-si-alte-productii-speciale-pe-digi-world-si-digi-animal-world-4628353",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTEl/MkYyNyUyRjMwODkwMTFfMzA4OTAxMV8x/MjgweDcyMHB4X2NvbXVuaWNhdERJR0ky/NC1ESUdJLVNwb3J0LTEuanBnJmhhc2g9/YTEwNjZiMDJiY2JlMTEzMzUxZDUzZDMyOGI0ODUxMDk=.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Mihai Rotaru s-a convins, după Brighton - Universitatea Craiova 4-0: ”E un monstru!”",
+    "rezumat": "Mihai Rotaru s-a convins, după Brighton - Universitatea Craiova 4-0: ”E un monstru!”",
+    "sursa": "Digi Sport",
+    "link": "https://www.digisport.ro/fotbal/conference-league/mihai-rotaru-s-a-convins-dupa-brighton-universitatea-craiova-4-0-e-un-monstru-4628351",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTEl/MkYyNyUyRjMwODg5NjFfMzA4ODk2MV9T/Y3JlZW5zaG90LTIwMjYtMTEtMjctMTE1/ODIxLnBuZyZoYXNoPWNkYzQyMzMyZDg1ODViNDc3YWYxNmExNGNhNWM2NDkx.png",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Răzvan Zăvăleanu, anunț despre viitorul CFR-ului! Ce urmează în plin proces de insolvență",
+    "rezumat": "Răzvan Zăvăleanu, anunț despre viitorul CFR-ului! Ce urmează în plin proces de insolvență",
+    "sursa": "Digi Sport",
+    "link": "https://www.digisport.ro/fotbal/liga-1/razvan-zavaleanu-anunt-despre-viitorul-cfr-ului-ce-urmeaza-in-plin-proces-de-insolventa-4628347",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDIyJTJGMDYl/MkYxMyUyRjE1MjY5NjRfMTUyNjk2NF96/YXZhbGVhbnUuanBnJmhhc2g9NmE1Mzdl/OTE4MGE5ZTIzMTMxODYwZjg1MDNmMmE1NzQ=.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "(P) Casa visată poate prinde contur mai repede decât crezi",
+    "rezumat": "Socrul meu și-a construit casa în urmă cu mulți ani, cărămidă cu cărămidă, cu ajutorul rudelor și al prietenilor. A durat mult, pentru că vremea nu a ținut mereu cu el, banii veneau pe rând, iar fiecare etapă aștepta să ...",
+    "sursa": "ProSport",
+    "link": "https://www.prosport.ro/advertorial/p-casa-visata-poate-prinde-contur-mai-repede-decat-crezi-20577847",
+    "imagine": "https://www.prosport.ro/wp-content/uploads/2026/11/prosportrotechdaalcom.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Fiul lui Laurențiu Reghecampf vrea în Superliga și surprinde: „Ar fi foarte frumos să joc la FCSB, la Dinamo”",
+    "rezumat": "La 18 ani, Laurențiu Reghecampf junior calcă din ce în ce mai apăsat pe urmele tatălui. Deja visează să facă pasul spre Superliga, la FCSB sau chiar la marea rivală, Dinamo. Momentan, puștiul evoluează în eșalonul al tre...",
+    "sursa": "ProSport",
+    "link": "https://www.prosport.ro/fotbal-intern/laurentiu-reghecampf-junior-bebeto-superliga-fcsb-dinamo-20577815",
+    "imagine": "https://www.prosport.ro/wp-content/uploads/2026/11/fiul-lui-laurentiu-reghecampf-vrea-in-superliga-si-surprinde-ar-fi-foarte-frumos-sa-joc-la-fcsb-la-dinamo-1400x840.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Se vede lumina! Cum ne calificăm din grupă la CM U17: calcule complete. România, disperată după victorie contra Camerunului",
+    "rezumat": "Naționala României a pierdut primele două întâlniri de la Mondialul U17 din Qatar, dar se poate califica dacă bate Camerunul. FANATIK își prezintă calculele complete care îi trimit pe tricolori în șaisprezecimi.",
+    "sursa": "Fanatik",
+    "link": "https://www.fanatik.ro/se-vede-lumina-cum-ne-calificam-din-grupa-la-cm-u17-calcule-complete-romana-disperata-dupa-victorie-contra-camerunului-21602359",
+    "imagine": "https://www.fanatik.ro/wp-content/thumbnails/-4FueA5nnejQMIKi_bqsQkksskE=/1200x675/smart/filters:contrast(5):format(jpeg):quality(90)/wp-content/uploads/2026/11/romaniau17telegraphstyle.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Adevăratul motiv pentru care Nicolae Stanciu a refuzat Universitatea Craiova. Dezvăluirile lui Mihai Rotaru: ”Asta mi-a spus!”",
+    "rezumat": "Universitatea Craiova a vrut să dea lovitura în această iarnă și să-l aducă pe Nicolae Stanciu. Patronul Mihai Rotaru a vorbit despre refuzul jucătorului.",
+    "sursa": "Fanatik",
+    "link": "https://www.fanatik.ro/adevaratul-motiv-pentru-care-nicolae-stanciu-a-refuzat-universitatea-craiova-dezvaluirile-lui-mihai-rotaru-asta-mi-a-spus-21602366",
+    "imagine": "https://www.fanatik.ro/wp-content/thumbnails/CjpyHSxWZFHKSSszIQfwUedlN4o=/1200x675/smart/filters:contrast(5):format(jpeg):quality(90)/wp-content/uploads/2026/11/nicolae-stanciu-refuz-universitatea-craiova-mihai-rotaru.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Mihai Rotaru anunță bugetul cu care U Craiova va ajunge în grupa de Champions League: „OBLIGATORIU!”",
+    "rezumat": "După eșecul usturător de la Brighton, din Conference League, finanțatorul Universității Craiova, Mihai Rotaru, a anunțat bugetul cu care „Știința” ar putea ajunge în grupa de Champions League.",
+    "sursa": "Fanatik",
+    "link": "https://www.fanatik.ro/mihai-rotaru-anunta-bugetul-cu-care-u-craiova-va-ajunge-in-grupa-de-champions-league-obligatoriu-21602345",
+    "imagine": "https://www.fanatik.ro/wp-content/thumbnails/tK5YYv58ZjEzENw1BjB2x0oM16s=/1200x675/smart/filters:contrast(5):format(jpeg):quality(90)/wp-content/uploads/2026/11/mihai-rotaru-bugetul-craiova-grupa-champions-league.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Prima reacție a lui Mihai Rotaru după Brighton – U Craiova 4-0: „E un monstru, ucide tot! Nu din meciul ăsta trebuie să învățăm”",
+    "rezumat": "Patronul Universității Craiova, Mihai Rotaru, este împăcat după 0-4 la Brighton și crede că echipa sa nu a avut niciodată șanse reale să se bată cu locul secund din Premier League.",
+    "sursa": "Fanatik",
+    "link": "https://www.fanatik.ro/prima-reactie-a-lui-mihai-rotaru-dupa-brighton-u-craiova-4-0-e-un-monstru-ucide-tot-21602363",
+    "imagine": "https://www.fanatik.ro/wp-content/thumbnails/L-i2gJYn7FQppXSOlsDD-rMFz-w=/1200x675/smart/filters:contrast(5):format(jpeg):quality(90)/wp-content/uploads/2026/11/prima-reactie-a-lui-mihai-rotaru-dupa-brighton-u-craiova-4-0-e-un-monstru-ucide-tot-nu-te-poti-compara-cu-ei.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "OFICIAL | Oliver Bearman continuă la Haas în 2027. Grila de start a Formulei 1 este completă",
+    "rezumat": "Oliver Bearman a pus capăt incertitudinilor privind viitorul său în Formula 1, semnând un nou contract cu Haas pentru sezonul 2027.",
+    "sursa": "iAMsport.ro",
+    "link": "https://iamsport.ro/sporturi/formula1/oficial-oliver-bearman-continua-la-haas-in-2027-grila-de-start-a-formulei-1-este-completa-id62748.html",
+    "imagine": "https://iamsport.ro/img.php?u=https%3A%2F%2Fiamsport.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F11%2F27%2F62748%2F1795773219cb949585.jpg&w=600",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "„Vezi ce greu se fac banii în România?” Moment memorabil la negocierile cu George Copos. Cum a obținut Nicolae Grigore salariul dorit",
+    "rezumat": "Nicolae Grigore (43 de ani) a povestit, în podcastul iAM Ștucan, cum și-a negociat salariul cu George Copos, în perioada în care începea să devină unul dintre jucătorii importanți ai Rapidului.",
+    "sursa": "iAMsport.ro",
+    "link": "https://iamsport.ro/fotbal/superliga/vezi-ce-greu-se-fac-banii-in-romania-moment-memorabil-la-negocierile-cu-george-copos-cum-a-obtinut-nicolae-grigore-salariul-dorit-id62747.html",
+    "imagine": "https://iamsport.ro/img.php?u=https%3A%2F%2Fiamsport.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F11%2F27%2F62747%2F1795770274aa4e74e8.jpg&w=600",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "”Adi Mutu pleacă pe 15 decembrie. Nu știu dacă rezistă acolo”. Florin Prunea l-a dat de gol",
+    "rezumat": "Adrian Mutu (47 de ani) ar urma să participe la Survivor România 2027, emisiunea transmisă de Antena 1 și filmată în Republica Dominicană. Florin Prunea a dezvăluit la iAMsport LIVE că a avut o discuție cu el pe această ...",
+    "sursa": "iAMsport.ro",
+    "link": "https://iamsport.ro/fotbal/diverse/adi-mutu-pleaca-pe-15-decembrie-nu-stiu-daca-rezista-acolo-florin-prunea-l-a-dat-de-gol-id62746.html",
+    "imagine": "https://iamsport.ro/img.php?u=https%3A%2F%2Fiamsport.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F11%2F27%2F62746%2F179576978610c05128.jpg&w=600",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Decizie surprinzătoare luată de Ion Țiriac",
+    "rezumat": "Un nou teren cu potențial imobiliar important intră în circuitul tranzacțiilor din Capitală. Granitul SA, companie controlată indirect de omul de afaceri Ion Țiriac, a decis să demareze procedura de vânzare a unei propri...",
+    "sursa": "iAMsport.ro",
+    "link": "https://iamsport.ro/sporturi/tenis/ion-tiriac/decizie-surprinzatoare-luata-de-ion-tiriac-id62745.html",
+    "imagine": "https://iamsport.ro/img.php?u=https%3A%2F%2Fiamsport.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F11%2F27%2F62745%2F17957655633edb5cc4.jpg&w=600",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Ionel Ganea e convins, după numirea lui Edi Iordănescu la Watford: ”Vă spun sincer”",
+    "rezumat": "<img src=\"https://www.sport.ro/img/2026/11/27/101811/imago1086364489h.jpg?fm=jpg&amp;q=80&amp;fit=crop&amp;crop=6000%2C4000%2C0%2C0&amp;w=1280\" width=\"195\" /> Edi Iordănescu (48 de ani) a fost ”instalat” la Watford și se...",
+    "sursa": "Sport.ro",
+    "link": "https://www.sport.ro/fotbal-extern/ionel-ganea-e-convins-dupa-numirea-lui-edi-iordanescu-la-watford-va-spun-sincer.html",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Sorina Grozav, dezvăluire înainte de startul Euro 2026: „Ceva de suflet, mi l-am dorit mereu”",
+    "rezumat": "<img src=\"https://www.sport.ro/img/2023/11/08/174112/sorina-1_9.jpg?fm=jpg&amp;q=80&amp;fit=crop&amp;crop=1000%2C667%2C0%2C0&amp;w=1280\" width=\"195\" /> Sorina Grozav a vorbit despre emoțiile participării la Campionatul E...",
+    "sursa": "Sport.ro",
+    "link": "https://www.sport.ro/handbal/sorina-grozav-dezvaluire-inainte-de-startul-euro-2026-ceva-de-suflet-mi-l-am-dorit-mereu.html",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Nou secretar de stat la Educație: Oana Fotache Dubălaru – coordonatoarea controversatului curriculum de română acuzat de protocronism susținut și de istoricul naționalist Ioan Aurel Pop – a fost numită secretar de stat de premierul Niculescu. Dubălaru e decană la Litere la aceeași universitate la care predă ministrul Sorin Costreie",
+    "rezumat": "<div id=\"featured-image-url\">https://cdn.edupedu.ro/wp-content/uploads/2025/12/Oana-Fotache-Dubalaru-unibuc.jpg</div><img alt=\"Oana Fotache Dubălaru / Foto: unibuc.ro\" class=\"attachment-thumbnail size-thumbnail wp-post-i...",
+    "sursa": "Edupedu",
+    "link": "https://www.edupedu.ro/nou-secretar-de-stat-la-educatie-oana-fotache-dubalaru-coordonatoarea-controversatului-curriculum-de-romana-acuzat-de-protocronism-pe-model-national-comunist-sustinut-si-de-istoricul-nationalist/",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Legătura dintre sănătatea mintală ale adolescenților și riscul de a ajunge în afara studiilor și fără loc de muncă  este mai puternică la generațiile tinere, arată un studiu din Marea Britanie / Cum abordează problema cercetătorii din această țară, care are o rată NEET mult mai mică decât România",
+    "rezumat": "<div id=\"featured-image-url\">https://cdn.edupedu.ro/wp-content/uploads/2025/09/Tineri-banca-discutii-tenisi-1.jpg</div><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://cdn.e...",
+    "sursa": "Edupedu",
+    "link": "https://www.edupedu.ro/legatura-dintre-sanatatea-mintala-ale-adolescentilor-si-riscul-de-a-ajunge-in-afara-studiilor-si-fara-loc-de-munca-este-mai-puternica-la-generatiile-tinere-arata-un-studiu-din-marea-britanie-cum-a/",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "DOCUMENT Profesorii să primească până pe 31 decembrie banii pentru plata diferențelor salariale 2026 – solicitare urgentă a sindicatului SIPA Muntenia pentru ministrul Educației",
+    "rezumat": "<div id=\"featured-image-url\">https://cdn.edupedu.ro/wp-content/uploads/2026/11/captura-document.jpg</div><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://cdn.edupedu.ro/wp-c...",
+    "sursa": "Edupedu",
+    "link": "https://www.edupedu.ro/document-profesorii-sa-primeasca-pana-pe-31-decembrie-banii-pentru-plata-diferentelor-salariale-2026-solicitare-urgenta-a-sindicatului-sipa-muntenia-pentru-ministrul-educatiei/",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Astăzi, după cursuri, elevii intră în minivacanța de Sfântul Andrei și 1 Decembrie 2026. Copiii și profesorii revin la cursuri miercuri, 2 decembrie – calendarul complet al anului școlar 2026-2027",
+    "rezumat": "<div id=\"featured-image-url\">https://cdn.edupedu.ro/wp-content/uploads/2023/02/dreamstime_l_123674929-scaled.jpg</div><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://cdn.ed...",
+    "sursa": "Edupedu",
+    "link": "https://www.edupedu.ro/astazi-dupa-cursuri-elevii-intra-in-minivacanta-de-sfantul-andrei-si-1-decembrie-2026-copiii-si-profesorii-revin-la-cursuri-miercuri-2-decembrie-calendarul-complet-al-anului-scolar-2026-2027/",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Psihologul Gabriela Marc: O remarcă pe care profesorul o uită până la sfârșitul zilei poate rămâne ani întregi în memoria afectivă a unui copil. Profesorii nu au responsabilitatea de a îndeplini rolul unui psihoterapeut, au însă obligația profesională de a proteja demnitatea elevilor",
+    "rezumat": "<div id=\"featured-image-url\">https://cdn.edupedu.ro/wp-content/uploads/2026/11/Gabriela-Marc-1.jpg</div><img alt=\"\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" height=\"150\" src=\"https://cdn.edupedu.ro/wp-co...",
+    "sursa": "Edupedu",
+    "link": "https://www.edupedu.ro/psihologul-gabriela-marc-o-remarca-pe-care-profesorul-o-uita-pana-la-sfarsitul-zilei-poate-ramane-ani-intregi-in-memoria-afectiva-a-unui-copil-profesorii-nu-au-responsabilitatea-de-a-indeplini-rolul/",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Europa construiește deja primii sateliți IRIS² și va avea propria alternativă Starlink mai devreme decât era anticipat",
+    "rezumat": "Publicat pe <a href=\"https://zonait.ro\" rel=\"nofollow\">Zona IT</a> de catre <a href=\"https://zonait.ro/author/aurelian-mihai/\" rel=\"nofollow\">Aurelian Mihai</a>: \nAnunțat prima dată în anul 2022, proiectul constelației I...",
+    "sursa": "Zona IT",
+    "link": "https://zonait.ro/internet-prin-satelit-iris-starlink-europa/",
+    "imagine": "https://www.youtube.com/embed/e168FIEz7qY",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Philips Hue pentru atmosferă: lumini în jurul cărora se adună familia (hands on)",
+    "rezumat": "Publicat pe <a href=\"https://zonait.ro\" rel=\"nofollow\">Zona IT</a> de catre <a href=\"https://zonait.ro/author/ciprian-rusen/\" rel=\"nofollow\">Ciprian Adrian Rusen</a>: \nÎn latină, cuvântul &#8222;focus&#8221; însemna “vat...",
+    "sursa": "Zona IT",
+    "link": "https://zonait.ro/philips-hue-pentru-atmosfera-lumini/",
+    "imagine": "https://www.youtube.com/embed/zIPhB_3zB4M",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "67% dintre români își doresc să facă mai multă mișcare, dar lipsa timpului este obstacolul principal",
+    "rezumat": "Publicat pe <a href=\"https://zonait.ro\" rel=\"nofollow\">Zona IT</a> de catre <a href=\"https://zonait.ro/author/aurelian-mihai/\" rel=\"nofollow\">Aurelian Mihai</a>: \nHUAWEI publică primele rezultate ale studiului său anual ...",
+    "sursa": "Zona IT",
+    "link": "https://zonait.ro/huawei-health-behavior-survey/",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "O extensie Chrome foarte răspândită poate uza SSD-uri scriind și câte 100GB de date în fiecare zi",
+    "rezumat": "Publicat pe <a href=\"https://zonait.ro\" rel=\"nofollow\">Zona IT</a> de catre <a href=\"https://zonait.ro/author/aurelian-mihai/\" rel=\"nofollow\">Aurelian Mihai</a>: \nS-ar părea că problema driverelor AMD și NVIDIA care supr...",
+    "sursa": "Zona IT",
+    "link": "https://zonait.ro/extensie-chrome-ssd/",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Un colț de Paris cu Xiaomi 18 Pro Max (camera test)",
+    "rezumat": "Publicat pe <a href=\"https://zonait.ro\" rel=\"nofollow\">Zona IT</a> de catre <a href=\"https://zonait.ro/author/adrian-pogingeanu/\" rel=\"nofollow\">Adrian Pogingeanu</a>: \nSăptămâna trecută am fost la Paris pentru lansarea ...",
+    "sursa": "Zona IT",
+    "link": "https://zonait.ro/paris-cu-xiaomi-18-pro-max/",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Ce ar trebui să le spună Europa lui Putin și lui Trump",
+    "rezumat": "După ce și-au prezentat poziția la Berlin, țările europene ar trebui acum să lucreze împreună cu Kievul pentru a determina Rusia să accepte încetarea focului. Totodată, ar trebui să-i explice limpede Washingtonului de ce...",
+    "sursa": "Contributors",
+    "link": "https://www.contributors.ro/ce-ar-trebui-sa-le-spuna-europa-lui-putin-si-lui-trump/",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Un exercițiu electoral",
+    "rezumat": "Inițiativa politică a PSD privind reforma teritorial-administrativă, neașteptată, neanunțată anterior, dar asumată categoric de social-democrați, a generat deja numeroase discuții în legătură cu „adevăratele” motive (pol...",
+    "sursa": "Contributors",
+    "link": "https://www.contributors.ro/un-exercitiu-electoral/",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Prietenii mei, elefanții",
+    "rezumat": "Mă refer, desigur, la homosexuali. Mai precis: încerc să dibui un răspuns la întrebarea dacă există propagandă LGBT și, în caz că există, dacă ea vine „de la Bruxelles”. Mă consider în drept să scriu acest articol deoare...",
+    "sursa": "Contributors",
+    "link": "https://www.contributors.ro/prietenii-mei-elefantii/",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Spania votează. Va rămâne Madridul alături de Ucraina dacă extrema dreaptă intră la guvernare?",
+    "rezumat": "Introducere Spania se îndreaptă spre alegerile generale din 29 noiembrie, iar sondajele indică o posibilă schimbare de guvern: conservatorii ar putea reveni la putere într-o coaliție cu extrema dreaptă. Despre Ucraina ap...",
+    "sursa": "Contributors",
+    "link": "https://www.contributors.ro/spania-voteaza-va-ramane-madridul-alaturi-de-ucraina-daca-extrema-dreapta-intra-la-guvernare/",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Călin Georgescu și conexiunile cu Rusia",
+    "rezumat": "Îl știam pe Călin Georgescu din 2017–2018 sau poate chiar mai devreme. Îl vedeam la conferințele organizate de FUMN și Academia Română. Era prezentat ca „mare diplomat cu experiență la ONU”. Dar după primele cinci-șase f...",
+    "sursa": "Contributors",
+    "link": "https://www.contributors.ro/calin-georgescu-si-conexiunile-cu-rusia/",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Momente de panică într-un avion care zbura către Londra. Piloții au trebuit să se întoarcă la sol",
+    "rezumat": "Momente de panică pe aeroportul din Edinburgh, după ce un avion al companiei easyJet a întâmpinat probleme tehnice la scurt timp de la decolare. O bubuitură puternică, asemănătoare unei explozii, a fost auzită atât de pe...",
+    "sursa": "Cancan",
+    "link": "https://www.cancan.ro/momente-de-panica-intr-un-avion-care-zbura-catre-londra-pilotii-au-trebuit-sa-se-intoarca-la-sol-21555109",
+    "imagine": "https://www.cancan.ro/wp-content/uploads/2026/11/pexels-wolfgang-weiser-467045605-34975165-1200x675.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Animalul atât de rar încât a fost surprins doar de 12 ori în 25 de ani. Ai de 100 de ori mai multe șanse să vezi un jaguar în sălbăticie",
+    "rezumat": "",
+    "sursa": "Playtech",
+    "link": "https://playtech.ro/2026/animalul-atat-de-rar-incat-a-fost-surprins-doar-de-12-ori-in-25-de-ani-ai-de-100-de-ori-mai-multe-sanse-sa-vezi-un-jaguar-in-salbaticie/",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/11/caine-salbatic-800x525.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Masa de Ziua Națională în anul scumpirilor. Cât costă ingredientele pentru fasole cu ciolan și un desert",
+    "rezumat": "",
+    "sursa": "Playtech",
+    "link": "https://playtech.ro/2026/masa-de-ziua-nationala-in-anul-scumpirilor-cat-costa-ingredientele-pentru-fasole-cu-ciolan-si-un-desert/",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/11/profimedia-0147660362-800x533.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "China a testat un câine-robot care rezistă la temperaturi de 1.000°C. Secretul nu stă în robot, ci în costumul său",
+    "rezumat": "",
+    "sursa": "Playtech",
+    "link": "https://playtech.ro/2026/china-a-testat-un-caine-robot-care-rezista-la-temperaturi-de-1-000c-secretul-nu-sta-in-robot-ci-in-costumul-sau/",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/11/caine-robot-china-800x480.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Cod galben de ninsori și viscol în București și 16 județe. Unde poate depăși zăpada 25 de centimetri HARTĂ",
+    "rezumat": "",
+    "sursa": "Playtech",
+    "link": "https://playtech.ro/2026/cod-galben-de-ninsori-si-viscol-in-bucuresti-si-16-judete-unde-poate-depasi-zapada-25-de-centimetri-harta/",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/11/Cod-galben-de-ninsori-si-viscol-in-Bucuresti-si-16-judete.-Unde-poate-depasi-zapada-25-de-centimetri-HARTA-800x533.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Ursul care a intrat pe autostradă la Cristian. Drumarii spun că n-au cum să-i oprească. Inginer silvicultor: „Singura soluție este gestionarea populației”",
+    "rezumat": "Barierele și ecoductele nu sunt suficiente pentru a preveni intrarea animalelor pe carosabilul autostrăzilor, iar problema trebuie adresată de autoritățile silvice încă din zona fondului forestier, spun reprezentanții Di...",
+    "sursa": "Turnul Sfatului (Sibiu)",
+    "link": "https://www.turnulsfatului.ro/2026/11/27/ursul-care-a-intrat-pe-autostrada-la-cristian-drumarii-spun-ca-n-au-cum-sa-i-opreasca-inginer-silvicultor-singura-solutie-este-gestionarea-populatiei/",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Bătrânu’ Sas caută husky-ul care le-a viralizat căsuța din Târgul de Crăciun din Sibiu",
+    "rezumat": "Comercianții de la căsuța Bătrânu&#8217; Sas din Târgul de Crăciun din Sibiu caută un câine husky și pe stăpânul lui. Săptămâna trecută, câinele s-a oprit la tejgheaua lor, iar o reprezentantă a căsuței l-a filmat. Clipu...",
+    "sursa": "Turnul Sfatului (Sibiu)",
+    "link": "https://www.turnulsfatului.ro/2026/11/27/batranu-sas-cauta-husky-ul-care-le-a-viralizat-casuta-din-targul-de-craciun-din-sibiu/",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Sărăcia îi ține pe copii departe de educație. Salvați Copiii organizează o nouă ediție a Festivalului Brazilor de Crăciun pentru a strânge fonduri destinate celor vulnerabili",
+    "rezumat": "Salvați Copiii România organizează, în 3 decembrie, cea de-a 26-a ediție a Festivalului Brazilor de Crăciun, eveniment prin care strânge fonduri pentru copiii din familii vulnerabile, afectați de sărăcie și de lipsa acce...",
+    "sursa": "TION (Timișoara)",
+    "link": "https://www.tion.ro/romania/saracia-ii-tine-pe-copii-departe-de-educatie-salvati-copiii-organizeaza-o-noua-editie-a-festivalului-brazilor-de-craciun-pentru-a-strange-fonduri-destinate-celor-vulnerabili-2396922/?utm_source=rss&utm_medium=referral&utm_campaign=hiraggregator",
+    "imagine": "https://www.tion.ro/wp-content/uploads/2026/11/5774294OmidGhannadiRadacini2019.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Talibanii le șterg identitatea femeilor din Afganistan. Pacientele, trecute în acte cu apelativul „Bibi”",
+    "rezumat": "Autoritățile talibane ar fi impus unităților medicale din provincia Balkh, nordul Afganistanului, să înlocuiască numele pacientelor cu apelativul „Bibi”, inclusiv pe rețetele medicale. Măsura este criticată de activiștii...",
+    "sursa": "TION (Timișoara)",
+    "link": "https://www.tion.ro/mapamond/talibanii-le-sterg-identitatea-femeilor-din-afganistan-pacientele-trecute-in-acte-cu-apelativul-bibi-2396952/?utm_source=rss&utm_medium=referral&utm_campaign=hiraggregator",
+    "imagine": "https://www.tion.ro/wp-content/uploads/2026/11/577582411655756-scaled.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "VIDEO. A început montarea celor peste 600 de grinzi de pe șantierul Centurii Timișoara Vest. Se va lucra și în zilele libere",
+    "rezumat": "Lucrările la Varianta de Ocolire Timișoara Vest avansează cu montarea grinzilor pentru cele 10 poduri și pasaje din proiect. DRDP Timișoara anunță că, în total, vor fi instalate 612 grinzi, majoritatea din beton, iar ech...",
+    "sursa": "TION (Timișoara)",
+    "link": "https://www.tion.ro/stirile-judetului-timis/video-a-inceput-montarea-celor-peste-600-de-grinzi-de-pe-santierul-centurii-timisoara-vest-se-va-lucra-si-in-zilele-libere-2396874/?utm_source=rss&utm_medium=referral&utm_campaign=hiraggregator",
+    "imagine": "https://www.tion.ro/wp-content/uploads/2026/11/577327693625862723205667021217693015718528338844075n.jpeg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "10 ani de inginerie software de top la Oradea: de la Fortech la GlobalLogic și Hitachi Digital. Soluții dezvoltate de orădeni în industrie și servicii la nivel global (FOTO)",
+    "rezumat": "Echipa locală de IT-iști care a pornit în urmă cu zece ani ca parte a Fortech - ulterior devenind GlobalLogic, iar acum lucrând în cadrul Hitachi Digital - a marcat primul deceniu de activitate. În 2016, biroul și-a înce...",
+    "sursa": "BIHOREANUL (Oradea)",
+    "link": "https://www.ebihoreanul.ro/stiri/10-ani-de-inginerie-software-de-top-la-oradea-de-la-fortech-la-globallogic-si-hitachi-digital-solutii-dezvoltate-de-oradeni-in-industrie-si-servicii-la-nivel-global-foto-206927.html",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Victorie categorică pentru handbaliștii de la CSM Oradea! Au învins SCM Politehnica II Timișoara cu 48-31 și își consolidează primul loc",
+    "rezumat": "Handbaliștii de la CSM Oradea continuă parcursul foarte bun din Divizia A. Formația pregătită de Cosmin Liberț a câștigat categoric, joi seară, duelul cu SCM Politehnica II Timișoara, scor 48-31, într-un meci disputat la...",
+    "sursa": "BIHOREANUL (Oradea)",
+    "link": "https://www.ebihoreanul.ro/stiri/victorie-categorica-pentru-handbalistii-de-la-csm-oradea-au-invins-scm-politehnica-ii-timisoara-cu-48-31-si-isi-consolideaza-primul-loc-206925.html",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Cu rate până în 2052: Oradea a aprobat împrumuturi de 50 milioane euro pentru șase investiții",
+    "rezumat": "Consiliul Local Oradea a aprobat joi, în ședință ordinară, contractarea a două credite de la Banca Europeană de Investiții. Împrumuturile în valoare totală de 50 milioane euro vor avea un termen de rambursare de până la ...",
+    "sursa": "BIHOREANUL (Oradea)",
+    "link": "https://www.ebihoreanul.ro/stiri/cu-rate-pana-in-2052-oradea-a-aprobat-imprumuturi-de-50-milioane-euro-pentru-sase-investitii-206923.html",
+    "imagine": "",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Pregătiri pentru Moș Nicolae: Reduceri de 50% la toate jucăriile în magazinele Kaufland, inclusiv la Brașov",
+    "rezumat": "Pregătiri pentru Moș Nicolae: Reduceri de 50% la toate jucăriile în magazinele Kaufland, inclusiv la Brașov În perioada 28 noiembrie – 5 decembrie, retailerul german Kaufland desfășoară campania specială de Moș Nicolae, ...",
+    "sursa": "BizBrașov",
+    "link": "https://bizbrasov.ro/2026/11/27/reduceri-kaufland-toate-jucariile-brasov/",
+    "imagine": "https://bizbrasov.ro/wp-content/uploads/2026/11/Pregatiri-pentru-Mos-Nicolae-Reduceri-de-50-la-toate-jucariile-in-magazinele-Kaufland-inclusiv-la-Brasov.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Mijloacele de transport de pe 15 linii din Brașov vor fi suplimentate cu încă 30 cu ocazia aprinderii luminițelor Crăciunului, când pe străzile din Centru vor fi impuse și restricții de circulație. Autobuzul lui Moș Crăciun va începe să circule din 30 noiembrie",
+    "rezumat": "Mai sunt doar trei zile până când miile de brașoveni și turiști vor veni în Piața Sfatului pentru a număra secundele până la momentul în care Brașovul redevine orașul din poveste iar luminițele din bradul de Crăciun și i...",
+    "sursa": "BizBrașov",
+    "link": "https://bizbrasov.ro/2026/11/27/transport-brasov-craciun-restrictii/",
+    "imagine": "https://bizbrasov.ro/wp-content/uploads/2026/11/Mijloacele-de-transport-de-pe-15-linii-din-Brasov-vor-fi-suplimentate-cu-inca-30-cu-ocazia-aprinderii-luminitelor-Craciunului.jpeg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Razie de proporții în Astra și Răcădău: polițiștii brașoveni au împărțit amenzi de peste 10.000 de lei într-o singură zi",
+    "rezumat": "Polițiștii din cadrul secțiilor 1-5 ale Poliției Municipiului Brașov au desfășurat ieri o amplă acțiune de control în cartierele Astra și Răcădău. Scopul principal al acestei mobilizări a fost prevenirea faptelor antisoc...",
+    "sursa": "BizBrașov",
+    "link": "https://bizbrasov.ro/2026/11/27/razie-astra-racadau-politisti-brasov/",
+    "imagine": "https://bizbrasov.ro/wp-content/uploads/2026/11/Razie-de-proportii-in-Astra-si-Racadau-politistii-brasoveni-au-impartit-amenzi-de-peste-10.000-de-lei-intr-o-singura-zi.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "VIDEO Captură uriașă la Brașov: 1,6 tone de artificii și petarde ilegale, plus o armă, descoperite de polițiști",
+    "rezumat": "Captură uriașă la Brașov: 1,6 tone de artificii și petarde ilegale, plus o armă, descoperite de polițiști Polițiștii din cadrul Serviciului Arme, Explozivi și Substanțe Periculoase Brașov, cu sprijinul specialiștilor din...",
+    "sursa": "BizBrașov",
+    "link": "https://bizbrasov.ro/2026/11/27/brasov-captura-uriasa-artificii-petarde/",
+    "imagine": "https://bizbrasov.ro/wp-content/uploads/2026/11/Captura-uriasa-la-Brasov.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
+    "titlu": "Alerte de ninsori, viscol și strat de zăpadă, emise de ANM. Zonele vizate",
+    "rezumat": "Alerte de ninsori, viscol și strat de zăpadă, emise de ANM. Zonele vizate. Va fi un episod de iarnă autentică în România pe parcursul acestui weekend. Meteorologii au anunțat ninsori cu strat de zăpadă de peste 15 centim...",
+    "sursa": "BizBrașov",
+    "link": "https://bizbrasov.ro/2026/11/27/ninsori-viscol-zapada/",
+    "imagine": "https://bizbrasov.ro/wp-content/uploads/2025/12/viscol.jpg",
+    "data": "27.11.2026 10:52"
+  },
+  {
     "titlu": "Reacția lui Nicușor Dan, după ce George Simion a acuzat că are un dosar politic: „Nu trebuie să fie luat în serios”",
     "rezumat": "Președintele Nicușor Dan a reacționat vineri la declarațiile făcute de liderul AUR George Simion, inculpat pentru instigare publică, și care susține că dosarul său e fabricat politic. „În momentul în care cineva face la ...",
     "sursa": "Digi24",
@@ -214,989 +1198,5 @@
     "link": "https://www.news.ro/economic/consiliul-concurentei-a-autorizat-tranzactia-prin-care-omul-de-afaceri-florian-cosman-preia-o-parte-din-capitalul-social-al-medimax-medical-1922403727022026111223014347",
     "imagine": "http://i0.1616.ro/media/2/2701/33613/23014347/1/consiliul-concurentei.jpg?width=800",
     "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "A fost lansat audioghidul gratuit al Muzeului Naţional de Artă al României",
-    "rezumat": "Vizitatorii Muzeului Naţional de Artă al României (MNAR) au la dispoziţie, din 27 noiembrie, un audioghid gratuit care spune povestea celor mai importante lucrări din Galeria de Artă Veche Românească, Galeria de Artă Rom...",
-    "sursa": "News.ro",
-    "link": "https://www.news.ro/cultura-media/a-fost-lansat-audioghidul-gratuit-al-muzeului-national-de-arta-al-romaniei-1922403627492026111223014331",
-    "imagine": "http://i0.1616.ro/media/2/2701/33658/23014331/1/audioghid-mnar-lansare61-1.jpg?width=800",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Primarul Buzăului, despre reforma administrativă: Nu cred că PSD va aduna o majoritate în martie anul viitor, când îşi va asuma răspunderea în Parlament. Două sărăcii vor face o sărăcie un pic mai mare. Trei sărăcii vor face o sărăcie şi mai mare",
-    "rezumat": "Primarul Buzăului, Constantin Toma, spune că nu a fost consultat în privinţa proiectului de reorganizare teritorial-administrativă şi crede că acesta nu va trece de Parlament. „Nu cred că PSD va aduna o majoritate în mar...",
-    "sursa": "News.ro",
-    "link": "https://www.news.ro/politic-intern/primarul-buzaului-reforma-administrativa-cred-psd-aduna-majoritate-martie-anul-viitor-isi-asuma-raspunderea-parlament-doua-saracii-vor-face-saracie-pic-mare-trei-saracii-vor-face-saracie-mare-1922403227392026111223014345",
-    "imagine": "http://i0.1616.ro/media/2/2701/33605/23014345/1/toma.jpg?width=800",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Domeniul schiabil Transalpina - Voineasa anunţă că sâmbătă are loc „predeschiderea” sezonului din iarna aceasta",
-    "rezumat": "Domeniul schiabil Transalpina - Voineasa anunţă „predeschiderea” sezonului din iarna aceasta. Pârtiile vor fi deschise începând de sâmbătă, în perioada 28 noiembrie – 1 decembrie domeniul va fi funcţional, iar pe 2 şi 3 ...",
-    "sursa": "News.ro",
-    "link": "https://www.news.ro/social/domeniul-schiabil-transalpina-voineasa-anunta-ca-sambata-are-loc-predeschiderea-sezonului-din-iarna-aceasta-1922403027122026111223014329",
-    "imagine": "http://i0.1616.ro/media/2/2701/33586/23014329/1/trans.jpg?width=800",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Preşedintele Nicuşor Dan, despre revizuirea prezenţei trupelor americane în Europa: Pe partea românească, noi am făcut tot ce trebuia şi o să vedem decizia de anul acesta sau de anul viitor / Numirea unui ambasador la NATO, curând",
-    "rezumat": "Preşedintele Nicuşor Dan a declarat, vineri, despre revizuirea prezenţei trupelor americane în Europa, că pe partea românească, noi am făcut tot ce trebuia şi o să vedem decizia de anul acesta sau de anul viitor. Şeful s...",
-    "sursa": "News.ro",
-    "link": "https://www.news.ro/politic-intern/presedintele-nicusor-dan-revizuirea-prezentei-trupelor-americane-europa-partea-romaneasca-facut-tot-trebuia-vedem-decizia-anul-acesta-anul-viitor-numirea-unui-ambasador-nato-curand-1922402927002026111223014328",
-    "imagine": "http://i0.1616.ro/media/2/2701/33605/23014328/1/screenshot-2025-07-25-191954.jpg?width=800",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Ce spune Nicușor Dan despre cearta pe bani de la Bruxelles. De ce România va contribui mai mult la bugetul UE (Video)",
-    "rezumat": "Președintele Nicușor Dan susține că România și-a schimbat statutul de beneficiar net al fondurilor europene, pe măsură ce economia a crescut, de aceea contribuția țării la bugetul UE va fi mai mare în următorul exercițiu...",
-    "sursa": "SpotMedia",
-    "link": "https://spotmedia.ro/stiri/politica/ce-spune-nicusor-dan-despre-cearta-pe-bani-de-la-bruxelles-si-de-ce-romania-va-contribui-mai-mult-la-bugetul-ue",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2025/06/Nicusor-Dan-UE-1.jpg",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Un procuror din CSM avertizează, după Raportul Letta: Rețelele de influență au preluat controlul asupra sistemului de justiție",
-    "rezumat": "Procurorul Claudiu Sandu, membru al Consiliului Superior al Magistraturii (CSM), atrage atenția asupra concluziilor dure privind Justiția din România din raportul realizat de Institutul Jacques Delors, sub coordonarea fo...",
-    "sursa": "SpotMedia",
-    "link": "https://spotmedia.ro/stiri/eveniment/un-procuror-din-csm-avertizeaza-dupa-raportul-letta-retelele-de-influenta-au-preluat-controlul-asupra-sistemului-de-justitie",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/06/procuror-claudiu-sandu-foto-inquam-Octav-Ganea-1024x683.webp",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Ucraina a lansat în 2026 mai multe atacuri cu rază lungă de acțiune decât în primii 4 ani de război la un loc",
-    "rezumat": "Ucraina și-a extins considerabil raza atacurilor asupra Rusiei și a țintelor asociate Moscovei. În 2026, forțele ucrainene au lansat aproape 500 de lovituri asupra unor obiective aflate la peste 500 de kilometri distanță...",
-    "sursa": "SpotMedia",
-    "link": "https://spotmedia.ro/stiri/eveniment/ucraina-a-lansat-in-2026-mai-multe-atacuri-cu-raza-lunga-de-actiune-decat-in-primii-4-ani-de-razboi-la-un-loc",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2024/11/lansator-rachete-Ucraina-1024x683.jpg",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Motivul real pentru care alegerea ediției potrivite a unui joc contează mai mult decât goana după cel mai mare pachet",
-    "rezumat": "Cea mai scumpă ediție a jocului atrage adesea atenția înainte ca un cumpărător să stabilească ce va folosi cu adevărat. Asta nu e corect, totuși. O ediție standard poate fi alegerea mai inspirată pentru cineva hotărât să...",
-    "sursa": "SpotMedia",
-    "link": "https://spotmedia.ro/stiri/timp-liber/motivul-real-pentru-care-alegerea-editiei-potrivite-a-unui-joc-conteaza-mai-mult-decat-goana-dupa-cel-mai-mare-pachet",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/11/editii-jocuri-controllere-1024x683.webp",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Motivul real pentru care gamerii chibzuiți își stabilesc un buget separat pentru jocuri",
-    "rezumat": "Jocurile video pot fi o formă plăcută de divertisment, însă o achiziție făcută fără o limită poate afecta prioritățile deja prevăzute pentru luna respectivă. Un buget separat pentru jocuri rezervă fiecărei cheltuieli leg...",
-    "sursa": "SpotMedia",
-    "link": "https://spotmedia.ro/stiri/timp-liber/motivul-real-pentru-care-gamerii-chibzuiti-isi-stabilesc-un-buget-separat-pentru-jocuri",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/11/buget-jocuri-gamer-1024x684.webp",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Dorothée Hasnaș, cercetătoare: „Bucureștiul este un fel de vitrină în curs de amenajare”",
-    "rezumat": "<img src=\"https://img.pressone.ro/B35Z9LiCNiRIBZp6C-02TPiFOU4=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F11%2F26164451%2FDorothee-3-Piano-Express-2024.jpg\" />Arhitecta și curatoarea D...",
-    "sursa": "PressOne",
-    "link": "https://pressone.ro/dorothee-hasnas-cercetatoare-bucurestiul-este-un-fel-de-vitrina-in-curs-de-amenajare",
-    "imagine": "",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "„Nu i-am luat niciodată un tort de ziua lui”. Povestea lui Mihai, un copil care învață să spere",
-    "rezumat": "<img src=\"https://img.pressone.ro/9N2VYCsNMzz8nZuoDx181Qpbi-I=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F11%2F26160621%2F2026_11_18_0211.jpg\" />Lansat de World Vision România în urmă ...",
-    "sursa": "PressOne",
-    "link": "https://pressone.ro/nu-i-am-luat-niciodata-un-tort-de-ziua-lui-povestea-lui-mihai-un-copil-care-invata-sa-spere",
-    "imagine": "",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Cât te-ar putea costa să obții informații publice? PSD vrea să taxeze și să limiteze cererile trimise instituțiilor",
-    "rezumat": "<img src=\"https://img.pressone.ro/8uHhxUWLPaYGZ-4JyXfQY8dLxLU=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F11%2F26173208%2FID264323-INQUAM-PHOTOS-OVIDIU-MICSIK.jpg\" />Treizeci și doi de...",
-    "sursa": "PressOne",
-    "link": "https://pressone.ro/cat-te-ar-putea-costa-sa-obtii-informatii-publice-psd-vrea-sa-taxeze-si-sa-limiteze-cererile-trimise-institutiilor",
-    "imagine": "",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Ministrul Muncii Florin Manole ne-a dat cu seen întrebărilor despre miile de oameni cu dizabilități ale căror drepturi nu au fost respectate în procesul mutării din centre în comunitate",
-    "rezumat": "<img src=\"https://img.pressone.ro/MjnyjCqs-OakgCSTCTNEzpWqSNY=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F09%2F07143431%2FPetre-Florin-Manole-FB.jpg\" />Timp de mai bine de-o săptămână,...",
-    "sursa": "PressOne",
-    "link": "https://pressone.ro/ministrul-muncii-florin-manole-ne-a-dat-cu-seen-intrebarilor-despre-miile-de-oameni-cu-dizabilitati-ale-caror-drepturi-nu-au-fost-respectate-in-procesul-mutarii-din-centre-in-comunitate",
-    "imagine": "",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Am urmărit banii furați de la români prin fraude cu AI și am ajuns la instrumentele escrocilor",
-    "rezumat": "În ultimele trei luni, am urmărit traseul banilor unor români înșelați prin scheme financiare. Am descoperit că banii au ajuns, prin bancomate crypto, pe o bursă offshore al cărei operator a fost deja condamnat în Statel...",
-    "sursa": "Snoop",
-    "link": "https://snoop.ro/am-urmarit-banii-furati-de-la-romani-prin-fraude-cu-ai-si-am-ajuns-la-instrumentele-escrocilor/",
-    "imagine": "",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Groapa financiară în care a intrat Simion. „Am datorii de 12 milioane de lei către persoane apropiate de Maricel Păcuraru și Realitatea TV”",
-    "rezumat": "Președintele AUR, George Simion, are datorii, pe persoană fizică, de 12,5 milioane de lei după campania prezidențială din 2025. Suma este echivalentă cu indemnizația de parlamentar pe care Simion ar încasa-o în 1.000 de ...",
-    "sursa": "Snoop",
-    "link": "https://snoop.ro/george-simion-datorie-12-milioane-lei/",
-    "imagine": "",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Domeniul Pahonțu. Ce nu apare în declarațiile de avere ale șefului SPP",
-    "rezumat": "Generalul Lucian Pahonțu a omis vreme de cel puțin șapte ani să declare un teren. Împreună cu soția a construit și o casă pe care i-au donat-o fiului cu cinci zile înainte ca directorul SPP să-și depună declarația de ave...",
-    "sursa": "Snoop",
-    "link": "https://snoop.ro/domeniul-generalului-lucian-pahontu/",
-    "imagine": "",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Peste 50 de instituții, inclusiv marile spitale și Cadastrul, fără controale de la DNSC. În mâinile cui e securitatea cibernetică a României",
-    "rezumat": "Zeci de instituții publice importante din țară spun că Directoratul Național de Securitate Cibernetică (DNSC), responsabil să verifice ce măsuri de protecție își iau, nu le-a controlat deloc. Unele au fost atacate inform...",
-    "sursa": "Snoop",
-    "link": "https://snoop.ro/peste-50-de-institutii-inclusiv-marile-spitale-si-cadastrul-fara-controale-de-la-dnsc-in-mainile-cui-e-securitatea-cibernetica-a-romaniei/",
-    "imagine": "",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Fiul lui Ciolacu a ajuns asistent universitar în anul doi de rezidențiat la Matei Balș. Anul trecut, Rafila îi aprobase detașarea la București",
-    "rezumat": "„Puțini ajung asistenți universitari din rezidențiat”, a explicat pentru Snoop un medic cu 30 de ani experiență inclusiv în domeniul universitar.  \nThe post <a href=\"https://snoop.ro/fiul-lui-ciolacu-a-ajuns-asistent-uni...",
-    "sursa": "Snoop",
-    "link": "https://snoop.ro/fiul-lui-ciolacu-a-ajuns-asistent-universitar-in-anul-doi-de-rezidentiat-la-matei-bals-anul-trecut-rafila-ii-aprobase-detasarea-la-bucuresti/",
-    "imagine": "",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Războiul acuzațiilor în jurul SAFE: PSD și AUR fac echipă pentru a ataca contractele militare negociate de cabinetul Bolojan",
-    "rezumat": "Șansa de reformare a aparatului militar român prin SAFE a stârnit un război al acuzațiilor politice. AUR consideră că s-au cumpărat „lucruri de care nu avem nevoie”, PSD a „cerut corpului de control să facă această verif...",
-    "sursa": "Context.ro",
-    "link": "https://context.ro/razboiul-acuzatiilor-in-jurul-safe-psd-si-aur-fac-echipa-pentru-a-ataca-contractele-militare-negociate-de-cabinetul-bolojan/",
-    "imagine": "",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Grupările sinecuriste de la Curtea de Conturi (ep. 1): “Baronul” Ion Mocioalcă și cei zece consilieri ai săi",
-    "rezumat": "Context.ro a descoperit că vicepreședintele Curții de Conturi are cel puțin zece consilieri în cabinetul său. Ion Mocioalcă a fost numit în funcție în 2023, la propunerea PSD.",
-    "sursa": "Context.ro",
-    "link": "https://context.ro/gruparile-sinecuriste-de-la-curtea-de-conturi-ep-1-baronul-ion-mocioalca-si-cei-zece-consilieri-ai-sai/",
-    "imagine": "",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Nicușor Dan: Alegerile prezidențiale nu s-au anulat pentru influență rusă",
-    "rezumat": "Nicușor Dan a afirmat la Bruxelles că au existat trei motive pentru care alegerile prezidențiale din 2024 au fost anulate, dar nu în urma unor interferențe venite din partea Federației Ruse, ci din cauza unor nereguli cu...",
-    "sursa": "Gândul",
-    "link": "https://www.gandul.ro/stiri/nicusor-dan-alegerile-prezidentiale-nu-s-au-anulat-pentru-influenta-rusa-21075669",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/11/whatsapp-image-2026-11-27-at-12-04-27.jpeg",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Prognoză de ultimă oră de la meteorologii ANM. Când vom vedea primii fulgi de zăpadă în București",
-    "rezumat": "Meteorologii de la Administrația Națională de Meteorologie au modificat prognoza meteo pentru Capitală. Astfel, specialiștii anunță depunerea unui strat de zăpadă, dar și intensificări ale vântului, cu rafale de 50-60 km...",
-    "sursa": "Gândul",
-    "link": "https://www.gandul.ro/actualitate/prognoza-de-ultima-ora-de-la-meteorologii-anm-cand-vom-vedea-primii-fulgi-de-zapada-in-bucuresti-21075644",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/02/situatia-traficului-din-romania-lapovita-si-ninsoare-pe-anumite-portiuni-de-drum-inclusiv-in-bucuresti-recomandari-pentru-soferi-1280x853.jpg",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "„Pâinea și demnitatea”. Dan Voiculescu cere un acord politic pentru plafonarea permanentă a adaosului la alimentele de bază",
-    "rezumat": "Profesorul Dan Voiculescu cere partidelor să se pună de acord pentru ca plafonarea adaosului comercial la alimentele de bază să devină o regulă permanentă. În articolul „Pâinea și demnitatea!”, publicat pe blogul său, el...",
-    "sursa": "Jurnalul Național",
-    "link": "https://jurnalul.ro/stiri/observator/dan-voiculescu-cere-acord-politic-plafonare-permanenta-adaos-alimente-baza-1050658.html",
-    "imagine": "https://jurnalul.ro/thumbs/landscape/2026/11/27/dan-voiculescu-cere-acord-politic-plafonare-permanenta-adaos-alimente-baza-19037699.webp",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Nicușor Dan evită promisiunile privind majorarea pensiilor și salariilor în 2027: „E prematur, discuțiile pe buget sunt abia la început”",
-    "rezumat": "Președintele României, Nicușor Dan, a evitat să dea un răspuns tranșant cu privire la o eventuală majorare a pensiilor și salariilor anul viitor, precizând că negocierile pe marginea bugetului se află abia la început.",
-    "sursa": "Jurnalul Național",
-    "link": "https://jurnalul.ro/stiri/observator/nicusor-dan-evita-promisiuni-majorare-pensii-salarii-1050654.html",
-    "imagine": "https://jurnalul.ro/thumbs/landscape/2026/11/27/nicusor-dan-evita-promisiuni-majorare-pensii-salarii-19037695.jpg",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "LONGEVITY, ediția 19 - Precizia detaliilor care ne țin în viață",
-    "rezumat": "Prezentul ne împarte adesea între două lumi greu de împăcat. În laboratoarele de cercetare se discută deja despre reprogramarea celulară, în vreme ce, în viața cotidiană, o durere veche este încă expediată prin formula „...",
-    "sursa": "Jurnalul Național",
-    "link": "https://jurnalul.ro/timp-liber/media/longevity-editia-19-precizia-detaliilor-care-ne-tin-in-viata-1050657.html",
-    "imagine": "https://jurnalul.ro/thumbs/landscape/2026/11/27/longevity-editia-19-precizia-detaliilor-care-ne-tin-in-viata-19037697.png",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Un bărbat a fost acuzat de vandalism după  ce a tăiat câteva crengi ale unui copac. Suma uriașă pe care trebuie să o plătească",
-    "rezumat": "Un bărbat care locuiește cu chirie din Göteborg, Suedia, a fost condamnat pentru vandalism după ce a tăiat mai multe crengi ale unui stejar aflat în apropierea terasei apartamentului său. Bărbatul spune că a vrut să îngr...",
-    "sursa": "Jurnalul Național",
-    "link": "https://jurnalul.ro/timp-liber/barbat-acuzat-vandalism-dupa-taiat-cateva-crengi-copac-suma-uriasa-trebuie-plateasca-1050458.html",
-    "imagine": "https://jurnalul.ro/thumbs/landscape/2026/11/27/barbat-acuzat-vandalism-dupa-taiat-cateva-crengi-copac-suma-uriasa-trebuie-plateasca-19037285.jpg",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Mercato politic pe două fronturi. PSD transferă senatori suveraniști, Ilie Bolojan ia sub aripă doi primari social-democrați și reface grupurile PNL",
-    "rezumat": "PSD a atras nouă senatori din tabăra suveranistă doar în luna noiembrie 2026 și a ajuns să aibă mai mulți parlamentari decât a obținut la urne în 2024. În replică, Ilie Bolojan a declanșat o ofensivă pe două planuri: a l...",
-    "sursa": "Cotidianul",
-    "link": "https://www.cotidianul.ro/mercato-politic-pe-doua-fronturi-psd-transfera-senatori-suveranisti-ilie-bolojan-ia-sub-aripa-doi-primari-social-democrati-si-reface-grupurile-pnl/",
-    "imagine": "",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Nicușor Dan îi răspunde lui Simion după acuzația de dosar politic. De ce a fost inculpat liderul AUR",
-    "rezumat": "Președintele a răspuns la Bruxelles acuzațiilor liderului AUR, inculpat pentru instigare publică după un clip despre membrii Biroului Electoral Central. \nThe post <a href=\"https://www.cotidianul.ro/nicusor-dan-ii-raspund...",
-    "sursa": "Cotidianul",
-    "link": "https://www.cotidianul.ro/nicusor-dan-ii-raspunde-lui-simion-dupa-acuzatia-de-dosar-politic-de-ce-a-fost-inculpat-liderul-aur/",
-    "imagine": "",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Donarea de organe. Când un „Da” poate salva vieți la “România cine ești?”",
-    "rezumat": "Sâmbătă, de la ora 12:00, la Prima TV, Mădălina Dobrovolschi îi are ca invitați pe dr. Genady Vatachki, director executiv al Agenției Naționale de Transplant și chirurg la Institutul Clinic Fundeni, și pe dr. Andrei Nica...",
-    "sursa": "Cotidianul",
-    "link": "https://www.cotidianul.ro/donarea-de-organe-cand-un-da-poate-salva-vieti-la-romania-cine-esti/",
-    "imagine": "",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Medicii presați să cotizeze o sumă triplă față de prejudiciul stabilit de Curtea de Conturi: „aduceți din banii de șpagă, că plecați acasă cu buzunarele pline!”",
-    "rezumat": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"459\" src=\"https://www.curentul.info/wp-content/uploads/2026/11/popescu-gheorghe-lazar-vasilica-nasta.jpg\" style=\"display: block; margin-bottom: 5px; clear:...",
-    "sursa": "Curentul",
-    "link": "https://www.curentul.info/dezvaluiri/medicii-presati-sa-cotizeze-o-suma-tripla-fata-de-prejudiciul-stabilit-de-curtea-de-conturi-aduceti-din-banii-de-spaga-ca-plecati-acasa-cu-buzunarele-pline/",
-    "imagine": "",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Nicușor Dan le răspunde celor care refuză să meargă la recepția de 1 Decembrie de la Cotroceni",
-    "rezumat": "Nicușor Dan reacționează după ce mai mulți invitați au anunțat că boicotează recepția de 1 Decembrie de la Cotroceni: „Cine vrea vine, cine nu vrea nu vine”.",
-    "sursa": "DCNews",
-    "link": "https://www.dcnews.ro/nicusor-dan-le-raspunde-celor-care-refuza-sa-mearga-la-receptia-de-1-decembrie_1099101.html",
-    "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/11/27/nicusor-dan-le-raspunde-celor-care-refuza-sa-mearga-la-receptia-de-1-decembrie-5471586.jpeg",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Zgomot ca o explozie la bordul unei curse spre Londra. Piloții au întors avionul de urgență pe aeroport",
-    "rezumat": "Un avion easyJet cu destinația Londra a aterizat de urgență la Edinburgh după un zgomot puternic. Piloții au oprit motorul stâng în aer și au emis codul 7700.",
-    "sursa": "DCNews",
-    "link": "https://www.dcnews.ro/zgomot-explozie-bordul-curse-londra-pilotii-intors-avionul_1099095.html",
-    "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/11/27/zgomot-explozie-bordul-curse-londra-pilotii-intors-avionul-5471583.jpg",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Primarul Buzăului cere PSD-ului să îl excludă cât mai repede: „Aş considera o bucurie dacă m-ar da afară”",
-    "rezumat": "Primarul municipiului Buzău, Constantin Toma, a declarat, vineri, că îşi doreşte să fie exclus din PSD înainte de Crăciun, după ce preşedintele organizaţiei judeţene, Romeo Lungu, a anunţat că partidul se apropie de o as...",
-    "sursa": "Aktual24",
-    "link": "https://www.aktual24.ro/primarul-buzaului-cere-psd-ului-sa-il-excluda-cat-mai-repede-as-considera-o-bucurie-daca-m-ar-da-afara/",
-    "imagine": "https://cdn.aktual24.ro/wp-content/uploads/2026/06/toma.jpg",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Zelenski, o nouă reacție după ce Trump l-a numit pe Putin „prietenul meu”: „E ca și cum l-ai numi pe Hitler prieten”",
-    "rezumat": "Președintele ucrainean Volodimir Zelenski a atacat apropierea afișată de Donald Trump față de Vladimir Putin. Liderul de la Kiev a făcut o comparație cu Adolf Hitler, după ce președintele american a publicat o fotografie...",
-    "sursa": "Aktual24",
-    "link": "https://www.aktual24.ro/zelenski-prima-reactie-dupa-ce-trump-l-a-numit-pe-putin-prietenul-meu-e-ca-si-cum-l-ai-numi-pe-hitler-prieten/",
-    "imagine": "https://cdn.aktual24.ro/wp-content/uploads/2026/09/trump-si-putin-1200x804.webp",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "România, obligată să învingă Camerunul pentru a mai spera la calificare la Campionatul Mondial U17. Meci decisiv pentru tricolori",
-    "rezumat": "Naționala U17 a României joacă vineri, de la ora 18:00, împotriva reprezentativei Camerunului, în ultima etapă a Grupei K de la Campionatul Mondial din Qatar. Pentru juniorii pregătiți de Mircea Diaconescu, partida este ...",
-    "sursa": "Aktual24",
-    "link": "https://www.aktual24.ro/romania-obligata-sa-invinga-camerunul-pentru-a-mai-spera-la-calificare-la-campionatul-mondial-u17-meci-decisiv-pentru-tricolori/",
-    "imagine": "https://cdn.aktual24.ro/wp-content/uploads/2026/11/romania-u17.png",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Laura Vicol apare în stenogramele din dosarul fraţilor Cămătaru: „Mi-a dat odată nişte bani cu Laura Vicol aia, care i-am dat înapoi cu vârf şi îndesat”",
-    "rezumat": "Numele fostei deputate PSD Laura Vicol apare în mai multe interceptări din referatul DIICOT cu propunerea de arestare preventivă a fraţilor Nuţu şi Sile Cămătaru. În conversaţiile interceptate de procurori, Nuţu Cămătaru...",
-    "sursa": "Aktual24",
-    "link": "https://www.aktual24.ro/laura-vicol-in-stenogramele-din-dosarul-fratilor-camataru-mi-a-dat-odata-niste-bani-cu-laura-vicol-aia-care-i-am-dat-inapoi-cu-varf-si-indesat/",
-    "imagine": "https://cdn.aktual24.ro/wp-content/uploads/2024/11/ciolacu-si-vicol.jpg",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Lui Negru i s-a cășunat pe Oradea: ”Este un orășel promovat excesiv, va rămâne mereu satelitul celor două metropole: Cluj şi Timişoara”",
-    "rezumat": "Prezentatorul de televiziune Dan Negru a susţinut, vineri, că promovarea oraşului Oradea este exagerată şi că municipiul va rămâne un satelit al celor două mari centre economice şi universitare din vestul ţării, Cluj-Nap...",
-    "sursa": "Aktual24",
-    "link": "https://www.aktual24.ro/lui-negru-i-s-a-casunat-pe-oradea-este-un-orasel-promovat-excesiv-va-ramane-mereu-satelitul-celor-doua-metropole-cluj-si-timisoara/",
-    "imagine": "https://cdn.aktual24.ro/wp-content/uploads/2026/11/negru-1200x849.png",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Program special în supermarketuri de Sfântul Andrei și 1 Decembrie",
-    "rezumat": "Zilele libere de Sfântul Andrei și Ziua Națională modifică programul obișnuit al cumpărăturilor. Marile rețele de supermarketuri au stabilit orarul pentru 30 noiembrie și 1 Decembrie, iar clienții trebuie să știe când gă...",
-    "sursa": "Realitatea.net",
-    "link": "https://www.realitatea.net/stiri/social/program-special-in-supermarketuri-de-sfantul-andrei-si-1-decembrie-jrmdrn",
-    "imagine": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/08/supermarket-foto-ai-ldDPBD.webp",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "RO-Alert în județul Tulcea! Populația, avertizată după ce radarul MApN a detectat o țintă aeriană în apropierea graniței",
-    "rezumat": "Locuitorii din nordul județului Tulcea au primit, vineri, 27 noiembrie, un mesaj RO-Alert prin care au fost avertizați cu privire la o posibilă incursiune a dronelor. Alerta a fost emisă după ce sistemul de supraveghere ...",
-    "sursa": "Realitatea.net",
-    "link": "https://www.realitatea.net/stiri/social/ro-alert-in-judetul-tulcea-populatia-avertizata-dupa-ce-radarul-mapn-a-detectat-o-tinta-aeriana-in-apropierea-granitei-doxtey",
-    "imagine": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/05/mesaj-ro-alert-BKasZy.webp",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Nicușor Dan explică de ce au fost anulate alegerile prezidențiale. Cele trei motive invocate de CCR",
-    "rezumat": "Președintele Nicușor Dan a explicat de ce Curtea Constituțională a decis anularea alegerilor prezidențiale din 2024 și a respins ideea că raportul prezentat de AUR ar aduce elemente noi în această controversă.",
-    "sursa": "Realitatea.net",
-    "link": "https://www.realitatea.net/stiri/politica/nicusor-dan-explica-de-ce-au-fost-anulate-alegerile-prezidentiale-cele-trei-motive-invocate-de-ccr-jvv2v7",
-    "imagine": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/11/anularea-alegerilor-0YJqjV.webp",
-    "data": "27.11.2026 10:41"
-  },
-  {
-    "titlu": "Kaufland anunță reduceri majore în toate magazinele din țară. Produsele care costă mai puțin cu 50%",
-    "rezumat": "Kaufland anunță reduceri majore la toată gama de jucării. Produsele sunt la ofertă până pe 5 decembrie, în limita stocurilor disponibile.  \nArticolul <a href=\"https://www.romaniatv.net/kaufland-anunta-reduceri-majore-in-...",
-    "sursa": "România TV",
-    "link": "https://www.romaniatv.net/kaufland-anunta-reduceri-majore-in-toate-magazinele-din-tara-produsele-care-costa-mai-putin-cu-50_9945652.html",
-    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/03/kaufland-3.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "ZF Live. Serhan Hacisuleyman, CEO, Agricover Credit IFN: Ţintim un portofoliu de cel puţin 1 mld. euro în 2027. Seceta nu este principala problemă, ci ratele la credite",
-    "rezumat": "Agricover Credit IFN, divizia de fi­nan­ţare a grupului Agricover, esti­mea­ză că va încheia anul cu un porto­foliu de 4,3-4,5 mld. lei, iar pentru 2027 ţinta este de cel puţin 1 mld. euro, respectiv 5,3-5,4 mld. lei.",
-    "sursa": "Ziarul Financiar",
-    "link": "https://www.zf.ro/companii/zf-live-serhan-hacisuleyman-ceo-agricover-credit-ifn-tintim-un-portofoliu-de-cel-putin-1-mld-euro-in-2027-seceta-nu-este-principala-problema-ci-ratele-la-credite-23289297",
-    "imagine": "https://storage0.dms.mpinteractiv.ro/media/1/1481/21335/23289297/2/8-serhan-hacisuleyman-agricover-credit-ifn.jpg?width=700",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "ZF Live. Alexandra Predeanu Mehedinţu, Atradius România: România este o piaţă riscantă în acest moment, dar exact de asta sunt asiguratorii interesaţi. Dacă nu există risc, nu există nevoie de protecţie",
-    "rezumat": "România a intrat într-o perioadă în care riscurile economice sunt mai vizibile, de la creşterea insolvenţelor şi a daunelor până la întârzierile la plată şi presiunea asupra marjelor companiilor, însă pentru asigurătorii...",
-    "sursa": "Ziarul Financiar",
-    "link": "https://www.zf.ro/eveniment/zf-live-alexandra-predeanu-mehedintu-atradius-romania-romania-este-o-piata-riscanta-in-acest-moment-dar-exact-de-asta-sunt-asiguratorii-interesati-daca-nu-exista-risc-nu-exista-nevoie-de-protectie-23290458",
-    "imagine": "https://storage0.dms.mpinteractiv.ro/media/1/1481/22466/23290458/1/3-alexandra-predeanu-mehedintu.jpg?width=700",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "X lansează funcțiile de control parental",
-    "rezumat": "Cu foarte mare întârziere față de alte platforme sociale, X lansează primele opțiuni de control parental.",
-    "sursa": "Profit.ro",
-    "link": "https://www.profit.ro/povesti-cu-profit/it-c/x-lanseaza-functiile-de-control-parental-23013783?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-    "imagine": "https://i0.1616.ro/media/2/2621/33216/23013783/1/x-twitter-2.jpg?width=800",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "România își blindează armata: MApN a comandat încă 66 de blindate Lynx de la Rheinmetall, într-un contract de 738 de milioane de euro",
-    "rezumat": "Ministerul Apărării Naționale din România a comandat încă 66 de vehicule de luptă Lynx de la Rheinmetall, în baza unui acord-cadru. Vehiculele comandate acum au o valoare contractuală de aproximativ 738 de milioane de eu...",
-    "sursa": "Economica.net",
-    "link": "https://www.economica.net/romania-isi-blindeaza-armata-mapn-a-comandat-inca-66-de-blindate-lynx-de-la-rheinmetall-intr-un-contract-de-738-de-milioane-de-euro_999831.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/blindate-lynx-rheinmetall-534567-682x420.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "România cumpără încă 66 blindate Lynx de la Rheinmetall. Contract de peste 700 de milioane de euro",
-    "rezumat": "Grupul german Rheinmetall a anunţat vineri că Ministerul Apărării Naţionale din România a comandat un număr suplimentar de 66 de vehicule de luptă Lynx, în baza unui contract-cadru pentru 298 de vehicule Lynx, atribuit î...",
-    "sursa": "Economica.net",
-    "link": "https://www.economica.net/romania-cumpara-inca-66-blindate-lynx-de-la-rheinmetall-contract-de-peste-700-de-milioane-de-euro_999825.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/blindate-lynx-rheinmetall-534567-682x420.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Ce spune președintele Nicușor Dan despre ce se va întâmpla cu pensiile şi salariile în 2027",
-    "rezumat": "Președintele României, Nicușor Dan, a refuzat să ofere un răspuns clar atunci când a fost întrebat dacă anul viitor vor crește pensiile și salariile românilor, scrie MEDIAFAX.ro. El a mai spus că discuțiile despre buget ...",
-    "sursa": "Economica.net",
-    "link": "https://www.economica.net/ce-spune-presedintele-nicusor-dan-despre-ce-se-va-intampla-cu-pensiile-si-salariile-in-2027_999821.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/06/pensionari-6758498576584930.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "„AI Act-ul nu este singura legislație care îți lovește produsul”. Despre conformitate, cu un fondator român de firmă de consultanță pentru startup-uri și IMM-uri AI",
-    "rezumat": "Regulamentele europene, cum ar fi AI Act, GDPR, Directiva NIS2 și altele, se suprapun și se completează într-o „Constituție digitală”, la care antreprenorii cu startup-uri tech trebuie să se conformeze pentru a nu risca ...",
-    "sursa": "StartupCafe",
-    "link": "https://startupcafe.ro/ai-act-ul-nu-este-singura-legislatie-care-iti-loveste-produsul-conformitate-fondator-roman-firma-consultanta-startupuri-imm-uri-ai-111050",
-    "imagine": "https://www.youtube.com/embed/mGFMibYwBaM",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Edi Iordănescu, prima conferință de presă ca antrenor la Watford: ”Este principalul meu inamic”",
-    "rezumat": "Edi Iordănescu, prima conferință de presă ca antrenor la Watford: ”Este principalul meu inamic”",
-    "sursa": "Digi Sport",
-    "link": "https://www.digisport.ro/fotbal/fotbal-international/edi-iordanescu-prima-conferinta-de-presa-ca-antrenor-la-watford-e-principalul-meu-inamic-4628379",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTEl/MkYyNyUyRjMwODkwMThfMzA4OTAxOF9T/Y3JlZW5zaG90LTIwMjYtMTEtMjctMTIw/MjEwLnBuZyZoYXNoPWNlN2RlODkyMjM0ZWRkMjc2YTRjYWQzZjhhZmU5YWI0.png",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "(P) Somnul liniștit începe cu un plan bine pus la punct",
-    "rezumat": "Cumnatul meu are un mic depozit la marginea orașului, unde își ține marfa pentru clienți. Multă vreme a crezut că un lacăt solid și o ușă groasă ajung. Într-o dimineață a găsit ușa forțată și rafturile răvășite. Pierderi...",
-    "sursa": "ProSport",
-    "link": "https://www.prosport.ro/advertorial/p-somnul-linistit-incepe-cu-un-plan-bine-pus-la-punct-20577843",
-    "imagine": "https://www.prosport.ro/wp-content/uploads/2026/11/prosportrocarpatguardro.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "(P) O ținută comună poate lega o echipă întreagă",
-    "rezumat": "Antrenorul meu din tinerețe nu era un om al vorbelor mari, dar știa să facă din oricine parte dintr-o echipă. Într-un an, înainte de un turneu important, ne-a adus pe toți la un loc și ne-a întins niște tricouri la fel, ...",
-    "sursa": "ProSport",
-    "link": "https://www.prosport.ro/advertorial/p-o-tinuta-comuna-poate-lega-o-echipa-intreaga-20577833",
-    "imagine": "https://www.prosport.ro/wp-content/uploads/2026/11/prosportrocalaexclusivero.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "MERCATO Dan Nistor semnează cu noua echipă! „E o chestiune de zile!”. ProSport a anunțat transferul încă din vară",
-    "rezumat": "Mijlocașul Dan Nistor (38 de ani) va pleca de la U Cluj și va îmbrăca tricoul echipei Poli Timișoara. Transferul experimentatului jucător a fost anunțat de ProSport, în exclusivitate, încă din luna august. Potrivit celor...",
-    "sursa": "ProSport",
-    "link": "https://www.prosport.ro/fotbal-intern/superliga/dan-nistor-noua-echipa-prosport-transfer-anuntat-vara-20577804",
-    "imagine": "https://www.prosport.ro/wp-content/uploads/2026/11/dan-nistor-noua-echipa-prosport-transfer-anuntat-vara-1400x782.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Edi Iordănescu, prezentat oficial la Watford. Întrebarea care l-a făcut să zâmbească: „Eu sunt numărul unu”",
-    "rezumat": "Edi Iordănescu a fost prezentat oficial la Watford. Antrenorul român a condus deja un prim antrenament la echipa din Championship și le-a ținut un discurs în vestiar jucătorilor.",
-    "sursa": "Fanatik",
-    "link": "https://www.fanatik.ro/edi-iordanescu-prezentat-oficial-la-watford-timpul-e-principalul-meu-inamic-21602327",
-    "imagine": "https://www.fanatik.ro/wp-content/thumbnails/pW0bN2GBcyuK1M8I35pNoUosv-s=/1200x675/smart/filters:contrast(5):format(jpeg):quality(90)/wp-content/uploads/2026/11/edi-iordanescu-1.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Emmanuel Macron a intervenit după violențele extreme de la Marseille - Levski, unde inclusiv familiile jucătorilor au fost agresate",
-    "rezumat": "Incidente extrem de grave au avut loc înaintea partidei dintre Olympique Marseille și Levski Sofia, din etapa a cincea a fazei ligii Europa League. Suporterii francezi au atacat violent galeria formației bulgare, iar con...",
-    "sursa": "iAMsport.ro",
-    "link": "https://iamsport.ro/fotbal-international/europa-league/emmanuel-macron-a-intervenit-dupa-violentele-extreme-de-la-marseille-levski-unde-inclusiv-familiile-jucatorilor-au-fost-agresate-id62749.html",
-    "imagine": "https://iamsport.ro/img.php?u=https%3A%2F%2Fiamsport.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F11%2F27%2F62749%2F1795774762e5aef0b4.jpg&w=600",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Pe cine ar fi vrut Dumitru Dragomir alături de Gică Hagi la Vatican: „Trebuia să-l ia la Papa”",
-    "rezumat": "<img src=\"https://www.sport.ro/img/2026/11/19/171145/interior-hagi.jpg?fm=jpg&amp;q=80&amp;fit=crop&amp;crop=1200%2C704%2C0%2C0&amp;w=1280\" width=\"195\" /> Dumitru Dragomir (80 de ani) a comentat vizita lui Gheorghe Hagi ...",
-    "sursa": "Sport.ro",
-    "link": "https://www.sport.ro/nationala/pe-cine-ar-fi-vrut-dumitru-dragomir-alaturi-de-gica-hagi-la-vatican-trebuia-sa-l-ia-la-papa.html",
-    "imagine": "",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Iordănescu - În numele tatălui, documentarul despre moștenire, familie și presiunea performanței, exclusiv pe VOYO din 27 noiembrie",
-    "rezumat": "<img src=\"https://www.sport.ro/img/2026/11/27/101637/iordanescu-in-numele-tatalui-voyo.png?fm=jpg&amp;q=80&amp;fit=crop&amp;crop=1920%2C1080%2C0%2C0&amp;w=1280\" width=\"195\" /> Anghel Iordănescu și fiul său, Edward Iordăn...",
-    "sursa": "Sport.ro",
-    "link": "https://www.sport.ro/stiri/iordanescu-in-numele-tatalui-documentarul-despre-mostenire-familie-si-presiunea-performantei-exclusiv-pe-voyo-din-27-noiembrie.html",
-    "imagine": "",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Edi Iordănescu, prima conferință la Watford! Dezvăluie ce ofertă a primit de la FRF + cine este \"cel mai mare inamic\"",
-    "rezumat": "<img src=\"https://www.sport.ro/img/2026/11/27/100937/edi-iordanescu.jpg?fm=jpg&amp;q=80&amp;fit=crop&amp;crop=954%2C618%2C0%2C0&amp;w=1280\" width=\"195\" /> Edi Iordănescu (48 de ani) a început treaba la Watford, iar sâmbă...",
-    "sursa": "Sport.ro",
-    "link": "https://www.sport.ro/fotbal-extern/edi-iordanescu-prima-conferinta-la-watford-dezvaluie-ce-oferta-a-primit-de-la-frf-cine-este-cel-mai-mare-inamic.html",
-    "imagine": "",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Inteligența artificială a desemnat cele mai frumoase orașe din lume. Studiul a implicat analiza a peste trei milioane de imagini",
-    "rezumat": "Parisul, Amsterdamul și Sankt Petersburgul ocupă primele poziții în topul celor mai frumoase orașe din lume, potrivit unui amplu studiu realizat cu ajutorul inteligenței artificiale, în timp ce Veneția se impune într-un ...",
-    "sursa": "Go4it",
-    "link": "https://www.go4it.ro/content/inteligenta-artificiala/inteligenta-artificiala-a-desemnat-cele-mai-frumoase-orase-din-lume-studiul-a-implicat-analiza-a-peste-trei-milioane-de-imagini-19290354/",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2022/04/turnul-eiffel_prf.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Germania și Austria cer ca operațiunile TikTok din Europa să treacă sub control european",
-    "rezumat": "Germania și Austria au solicitat joi ca activitatea TikTok din Europa, inclusiv infrastructura sa tehnologică și algoritmul de recomandare, să fie plasate sub proprietate și control european. Oficialii celor două țări su...",
-    "sursa": "Go4it",
-    "link": "https://www.go4it.ro/content/componente-pc/germania-si-austria-cer-ca-operatiunile-tiktok-din-europa-sa-treaca-sub-control-european-19290371/",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/01/profimedia-1068718842-1509x1080.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Amazon a dat startul campaniei Black Friday pe piața din Germania, cu livrare disponibilă și în România. Printre oferte: AirPods Pro 3 (-32%) sau Galaxy S26 Ultra (-36%)",
-    "rezumat": "Platforma de comerț electronic Amazon a lansat campania promoțională „Black Friday Week” pe versiunea sa destinată pieței din Germania (Amazon.de). Evenimentul este accesibil și cumpărătorilor din România, cu prețuri afi...",
-    "sursa": "Go4it",
-    "link": "https://www.go4it.ro/oferte-din-magazine/amazon-a-dat-startul-campaniei-black-friday-pe-piata-din-germania-cu-livrare-disponibila-si-in-romania-printre-oferte-airpods-pro-3-32-sau-galaxy-s26-ultra-36-19290367/",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/11/2148665684.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Încă un pas către era digitală în România: ARR a lansat platforma oficială „Mersul interjudețean al autobuzelor”",
-    "rezumat": "Călătorii care se deplasează cu autobuzul sau autocarul între localități din județe diferite beneficiază, începând de săptămâna aceasta, de un instrument digital oficial pentru consultarea curselor și organizarea călător...",
-    "sursa": "Go4it",
-    "link": "https://www.go4it.ro/content/anunturi/inca-un-pas-catre-era-digitala-in-romania-arr-a-lansat-platforma-oficiala-mersul-interjudetean-al-autobuzelor-19290352/",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2019/06/18197869/1-autobuz.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "ANBERNIC RG 47G1: O nouă consolă portabilă cu design inspirat de Game Boy și procesor Snapdragon va avea răcire activă",
-    "rezumat": "Producătorul de dispozitive portabile pentru jocuri ANBERNIC a publicat primele materiale de prezentare pentru o nouă consolă cu sistem de operare Android, denumită RG 47G1. Dispozitivul adoptă un format vertical, inspir...",
-    "sursa": "Go4it",
-    "link": "https://www.go4it.ro/content/jocuri/anbernic-rg-47g1-o-noua-consola-portabila-cu-design-inspirat-de-game-boy-si-procesor-snapdragon-va-avea-racire-activa-19290363/",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/11/consola-retro-1920x1051.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "200 de inovatori s-au înscris la hackathonul de soluții de securitate și reziliență CASSINI",
-    "rezumat": "Aproape 200 de inovatori s-au înscris la ediția din România a hackathonului CASSINI, competiția europeană în care antreprenorii, inginerii, cercetătorii și studenții sunt invitați să transforme...",
-    "sursa": "Start-up.ro",
-    "link": "https://start-up.ro/200-de-inovatori-s-au-inscris-la-hackathonul-de-solutii-de-securitate-si-rezilienta-cassini/",
-    "imagine": "https://start-up.ro/img/articles/3/9/4/39459/cover-39459-src.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Start-Up Nation 2026: Înscrierile la cursurile gratuite de antreprenoriat, prelungite până pe 30 decembrie",
-    "rezumat": "Ministerul Economiei, Digitalizării, Antreprenoriatului și Turismului a prelungit până pe 30 decembrie 2026 perioada de înscriere la cursurile gratuite de formare antreprenorială din cadrul...",
-    "sursa": "Start-up.ro",
-    "link": "https://start-up.ro/start-up-nation-2026-inscrierile-la-cursurile-gratuite-de-antreprenoriat-prelungite-pana-pe-30-decembrie/",
-    "imagine": "https://start-up.ro/img/articles/3/9/4/39457/cover-39457-src.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Google va obliga dezvoltatorii independenți să-și dea adresa și numărul de telefon dacă vor să publice aplicații",
-    "rezumat": "Google Play va introduce de la 1 martie 2027 o regulă care obligă dezvoltatorii individuali ce obțin venituri din aplicații în Spațiul Economic European (SEE) sau Regatul Unit să își afișeze public...",
-    "sursa": "Start-up.ro",
-    "link": "https://start-up.ro/google-va-obliga-dezvoltatorii-independenti-sa-si-dea-adresa-si-numarul-de-telefon-daca-vor-sa-publice-aplicatii/",
-    "imagine": "https://start-up.ro/img/articles/3/9/4/39456/cover-39456-src.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "HomePod mini 2 și AirPods Max 2 ar putea primi variante <span class=\"title-highlight\">(Product) Red.</span> Apple pregătește și accesorii noi",
-    "rezumat": "Apple ar urma să lanseze noi versiuni (Product) Red pentru HomePod mini 2 și AirPods Max 2, cu ocazia Zilei Mondiale de Luptă împotriva SIDA, marcată pe 1 decembrie.",
-    "sursa": "Start-up.ro",
-    "link": "https://start-up.ro/homepod-mini-2-si-airpods-max-2-ar-putea-primi-variante-hi-product-red-hi-apple-pregateste-si-accesorii-noi/",
-    "imagine": "https://start-up.ro/img/articles/3/9/4/39455/cover-39455-src.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Piața smartphone-urilor se îndreaptă spre un declin record în 2026, din cauza scumpirii memoriilor",
-    "rezumat": "Livrările globale de smartphone-uri ar urma să scadă cu 14% în 2026 față de 2025, pe fondul creșterii prețurilor memoriilor și componentelor.",
-    "sursa": "Start-up.ro",
-    "link": "https://start-up.ro/piata-smartphone-urilor-se-indreapta-spre-un-declin-record-in-2026-din-cauza-scumpirii-memoriilor/",
-    "imagine": "https://start-up.ro/img/articles/3/9/4/39453/cover-39453-src.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Cu cine semeni dumneata? După 50 de ani, mi-am reîntâlnit „rivala” din copilărie: „Tu mă cunoști, dar cum de eu nu te cunosc?”",
-    "rezumat": "Trebuie să recunosc că am ajuns la vârsta la care, în plimbările zilnice prin Clujul meu, oraşul în care trăiesc de când mă ştiu, întâlnesc tot mai puţini cunoscuţi.",
-    "sursa": "Republica",
-    "link": "https://republica.ro/cu-cine-semeni-dumneata-dupa-50-de-ani-mi-am-reintalnit-rivala-din-copilarie-tu-ma-cunosti-dar-cum-d",
-    "imagine": "https://assets.republica.ro/20261123/1280x0/screenshot-2026-11-23-at-06-48-26.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Povestea admiterii mele la liceu: eu voiam la „Creangă”, mama și bunicii își doreau „Șincai”. Diferența a fost făcută de 3 sutimi la medie",
-    "rezumat": "Mi-am amintit toate aceste lucruri acum, pentru că am aflat că de anul acesta, Colegiul „Ion Creangă” s-a mutat la mine în cartier, mai precis lângă Piața Timpuri Noi.",
-    "sursa": "Republica",
-    "link": "https://republica.ro/povestea-admiterii-mele-la-liceu-eu-voiam-la-creanga-mama-si-bunicii-isi-doreau-sincai-diferenta-a-f",
-    "imagine": "https://assets.republica.ro/20261124/1280x0/screenshot-2026-11-24-at-08-05-40.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Ce părere am despre trap, muzica generației mele? Revolta este legitimă, însă violența și abuzurile nu",
-    "rezumat": "Dezbaterea despre muzica trap este împărțită în două tabere opuse: cei care o adoptă și cei care o resping, etichetând-o drept subcultură.",
-    "sursa": "Republica",
-    "link": "https://republica.ro/ce-parere-am-despre-trap-muzica-generatiei-mele-revolta-este-legitima-insa-violenta-si-abuzurile-nu",
-    "imagine": "https://assets.republica.ro/20261123/1280x0/profimedia-0314056069.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Avertisment în proiectul falezei Galațiului: „Drujba nu taie doar copaci, ci taie în memoria locuitorilor”",
-    "rezumat": "Faleza este identitatea orașului nostru, mai mult decât un punct pe harta turistică a Galațiului dintre ape. Este locul unde fiecare gălățean are cele mai frumoase amintiri.",
-    "sursa": "Republica",
-    "link": "https://republica.ro/avertisment-in-proiectul-falezei-galatiului-drujba-nu-taie-doar-copaci-ci-taie-in-memoria-locuitoril",
-    "imagine": "https://assets.republica.ro/20261124/1280x0/screenshot-2026-11-24-at-10-47-13.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "De ce facem haz de necaz. Una dintre caracteristicile cheie ale poporului român, explicată din punct de vedere psihologic",
-    "rezumat": "„Facem haz de necaz” este una dintre expresiile pe care le folosim des în România. Se mai scumpește ceva și apar glumele despre cum în curând vom cumpăra roșiile în rate. Trenul întârzie două ore și cineva întreabă dacă ...",
-    "sursa": "Republica",
-    "link": "https://republica.ro/de-ce-facem-haz-de-necaz-una-dintre-caracteristicile-cheie-ale-poporului-roman-explicata-din-punct-de",
-    "imagine": "https://assets.republica.ro/20260924/1280x0/haz-de-necaz.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Poveștile astea horror de Crăciun te fac să apreciezi mai mult sărbătorile cu familia ta",
-    "rezumat": "Când îi vezi pe ai tăi făcând sex oral în dimineața de Crăciun, magia sărbătorilor capătă noi valențe. \nThe post <a href=\"https://www.vice.com/ro/article/povesti-horror-de-craciun-cu-familia/\">Poveștile astea horror de C...",
-    "sursa": "Vice România",
-    "link": "https://www.vice.com/ro/article/povesti-horror-de-craciun-cu-familia/",
-    "imagine": "https://www.vice.com/www.vice.com/wp-content/uploads/sites/2/2023/12/1638192337750-olivia.png",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Cum facem să NU mai cadă tencuiala peste noi în România",
-    "rezumat": "Atenție NU cade tencuiala este o campanie a BICO, cel mai mare producător local de armături din fibră de sticlă pentru fațade, care ne încurajează să facem împreună harta clădirilor însemnate cu „Atenție! Cade tencuiala!...",
-    "sursa": "Vice România",
-    "link": "https://www.vice.com/ro/article/cum-facem-sa-nu-mai-cada-tencuiala-peste-noi-in-romania/",
-    "imagine": "",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Ce naiba e amuse-bouche și de ce nu îl găsești deja în orice local?",
-    "rezumat": "Reevaluarea artei din aperitivul original. \nThe post <a href=\"https://www.vice.com/ro/article/ce-naiba-e-amuse-bouche/\">Ce naiba e amuse-bouche și de ce nu îl găsești deja în orice local?</a> appeared first on <a href=\"h...",
-    "sursa": "Vice România",
-    "link": "https://www.vice.com/ro/article/ce-naiba-e-amuse-bouche/",
-    "imagine": "https://www.vice.com/www.vice.com/wp-content/uploads/sites/2/2023/11/1695232850464-pecorino-romano-feature-2body-asset1440x810.jpeg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Ce a însemnat VICE România pentru noi",
-    "rezumat": "Din păcate, VICE România se închide.  \nThe post <a href=\"https://www.vice.com/ro/article/ce-a-insemnat-vice-romania-pentru-noi/\">Ce a însemnat VICE România pentru noi</a> appeared first on <a href=\"https://www.vice.com\">...",
-    "sursa": "Vice România",
-    "link": "https://www.vice.com/ro/article/ce-a-insemnat-vice-romania-pentru-noi/",
-    "imagine": "",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "9 oameni care au schimbat cursul istoriei prin arta lor",
-    "rezumat": "De unii ai auzit și i-ai trecut cu vederea, iar alții ți-au mers direct la suflet prin ceea ce au creat. \nThe post <a href=\"https://www.vice.com/ro/article/9-oameni-care-au-schimbat-cursul-istoriei-prin-arta-lor/\">9 oame...",
-    "sursa": "Vice România",
-    "link": "https://www.vice.com/ro/article/9-oameni-care-au-schimbat-cursul-istoriei-prin-arta-lor/",
-    "imagine": "https://www.vice.com/www.vice.com/wp-content/uploads/sites/2/2023/09/1695991516291-glo-creativitate-campanie.png",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Cum arată cel mai ieftin apartament cu 2 camere din București. Cât costă acum, pe final de 2026",
-    "rezumat": "În ziua de azi este din ce în ce mai greu să devii proprietar. Apartamentele sunt extrem de scumpe, însă variază în funcție de locație. De exemplu, există într-un cartier din București, cel mai ieftin apartament cu două ...",
-    "sursa": "Cancan",
-    "link": "https://www.cancan.ro/cum-arata-cel-mai-ieftin-apartament-cu-2-camere-din-bucuresti-cat-costa-acum-pe-final-de-2026-21555124",
-    "imagine": "https://www.cancan.ro/wp-content/uploads/2026/11/apartament-1200x686.jpeg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Jorge, dezvăluiri despre viața de cuplu! Ce compromisuri face în căsnicia sa",
-    "rezumat": "Jorge a vorbit deschis despre căsnicia sa și despre modul în care gestionează diferențele de preferințe dintre el și soția lui. Artistul a abordat subiectul în cadrul podcastului său, unde l-a avut ca invitat pe Dr. Meni...",
-    "sursa": "Cancan",
-    "link": "https://www.cancan.ro/jorge-dezvaluiri-despre-viata-de-cuplu-ce-compromisuri-face-in-casnicia-sa-21555128",
-    "imagine": "https://www.cancan.ro/wp-content/uploads/2026/11/jorge.jpg-1200x675.jpeg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "(P) Ce ții în sertar poate deveni un aliat",
-    "rezumat": "Un coleg de-al meu a rămas, într-o lună, fără bani pentru o cheltuială care nu putea fi amânată. Nu era o sumă uriașă, dar sosise la cel mai prost moment. A făcut ce fac mulți oameni în asemenea clipe: s-a panicat, a cer...",
-    "sursa": "Cancan",
-    "link": "https://www.cancan.ro/p-ce-tii-in-sertar-poate-deveni-un-aliat-21555135",
-    "imagine": "https://www.cancan.ro/wp-content/uploads/2026/11/Ce-tii-in-sertar-poate-deveni-un-aliat.jpeg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "(P) Ploaia de afară nu oprește joaca dinăuntru",
-    "rezumat": "Într-o duminică de toamnă, cu ploaia bătând în geam fără oprire, nepoata mea a venit la mine cu un ochi lung pe fereastră și cu un oftat pe care îl știu bine. Nu avea chef de desene animate, de puzzle-uri sau de cărți. V...",
-    "sursa": "Cancan",
-    "link": "https://www.cancan.ro/p-ploaia-de-afara-nu-opreste-joaca-dinauntru-21555132",
-    "imagine": "https://www.cancan.ro/wp-content/uploads/2026/11/Ploaia-de-afara-nu-opreste-joaca-dinauntru.jpeg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Nvidia oprește livrările de servere AI către patru țări asiatice. Cum au reușit chinezii să ocolească restricțiile impuse de SUA",
-    "rezumat": "",
-    "sursa": "Playtech",
-    "link": "https://playtech.ro/2026/nvidia-opreste-livrarile-de-servere-ai-catre-patru-tari-asiatice-cum-au-reusit-chinezii-sa-ocoleasca-restrictiile-impuse-de-sua/",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/09/NVIDIA-reconstruieste-imaginea-800x533.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Mită pentru examene la Medicină. Doi asistenți universitari și mai mulți studenți au recunoscut faptele în fața DNA",
-    "rezumat": "",
-    "sursa": "Playtech",
-    "link": "https://playtech.ro/2026/mita-pentru-examene-la-medicina-doi-asistenti-universitari-si-mai-multi-studenti-au-recunoscut-faptele-in-fata-dna/",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/11/Mita-pentru-examene-la-Medicina.-Doi-asistenti-universitari-si-mai-multi-studenti-au-recunoscut-faptele-in-fata-DNA-767x575.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Probleme cu Revolut, inclusiv în România. Aplicația nu mai recunoaște brusc telefoane compatibile, iar utilizatorii reclamă aceeași eroare în mai multe țări FOTO",
-    "rezumat": "",
-    "sursa": "Playtech",
-    "link": "https://playtech.ro/2026/probleme-cu-revolut-inclusiv-in-romania-aplicatia-nu-mai-recunoaste-brusc-telefoane-compatibile-iar-utilizatorii-reclama-aceeasi-eroare-in-mai-multe-tari-foto/",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/10/a-picat-revolut-800x533.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Zahăr și bici. Primăria Sibiu propune modificări în accesarea banilor Agendei Culturale: finanțări până la doi ani și control total asupra bugetelor, inclusiv a sponsorizărilor",
-    "rezumat": "Operatorii culturali care primesc bani prin Agenda Culturală a Sibiului vor putea obține finanțări pe doi ani, potrivit unui proiect de hotărâre supus  dezbaterii publice. Controlul asupra bugetelor proiectelor culturale...",
-    "sursa": "Turnul Sfatului (Sibiu)",
-    "link": "https://www.turnulsfatului.ro/2026/11/27/zahar-si-bici-primaria-sibiu-propune-modificari-in-accesarea-banilor-agendei-culturale-finantari-pana-la-doi-ani-si-control-total-asupra-bugetelor-inclusiv-a-sponsorizarilor/",
-    "imagine": "",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Piețe Sibiu: Licitaţie pentru închirierea spaţiilor şi terenurilor libere din pieţele agroalimentare din Sibiu",
-    "rezumat": "S.C. PIEŢE SIBIU S.A. organizează în data de 17.12.2026 orele 12:00 la sediul societăţii din Sibiu, str. Calea Şurii Mari nr. 16A (Piaţa Obor), licitaţie pentru închirierea spaţiilor şi terenurilor libere din pieţele agr...",
-    "sursa": "Turnul Sfatului (Sibiu)",
-    "link": "https://www.turnulsfatului.ro/2026/11/27/piete-sibiu-licitatie-pentru-inchirierea-spatiilor-si-terenurilor-libere-din-pietele-agroalimentare-din-sibiu/",
-    "imagine": "",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Concerte de jazz, seri cu DJ și vin fiert în căni de porțelan. Christmas Jazz se deschide vineri în Piața Mică",
-    "rezumat": "Târgul de Crăciun Christams Jazz se deschide vineri, 27 noiembrie, de la ora 19:00, în Piața Mică din Sibiu. Până pe 27 decembrie, târgul va găzdui zece căsuțe cu mâncare și băuturi calde și o scenă acoperită, unde vor c...",
-    "sursa": "Turnul Sfatului (Sibiu)",
-    "link": "https://www.turnulsfatului.ro/2026/11/27/concerte-de-jazz-seri-cu-dj-si-vin-fiert-in-cani-de-portelan-christmas-jazz-se-deschide-vineri-in-piata-mica/",
-    "imagine": "",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Copiii cu dizabilități senzoriale din Sibiu vor primi terapii gratuite din primele luni de viață. S-a deschis primul centru de intervenție timpurie. „Noi schimbăm destine din timp”",
-    "rezumat": "Centrul Școlar de Educație Incluzivă nr. 2 (C.S.E.I. 2 Sibiu) și Fundația Sense Internațional România au inaugurat oficial primul centru de intervenție timpurie pentru copiii cu dizabilități senzoriale din județ, un serv...",
-    "sursa": "Turnul Sfatului (Sibiu)",
-    "link": "https://www.turnulsfatului.ro/2026/11/27/copiii-cu-dizabilitati-senzoriale-din-sibiu-vor-primi-terapii-gratuite-din-primele-luni-de-viata-s-a-deschis-primul-centru-de-interventie-timpurie-noi-schimbam-destine-din-timp/",
-    "imagine": "",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "USR invită PNL la dialog, cu toate că „în Timișoara există deja un pol reformator”. Discuțiile se mută la nivel județean",
-    "rezumat": "După ce alianța USR-PNL s-a împotmolit la Timișoara, disputa se mută la nivel județean. Sorin Șipoș îl invită pe liderul liberal Marilen Pirtea la discuții despre „consolidarea polului reformator” deja existent și începu...",
-    "sursa": "TION (Timișoara)",
-    "link": "https://www.tion.ro/stirile-judetului-timis/usr-invita-pnl-la-dialog-cu-toate-ca-in-timisoara-exista-deja-un-pol-reformator-discutiile-se-muta-la-nivel-judetean-2396919/?utm_source=rss&utm_medium=referral&utm_campaign=hiraggregator",
-    "imagine": "https://www.tion.ro/wp-content/uploads/2026/11/5774876collageSiposPirtea.png",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Au promovat Rezidențiatul, dar nu au prins un loc. Aproape 1.400 de medici dentiști și farmaciști cer aceeași suplimentare ca la Medicină",
-    "rezumat": "O petiție semnată de peste 1.200 de persoane solicită Ministerului Sănătății suplimentarea locurilor la Rezidențiat 2026 și pentru domeniile Medicină Dentară și Farmacie. Demersul vine după ce ministrul Sănătății, Alexan...",
-    "sursa": "TION (Timișoara)",
-    "link": "https://www.tion.ro/romania/au-promovat-rezidentiatul-dar-nu-au-prins-un-loc-aproape-1-400-de-medici-dentisti-si-farmacisti-cer-aceeasi-suplimentare-ca-la-medicina-2396814/?utm_source=rss&utm_medium=referral&utm_campaign=hiraggregator",
-    "imagine": "https://www.tion.ro/wp-content/uploads/2023/06/7076076doctormedicspitalmedicamentealergie-scaled.jpg",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Mai aproape de clienți, în magazine și online: dm România înregistrează o creștere de peste 17% în anul financiar 2025–2026",
-    "rezumat": "ADVERTORIAL. dm România a încheiat anul financiar 2025–2026 cu o cifră de afaceri de peste 2,5 miliarde de lei, în creștere cu 17,12%, și peste 39 milioane de cumpărături înregistrate în ultimele 12 luni. La 30 septembri...",
-    "sursa": "TION (Timișoara)",
-    "link": "https://www.tion.ro/stirile-judetului-timis/mai-aproape-de-clienti-in-magazine-si-online-dm-romania-inregistreaza-o-crestere-de-peste-17-in-anul-financiar-2025-2026-2396787/?utm_source=rss&utm_medium=referral&utm_campaign=hiraggregator",
-    "imagine": "https://www.tion.ro/wp-content/uploads/2026/11/5771708fatadadm-scaled.png",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "RETIM și ADID Timiș dau startul campaniei de colectare a deșeurilor voluminoase în Timișoara",
-    "rezumat": "ADVERTORIAL. RETIM Ecologic Service S.A., Primăria Municipiului Timișoara (PMT) și Asociaţia de Dezvoltare Intercomunitară Deşeuri (ADID) Timiș organizează campania trimestrială de colectare a deșeurilor voluminoase pent...",
-    "sursa": "TION (Timișoara)",
-    "link": "https://www.tion.ro/stirile-judetului-timis/retim-si-adid-timis-dau-startul-campaniei-de-colectare-a-deseurilor-voluminoase-in-timisoara-2396832/?utm_source=rss&utm_medium=referral&utm_campaign=hiraggregator",
-    "imagine": "https://www.tion.ro/wp-content/uploads/2026/11/5772320hartaTimisoara.png",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "O faptă bună începe cu un ceai cald: „O Cană de Fericire” strange bani pentru Adăpostul de Noapte din Oradea",
-    "rezumat": "Orădenii care trec pe la Târgul de Crăciun vor putea transforma o cană de vin fiert, ciocolată caldă sau ceai într-un ajutor pentru oamenii fără adăpost. Proiectul Rotaract „O Cană de Fericire” începe vineri, 27 noiembri...",
-    "sursa": "BIHOREANUL (Oradea)",
-    "link": "https://www.ebihoreanul.ro/stiri/o-fapta-buna-incepe-cu-un-ceai-cald-o-cana-de-fericire-strange-bani-pentru-adapostul-de-noapte-din-oradea-206899.html",
-    "imagine": "",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Păduri noi în Bihor, cu bani europeni: 34 de proiecte de împădurire, în valoare de aproape 14 milioane de euro",
-    "rezumat": "Peste 360 de hectare de terenuri din Bihor vor deveni păduri, cu fonduri europene atrase prin Planul Național de Redresare și Reziliență (PNRR). Alte aproape 360 de hectare de pădure, afectate de calamități naturale, au ...",
-    "sursa": "BIHOREANUL (Oradea)",
-    "link": "https://www.ebihoreanul.ro/stiri/paduri-noi-in-bihor-cu-bani-europeni-34-de-proiecte-de-impadurire-in-valoare-de-aproape-14-milioane-de-euro-206910.html",
-    "imagine": "",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Textile la „alb”: Orădenii aruncă lunar peste 50 de tone de textile în containerele albe. Ce se întâmplă cu ele",
-    "rezumat": "<span style=\"color: #000000;\">Orădenii care vor să se debaraseze de haine, pantofi sau lenjerii de pat uzate le pot duce la unul dintre cele 104 containere albe amplasate în oraș. În medie, din aceste recipiente, RER Ves...",
-    "sursa": "BIHOREANUL (Oradea)",
-    "link": "https://www.ebihoreanul.ro/stiri/textile-la-alb-oradenii-arunca-lunar-peste-50-de-tone-de-textile-in-containerele-albe-ce-se-intampla-cu-ele-206915.html",
-    "imagine": "",
-    "data": "27.11.2026 10:42"
-  },
-  {
-    "titlu": "Nicușor Dan nu poate confirma majorarea pensiilor și a salariilor în 2027: „Este mult prea devreme”",
-    "rezumat": "Președintele Nicușor Dan a declarat vineri, la Bruxelles, că este prea devreme pentru a spune dacă pensiile și salariile bugetarilor vor crește în 2027. Discuțiile privind bugetul de anul viitor abia încep, iar proiectul...",
-    "sursa": "Digi24",
-    "link": "https://www.digi24.ro/stiri/economie/nicusor-dan-nu-poate-confirma-majorarea-pensiilor-si-a-salariilor-in-2027-este-mult-prea-devreme-4055419",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjExJTJGMzA2MDcxMl8zMDYw/NzEyXzIwMjYtMTEtMTAtMDkwMy5qcGcm/aGFzaD0xZmMyMjA0ZmQyNGQzNmQ3Y2RjNzVjZGIyZmNmMTRhOA==.jpg",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "Premieră TV, de 1 Decembrie: fenomenul Nadia Comăneci și alte producții speciale pe Digi World și Digi Animal World",
-    "rezumat": "Premieră TV, de 1 Decembrie: fenomenul Nadia Comăneci și alte producții speciale pe Digi World și Digi Animal World",
-    "sursa": "Digi24",
-    "link": "https://www.digi24.ro/magazin/timp-liber/premiera-tv-de-1-decembrie-fenomenul-nadia-comaneci-si-alte-productii-speciale-pe-digi-world-si-digi-animal-world-4055387",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjI3JTJGMzA4ODkzNl8zMDg4/OTM2XzEyODB4NzIwcHhfY29tdW5pY2F0/RElHSTI0LURJR0ktU3BvcnQtMS5qcGcm/aGFzaD03OTEwYzYxNTg5MzI2MDJlM2ZmODI2MmY2ODBjYWY4Yg==.jpg",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "Nicușor Dan: România a făcut „toți pașii” pentru a determina SUA să-și mențină trupele în țara noastră",
-    "rezumat": "Președintele Nicușor Dan a declarat vineri, în cadrul unei conferințe de presă la Bruxelles, că România a făcut toate eforturile pentru a influența decizia SUA privind menținerea trupelor sale în țara noastră. Declarația...",
-    "sursa": "Digi24",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-romania-a-facut-toti-pasii-pentru-a-determina-sua-sa-si-mentina-trupele-in-tara-noastra-4055359",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjI3JTJGMzA4ODkwN18zMDg4/OTA3X01HTmhPREZsWm1NeE9EWmhNVE16/T0Rnd01XTXlZekJpWlFfdGh1bWItMS5q/cGcmaGFzaD0yZGI0MjUwN2Y4NDgyOTdjNTk0MWVmYzlhM2Y2MTBhNw==.jpg",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "„Bolojenistul” PSD speră să fie exclus cât mai repede din partid: „O bucurie dacă m-ar da afară înainte de Crăciun”",
-    "rezumat": "Constantin Toma, supranumit „bolojenistul” PSD de către Sorin Grindeanu, a declarat vineri că își dorește să fie exclus cât mai curând din partid. „Sper să-mi fac un cadou înainte de Crăciun, să mă simt şi eu bine. A zis...",
-    "sursa": "HotNews",
-    "link": "https://hotnews.ro/bolojenistul-psd-spera-sa-fie-exclus-cat-mai-repede-din-partid-o-bucurie-daca-m-ar-da-afara-inainte-de-craciun-2415648",
-    "imagine": "",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "Ce se întâmplă după ninsorile din weekend. Prognoza pentru mini-vacanța de 1 Decembrie",
-    "rezumat": "Deși nu vor fi precipitații de niciun fel sau vânt, vremea va fi destul de rece la începutul săptămânii viitoare. Luni și marți, atât temperaturile diurne, cât și cele nocturne vor fi negative în cea mai mare parte a țăr...",
-    "sursa": "HotNews",
-    "link": "https://hotnews.ro/ce-se-intampla-dupa-ninsorile-din-weekend-prognoza-pentru-mini-vacanta-de-1-decembrie-2415584",
-    "imagine": "",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "Mai aproape de clienți, în magazine și online: dm România înregistrează o creștere de peste 17% în anul financiar 2025–2026",
-    "rezumat": "dm România a încheiat anul financiar 2025–2026 cu o cifră de afaceri de peste 2,5 miliarde de lei, în creștere cu 17,12%, și peste 39 milioane de cumpărături înregistrate în ultimele 12 luni. La 30 septembrie 2026, rețea...",
-    "sursa": "HotNews",
-    "link": "https://hotnews.ro/mai-aproape-de-clienti-in-magazine-si-online-dm-romania-inregistreaza-o-crestere-de-peste-17-in-anul-financiar-2025-2026-2415580",
-    "imagine": "",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "Avertisment al Poliției privind o nouă metodă de înșelăciune. Este folosit numele unei mari platforme de streaming",
-    "rezumat": "Un bărbat din judeţul Alba, care a primit un mesaj prin care era anunţat că i se suspendă contul la Netflix dacă nu achită abonamentul, a accesat un link, după care a constatat că îi lipsesc bani din cont. Poliţia atrage...",
-    "sursa": "HotNews",
-    "link": "https://hotnews.ro/avertisment-al-politiei-privind-o-noua-metoda-de-inselaciune-este-folosit-numele-unei-mari-platforme-de-streaming-2415585",
-    "imagine": "",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "Nicușor Dan, despre raportul AUR privind anularea alegerilor: ”Nu mai e nimic de dovedit” / ”Alegerile prezidențiale nu s-au anulat din cauza influenței ruse” / Replică pentru George Simion: „Nu mai trebuie luat în serios”",
-    "rezumat": "Președintele Nicușor Dan a declarat vineri, în cadrul unei conferințe de presă organizată  la Bruxelles că alegerile prezidențiale din 2024 nu s-au anulat din cauza influenței ruse, ci din alte trei motive. Președintele ...",
-    "sursa": "G4Media",
-    "link": "https://www.g4media.ro/nicusor-dan-despre-raportul-aur-privind-anularea-alegerilor-nu-mai-e-nimic-de-dovedit-alegerile-prezidentiale-nu-s-au-anulat-din-cauza-influentei-ruse-replica.html",
-    "imagine": "https://www.g4media.ro/wp-content/uploads/2026/06/INSTANT_CONSULTARI_AUR_38_INQUAM_Photos_Octav_Ganea.jpg",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "S-a deschis Târgul de Crăciun din Drumul Taberei, cu două atracții în premieră. Cine va cânta în minivacanța de 1 Decembrie",
-    "rezumat": "West Side Christmas Market s-a deschis joi, 26 noiembrie, în Parcul Drumul Taberei și poate fi vizitat până pe 27 decembrie. Intrarea este gratuită, iar printre noutățile ediției se numără un labirint și „Banca Zburătoar...",
-    "sursa": "Adevărul",
-    "link": "https://adevarul.ro/stiri-locale/bucuresti/s-a-deschis-targul-de-craciun-din-drumul-taberei-2574924.html",
-    "imagine": "https://cdn.adh.reperio.news/image-8/821f5078-be47-45be-9ede-45fe23206e1b/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "Emil Constantinescu susține că a împiedicat aderarea României la uniunea Rusia-Belarus. Înțelegerea secretă cu Ion Iliescu",
-    "rezumat": "Fostul președinte Emil Constantinescu a afirmat joi, 26 noiembrie, că va rămâne în istorie drept președintele care „a împiedicat aderarea României la Uniunea Statală Rusia-Belarus, care era total pregătită”.",
-    "sursa": "Adevărul",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/emil-constantinescu-sustine-ca-a-impiedicat-2574898.html",
-    "imagine": "https://cdn.adh.reperio.news/image-e/e9b483b3-9663-44de-b87c-33dee5eb26ce/index.png?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "Escrocherie în numele Netflix. Cum a rămas un bărbat din Alba fără 1.400 euro în cont, după un mesaj despre abonamentul său",
-    "rezumat": "Poliţia atrage atenţia cu privire la o nouă metodă de înşelăciune, care se foloseşte de numele platformei Netflix.&nbsp;",
-    "sursa": "Știrile ProTV",
-    "link": "https://stirileprotv.ro/stiri/actualitate/escrocherie-in-numele-netflix-cum-a-ramas-un-barbat-din-alba-fara-1-400-euro-in-cont-dupa-un-mesaj-despre-abonamentul-sau.html",
-    "imagine": "https://stirileprotv.ro/img/2026/11/03/132952/film-televizor-streaming-shutterstock-2712588093.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C562%2C0%2C0&w=1280",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "The Power of Storytelling revine la București pe 3 și 4 aprilie, cu tema Here",
-    "rezumat": "The Power of Storytelling, un eveniment de referință în Europa Centrală și de Est dedicat storytellingului ca instrument de schimbare socială, revine la București pe 3 și 4 aprilie 2027, la NORD Events Center by Globalwo...",
-    "sursa": "Știrile ProTV",
-    "link": "https://stirileprotv.ro/divers/the-power-of-storytelling-revine-la-bucuresti-pe-3-si-4-aprilie-cu-tema-here.html",
-    "imagine": "https://stirileprotv.ro/img/2026/11/27/102203/cristian-lupsa-by-komiti.jpg?fm=jpg&q=80&fit=crop&crop=3000%2C1996%2C0%2C0&w=1280",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "Salvamont, avertisment pentru turiștii care merg la munte de 1 Decembrie. Pericol de avalanșe și accidente pe pârtii",
-    "rezumat": "Salvamontiștii avertizează turiștii care merg la munte de 1 Decembrie asupra riscului de avalanșe și accidente. Ce recomandări au pentru cei care vor să schieze sau să se dea cu sania.",
-    "sursa": "Știrile ProTV",
-    "link": "https://stirileprotv.ro/stiri/actualitate/salvamont-avertisment-pentru-turistii-care-merg-la-munte-de-1-decembrie-pericol-de-avalanse-si-accidente-pe-partii.html",
-    "imagine": "https://stirileprotv.ro/img/2026/03/20/173028/schi-munte.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "Nicușor Dan a explicat de ce au fost anulate alegerile prezidențiale în 2024: „Două motive erau clare”",
-    "rezumat": "Președintele Nicușor Dan a explicat, vineri, 27 noiembrie, la Bruxelles, care au fost cele trei motive pe baza cărora Curtea Constituțională a decis, în 2024, anularea alegerilor prezidențiale.",
-    "sursa": "Știrile ProTV",
-    "link": "https://stirileprotv.ro/stiri/politic/nicusor-dan-a-explicat-de-ce-au-fost-anulate-alegerile-prezidentiale-in-2024-doua-motive-erau-clare.html",
-    "imagine": "https://stirileprotv.ro/img/2024/11/28/220000/62501863.jpg?fm=jpg&q=80&fit=crop&crop=1920%2C1080%2C0%2C0&w=1280",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "(P) Nuntă în aer liber lângă București: descoperă WOW Hambar",
-    "rezumat": "Nunta în aer liber este o alternativă modernă şi relaxată la saloanele clasice. Pentru a evada din agitaţia oraşului, mirii caută un cadru natural cu atmosferă caldă şi libertate deplină.",
-    "sursa": "Știrile ProTV",
-    "link": "https://stirileprotv.ro/a/p-nunta-in-aer-liber-langa-bucuresti-descopera-wow-hambar.html",
-    "imagine": "https://stirileprotv.ro/img/2026/11/27/102004/nunta-in-aer-liber-langa-bucuresti-descopera-wow-hambar-3.jpeg?fm=jpg&q=80&fit=crop&crop=1440%2C960%2C0%2C0&w=1280",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "Satul unde poţi cumpăra un teren de 1.000 mp cu 25 de lei. Primăria vrea să atragă cât mai mulţi tineri",
-    "rezumat": "Un sat, care &icirc;n urmă cu aproape 20 de ani risca să fie depopulat, a reuşit să &icirc;şi dubleze numărul de locuitori printr-o iniţiativă inedită. Primăria le-a oferit celor care au ales să se mute aici terenuri pen...",
-    "sursa": "Observator News (Antena 1)",
-    "link": "https://observatornews.ro/economic/satul-unde-poti-cumpara-un-teren-de-1000-mp-cu-25-de-lei-primaria-vrea-sa-atraga-cat-mai-multi-tineri-673677.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F11%2F27%2F673677%2Fsatul-parlan-din-centrul-frantei-aa2f824f.jpg",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "Horoscop weekend 28-29 noiembrie 2026. Cine are noroc în dragoste și cine își pune afacerile în ordine",
-    "rezumat": "Weekendul 28-29 noiembrie vine cu vești bune pentru multe zodii, mai ales &icirc;n dragoste, relațiile de familie și planurile personale. Venus &icirc;n sextil cu Jupiter favorizează &icirc;nt&acirc;lnirile, apropierea d...",
-    "sursa": "Observator News (Antena 1)",
-    "link": "https://observatornews.ro/horoscop/horoscop-weekend-2829-noiembrie-2026-cine-are-noroc-in-dragoste-si-cine-isi-pune-afacerile-in-ordine-673686.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F11%2F27%2F673686%2Fprofimedia-0656023798-e48ac5ac.jpg",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "Antena, 33 de ani! Trei zile de poveste, între 29 noiembrie și 1 Decembrie",
-    "rezumat": "Observator transmite &icirc;n direct parada de 1 Decembrie și aduce poveștile creatorilor de viitor ai Rom&acirc;niei.",
-    "sursa": "Observator News (Antena 1)",
-    "link": "https://observatornews.ro/media/antena-33-de-ani-trei-zile-de-poveste-intre-29-noiembrie-si-1-decembrie-673683.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F11%2F27%2F673683%2Fobservator-12-9a2fee20.jpg",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "Nicușor Dan spune că România trebuie să contribuie mai mult la bugetul UE. „Nu trebuie să ne mai așteptăm să dăm 1 euro și să primim 3”",
-    "rezumat": "Ce spune Nicușor Dan despre obiectivele României privind bugetul UE",
-    "sursa": "Antena 3 CNN",
-    "link": "https://www.antena3.ro/externe/nicusor-dan-spune-ca-romania-trebuie-sa-contribuie-mai-mult-la-bugetul-ue-nu-trebuie-sa-ne-mai-asteptam-sa-dam-1-euro-si-sa-primim-3-812835.html",
-    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/11/27/nicusor-dan-spune-ca-romania-trebuie-sa-contribuie-mai-mult-la-bugetul-ue-nu-trebuie-sa-ne-mai-asteptam-sa-dam-1-euro-si-sa-primim-3-1122818.jpg",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "Cum le răspunde Nicușor Dan românilor nemulțumiți de banii care vin de la Bruxelles",
-    "rezumat": "Nicușor Dan, președintele României, spune că rămânem țară beneficiară de fonduri din partea Uniunii Europene, iar, pentru cei care critică valoarea banilor primiți de țara noastră, „răspunsul este bilanțul României în ce...",
-    "sursa": "Mediafax",
-    "link": "https://www.mediafax.ro/politic/cum-le-raspunde-nicusor-dan-romanilor-nemultumiti-de-banii-care-vin-de-la-bruxelles-23850596",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/10/8163123-mediafax_foto-alexandru_nechez-1024x683.jpg",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "Banii din unele taxe vor fi virați direct în bugetul UE. Nicușor Dan explică mecanismul",
-    "rezumat": "Președintele României, Nicușor Dan, aflat la Bruxelles cu prilejul summitului extraordinal al Consiliului European (CE), în cadrul căruia s-a negociat viitorul buget multianual al UE, pentru perioada 2028 - 2034, a expli...",
-    "sursa": "Mediafax",
-    "link": "https://www.mediafax.ro/economic/banii-din-unele-taxe-vor-fi-virati-direct-in-bugetul-ue-nicusor-dan-explica-mecanismul-23850577",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/8170377-mediafax_foto-alexandru_dobre-1024x683.jpg",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "",
-    "rezumat": "",
-    "sursa": "Agerpres",
-    "link": "https://agerpres.ro/",
-    "imagine": "",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "Rheinmetall va furniza României alte 66 de vehicule de luptă Lynx pentru 738 milioane de euro",
-    "rezumat": "",
-    "sursa": "Agerpres",
-    "link": "https://agerpres.ro/economic-extern/2026/11/27/rheinmetall-va-furniza-romaniei-alte-66-de-vehicule-de-lupta-lynx-pentru-738-milioane-de-euro--1617448",
-    "imagine": "",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "Salvamont, sfaturi pentru minivacanța de 1 Decembrie: Atenție sporită în abordarea traseelor; verificați echipamentele de schi",
-    "rezumat": "",
-    "sursa": "Agerpres",
-    "link": "https://agerpres.ro/social/2026/11/27/salvamont-sfaturi-pentru-minivacanta-de-1-decembrie-atentie-sporita-in-abordarea-traseelor-verificat--1617447",
-    "imagine": "",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "MApN: Dronă aeriană - depistată la nord-estul localității Vâlcove din Ucraina",
-    "rezumat": "",
-    "sursa": "Agerpres",
-    "link": "https://agerpres.ro/social/2026/11/27/mapn-drona-aeriana---depistata-la-nord-estul-localitatii-valcove-din-ucraina--1617440",
-    "imagine": "",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "DESTINAȚII DE WEEKEND: sfârșit de săptămână în București și în țară",
-    "rezumat": "",
-    "sursa": "Agerpres",
-    "link": "https://agerpres.ro/documentare/2026/11/27/destinatii-de-weekend-sfarsit-de-saptamana-in-bucuresti-si-in-tara--1617290",
-    "imagine": "",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "ANOFM: Rata şomajului, la finele lunii octombrie, a fost de 3,41%, în creştere uşoară faţă de luna anterioară/ Cei mai mulţi şomeri sunt în rândul persoanelor cu vârsta de peste 55 ani",
-    "rezumat": "Agenţia Naţională pentru Ocuparea Forţei de Muncă (ANOFM) anunţă că rata şomajului înregistrat la nivel naţional, la sfârşitul lunii octombrie 2026, a fost de 3,41%, cu 0,19% mai mare decât în luna anterioară. Numărul to...",
-    "sursa": "News.ro",
-    "link": "https://www.news.ro/social/anofm-rata-somajului-la-finele-lunii-octombrie-a-fost-de-3-41-in-crestere-usoara-fata-de-luna-anterioara-cei-mai-multi-someri-sunt-in-randul-persoanelor-cu-varsta-de-peste-55-ani-1922402527442026111223014307",
-    "imagine": "http://i0.1616.ro/media/2/2701/33586/23014307/1/somaj.jpg?width=800",
-    "data": "27.11.2026 10:31"
-  },
-  {
-    "titlu": "Nicuşor Dan, întrebat dacă în 2027 vor creşte salariile sau pensiile: O să fie o dezbatere de două, trei săptămâni pe conţinutul bugetului / E mult prea devreme să previzionăm ce se va întâmpla pe anumite tipuri de cheltuieli",
-    "rezumat": "Preşedintele Nicuşor Dan anunţă că va fi o dezbatere de două, trei săptămâni pe conţinutul bugetului pentrul anul viitor şi a precizat că toată lumea este aliniată pentru respectarea ţintei de deficit. El a subliniat că ...",
-    "sursa": "News.ro",
-    "link": "https://www.news.ro/politic-intern/nicusor-dan-intrebat-2027-vor-creste-salariile-pensiile-fie-dezbatere-doua-trei-saptamani-continutul-bugetului-e-mult-prea-devreme-previzionam-intampla-anumite-tipuri-cheltuieli-1922401927472026111223014303",
-    "imagine": "http://i0.1616.ro/media/2/2701/33605/23014303/1/screenshot-2025-07-25-191954.jpg?width=800",
-    "data": "27.11.2026 10:31"
   }
 ]
