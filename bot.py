@@ -83,8 +83,8 @@ SURSE_RSS = [
 
 FISIER_STIRI = "stiri.json"
 MAX_STIRI = 250               # Câte știri păstrăm pe site
-MAX_STIRI_PER_RULARE = 5      # Caută până găsește maximum 5 știri noi per rulare
-MAX_SURSE_VERIFICATE = 10    # Se oprește din căutat după maximum 10 surse verificate
+MAX_STIRI_PER_RULARE = 10     # Caută până găsește maximum 10 știri noi per rulare
+MAX_SURSE_VERIFICATE = 15   # Se oprește din căutat după maximum 15 surse verificate
 
 # Ordinea modelelor încercate (primul este principalul, următoarele sunt fallback)
 MODELE_GEMINI = [
@@ -96,7 +96,6 @@ MODELE_GEMINI = [
 
 MAX_INCERCARI_PER_MODEL = 1   # O încercare pe model, apoi sare imediat la următorul
 PAUZA_RETRY_SEC = 2           # Pauză scurtă (secunde) între reîncercări
-PAUZA_INTRE_STIRI_SEC = 1.5   # Pauză mică între știri pentru a evita 429 TooManyRequests
 
 CUVINTE_RECLAME = [
     "advertorial",
@@ -150,7 +149,6 @@ def incarca_stiri_existente():
             try:
                 date = json.load(f)
                 if isinstance(date, list):
-                    # Curățăm și eventualele reclame salvate anterior
                     return [
                         s for s in date
                         if not este_reclama(
@@ -171,18 +169,44 @@ def este_eroare_temporara_sau_model(mesaj_eroare):
         "404", "not_found", "not found"
     ])
 
-def genereaza_articol_ai(titlu_initial, descriere, nume_sursa):
+def pregateste_titlu_si_fallback(titlu_initial, descriere, nume_sursa):
     titlu_curat = curata_html(titlu_initial).strip()
     if not titlu_curat or titlu_curat.lower() == nume_sursa.strip().lower():
-        titlu_curat = (descriere[:90].rsplit(" ", 1)[0] + "...") if len(descriere) > 90 else (descriere or f"Știre din {nume_sursa}")
+        titlu_curat = (
+            (descriere[:90].rsplit(" ", 1)[0] + "...")
+            if len(descriere) > 90
+            else (descriere or f"Știre din {nume_sursa}")
+        )
+    rezumat_fallback = descriere[:220] + "..." if len(descriere) > 220 else descriere
+    return titlu_curat, rezumat_fallback
+
+def proceseaza_lot_ai(articole_brute):
+    """Trimite toate știrile noi (până la 10) într-un singur apel AI și întoarce (titlu, rezumat) pentru fiecare."""
+    pregătite = []
+    for art in articole_brute:
+        titlu_curat, rezumat_fb = pregateste_titlu_si_fallback(
+            art["titlu_initial"], art["descriere"], art["sursa"]
+        )
+        pregătite.append({
+            "sursa": art["sursa"],
+            "titlu_curat": titlu_curat,
+            "descriere": art["descriere"],
+            "rezumat_fb": rezumat_fb
+        })
+
+    elemente_text = "\n".join(
+        f'- index: {i}, sursa: "{item["sursa"]}", titlu_initial: "{item["titlu_curat"]}", text: "{item["descriere"][:350]}"'
+        for i, item in enumerate(pregătite)
+    )
 
     prompt = (
-        f"Ești un editor de știri. Primești o știre din sursa '{nume_sursa}'.\n"
-        f"Generează un răspuns STRICT în format JSON valid, fără text extra sau ```json, cu cheile:\n"
-        f'- "titlu": un titlu nou, clar și informativ (max 10-12 cuvinte), în limba română, NICIODATĂ identic cu "{nume_sursa}".\n'
-        f'- "rezumat": rezumatul știrii în maxim 2-3 propoziții scurte și obiective, în limba română.\n\n'
-        f"Titlu inițial: {titlu_curat}\n"
-        f"Text: {descriere}"
+        "Ești un editor de știri. Primești o listă de știri din diverse surse.\n"
+        "Generează un răspuns STRICT în format JSON valid (o listă de obiecte), fără text extra sau ```json.\n"
+        "Fiecare obiect din listă trebuie să aibă cheile:\n"
+        '- "index": numărul întreg al știrii din intrare\n'
+        '- "titlu": titlu nou, clar și informativ (max 10-12 cuvinte), în limba română, NICIODATĂ identic cu numele sursei\n'
+        '- "rezumat": rezumatul știrii în maxim 2-3 propoziții scurte și obiective, în limba română\n\n'
+        f"Știri:\n{elemente_text}"
     )
 
     for model_nume in MODELE_GEMINI:
@@ -195,11 +219,25 @@ def genereaza_articol_ai(titlu_initial, descriere, nume_sursa):
                 brut = (response.text or "").strip() if response else ""
                 if brut:
                     brut_json = re.sub(r"^```(?:json)?\s*|\s*```$", "", brut, flags=re.IGNORECASE).strip()
-                    date_ai = json.loads(brut_json)
-                    titlu_ai = curata_html(str(date_ai.get("titlu", ""))).strip()
-                    rezumat_ai = curata_html(str(date_ai.get("rezumat", ""))).strip()
-                    if titlu_ai and titlu_ai.lower() != nume_sursa.strip().lower() and rezumat_ai:
-                        return titlu_ai, rezumat_ai
+                    lista_ai = json.loads(brut_json)
+                    if isinstance(lista_ai, list):
+                        rezultate_map = {}
+                        for elem in lista_ai:
+                            if not isinstance(elem, dict) or not isinstance(elem.get("index"), int):
+                                continue
+                            idx = elem["index"]
+                            if 0 <= idx < len(pregătite):
+                                sursa_item = pregătite[idx]["sursa"]
+                                titlu_ai = curata_html(str(elem.get("titlu", ""))).strip()
+                                rezumat_ai = curata_html(str(elem.get("rezumat", ""))).strip()
+                                if titlu_ai and titlu_ai.lower() != sursa_item.strip().lower() and rezumat_ai:
+                                    rezultate_map[idx] = (titlu_ai, rezumat_ai)
+                        if rezultate_map:
+                            print(f"    [OK] Lot de {len(pregătite)} știri procesat într-o singură cerere cu {model_nume} ({len(rezultate_map)} actualizate cu AI).")
+                            return [
+                                rezultate_map.get(i, (item["titlu_curat"], item["rezumat_fb"]))
+                                for i, item in enumerate(pregătite)
+                            ]
             except Exception as e:
                 mesaj = str(e)
                 print(f"    [WARN] Model {model_nume} (încercarea {incercare}/{MAX_INCERCARI_PER_MODEL}): {mesaj[:160]}")
@@ -208,8 +246,8 @@ def genereaza_articol_ai(titlu_initial, descriere, nume_sursa):
                     continue
                 break
 
-    rezumat_fallback = descriere[:220] + "..." if len(descriere) > 220 else descriere
-    return titlu_curat, rezumat_fallback
+    print("    [FALLBACK] Niciun model nu a răspuns pentru lot; păstrez titlurile și descrierile din RSS.")
+    return [(item["titlu_curat"], item["rezumat_fb"]) for item in pregătite]
 
 def extrage_imagine(entry):
     if "media_content" in entry and len(entry.media_content) > 0:
@@ -225,7 +263,7 @@ def extrage_imagine(entry):
 def ruleaza_bot():
     stiri_existente = incarca_stiri_existente()
     linkuri_existente = {s.get("link", "") for s in stiri_existente if s.get("link")}
-    stiri_noi = []
+    canditate_noi = []
 
     # Amestecăm lista completă și căutăm până găsim MAX_STIRI_PER_RULARE sau până verificăm MAX_SURSE_VERIFICATE
     surse_amestecate = list(SURSE_RSS)
@@ -233,8 +271,8 @@ def ruleaza_bot():
     surse_verificate = 0
 
     for sursa in surse_amestecate:
-        if len(stiri_noi) >= MAX_STIRI_PER_RULARE:
-            print(f"Am găsit {len(stiri_noi)} știri noi (limita per rulare: {MAX_STIRI_PER_RULARE}).")
+        if len(canditate_noi) >= MAX_STIRI_PER_RULARE:
+            print(f"Am găsit {len(canditate_noi)} știri noi (limita per rulare: {MAX_STIRI_PER_RULARE}).")
             break
 
         if surse_verificate >= MAX_SURSE_VERIFICATE:
@@ -251,7 +289,7 @@ def ruleaza_bot():
             continue
 
         for entry in feed.entries[:1]:
-            if len(stiri_noi) >= MAX_STIRI_PER_RULARE:
+            if len(canditate_noi) >= MAX_STIRI_PER_RULARE:
                 break
 
             link = (entry.get("link") or "").strip()
@@ -267,20 +305,29 @@ def ruleaza_bot():
                 linkuri_existente.add(link)
                 continue
 
-            print(f"  -> Procesez cu AI: {titlu[:55]}...")
-            titlu, rezumat = genereaza_articol_ai(titlu, descriere_curata, sursa["nume"])
-            imagine = extrage_imagine(entry)
-
-            stiri_noi.append({
-                "titlu": titlu,
-                "rezumat": rezumat,
+            print(f"  -> Adaug în lot: {titlu[:55]}...")
+            canditate_noi.append({
+                "titlu_initial": titlu,
+                "descriere": descriere_curata,
                 "sursa": sursa["nume"],
                 "link": link,
-                "imagine": imagine,
-                "data": datetime.now().strftime("%d.%m.%Y %H:%M")
+                "imagine": extrage_imagine(entry),
             })
             linkuri_existente.add(link)
-            time.sleep(PAUZA_INTRE_STIRI_SEC)
+
+    stiri_noi = []
+    if canditate_noi:
+        rezultate_ai = proceseaza_lot_ai(canditate_noi)
+        data_curenta = datetime.now().strftime("%d.%m.%Y %H:%M")
+        for cand, (titlu_final, rezumat_final) in zip(canditate_noi, rezultate_ai):
+            stiri_noi.append({
+                "titlu": titlu_final,
+                "rezumat": rezumat_final,
+                "sursa": cand["sursa"],
+                "link": cand["link"],
+                "imagine": cand["imagine"],
+                "data": data_curenta
+            })
 
     toate_stirile = (stiri_noi + stiri_existente)[:MAX_STIRI]
 
