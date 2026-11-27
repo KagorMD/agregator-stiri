@@ -80,7 +80,7 @@ SURSE_RSS = [
 ]
 
 FISIER_STIRI = "stiri.json"
-MAX_STIRI = 150          # Câte știri păstrăm pe site
+MAX_STIRI = 250          # Câte știri păstrăm pe site
 MAX_STIRI_PER_RULARE = 25  # Limită per rulare ca să nu consume prea mult și să ruleze rapid
 
 CUVINTE_RECLAME = [
@@ -194,7 +194,7 @@ def ruleaza_bot():
             print(f"  -> Eroare la citirea feed-ului {sursa['nume']}: {e}")
             continue
 
-        for entry in feed.entries[:5]:
+        for entry in feed.entries[:1]:
             if len(stiri_noi) >= MAX_STIRI_PER_RULARE:
                 break
 
