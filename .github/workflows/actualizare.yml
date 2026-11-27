@@ -1,8 +1,8 @@
 name: Actualizare Stiri AI
 
 on:
-  schedule:
-    - cron: '*/10 * * * *' # Rulează automat la fiecare 30 de minute
+  #schedule:
+  #- cron: '*/10 * * * *' # Rulează automat la fiecare 10 de minute (am conectat cloudflare asa ca nu e nevoie )
   workflow_dispatch:       # Îți permite să îl pornești și manual cu un click
 
 permissions:
