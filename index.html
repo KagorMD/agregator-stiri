@@ -12,6 +12,24 @@
             --muted: #64748b;
             --accent: #2563eb;
             --accent-hover: #1d4ed8;
+            --border: #cbd5e1;
+            --card-border: #f1f5f9;
+            --badge-bg: #eff6ff;
+            --img-bg: #e2e8f0;
+            --body-text: #334155;
+        }
+        body.dark-mode {
+            --bg: #0b1120;
+            --card: #1e293b;
+            --text: #f8fafc;
+            --muted: #94a3b8;
+            --accent: #3b82f6;
+            --accent-hover: #60a5fa;
+            --border: #334155;
+            --card-border: #283548;
+            --badge-bg: #172554;
+            --img-bg: #334155;
+            --body-text: #cbd5e1;
         }
         html {
             scroll-behavior: smooth;
@@ -22,19 +40,77 @@
             color: var(--text);
             margin: 0;
             padding: 0;
+            transition: background 0.2s ease, color 0.2s ease;
         }
         header {
             background: #0f172a;
             color: white;
             padding: 1.5rem 1rem;
             text-align: center;
+            position: relative;
         }
         header h1 { margin: 0; font-size: 1.8rem; }
         header p { margin: 0.4rem 0 0; color: #94a3b8; font-size: 0.95rem; }
+        .header-actions {
+            margin-top: 0.85rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 0.6rem;
+            flex-wrap: wrap;
+        }
+        .btn-header {
+            background: rgba(255, 255, 255, 0.1);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            padding: 0.35rem 0.8rem;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+        .btn-header:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
         .container {
             max-width: 1100px;
             margin: 1.5rem auto 4rem;
             padding: 0 1rem;
+        }
+        .toolbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+            margin-bottom: 1rem;
+        }
+        .search-input {
+            flex: 1 1 240px;
+            min-width: 200px;
+            background: var(--card);
+            color: var(--text);
+            border: 1px solid var(--border);
+            padding: 0.5rem 0.9rem;
+            border-radius: 20px;
+            font-size: 0.92rem;
+            outline: none;
+        }
+        .search-input:focus {
+            border-color: var(--accent);
+        }
+        .status-bar {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+        .contor-stiri {
+            font-weight: 600;
+            color: var(--text);
         }
         .filtre {
             display: flex;
@@ -44,7 +120,8 @@
         }
         .filtre button {
             background: var(--card);
-            border: 1px solid #cbd5e1;
+            color: var(--text);
+            border: 1px solid var(--border);
             padding: 0.45rem 0.9rem;
             border-radius: 20px;
             cursor: pointer;
@@ -74,7 +151,7 @@
             width: 100%;
             height: 180px;
             object-fit: cover;
-            background: #e2e8f0;
+            background: var(--img-bg);
         }
         .card-body { padding: 1.2rem; flex-grow: 1; }
         .meta {
@@ -83,9 +160,10 @@
             font-size: 0.8rem;
             color: var(--muted);
             margin-bottom: 0.6rem;
+            gap: 0.5rem;
         }
         .badge {
-            background: #eff6ff;
+            background: var(--badge-bg);
             color: var(--accent);
             padding: 0.15rem 0.5rem;
             border-radius: 6px;
@@ -99,12 +177,12 @@
         .card p {
             font-size: 0.95rem;
             line-height: 1.5;
-            color: #334155;
+            color: var(--body-text);
             margin: 0;
         }
         .card-footer {
             padding: 0.9rem 1.2rem;
-            border-top: 1px solid #f1f5f9;
+            border-top: 1px solid var(--card-border);
             text-align: right;
         }
         .btn-sursa {
@@ -158,9 +236,26 @@
 <header>
     <h1>Știri pe Scurt</h1>
     <p>Cele mai importante știri rezumat • Click pe articol pentru sursa originală</p>
+    <div class="header-actions">
+        <button type="button" class="btn-header" id="btnDarkMode" aria-pressed="false">🌙 Mod întunecat</button>
+        <button type="button" class="btn-header" id="btnReincarca">↻ Reîncarcă știrile</button>
+    </div>
 </header>
 
 <div class="container">
+    <div class="toolbar">
+        <input
+            type="search"
+            id="cautareStiri"
+            class="search-input"
+            placeholder="Caută după cuvinte-cheie (ex: economie, trafic, Chișinău)..."
+            aria-label="Caută știri după cuvinte-cheie"
+        >
+        <div class="status-bar">
+            <span class="contor-stiri" id="contorStiri">0 / 0 știri</span>
+            <span id="statusActualizare">Se verifică actualizarea...</span>
+        </div>
+    </div>
     <div class="filtre" id="filtre"></div>
     <div class="grid" id="lista-stiri">Se încarcă știrile...</div>
     <div class="sentinel" id="sentinel"></div>
@@ -172,6 +267,7 @@
 
 <script>
     const LOT_MARIME = 12;
+    const CHEIE_DARK_MODE = 'stiri_pe_scurt_dark_mode';
     const CUVINTE_RECLAME = [
         "advertorial", "sponsorizat", "publicitate", "parteneriat",
         "concurs", "cod promo", "oferta speciala", "ofertă specială",
@@ -181,35 +277,140 @@
 
     let toateStirile = [];
     let stiriCurenteFiltrate = [];
+    let sursaActiva = 'Toate';
+    let termenCautare = '';
     let indexCurent = 0;
+
+    function aplicaTemaSalvata() {
+        const esteDark = localStorage.getItem(CHEIE_DARK_MODE) === '1';
+        document.body.classList.toggle('dark-mode', esteDark);
+        actualizeazaButonDarkMode(esteDark);
+    }
+
+    function actualizeazaButonDarkMode(esteDark) {
+        const btnDark = document.getElementById('btnDarkMode');
+        if (!btnDark) return;
+        btnDark.setAttribute('aria-pressed', esteDark ? 'true' : 'false');
+        btnDark.textContent = esteDark ? '☀️ Mod luminos' : '🌙 Mod întunecat';
+    }
 
     function esteReclama(stire) {
         const text = `${stire.titlu || ""} ${stire.rezumat || ""} ${stire.link || ""}`.toLowerCase();
         return CUVINTE_RECLAME.some(cuvant => text.includes(cuvant));
     }
 
-    async function incarcaStiri() {
+    function esteUrlSigur(url, permiteRelativ = false) {
+        if (!url || typeof url !== 'string') return false;
+        const trimmed = url.trim();
+        if (permiteRelativ && trimmed.startsWith('/') && !trimmed.startsWith('//')) {
+            return true;
+        }
+        try {
+            const parsed = new URL(trimmed);
+            return parsed.protocol === 'http:' || parsed.protocol === 'https:';
+        } catch {
+            return false;
+        }
+    }
+
+    function formateazaDataPrietenos(valoareData) {
+        if (!valoareData) return '';
+        const dataObj = new Date(valoareData);
+        if (Number.isNaN(dataObj.getTime())) {
+            return String(valoareData);
+        }
+
+        const acum = new Date();
+        const diferentaSecunde = Math.floor((acum.getTime() - dataObj.getTime()) / 1000);
+
+        if (diferentaSecunde >= 0 && diferentaSecunde < 60) {
+            return 'chiar acum';
+        }
+        if (diferentaSecunde >= 60 && diferentaSecunde < 3600) {
+            const minute = Math.floor(diferentaSecunde / 60);
+            return `acum ${minute} ${minute === 1 ? 'minut' : 'minute'}`;
+        }
+        if (diferentaSecunde >= 3600 && diferentaSecunde < 86400) {
+            const ore = Math.floor(diferentaSecunde / 3600);
+            return `acum ${ore} ${ore === 1 ? 'oră' : 'ore'}`;
+        }
+
+        return dataObj.toLocaleString('ro-RO', {
+            day: '2-digit',
+            month: 'short',
+            hour: '2-digit',
+            minute: '2-digit'
+        });
+    }
+
+    function actualizeazaContor() {
+        const contor = document.getElementById('contorStiri');
+        if (!contor) return;
+        const afisate = Math.min(indexCurent, stiriCurenteFiltrate.length);
+        contor.textContent = `${afisate} / ${stiriCurenteFiltrate.length} știri`;
+    }
+
+    function actualizeazaStatusActualizare(mesaj) {
+        const statusEl = document.getElementById('statusActualizare');
+        if (statusEl) {
+            statusEl.textContent = mesaj;
+        }
+    }
+
+    function afiseazaMesajGol(lista, text) {
+        lista.textContent = '';
+        const p = document.createElement('p');
+        p.textContent = text;
+        lista.appendChild(p);
+    }
+
+    async function incarcaStiri(esteReincarcareManuala = false) {
         const lista = document.getElementById('lista-stiri');
         const sentinel = document.getElementById('sentinel');
+        const btnReincarca = document.getElementById('btnReincarca');
+
+        if (btnReincarca) btnReincarca.disabled = true;
+        actualizeazaStatusActualizare(esteReincarcareManuala ? 'Se reîncarcă...' : 'Se actualizează...');
+
         try {
             const raspuns = await fetch('stiri.json?t=' + Date.now());
             const date = await raspuns.json();
             toateStirile = Array.isArray(date) ? date.filter(s => !esteReclama(s)) : [];
             genereazaFiltre();
-            afiseazaStiri('Toate');
+            afiseazaStiri(sursaActiva);
             pornesteObserver();
+
+            const oraCurenta = new Date().toLocaleTimeString('ro-RO', {
+                hour: '2-digit',
+                minute: '2-digit'
+            });
+            actualizeazaStatusActualizare(`Actualizat la ${oraCurenta}`);
         } catch (e) {
-            lista.innerHTML = '<p>Nu s-au putut încărca știrile momentan.</p>';
+            afiseazaMesajGol(lista, 'Nu s-au putut încărca știrile momentan.');
             sentinel.textContent = '';
+            actualizeazaStatusActualizare('Eroare la actualizare');
+            actualizeazaContor();
+        } finally {
+            if (btnReincarca) btnReincarca.disabled = false;
         }
     }
 
     function genereazaFiltre() {
         const surse = ['Toate', ...new Set(toateStirile.map(s => s.sursa).filter(Boolean))];
+        if (!surse.includes(sursaActiva)) {
+            sursaActiva = 'Toate';
+        }
         const containerFiltre = document.getElementById('filtre');
-        containerFiltre.innerHTML = surse.map((sursa, index) =>
-            `<button class="${index === 0 ? 'activ' : ''}" onclick="filtreaza('${sursa.replace(/'/g, "\\'")}', this)">${sursa}</button>`
-        ).join('');
+        containerFiltre.textContent = '';
+
+        surse.forEach((sursa) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            if (sursa === sursaActiva) btn.classList.add('activ');
+            btn.textContent = sursa;
+            btn.addEventListener('click', () => filtreaza(sursa, btn));
+            containerFiltre.appendChild(btn);
+        });
     }
 
     function filtreaza(sursa, btn) {
@@ -219,27 +420,67 @@
         window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    function creeazaCardHtml(stire) {
-        return `
-            <article class="card">
-                <div>
-                    ${stire.imagine ? `<img src="${stire.imagine}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">` : ''}
-                    <div class="card-body">
-                        <div class="meta">
-                            <span class="badge">${stire.sursa || 'Sursă'}</span>
-                            <span>${stire.data || ''}</span>
-                        </div>
-                        <h2>${stire.titlu || ''}</h2>
-                        <p>${stire.rezumat || ''}</p>
-                    </div>
-                </div>
-                <div class="card-footer">
-                    <a class="btn-sursa" href="${stire.link}" target="_blank" rel="noopener noreferrer nofollow">
-                        Citește pe ${stire.sursa || 'sursă'} →
-                    </a>
-                </div>
-            </article>
-        `;
+    function creeazaCardElement(stire) {
+        const article = document.createElement('article');
+        article.className = 'card';
+
+        const topDiv = document.createElement('div');
+
+        if (esteUrlSigur(stire.imagine, true)) {
+            const img = document.createElement('img');
+            img.src = stire.imagine.trim();
+            img.alt = '';
+            img.loading = 'lazy';
+            img.decoding = 'async';
+            img.addEventListener('error', () => {
+                img.style.display = 'none';
+            });
+            topDiv.appendChild(img);
+        }
+
+        const cardBody = document.createElement('div');
+        cardBody.className = 'card-body';
+
+        const meta = document.createElement('div');
+        meta.className = 'meta';
+
+        const badge = document.createElement('span');
+        badge.className = 'badge';
+        badge.textContent = stire.sursa || 'Sursă';
+
+        const dataSpan = document.createElement('span');
+        dataSpan.textContent = formateazaDataPrietenos(stire.data);
+
+        meta.appendChild(badge);
+        meta.appendChild(dataSpan);
+
+        const h2 = document.createElement('h2');
+        h2.textContent = stire.titlu || '';
+
+        const p = document.createElement('p');
+        p.textContent = stire.rezumat || '';
+
+        cardBody.appendChild(meta);
+        cardBody.appendChild(h2);
+        cardBody.appendChild(p);
+        topDiv.appendChild(cardBody);
+
+        const footer = document.createElement('div');
+        footer.className = 'card-footer';
+
+        const link = document.createElement('a');
+        link.className = 'btn-sursa';
+        link.href = esteUrlSigur(stire.link, false) ? stire.link.trim() : '#';
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer nofollow';
+        link.textContent = `Citește pe ${stire.sursa || 'sursă'} →`;
+
+        footer.appendChild(link);
+
+        article.appendChild(topDiv);
+        article.appendChild(footer);
+
+        return article;
     }
 
     function incarcaUrmatorulLot() {
@@ -247,27 +488,28 @@
         const sentinel = document.getElementById('sentinel');
 
         if (stiriCurenteFiltrate.length === 0) {
-            lista.innerHTML = '<p>Nicio știre disponibilă încă.</p>';
+            afiseazaMesajGol(lista, termenCautare ? 'Nicio știre nu corespunde căutării.' : 'Nicio știre disponibilă încă.');
             sentinel.textContent = '';
+            actualizeazaContor();
             return;
         }
 
         if (indexCurent >= stiriCurenteFiltrate.length) {
             sentinel.textContent = `Afișate toate cele ${stiriCurenteFiltrate.length} știri.`;
+            actualizeazaContor();
             return;
         }
 
         const fragment = document.createDocumentFragment();
-        const tempDiv = document.createElement('div');
         const lot = stiriCurenteFiltrate.slice(indexCurent, indexCurent + LOT_MARIME);
 
-        tempDiv.innerHTML = lot.map(creeazaCardHtml).join('');
-        while (tempDiv.firstElementChild) {
-            fragment.appendChild(tempDiv.firstElementChild);
-        }
+        lot.forEach(stire => {
+            fragment.appendChild(creeazaCardElement(stire));
+        });
 
         lista.appendChild(fragment);
         indexCurent += lot.length;
+        actualizeazaContor();
 
         if (indexCurent >= stiriCurenteFiltrate.length) {
             sentinel.textContent = `Afișate toate cele ${stiriCurenteFiltrate.length} știri.`;
@@ -277,13 +519,21 @@
     }
 
     function afiseazaStiri(sursaSelectata) {
+        sursaActiva = sursaSelectata;
         const lista = document.getElementById('lista-stiri');
-        stiriCurenteFiltrate = sursaSelectata === 'Toate'
+        const filtruSursa = sursaSelectata === 'Toate'
             ? toateStirile
             : toateStirile.filter(s => s.sursa === sursaSelectata);
 
+        const q = termenCautare.trim().toLowerCase();
+        stiriCurenteFiltrate = q
+            ? filtruSursa.filter(s =>
+                `${s.titlu || ''} ${s.rezumat || ''} ${s.sursa || ''}`.toLowerCase().includes(q)
+            )
+            : filtruSursa;
+
         indexCurent = 0;
-        lista.innerHTML = '';
+        lista.textContent = '';
         incarcaUrmatorulLot();
     }
 
@@ -300,6 +550,31 @@
         observer.observe(sentinel);
     }
 
+    const inputCautare = document.getElementById('cautareStiri');
+    if (inputCautare) {
+        inputCautare.addEventListener('input', (e) => {
+            termenCautare = e.target.value || '';
+            afiseazaStiri(sursaActiva);
+        });
+    }
+
+    const btnDarkMode = document.getElementById('btnDarkMode');
+    if (btnDarkMode) {
+        btnDarkMode.addEventListener('click', () => {
+            const esteDarkNou = !document.body.classList.contains('dark-mode');
+            document.body.classList.toggle('dark-mode', esteDarkNou);
+            localStorage.setItem(CHEIE_DARK_MODE, esteDarkNou ? '1' : '0');
+            actualizeazaButonDarkMode(esteDarkNou);
+        });
+    }
+
+    const btnReincarca = document.getElementById('btnReincarca');
+    if (btnReincarca) {
+        btnReincarca.addEventListener('click', () => {
+            incarcaStiri(true);
+        });
+    }
+
     const btnSus = document.getElementById('btnSus');
     window.addEventListener('scroll', () => {
         if (window.scrollY > 300) {
@@ -313,6 +588,7 @@
         window.scrollTo({ top: 0, behavior: 'smooth' });
     });
 
+    aplicaTemaSalvata();
     incarcaStiri();
 </script>
 
