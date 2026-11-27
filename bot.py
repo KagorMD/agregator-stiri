@@ -88,13 +88,11 @@ MAX_SURSE_VERIFICATE = 10    # Se oprește din căutat după maximum 10 surse ve
 
 # Ordinea modelelor încercate (primul este principalul, următoarele sunt fallback)
 MODELE_GEMINI = [
-    "gemini-3.8-flash",
     "gemini-3.1-flash-lite",
-    "gemini-2.5-flash-lite",
-    "gemini-3-flash",
+    "gemini-3.8-flash",
 ]
 
-MAX_INCERCARI_PER_MODEL = 2   # Maxim 2 încercări per model înainte de a trece la următorul
+MAX_INCERCARI_PER_MODEL = 1   # O încercare pe model, apoi sare imediat la următorul
 PAUZA_RETRY_SEC = 2           # Pauză scurtă (secunde) între reîncercări
 PAUZA_INTRE_STIRI_SEC = 1.5   # Pauză mică între știri pentru a evita 429 TooManyRequests
 
@@ -203,20 +201,13 @@ def genereaza_articol_ai(titlu_initial, descriere, nume_sursa):
             except Exception as e:
                 mesaj = str(e)
                 print(f"    [WARN] Model {model_nume} (încercarea {incercare}/{MAX_INCERCARI_PER_MODEL}): {mesaj[:160]}")
-                if "404" in mesaj or "not_found" in mesaj.lower() or "not found" in mesaj.lower():
-                    break
-                if este_eroare_temporara_sau_model(mesaj):
-                    if incercare < MAX_INCERCARI_PER_MODEL:
-                        time.sleep(PAUZA_RETRY_SEC)
-                        continue
-                    break
+                if este_eroare_temporara_sau_model(mesaj) and incercare < MAX_INCERCARI_PER_MODEL:
+                    time.sleep(PAUZA_RETRY_SEC)
+                    continue
                 break
 
     rezumat_fallback = descriere[:220] + "..." if len(descriere) > 220 else descriere
     return titlu_curat, rezumat_fallback
-
-    print("    [FALLBACK] Niciun model nu a răspuns; păstrez descrierea scurtă din RSS.")
-    return descriere[:220] + "..." if len(descriere) > 220 else descriere
 
 def extrage_imagine(entry):
     if "media_content" in entry and len(entry.media_content) > 0:
