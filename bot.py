@@ -127,7 +127,8 @@ CUVINTE_RECLAME = [
     "/publicitate",
     "utm_source=advertorial",
     "utm_medium=cpc",
-    "utm_medium=affiliate"
+    "utm_medium=affiliate",
+    "continut-platit"
 ]
 
 # Inițializare client Gemini
@@ -170,11 +171,17 @@ def este_eroare_temporara_sau_model(mesaj_eroare):
         "404", "not_found", "not found"
     ])
 
-def genereaza_rezumat_ai(titlu, descriere):
+def genereaza_articol_ai(titlu_initial, descriere, nume_sursa):
+    titlu_curat = curata_html(titlu_initial).strip()
+    if not titlu_curat or titlu_curat.lower() == nume_sursa.strip().lower():
+        titlu_curat = (descriere[:90].rsplit(" ", 1)[0] + "...") if len(descriere) > 90 else (descriere or f"Știre din {nume_sursa}")
+
     prompt = (
-        f"Ești un editor de știri. Rezumă următoarea știre în maxim 2-3 propoziții scurte, "
-        f"clare și obiective, în limba română. Nu folosi introduceri de tipul 'Această știre spune că'.\n\n"
-        f"Titlu: {titlu}\n"
+        f"Ești un editor de știri. Primești o știre din sursa '{nume_sursa}'.\n"
+        f"Generează un răspuns STRICT în format JSON valid, fără text extra sau ```json, cu cheile:\n"
+        f'- "titlu": un titlu nou, clar și informativ (max 10-12 cuvinte), în limba română, NICIODATĂ identic cu "{nume_sursa}".\n'
+        f'- "rezumat": rezumatul știrii în maxim 2-3 propoziții scurte și obiective, în limba română.\n\n'
+        f"Titlu inițial: {titlu_curat}\n"
         f"Text: {descriere}"
     )
 
@@ -185,25 +192,28 @@ def genereaza_rezumat_ai(titlu, descriere):
                     model=model_nume,
                     contents=prompt,
                 )
-                if response and response.text:
-                    return response.text.strip()
+                brut = (response.text or "").strip() if response else ""
+                if brut:
+                    brut_json = re.sub(r"^```(?:json)?\s*|\s*```$", "", brut, flags=re.IGNORECASE).strip()
+                    date_ai = json.loads(brut_json)
+                    titlu_ai = curata_html(str(date_ai.get("titlu", ""))).strip()
+                    rezumat_ai = curata_html(str(date_ai.get("rezumat", ""))).strip()
+                    if titlu_ai and titlu_ai.lower() != nume_sursa.strip().lower() and rezumat_ai:
+                        return titlu_ai, rezumat_ai
             except Exception as e:
                 mesaj = str(e)
                 print(f"    [WARN] Model {model_nume} (încercarea {incercare}/{MAX_INCERCARI_PER_MODEL}): {mesaj[:160]}")
-
-                # Dacă modelul nu există (404), trecem direct la următorul model fără retry pe același
                 if "404" in mesaj or "not_found" in mesaj.lower() or "not found" in mesaj.lower():
                     break
-
-                # Dacă e eroare temporară (503 / 429), facem cel mult o reîncercare scurtă, apoi trecem la următorul model
                 if este_eroare_temporara_sau_model(mesaj):
                     if incercare < MAX_INCERCARI_PER_MODEL:
                         time.sleep(PAUZA_RETRY_SEC)
                         continue
                     break
-
-                # Pentru alte erori neașteptate, trecem la următorul model
                 break
+
+    rezumat_fallback = descriere[:220] + "..." if len(descriere) > 220 else descriere
+    return titlu_curat, rezumat_fallback
 
     print("    [FALLBACK] Niciun model nu a răspuns; păstrez descrierea scurtă din RSS.")
     return descriere[:220] + "..." if len(descriere) > 220 else descriere
@@ -265,7 +275,7 @@ def ruleaza_bot():
                 continue
 
             print(f"  -> Procesez cu AI: {titlu[:55]}...")
-            rezumat = genereaza_rezumat_ai(titlu, descriere_curata)
+            titlu, rezumat = genereaza_articol_ai(titlu, descriere_curata, sursa["nume"])
             imagine = extrage_imagine(entry)
 
             stiri_noi.append({
