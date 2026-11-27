@@ -1,5 +1,6 @@
 import json
 import os
+import random
 import re
 import time
 from datetime import datetime
@@ -82,7 +83,8 @@ SURSE_RSS = [
 
 FISIER_STIRI = "stiri.json"
 MAX_STIRI = 250             # Câte știri păstrăm pe site
-MAX_STIRI_PER_RULARE = 20   # Limită per rulare pentru viteză și protecție la cote
+SURSE_PER_RULARE = 5        # Câte surse alegem la întâmplare per rulare
+MAX_STIRI_PER_RULARE = 5    # Maxim 5 știri noi adăugate la o rulare
 
 # Ordinea modelelor încercate (primul este principalul, următoarele sunt fallback)
 MODELE_GEMINI = [
@@ -222,7 +224,11 @@ def ruleaza_bot():
     linkuri_existente = {s.get("link", "") for s in stiri_existente if s.get("link")}
     stiri_noi = []
 
-    for sursa in SURSE_RSS:
+    # Alegem la întâmplare 5 surse diferite din SURSE_RSS la fiecare rulare
+    surse_alese = random.sample(SURSE_RSS, k=min(SURSE_PER_RULARE, len(SURSE_RSS)))
+    print(f"Surse alese aleatoriu ({len(surse_alese)}): {', '.join(s['nume'] for s in surse_alese)}")
+
+    for sursa in surse_alese:
         if len(stiri_noi) >= MAX_STIRI_PER_RULARE:
             print(f"Am atins limita de {MAX_STIRI_PER_RULARE} știri noi per rulare.")
             break
