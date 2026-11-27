@@ -82,9 +82,9 @@ SURSE_RSS = [
 ]
 
 FISIER_STIRI = "stiri.json"
-MAX_STIRI = 250             # Câte știri păstrăm pe site
-SURSE_PER_RULARE = 5        # Câte surse alegem la întâmplare per rulare
-MAX_STIRI_PER_RULARE = 5    # Maxim 5 știri noi adăugate la o rulare
+MAX_STIRI = 250               # Câte știri păstrăm pe site
+MAX_STIRI_PER_RULARE = 5      # Caută până găsește maximum 5 știri noi per rulare
+MAX_SURSE_VERIFICATE = 10    # Se oprește din căutat după maximum 10 surse verificate
 
 # Ordinea modelelor încercate (primul este principalul, următoarele sunt fallback)
 MODELE_GEMINI = [
@@ -224,16 +224,23 @@ def ruleaza_bot():
     linkuri_existente = {s.get("link", "") for s in stiri_existente if s.get("link")}
     stiri_noi = []
 
-    # Alegem la întâmplare 5 surse diferite din SURSE_RSS la fiecare rulare
-    surse_alese = random.sample(SURSE_RSS, k=min(SURSE_PER_RULARE, len(SURSE_RSS)))
-    print(f"Surse alese aleatoriu ({len(surse_alese)}): {', '.join(s['nume'] for s in surse_alese)}")
+    # Amestecăm lista completă și căutăm până găsim MAX_STIRI_PER_RULARE sau până verificăm MAX_SURSE_VERIFICATE
+    surse_amestecate = list(SURSE_RSS)
+    random.shuffle(surse_amestecate)
+    surse_verificate = 0
 
-    for sursa in surse_alese:
+    for sursa in surse_amestecate:
         if len(stiri_noi) >= MAX_STIRI_PER_RULARE:
-            print(f"Am atins limita de {MAX_STIRI_PER_RULARE} știri noi per rulare.")
+            print(f"Am găsit {len(stiri_noi)} știri noi (limita per rulare: {MAX_STIRI_PER_RULARE}).")
             break
 
-        print(f"Verific sursa: {sursa['nume']}...")
+        if surse_verificate >= MAX_SURSE_VERIFICATE:
+            print(f"Am atins limita de {MAX_SURSE_VERIFICATE} surse verificate în această rulare; continui la următoarea.")
+            break
+
+        surse_verificate += 1
+        print(f"[{surse_verificate}/{MAX_SURSE_VERIFICATE}] Verific sursa: {sursa['nume']}...")
+
         try:
             feed = feedparser.parse(sursa["url"])
         except Exception as e:
@@ -277,9 +284,9 @@ def ruleaza_bot():
     if stiri_noi or len(toate_stirile) != len(stiri_existente):
         with open(FISIER_STIRI, "w", encoding="utf-8") as f:
             json.dump(toate_stirile, f, ensure_ascii=False, indent=2)
-        print(f"Salvat {FISIER_STIRI}: {len(stiri_noi)} știri noi, {len(toate_stirile)} total.")
+        print(f"Salvat {FISIER_STIRI}: {len(stiri_noi)} știri noi (surse verificate: {surse_verificate}), {len(toate_stirile)} total.")
     else:
-        print("Nicio știre nouă găsită și nicio modificare necesară.")
+        print(f"Nicio știre nouă găsită după {surse_verificate} surse verificate.")
 
 if __name__ == "__main__":
     ruleaza_bot()
