@@ -1,6 +1,7 @@
 import json
 import os
 import re
+import time
 from datetime import datetime
 import feedparser
 from google import genai
@@ -80,8 +81,20 @@ SURSE_RSS = [
 ]
 
 FISIER_STIRI = "stiri.json"
-MAX_STIRI = 250          # Câte știri păstrăm pe site
-MAX_STIRI_PER_RULARE = 25  # Limită per rulare ca să nu consume prea mult și să ruleze rapid
+MAX_STIRI = 250             # Câte știri păstrăm pe site
+MAX_STIRI_PER_RULARE = 20   # Limită per rulare pentru viteză și protecție la cote
+
+# Ordinea modelelor încercate (primul este principalul, următoarele sunt fallback)
+MODELE_GEMINI = [
+    "gemini-3.8-flash",
+    "gemini-3.1-flash-lite",
+    "gemini-2.5-flash-lite",
+    "gemini-3-flash",
+]
+
+MAX_INCERCARI_PER_MODEL = 2   # Maxim 2 încercări per model înainte de a trece la următorul
+PAUZA_RETRY_SEC = 2           # Pauză scurtă (secunde) între reîncercări
+PAUZA_INTRE_STIRI_SEC = 1.5   # Pauză mică între știri pentru a evita 429 TooManyRequests
 
 CUVINTE_RECLAME = [
     "advertorial",
@@ -147,6 +160,14 @@ def incarca_stiri_existente():
                 return []
     return []
 
+def este_eroare_temporara_sau_model(mesaj_eroare):
+    text = mesaj_eroare.lower()
+    return any(cod in text for cod in [
+        "503", "unavailable", "high demand",
+        "429", "resource_exhausted", "too many requests",
+        "404", "not_found", "not found"
+    ])
+
 def genereaza_rezumat_ai(titlu, descriere):
     prompt = (
         f"Ești un editor de știri. Rezumă următoarea știre în maxim 2-3 propoziții scurte, "
@@ -154,16 +175,35 @@ def genereaza_rezumat_ai(titlu, descriere):
         f"Titlu: {titlu}\n"
         f"Text: {descriere}"
     )
-    try:
-        response = client.models.generate_content(
-            model="gemini-3.8-flash",
-            contents=prompt,
-        )
-        if response and response.text:
-            return response.text.strip()
-    except Exception as e:
-        print(f"Eroare AI: {e}")
 
+    for model_nume in MODELE_GEMINI:
+        for incercare in range(1, MAX_INCERCARI_PER_MODEL + 1):
+            try:
+                response = client.models.generate_content(
+                    model=model_nume,
+                    contents=prompt,
+                )
+                if response and response.text:
+                    return response.text.strip()
+            except Exception as e:
+                mesaj = str(e)
+                print(f"    [WARN] Model {model_nume} (încercarea {incercare}/{MAX_INCERCARI_PER_MODEL}): {mesaj[:160]}")
+
+                # Dacă modelul nu există (404), trecem direct la următorul model fără retry pe același
+                if "404" in mesaj or "not_found" in mesaj.lower() or "not found" in mesaj.lower():
+                    break
+
+                # Dacă e eroare temporară (503 / 429), facem cel mult o reîncercare scurtă, apoi trecem la următorul model
+                if este_eroare_temporara_sau_model(mesaj):
+                    if incercare < MAX_INCERCARI_PER_MODEL:
+                        time.sleep(PAUZA_RETRY_SEC)
+                        continue
+                    break
+
+                # Pentru alte erori neașteptate, trecem la următorul model
+                break
+
+    print("    [FALLBACK] Niciun model nu a răspuns; păstrez descrierea scurtă din RSS.")
     return descriere[:220] + "..." if len(descriere) > 220 else descriere
 
 def extrage_imagine(entry):
@@ -224,6 +264,7 @@ def ruleaza_bot():
                 "data": datetime.now().strftime("%d.%m.%Y %H:%M")
             })
             linkuri_existente.add(link)
+            time.sleep(PAUZA_INTRE_STIRI_SEC)
 
     toate_stirile = (stiri_noi + stiri_existente)[:MAX_STIRI]
 
