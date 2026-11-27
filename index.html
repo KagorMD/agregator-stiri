@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Știri pe Scurt </title>
+    <title>Știri pe Scurt</title>
     <style>
         :root {
             --bg: #f4f6f9;
@@ -12,6 +12,9 @@
             --muted: #64748b;
             --accent: #2563eb;
             --accent-hover: #1d4ed8;
+        }
+        html {
+            scroll-behavior: smooth;
         }
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -30,7 +33,7 @@
         header p { margin: 0.4rem 0 0; color: #94a3b8; font-size: 0.95rem; }
         .container {
             max-width: 1100px;
-            margin: 1.5rem auto;
+            margin: 1.5rem auto 4rem;
             padding: 0 1rem;
         }
         .filtre {
@@ -112,9 +115,45 @@
             font-size: 0.9rem;
         }
         .btn-sursa:hover { color: var(--accent-hover); text-decoration: underline; }
+
+        .sentinel {
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.9rem;
+            padding: 1.5rem 0.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .btn-sus {
+            position: fixed;
+            right: 18px;
+            bottom: 20px;
+            z-index: 50;
+            background: var(--accent);
+            color: #ffffff;
+            border: none;
+            border-radius: 999px;
+            padding: 0.7rem 1rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(15, 23, 42, 0.25);
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(10px);
+            transition: opacity 0.2s ease, transform 0.2s ease, background 0.2s ease;
+        }
+        .btn-sus.vizibil {
+            opacity: 1;
+            pointer-events: auto;
+            transform: translateY(0);
+        }
+        .btn-sus:hover {
+            background: var(--accent-hover);
+        }
     </style>
 </head>
-<body>
+<body id="sus-pagina">
 
 <header>
     <h1>Știri pe Scurt</h1>
@@ -124,28 +163,52 @@
 <div class="container">
     <div class="filtre" id="filtre"></div>
     <div class="grid" id="lista-stiri">Se încarcă știrile...</div>
+    <div class="sentinel" id="sentinel"></div>
 </div>
 
+<button type="button" class="btn-sus" id="btnSus" aria-label="Mergi la prima știre de sus">
+    ↑ Sus
+</button>
+
 <script>
+    const LOT_MARIME = 12;
+    const CUVINTE_RECLAME = [
+        "advertorial", "sponsorizat", "publicitate", "parteneriat",
+        "concurs", "cod promo", "oferta speciala", "ofertă specială",
+        "cazinou", "pariuri", "rotiri gratuite", "bonus fara depunere",
+        "bonus fără depunere", "/advertorial", "/sponsorizat", "/promo"
+    ];
+
     let toateStirile = [];
+    let stiriCurenteFiltrate = [];
+    let indexCurent = 0;
+
+    function esteReclama(stire) {
+        const text = `${stire.titlu || ""} ${stire.rezumat || ""} ${stire.link || ""}`.toLowerCase();
+        return CUVINTE_RECLAME.some(cuvant => text.includes(cuvant));
+    }
 
     async function incarcaStiri() {
+        const lista = document.getElementById('lista-stiri');
+        const sentinel = document.getElementById('sentinel');
         try {
-            // Adăugăm timestamp ca să evităm cache-ul browserului
             const raspuns = await fetch('stiri.json?t=' + Date.now());
-            toateStirile = await raspuns.json();
+            const date = await raspuns.json();
+            toateStirile = Array.isArray(date) ? date.filter(s => !esteReclama(s)) : [];
             genereazaFiltre();
             afiseazaStiri('Toate');
+            pornesteObserver();
         } catch (e) {
-            document.getElementById('lista-stiri').innerHTML = '<p>Nu s-au putut încărca știrile momentan.</p>';
+            lista.innerHTML = '<p>Nu s-au putut încărca știrile momentan.</p>';
+            sentinel.textContent = '';
         }
     }
 
     function genereazaFiltre() {
-        const surse = ['Toate', ...new Set(toateStirile.map(s => s.sursa))];
+        const surse = ['Toate', ...new Set(toateStirile.map(s => s.sursa).filter(Boolean))];
         const containerFiltre = document.getElementById('filtre');
-        containerFiltre.innerHTML = surse.map((sursa, index) => 
-            `<button class="${index === 0 ? 'activ' : ''}" onclick="filtreaza('${sursa}', this)">${sursa}</button>`
+        containerFiltre.innerHTML = surse.map((sursa, index) =>
+            `<button class="${index === 0 ? 'activ' : ''}" onclick="filtreaza('${sursa.replace(/'/g, "\\'")}', this)">${sursa}</button>`
         ).join('');
     }
 
@@ -153,40 +216,102 @@
         document.querySelectorAll('.filtre button').forEach(b => b.classList.remove('activ'));
         btn.classList.add('activ');
         afiseazaStiri(sursa);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    function afiseazaStiri(sursaSelectata) {
-        const lista = document.getElementById('lista-stiri');
-        const filtrate = sursaSelectata === 'Toate' 
-            ? toateStirile 
-            : toateStirile.filter(s => s.sursa === sursaSelectata);
-
-        if (filtrate.length === 0) {
-            lista.innerHTML = '<p>Nicio știre disponibilă încă.</p>';
-            return;
-        }
-
-        lista.innerHTML = filtrate.map(stire => `
+    function creeazaCardHtml(stire) {
+        return `
             <article class="card">
                 <div>
-                    ${stire.imagine ? `<img src="${stire.imagine}" alt="" loading="lazy" onerror="this.style.display='none'">` : ''}
+                    ${stire.imagine ? `<img src="${stire.imagine}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">` : ''}
                     <div class="card-body">
                         <div class="meta">
-                            <span class="badge">${stire.sursa}</span>
-                            <span>${stire.data}</span>
+                            <span class="badge">${stire.sursa || 'Sursă'}</span>
+                            <span>${stire.data || ''}</span>
                         </div>
-                        <h2>${stire.titlu}</h2>
-                        <p>${stire.rezumat}</p>
+                        <h2>${stire.titlu || ''}</h2>
+                        <p>${stire.rezumat || ''}</p>
                     </div>
                 </div>
                 <div class="card-footer">
                     <a class="btn-sursa" href="${stire.link}" target="_blank" rel="noopener noreferrer nofollow">
-                        Citește pe ${stire.sursa} →
+                        Citește pe ${stire.sursa || 'sursă'} →
                     </a>
                 </div>
             </article>
-        `).join('');
+        `;
     }
+
+    function incarcaUrmatorulLot() {
+        const lista = document.getElementById('lista-stiri');
+        const sentinel = document.getElementById('sentinel');
+
+        if (stiriCurenteFiltrate.length === 0) {
+            lista.innerHTML = '<p>Nicio știre disponibilă încă.</p>';
+            sentinel.textContent = '';
+            return;
+        }
+
+        if (indexCurent >= stiriCurenteFiltrate.length) {
+            sentinel.textContent = `Afișate toate cele ${stiriCurenteFiltrate.length} știri.`;
+            return;
+        }
+
+        const fragment = document.createDocumentFragment();
+        const tempDiv = document.createElement('div');
+        const lot = stiriCurenteFiltrate.slice(indexCurent, indexCurent + LOT_MARIME);
+
+        tempDiv.innerHTML = lot.map(creeazaCardHtml).join('');
+        while (tempDiv.firstElementChild) {
+            fragment.appendChild(tempDiv.firstElementChild);
+        }
+
+        lista.appendChild(fragment);
+        indexCurent += lot.length;
+
+        if (indexCurent >= stiriCurenteFiltrate.length) {
+            sentinel.textContent = `Afișate toate cele ${stiriCurenteFiltrate.length} știri.`;
+        } else {
+            sentinel.textContent = `Afișate ${indexCurent} din ${stiriCurenteFiltrate.length} • Derulează în jos pentru mai multe...`;
+        }
+    }
+
+    function afiseazaStiri(sursaSelectata) {
+        const lista = document.getElementById('lista-stiri');
+        stiriCurenteFiltrate = sursaSelectata === 'Toate'
+            ? toateStirile
+            : toateStirile.filter(s => s.sursa === sursaSelectata);
+
+        indexCurent = 0;
+        lista.innerHTML = '';
+        incarcaUrmatorulLot();
+    }
+
+    function pornesteObserver() {
+        const sentinel = document.getElementById('sentinel');
+        if (!sentinel || !('IntersectionObserver' in window)) return;
+
+        const observer = new IntersectionObserver((entries) => {
+            if (entries[0].isIntersecting && indexCurent < stiriCurenteFiltrate.length) {
+                incarcaUrmatorulLot();
+            }
+        }, { rootMargin: '250px' });
+
+        observer.observe(sentinel);
+    }
+
+    const btnSus = document.getElementById('btnSus');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 300) {
+            btnSus.classList.add('vizibil');
+        } else {
+            btnSus.classList.remove('vizibil');
+        }
+    }, { passive: true });
+
+    btnSus.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
 
     incarcaStiri();
 </script>
