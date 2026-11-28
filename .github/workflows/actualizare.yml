@@ -1,9 +1,9 @@
 name: Actualizare Stiri AI
 
 on:
-  # schedule:
-  #   - cron: '*/10 * * * *'
-  workflow_dispatch:
+  #schedule:
+  #- cron: '*/10 * * * *' # Rulează automat la fiecare 10 de minute (am conectat cloudflare asa ca nu e nevoie )
+  workflow_dispatch:       # Îți permite să îl pornești și manual cu un click
 
 permissions:
   contents: write
@@ -11,8 +11,6 @@ permissions:
 jobs:
   update-news:
     runs-on: ubuntu-latest
-    env:
-      TZ: Europe/Bucharest
     steps:
       - name: Descarcă codul
         uses: actions/checkout@v4
@@ -34,7 +32,7 @@ jobs:
         run: |
           git config --local user.email "bot@github.com"
           git config --local user.name "News Bot"
-          git add stiri.json index.html
+          git add stiri.json
           if ! git diff --quiet || ! git diff --staged --quiet; then
             git commit -m "Actualizare automata stiri"
             git pull --rebase origin main
