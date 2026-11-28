@@ -454,14 +454,9 @@
         const meta = document.createElement('div');
         meta.className = 'meta';
 
-        const badge = document.createElement('span');
-        badge.className = 'badge';
-        badge.textContent = stire.sursa || 'Sursă';
-
         const dataSpan = document.createElement('span');
         dataSpan.textContent = formateazaDataPrietenos(stire.data);
 
-        meta.appendChild(badge);
         meta.appendChild(dataSpan);
 
         const h2 = document.createElement('h2');
