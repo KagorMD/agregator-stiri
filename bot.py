@@ -410,6 +410,3 @@ def ruleaza_bot():
 
 if __name__ == "__main__":
     ruleaza_bot()
-```[cite: 1, 2]
-
-Lipește aici fișierul tău actual `index.html` și îl pregătesc exact pe designul și butoanele tale.
