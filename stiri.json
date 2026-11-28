@@ -1,5 +1,29 @@
 [
   {
+    "titlu": "Bayern Munchen a remizat cu Hamburger SV în Bundesliga",
+    "rezumat": "Echipa Bayern Munchen a terminat la egalitate, scor 0-0, meciul disputat în deplasare împotriva formației Hamburger SV, în etapa a 11-a a campionatului german.",
+    "sursa": "Sport.ro",
+    "link": "https://www.sport.ro/germania/bayern-munchen-inca-un-pas-gresit-in-bundesliga-la-cate-puncte-se-poate-distanta-liderul-borussia-dortmund.html",
+    "imagine": "",
+    "data": "28.11.2026 18:51"
+  },
+  {
+    "titlu": "Zelenski i-a cerut scuze Giorgiei Meloni în urma incidentului din Libia",
+    "rezumat": "Președintele ucrainean Volodimir Zelenski i-a prezentat scuze premierului italian Giorgia Meloni. Gestul vine după tensiunile provocate de un atac ucrainean asupra unor nave rusești în largul Libiei.",
+    "sursa": "Antena 3 CNN",
+    "link": "https://www.antena3.ro/externe/volodimir-zelenski-i-a-prezentat-scuze-giorgiei-meloni-dupa-scandalul-iscat-de-nava-ruseasca-atacata-in-largul-libiei-812998.html",
+    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/11/28/volodimir-zelenski-i-a-prezentat-scuze-giorgiei-meloni-dupa-scandalul-iscat-de-nava-ruseasca-atacata-in-largul-libiei-1123136.jpg",
+    "data": "28.11.2026 18:51"
+  },
+  {
+    "titlu": "Atac cibernetic asupra platformei Cloud One a Forțelor Aeriene americane",
+    "rezumat": "Infrastructura digitală a Forțelor Aeriene ale Statelor Unite a fost ținta unui atac informatic. Incidentul a afectat funcționarea platformei Cloud One și a stârnit îngrijorări privind securitatea militară.",
+    "sursa": "Adevărul",
+    "link": "https://adevarul.ro/stiri-externe/sua/bresa-de-securitate-in-cloud-one-o-2575254.html",
+    "imagine": "https://cdn.adh.reperio.news/image-1/1621444e-7c97-4748-8abc-dfee1218b42d/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "data": "28.11.2026 18:51"
+  },
+  {
     "titlu": "Trei persoane arestate pentru exploatarea minorilor la ferme din Prahova",
     "rezumat": "Trei suspecți au fost reținuți pentru trafic de persoane și minori. Victimele erau forțate să muncească în condiții precare la ferme din județele Prahova și Brașov.",
     "sursa": "DCNews",
@@ -21,14 +45,6 @@
     "sursa": "Playtech",
     "link": "https://playtech.ro/2026/suma-pe-care-olguta-vasilescu-si-claudiu-manda-au-strans-o-in-ziua-nuntii-darul-celor-doi-politicieni-s-a-ridicat-la-sute-de-mii-de-euro/",
     "imagine": "https://playtech.ro/wp-content/uploads/2026/11/Suma-pe-care-Olguta-Vasilescu-si-Claudiu-Manda-au-strans-o-in-ziua-nuntii.-Darul-celor-doi-politicieni-s-a-ridicat-la-sute-de-mii-de-euro-800x450.webp",
-    "data": "28.11.2026 18:41"
-  },
-  {
-    "titlu": "Guvernul pregătește comasarea a peste 400 de comune din România",
-    "rezumat": "Executivul vizează reorganizarea administrativ-teritorială, prioritizând comasarea a 429 de comune cu sub 1.500 de locuitori. Se discută și o posibilă reducere a numărului de județe la nivel național.",
-    "sursa": "Forbes România",
-    "link": "https://www.forbes.ro/romania-pregateste-cea-mai-ampla-reforma-administrativ-teritoriala-din-1968-429-de-comune-sunt-vizate-de-comasare-534348",
-    "imagine": "",
     "data": "28.11.2026 18:41"
   },
   {
@@ -1981,22 +1997,6 @@
     "sursa": "Libertatea",
     "link": "https://www.libertatea.ro/entertainment/cati-bani-a-primit-familia-camataru-pentru-documentarul-realizat-de-codin-maticiuc-si-anghel-damian-p2e6bep",
     "imagine": "https://ocdn.eu/pulscms-transforms/1/e6oktkpTURBXy9iMmNkN2M0MjZlMWM4YmMxNDFiYjJjYWI2ZDE4YWNkMC5qcGeRlQMAB80EsM0Cow",
-    "data": "28.11.2026 11:31"
-  },
-  {
-    "titlu": "Investigație privind traseul banilor furați de la români prin scheme financiare",
-    "rezumat": "O investigație recentă a urmărit banii pierduți de cetățeni în escrocherii financiare. Fondurile au ajuns prin bancomate crypto pe o bursă offshore.",
-    "sursa": "Snoop",
-    "link": "https://snoop.ro/am-urmarit-banii-furati-de-la-romani-prin-fraude-cu-ai-si-am-ajuns-la-instrumentele-escrocilor/",
-    "imagine": "",
-    "data": "28.11.2026 11:31"
-  },
-  {
-    "titlu": "Platforma Cloud One a Forțelor Aeriene ale SUA, piratată de hackeri",
-    "rezumat": "Atacatorii cibernetici au compromis platforma Cloud One a aviației americane. Incidentul a expus potențial date sensibile despre personalul militar și operațiuni.",
-    "sursa": "Aktual24",
-    "link": "https://www.aktual24.ro/hackerii-au-spart-platforma-emblematica-cloud-one-a-fortelor-aeriene-ale-sua/",
-    "imagine": "https://cdn.aktual24.ro/wp-content/uploads/2023/09/f-35-1024x576.jpg",
     "data": "28.11.2026 11:31"
   }
 ]
