@@ -217,7 +217,7 @@ def proceseaza_lot_ai(articole_brute):
                                 if rezumat_ai:
                                     rezumate_map[idx] = rezumat_ai
                         if rezumate_map:
-                            print(f"    [OK] Lot de {len(pregatite)} știri rezumat cu {model_nume} (titlurile originale păstrate).")
+                            print(f"    [OK] Lot de {len(pregatite)} știri rezumat cu {model_nume}.")
                             break
             except Exception as e:
                 mesaj = str(e)
@@ -230,7 +230,7 @@ def proceseaza_lot_ai(articole_brute):
             break
 
     if not rezumate_map:
-        print("    [FALLBACK] Niciun model nu a răspuns; folosesc descrierile din RSS și titlurile originale.")
+        print("    [FALLBACK] Niciun model nu a răspuns; folosesc descrierile din RSS.")
 
     return [
         (item["titlu_original"], rezumate_map.get(i, item["rezumat_fb"]))
@@ -397,22 +397,19 @@ def ruleaza_bot():
             })
 
     toate_stirile = (stiri_noi + stiri_existente)[:MAX_STIRI]
-    s_au_schimbat_stirile = bool(stiri_noi or len(toate_stirile) != len(stiri_existente))
 
-    if s_au_schimbat_stirile:
+    if stiri_noi or len(toate_stirile) != len(stiri_existente):
         with open(FISIER_STIRI, "w", encoding="utf-8") as f:
             json.dump(toate_stirile, f, ensure_ascii=False, indent=2)
         print(f"Salvat {FISIER_STIRI}: {len(stiri_noi)} știri noi (surse verificate: {surse_verificate}), {len(toate_stirile)} total.")
     else:
         print(f"Nicio știre nouă găsită după {surse_verificate} surse verificate.")
 
-    data_afisata = (
-        toate_stirile[0].get("data")
-        if toate_stirile and toate_stirile[0].get("data")
-        else data_curenta
-    )
-    actualizeaza_index_html(toate_stirile, ultima_actualizare=data_afisata)
+    actualizeaza_index_html(toate_stirile, ultima_actualizare=data_curenta)
 
 
 if __name__ == "__main__":
     ruleaza_bot()
+```[cite: 1, 2]
+
+Lipește aici fișierul tău actual `index.html` și îl pregătesc exact pe designul și butoanele tale.
