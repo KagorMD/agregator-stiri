@@ -4,11 +4,12 @@ import os
 import random
 import re
 import time
-from datetime import datetime
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from urllib.parse import urlparse
 import feedparser
 from google import genai
-
+FUS_SITE = ZoneInfo("Europe/Chisinau")
 # 1. Lista surselor RSS
 SURSE_RSS = [
     {"nume": "Digi24", "url": "https://www.digi24.ro/rss"},
@@ -276,9 +277,23 @@ def extrage_imagine(entry):
             return href
     return ""
 
+def formateaza_data_ssr(valoare_data):
+    if not valoare_data:
+        return ""
+    try:
+        dt = datetime.fromisoformat(str(valoare_data).replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        dt_local = dt.astimezone(FUS_SITE)
+        return dt_local.strftime("%d.%m.%Y %H:%M")
+    except Exception:
+        return str(valoare_data)
+
 def construieste_card_html(stire):
     sursa = html.escape(str(stire.get("sursa") or "Sursă"))
-    data_str = html.escape(str(stire.get("data") or ""))
+    data_raw = str(stire.get("data") or "")
+    data_afisata = html.escape(formateaza_data_ssr(data_raw))
+    data_attr = html.escape(data_raw, quote=True)
     titlu = html.escape(str(stire.get("titlu") or ""))
     rezumat = html.escape(str(stire.get("rezumat") or ""))
 
@@ -299,7 +314,7 @@ def construieste_card_html(stire):
         f'<div>'
         f'{img_html}'
         f'<div class="card-body">'
-        f'<div class="meta"><span class="badge">{sursa}</span><span>{data_str}</span></div>'
+        f'<div class="meta"><span class="badge">{sursa}</span><span data-data-iso="{data_attr}">{data_afisata}</span></div>'
         f'<h2>{titlu}</h2>'
         f'<p>{rezumat}</p>'
         f'</div>'
@@ -403,7 +418,9 @@ def ruleaza_bot():
             })
             linkuri_existente.add(link)
 
-    data_curenta = datetime.now().strftime("%d.%m.%Y %H:%M")
+    acum_utc = datetime.now(timezone.utc)
+    data_iso_utc = acum_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
+    data_curenta = acum_utc.astimezone(FUS_SITE).strftime("%d.%m.%Y %H:%M")
     stiri_noi = []
     if canditate_noi:
         rezultate_ai = proceseaza_lot_ai(canditate_noi)
@@ -414,7 +431,7 @@ def ruleaza_bot():
                 "sursa": cand["sursa"],
                 "link": cand["link"],
                 "imagine": cand["imagine"],
-                "data": data_curenta
+                "data": data_iso_utc
             })
 
     toate_stirile = (stiri_noi + stiri_existente)[:MAX_STIRI]
