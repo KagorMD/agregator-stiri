@@ -291,11 +291,12 @@ def formateaza_data_ssr(valoare_data):
 
 def construieste_card_html(stire):
     sursa = html.escape(str(stire.get("sursa") or "Sursă"))
+    titlu = html.escape(str(stire.get("titlu") or ""))
+    rezumat = html.escape(str(stire.get("rezumat") or ""))
+
     data_raw = str(stire.get("data") or "")
     data_afisata = html.escape(formateaza_data_ssr(data_raw))
     data_attr = html.escape(data_raw, quote=True)
-    titlu = html.escape(str(stire.get("titlu") or ""))
-    rezumat = html.escape(str(stire.get("rezumat") or ""))
 
     imagine_raw = str(stire.get("imagine") or "").strip()
     img_html = ""
@@ -314,7 +315,7 @@ def construieste_card_html(stire):
         f'<div>'
         f'{img_html}'
         f'<div class="card-body">'
-        f'<div class="meta"><span class="badge">{sursa}</span><span data-data-iso="{data_attr}">{data_afisata}</span></div>'
+        f'<div class="meta"><span data-data-iso="{data_attr}">{data_afisata}</span></div>'
         f'<h2>{titlu}</h2>'
         f'<p>{rezumat}</p>'
         f'</div>'
