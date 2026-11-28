@@ -19,7 +19,7 @@ SURSE_RSS = [
     {"nume": "Observator News", "url": "https://observatornews.ro/rss"},
     {"nume": "Antena 3 CNN", "url": "https://www.antena3.ro/rss"},
     {"nume": "Euronews România", "url": "https://www.euronews.ro/rss"},
-    {"nume": "Europa Liberă România", "url": "https://romania.europalibera.org/api/z$q$ pe_t$q"},
+    {"nume": "Europa Liberă România", "url": "https://romania.europalibera.org/api/z$q$pe_t$q"},
     {"nume": "Mediafax", "url": "https://www.mediafax.ro/rss"},
     {"nume": "Agerpres", "url": "https://www.agerpres.ro/rss"},
     {"nume": "News.ro", "url": "https://www.news.ro/rss"},
@@ -252,4 +252,165 @@ def extrage_imagine(entry):
 def construieste_card_stire_html(stire):
     titlu = html.escape(str(stire.get("titlu") or "Fără titlu"))
     rezumat = html.escape(str(stire.get("rezumat") or ""))
-    sursa = html.escape(str(
+    sursa = html.escape(str(stire.get("sursa") or "Sursă externă"))
+    data = html.escape(str(stire.get("data") or ""))
+    link_brut = str(stire.get("link") or "#").strip()
+    link = html.escape(link_brut if link_brut.startswith(("http://", "https://")) else "#", quote=True)
+
+    img_bruta = str(stire.get("imagine") or "").strip()
+    img_html = ""
+    if img_bruta.startswith(("http://", "https://")):
+        img_url = html.escape(img_bruta, quote=True)
+        img_html = (
+            f'\n    <div class="stire-media">'
+            f'<img src="{img_url}" alt="{titlu}" loading="lazy" referrerpolicy="no-referrer">'
+            f'</div>'
+        )
+
+    meta_data = f'<span class="stire-data">{data}</span>' if data else ""
+
+    return (
+        f'<article class="stire-card">{img_html}\n'
+        f'  <div class="stire-continut">\n'
+        f'    <div class="stire-meta">\n'
+        f'      <span class="stire-sursa">{sursa}</span>\n'
+        f'      {meta_data}\n'
+        f'    </div>\n'
+        f'    <h2 class="stire-titlu"><a href="{link}" target="_blank" rel="noopener noreferrer">{titlu}</a></h2>\n'
+        f'    <p class="stire-rezumat">{rezumat}</p>\n'
+        f'    <a class="stire-link" href="{link}" target="_blank" rel="noopener noreferrer">Citește pe {sursa} →</a>\n'
+        f'  </div>\n'
+        f'</article>'
+    )
+
+
+def inlocuieste_intre_marcaje(continut, start_marker, end_marker, nou_continut):
+    pattern = re.compile(
+        rf"({re.escape(start_marker)})(.*?)({re.escape(end_marker)})",
+        flags=re.DOTALL,
+    )
+    if not pattern.search(continut):
+        raise ValueError(f"Lipsesc marcajele {start_marker} / {end_marker} în {FISIER_INDEX}.")
+    return pattern.sub(rf"\1{nou_continut}\3", continut, count=1)
+
+
+def actualizeaza_index_html(stiri, ultima_actualizare=None):
+    if not os.path.exists(FISIER_INDEX):
+        print(f"[WARN] {FISIER_INDEX} nu există; sar peste actualizarea HTML.")
+        return
+
+    with open(FISIER_INDEX, "r", encoding="utf-8") as f:
+        html_curent = f.read()
+
+    if not ultima_actualizare:
+        ultima_actualizare = datetime.now().strftime("%d.%m.%Y %H:%M")
+
+    if stiri:
+        carduri_html = "\n".join(construieste_card_stire_html(s) for s in stiri)
+        bloc_stiri = f"\n{carduri_html}\n"
+    else:
+        bloc_stiri = '\n<p class="stiri-goale">Nu există știri disponibile momentan.</p>\n'
+
+    text_actualizare = f"Ultima actualizare: {html.escape(ultima_actualizare)}"
+
+    html_nou = inlocuieste_intre_marcaje(
+        html_curent, "<!-- START_STIRI -->", "<!-- END_STIRI -->", bloc_stiri
+    )
+    html_nou = inlocuieste_intre_marcaje(
+        html_nou, "<!-- START_ACTUALIZARE -->", "<!-- END_ACTUALIZARE -->", text_actualizare
+    )
+
+    with open(FISIER_INDEX, "w", encoding="utf-8") as f:
+        f.write(html_nou)
+
+    print(f"Actualizat {FISIER_INDEX} cu {len(stiri)} știri (ultima actualizare: {ultima_actualizare}).")
+
+
+def ruleaza_bot():
+    stiri_existente = incarca_stiri_existente()
+    linkuri_existente = {s.get("link", "") for s in stiri_existente if s.get("link")}
+    canditate_noi = []
+
+    surse_amestecate = list(SURSE_RSS)
+    random.shuffle(surse_amestecate)
+    surse_verificate = 0
+
+    for sursa in surse_amestecate:
+        if len(canditate_noi) >= MAX_STIRI_PER_RULARE:
+            print(f"Am găsit {len(canditate_noi)} știri noi (limita per rulare: {MAX_STIRI_PER_RULARE}).")
+            break
+
+        if surse_verificate >= MAX_SURSE_VERIFICATE:
+            print(f"Am atins limita de {MAX_SURSE_VERIFICATE} surse verificate în această rulare; continui la următoarea.")
+            break
+
+        surse_verificate += 1
+        print(f"[{surse_verificate}/{MAX_SURSE_VERIFICATE}] Verific sursa: {sursa['nume']}...")
+
+        try:
+            feed = feedparser.parse(sursa["url"])
+        except Exception as e:
+            print(f"  -> Eroare la citirea feed-ului {sursa['nume']}: {e}")
+            continue
+
+        for entry in feed.entries[:1]:
+            if len(canditate_noi) >= MAX_STIRI_PER_RULARE:
+                break
+
+            link = (entry.get("link") or "").strip()
+            if not link or link in linkuri_existente:
+                continue
+
+            titlu = curata_html(entry.get("title", "Fără titlu")) or "Fără titlu"
+            descriere_bruta = entry.get("summary") or entry.get("description") or ""
+            descriere_curata = curata_html(descriere_bruta)
+
+            if este_reclama(titlu, descriere_curata, link):
+                print(f"  -> Sar peste reclamă: {titlu[:55]}...")
+                linkuri_existente.add(link)
+                continue
+
+            print(f"  -> Adaug în lot: {titlu[:55]}...")
+            canditate_noi.append({
+                "titlu_initial": titlu,
+                "descriere": descriere_curata,
+                "sursa": sursa["nume"],
+                "link": link,
+                "imagine": extrage_imagine(entry),
+            })
+            linkuri_existente.add(link)
+
+    data_curenta = datetime.now().strftime("%d.%m.%Y %H:%M")
+    stiri_noi = []
+    if canditate_noi:
+        rezultate_ai = proceseaza_lot_ai(canditate_noi)
+        for cand, (titlu_final, rezumat_final) in zip(canditate_noi, rezultate_ai):
+            stiri_noi.append({
+                "titlu": titlu_final,
+                "rezumat": rezumat_final,
+                "sursa": cand["sursa"],
+                "link": cand["link"],
+                "imagine": cand["imagine"],
+                "data": data_curenta,
+            })
+
+    toate_stirile = (stiri_noi + stiri_existente)[:MAX_STIRI]
+    s_au_schimbat_stirile = bool(stiri_noi or len(toate_stirile) != len(stiri_existente))
+
+    if s_au_schimbat_stirile:
+        with open(FISIER_STIRI, "w", encoding="utf-8") as f:
+            json.dump(toate_stirile, f, ensure_ascii=False, indent=2)
+        print(f"Salvat {FISIER_STIRI}: {len(stiri_noi)} știri noi (surse verificate: {surse_verificate}), {len(toate_stirile)} total.")
+    else:
+        print(f"Nicio știre nouă găsită după {surse_verificate} surse verificate.")
+
+    data_afisata = (
+        toate_stirile[0].get("data")
+        if toate_stirile and toate_stirile[0].get("data")
+        else data_curenta
+    )
+    actualizeaza_index_html(toate_stirile, ultima_actualizare=data_afisata)
+
+
+if __name__ == "__main__":
+    ruleaza_bot()
