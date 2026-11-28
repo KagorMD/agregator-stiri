@@ -168,21 +168,21 @@ def pregateste_titlu_si_fallback(titlu_initial, descriere, nume_sursa):
 
 
 def proceseaza_lot_ai(articole_brute):
-    """Trimite toate știrile noi (până la 10) într-un singur apel AI și întoarce (titlu, rezumat) pentru fiecare."""
+    """Păstrează titlul original din sursă și folosește AI doar pentru rezumat."""
     pregatite = []
     for art in articole_brute:
-        titlu_curat, rezumat_fb = pregateste_titlu_si_fallback(
+        titlu_original, rezumat_fb = pregateste_titlu_si_fallback(
             art["titlu_initial"], art["descriere"], art["sursa"]
         )
         pregatite.append({
             "sursa": art["sursa"],
-            "titlu_curat": titlu_curat,
+            "titlu_original": titlu_original,
             "descriere": art["descriere"],
             "rezumat_fb": rezumat_fb,
         })
 
     elemente_text = "\n".join(
-        f'- index: {i}, sursa: "{item["sursa"]}", titlu_initial: "{item["titlu_curat"]}", text: "{item["descriere"][:350]}"'
+        f'- index: {i}, sursa: "{item["sursa"]}", titlu_original: "{item["titlu_original"]}", text: "{item["descriere"][:350]}"'
         for i, item in enumerate(pregatite)
     )
 
@@ -191,11 +191,11 @@ def proceseaza_lot_ai(articole_brute):
         "Generează un răspuns STRICT în format JSON valid (o listă de obiecte), fără text extra sau ```json.\n"
         "Fiecare obiect din listă trebuie să aibă cheile:\n"
         '- "index": numărul întreg al știrii din intrare\n'
-        '- "titlu": titlu nou, clar și informativ (max 10-12 cuvinte), în limba română, NICIODATĂ identic cu numele sursei\n'
         '- "rezumat": rezumatul știrii în maxim 2-3 propoziții scurte și obiective, în limba română\n\n'
         f"Știri:\n{elemente_text}"
     )
 
+    rezumate_map = {}
     for model_nume in MODELE_GEMINI:
         for incercare in range(1, MAX_INCERCARI_PER_MODEL + 1):
             try:
@@ -208,23 +208,17 @@ def proceseaza_lot_ai(articole_brute):
                     brut_json = re.sub(r"^```(?:json)?\s*|\s*```$", "", brut, flags=re.IGNORECASE).strip()
                     lista_ai = json.loads(brut_json)
                     if isinstance(lista_ai, list):
-                        rezultate_map = {}
                         for elem in lista_ai:
                             if not isinstance(elem, dict) or not isinstance(elem.get("index"), int):
                                 continue
                             idx = elem["index"]
                             if 0 <= idx < len(pregatite):
-                                sursa_item = pregatite[idx]["sursa"]
-                                titlu_ai = curata_html(str(elem.get("titlu", ""))).strip()
                                 rezumat_ai = curata_html(str(elem.get("rezumat", ""))).strip()
-                                if titlu_ai and titlu_ai.lower() != sursa_item.strip().lower() and rezumat_ai:
-                                    rezultate_map[idx] = (titlu_ai, rezumat_ai)
-                        if rezultate_map:
-                            print(f"    [OK] Lot de {len(pregatite)} știri procesat într-o singură cerere cu {model_nume} ({len(rezultate_map)} actualizate cu AI).")
-                            return [
-                                rezultate_map.get(i, (item["titlu_curat"], item["rezumat_fb"]))
-                                for i, item in enumerate(pregatite)
-                            ]
+                                if rezumat_ai:
+                                    rezumate_map[idx] = rezumat_ai
+                        if rezumate_map:
+                            print(f"    [OK] Lot de {len(pregatite)} știri rezumat cu {model_nume} (titlurile originale păstrate).")
+                            break
             except Exception as e:
                 mesaj = str(e)
                 print(f"    [WARN] Model {model_nume} (încercarea {incercare}/{MAX_INCERCARI_PER_MODEL}): {mesaj[:160]}")
@@ -232,9 +226,16 @@ def proceseaza_lot_ai(articole_brute):
                     time.sleep(PAUZA_RETRY_SEC)
                     continue
                 break
+        if rezumate_map:
+            break
 
-    print("    [FALLBACK] Niciun model nu a răspuns pentru lot; păstrez titlurile și descrierile din RSS.")
-    return [(item["titlu_curat"], item["rezumat_fb"]) for item in pregatite]
+    if not rezumate_map:
+        print("    [FALLBACK] Niciun model nu a răspuns; folosesc descrierile din RSS și titlurile originale.")
+
+    return [
+        (item["titlu_original"], rezumate_map.get(i, item["rezumat_fb"]))
+        for i, item in enumerate(pregatite)
+    ]
 
 
 def extrage_imagine(entry):
@@ -263,8 +264,9 @@ def construieste_card_stire_html(stire):
         img_url = html.escape(img_bruta, quote=True)
         img_html = (
             f'\n    <div class="stire-media">'
+            f'<a href="{link}" target="_blank" rel="noopener noreferrer">'
             f'<img src="{img_url}" alt="{titlu}" loading="lazy" referrerpolicy="no-referrer">'
-            f'</div>'
+            f'</a></div>'
         )
 
     meta_data = f'<span class="stire-data">{data}</span>' if data else ""
@@ -384,9 +386,9 @@ def ruleaza_bot():
     stiri_noi = []
     if canditate_noi:
         rezultate_ai = proceseaza_lot_ai(canditate_noi)
-        for cand, (titlu_final, rezumat_final) in zip(canditate_noi, rezultate_ai):
+        for cand, (titlu_original, rezumat_final) in zip(canditate_noi, rezultate_ai):
             stiri_noi.append({
-                "titlu": titlu_final,
+                "titlu": titlu_original,
                 "rezumat": rezumat_final,
                 "sursa": cand["sursa"],
                 "link": cand["link"],
