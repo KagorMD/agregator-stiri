@@ -1,9 +1,11 @@
+import html
 import json
 import os
 import random
 import re
 import time
 from datetime import datetime
+from urllib.parse import urlparse
 import feedparser
 from google import genai
 
@@ -82,7 +84,9 @@ SURSE_RSS = [
 ]
 
 FISIER_STIRI = "stiri.json"
+FISIER_HTML = "index.html"
 MAX_STIRI = 250               # Câte știri păstrăm pe site
+MAX_STIRI_SSR = 24            # Câte știri injectăm direct în HTML pentru Google (SEO)
 MAX_STIRI_PER_RULARE = 10     # Caută până găsește maximum 10 știri noi per rulare
 MAX_SURSE_VERIFICATE = 15   # Se oprește din căutat după maximum 15 surse verificate
 
@@ -142,6 +146,18 @@ def curata_html(text):
 def este_reclama(titlu, descriere, link):
     text_complet = f"{titlu} {descriere} {link}".lower()
     return any(cuvant in text_complet for cuvant in CUVINTE_RECLAME)
+
+def este_url_sigur(url, permite_relativ=False):
+    if not url or not isinstance(url, str):
+        return False
+    trimmed = url.strip()
+    if permite_relativ and trimmed.startswith("/") and not trimmed.startswith("//"):
+        return True
+    try:
+        parsed = urlparse(trimmed)
+        return parsed.scheme in ("http", "https") and bool(parsed.netloc)
+    except Exception:
+        return False
 
 def incarca_stiri_existente():
     if os.path.exists(FISIER_STIRI):
@@ -260,6 +276,78 @@ def extrage_imagine(entry):
             return href
     return ""
 
+def construieste_card_html(stire):
+    sursa = html.escape(str(stire.get("sursa") or "Sursă"))
+    data_str = html.escape(str(stire.get("data") or ""))
+    titlu = html.escape(str(stire.get("titlu") or ""))
+    rezumat = html.escape(str(stire.get("rezumat") or ""))
+
+    imagine_raw = str(stire.get("imagine") or "").strip()
+    img_html = ""
+    if este_url_sigur(imagine_raw, permite_relativ=True):
+        img_src = html.escape(imagine_raw, quote=True)
+        img_html = (
+            f'<img src="{img_src}" alt="" loading="lazy" decoding="async" '
+            f'onerror="this.style.display=\'none\'">'
+        )
+
+    link_raw = str(stire.get("link") or "").strip()
+    link_href = html.escape(link_raw, quote=True) if este_url_sigur(link_raw, permite_relativ=False) else "#"
+
+    return (
+        f'<article class="card">'
+        f'<div>'
+        f'{img_html}'
+        f'<div class="card-body">'
+        f'<div class="meta"><span class="badge">{sursa}</span><span>{data_str}</span></div>'
+        f'<h2>{titlu}</h2>'
+        f'<p>{rezumat}</p>'
+        f'</div>'
+        f'</div>'
+        f'<div class="card-footer">'
+        f'<a class="btn-sursa" href="{link_href}" target="_blank" rel="noopener noreferrer nofollow">Citește pe {sursa} →</a>'
+        f'</div>'
+        f'</article>'
+    )
+
+def injecteaza_in_index_html(toate_stirile, data_actualizare):
+    if not os.path.exists(FISIER_HTML):
+        print(f"    [WARN] Nu am găsit {FISIER_HTML} pentru injectare HTML.")
+        return
+
+    with open(FISIER_HTML, "r", encoding="utf-8") as f:
+        continut_html = f.read()
+
+    start_stiri = "<!-- START_STIRI -->"
+    end_stiri = "<!-- END_STIRI -->"
+    if start_stiri not in continut_html or end_stiri not in continut_html:
+        print(f"    [WARN] Marcajele {start_stiri} / {end_stiri} lipsesc din {FISIER_HTML}.")
+        return
+
+    stiri_ssr = toate_stirile[:MAX_STIRI_SSR]
+    cards_html = "".join(construieste_card_html(s) for s in stiri_ssr) if stiri_ssr else "<p>Nicio știre disponibilă încă.</p>"
+
+    pattern_stiri = re.compile(
+        rf"({re.escape(start_stiri)}).*?({re.escape(end_stiri)})",
+        flags=re.DOTALL,
+    )
+    continut_nou = pattern_stiri.sub(rf"\g<1>{cards_html}\g<2>", continut_html, count=1)
+
+    start_upd = "<!-- START_ACTUALIZARE -->"
+    end_upd = "<!-- END_ACTUALIZARE -->"
+    if start_upd in continut_nou and end_upd in continut_nou:
+        text_upd = html.escape(f"Actualizat la {data_actualizare}")
+        pattern_upd = re.compile(
+            rf"({re.escape(start_upd)}).*?({re.escape(end_upd)})",
+            flags=re.DOTALL,
+        )
+        continut_nou = pattern_upd.sub(rf"\g<1>{text_upd}\g<2>", continut_nou, count=1)
+
+    with open(FISIER_HTML, "w", encoding="utf-8") as f:
+        f.write(continut_nou)
+
+    print(f"    [OK] Injectat {len(stiri_ssr)} știri și data '{data_actualizare}' în {FISIER_HTML}.")
+
 def ruleaza_bot():
     stiri_existente = incarca_stiri_existente()
     linkuri_existente = {s.get("link", "") for s in stiri_existente if s.get("link")}
@@ -315,10 +403,10 @@ def ruleaza_bot():
             })
             linkuri_existente.add(link)
 
+    data_curenta = datetime.now().strftime("%d.%m.%Y %H:%M")
     stiri_noi = []
     if canditate_noi:
         rezultate_ai = proceseaza_lot_ai(canditate_noi)
-        data_curenta = datetime.now().strftime("%d.%m.%Y %H:%M")
         for cand, (titlu_final, rezumat_final) in zip(canditate_noi, rezultate_ai):
             stiri_noi.append({
                 "titlu": titlu_final,
@@ -337,6 +425,8 @@ def ruleaza_bot():
         print(f"Salvat {FISIER_STIRI}: {len(stiri_noi)} știri noi (surse verificate: {surse_verificate}), {len(toate_stirile)} total.")
     else:
         print(f"Nicio știre nouă găsită după {surse_verificate} surse verificate.")
+
+    injecteaza_in_index_html(toate_stirile, data_curenta)
 
 if __name__ == "__main__":
     ruleaza_bot()
