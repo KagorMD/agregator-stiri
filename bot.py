@@ -1,3 +1,4 @@
+import html
 import json
 import os
 import random
@@ -55,7 +56,7 @@ SURSE_RSS = [
     {"nume": "Business Magazin", "url": "https://www.businessmagazin.ro/rss"},
     {"nume": "Gazeta Sporturilor", "url": "https://www.gsp.ro/rss"},
     {"nume": "Digi Sport", "url": "https://www.digisport.ro/rss"},
-    {"nume": "ProSport", "url": "https://www.prosport.ro/feed"},
+    {"nume": "ProSport", "url": "https://www.prosport.ro/rss"},
     {"nume": "Fanatik", "url": "https://www.fanatik.ro/feed"},
     {"nume": "Golazo.ro", "url": "https://golazo.ro/rss"},
     {"nume": "iAMsport.ro", "url": "https://iamsport.ro/rss"},
@@ -76,12 +77,13 @@ SURSE_RSS = [
     {"nume": "Ziarul de Iași", "url": "https://www.ziaruldeiasi.ro/rss"},
     {"nume": "Turnul Sfatului", "url": "https://www.turnulsfatului.ro/rss"},
     {"nume": "TION", "url": "https://www.tion.ro/feed/"},
-    {"nume": "BIHOREANUL ", "url": "https://www.ebihoreanul.ro/rss"},
+    {"nume": "BIHOREANUL", "url": "https://www.ebihoreanul.ro/rss"},
     {"nume": "Ziua de Constanța", "url": "https://www.ziuaconstanta.ro/rss"},
-    {"nume": "BizBrașov", "url": "https://www.bizbrasov.ro/feed/"}
+    {"nume": "BizBrașov", "url": "https://www.bizbrasov.ro/feed/"},
 ]
 
 FISIER_STIRI = "stiri.json"
+FISIER_INDEX = "index.html"
 MAX_STIRI = 250               # Câte știri păstrăm pe site
 MAX_STIRI_PER_RULARE = 10     # Caută până găsește maximum 10 știri noi per rulare
 MAX_SURSE_VERIFICATE = 15   # Se oprește din căutat după maximum 15 surse verificate
@@ -91,47 +93,24 @@ MODELE_GEMINI = [
     "gemini-3.1-flash-lite",
     "gemini-3.5-flash-lite",
     "gemini-3.6-flash",
-    "gemini-3.8-flash"
+    "gemini-3.8-flash",
 ]
-
 MAX_INCERCARI_PER_MODEL = 1   # O încercare pe model, apoi sare imediat la următorul
 PAUZA_RETRY_SEC = 2           # Pauză scurtă (secunde) între reîncercări
 
 CUVINTE_RECLAME = [
-    "advertorial",
-    "sponsorizat",
-    "publicitate",
-    "parteneriat",
-    "concurs",
-    "cod promo",
-    "cod promotional",
-    "cod promoțional",
-    "oferta speciala",
-    "ofertă specială",
-    "oferte speciale",
-    "reducere",
-    "reduceri",
-    "cazinou",
-    "casino",
-    "pariuri",
-    "rotiri gratuite",
-    "bonus fara depunere",
-    "bonus fără depunere",
-    "free spins",
-    "jackpot",
-    "promo",
-    "/advertorial",
-    "/sponsorizat",
-    "/promo",
-    "/publicitate",
-    "utm_source=advertorial",
-    "utm_medium=cpc",
-    "utm_medium=affiliate",
-    "continut-platit"
+    "advertorial", "sponsorizat", "publicitate", "parteneriat", "concurs",
+    "cod promo", "cod promotional", "cod promoțional", "oferta speciala",
+    "ofertă specială", "oferte speciale", "reducere", "reduceri", "cazinou",
+    "casino", "pariuri", "rotiri gratuite", "bonus fara depunere",
+    "bonus fără depunere", "free spins", "jackpot", "promo", "/advertorial",
+    "/sponsorizat", "/promo", "/publicitate", "utm_source=advertorial",
+    "utm_medium=cpc", "utm_medium=affiliate", "continut-platit",
 ]
 
 # Inițializare client Gemini
 client = genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))
+
 
 def curata_html(text):
     if not text:
@@ -139,9 +118,11 @@ def curata_html(text):
     text_fara_taguri = re.sub(r"<[^>]+>", " ", text)
     return re.sub(r"\s+", " ", text_fara_taguri).strip()
 
+
 def este_reclama(titlu, descriere, link):
     text_complet = f"{titlu} {descriere} {link}".lower()
     return any(cuvant in text_complet for cuvant in CUVINTE_RECLAME)
+
 
 def incarca_stiri_existente():
     if os.path.exists(FISIER_STIRI):
@@ -154,20 +135,25 @@ def incarca_stiri_existente():
                         if not este_reclama(
                             s.get("titlu", ""),
                             s.get("rezumat", ""),
-                            s.get("link", "")
+                            s.get("link", ""),
                         )
                     ]
             except json.JSONDecodeError:
                 return []
     return []
 
+
 def este_eroare_temporara_sau_model(mesaj_eroare):
     text = mesaj_eroare.lower()
-    return any(cod in text for cod in [
-        "503", "unavailable", "high demand",
-        "429", "resource_exhausted", "too many requests",
-        "404", "not_found", "not found"
-    ])
+    return any(
+        cod in text
+        for cod in [
+            "503", "unavailable", "high demand", "429",
+            "resource_exhausted", "too many requests", "404",
+            "not_found", "not found",
+        ]
+    )
+
 
 def pregateste_titlu_si_fallback(titlu_initial, descriere, nume_sursa):
     titlu_curat = curata_html(titlu_initial).strip()
@@ -180,23 +166,24 @@ def pregateste_titlu_si_fallback(titlu_initial, descriere, nume_sursa):
     rezumat_fallback = descriere[:220] + "..." if len(descriere) > 220 else descriere
     return titlu_curat, rezumat_fallback
 
+
 def proceseaza_lot_ai(articole_brute):
     """Trimite toate știrile noi (până la 10) într-un singur apel AI și întoarce (titlu, rezumat) pentru fiecare."""
-    pregătite = []
+    pregatite = []
     for art in articole_brute:
         titlu_curat, rezumat_fb = pregateste_titlu_si_fallback(
             art["titlu_initial"], art["descriere"], art["sursa"]
         )
-        pregătite.append({
+        pregatite.append({
             "sursa": art["sursa"],
             "titlu_curat": titlu_curat,
             "descriere": art["descriere"],
-            "rezumat_fb": rezumat_fb
+            "rezumat_fb": rezumat_fb,
         })
 
     elemente_text = "\n".join(
         f'- index: {i}, sursa: "{item["sursa"]}", titlu_initial: "{item["titlu_curat"]}", text: "{item["descriere"][:350]}"'
-        for i, item in enumerate(pregătite)
+        for i, item in enumerate(pregatite)
     )
 
     prompt = (
@@ -226,17 +213,17 @@ def proceseaza_lot_ai(articole_brute):
                             if not isinstance(elem, dict) or not isinstance(elem.get("index"), int):
                                 continue
                             idx = elem["index"]
-                            if 0 <= idx < len(pregătite):
-                                sursa_item = pregătite[idx]["sursa"]
+                            if 0 <= idx < len(pregatite):
+                                sursa_item = pregatite[idx]["sursa"]
                                 titlu_ai = curata_html(str(elem.get("titlu", ""))).strip()
                                 rezumat_ai = curata_html(str(elem.get("rezumat", ""))).strip()
                                 if titlu_ai and titlu_ai.lower() != sursa_item.strip().lower() and rezumat_ai:
                                     rezultate_map[idx] = (titlu_ai, rezumat_ai)
                         if rezultate_map:
-                            print(f"    [OK] Lot de {len(pregătite)} știri procesat într-o singură cerere cu {model_nume} ({len(rezultate_map)} actualizate cu AI).")
+                            print(f"    [OK] Lot de {len(pregatite)} știri procesat într-o singură cerere cu {model_nume} ({len(rezultate_map)} actualizate cu AI).")
                             return [
                                 rezultate_map.get(i, (item["titlu_curat"], item["rezumat_fb"]))
-                                for i, item in enumerate(pregătite)
+                                for i, item in enumerate(pregatite)
                             ]
             except Exception as e:
                 mesaj = str(e)
@@ -247,7 +234,8 @@ def proceseaza_lot_ai(articole_brute):
                 break
 
     print("    [FALLBACK] Niciun model nu a răspuns pentru lot; păstrez titlurile și descrierile din RSS.")
-    return [(item["titlu_curat"], item["rezumat_fb"]) for item in pregătite]
+    return [(item["titlu_curat"], item["rezumat_fb"]) for item in pregatite]
+
 
 def extrage_imagine(entry):
     if "media_content" in entry and len(entry.media_content) > 0:
@@ -260,12 +248,89 @@ def extrage_imagine(entry):
             return href
     return ""
 
+
+def construieste_card_stire_html(stire):
+    titlu = html.escape(str(stire.get("titlu") or "Fără titlu"))
+    rezumat = html.escape(str(stire.get("rezumat") or ""))
+    sursa = html.escape(str(stire.get("sursa") or "Sursă externă"))
+    data = html.escape(str(stire.get("data") or ""))
+    link_brut = str(stire.get("link") or "#").strip()
+    link = html.escape(link_brut if link_brut.startswith(("http://", "https://")) else "#", quote=True)
+
+    img_bruta = str(stire.get("imagine") or "").strip()
+    img_html = ""
+    if img_bruta.startswith(("http://", "https://")):
+        img_url = html.escape(img_bruta, quote=True)
+        img_html = (
+            f'\n    <div class="stire-media">'
+            f'<img src="{img_url}" alt="{titlu}" loading="lazy" referrerpolicy="no-referrer">'
+            f'</div>'
+        )
+
+    meta_data = f'<span class="stire-data">{data}</span>' if data else ""
+
+    return (
+        f'<article class="stire-card">{img_html}\n'
+        f'  <div class="stire-continut">\n'
+        f'    <div class="stire-meta">\n'
+        f'      <span class="stire-sursa">{sursa}</span>\n'
+        f'      {meta_data}\n'
+        f'    </div>\n'
+        f'    <h2 class="stire-titlu"><a href="{link}" target="_blank" rel="noopener noreferrer">{titlu}</a></h2>\n'
+        f'    <p class="stire-rezumat">{rezumat}</p>\n'
+        f'    <a class="stire-link" href="{link}" target="_blank" rel="noopener noreferrer">Citește pe {sursa} →</a>\n'
+        f'  </div>\n'
+        f'</article>'
+    )
+
+
+def inlocuieste_intre_marcaje(continut, start_marker, end_marker, nou_continut):
+    pattern = re.compile(
+        rf"({re.escape(start_marker)})(.*?)({re.escape(end_marker)})",
+        flags=re.DOTALL,
+    )
+    if not pattern.search(continut):
+        raise ValueError(f"Lipsesc marcajele {start_marker} / {end_marker} în {FISIER_INDEX}.")
+    return pattern.sub(rf"\1{nou_continut}\3", continut, count=1)
+
+
+def actualizeaza_index_html(stiri, ultima_actualizare=None):
+    if not os.path.exists(FISIER_INDEX):
+        print(f"[WARN] {FISIER_INDEX} nu există; sar peste actualizarea HTML.")
+        return
+
+    with open(FISIER_INDEX, "r", encoding="utf-8") as f:
+        html_curent = f.read()
+
+    if not ultima_actualizare:
+        ultima_actualizare = datetime.now().strftime("%d.%m.%Y %H:%M")
+
+    if stiri:
+        carduri_html = "\n".join(construieste_card_stire_html(s) for s in stiri)
+        bloc_stiri = f"\n{carduri_html}\n"
+    else:
+        bloc_stiri = '\n<p class="stiri-goale">Nu există știri disponibile momentan.</p>\n'
+
+    text_actualizare = f"Ultima actualizare: {html.escape(ultima_actualizare)}"
+
+    html_nou = inlocuieste_intre_marcaje(
+        html_curent, "<!-- START_STIRI -->", "<!-- END_STIRI -->", bloc_stiri
+    )
+    html_nou = inlocuieste_intre_marcaje(
+        html_nou, "<!-- START_ACTUALIZARE -->", "<!-- END_ACTUALIZARE -->", text_actualizare
+    )
+
+    with open(FISIER_INDEX, "w", encoding="utf-8") as f:
+        f.write(html_nou)
+
+    print(f"Actualizat {FISIER_INDEX} cu {len(stiri)} știri (ultima actualizare: {ultima_actualizare}).")
+
+
 def ruleaza_bot():
     stiri_existente = incarca_stiri_existente()
     linkuri_existente = {s.get("link", "") for s in stiri_existente if s.get("link")}
     canditate_noi = []
 
-    # Amestecăm lista completă și căutăm până găsim MAX_STIRI_PER_RULARE sau până verificăm MAX_SURSE_VERIFICATE
     surse_amestecate = list(SURSE_RSS)
     random.shuffle(surse_amestecate)
     surse_verificate = 0
@@ -315,10 +380,10 @@ def ruleaza_bot():
             })
             linkuri_existente.add(link)
 
+    data_curenta = datetime.now().strftime("%d.%m.%Y %H:%M")
     stiri_noi = []
     if canditate_noi:
         rezultate_ai = proceseaza_lot_ai(canditate_noi)
-        data_curenta = datetime.now().strftime("%d.%m.%Y %H:%M")
         for cand, (titlu_final, rezumat_final) in zip(canditate_noi, rezultate_ai):
             stiri_noi.append({
                 "titlu": titlu_final,
@@ -326,17 +391,22 @@ def ruleaza_bot():
                 "sursa": cand["sursa"],
                 "link": cand["link"],
                 "imagine": cand["imagine"],
-                "data": data_curenta
+                "data": data_curenta,
             })
 
     toate_stirile = (stiri_noi + stiri_existente)[:MAX_STIRI]
+    s_au_schimbat_stirile = bool(stiri_noi or len(toate_stirile) != len(stiri_existente))
 
-    if stiri_noi or len(toate_stirile) != len(stiri_existente):
+    if s_au_schimbat_stirile:
         with open(FISIER_STIRI, "w", encoding="utf-8") as f:
             json.dump(toate_stirile, f, ensure_ascii=False, indent=2)
         print(f"Salvat {FISIER_STIRI}: {len(stiri_noi)} știri noi (surse verificate: {surse_verificate}), {len(toate_stirile)} total.")
     else:
         print(f"Nicio știre nouă găsită după {surse_verificate} surse verificate.")
+
+    if toate_stirile or not os.path.exists(FISIER_INDEX):
+        actualizeaza_index_html(toate_stirile, ultima_actualizare=data_curenta)
+
 
 if __name__ == "__main__":
     ruleaza_bot()
