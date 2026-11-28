@@ -325,23 +325,24 @@
         const diferentaSecunde = Math.floor((acum.getTime() - dataObj.getTime()) / 1000);
 
         if (diferentaSecunde >= 0 && diferentaSecunde < 60) {
-            return 'chiar acum';
+            return 'adăugat chiar acum';
         }
         if (diferentaSecunde >= 60 && diferentaSecunde < 3600) {
             const minute = Math.floor(diferentaSecunde / 60);
-            return `acum ${minute} ${minute === 1 ? 'minut' : 'minute'}`;
+            return `adăugat acum ${minute} ${minute === 1 ? 'minut' : 'minute'}`;
         }
         if (diferentaSecunde >= 3600 && diferentaSecunde < 86400) {
             const ore = Math.floor(diferentaSecunde / 3600);
-            return `acum ${ore} ${ore === 1 ? 'oră' : 'ore'}`;
+            return `adăugat acum ${ore} ${ore === 1 ? 'oră' : 'ore'}`;
         }
 
-        return dataObj.toLocaleString('ro-RO', {
+        const dataFormatata = dataObj.toLocaleString('ro-RO', {
             day: '2-digit',
             month: 'short',
             hour: '2-digit',
             minute: '2-digit'
         });
+        return `adăugat ${dataFormatata}`;
     }
 
     function actualizeazaContor() {
