@@ -598,7 +598,17 @@
         window.scrollTo({ top: 0, behavior: 'smooth' });
     });
 
+    function convertesteDateleSsrLaFusLocal() {
+        document.querySelectorAll('#lista-stiri [data-data-iso]').forEach(el => {
+            const iso = el.getAttribute('data-data-iso');
+            if (iso) {
+                el.textContent = formateazaDataPrietenos(iso);
+            }
+        });
+    }
+
     aplicaTemaSalvata();
+    convertesteDateleSsrLaFusLocal();
     incarcaStiri();
 </script>
 
