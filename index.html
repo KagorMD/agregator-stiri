@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cele mai importante știri rezumat din presa românească, actualizate automat.">
     <title>Știri pe Scurt</title>
     <style>
         :root {
@@ -253,11 +254,11 @@
         >
         <div class="status-bar">
             <span class="contor-stiri" id="contorStiri">0 / 0 știri</span>
-            <span id="statusActualizare">Se verifică actualizarea...</span>
+            <span id="statusActualizare"><!-- START_ACTUALIZARE -->Se verifică actualizarea...<!-- END_ACTUALIZARE --></span>
         </div>
     </div>
     <div class="filtre" id="filtre"></div>
-    <div class="grid" id="lista-stiri">Se încarcă știrile...</div>
+    <div class="grid" id="lista-stiri"><!-- START_STIRI -->Se încarcă știrile...<!-- END_STIRI --></div>
     <div class="sentinel" id="sentinel"></div>
 </div>
 
@@ -370,7 +371,9 @@
         const btnReincarca = document.getElementById('btnReincarca');
 
         if (btnReincarca) btnReincarca.disabled = true;
-        actualizeazaStatusActualizare(esteReincarcareManuala ? 'Se reîncarcă...' : 'Se actualizează...');
+        if (esteReincarcareManuala) {
+            actualizeazaStatusActualizare('Se reîncarcă...');
+        }
 
         try {
             const raspuns = await fetch('stiri.json?t=' + Date.now());
@@ -380,16 +383,23 @@
             afiseazaStiri(sursaActiva);
             pornesteObserver();
 
-            const oraCurenta = new Date().toLocaleTimeString('ro-RO', {
-                hour: '2-digit',
-                minute: '2-digit'
-            });
-            actualizeazaStatusActualizare(`Actualizat la ${oraCurenta}`);
+            if (esteReincarcareManuala) {
+                const oraCurenta = new Date().toLocaleTimeString('ro-RO', {
+                    hour: '2-digit',
+                    minute: '2-digit'
+                });
+                actualizeazaStatusActualizare(`Actualizat la ${oraCurenta}`);
+            }
         } catch (e) {
-            afiseazaMesajGol(lista, 'Nu s-au putut încărca știrile momentan.');
-            sentinel.textContent = '';
-            actualizeazaStatusActualizare('Eroare la actualizare');
-            actualizeazaContor();
+            const areContinutSsr = lista.querySelectorAll('.card').length > 0;
+            if (!areContinutSsr) {
+                afiseazaMesajGol(lista, 'Nu s-au putut încărca știrile momentan.');
+                sentinel.textContent = '';
+                actualizeazaContor();
+            }
+            if (esteReincarcareManuala) {
+                actualizeazaStatusActualizare('Eroare la actualizare');
+            }
         } finally {
             if (btnReincarca) btnReincarca.disabled = false;
         }
