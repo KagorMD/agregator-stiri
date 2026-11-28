@@ -1,5 +1,61 @@
 [
   {
+    "titlu": "Cât costă o cafea în locațiile selecte din București",
+    "rezumat": "Prețul unei cafele în Capitală variază între 14 și 18 lei în funcție de zonă. Analiza vizează tarifele practicate de localurile consacrate din Floreasca și Centrul Vechi.",
+    "sursa": "România TV",
+    "link": "https://www.romaniatv.net/isi-mai-permite-cineva-sa-bea-o-cafea-in-oras-cat-costa-o-ceasca-pe-victoriei-in-centrul-vechi-sau-floreasca_9946636.html",
+    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/11/cafea-2.jpg",
+    "data": "28.11.2026 10:51"
+  },
+  {
+    "titlu": "Prognoza meteo pentru București: Ninsori și temperaturi scăzute",
+    "rezumat": "Bucureștiul se confruntă cu ninsori și vânt puternic în acest weekend. Meteorologii estimează depunerea unui strat de zăpadă de până la 4 centimetri.",
+    "sursa": "Adevărul",
+    "link": "https://adevarul.ro/stiri-interne/meteo/ninge-in-bucuresti-strat-de-pana-la-4-cm-de-2575171.html",
+    "imagine": "https://cdn.adh.reperio.news/image-1/1d4ff9e3-5301-4ea0-afd8-9562caeb1099/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "data": "28.11.2026 10:51"
+  },
+  {
+    "titlu": "Traficul aerian din București rămâne normal în ciuda vremii nefavorabile",
+    "rezumat": "Aeroporturile Henri Coandă și Băneasa funcționează conform programului stabilit. Nu au fost raportate anulări de zboruri, în ciuda avertizărilor meteorologice de tip cod galben.",
+    "sursa": "News.ro",
+    "link": "https://www.news.ro/economic/compania-nationala-aeroporturi-bucuresti-traficul-aerian-aeroportul-international-henri-coanda-bucuresti-aeroportul-international-bucuresti-baneasa-aurel-vlaicu-desfasoara-perturbari-nicio-cursa-1922402228102026111223016173",
+    "imagine": "http://i0.1616.ro/media/2/2701/33613/23016173/1/aeroport-otopeni-3.jpg?width=800",
+    "data": "28.11.2026 10:51"
+  },
+  {
+    "titlu": "Cod galben de ninsori și viscol în 16 județe",
+    "rezumat": "Administrația Națională de Meteorologie a emis atenționări de vreme rea valabile până duminică seara. Avertizarea vizează Capitala și alte 16 județe din țară.",
+    "sursa": "Observator News",
+    "link": "https://observatornews.ro/vremea/anm-cod-galben-de-ninsori-si-viscol-in-16-judete-si-in-bucuresti-harta-zonelor-afectate-673784.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F11%2F28%2F673784%2Fimage-2026-11-28t115629-372-99501cd5.png",
+    "data": "28.11.2026 10:51"
+  },
+  {
+    "titlu": "Comercializarea cărnii de porc pe rețelele sociale, strict reglementată",
+    "rezumat": "Vânzarea produselor din carne fără autorizație sanitar-veterinară este interzisă online. Autoritățile vor monitoriza anunțurile de pe rețelele sociale folosind metoda clientului misterios.",
+    "sursa": "Gândul",
+    "link": "https://www.gandul.ro/stiri/vanzare-carne-porc-facebook-interzisa-21076549",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/07/subventii-noi-pentru-crescatorii-de-bovine-si-porcine-ce-masuri-au-fost-votate-in-parlament4-1280x854.jpg",
+    "data": "28.11.2026 10:51"
+  },
+  {
+    "titlu": "ANAF a actualizat procedura pentru declararea firmelor inactive fiscal",
+    "rezumat": "Agenția Națională de Administrare Fiscală a publicat ordinul privind noile criterii de inactivitate fiscală. Măsura intră în vigoare începând cu 1 ianuarie 2026.",
+    "sursa": "StartupCafe",
+    "link": "https://startupcafe.ro/oficial-firme-inactive-fiscal-anaf-a-publicat-noua-procedura-descarca-ordinul-1636-2026-111115",
+    "imagine": "",
+    "data": "28.11.2026 10:51"
+  },
+  {
+    "titlu": "Luptătorul WWE Bronson Reed a încetat din viață la 38 de ani",
+    "rezumat": "Comunitatea internațională de wrestling este în doliu după decesul sportivului Bronson Reed. Decesul a fost cauzat de complicații medicale, la scurt timp după o accidentare.",
+    "sursa": "Cancan",
+    "link": "https://www.cancan.ro/doliu-in-lumea-wrestlingului-international-bronson-reed-a-murit-la-38-de-ani-din-cauza-unor-complicatii-medicale-21555671",
+    "imagine": "https://www.cancan.ro/wp-content/uploads/2026/11/Bronson-Reed.jpg-1200x675.jpeg",
+    "data": "28.11.2026 10:51"
+  },
+  {
     "titlu": "Edi Iordănescu a devenit noul antrenor al echipei engleze Watford",
     "rezumat": "Antrenorul român Edi Iordănescu a semnat oficial un contract cu gruparea engleză Watford. Acesta a transmis un mesaj public suporterilor din România după realizarea transferului.",
     "sursa": "Digi Sport",
@@ -1942,61 +1998,5 @@
     "link": "https://www.fanatik.ro/gigi-becali-a-pus-mana-pe-telefon-si-l-a-sunat-pe-mm-stoica-asta-e-cel-mai-enervant-rezolvati-problema-21602463",
     "imagine": "https://www.fanatik.ro/wp-content/thumbnails/K3XORIhwA_Qv3k0abIsy3PwC9s4=/1200x675/smart/filters:contrast(5):format(jpeg):quality(90)/wp-content/uploads/2026/11/gigi-becali-mm-stoica.jpg",
     "data": "27.11.2026 21:51"
-  },
-  {
-    "titlu": "Florin Prunea critică un jucător al naționalei României",
-    "rezumat": "Fostul portar Florin Prunea a declarat în cadrul unei emisiuni că nu ar mai convoca un anumit internațional la echipa națională. Această poziție a generat dezbateri privind selecția pentru prima reprezentativă.",
-    "sursa": "iAMsport.ro",
-    "link": "https://iamsport.ro/fotbal/echipa-nationala/florin-prunea-s-a-dezlantuit-la-adresa-unui-international-roman-nu-l-as-mai-convoca-la-nationala-ce-propunere-a-venit-din-studio-id62795.html",
-    "imagine": "https://iamsport.ro/img.php?u=https%3A%2F%2Fiamsport.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F11%2F9%2F61361%2F1794228857d7420326.jpg&w=600",
-    "data": "27.11.2026 21:51"
-  },
-  {
-    "titlu": "UEFA a sancționat federațiile din România și Bosnia pentru incidente",
-    "rezumat": "Forul european a dictat sancțiuni disciplinare după evenimentele petrecute la meciul din Liga Națiunilor. Decizia vine în urma analizei incidentelor consemnate pe 17 noiembrie.",
-    "sursa": "Digi24",
-    "link": "https://www.digi24.ro/stiri/sport/fotbal/uefa-a-sanctionat-romania-dupa-incidentele-de-la-meciul-cu-bosnia-din-liga-natiunilor-4056659",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjI3JTJGMzA4OTkxOF8zMDg5/OTE4X3JvbWFuaWEtcHJvZmltZWRpYS0x/MTUyNzE3NDI2LnBuZyZoYXNoPTVhYjIz/OWRhZGJmNTIxYWNmNDhiYWZjNmMwODgzODYw.png",
-    "data": "27.11.2026 21:41"
-  },
-  {
-    "titlu": "Tensiuni diplomatice între Italia și Ucraina după atacul din Libia",
-    "rezumat": "Premierul Giorgia Meloni a criticat Kievul pentru un atac asupra unor nave rusești în Libia, executat fără informarea prealabilă a Romei. Această acțiune a generat un schimb de replici tensionat între Meloni și Zelenski.",
-    "sursa": "Gândul",
-    "link": "https://www.gandul.ro/international/giorgia-meloni-ucraina-tensiuni-libia-21076309",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/11/zelenski-meloni-1280x718.jpg",
-    "data": "27.11.2026 21:41"
-  },
-  {
-    "titlu": "Forțele SUA au blocat o navă ce încălca sancțiunile impuse Iranului",
-    "rezumat": "Armata americană a utilizat muniție de precizie pentru a scoate din funcțiune o navă comercială în Golful Oman. Vasul încerca să sfideze blocada impusă porturilor iraniene de către Statele Unite.",
-    "sursa": "HotNews",
-    "link": "https://hotnews.ro/operatiune-a-fortelor-americane-cu-munitie-de-precizie-impotriva-unei-nave-care-forta-blocada-impusa-iranului-mesaj-amenintator-de-la-teheran-2416328",
-    "imagine": "",
-    "data": "27.11.2026 21:41"
-  },
-  {
-    "titlu": "CSM Oradea a pierdut primul meci din actualul sezon de polo",
-    "rezumat": "Echipa de polo CSM Oradea a fost învinsă de Steaua București cu scorul de 10-11. Aceasta este prima înfrângere a bihorenilor în actualul sezon al Superligii Naționale.",
-    "sursa": "BIHOREANUL ",
-    "link": "https://www.ebihoreanul.ro/stiri/polo-prima-infrangere-pentru-csm-oradea-in-acest-sezon-al-superligii-bihorenii-au-pierdut-in-bazinul-stelei-206949.html",
-    "imagine": "",
-    "data": "27.11.2026 21:31"
-  },
-  {
-    "titlu": "Vouchere de vacanță pentru angajații din privat din anul 2027",
-    "rezumat": "Ministrul Economiei propune acordarea voucherelor de vacanță și pentru angajații din sectorul privat începând cu anul 2027. Măsura ar urma să fie implementată printr-o ordonanță de urgență.",
-    "sursa": "Antena 3 CNN",
-    "link": "https://www.antena3.ro/actualitate/social/si-angajatii-din-privat-ar-putea-primi-vouchere-de-vacanta-in-2027-ministrul-economiei-spune-ca-a-discutat-cu-nazare-a-tacut-812946.html",
-    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/11/27/si-angajatii-din-privat-ar-putea-primi-vouchere-de-vacanta-in-2027-ministrul-economiei-spune-ca-a-discutat-cu-nazare-a-tacut-1123030.jpg",
-    "data": "27.11.2026 21:31"
-  },
-  {
-    "titlu": "Dificultăți financiare majore pentru două cluburi din SuperLiga României",
-    "rezumat": "Două echipe din SuperLiga se confruntă cu probleme financiare serioase înainte de etapa 17. Antrenorii acestor cluburi au tras un semnal de alarmă privind situația actuală.",
-    "sursa": "Fanatik",
-    "link": "https://www.fanatik.ro/strigat-de-disperare-in-superliga-doua-cluburi-au-mari-probleme-inainte-de-meciurile-din-weekend-21602721",
-    "imagine": "https://www.fanatik.ro/wp-content/thumbnails/Wz6cgZgxXSBThJ_gU9MOOl7-pDA=/1200x675/smart/filters:contrast(5):format(jpeg):quality(90)/wp-content/uploads/2026/11/uta-arad-fk-csikszereda-miercurea-ciuc-superliga-superbet-05092026-e1795793309841.jpg",
-    "data": "27.11.2026 21:31"
   }
 ]
