@@ -32,7 +32,7 @@ jobs:
         run: |
           git config --local user.email "bot@github.com"
           git config --local user.name "News Bot"
-          git add stiri.json
+          git add stiri.json index.html
           if ! git diff --quiet || ! git diff --staged --quiet; then
             git commit -m "Actualizare automata stiri"
             git pull --rebase origin main
