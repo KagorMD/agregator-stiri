@@ -1,18 +1,50 @@
 [
   {
+    "titlu": "Analiza sistemului mesh Wi-Fi 8 ASUS ZenWiFi BN12",
+    "rezumat": "Testăm sistemul mesh Wi-Fi 8 de la ASUS pentru a evalua dacă investiția de peste 1.000 de euro este justificată. Analizăm beneficiile tehnologiei pentru performanța rețelei de acasă.",
+    "sursa": "Start-up.ro",
+    "link": "https://start-up.ro/asus-zenwifi-bn12-de-ce-ai-plati-peste-1-000-de-euro-pentru-un-router/",
+    "imagine": "https://start-up.ro/img/articles/3/9/4/39461/cover-39461-src.jpg",
+    "data": "2026-11-29T08:11:24Z"
+  },
+  {
+    "titlu": "Espressor automat Philips disponibil la ofertă de Black Friday",
+    "rezumat": "Modelul Philips EP2224/10 beneficiază de o reducere de preț specială. Acesta reprezintă o opțiune accesibilă pentru cei care doresc să treacă la prepararea automată a cafelei.",
+    "sursa": "Go4it",
+    "link": "https://www.go4it.ro/oferte-din-magazine/esspressor-automat-philips-la-pret-de-black-friday-19290457/",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/11/Philips-EP222410.jpg",
+    "data": "2026-11-29T08:11:24Z"
+  },
+  {
+    "titlu": "Reflecții critice despre semnificația sărbătorii de 1 Decembrie",
+    "rezumat": "Articolul pune în balanță patriotismul românesc cu problemele sistemice de corupție din stat. Se ridică semne de întrebare privind realitatea socială actuală de Ziua Națională.",
+    "sursa": "Republica",
+    "link": "https://republica.ro/ce-sarbatorim-de-1-decembrie-romania-sau-statul-corupt-pana-n-maduva-oaselor",
+    "imagine": "https://assets.republica.ro/20231129/1280x0/repetitie-de-ziua-nationala.jpg",
+    "data": "2026-11-29T08:11:24Z"
+  },
+  {
+    "titlu": "Tragedie în județul Gorj: un copil a murit într-un incendiu",
+    "rezumat": "Un băiețel de trei ani și-a pierdut viața în urma unui incendiu care a cuprins locuința familiei sale din Tismana. Autoritățile au intervenit la fața locului pentru stingerea flăcărilor.",
+    "sursa": "Știrile ProTV",
+    "link": "https://stirileprotv.ro/stiri/actualitate/tragedie-in-gorj-un-baietel-de-trei-ani-a-murit-dupa-ce-casa-familiei-a-fost-cuprinsa-de-flacari.html",
+    "imagine": "https://stirileprotv.ro/img/2026/11/29/074935/vlcsnap-2026-11-29-09h49m18s800.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
+    "data": "2026-11-29T08:11:24Z"
+  },
+  {
+    "titlu": "Destinații europene accesibile pentru vacanța la schi",
+    "rezumat": "Un clasament recent evidențiază stațiunile de schi din Europa cu costuri variate pentru turiști. Franța este menționată drept una dintre destinațiile prietenoase cu bugetul pentru sezonul de iarnă.",
+    "sursa": "TION",
+    "link": "https://www.tion.ro/turism/unde-schiem-in-europa-fara-sa-cheltuim-o-avere-2393373/?utm_source=rss&utm_medium=referral&utm_campaign=hiraggregator",
+    "imagine": "https://www.tion.ro/wp-content/uploads/2026/11/5186956Zermatt1-scaled.jpg",
+    "data": "2026-11-29T08:11:24Z"
+  },
+  {
     "titlu": "Oțelul Galați întâlnește UTA Arad într-un meci crucial din Superligă",
     "rezumat": "Echipa din Galați caută prima victorie din luna august. Partida se dispută astăzi, de la ora 15:00.",
     "sursa": "Digi Sport",
     "link": "https://www.digisport.ro/fotbal/liga-1/otelul-uta-arad-live-video-1500-digi-sport-1-galatenii-fara-victorie-din-august-cauta-sa-si-revina-4631657",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTEl/MkYyOSUyRjMwOTA3NDhfMzA5MDc0OF9V/VEEtQVJBRC1TQy1PVEVMVUwtR0FMQVRJ/LVNVUEVSTElHQS1TVVBFUkJFVC0yNF8w/N18yMDI2LmpwZyZoYXNoPWNiM2ZlNmQ1MGUzY2FiMDc4MTJkYjBjYWIxN2RjY2Fh.jpg",
-    "data": "2026-11-29T08:01:22Z"
-  },
-  {
-    "titlu": "Franța constituie rezerve strategice de metale critice pentru siguranța industrială",
-    "rezumat": "Emmanuel Macron dorește reducerea dependenței Franței de importurile de pământuri rare. Măsura vizează protejarea industriei în cazul unor crize globale.",
-    "sursa": "Aktual24",
-    "link": "https://www.aktual24.ro/franta-creeaza-rezerve-strategice-de-pamanturi-rare-macron-vrea-sa-protejeze-industria-de-crize-si-conflicte/",
-    "imagine": "https://cdn.aktual24.ro/wp-content/uploads/2026/09/emmanuel-macron-1200x720.jpg",
     "data": "2026-11-29T08:01:22Z"
   },
   {
@@ -1966,37 +1998,5 @@
     "link": "https://www.mediafax.ro/sport/edi-iordanescu-debut-cu-remiza-la-watford-coubis-integralist-pentru-lincoln-city-in-championship-23851390",
     "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/edi-iordanescu-1024x682.jpg",
     "data": "28.11.2026 18:01"
-  },
-  {
-    "titlu": "DNSC avertizează: Inteligența Artificială nu poate oferi diagnostice medicale sigure",
-    "rezumat": "Directoratul Național de Securitate Cibernetică avertizează utilizatorii să nu utilizeze chatboții pentru tratamente medicale. Consultarea unui medic specialist rămâne esențială pentru diagnosticare.",
-    "sursa": "Playtech",
-    "link": "https://playtech.ro/2026/ai-ul-nu-este-doctorul-tau-dnsc-ii-avertizeaza-pe-romanii-care-cer-diagnostice-si-tratamente-de-la-chatboti/",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/11/Inteligenta-artificiala-Ai-Sanatate-800x474.jpg",
-    "data": "28.11.2026 18:01"
-  },
-  {
-    "titlu": "Vântul puternic doboară copaci în București și Ilfov. Concertele de la Târgul de Crăciun din Piața Constituției au fost anulate",
-    "rezumat": "Vântul puternic a provocat căderea mai multor copaci în București și Ilfov, aflate sub cod galben de vreme rea. Autoritățile locale au anulat concertele din Piața Constituției și evenimentul de aprindere a iluminatului festiv din Sectorul 4.",
-    "sursa": "Profit.ro",
-    "link": "https://www.profit.ro/stiri/social/vantul-puternic-doboara-copaci-in-bucuresti-si-ilfov-concertele-de-la-targul-de-craciun-din-piata-constitutiei-au-fost-anulate-23016703?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-    "imagine": "https://i0.1616.ro/media/2/2621/33239/23016703/1/blizzard-1972645-1280.jpg?width=800",
-    "data": "28.11.2026 19:42"
-  },
-  {
-    "titlu": "Cum se prezintă gazonul din Ghencea înainte de FCSB – Csikszereda. Galerie foto",
-    "rezumat": "Partida dintre FCSB și Csikszereda din etapa a 17-a a SuperLigii se va disputa sâmbătă pe stadionul Ghencea. S-a evaluat starea gazonului înainte de desfășurarea meciului.",
-    "sursa": "Fanatik",
-    "link": "https://www.fanatik.ro/cum-se-prezinta-gazonul-din-ghencea-inainte-de-fcsb-csikszereda-galerie-foto-21603711",
-    "imagine": "https://www.fanatik.ro/wp-content/thumbnails/seAmiiwzlsznQWcizOb5EPWgDMo=/1200x675/smart/filters:contrast(5):format(jpeg):quality(90)/wp-content/uploads/2026/11/gazon-ghencea.jpg",
-    "data": "28.11.2026 19:42"
-  },
-  {
-    "titlu": "Conferință națională despre femicid, la Sibiu: fostul șef al Omorurilor din Poliția Capitalei, judecători, avocați și psihologi, între 2 și 4 decembrie",
-    "rezumat": "Asociația ELSA Sibiu organizează între 2 și 4 decembrie o conferință națională dedicată temei femicidului. Specialiști din domeniul dreptului, psihologiei și anchetei vor susține prelegeri și ateliere practice pentru publicul interesat.",
-    "sursa": "Turnul Sfatului",
-    "link": "https://www.turnulsfatului.ro/2026/11/28/conferinta-nationala-despre-femicid-la-sibiu-fostul-sef-al-omorurilor-din-politia-capitalei-judecatori-avocati-si-psihologi-intre-2-si-4-decembrie/",
-    "imagine": "",
-    "data": "28.11.2026 19:42"
   }
 ]
