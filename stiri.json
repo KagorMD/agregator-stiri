@@ -1,5 +1,53 @@
 [
   {
+    "titlu": "Detaliile impresionante ale reședinței familiei Măruță din București",
+    "rezumat": "Andra și Cătălin Măruță locuiesc într-o vilă evaluată la un milion de euro. Vedetele au finalizat deja pregătirile pentru sărbătorile de iarnă.",
+    "sursa": "România TV",
+    "link": "https://www.romaniatv.net/cum-arata-vila-de-un-milion-de-euro-in-care-locuiesc-andra-si-catalin-maruta-vedetele-si-au-impodobit-deja-casa-pentru-craciun_9947794.html",
+    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/11/casa-andra.jpeg",
+    "data": "2026-11-29T09:01:49Z"
+  },
+  {
+    "titlu": "Gastronomia chineză și oud-ul arab, pe lista Patrimoniului Cultural UNESCO",
+    "rezumat": "Două elemente culturale distincte au fost selectate pentru a fi incluse în patrimoniul imaterial al UNESCO. Acestea au fost alese din peste 60 de propuneri internaționale.",
+    "sursa": "Mediafax",
+    "link": "https://www.mediafax.ro/stirile-zilei/mancarea-chinezeasca-si-oud-ul-arab-vor-fi-adaugate-pe-lista-patrimoniului-cultural-unesco-23851555",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/qiaoxiaosheng-food-4984079-1024x683.jpg",
+    "data": "2026-11-29T09:01:49Z"
+  },
+  {
+    "titlu": "Cod de ger pentru România: temperaturi minime de până la -18 grade",
+    "rezumat": "Meteorologii au emis o alertă de vreme severă valabilă pentru aproape întreg teritoriul țării. Valorile termice vor scădea semnificativ în perioada următoare.",
+    "sursa": "DCNews",
+    "link": "https://www.dcnews.ro/noua-alerta-meteo-generala-aproape-toata-tara-minime-18_1099476.html",
+    "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/11/29/noua-alerta-meteo-generala-aproape-toata-tara-minime-18-5472132.jpg",
+    "data": "2026-11-29T09:01:49Z"
+  },
+  {
+    "titlu": "Mesajul Maiei Sandu pentru românii de pe ambele maluri ale Prutului",
+    "rezumat": "Președinta Republicii Moldova a transmis un apel la unitate cu ocazia Zilei Naționale a României. Aceasta a subliniat importanța viitorului european comun.",
+    "sursa": "Știrile ProTV",
+    "link": "https://stirileprotv.ro/stiri/international/maia-sandu-mesaj-inainte-de-ziua-nationala-a-romaniei-ce-le-a-transmis-romanilor-de-pe-ambele-maluri-ale-prutului.html",
+    "imagine": "https://stirileprotv.ro/img/2026/11/29/084604/maia-sandu-inquam-photos-inquam-photos.jpg?fm=jpg&q=80&fit=crop&crop=5262%2C3508%2C0%2C0&w=1280",
+    "data": "2026-11-29T09:01:49Z"
+  },
+  {
+    "titlu": "Atac ucrainean asupra centrului de drone rusesc Rubikon din Berdiansk",
+    "rezumat": "Forțele ucrainene au lovit o bază strategică rusească dedicată dezvoltării dronelor. Rapoartele indică zeci de victime în rândul personalului militar rus.",
+    "sursa": "G4Media",
+    "link": "https://www.g4media.ro/ucraina-loveste-o-baza-a-rubikon-centrul-de-elita-al-dronelor-rusesti-peste-30-de-morti-si-70-de-raniti.html",
+    "imagine": "https://www.g4media.ro/wp-content/uploads/2026/11/centrul-rubikon.webp",
+    "data": "2026-11-29T09:01:49Z"
+  },
+  {
+    "titlu": "Tradiții și superstiții românești specifice nopții de Sfântul Andrei",
+    "rezumat": "Credința populară asociază noaptea de 29 spre 30 noiembrie cu practici magice și ritualuri de noroc. Oamenii respectă tradiții vechi pentru protecție și atragerea ursitului.",
+    "sursa": "Observator News",
+    "link": "https://observatornews.ro/eveniment/sfantul-andrei-2026-ce-trebuie-sa-faci-in-noaptea-de-29-spre-30-noiembrie-pentru-a-atrage-norocul-673831.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/11/29/qznOaSm5vPx_3O.jpg",
+    "data": "2026-11-29T09:01:49Z"
+  },
+  {
     "titlu": "Cutremur puternic în California în timpul sărbătorii de Ziua Recunoștinței",
     "rezumat": "Un seism cu magnitudinea de 5 pe Richter a afectat Coasta de Vest a SUA, provocând panică în timpul călătoriilor de sărbători. Aeroportul din Los Angeles a raportat pagube materiale în urma mișcărilor telurice.",
     "sursa": "Observator News",
@@ -13,14 +61,6 @@
     "sursa": "Ziarul Financiar",
     "link": "https://www.zf.ro/constructii-imobiliare/vreti-sa-va-mutati-in-spania-cum-arata-o-vila-de-1-57-milioane-de-euro-de-pe-costa-brava-447-mp-piscina-incalzita-peste-500-mp-de-terase-si-vedere-panoramica-spre-marea-mediterana-23291819",
     "imagine": "https://storage0.dms.mpinteractiv.ro/media/1/1481/21328/23291819/3/screenshot-2026-11-29-104618.png?width=700",
-    "data": "2026-11-29T08:51:23Z"
-  },
-  {
-    "titlu": "Șeful Instagram clarifică zvonurile despre monitorizarea conversațiilor utilizatorilor",
-    "rezumat": "Platforma Instagram neagă acuzațiile conform cărora ar utiliza microfonul telefoanelor pentru a targeta reclame. Conducerea rețelei sociale explică mecanismele din spatele algoritmilor de publicitate.",
-    "sursa": "Jurnalul Național",
-    "link": "https://jurnalul.ro/it/tehnica/ai-impresia-ca-instagram-iti-asculta-conversatiile-seful-platformei-lamureste-misterul-1050693.html",
-    "imagine": "https://jurnalul.ro/thumbs/landscape/2026/11/29/ai-impresia-ca-instagram-iti-asculta-conversatiile-seful-platformei-lamureste-misterul-19037752.jpg",
     "data": "2026-11-29T08:51:23Z"
   },
   {
@@ -1957,46 +1997,6 @@
     "sursa": "DCNews",
     "link": "https://www.dcnews.ro/minori-exploatati-ferme-prahova-brasov-supusi-munca-fortata_1099413.html",
     "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/11/28/minori-exploatati-ferme-prahova-brasov-supusi-munca-fortata-5472051.jpeg",
-    "data": "28.11.2026 18:41"
-  },
-  {
-    "titlu": "Atenționare de călătorie pentru românii care tranzitează frontiera Letoniei cu Rusia",
-    "rezumat": "MAE avertizează asupra riscului de creștere a timpilor de așteptare la punctele de frontieră între Letonia și Federația Rusă. Autoritățile recomandă transportatorilor și cetățenilor să verifice situația înainte de plecare.",
-    "sursa": "News.ro",
-    "link": "https://www.news.ro/social/mae-atentionare-de-calatorie-republica-letonia-posibila-crestere-a-timpilor-de-asteptare-de-trecere-a-frontierei-cu-federatia-rusa-1922403528062026112023016887",
-    "imagine": "http://i0.1616.ro/media/2/2701/33586/23016887/1/mae.jpg?width=800",
-    "data": "28.11.2026 18:41"
-  },
-  {
-    "titlu": "Detaliile financiare despre darul de nuntă al Olguței Vasilescu și Claudiu Manda",
-    "rezumat": "Suma colectată drept dar la nunta celor doi politicieni a ajuns la sute de mii de euro. Subiectul a atras atenția publicului privind veniturile și cheltuielile cuplului.",
-    "sursa": "Playtech",
-    "link": "https://playtech.ro/2026/suma-pe-care-olguta-vasilescu-si-claudiu-manda-au-strans-o-in-ziua-nuntii-darul-celor-doi-politicieni-s-a-ridicat-la-sute-de-mii-de-euro/",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/11/Suma-pe-care-Olguta-Vasilescu-si-Claudiu-Manda-au-strans-o-in-ziua-nuntii.-Darul-celor-doi-politicieni-s-a-ridicat-la-sute-de-mii-de-euro-800x450.webp",
-    "data": "28.11.2026 18:41"
-  },
-  {
-    "titlu": "Pelerinaj impresionant la mormântul părintelui Arsenie Boca de la Prislop",
-    "rezumat": "Mii de credincioși au comemorat 37 de ani de la trecerea în neființă a lui Arsenie Boca. Pelerinii au format cozi kilometrice pentru a se ruga la mormântul duhovnicului.",
-    "sursa": "Realitatea.net",
-    "link": "https://www.realitatea.net/stiri/social/mii-de-credinciosi-au-mers-la-manastirea-prislop-la-37-de-ani-de-la-moartea-lui-arsenie-boca-coada-de-pelerini-s-a-intins-pe-aproape-trei-kilometri-b5ws3w",
-    "imagine": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/11/5000-de-romani-la-manastirea-prislop-gIWqCB.webp",
-    "data": "28.11.2026 18:41"
-  },
-  {
-    "titlu": "Andreea Popescu dezvăluie bugetul lunar necesar și detalii din viața personală",
-    "rezumat": "Fosta dansatoare a vorbit într-un podcast despre cheltuielile sale lunare. Aceasta a confirmat și existența unei noi relații în viața sa privată.",
-    "sursa": "România TV",
-    "link": "https://www.romaniatv.net/de-cati-bani-are-nevoie-andreea-popescu-intr-o-luna_9947626.html",
-    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/11/andreea-popescu.jpg",
-    "data": "28.11.2026 18:41"
-  },
-  {
-    "titlu": "Tragedie în boxul românesc: Campionul Vasile Scalco a murit la 20 de ani",
-    "rezumat": "Sportivul Vasile Scalco, campion național U23, și-a pierdut viața într-un accident rutier. Tragedia a avut loc la scurt timp după revenirea sa de la Campionatul European.",
-    "sursa": "SpotMedia",
-    "link": "https://spotmedia.ro/stiri/sport/doliu-in-sportul-romanesc-a-murit-campionul-national-u23-la-box-la-doar-20-de-ani",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/11/Screenshot_18.jpg",
     "data": "28.11.2026 18:41"
   }
 ]
