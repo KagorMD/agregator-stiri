@@ -1,5 +1,69 @@
 [
   {
+    "titlu": "Atac cibernetic asupra magazinului online Deichmann România",
+    "rezumat": "Retailerul Deichmann a raportat un incident de securitate care a compromis datele unor clienți. Accesul neautorizat a vizat informații privind achizițiile realizate prin platforma online.",
+    "sursa": "Profit.ro",
+    "link": "https://www.profit.ro/povesti-cu-profit/retail/ultima-ora-atac-cibernetic-la-deichmann-anunta-in-romania-ca-persoane-neautorizate-au-obtinut-acces-la-anumite-date-ale-clientilor-privind-achizitiile-din-magazinul-online-23019665?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+    "imagine": "https://i0.1616.ro/media/2/2621/33215/23019665/2/deichmann-2.jpg?width=800",
+    "data": "2026-11-30T11:21:25Z"
+  },
+  {
+    "titlu": "Vânzările Nissan la nivel mondial au scăzut cu peste 10%",
+    "rezumat": "Producătorul auto nipon a raportat o scădere a vânzărilor globale în primele zece luni ale anului. Cele mai afectate rezultate au fost înregistrate pe piața din China.",
+    "sursa": "Forbes România",
+    "link": "https://www.forbes.ro/nissan-a-vandut-cu-102-mai-putine-automobile-la-nivel-global-in-primele-zece-luni-534478",
+    "imagine": "",
+    "data": "2026-11-30T11:21:25Z"
+  },
+  {
+    "titlu": "Succes pentru luptătorii LPS Bihorul la Memorialul Tudor Barbul",
+    "rezumat": "Sportivii orădeni au câștigat șapte medalii la competiția internațională desfășurată în Ardud. Aceștia au obținut locul doi în clasamentul general pe cluburi.",
+    "sursa": "BIHOREANUL ",
+    "link": "https://www.ebihoreanul.ro/stiri/sapte-medalii-pentru-luptatorii-de-la-lps-bihorul-oradea-la-memorialul-tudor-barbul-locul-al-ii-lea-in-clasamentul-pe-cluburi-206982.html",
+    "imagine": "",
+    "data": "2026-11-30T11:21:25Z"
+  },
+  {
+    "titlu": "Pedro Sánchez a demisionat de la șefia socialiștilor spanioli",
+    "rezumat": "Liderul PSOE a renunțat la funcție după înfrângerea suferită la alegerile parlamentare anticipate din Spania. Acesta a mai precizat că nu își va prelua nici mandatul de deputat.",
+    "sursa": "Realitatea.net",
+    "link": "https://www.realitatea.net/stiri/extern/pedro-sanchez-demisioneaza-de-la-conducerea-socialistilor-dupa-infrangerea-in-alegerile-din-spania-z709ta",
+    "imagine": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/10/pedro-sanchez-foto-profimedia-dWqirc.webp",
+    "data": "2026-11-30T11:21:25Z"
+  },
+  {
+    "titlu": "Tarife majorate pentru gărzile medicilor români din 2027",
+    "rezumat": "Ministrul Sănătății propune actualizarea remunerației pentru medicii care efectuează gărzi în spitale. Măsura ar urma să intre în vigoare începând cu luna ianuarie a anului 2027.",
+    "sursa": "Antena 3 CNN",
+    "link": "https://www.antena3.ro/life/sanatate/medicii-care-ar-putea-primi-mai-multi-bani-din-2027-planul-anuntat-de-alexandru-rogobete-813064.html",
+    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/11/30/medicii-care-ar-putea-primi-mai-multi-bani-din-2027-planul-anuntat-de-alexandru-rogobete-1123259.jpg",
+    "data": "2026-11-30T11:21:25Z"
+  },
+  {
+    "titlu": "Compania de asigurări Omnyy analizează intrarea pe piața din România",
+    "rezumat": "Firma de asigurări londoneză, deținută de Lockton, explorează oportunități de expansiune locală. Aceasta ar putea închiria birouri în complexul The Light din București.",
+    "sursa": "Ziarul Financiar",
+    "link": "https://www.zf.ro/banci-si-asigurari/omnyy-firma-de-asigurari-din-londra-detinuta-de-lockton-ar-putea-intra-in-romania-compania-s-ar-uita-dupa-birouri-in-the-light-23292556",
+    "imagine": "https://storage0.dms.mpinteractiv.ro/media/1/1481/22466/23292556/1/screenshot-2026-11-30-131846.png?width=700",
+    "data": "2026-11-30T11:21:25Z"
+  },
+  {
+    "titlu": "Gigi Becali vizează transferul unui mijlocaș brazilian la FCSB",
+    "rezumat": "Finanțatorul FCSB plănuiește achiziționarea unui decar brazilian pentru suma de trei milioane de dolari. Decizia vine în contextul nemulțumirii față de actualii jucători pe acest post.",
+    "sursa": "ProSport",
+    "link": "https://www.prosport.ro/fotbal-intern/superliga/gigi-becali-decar-brazilian-transfer-fcsb-20579446",
+    "imagine": "https://www.prosport.ro/wp-content/uploads/2026/11/super-lovitura-lui-gigi-becali-un-brazilian-e-decarul-de-3000000-de-dolari-pe-care-il-vrea-la-fcsb-1400x840.jpg",
+    "data": "2026-11-30T11:21:25Z"
+  },
+  {
+    "titlu": "Comisia Europeană aprobă parțial cererea de plată PNRR a României",
+    "rezumat": "Bruxelles-ul a tăiat o parte din fondurile solicitate de România din cauza unor ținte și jaloane neîndeplinite. Decizia afectează tranșa de 6 miliarde de euro din planul național de redresare.",
+    "sursa": "StartupCafe",
+    "link": "https://startupcafe.ro/banii-pnrr-comisia-europeana-aproba-partial-ultima-cerere-de-plata-a-romaniei-taie-din-6-miliarde-eur-valoarea-tintelor-si-jaloanelor-ratate-111139",
+    "imagine": "",
+    "data": "2026-11-30T11:21:25Z"
+  },
+  {
     "titlu": "Horațiu Moldovan pregătește plecarea din campionatul Turciei în iarnă",
     "rezumat": "Portarul Horațiu Moldovan a luat decizia de a părăsi clubul actual din Turcia. Transferul urmează să fie oficializat în fereastra de mercato din perioada iernii.",
     "sursa": "Sport.ro",
@@ -1934,69 +1998,5 @@
     "link": "https://www.contributors.ro/miini-intinse/",
     "imagine": "",
     "data": "2026-11-30T01:01:38Z"
-  },
-  {
-    "titlu": "Alberto Nunez Feijoo revendică victoria PP în alegerile parlamentare spaniole",
-    "rezumat": "Partidul Popular a obținut 132 de mandate la alegerile din Spania, clasându-se pe primul loc. Liderul formațiunii, Alberto Nunez Feijoo, a declarat că rezultatele reflectă dorința electoratului pentru o schimbare politică.",
-    "sursa": "HotNews",
-    "link": "https://hotnews.ro/feijoo-castigatorul-alegerilor-discurs-de-forta-la-madrid-spania-a-cerut-o-schimbare-categorica-mesaj-pentru-cei-care-nu-l-au-votat-2417644",
-    "imagine": "",
-    "data": "2026-11-30T00:41:29Z"
-  },
-  {
-    "titlu": "Echipa feminină de sabie a României a câștigat aurul la Boston",
-    "rezumat": "Junioarele românce au obținut medalia de aur la Cupa Mondială de sabie după o victorie decisivă în finala împotriva SUA. Scrimerele tricolore s-au impus cu scorul de 45-38.",
-    "sursa": "Mediafax",
-    "link": "https://www.mediafax.ro/sport/aur-pentru-romania-la-cupa-mondiala-de-sabie-junioarele-tricolore-au-invins-sua-in-finala-de-la-boston-23851875",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/aur-scrima-junioare-1024x768.jpg",
-    "data": "2026-11-30T00:41:29Z"
-  },
-  {
-    "titlu": "Riscurile ascunse ale jucăriilor dotate cu inteligență artificială",
-    "rezumat": "Jucăriile inteligente care interacționează cu copiii ridică probleme de siguranță și confidențialitate. Acestea pot deveni cadouri controversate din cauza modului în care colectează date și simulează afecțiunea.",
-    "sursa": "Adevărul",
-    "link": "https://adevarul.ro/stiri-interne/societate/cadoul-de-craciun-care-poate-deveni-cel-mai-2574398.html",
-    "imagine": "https://cdn.adh.reperio.news/image-4/48d9ecfd-e1ee-4c27-921b-275e8004ee49/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "data": "2026-11-30T00:31:42Z"
-  },
-  {
-    "titlu": "Denis Alibec, aproape de despărțirea de Farul Constanța",
-    "rezumat": "Atacantul Denis Alibec se află într-un conflict deschis cu antrenorul Ovidiu Sabău, după o serie de neînțelegeri recente. Jucătorul este tot mai aproape de o plecare de la gruparea constănțeană.",
-    "sursa": "Jurnalul Național",
-    "link": "https://jurnalul.ro/sport/fotbal-intern/scandal-la-farul-alibec-face-pe-nebunul-si-cu-sabau-dupa-ce-reusise-sa-l-scoata-din-minti-pe-hagi-1050840.html",
-    "imagine": "https://jurnalul.ro/thumbs/landscape/2026/11/30/scandal-la-farul-alibec-face-pe-nebunul-si-cu-sabau-dupa-ce-reusise-sa-l-scoata-din-minti-pe-hagi-19037952.png",
-    "data": "2026-11-30T00:22:11Z"
-  },
-  {
-    "titlu": "Alexandr Stoianoglo a fost ales guvernator al regiunii autonome Găgăuzia",
-    "rezumat": "Fostul procuror general al Republicii Moldova a obținut victoria în scrutinul pentru conducerea Găgăuziei. Acesta a fost anterior contracandidatul Maiei Sandu la alegerile prezidențiale din 2024.",
-    "sursa": "Mediafax",
-    "link": "https://www.mediafax.ro/externe/alexandr-stoianoglo-castiga-alegerile-din-gagauzia-cu-aproape-59-din-voturi-fostul-rival-al-maiei-sandu-sustine-aderarea-republicii-moldova-la-ue-23851871",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/8073741-hepta_mediafax_foto-sputnik_hepta-1024x669.jpg",
-    "data": "2026-11-30T00:11:31Z"
-  },
-  {
-    "titlu": "Pierderi semnificative în rândul trupelor speciale ale armatei ruse",
-    "rezumat": "O investigație jurnalistică arată că cel puțin 87 de militari din forțele speciale ruse au murit în conflictul din Ucraina. Datele confirmă impactul sever al războiului asupra unităților de elită ale Moscovei.",
-    "sursa": "Adevărul",
-    "link": "https://adevarul.ro/stiri-externe/rusia/bilant-negru-pentru-elita-armatei-ruse-87-de-2575375.html",
-    "imagine": "https://cdn.adh.reperio.news/image-7/7fc5bbb4-dc73-489a-97ed-1abdbc01e345/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "data": "2026-11-30T00:11:31Z"
-  },
-  {
-    "titlu": "Italia a câștigat Cupa Davis 2026 după finala cu Spania",
-    "rezumat": "Echipa Italiei a cucerit trofeul Cupei Davis 2026 în urma unei finale disputate împotriva Spaniei. Evenimentul sportiv a avut loc la Bologna, în perioada 24-29 noiembrie.",
-    "sursa": "Fanatik",
-    "link": "https://www.fanatik.ro/cupa-davis-2026-live-final-8-spania-italia-si-germania-marile-favorite-de-la-bologna-21596408",
-    "imagine": "https://www.fanatik.ro/wp-content/thumbnails/twVTmlLoKi0m5vYWby0rL18sdXk=/1200x675/smart/filters:contrast(5):format(jpeg):quality(90)/wp-content/uploads/2026/11/italia-victorie-cupa-davis-2026.jpg",
-    "data": "2026-11-30T00:01:29Z"
-  },
-  {
-    "titlu": "Italia triumfă în Cupa Davis după victoria împotriva Spaniei",
-    "rezumat": "Echipa Italiei a câștigat finala Cupei Davis împotriva Spaniei cu scorul de 2-1. Aceasta este a patra victorie consecutivă a italienilor în prestigiosul turneu pe echipe.",
-    "sursa": "News.ro",
-    "link": "https://www.news.ro/sport/italia-a-invins-spania-si-a-castigat-cupa-davis-pentru-al-patrulea-an-consecutiv-1922401730132026110023019024",
-    "imagine": "http://i0.1616.ro/media/2/2701/33670/23019024/1/x-davis-cup.jpg?width=800",
-    "data": "2026-11-29T23:51:50Z"
   }
 ]
