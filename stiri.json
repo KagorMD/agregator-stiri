@@ -1,5 +1,69 @@
 [
   {
+    "titlu": "Meteorologii avertizează asupra unei ierni extreme cu ger năprasnic în Europa",
+    "rezumat": "Fenomenul El Niño ar putea perturba vortexul polar, generând temperaturi de până la -30 de grade Celsius. Germania este vizată de prognoze care indică una dintre cele mai geroase ierni din ultimii ani.",
+    "sursa": "Antena 3 CNN",
+    "link": "https://www.antena3.ro/mediu/super-el-nino-ar-putea-perturba-vortexul-polar-iarna-extrema-in-europa-cu-temperaturi-de-pana-la-30-de-grade-813185.html",
+    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/11/30/super-el-nino-ar-putea-perturba-vortexul-polar-iarna-extrema-in-europa-cu-temperaturi-de-pana-la-30-de-grade-1123519.jpg",
+    "data": "2026-11-30T18:31:36Z"
+  },
+  {
+    "titlu": "Femeie din Iran condamnată la moarte pentru transmiterea unor fotografii",
+    "rezumat": "O iraniancă de 32 de ani a primit sentința capitală după ce a trimis presei străine imagini de la locul impactului unei rachete. Organizațiile pentru drepturile omului critică dur această decizie judiciară.",
+    "sursa": "Mediafax",
+    "link": "https://www.mediafax.ro/externe/iranul-a-condamnat-la-moarte-o-femeie-care-ar-fi-transmis-presei-straine-imagini-cu-locul-impactului-unei-rachete-23852339",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/8115781-hepta_mediafax_foto-abacapress_hepta-1024x683.jpg",
+    "data": "2026-11-30T18:31:36Z"
+  },
+  {
+    "titlu": "Fond de investiții maghiar finanțează startup-uri tech în regiune",
+    "rezumat": "Firma Nesprit a lansat un nou fond de capital de risc dedicat firmelor tehnologice din Europa Centrală și de Est. Fondul se află la prima etapă de închidere și continuă strângerea de capital.",
+    "sursa": "StartupCafe",
+    "link": "https://startupcafe.ro/noi-finantari-pentru-startup-uri-tech-printr-un-nou-fond-de-investitii-care-a-mai-sustinut-un-startup-romanesc-111155",
+    "imagine": "",
+    "data": "2026-11-30T18:31:36Z"
+  },
+  {
+    "titlu": "Olympique Marseille, sancționată de UEFA după incidentele cu Levski Sofia",
+    "rezumat": "UEFA a decis ca următorul meci pe teren propriu al echipei franceze să se joace fără spectatori. Măsura vine ca urmare a violențelor înregistrate pe stadionul Vélodrome.",
+    "sursa": "News.ro",
+    "link": "https://www.news.ro/sport/gruparea-olympique-marseille-a-fost-sanctionata-de-uefa-urmatorul-meci-din-liga-europa-se-va-desfasura-fara-spectatori-in-urma-incidentelor-din-partida-cu-levski-sofia-1922401030002026112023020200",
+    "imagine": "http://i0.1616.ro/media/2/2701/33670/23020200/1/uefa-1.jpg?width=800",
+    "data": "2026-11-30T18:31:36Z"
+  },
+  {
+    "titlu": "Atac armat soldat cu decesul a unsprezece mineri în Pakistan",
+    "rezumat": "Unsprezece mineri au fost uciși în urma unui atac petrecut în provincia pakistaneză Balucistan. Forțele de ordine au declanșat o operațiune pentru identificarea și capturarea autorilor.",
+    "sursa": "Cotidianul",
+    "link": "https://www.cotidianul.ro/unsprezece-mineri-ucisi-in-pakistan-autoritatile-ii-cauta-pe-autorii-atacului/",
+    "imagine": "",
+    "data": "2026-11-30T18:31:36Z"
+  },
+  {
+    "titlu": "Casa Albă adoptă tehnologia holografică pentru decorațiunile de Crăciun",
+    "rezumat": "Prima Doamnă a SUA a prezentat decorațiunile de sărbători, incluzând un brad realizat sub formă de hologramă. Tema ediției din 2026 celebrează 250 de ani de independență americană.",
+    "sursa": "DCNews",
+    "link": "https://www.dcnews.ro/bradul-de-craciun-de-la-casa-alba-inlocuit-holograma-video_1099725.html",
+    "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/11/30/bradul-de-craciun-de-la-casa-alba-inlocuit-holograma-video-5472441.jpeg",
+    "data": "2026-11-30T18:31:36Z"
+  },
+  {
+    "titlu": "Doi adolescenți salvați de pe Jepii Mici după o ascensiune riscantă",
+    "rezumat": "Doi tineri echipați necorespunzător, cu pantofi sport, au parcurs un traseu montan periculos în condiții de iarnă. Salvamontiștii din Prahova au criticat sever lipsa de responsabilitate a acestora.",
+    "sursa": "G4Media",
+    "link": "https://www.g4media.ro/doi-adolescenti-au-urcat-pe-traseul-jepii-mici-incaltati-cu-adidasi-avand-cu-ei-o-sapaliga-inconstienta-maxima.html",
+    "imagine": "https://www.g4media.ro/wp-content/uploads/2026/11/copii-cu-adidasi-tenisi-pe-munte.jpg",
+    "data": "2026-11-30T18:31:36Z"
+  },
+  {
+    "titlu": "Rihanna povestește teroarea trăită în timpul atacului armat de acasă",
+    "rezumat": "Artista a oferit primele detalii despre incidentul armat care a avut loc la locuința sa din Los Angeles. Aceasta a mărturisit teama profundă pentru siguranța copiilor săi în timpul atacului.",
+    "sursa": "Adevărul",
+    "link": "https://adevarul.ro/showbiz/vedete/rihanna-rupe-tacerea-dupa-atacul-armat-de-la-2575619.html",
+    "imagine": "https://cdn.adh.reperio.news/image-3/33a124b3-15b5-4cf0-9291-17ac6dfe86e6/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "data": "2026-11-30T18:31:36Z"
+  },
+  {
     "titlu": "Diplomat român numit nunțiu apostolic în Kuweit și Qatar",
     "rezumat": "Monseniorul Ionuț-Paul Strejac a fost numit de Vatican reprezentant diplomatic în Kuweit și Qatar. Acesta este primul român care ocupă această funcție în regiune.",
     "sursa": "BIHOREANUL ",
