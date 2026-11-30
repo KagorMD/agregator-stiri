@@ -1,5 +1,69 @@
 [
   {
+    "titlu": "Liderii europeni reacționează la victoria dreptei în Spania",
+    "rezumat": "Victoria dreptei în alegerile parlamentare din Spania a provocat reacții din partea liderilor europeni. Ursula von der Leyen, Emmanuel Macron și Giorgia Meloni i-au transmis mesaje lui Alberto Núñez Feijóo.",
+    "sursa": "Gândul",
+    "link": "https://www.gandul.ro/international/reactii-lideri-europeni-alegeri-spania-21077713",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/11/https___www-gandul-ro_wp-content_uploads_2026_11_vox-1140x570-jpg-1280x640.webp",
+    "data": "2026-11-30T07:01:31Z"
+  },
+  {
+    "titlu": "Noi controverse privind posibile reclame pe telefoanele Samsung",
+    "rezumat": "Noile actualizări software pentru telefoanele Samsung ar putea introduce reclame afișate în anumite condiții de utilizare sau accidente. Compania explorează modalități suplimentare de monetizare pentru dispozitivele sale flagship.",
+    "sursa": "Zona IT",
+    "link": "https://zonait.ro/telefoane-samsung-garantie/",
+    "imagine": "",
+    "data": "2026-11-30T07:01:31Z"
+  },
+  {
+    "titlu": "Tronul Regelui Carol I revine în Sala Tronului",
+    "rezumat": "De Ziua Națională a României, tronul Regelui Carol I a revenit în poziția sa istorică din Muzeul Național de Artă. Evenimentul reprezintă un moment important pentru patrimoniul cultural național.",
+    "sursa": "HotNews",
+    "link": "https://hotnews.ro/un-simbol-al-istoriei-romaniei-se-intoarce-acasa-tronul-regelui-carol-i-revine-in-sala-tronului-2416052",
+    "imagine": "",
+    "data": "2026-11-30T07:01:31Z"
+  },
+  {
+    "titlu": "Val de furturi de cupru în templele din Japonia",
+    "rezumat": "Japonia se confruntă cu un val fără precedent de furturi de cupru din cauza creșterii prețului metalului. Hoții au vizat inclusiv acoperișurile templelor budiste și sanctuarelor șintoiste.",
+    "sursa": "DCNews",
+    "link": "https://www.dcnews.ro/hotii-cupru-luat-asalt-templele-japonia-fondul-cresterii_1099590.html",
+    "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/11/30/hotii-cupru-luat-asalt-templele-japonia-fondul-cresterii-5472279.jpg",
+    "data": "2026-11-30T07:01:31Z"
+  },
+  {
+    "titlu": "Alexandr Stoianoglo preia conducerea Găgăuziei",
+    "rezumat": "Alexandr Stoianoglo, fost candidat la președinția Republicii Moldova, a devenit noul bașcan al Găgăuziei. Anunțul a fost făcut recent în spațiul public.",
+    "sursa": "Cotidianul",
+    "link": "https://www.cotidianul.ro/alexandr-stoianoglo-noul-bascan-al-gagauziei/",
+    "imagine": "",
+    "data": "2026-11-30T07:01:31Z"
+  },
+  {
+    "titlu": "ANAF trece de la colectare la verificarea datelor fiscale",
+    "rezumat": "Calitatea datelor fiscale devine o provocare majoră în era raportărilor digitale. Declarația SAF-T oferă o imagine detaliată a operațiunilor contabile pentru companii.",
+    "sursa": "Republica",
+    "link": "https://republica.ro/calitatea-datelor-fiscale-noua-provocare-in-era-raportarilor-digitale-anaf-trece-de-la-colectarea-da",
+    "imagine": "https://assets.republica.ro/20251212/1280x0/anaf-taxe-impozite.jpg",
+    "data": "2026-11-30T07:01:31Z"
+  },
+  {
+    "titlu": "Mihai Stoica lămurește zvonurile despre transferurile la FCSB",
+    "rezumat": "Gigi Becali îi dorește pe Alexandru Mitriță și Darius Olaru la FCSB. Mihai Stoica a oferit un verdict clar în cadrul unei emisiuni live despre aceste posibile mutări.",
+    "sursa": "Fanatik",
+    "link": "https://www.fanatik.ro/alex-mitrita-si-darius-olaru-la-fcsb-verdict-clar-al-lui-mm-stoica-21604244",
+    "imagine": "https://www.fanatik.ro/wp-content/thumbnails/TUKsh7lYJHBRcAQqvWmLlX4XLcI=/1200x675/smart/filters:contrast(5):format(jpeg):quality(90)/wp-content/uploads/2026/11/stirea-25-1.jpg",
+    "data": "2026-11-30T07:01:31Z"
+  },
+  {
+    "titlu": "Avertismentul europarlamentarului Nicu Ștefănuță privind extremismo-ul",
+    "rezumat": "Europarlamentarul Nicu Ștefănuță avertizează că rezultatele din Spania prevestesc un val extremist în Europa. El susține că aceste formațiuni subminează unitatea europeană în favoarea Rusiei.",
+    "sursa": "Mediafax",
+    "link": "https://www.mediafax.ro/stirile-zilei/nicu-stefanuta-avertisment-in-urma-alegerilor-din-spania-rusia-ne-vrea-sparti-ca-sa-ne-poata-lua-la-bucata-23851934",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/8103997-mediafax_foto-alexandru_nechez-1024x683.jpg",
+    "data": "2026-11-30T07:01:31Z"
+  },
+  {
     "titlu": "Cutremur major în Los Angeles: Aeroportul LAX a suferit daune",
     "rezumat": "Un seism puternic a lovit orașul Los Angeles, provocând spargerea geamurilor la aeroportul LAX. Autoritățile au intervenit rapid pentru curățarea zonei, fiind înregistrate și replici seismice.",
     "sursa": "România TV",
@@ -1934,69 +1998,5 @@
     "link": "https://www.realitatea.net/stiri/social/accident-grav-pe-drumul-expres-craiova-pitesti-traficul-a-fost-oprit-pe-un-tronson-dupa-un-impact-cu-mai-multe-masini-rgb1ft",
     "imagine": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/11/accident-rutier-5jOvuK.webp",
     "data": "2026-11-29T17:11:26Z"
-  },
-  {
-    "titlu": "Ediția emisiunii România, te iubesc din 28 noiembrie 2026",
-    "rezumat": "Este disponibilă înregistrarea integrală a emisiunii România, te iubesc difuzată în data de 28 noiembrie 2026. Conținutul reflectă reportajele abordate în cadrul ediției respective.",
-    "sursa": "Știrile ProTV",
-    "link": "https://stirileprotv.ro/romania-te-iubesc/romania-te-iubesc-emisiunea-integrala-din-28-noiembrie-2026.html",
-    "imagine": "https://stirileprotv.ro/img/2026/11/29/162311/sat-rti.jpg?fm=jpg&q=80&fit=crop&crop=992%2C525%2C0%2C0&w=1280",
-    "data": "2026-11-29T17:11:26Z"
-  },
-  {
-    "titlu": "Poliția păzește baza de antrenament Manchester United din cauza protestelor",
-    "rezumat": "Baza de pregătire Carrington se află sub supravegherea poliției după informații privind posibile proteste ale suporterilor. Măsura a fost luată în urma rezultatelor slabe recente ale echipei în Premier League.",
-    "sursa": "ProSport",
-    "link": "https://www.prosport.ro/fotbal-extern/alerta-securitate-baza-manchester-united-carrington-20579032",
-    "imagine": "https://www.prosport.ro/wp-content/uploads/2026/11/alerta-securitate-baza-manchester-united-carrington.jpg",
-    "data": "2026-11-29T17:01:28Z"
-  },
-  {
-    "titlu": "Rezultate și reporturi pentru extragerile Loto din 29 noiembrie 2026",
-    "rezumat": "Loteria Română a organizat trageri pentru jocurile Loto 6/49, Joker și Noroc. Reporturile cumulate la Joker și Noroc depășesc câteva milioane de lei.",
-    "sursa": "Digi24",
-    "link": "https://www.digi24.ro/stiri/actualitate/social/rezultate-loto-duminica-29-noiembrie-2026-reporturi-consistente-la-joker-si-noroc-fond-de-castiguri-suplimentat-la-6-49-4056441",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNCUyRjIyJTJGMjY5NDk3M18yNjk0/OTczX0xPVE8uanBnJmhhc2g9OTRhNDM5/YjJiMDVkOGNjYWU3NjQzOGQ4MWQwZGE2OGE=.jpg",
-    "data": "2026-11-29T17:01:28Z"
-  },
-  {
-    "titlu": "Ghid culinar: Cărți de bucate de la chefi cu stele Michelin",
-    "rezumat": "Articolul propune o selecție de volume scrise de bucătari celebri, oferind acces la rețetele unor restaurante de top. Aceasta este o alternativă accesibilă pentru pasionații de gastronomie de înaltă calitate.",
-    "sursa": "Forbes România",
-    "link": "https://www.forbes.ro/bucate-rupte-din-stele-michelin-534390",
-    "imagine": "",
-    "data": "2026-11-29T17:01:28Z"
-  },
-  {
-    "titlu": "Schimb ironic de replici între Olguța Vasilescu și un internaut",
-    "rezumat": "Primarul Craiovei a reacționat ironic pe Facebook la întrebările unui cetățean din Sibiu despre calitatea serviciilor de termoficare. Discuția a vizat disponibilitatea căldurii și a apei calde în oraș.",
-    "sursa": "Aktual24",
-    "link": "https://www.aktual24.ro/vasilescu-se-rafuieste-cu-un-sibian-caruia-ii-pasa-de-craiova-aveti-vreun-club-unde-discutati-frenetic-despre-caldura-craiovei/",
-    "imagine": "https://cdn.aktual24.ro/wp-content/uploads/2025/10/olguta-vasilescu-1200x799.jpg",
-    "data": "2026-11-29T17:01:28Z"
-  },
-  {
-    "titlu": "Drumul național 51A din Teleorman, închis din cauza viscolului",
-    "rezumat": "CNAIR a restricționat circulația pe DN 51A din cauza ninsorii și a viscolului puternic. Șoferii sunt îndemnați să utilizeze rute alternative pentru a evita zonele afectate.",
-    "sursa": "G4Media",
-    "link": "https://www.g4media.ro/drumul-national-51a-inchis-in-teleorman-din-cauza-viscolului-autoritatile-ii-sfatuiesc-pe-soferi-sa-aleaga-rute-ocolitoare.html",
-    "imagine": "https://www.g4media.ro/wp-content/uploads/2026/11/930983187_1478541161149799_7880091585480781587_n.jpg",
-    "data": "2026-11-29T17:01:28Z"
-  },
-  {
-    "titlu": "Rapid întâlnește FC Botoșani în etapa 17 a SuperLigii",
-    "rezumat": "Rapid și FC Botoșani se confruntă în etapa 17 a SuperLigii pe stadionul Giulești. Cristi Manea revine în echipa de start după o pauză de două luni.",
-    "sursa": "Fanatik",
-    "link": "https://www.fanatik.ro/rapid-fc-botosani-live-in-superliga-etapa-17-ortiz-debuteaza-impotriva-formatiei-lui-daniel-pancu-21603324",
-    "imagine": "https://www.fanatik.ro/wp-content/thumbnails/mvq8DxXVCo2HP4TN85B9fyTpq-E=/1200x675/smart/filters:contrast(5):format(jpeg):quality(90)/wp-content/uploads/2026/11/rapid.jpg",
-    "data": "2026-11-29T16:51:29Z"
-  },
-  {
-    "titlu": "Medicii avertizează asupra riscurilor utilizării AI în diagnosticul medical",
-    "rezumat": "Dr. Florian Berghea subliniază că responsabilitatea diagnosticului rămâne exclusiv a medicului, nu a inteligenței artificiale. Utilizarea aplicațiilor tip ChatGPT de către pacienți poate crea confuzii și presiune în spitale.",
-    "sursa": "Libertatea",
-    "link": "https://www.libertatea.ro/stiri/dr-florian-berghea-avertizeaza-asupra-capcanei-diagnosticului-dat-de-chatgpt-si-a-unui-nou-tip-de-epuizare-in-spitale-lzqhebf",
-    "imagine": "https://ocdn.eu/pulscms-transforms/1/qjsktkpTURBXy9lZmEzNDA3NTdkMDU5OWIwZDFhZTcxNzFlYTY5NDZmYy5qcGeRlQMAB80EsM0Cow",
-    "data": "2026-11-29T16:51:29Z"
   }
 ]
