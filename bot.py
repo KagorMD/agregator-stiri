@@ -86,7 +86,7 @@ SURSE_RSS = [
 
 FISIER_STIRI = "stiri.json"
 FISIER_HTML = "index.html"
-MAX_STIRI = 250               # Câte știri păstrăm pe site
+MAX_STIRI = 500               # Câte știri păstrăm pe site
 MAX_STIRI_SSR = 24            # Câte știri injectăm direct în HTML pentru Google (SEO)
 MAX_STIRI_PER_RULARE = 10     # Caută până găsește maximum 10 știri noi per rulare
 MAX_SURSE_VERIFICATE = 15   # Se oprește din căutat după maximum 15 surse verificate
