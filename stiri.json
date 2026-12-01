@@ -1,12 +1,30 @@
 [
   {
-    "titlu": "Peste 150 de jocuri românești, promovate într-o campanie pe Steam",
-    "rezumat": "Asociația Dezvoltatorilor de Jocuri Video din România organizează evenimentul „Games from Romania”. Acesta reunește peste 150 de titluri locale disponibile pe platforma Steam până pe 7 decembrie.",
-    "sursa": "Start-up.ro",
+    "titlu": "Măcăleandrul a fost desemnat Pasărea Anului 2027 în România",
+    "rezumat": "Societatea Ornitologică Română a ales măcăleandrul drept Pasărea Anului 2027. Mica pasăre va promova campaniile de protejare a faunei sălbatice.",
+    "sursa": "Jurnalul Național",
     "regiune": "RO",
-    "link": "https://start-up.ro/peste-150-de-jocuri-video-create-in-romania-disponibile-in-cadrul-unui-eveniment-pe-steam/",
-    "imagine": "https://start-up.ro/img/articles/3/9/4/39462/cover-39462-src.jpg",
-    "data": "2026-12-01T09:56:30Z"
+    "link": "https://jurnalul.ro/stiri/observator/macaleandrul-pasarea-piept-portocaliu-pasarea-anului-2027-romania-1050900.html",
+    "imagine": "https://jurnalul.ro/thumbs/landscape/2026/12/01/macaleandrul-pasarea-piept-portocaliu-pasarea-anului-2027-romania-19038039.jpg",
+    "data": "2026-12-01T10:01:26Z"
+  },
+  {
+    "titlu": "Amazon lansează aplicații bazate pe inteligență artificială pentru documente și tabele",
+    "rezumat": "Divizia AWS a prezentat o suită de productivitate menită să concureze direct cu pachetul Office dezvoltat de Microsoft. Noile instrumente integrează tehnologii avansate de inteligență artificială.",
+    "sursa": "Profit.ro",
+    "regiune": "RO",
+    "link": "https://www.profit.ro/insider/it-c/amazon-intra-in-lupta-directa-cu-microsoft-si-lanseaza-o-suita-de-aplicatii-pentru-a-concura-cu-word-excel-si-powerpoint-23020904?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+    "imagine": "https://i0.1616.ro/media/2/2621/34135/23020904/2/amazon-5.jpg?width=800",
+    "data": "2026-12-01T10:01:26Z"
+  },
+  {
+    "titlu": "Estonia a închis toate punctele de trecere a frontierei cu Rusia",
+    "rezumat": "Autoritățile de la Tallinn au blocat frontiera terestră invocând motive de securitate națională. Măsura va rămâne în vigoare până la noi dispoziții guvernamentale.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/international/estonia-inchide-granita-rusia-21078810",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/x2twitter-com_wl0hpvorecz8rhdr_360p.mp4",
+    "data": "2026-12-01T10:01:26Z"
   },
   {
     "titlu": "Atac cibernetic asupra magazinului online Deichmann România",
@@ -4010,22 +4028,6 @@
     "sursa": "News.ro",
     "link": "https://www.news.ro/social/mesajul-drumarilor-soferii-parcheaza-marginea-soselei-lasati-ne-ne-facem-treaba-ninge-minut-conteaza-utilajele-deszapezire-trotinete-strecoare-printre-masinile-parcate-1922402930582026111523019833",
     "imagine": "http://i0.1616.ro/media/2/2701/33586/23019833/1/utilaje.jpg?width=800",
-    "data": "2026-11-30T13:41:27Z"
-  },
-  {
-    "titlu": "Rusia caută soluții pentru evitarea crizei de combustibil după atacurile ucrainene",
-    "rezumat": "Moscova intenționează să crească importurile și să amâne mentenanța rafinăriilor pentru a stabiliza piața internă. Măsurile vin pe fondul presiunii cauzate de atacurile asupra infrastructurii energetice ruse.",
-    "sursa": "Antena 3 CNN",
-    "link": "https://www.antena3.ro/externe/atacurile-ucrainene-pun-presiune-pe-piata-carburantilor-din-rusia-solutiile-moscovei-pentru-a-evita-o-criza-acuta-de-combustibil-813138.html",
-    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/11/30/atacurile-ucrainene-pun-presiune-pe-piata-carburantilor-din-rusia-solutiile-moscovei-pentru-a-evita-o-criza-acuta-de-combustibil-1123435.jpg",
-    "data": "2026-11-30T13:41:27Z"
-  },
-  {
-    "titlu": "Cătălin Măruță, invitat în emisiunea prezentată de Denise Rifai",
-    "rezumat": "Cei doi prezentatori TV se reîntâlnesc într-un nou format emisiune, unde rolurile sunt inversate. Măruță va fi invitatul lui Rifai, la scurt timp după schimbările profesionale de la Antena 1.",
-    "sursa": "Cancan",
-    "link": "https://www.cancan.ro/cum-a-reactionat-catalin-maruta-dupa-ce-s-a-intalnit-cu-denise-rifai-el-este-cel-care-a-zburat-o-de-la-antena-1-21556837",
-    "imagine": "https://www.cancan.ro/wp-content/uploads/2026/11/denise-maruta.jpg-1200x675.jpeg",
     "data": "2026-11-30T13:41:27Z"
   }
 ]
