@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Actorul Michael Caine, laureat al premiilor Oscar, a încetat din viață",
+    "rezumat": "Lumea cinematografiei este în doliu după decesul celebrului actor britanic Michael Caine. Acesta a fost distins cu două premii Oscar de-a lungul carierei sale impresionante.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/01/doliu-in-lumea-cinematografiei-mondiale-actor-michael-caine-laureat-a-doua-premii-oscar-a-murit/313656",
+    "imagine": "https://tv8.md/resources/2026/12/01/2c2f0444-97ee-4864-b92a-72b57589b510_sabrina-2026-12-01T202021.105.webp",
+    "data": "2026-12-01T18:51:46Z"
+  },
+  {
+    "titlu": "Târgoviște își ia rămas bun de la Gigi Mașinuță",
+    "rezumat": "Gigel, cunoscut localnic din Târgoviște, a decedat la vârsta de 65 de ani. Acesta a devenit un personaj iconic pentru oraș, fiind prezent pe străzi timp de patru decenii.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/a-murit-gigi-masinuta-barbatul-sarman-care-visa-sa-aiba-o-dacie-timp-de-peste-40-de-ani-a-oferit-un-spectacol-nemaivazut-pe-strazile-din-targoviste-21079580",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/gigi-masinuta-nou-1280x853.jpg",
+    "data": "2026-12-01T18:51:46Z"
+  },
+  {
+    "titlu": "Denis Drăguș a ratat un transfer profitabil în Rusia",
+    "rezumat": "Fotbalistul român a fost aproape de un contract de două milioane de euro cu Lokomotiv Moscova. Transferul a picat în ultimul moment, jucătorul alegând ulterior să evolueze pentru echipa lui Gigi Becali.",
+    "sursa": "ProSport",
+    "regiune": "RO",
+    "link": "https://www.prosport.ro/fotbal-intern/superliga/denis-dragus-transfer-ratat-lokomotiv-moscova-20580284",
+    "imagine": "https://www.prosport.ro/wp-content/uploads/2026/12/dragus-transfer-lokomotiv.webp",
+    "data": "2026-12-01T18:51:46Z"
+  },
+  {
+    "titlu": "Mesajul transmis de Ambasada Rusiei de Ziua Națională a României",
+    "rezumat": "Ambasada Federației Ruse la București a transmis felicitări cetățenilor români cu ocazia zilei de 1 Decembrie. Mesajul a inclus urări de pace, bunăstare și sănătate.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/moscova-are-un-mesaj-pentru-romania-de-ziua-nationala-anuntul-ambasadei-rusiei",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/steag-romania-ziua-nationala-Pixabay-onofreid-romania-4180372-1024x670.webp",
+    "data": "2026-12-01T18:51:46Z"
+  },
+  {
+    "titlu": "Legenda cinematografiei Michael Caine a murit la vârsta de 93 de ani",
+    "rezumat": "Celebrul actor britanic, cunoscut pentru rolurile din producții precum „Batman: The Dark Knight” și „Interstellar”, a încetat din viață. Acesta a lăsat în urmă o moștenire artistică remarcabilă.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/a-murit-michael-caine-actorul-din-batman-the-dark-knight-si-interstellar-legenda-cinematografiei-britanice-avea-93-de-ani/",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/profimedia-1038507370-800x517.jpg",
+    "data": "2026-12-01T18:51:46Z"
+  },
+  {
+    "titlu": "Marine Le Pen și Giorgia Meloni discută despre viitorul Uniunii Europene",
+    "rezumat": "Marine Le Pen urmează să se întâlnească la Roma cu premierul Italiei, Giorgia Meloni. Cele două lidere politice vor analiza o schimbare de direcție pentru politicile Uniunii Europene.",
+    "sursa": "G4Media",
+    "regiune": "RO",
+    "link": "https://www.g4media.ro/marine-le-pen-se-intalneste-cu-giorgia-meloni-la-roma-pentru-a-discuta-viitorul-ue.html",
+    "imagine": "https://www.g4media.ro/wp-content/uploads/2026/11/profimedia-1153773368-scaled-e1795361558755.jpg",
+    "data": "2026-12-01T18:51:46Z"
+  },
+  {
+    "titlu": "Florin Lovin critică situația actuală a clubului FCSB",
+    "rezumat": "Fostul fotbalist Florin Lovin susține că doar o retrogradare ar putea schimba lucrurile la FCSB. Acesta a comentat și motivele pentru care Laurențiu Reghecampf a acceptat să revină la echipă.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/liga-1/lovin-singura-metoda-prin-care-s-ar-putea-schimba-ceva-la-fcsb-e-o-retrogradare-de-ce-s-a-intors-reghe-stia-ce-face-becali-4635695",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDkl/MkYyMCUyRjI5Njc5MzBfMjk2NzkzMF9X/aGF0c0FwcC1JbWFnZS0yMDI2LTA5LTIw/LWF0LTIwXzU5XzIwLmpwZWcmaGFzaD00/MzNjNWY1ODMxMjVjYTkwMTMwZDA5OTQ2Y2M2ZjViYw==.jpeg",
+    "data": "2026-12-01T18:51:46Z"
+  },
+  {
+    "titlu": "Sorin Grindeanu susține necesitatea reformei administrativ-teritoriale",
+    "rezumat": "Liderul PSD afirmă că reforma administrativ-teritorială este obligatorie pentru România. Acesta a explicat beneficiile primăriilor care vor opta pentru comasarea voluntară.",
+    "sursa": "România TV",
+    "regiune": "RO",
+    "link": "https://www.romaniatv.net/exclusiv-sorin-grindeanu-explica-reforma-administrativ-teritoriala-e-obligatoriu-s-o-facem-si-o-vom-face-ce-patesc-primarii-care-refuza-comasarea-voluntara_9952945.html",
+    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/12/Screenshot-2026-12-01-204005.jpg",
+    "data": "2026-12-01T18:51:46Z"
+  },
+  {
+    "titlu": "Impactul victoriei lui Stoianoglo asupra relațiilor cu Găgăuzia",
+    "rezumat": "Alegerea lui Alexandr Stoianoglo ca bașcan al Găgăuziei ridică semne de întrebare privind viitoarea colaborare cu autoritățile de la Chișinău. Analiza explorează tranziția sa politică de la criticat „om al Kremlinului” la partener de dialog.",
+    "sursa": "NewsMaker",
+    "regiune": "MD",
+    "link": "https://newsmaker.md/ro/de-la-m%c3%a2na-kremlinului-la-partener-al-chi%c8%99in%c4%83ului-ce-ar-putea-schimba-victoria-lui-stoianoglo-%c3%aen-g%c4%83g%c4%83uzia-analiz%c4%83",
+    "imagine": "",
+    "data": "2026-12-01T18:51:46Z"
+  },
+  {
     "titlu": "U Cluj și Petrolul Ploiești avansează în sferturile Cupei României",
     "rezumat": "Universitatea Cluj și Petrolul Ploiești și-au asigurat locul în sferturile de finală ale Cupei României. Calificarea a fost obținută după disputarea ultimei etape din Grupa B.",
     "sursa": "Știrile ProTV",
@@ -4319,77 +4400,5 @@
     "link": "https://snoop.ro/am-urmarit-banii-furati-de-la-romani-prin-fraude-cu-ai-si-am-ajuns-la-instrumentele-escrocilor/",
     "imagine": "",
     "data": "2026-12-01T07:01:41Z"
-  },
-  {
-    "titlu": "Utilizarea ChatGPT pentru sintetizarea înregistrărilor audio",
-    "rezumat": "ChatGPT poate fi utilizat pentru a extrage automat ideile principale din fișiere audio. Această metodă simplifică procesul de documentare după discuții lungi.",
-    "sursa": "Playtech",
-    "link": "https://playtech.ro/2026/cum-transformi-o-inregistrare-audio-intr-un-rezumat-cu-chatgpt-poti-extrage-ideile-importante-dintr-o-discutie/",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/06/Cum-il-faci-pe-ChatGPT-sincer-800x503.jpg",
-    "data": "2026-12-01T06:51:50Z"
-  },
-  {
-    "titlu": "Nicușor Dan transmite un mesaj de unitate de Ziua Națională",
-    "rezumat": "Primarul Capitalei marchează Ziua Națională participând la parada de la Arcul de Triumf. Mesajul său subliniază importanța unității pentru viitorul României.",
-    "sursa": "Cotidianul",
-    "link": "https://www.cotidianul.ro/nicusor-dan-mesaje-de-ziua-nationala-a-romaniei-ne-intoarcem-la-momentul-in-care-romanii-au-ales-sa-se-uneasca-pentru-a-construi-un-viitor-comun/",
-    "imagine": "",
-    "data": "2026-12-01T06:51:50Z"
-  },
-  {
-    "titlu": "Apelul șefei CCR la solidaritate în contextul crizelor actuale",
-    "rezumat": "Simina Tănăsescu subliniază necesitatea respectării Constituției în perioade dificile. Oficialul consideră unitatea esențială pentru menținerea stabilității naționale.",
-    "sursa": "Realitatea.net",
-    "link": "https://www.realitatea.net/stiri/actual/sefa-ccr-simina-tanasescu-de-1-decembrie-traversam-vremuri-dificile-cu-crize-suprapuse-p1m5wq",
-    "imagine": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/12/curtea-constitutionala-a-romaniei-RdkIp7.webp",
-    "data": "2026-12-01T06:51:50Z"
-  },
-  {
-    "titlu": "Gigi Becali și Dan Șucu finalizează o tranzacție financiară majoră",
-    "rezumat": "Cei doi oameni de afaceri din fotbal au încheiat o afacere de succes evaluată la zeci de milioane de euro. Detaliile colaborării financiare au stârnit interesul presei.",
-    "sursa": "Digi Sport",
-    "link": "https://www.digisport.ro/special/au-dat-lovitura-afacerea-de-zeci-de-milioane-de-euro-facuta-de-gigi-becali-si-dan-sucu-4634301",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDkl/MkYxOSUyRjI5NjY3MzhfMjk2NjczOF9S/QVBJRC1CVUNVUkVTVEktRkMtQVJHRVMt/U1VQRVJMSUdBLVNVUEVSQkVULTE4XzA5/XzIwMjYtMi0xLmpwZyZoYXNoPTIxOTNm/YWJmM2JlOTUyMDE4ZDkxMDQ1ODYwMzQxYWU1.jpg",
-    "data": "2026-12-01T06:51:50Z"
-  },
-  {
-    "titlu": "Mesajul emoționant al Nadiei Comăneci de Ziua Națională",
-    "rezumat": "Nadia Comăneci a transmis un mesaj de afecțiune pentru România cu ocazia zilei de 1 Decembrie. Sportiva afirmă că țara sa natală va rămâne mereu în sufletul său.",
-    "sursa": "Digi24",
-    "link": "https://www.digi24.ro/stiri/sport/nadia-comaneci-mesaj-de-1-decembrie-romania-indiferent-de-distanta-te-voi-purta-mereu-in-suflet-4059763",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMSUyRjA1JTJGMjQyODIwMF8yNDI4/MjAwX25hZGlhLWNvbWFuZWNpLXByb2Zp/bWVkaWEtMDk5Mjk3Njg1Mi5wbmcmaGFz/aD0yNTBlY2Y2MDY0YWM3YzA0NjFkY2RkZDQ5NDgwNGM4Ng==.png",
-    "data": "2026-12-01T06:51:50Z"
-  },
-  {
-    "titlu": "Florin Tănase marchează un gol pentru Omonia Nicosia",
-    "rezumat": "Florin Tănase a contribuit la victoria echipei sale în campionatul Ciprului. Performanța vine în contextul speculațiilor privind o posibilă revenire la FCSB.",
-    "sursa": "ProSport",
-    "link": "https://www.prosport.ro/fotbal-extern/florin-tanase-gol-omonia-nicosia-2-20579917",
-    "imagine": "https://www.prosport.ro/wp-content/uploads/2026/12/florin-tanase-le-a-inchis-gura-cipriotilor-ce-a-facut-dupa-ce-gigi-becali-a-vorbit-despre-revenirea-la-fcsb-1400x840.jpg",
-    "data": "2026-12-01T06:51:50Z"
-  },
-  {
-    "titlu": "Doi ani de mandat: Schimbări majore în structura Parlamentului României",
-    "rezumat": "Parlamentul a trecut prin transformări semnificative în ultimii doi ani, incluzând dizolvarea unor grupuri parlamentare și formarea altora noi. Migrația politică a reconfigurat constant majoritățile și structura Legislativului.",
-    "sursa": "Cotidianul",
-    "link": "https://www.cotidianul.ro/doi-ani-de-la-alegerile-parlamentare-cat-de-mult-s-a-modificat-structura-legislativului-si-cine-sunt-marii-castigatori-ai-migratiei-parlamentare/",
-    "imagine": "",
-    "data": "2026-12-01T06:41:40Z"
-  },
-  {
-    "titlu": "AC Milan urcă pe locul 4 în Serie A după victoria cu Cagliari",
-    "rezumat": "AC Milan a învins Cagliari cu 1-0, consolidându-și poziția în fruntea clasamentului din Italia. Primele patru echipe din Serie A sunt acum despărțite de o diferență de doar cinci puncte.",
-    "sursa": "G4Media",
-    "link": "https://www.g4media.ro/video-concurenta-mare-pentru-chivu-la-varful-ierarhiei-din-serie-a-primele-patru-echipe-despartite-de-doar-cinci-puncte.html",
-    "imagine": "https://www.g4media.ro/wp-content/uploads/2026/05/8124261-Mediafax_Foto-DPA_Hepta.jpg",
-    "data": "2026-12-01T06:41:40Z"
-  },
-  {
-    "titlu": "Viitorul lui Dennis Man la PSV Eindhoven rămâne incert",
-    "rezumat": "Dennis Man nu a reușit să convingă conducerea clubului PSV Eindhoven în ciuda noilor oportunități primite. Jucătorul continuă să aibă o situație incertă în cadrul echipei olandeze.",
-    "sursa": "Sport.ro",
-    "link": "https://www.sport.ro/stranieri/a-primit-din-nou-o-sansa-la-psv-dar-olandezii-s-au-convins-imediat-situatia-lui-dennis-man-neschimbata.html",
-    "imagine": "",
-    "data": "2026-12-01T06:41:40Z"
   }
 ]
