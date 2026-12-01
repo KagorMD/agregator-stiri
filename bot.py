@@ -89,9 +89,9 @@ SURSE_RSS = [
     {"nume": "Moldova.org", "url": "https://moldova.org/feed/", "regiune": "MD"},
     {"nume": "UNIMEDIA", "url": "https://unimedia.info/ro/rss/all/", "regiune": "MD"},
     {"nume": "Realitatea.md", "url": "https://realitatea.md/feed/", "regiune": "MD"},
-    {"nume": "Jurnal TV", "url": "https://www.jurnaltv.md/rss/ro/all", "regiune": "MD"}
+    {"nume": "Jurnal TV", "url": "https://www.jurnaltv.md/rss/ro/all", "regiune": "MD"},
     {"nume": "Moldpres", "url": "https://moldpres.md/config/rss.php?lang=rom", "regiune": "MD"},
-    {"nume": "Moldpres Sinteză", "url": "https://moldpres.md/rssSinteza.php?lang=rom", "regiune": "MD"},
+    {"nume": "Moldpres Sinteză", "url": "https://moldpres.md/rssSinteza.php?lang=rom", "regiune": "MD"}
 ]
 
 FISIER_STIRI = "stiri.json"
