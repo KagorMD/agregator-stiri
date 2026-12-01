@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Antonio Filosa, favorit pentru conducerea Asociației Constructorilor Europeni de Automobile",
+    "rezumat": "Directorul general al Stellantis, Antonio Filosa, este principalul candidat pentru preluarea șefiei ACEA. Organizația reprezintă interesele producătorilor auto în relația cu autoritățile europene.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/economie/seful-stellantis-favorit-sa-conduca-industria-2575831.html",
+    "imagine": "https://cdn.adh.reperio.news/image-c/c866e6b7-b6f9-4508-962d-28cac4180c55/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "data": "2026-12-01T16:51:55Z"
+  },
+  {
+    "titlu": "Atmosferă optimistă la FCSB după victoria cu Csikszereda",
+    "rezumat": "Costin Curelea a declarat că succesul recent a adus liniște în vestiarul echipei. Staff-ul tehnic speră că acest rezultat va marca o descătușare pentru jucători.",
+    "sursa": "HotNews",
+    "regiune": "RO",
+    "link": "https://hotnews.ro/schimbare-de-atmosfera-la-fcsb-speram-sa-fie-o-descatusare-2419507",
+    "imagine": "",
+    "data": "2026-12-01T16:51:55Z"
+  },
+  {
+    "titlu": "ING anticipează o creștere economică a României de 2,2% în 2027",
+    "rezumat": "Economiștii ING estimează că economia României va depăși perioada de stagnare. Creșterea va fi susținută de consum, fonduri europene și investiții în energie și industrie.",
+    "sursa": "CursDeGuvernare",
+    "regiune": "RO",
+    "link": "https://cursdeguvernare.ro/romania-la-intoarcerea-foii-dupa-aproape-trei-ani-de-stagnare-ing-vede-o-crestere-a-pib-de-22-in-2027-stafeta-trece-de-la-pnrr-la-consum-fondurile-de-coeziune-safe-si-noile-capacitati.html",
+    "imagine": "",
+    "data": "2026-12-01T16:51:55Z"
+  },
+  {
+    "titlu": "Mesajul Ambasadei Rusiei la București de Ziua Națională a României",
+    "rezumat": "Ambasada Rusiei a transmis felicitări românilor cu ocazia Zilei Naționale. Oficialii ruși au urat poporului român pace și bunăstare.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/externe/rusia-ne-a-transmis-un-mesaj-de-ziua-nationala-anuntul-ambasadei-la-bucuresti-23852844",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2025/10/unnamed-e1794836824784-1024x604.webp",
+    "data": "2026-12-01T16:51:55Z"
+  },
+  {
+    "titlu": "Nicușor Dan avertizează asupra dezbinării societății românești",
+    "rezumat": "Primarul Capitalei a subliniat, de Ziua Națională, că societatea românească este fragmentată. Acesta a criticat tendința actuală de a cultiva ura în spațiul public.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/nicusor-dan-mesaj-de-ziua-nationala-suntem-o-societate-rupta-in-grupuri-nu-cumva-construim-toti-un-spatiu-al-urii-video.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/01/163703/screenshot-2026-12-01-183607.png?fm=jpg&q=80&fit=crop&crop=1087%2C724%2C0%2C0&w=1280",
+    "data": "2026-12-01T16:51:55Z"
+  },
+  {
+    "titlu": "Jose Mourinho, implicat în transferul unui jucător la Real Madrid",
+    "rezumat": "Real Madrid negociază transferul unui jucător important din Premier League. Jose Mourinho se implică personal în realizarea acestei mutări pentru madrileni.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/spania/jose-mourinho-se-implica-personal-in-transferul-fotbalistului-care-va-face-jocul-realului-la-mijlocul-terenului.html",
+    "imagine": "https://www.sport.ro/img/2026/12/01/164458/jose-mourinho-04.jpg?fm=jpg&amp;q=80&amp;fit=crop&amp;crop=6240%2C4160%2C0%2C0&amp;w=1280",
+    "data": "2026-12-01T16:51:55Z"
+  },
+  {
+    "titlu": "Viziunea ASF pentru viitorul economic și financiar al României",
+    "rezumat": "Președintele ASF, Alexandru Petrescu, evidențiază importanța stabilității financiare. Obiectivul principal vizează stimularea creșterii economice și a prosperității la nivel național.",
+    "sursa": "Ziarul Financiar",
+    "regiune": "RO",
+    "link": "https://www.zf.ro/opinii/alexandru-petrescu-presedinte-asf-romania-de-maine-de-la-stabilitate-financiara-la-crestere-economica-dezvoltare-si-prosperitate-23293399",
+    "imagine": "https://storage0.dms.mpinteractiv.ro/media/1/1481/10369/23293399/1/400.jpg?width=700",
+    "data": "2026-12-01T16:51:55Z"
+  },
+  {
     "titlu": "Conflict juridic în familie după cedarea averii pentru ajutoare sociale",
     "rezumat": "O femeie din Marea Britanie a ajuns în instanță împotriva fiicelor sale. Aceasta le-a transferat averea de un milion de lire pentru a obține ajutoare sociale, însă a fost ulterior evacuată.",
     "sursa": "Știrile ProTV",
@@ -4236,61 +4299,5 @@
     "link": "https://www.news.ro/sport/ac-milan-victorie-cu-cagliari-scor-1-0-in-serie-a-1922404930392026112323020570",
     "imagine": "http://i0.1616.ro/media/2/2701/33670/23020570/1/ac-milan.jpg?width=800",
     "data": "2026-11-30T22:01:26Z"
-  },
-  {
-    "titlu": "Clasamentul actualizat al golgheterilor din fotbalul european",
-    "rezumat": "Atacantul Kylian Mbappe ocupă doar poziția a doua în ierarhia golgheterilor din Europa. Surprinzător, Erling Haaland nu a reușit să prindă nici măcar primele zece locuri.",
-    "sursa": "Sport.ro",
-    "link": "https://www.sport.ro/fotbal-extern/cum-arata-clasamentul-golgheterilor-din-europa-mbappe-abia-pe-locul-2.html",
-    "imagine": "",
-    "data": "2026-11-30T22:01:26Z"
-  },
-  {
-    "titlu": "România se află oficial în noul sezon gripal, anunță autoritățile",
-    "rezumat": "Institutul Național de Sănătate Publică a declarat debutul sezonului gripal după ce pozitivitatea probelor a trecut de 10%. Numărul cazurilor clinice aproape s-a dublat într-o singură săptămână, ajungând la 730.",
-    "sursa": "Adevărul",
-    "link": "https://adevarul.ro/stiri-interne/sanatate/romania-a-intrat-oficial-in-sezonul-gripal-2575613.html",
-    "imagine": "https://cdn.adh.reperio.news/image-2/2de9055d-9f38-4f3b-8144-f2f3b245f91b/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "data": "2026-11-30T22:01:26Z"
-  },
-  {
-    "titlu": "Christine Lagarde își prezintă bilanțul la conducerea Băncii Centrale Europene",
-    "rezumat": "Președinta BCE a făcut bilanțul mandatului său în cadrul unei declarații recente. Aceasta a subliniat că își va duce la bun sfârșit atribuțiile până în ultima zi.",
-    "sursa": "Mediafax",
-    "link": "https://www.mediafax.ro/externe/lagarde-isi-prezinta-bilantul-mandatului-de-la-sefia-bancii-centrale-europene-nu-exista-niciodata-un-moment-potrivit-pentru-a-pleca-23852386",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/02/8036890-hepta_mediafax_foto-dpa_hepta-1024x710.jpg",
-    "data": "2026-11-30T22:01:26Z"
-  },
-  {
-    "titlu": "Vox condiționează coaliția guvernamentală în Spania de deportări forțate",
-    "rezumat": "Partidul de extremă dreapta Vox cere Partidului Popular să accepte deportările în masă ca punct esențial pentru o alianță la guvernare. Negocierile sunt influențate de această poziție radicală privind politica migrației.",
-    "sursa": "Antena 3 CNN",
-    "link": "https://www.antena3.ro/externe/fara-deportari-in-masa-nu-exista-coalitie-partidul-de-extrema-dreapta-vox-dezvaluie-conditia-pentru-a-intra-la-guvernare-in-spania-813208.html",
-    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/11/30/fara-deportari-in-masa-nu-exista-coalitie-partidul-de-extrema-dreapta-vox-dezvaluie-conditia-pentru-a-intra-la-guvernare-in-spania-1123546.jpg",
-    "data": "2026-11-30T21:51:31Z"
-  },
-  {
-    "titlu": "Imnul României, transmis din spațiu cu ajutorul unui nanosatelit românesc",
-    "rezumat": "De Ziua Națională, nanosatelitul EMISAR va emite imnul „Deșteaptă-te, române!” direct de pe orbită. Proiectul aparține companiei Romanian InSpace Engineering și permite recepționarea semnalului prin echipamente radio terestre.",
-    "sursa": "Forbes România",
-    "link": "https://www.forbes.ro/imnul-romaniei-va-fi-transmis-din-spatiu-de-ziua-nationala-printr-un-nanosatelit-construit-in-tara-534597",
-    "imagine": "",
-    "data": "2026-11-30T21:51:31Z"
-  },
-  {
-    "titlu": "Raluca Moianu explică decizia de a părăsi televiziunea",
-    "rezumat": "Fosta vedetă TV a ales să se reorienteze profesional, declarând că nu resimte lipsa activității în televiziune. Aceasta privește cu optimism noile provocări din cariera sa.",
-    "sursa": "Cancan",
-    "link": "https://www.cancan.ro/motivul-real-pentru-care-raluca-moianu-a-renuntat-la-televiziune-nu-imi-este-dor-21557190",
-    "imagine": "https://www.cancan.ro/wp-content/uploads/2026/11/FotoJet-23-1200x675.jpg",
-    "data": "2026-11-30T21:51:31Z"
-  },
-  {
-    "titlu": "Ionel Dănciulescu avertizează: Dinamo traversează o criză profundă de formă",
-    "rezumat": "După înfrângerea cu Universitatea Craiova, fostul atacant Ionel Dănciulescu susține că Dinamo trece printr-o perioadă dificilă. Acesta consideră că echipa a scăzut considerabil în joc față de începutul sezonului.",
-    "sursa": "ProSport",
-    "link": "https://www.prosport.ro/fotbal-intern/superliga/atacant-de-legenda-dinamo-verdict-dupa-esecul-cu-craiova-20579847",
-    "imagine": "https://www.prosport.ro/wp-content/uploads/2026/11/atacantul-de-legenda-al-cainilor-verdict-dur-dupa-esecul-usturator-de-la-craiova-1.jpg",
-    "data": "2026-11-30T21:41:27Z"
   }
 ]
