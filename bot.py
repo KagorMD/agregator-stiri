@@ -275,17 +275,51 @@ def proceseaza_lot_ai(articole_brute):
     print("    [FALLBACK] Niciun model nu a răspuns pentru lot; păstrez titlurile și descrierile din RSS.")
     return [(item["titlu_curat"], item["rezumat_fb"]) for item in pregătite]
 
+# def extrage_imagine(entry):
+#     if "media_content" in entry and len(entry.media_content) > 0:
+#         url = entry.media_content[0].get("url", "")
+#         if url:
+#             return url
+#     if "enclosures" in entry and len(entry.enclosures) > 0:
+#         href = entry.enclosures[0].get("href", "")
+#         if href:
+#             return href
+#     return ""
 def extrage_imagine(entry):
+    # 1. media_content
     if "media_content" in entry and len(entry.media_content) > 0:
         url = entry.media_content[0].get("url", "")
         if url:
             return url
-    if "enclosures" in entry and len(entry.enclosures) > 0:
-        href = entry.enclosures[0].get("href", "")
-        if href:
-            return href
-    return ""
 
+    # 2. media_thumbnail
+    if "media_thumbnail" in entry and len(entry.media_thumbnail) > 0:
+        url = entry.media_thumbnail[0].get("url", "")
+        if url:
+            return url
+
+    # 3. enclosures (doar imagini)
+    if "enclosures" in entry and len(entry.enclosures) > 0:
+        for enc in entry.enclosures:
+            href = enc.get("href", "")
+            tip = (enc.get("type") or "").lower()
+            if href and ("image" in tip or re.search(r"\.(jpg|jpeg|png|webp)(\?|$)", href, re.I)):
+                return href
+
+    # 4. <img src="..."> ascuns în summary / description / content
+    html_sursa = ""
+    if entry.get("summary"):
+        html_sursa += str(entry.get("summary"))
+    if entry.get("description"):
+        html_sursa += " " + str(entry.get("description"))
+    if entry.get("content") and isinstance(entry.get("content"), list):
+        html_sursa += " " + " ".join(str(c.get("value", "")) for c in entry.get("content") if isinstance(c, dict))
+
+    match = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', html_sursa, flags=re.IGNORECASE)
+    if match:
+        return match.group(1).strip()
+
+    return ""
 def formateaza_data_ssr(valoare_data):
     if not valoare_data:
         return ""
