@@ -442,27 +442,47 @@
         });
     }
 
+    let toateSurseleVizibile = false;
+
     function genereazaFiltre() {
         sincronizeazaButoaneRegiune();
         const stiriDinRegiune = regiuneActiva === 'ALL'
             ? toateStirile
             : toateStirile.filter(s => (s.regiune || 'RO').toUpperCase() === regiuneActiva);
 
-        const surse = ['Toate', ...new Set(stiriDinRegiune.map(s => s.sursa).filter(Boolean))];
-        if (!surse.includes(sursaActiva)) {
+        const surseDisponibile = [...new Set(stiriDinRegiune.map(s => s.sursa).filter(Boolean))];
+        if (sursaActiva !== 'Toate' && !surseDisponibile.includes(sursaActiva)) {
             sursaActiva = 'Toate';
         }
+
         const containerFiltre = document.getElementById('filtre');
         containerFiltre.textContent = '';
 
-        surse.forEach((sursa) => {
-            const btn = document.createElement('button');
-            btn.type = 'button';
-            if (sursa === sursaActiva) btn.classList.add('activ');
-            btn.textContent = sursa;
-            btn.addEventListener('click', () => filtreaza(sursa, btn));
-            containerFiltre.appendChild(btn);
+        const btnToate = document.createElement('button');
+        btnToate.type = 'button';
+        btnToate.textContent = toateSurseleVizibile ? 'Ascunde sursele' : 'Toate Sursele';
+        if (sursaActiva === 'Toate') btnToate.classList.add('activ');
+        btnToate.addEventListener('click', () => {
+            if (sursaActiva !== 'Toate') {
+                sursaActiva = 'Toate';
+                afiseazaStiri('Toate');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+            toateSurseleVizibile = !toateSurseleVizibile;
+            genereazaFiltre();
         });
+        containerFiltre.appendChild(btnToate);
+
+        if (toateSurseleVizibile) {
+            surseDisponibile.forEach((sursa) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                if (sursa === sursaActiva) btn.classList.add('activ');
+                btn.textContent = sursa;
+                btn.addEventListener('click', () => filtreaza(sursa, btn));
+                containerFiltre.appendChild(btn);
+            });
+        }
     }
 
     function filtreaza(sursa, btn) {
