@@ -1,5 +1,29 @@
 [
   {
+    "titlu": "Responsabilitatea cetățenilor față de moștenirea istorică a României",
+    "rezumat": "Articolul subliniază importanța asumării responsabilității pentru păstrarea și transmiterea valorilor istorice ale României. Autorul îndeamnă la o reflecție profundă dincolo de celebrarea simbolică a zilei de 1 Decembrie.",
+    "sursa": "Cotidianul",
+    "link": "https://www.cotidianul.ro/romania-pe-care-o-uitam-intre-doua-zile-de-1-decembrie/",
+    "imagine": "",
+    "data": "2026-12-01T04:41:31Z"
+  },
+  {
+    "titlu": "Riscurile blocării cutiei automate în modul parcare pe teren înclinat",
+    "rezumat": "Explicație tehnică privind modul în care greutatea unui vehicul exercită presiune asupra mecanismului de parcare. Articolul detaliază cauzele dificultăților de deblocare a transmisiei automate atunci când mașina este staționată în pantă.",
+    "sursa": "Playtech",
+    "link": "https://playtech.ro/2026/cutie-automata-care-se-deblocheaza-greu-din-p-numai-in-panta-cum-ajunge-greutatea-masinii-pe-mecanismul-de-parcare/",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/11/Cutie-automata-blocata-in-panta-800x450.jpg",
+    "data": "2026-12-01T04:41:31Z"
+  },
+  {
+    "titlu": "Proiecte de investiții blocate din cauza pierderii finanțărilor europene",
+    "rezumat": "Peste 250 de contracte de investiții au rămas fără finanțare din PNRR sau riscă să nu fie finalizate la timp. Sectorul Sănătății este cel mai grav afectat de această criză de fonduri.",
+    "sursa": "Adevărul",
+    "link": "https://adevarul.ro/economie/aproape-7-miliarde-de-lei-trebuie-gasite-pentru-2575448.html",
+    "imagine": "https://cdn.adh.reperio.news/image-8/8f19b44e-1f1a-4d85-be91-22e5a2eeea8e/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "data": "2026-12-01T04:41:31Z"
+  },
+  {
     "titlu": "Cutremur cu magnitudinea 2,9 produs în zona seismică Vrancea",
     "rezumat": "Un seism cu magnitudinea de 2,9 s-a produs luni seara, 30 noiembrie 2026, în zona Vrancea. Acesta a fost înregistrat de INFP la o adâncime de 128 de kilometri.",
     "sursa": "Realitatea.net",
@@ -3974,29 +3998,5 @@
     "link": "https://www.news.ro/eveniment/bistrita-nasaud-doi-barbati-au-fost-retinuti-pentru-24-de-ore-dupa-ce-au-patruns-in-doua-locuinte-alaturate-au-agresat-mai-multe-persoane-si-au-distrus-mai-multe-bunuri-1922403730122026111023019499",
     "imagine": "http://i0.1616.ro/media/2/2701/33631/23019499/1/catuse-shutterstock.jpg?width=800",
     "data": "2026-11-30T08:51:25Z"
-  },
-  {
-    "titlu": "Noile funcții AI pentru seria Samsung Galaxy S27",
-    "rezumat": "Samsung va introduce funcțiile AI Zoom Enhancer și Recompose pe viitoarea serie Galaxy S27. Aceste noutăți software ar putea compensa compromisurile hardware ale noilor telefoane.",
-    "sursa": "Zona IT",
-    "link": "https://zonait.ro/samsung-galaxy-ai-zoom-enhancer/",
-    "imagine": "https://www.youtube.com/embed/NjGBZBby-rU",
-    "data": "2026-11-30T08:41:35Z"
-  },
-  {
-    "titlu": "Turistă rusă ucisă de un hipopotam în Africa de Sud",
-    "rezumat": "O femeie de 42 de ani a murit după ce a fost atacată de un hipopotam într-un parc din Africa de Sud. Incidentul a avut loc în apropierea unei tabere turistice.",
-    "sursa": "HotNews",
-    "link": "https://hotnews.ro/o-rusoaica-a-fost-ucisa-de-hipopotam-in-africa-de-sud-ce-s-a-intamplat-2417856",
-    "imagine": "",
-    "data": "2026-11-30T08:41:35Z"
-  },
-  {
-    "titlu": "Uniunea Europeană lansează rețeaua proprie de sateliți IRIS2",
-    "rezumat": "Proiectul IRIS2 vizează lansarea a 348 de sateliți de comunicații până în 2029. Obiectivul UE este asigurarea independenței și securității digitale a continentului.",
-    "sursa": "Go4it",
-    "link": "https://www.go4it.ro/content/telecomunicatii/iris2-alternativa-ue-la-starlink-reteaua-de-348-de-sateliti-care-vizeaza-independenta-digitala-a-europei-19290513/",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/08/iris-2.jpg",
-    "data": "2026-11-30T08:41:35Z"
   }
 ]
