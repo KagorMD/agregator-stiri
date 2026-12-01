@@ -35,6 +35,8 @@ jobs:
           git add stiri.json index.html sitemap.xml
           if ! git diff --quiet || ! git diff --staged --quiet; then
             git commit -m "Actualizare automata stiri"
-            git pull --rebase origin main
+            git pull --no-rebase --strategy-option=theirs origin main || true
+            git add stiri.json index.html sitemap.xml
+            git commit --amend --no-edit || true
             git push origin main
           fi
