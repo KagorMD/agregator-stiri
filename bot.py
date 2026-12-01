@@ -444,7 +444,23 @@ def ruleaza_bot():
     else:
         print(f"Nicio știre nouă găsită după {surse_verificate} surse verificate.")
 
-    injecteaza_in_index_html(toate_stirile, data_curenta)
+injecteaza_in_index_html(toate_stirile, data_curenta)
+    actualizeaza_sitemap(data_iso_utc)
+
+def actualizeaza_sitemap(data_iso):
+    continut_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://musteata.com/</loc>
+    <lastmod>{data_iso}</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
+"""
+    with open("sitemap.xml", "w", encoding="utf-8") as f:
+        f.write(continut_xml)
+    print("    [OK] Actualizat sitemap.xml.")
 
 if __name__ == "__main__":
     ruleaza_bot()
