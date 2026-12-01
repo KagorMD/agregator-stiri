@@ -12,7 +12,7 @@ from google import genai
 FUS_SITE = ZoneInfo("Europe/Chisinau")
 # 1. Lista surselor RSS
 SURSE_RSS = [
-    # --- ROMÂNIA ---
+# --- ROMÂNIA ---
     {"nume": "Digi24", "url": "https://www.digi24.ro/rss", "regiune": "RO"},
     {"nume": "HotNews", "url": "https://hotnews.ro/feed", "regiune": "RO"},
     {"nume": "G4Media", "url": "https://www.g4media.ro/feed", "regiune": "RO"},
@@ -22,7 +22,6 @@ SURSE_RSS = [
     {"nume": "Observator News", "url": "https://observatornews.ro/rss", "regiune": "RO"},
     {"nume": "Antena 3 CNN", "url": "https://www.antena3.ro/rss", "regiune": "RO"},
     {"nume": "Euronews România", "url": "https://www.euronews.ro/rss", "regiune": "RO"},
-    {"nume": "Europa Liberă România", "url": "https://romania.europalibera.org/api/z$q$pe_t$q", "regiune": "RO"},
     {"nume": "Mediafax", "url": "https://www.mediafax.ro/rss", "regiune": "RO"},
     {"nume": "Agerpres", "url": "https://www.agerpres.ro/rss", "regiune": "RO"},
     {"nume": "News.ro", "url": "https://www.news.ro/rss", "regiune": "RO"},
@@ -37,7 +36,6 @@ SURSE_RSS = [
     {"nume": "România Liberă", "url": "https://romanialibera.ro/feed/", "regiune": "RO"},
     {"nume": "Jurnalul Național", "url": "https://jurnalul.ro/rss", "regiune": "RO"},
     {"nume": "Cotidianul", "url": "https://www.cotidianul.ro/feed/", "regiune": "RO"},
-    {"nume": "Curentul", "url": "https://www.curentul.info/feed/", "regiune": "RO"},
     {"nume": "DCNews", "url": "https://dcnews.ro/feed", "regiune": "RO"},
     {"nume": "Stiripesurse.ro", "url": "https://www.stiripesurse.ro/rss", "regiune": "RO"},
     {"nume": "Aktual24", "url": "https://www.aktual24.ro/feed/", "regiune": "RO"},
@@ -64,7 +62,6 @@ SURSE_RSS = [
     {"nume": "Golazo.ro", "url": "https://golazo.ro/rss", "regiune": "RO"},
     {"nume": "iAMsport.ro", "url": "https://iamsport.ro/rss", "regiune": "RO"},
     {"nume": "Sport.ro", "url": "https://www.sport.ro/rss", "regiune": "RO"},
-    {"nume": "Orange Sport", "url": "https://orangesport.ro/rss", "regiune": "RO"},
     {"nume": "Edupedu", "url": "https://www.edupedu.ro/feed/", "regiune": "RO"},
     {"nume": "Go4it", "url": "https://www.go4it.ro/feed", "regiune": "RO"},
     {"nume": "Zona IT", "url": "https://zonait.ro/feed/", "regiune": "RO"},
@@ -72,7 +69,6 @@ SURSE_RSS = [
     {"nume": "Dilema", "url": "https://dilemaveche.ro/rss", "regiune": "RO"},
     {"nume": "Republica", "url": "https://republica.ro/rss", "regiune": "RO"},
     {"nume": "Contributors", "url": "https://www.contributors.ro/feed/", "regiune": "RO"},
-    {"nume": "Vice România", "url": "https://www.vice.com/ro/rss", "regiune": "RO"},
     {"nume": "Click!", "url": "https://click.ro/rss", "regiune": "RO"},
     {"nume": "Cancan", "url": "https://www.cancan.ro/feed", "regiune": "RO"},
     {"nume": "Playtech", "url": "https://playtech.ro/feed/", "regiune": "RO"},
@@ -90,7 +86,10 @@ SURSE_RSS = [
     {"nume": "NewsMaker", "url": "https://newsmaker.md/ro/feed/", "regiune": "MD"},
     {"nume": "Ziarul de Gardă", "url": "https://www.zdg.md/feed/", "regiune": "MD"},
     {"nume": "IPN", "url": "https://www.ipn.md/ro/feed", "regiune": "MD"},
-    {"nume": "Moldova.org", "url": "https://moldova.org/feed/", "regiune": "MD"}
+    {"nume": "Moldova.org", "url": "https://moldova.org/feed/", "regiune": "MD"},
+    {"nume": "UNIMEDIA", "url": "https://unimedia.info/ro/rss/all/", "regiune": "MD"},
+    {"nume": "Realitatea.md", "url": "https://realitatea.md/feed/", "regiune": "MD"},
+    {"nume": "Jurnal TV", "url": "https://www.jurnaltv.md/rss/ro/all", "regiune": "MD"}
 ]
 
 FISIER_STIRI = "stiri.json"
