@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "U Cluj și Petrolul Ploiești avansează în sferturile Cupei României",
+    "rezumat": "Universitatea Cluj și Petrolul Ploiești și-au asigurat locul în sferturile de finală ale Cupei României. Calificarea a fost obținută după disputarea ultimei etape din Grupa B.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/universitatea-cluj-si-petrolul-ploiesti-s-au-calificat-in-sferturile-cupei-romaniei.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/01/180806/universitatea-cluj.jpg?fm=jpg&q=80&fit=crop&crop=2048%2C1365%2C0%2C0&w=1280",
+    "data": "2026-12-01T18:41:38Z"
+  },
+  {
+    "titlu": "Vreme rece și cer senin prognozate pentru miercuri",
+    "rezumat": "Meteorologii anunță temperaturi scăzute și cer predominant senin pentru ziua de miercuri. Se recomandă atenție sporită în trafic din cauza riscului de ghețuș pe drumuri.",
+    "sursa": "Moldpres",
+    "regiune": "MD",
+    "link": "https://moldpres.md/rom/societate/vremea-geroasa-fara-precipitatii-prognozata-pentru-miercuri",
+    "imagine": "https://moldpres.md/uploads/0/images/large/watermark_990a848f8f3e33210195d64d3ffc574d_dsc-759620260126-ghe_____________-_-__________6b0f1434dbb39.jpg",
+    "data": "2026-12-01T18:41:38Z"
+  },
+  {
+    "titlu": "Personalități politice prezente la recepția de Ziua Națională",
+    "rezumat": "Recepția organizată la Palatul Cotroceni a reunit politicieni, vedete și influenceri. Evenimentul a marcat Ziua Națională, evidențiind totodată absența unor lideri politici importanți.",
+    "sursa": "Realitatea.net",
+    "regiune": "RO",
+    "link": "https://www.realitatea.net/stiri/politica/momente-inedite-surprinse-de-echipa-realitatea-la-receptia-organizata-de-nicusor-dan-la-cotroceni-de-ziua-nationala-a-romaniei-5b2wmd",
+    "imagine": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/12/nicusor-dan-1-decembrie-2026-presidencyro-GOcmrQ.webp",
+    "data": "2026-12-01T18:41:38Z"
+  },
+  {
+    "titlu": "Defecțiune tehnică la proiecția tricoloră de sub podul din Oradea",
+    "rezumat": "Instalația de apă cu proiecții tricolore de la Podul Sfântul Ladislau a fost oprită în seara inaugurării. O problemă la sistemul electric a cauzat întreruperea funcționării echipamentelor.",
+    "sursa": "BIHOREANUL",
+    "regiune": "RO",
+    "link": "https://www.ebihoreanul.ro/stiri/cascada-cu-tricolor-de-sub-podul-din-centrul-oradiei-a-pornit-la-minus-3-grade-o-problema-electrica-a-intrerupt-proiectiile-in-seara-inaugurarii-207005.html",
+    "imagine": "",
+    "data": "2026-12-01T18:41:38Z"
+  },
+  {
+    "titlu": "Contracte publice suspecte semnate de firma fiului lui Gabriel Oprea",
+    "rezumat": "Compania deținută de fiul lui Gabriel Oprea a obținut contracte directe cu statul în valoare de aproape un milion de lei. Instituțiile vizate sunt conduse în mare parte de politicieni PSD.",
+    "sursa": "PressOne",
+    "regiune": "RO",
+    "link": "https://pressone.ro/fiul-lui-gabriel-oprea-si-prietenul-lui-din-unpr-vand-la-suprapret-produse-de-papetarie-si-curatenie-catre-institutii-de-stat1",
+    "imagine": "https://img.pressone.ro/vjYv7bgRgC2pY3fphprArDTPAT4=/845x634/smart/https%3A%2F%2Fnewsroom.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2Fmihai-hanganu-gabi-oprea-jr-gabi-oprea-sursa-fb-gabi-oprea-jr-2020-.jpg",
+    "data": "2026-12-01T18:41:38Z"
+  },
+  {
+    "titlu": "Mesajul președintelui Nicușor Dan despre fragmentarea societății românești",
+    "rezumat": "Președintele a atras atenția asupra dezbinării sociale în cadrul recepției de Ziua Națională. Acesta a lansat un apel public la dialog, solidaritate și toleranță între cetățeni.",
+    "sursa": "Forbes România",
+    "regiune": "RO",
+    "link": "https://www.forbes.ro/nicusor-dan-de-ziua-nationala-suntem-o-societate-rupta-in-grupuri-presedintele-face-apel-la-dialog-si-solidaritate-534716",
+    "imagine": "https://www.forbes.ro/wp-content/uploads/2026/12/shutterstock-2632777463.jpg",
+    "data": "2026-12-01T18:41:38Z"
+  },
+  {
     "titlu": "Guvernul confirmă majorarea pensiilor până la jumătatea lunii decembrie",
     "rezumat": "Ministrul Muncii a precizat că indexarea pensiilor este iminentă. Detaliile oficiale privind această măsură vor fi anunțate cel târziu pe 15 decembrie.",
     "sursa": "Jurnalul Național",
@@ -4337,53 +4391,5 @@
     "link": "https://www.sport.ro/stranieri/a-primit-din-nou-o-sansa-la-psv-dar-olandezii-s-au-convins-imediat-situatia-lui-dennis-man-neschimbata.html",
     "imagine": "",
     "data": "2026-12-01T06:41:40Z"
-  },
-  {
-    "titlu": "Viziunea pentru România: Obiectivele pentru aderarea la standardele europene",
-    "rezumat": "Mesajul subliniază importanța responsabilității individuale în dezvoltarea țării până la aniversarea a 20 de ani de la aderarea la UE. Se urmărește ca România să devină un stat care stabilește standardele internaționale.",
-    "sursa": "Ziarul Financiar",
-    "link": "https://www.zf.ro/eveniment/video-minut-romania-1-decembrie-2027-sarbatorim-20-ani-aderarea-ue-imi-doresc-peste-alti-20-ani-romania-fie-tara-stabileste-standardele-le-urmeaza-romania-deveni-tara-buna-masura-dintre-isi-asuma-23292761",
-    "imagine": "https://storage0.dms.mpinteractiv.ro/media/1/1481/10386/23292761/11/99.jpg?width=700",
-    "data": "2026-12-01T06:41:40Z"
-  },
-  {
-    "titlu": "Valentin Crețu pleacă de la FCSB după discuția dintre Reghecampf și Becali",
-    "rezumat": "Viitorul fundașului Valentin Crețu la echipa FCSB a fost stabilit în urma unei conversații între Laurențiu Reghecampf și Gigi Becali. Decizia finală marchează încheierea colaborării dintre jucător și club.",
-    "sursa": "Fanatik",
-    "link": "https://www.fanatik.ro/e-out-de-la-fcsb-reghecampf-a-discutat-deja-cu-gigi-becali-21605361",
-    "imagine": "https://www.fanatik.ro/wp-content/thumbnails/X_d1jmd08vUib7u8RFRrXkTZ9lE=/1200x675/smart/filters:contrast(5):format(jpeg):quality(90)/wp-content/uploads/2026/12/1ea038e7-2a4c-473a-8885-edb6aaebecd0.jpeg",
-    "data": "2026-12-01T06:41:40Z"
-  },
-  {
-    "titlu": "Restricții de circulație în București pentru parada de 1 Decembrie",
-    "rezumat": "Brigada Rutieră impune restricții de trafic în zona Arcului de Triumf pentru desfășurarea paradei militare de Ziua Națională. Șoferii sunt sfătuiți să utilizeze rute ocolitoare pentru a evita aglomerația.",
-    "sursa": "Realitatea.net",
-    "link": "https://www.realitatea.net/stiri/social/restrictii-de-trafic-in-bucuresti-de-ziua-nationala-a-romaniei-ce-strazi-sunt-inchise-pentru-parada-militara-si-care-sunt-rutele-ocolitoare-uepefy",
-    "imagine": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/11/parada-de-1-decembrie-9WRUa3.webp",
-    "data": "2026-12-01T06:31:52Z"
-  },
-  {
-    "titlu": "Campanie umanitară pentru fetița de 11 ani bolnavă de cancer",
-    "rezumat": "Crenguța, o fetiță de 11 ani diagnosticată cu cancer abdominal și alte afecțiuni, are nevoie de 4.000 de lei lunar pentru tratamente. Fondurile sunt colectate prin intermediul Fundației Ringier România.",
-    "sursa": "Libertatea",
-    "link": "https://www.libertatea.ro/stiri/crenguta-are-nevoie-de-4000-de-lei-lunar-pentru-tratamente-de-lunga-durata-fetita-de-11-ani-sufera-de-cancer-abdominal-o-boala-autoimuna-si-maladia-addison-iar-viata-ei-depinde-de-aceste-investigatii-facute-in-romania-si-in-italia-74gmwph",
-    "imagine": "https://ocdn.eu/pulscms-transforms/1/c6vktkpTURBXy8zYmZiYjM3MjdkNmM1MTcwYjFjZjE2MDY1MDg4MWUzYi5qcGeRlQMAzQEVzQSwzQKj",
-    "data": "2026-12-01T06:31:52Z"
-  },
-  {
-    "titlu": "Mesajul primarului Nicușor Dan cu ocazia Zilei Naționale",
-    "rezumat": "Nicușor Dan transmite un mesaj de unitate și încredere în viitorul României cu prilejul zilei de 1 Decembrie. Acesta îndeamnă la solidaritate, punând interesele comune mai presus de diferențe.",
-    "sursa": "România TV",
-    "link": "https://www.romaniatv.net/nicusor-dan-mesaj-de-ziua-nationala-sa-avem-incredere-in-romania-si-in-puterea-noastra-de-a-o-face-mai-buna_9951013.html",
-    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/12/nicusor-4.jpg",
-    "data": "2026-12-01T06:31:52Z"
-  },
-  {
-    "titlu": "Apel la unitate din partea ministrului Marian Neacșu de 1 Decembrie",
-    "rezumat": "Ministrul Afacerilor Interne, Marian Neacșu, a transmis un mesaj de unitate și recunoștință pentru angajații din sistem. Acesta a subliniat importanța prioritizării interesului național.",
-    "sursa": "Mediafax",
-    "link": "https://www.mediafax.ro/stirile-zilei/mesajul-lui-marian-neacsu-cu-prilejul-zilei-nationale-unitatea-adevarata-inseamna-sa-depasim-ce-ne-desparte-pentru-interesul-romaniei-23852446",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8167551-mediafax_foto-alexandru_dobre-1024x683.jpg",
-    "data": "2026-12-01T06:31:52Z"
   }
 ]
