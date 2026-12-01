@@ -12,76 +12,85 @@ from google import genai
 FUS_SITE = ZoneInfo("Europe/Chisinau")
 # 1. Lista surselor RSS
 SURSE_RSS = [
-    {"nume": "Digi24", "url": "https://www.digi24.ro/rss"},
-    {"nume": "HotNews", "url": "https://hotnews.ro/feed"},
-    {"nume": "G4Media", "url": "https://www.g4media.ro/feed"},
-    {"nume": "Adevărul", "url": "https://adevarul.ro/rss"},
-    {"nume": "Libertatea", "url": "https://www.libertatea.ro/feed"},
-    {"nume": "Știrile ProTV", "url": "https://stirileprotv.ro/rss"},
-    {"nume": "Observator News", "url": "https://observatornews.ro/rss"},
-    {"nume": "Antena 3 CNN", "url": "https://www.antena3.ro/rss"},
-    {"nume": "Euronews România", "url": "https://www.euronews.ro/rss"},
-    {"nume": "Europa Liberă România", "url": "https://romania.europalibera.org/api/z$q$pe_t$q"},
-    {"nume": "Mediafax", "url": "https://www.mediafax.ro/rss"},
-    {"nume": "Agerpres", "url": "https://www.agerpres.ro/rss"},
-    {"nume": "News.ro", "url": "https://www.news.ro/rss"},
-    {"nume": "SpotMedia", "url": "https://spotmedia.ro/feed"},
-    {"nume": "PressOne", "url": "https://pressone.ro/feed"},
-    {"nume": "Recorder", "url": "https://recorder.ro/feed/"},
-    {"nume": "Snoop", "url": "https://snoop.ro/feed/"},
-    {"nume": "Context.ro", "url": "https://context.ro/feed/"},
-    {"nume": "Ziare.com", "url": "https://ziare.com/rss"},
-    {"nume": "Gândul", "url": "https://www.gandul.ro/feed"},
-    {"nume": "Evenimentul Zilei", "url": "https://evz.ro/feed"},
-    {"nume": "România Liberă", "url": "https://romanialibera.ro/feed/"},
-    {"nume": "Jurnalul Național", "url": "https://jurnalul.ro/rss"},
-    {"nume": "Cotidianul", "url": "https://www.cotidianul.ro/feed/"},
-    {"nume": "Curentul", "url": "https://www.curentul.info/feed/"},
-    {"nume": "DCNews", "url": "https://dcnews.ro/feed"},
-    {"nume": "Stiripesurse.ro", "url": "https://www.stiripesurse.ro/rss"},
-    {"nume": "Aktual24", "url": "https://www.aktual24.ro/feed/"},
-    {"nume": "B1TV", "url": "https://www.b1tv.ro/feed"},
-    {"nume": "Realitatea.net", "url": "https://www.realitatea.net/rss"},
-    {"nume": "România TV", "url": "https://www.romaniatv.net/rss"},
-    {"nume": "Prima News", "url": "https://www.primanews.ro/rss"},
-    {"nume": "TVR Info", "url": "https://tvrinfo.ro/feed/"},
-    {"nume": "RFI România", "url": "https://www.rfi.ro/rss"},
-    {"nume": "Ziarul Financiar", "url": "https://www.zf.ro/rss"},
-    {"nume": "Profit.ro", "url": "https://www.profit.ro/rss"},
-    {"nume": "Economica.net", "url": "https://www.economica.net/feed"},
-    {"nume": "Wall-Street.ro", "url": "https://www.wall-street.ro/rss"},
-    {"nume": "StartupCafe", "url": "https://www.startupcafe.ro/rss"},
-    {"nume": "CursDeGuvernare", "url": "https://cursdeguvernare.ro/feed"},
-    {"nume": "Bursa.ro", "url": "https://www.bursa.ro/rss"},
-    {"nume": "Capital", "url": "https://www.capital.ro/feed"},
-    {"nume": "Forbes România", "url": "https://www.forbes.ro/feed"},
-    {"nume": "Business Magazin", "url": "https://www.businessmagazin.ro/rss"},
-    {"nume": "Gazeta Sporturilor", "url": "https://www.gsp.ro/rss"},
-    {"nume": "Digi Sport", "url": "https://www.digisport.ro/rss"},
-    {"nume": "ProSport", "url": "https://www.prosport.ro/feed"},
-    {"nume": "Fanatik", "url": "https://www.fanatik.ro/feed"},
-    {"nume": "Golazo.ro", "url": "https://golazo.ro/rss"},
-    {"nume": "iAMsport.ro", "url": "https://iamsport.ro/rss"},
-    {"nume": "Sport.ro", "url": "https://www.sport.ro/rss"},
-    {"nume": "Orange Sport", "url": "https://orangesport.ro/rss"},
-    {"nume": "Edupedu", "url": "https://www.edupedu.ro/feed/"},
-    {"nume": "Go4it", "url": "https://www.go4it.ro/feed"},
-    {"nume": "Zona IT", "url": "https://zonait.ro/feed/"},
-    {"nume": "Start-up.ro", "url": "https://start-up.ro/feed/"},
-    {"nume": "Dilema", "url": "https://dilemaveche.ro/rss"},
-    {"nume": "Republica", "url": "https://republica.ro/rss"},
-    {"nume": "Contributors", "url": "https://www.contributors.ro/feed/"},
-    {"nume": "Vice România", "url": "https://www.vice.com/ro/rss"},
-    {"nume": "Click!", "url": "https://click.ro/rss"},
-    {"nume": "Cancan", "url": "https://www.cancan.ro/feed"},
-    {"nume": "Playtech", "url": "https://playtech.ro/feed/"},
-    {"nume": "Știri de Cluj", "url": "https://www.stiridecluj.ro/rss"},
-    {"nume": "Ziarul de Iași", "url": "https://www.ziaruldeiasi.ro/rss"},
-    {"nume": "Turnul Sfatului", "url": "https://www.turnulsfatului.ro/rss"},
-    {"nume": "TION", "url": "https://www.tion.ro/feed/"},
-    {"nume": "BIHOREANUL ", "url": "https://www.ebihoreanul.ro/rss"},
-    {"nume": "Ziua de Constanța", "url": "https://www.ziuaconstanta.ro/rss"},
-    {"nume": "BizBrașov", "url": "https://www.bizbrasov.ro/feed/"}
+    # --- ROMÂNIA ---
+    {"nume": "Digi24", "url": "https://www.digi24.ro/rss", "regiune": "RO"},
+    {"nume": "HotNews", "url": "https://hotnews.ro/feed", "regiune": "RO"},
+    {"nume": "G4Media", "url": "https://www.g4media.ro/feed", "regiune": "RO"},
+    {"nume": "Adevărul", "url": "https://adevarul.ro/rss", "regiune": "RO"},
+    {"nume": "Libertatea", "url": "https://www.libertatea.ro/feed", "regiune": "RO"},
+    {"nume": "Știrile ProTV", "url": "https://stirileprotv.ro/rss", "regiune": "RO"},
+    {"nume": "Observator News", "url": "https://observatornews.ro/rss", "regiune": "RO"},
+    {"nume": "Antena 3 CNN", "url": "https://www.antena3.ro/rss", "regiune": "RO"},
+    {"nume": "Euronews România", "url": "https://www.euronews.ro/rss", "regiune": "RO"},
+    {"nume": "Europa Liberă România", "url": "https://romania.europalibera.org/api/z$q$pe_t$q", "regiune": "RO"},
+    {"nume": "Mediafax", "url": "https://www.mediafax.ro/rss", "regiune": "RO"},
+    {"nume": "Agerpres", "url": "https://www.agerpres.ro/rss", "regiune": "RO"},
+    {"nume": "News.ro", "url": "https://www.news.ro/rss", "regiune": "RO"},
+    {"nume": "SpotMedia", "url": "https://spotmedia.ro/feed", "regiune": "RO"},
+    {"nume": "PressOne", "url": "https://pressone.ro/feed", "regiune": "RO"},
+    {"nume": "Recorder", "url": "https://recorder.ro/feed/", "regiune": "RO"},
+    {"nume": "Snoop", "url": "https://snoop.ro/feed/", "regiune": "RO"},
+    {"nume": "Context.ro", "url": "https://context.ro/feed/", "regiune": "RO"},
+    {"nume": "Ziare.com", "url": "https://ziare.com/rss", "regiune": "RO"},
+    {"nume": "Gândul", "url": "https://www.gandul.ro/feed", "regiune": "RO"},
+    {"nume": "Evenimentul Zilei", "url": "https://evz.ro/feed", "regiune": "RO"},
+    {"nume": "România Liberă", "url": "https://romanialibera.ro/feed/", "regiune": "RO"},
+    {"nume": "Jurnalul Național", "url": "https://jurnalul.ro/rss", "regiune": "RO"},
+    {"nume": "Cotidianul", "url": "https://www.cotidianul.ro/feed/", "regiune": "RO"},
+    {"nume": "Curentul", "url": "https://www.curentul.info/feed/", "regiune": "RO"},
+    {"nume": "DCNews", "url": "https://dcnews.ro/feed", "regiune": "RO"},
+    {"nume": "Stiripesurse.ro", "url": "https://www.stiripesurse.ro/rss", "regiune": "RO"},
+    {"nume": "Aktual24", "url": "https://www.aktual24.ro/feed/", "regiune": "RO"},
+    {"nume": "B1TV", "url": "https://www.b1tv.ro/feed", "regiune": "RO"},
+    {"nume": "Realitatea.net", "url": "https://www.realitatea.net/rss", "regiune": "RO"},
+    {"nume": "România TV", "url": "https://www.romaniatv.net/rss", "regiune": "RO"},
+    {"nume": "Prima News", "url": "https://www.primanews.ro/rss", "regiune": "RO"},
+    {"nume": "TVR Info", "url": "https://tvrinfo.ro/feed/", "regiune": "RO"},
+    {"nume": "RFI România", "url": "https://www.rfi.ro/rss", "regiune": "RO"},
+    {"nume": "Ziarul Financiar", "url": "https://www.zf.ro/rss", "regiune": "RO"},
+    {"nume": "Profit.ro", "url": "https://www.profit.ro/rss", "regiune": "RO"},
+    {"nume": "Economica.net", "url": "https://www.economica.net/feed", "regiune": "RO"},
+    {"nume": "Wall-Street.ro", "url": "https://www.wall-street.ro/rss", "regiune": "RO"},
+    {"nume": "StartupCafe", "url": "https://www.startupcafe.ro/rss", "regiune": "RO"},
+    {"nume": "CursDeGuvernare", "url": "https://cursdeguvernare.ro/feed", "regiune": "RO"},
+    {"nume": "Bursa.ro", "url": "https://www.bursa.ro/rss", "regiune": "RO"},
+    {"nume": "Capital", "url": "https://www.capital.ro/feed", "regiune": "RO"},
+    {"nume": "Forbes România", "url": "https://www.forbes.ro/feed", "regiune": "RO"},
+    {"nume": "Business Magazin", "url": "https://www.businessmagazin.ro/rss", "regiune": "RO"},
+    {"nume": "Gazeta Sporturilor", "url": "https://www.gsp.ro/rss", "regiune": "RO"},
+    {"nume": "Digi Sport", "url": "https://www.digisport.ro/rss", "regiune": "RO"},
+    {"nume": "ProSport", "url": "https://www.prosport.ro/feed", "regiune": "RO"},
+    {"nume": "Fanatik", "url": "https://www.fanatik.ro/feed", "regiune": "RO"},
+    {"nume": "Golazo.ro", "url": "https://golazo.ro/rss", "regiune": "RO"},
+    {"nume": "iAMsport.ro", "url": "https://iamsport.ro/rss", "regiune": "RO"},
+    {"nume": "Sport.ro", "url": "https://www.sport.ro/rss", "regiune": "RO"},
+    {"nume": "Orange Sport", "url": "https://orangesport.ro/rss", "regiune": "RO"},
+    {"nume": "Edupedu", "url": "https://www.edupedu.ro/feed/", "regiune": "RO"},
+    {"nume": "Go4it", "url": "https://www.go4it.ro/feed", "regiune": "RO"},
+    {"nume": "Zona IT", "url": "https://zonait.ro/feed/", "regiune": "RO"},
+    {"nume": "Start-up.ro", "url": "https://start-up.ro/feed/", "regiune": "RO"},
+    {"nume": "Dilema", "url": "https://dilemaveche.ro/rss", "regiune": "RO"},
+    {"nume": "Republica", "url": "https://republica.ro/rss", "regiune": "RO"},
+    {"nume": "Contributors", "url": "https://www.contributors.ro/feed/", "regiune": "RO"},
+    {"nume": "Vice România", "url": "https://www.vice.com/ro/rss", "regiune": "RO"},
+    {"nume": "Click!", "url": "https://click.ro/rss", "regiune": "RO"},
+    {"nume": "Cancan", "url": "https://www.cancan.ro/feed", "regiune": "RO"},
+    {"nume": "Playtech", "url": "https://playtech.ro/feed/", "regiune": "RO"},
+    {"nume": "Știri de Cluj", "url": "https://www.stiridecluj.ro/rss", "regiune": "RO"},
+    {"nume": "Ziarul de Iași", "url": "https://www.ziaruldeiasi.ro/rss", "regiune": "RO"},
+    {"nume": "Turnul Sfatului", "url": "https://www.turnulsfatului.ro/rss", "regiune": "RO"},
+    {"nume": "TION", "url": "https://www.tion.ro/feed/", "regiune": "RO"},
+    {"nume": "BIHOREANUL", "url": "https://www.ebihoreanul.ro/rss", "regiune": "RO"},
+    {"nume": "Ziua de Constanța", "url": "https://www.ziuaconstanta.ro/rss", "regiune": "RO"},
+    {"nume": "BizBrașov", "url": "https://www.bizbrasov.ro/rss", "regiune": "RO"},
+
+    # --- REPUBLICA MOLDOVA ---
+    {"nume": "TV8", "url": "https://tv8.md/rss", "regiune": "MD"},
+    {"nume": "Agora.md", "url": "https://agora.md/rss", "regiune": "MD"},
+    {"nume": "NewsMaker", "url": "https://newsmaker.md/ro/feed/", "regiune": "MD"},
+    {"nume": "Ziarul de Gardă", "url": "https://www.zdg.md/feed/", "regiune": "MD"},
+    {"nume": "IPN", "url": "https://www.ipn.md/ro/feed", "regiune": "MD"},
+    {"nume": "Moldova.org", "url": "https://moldova.org/feed/", "regiune": "MD"}
 ]
 
 FISIER_STIRI = "stiri.json"
@@ -291,9 +300,11 @@ def formateaza_data_ssr(valoare_data):
 
 def construieste_card_html(stire):
     sursa = html.escape(str(stire.get("sursa") or "Sursă"))
+    regiune_raw = str(stire.get("regiune") or "RO").upper()
+    regiune = html.escape(regiune_raw if regiune_raw in ("RO", "MD") else "RO", quote=True)
     titlu = html.escape(str(stire.get("titlu") or ""))
+    
     rezumat = html.escape(str(stire.get("rezumat") or ""))
-
     data_raw = str(stire.get("data") or "")
     data_afisata = html.escape(formateaza_data_ssr(data_raw))
     data_attr = html.escape(data_raw, quote=True)
@@ -311,7 +322,7 @@ def construieste_card_html(stire):
     link_href = html.escape(link_raw, quote=True) if este_url_sigur(link_raw, permite_relativ=False) else "#"
 
     return (
-        f'<article class="card">'
+        f'<article class="card" data-regiune="{regiune}">'
         f'<div>'
         f'{img_html}'
         f'<div class="card-body">'
@@ -414,6 +425,7 @@ def ruleaza_bot():
                 "titlu_initial": titlu,
                 "descriere": descriere_curata,
                 "sursa": sursa["nume"],
+                "regiune": sursa.get("regiune", "RO"),
                 "link": link,
                 "imagine": extrage_imagine(entry),
             })
@@ -430,6 +442,7 @@ def ruleaza_bot():
                 "titlu": titlu_final,
                 "rezumat": rezumat_final,
                 "sursa": cand["sursa"],
+                "regiune": cand.get("regiune", "RO"),
                 "link": cand["link"],
                 "imagine": cand["imagine"],
                 "data": data_iso_utc
