@@ -318,7 +318,10 @@ def extrage_imagine(entry):
 
     match = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', html_sursa, flags=re.IGNORECASE)
     if match:
-        return match.group(1).strip()
+        url = match.group(1).strip()
+        if url.startswith("http://"):
+            url = url.replace("http://", "https://", 1)
+        return url
 
     return ""
 def formateaza_data_ssr(valoare_data):
