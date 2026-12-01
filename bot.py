@@ -444,7 +444,7 @@ def ruleaza_bot():
     else:
         print(f"Nicio știre nouă găsită după {surse_verificate} surse verificate.")
 
-injecteaza_in_index_html(toate_stirile, data_curenta)
+    injecteaza_in_index_html(toate_stirile, data_curenta)
     actualizeaza_sitemap(data_iso_utc)
 
 def actualizeaza_sitemap(data_iso):
