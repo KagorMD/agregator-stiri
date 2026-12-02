@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Guvernul pregătește o decizie privind majorarea pensiilor",
+    "rezumat": "Ministrul Florin Manole a anunțat că urmează să fie stabilit un termen clar pentru luarea unei decizii privind creșterea pensiilor. Autoritățile evaluează pașii necesari pentru implementarea acestei măsuri.",
+    "sursa": "Cotidianul",
+    "regiune": "RO",
+    "link": "https://www.cotidianul.ro/ministrul-florin-manole-anunt-privind-majorarea-pensiilor-termenul-limita-pentru-luarea-unei-decizii/",
+    "imagine": "",
+    "data": "2026-12-02T20:51:42Z"
+  },
+  {
+    "titlu": "Campanie națională de împădurire cu peste 4,5 milioane de puieți",
+    "rezumat": "Romsilva a demarat campania de toamnă, vizând regenerarea a peste 2.100 de hectare de pădure. Proiectul se concentrează cu precădere pe zonele de câmpie și pe Delta Dunării.",
+    "sursa": "Jurnalul Național",
+    "regiune": "RO",
+    "link": "https://jurnalul.ro/stiri/observator/romsilva-efectueaza-campanie-toamna-impaduriri-1050664.html",
+    "imagine": "https://jurnalul.ro/thumbs/landscape/2026/12/02/romsilva-efectueaza-campanie-toamna-impaduriri-19037706.jpg",
+    "data": "2026-12-02T20:51:42Z"
+  },
+  {
+    "titlu": "Schimbări politice majore în Găgăuzia după alegerile recente",
+    "rezumat": "Alegerea lui Alexandr Stoianoglo ca bașcan al Găgăuziei reprezintă un punct de cotitură în politica Republicii Moldova. Rezultatele electorale ar putea avea implicații strategice semnificative pentru regiune și Ucraina.",
+    "sursa": "Contributors",
+    "regiune": "RO",
+    "link": "https://www.contributors.ro/kremlinul-a-pierdut-republica-moldova-cum-au-devenit-alegerile-din-gagauzia-un-cutremur-pentru-rusia-si-agentii-sai/",
+    "imagine": "",
+    "data": "2026-12-02T20:51:42Z"
+  },
+  {
+    "titlu": "Comisia Europeană aprobă fonduri de 200 de milioane pentru apărare",
+    "rezumat": "România a obținut finanțare europeană pentru a susține dezvoltarea industriei naționale de apărare. Fondurile vor fi utilizate pentru implementarea unor scheme de sprijin specifice sectorului.",
+    "sursa": "România TV",
+    "regiune": "RO",
+    "link": "https://www.romaniatv.net/alexandru-nazare-a-convins-comisia-europeana-romania-a-obtinut-acordul-pentru-o-schema-de-sprijin-de-200-de-milioane-de-euro-destinata-industriei-de-aparare_9955657.html",
+    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/12/alex_nazare.webp",
+    "data": "2026-12-02T20:51:42Z"
+  },
+  {
+    "titlu": "Descoperire arheologică: Un blestem antic pentru judecători",
+    "rezumat": "O tăbliță de plumb descoperită în Italia oferă dovezi privind tentativele de influențare a justiției în urmă cu 2.100 de ani. Obiectul conținea inscripții menite să blesteme magistrații în timpul proceselor.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/cultura/judecatorii-care-nu-se-conformau-erau-blestemati-vraja-gravata-pe-o-tablita-din-roma-antica.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/02/204135/inscriptie-din-roma-antica.jpg?fm=jpg&q=80&fit=crop&crop=594%2C392%2C0%2C0&w=1280",
+    "data": "2026-12-02T20:51:42Z"
+  },
+  {
+    "titlu": "Alianță europeană între giganți industriali pentru dezvoltarea AI",
+    "rezumat": "Opt mari companii europene s-au unit sub inițiativa președintelui Macron pentru a accelera inovația în inteligența artificială. Obiectivul este menținerea competitivității Europei pe piața globală de tehnologie.",
+    "sursa": "Antena 3 CNN",
+    "regiune": "RO",
+    "link": "https://www.antena3.ro/externe/emmanuel-macron-anunta-o-alianta-a-opt-giganti-industriali-europeni-in-proiecte-in-vederea-castigarii-cursei-ai-813508.html",
+    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/12/02/emmanuel-macron-anunta-o-alianta-a-opt-giganti-industriali-europeni-in-proiecte-in-vederea-castigarii-cursei-ai-1124385.jpg",
+    "data": "2026-12-02T20:51:42Z"
+  },
+  {
+    "titlu": "Artist emerit al Ucrainei ucis în urma bombardamentelor ruse",
+    "rezumat": "Oleksandr Melnyk, artist emerit al Ucrainei, și-a pierdut viața într-un atac aerian asupra Kievului. Incidentul a fost confirmat oficial de conducerea Operei Naționale din Ucraina.",
+    "sursa": "Ziarul de Gardă",
+    "regiune": "MD",
+    "link": "https://www.zdg.md/stiri/live-text-un-artist-emerit-al-ucrainei-a-murit-in-atacul-rusesc-lansat-de-fortele-lui-putin-asupra-kievului-razboi-in-ucraina-ziua-1743/",
+    "imagine": "",
+    "data": "2026-12-02T20:51:42Z"
+  },
+  {
+    "titlu": "Bucureștiul obține fonduri pentru semaforizare inteligentă",
+    "rezumat": "Primăria Capitalei a accesat 85 de milioane de lei din fonduri europene pentru modernizarea infrastructurii rutiere. Proiectul vizează instalarea de senzori și sisteme inteligente în 92 de intersecții.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/politica/ciprian-ciucu-anunta-ca-primaria-bucuresti-a-obtinut-85-de-milioane-de-lei-pentru-dotarea-a-92-de-intersectii-cu-semafoare-inteligente-pe-baza-de-inteligenta-artificiala-21080652",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/befunky-collage-2026-12-02t223639-736-1280x717.jpg",
+    "data": "2026-12-02T20:51:42Z"
+  },
+  {
+    "titlu": "Industria românească înregistrează al patrulea an de declin",
+    "rezumat": "Sectorul industrial din România continuă să scadă, influențat de costurile energetice ridicate și cererea scăzută. Datele recente confirmă o tendință negativă prelungită pentru economia națională.",
+    "sursa": "Profit.ro",
+    "regiune": "RO",
+    "link": "https://www.profit.ro/stiri/economie/industria-romaneasca-pe-cale-sa-incheie-al-patrulea-an-consecutiv-in-scadere-costuri-mari-cu-energia-si-cerere-redusa-grafice-23024858?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+    "imagine": "https://i0.1616.ro/media/2/2621/33237/23024858/3/industrie-productie.jpg?width=800",
+    "data": "2026-12-02T20:51:42Z"
+  },
+  {
     "titlu": "ANM avertizează: România va fi lovită de ger și ninsori",
     "rezumat": "Temperaturile vor scădea semnificativ până la jumătatea lunii decembrie. Se așteaptă ninsori, în special în regiunile din jumătatea estică a țării.",
     "sursa": "Adevărul",
@@ -4417,86 +4498,5 @@
     "link": "https://www.profit.ro/povesti-cu-profit/energie/importuri-si-volume-record-in-romania-de-gaze-tranzactionate-pretul-a-sarit-de-pragul-de-500-de-lei-mwh-grafice-23023803?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
     "imagine": "https://i0.1616.ro/media/2/2621/33214/23023803/1/thermostat-250556-1280.jpg?width=800",
     "data": "2026-12-02T10:31:39Z"
-  },
-  {
-    "titlu": "Ciprian Marica și Robert Niță, invitați la emisiunea VOYO SPORT",
-    "rezumat": "Fostele glorii ale fotbalului românesc participă la ediția curentă a emisiunii VOYO SPORT LIVE. Invitații discută despre subiectele zilei alături de Andrei Grecu.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/ciprian-marica-si-robert-nita-invitatii-lui-andrei-grecu-la-voyo-sport-live-de-la-16-00-pe-voyo-sport-1.html",
-    "imagine": "https://www.sport.ro/img/2026/08/10/132834/marica.png?fm=jpg&amp;q=80&amp;fit=crop&amp;crop=1920%2C1080%2C0%2C0&amp;w=1280",
-    "data": "2026-12-02T10:31:39Z"
-  },
-  {
-    "titlu": "Cardul de sănătate și cartea electronică de identitate, utilizate pentru servicii medicale",
-    "rezumat": "Sistemul de semnare a serviciilor medicale a fost reluat. Asigurații pot folosi acum cardul național sau noua carte electronică de identitate pentru validarea acestora.",
-    "sursa": "CursDeGuvernare",
-    "regiune": "RO",
-    "link": "https://cursdeguvernare.ro/utilizarea-cardului-national-de-sanatate-reluata.html",
-    "imagine": "",
-    "data": "2026-12-02T10:31:39Z"
-  },
-  {
-    "titlu": "Mesut Ozil vorbește despre perioada Mourinho și oferă sfaturi lui Guler",
-    "rezumat": "Mesut Ozil a împărtășit detalii despre experiența sa sub comanda lui Jose Mourinho la Real Madrid. Acesta a oferit și recomandări tinerei speranțe Arda Guler.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/m-a-durut-mesut-ozil-dezvaluiri-din-primul-mandat-al-lui-mourinho-la-real-madrid-si-un-sfat-pentru-arda-guler-4637143",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwMiUyRjMwOTYxMTlfMzA5NjExOV9w/cm9maW1lZGlhLTA1OTA0NzE3ODUuanBn/Jmhhc2g9OTA4M2MzYzhmOWU5YjRiNGJhOGE4MGY1ZTM4Y2ExMmM=.jpg",
-    "data": "2026-12-02T10:31:39Z"
-  },
-  {
-    "titlu": "Reglementări noi pentru șoferii și curierii din platformele digitale",
-    "rezumat": "Ministerul Muncii lucrează la un proiect de ordonanță privind protecția celor care lucrează prin aplicații de transport și livrare. Măsurile vizează clarificarea condițiilor de muncă pentru acești angajați.",
-    "sursa": "România TV",
-    "regiune": "RO",
-    "link": "https://www.romaniatv.net/ministerul-muncii-pregateste-noi-reguli-pentru-romanii-care-fac-bani-prin-uber-bolt-si-aplicatiile-de-livrari_9953932.html",
-    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/12/ministerrul-muncii.jpg",
-    "data": "2026-12-02T10:31:39Z"
-  },
-  {
-    "titlu": "Quentin Tarantino ar putea regiza mai mult de zece filme",
-    "rezumat": "Regizorul Quentin Tarantino și-a schimbat perspectiva asupra retragerii din cinematografie. Acesta nu mai exclude posibilitatea de a depăși pragul de zece filme în cariera sa.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/quentin-tarantino-s-a-razgandit-in-privinta-retragerii-din-cinematografie-de-ce-regizorul-nu-mai-exclude-posibilitatea-de-a-face-mai-mult-de-zece-filme/",
-    "imagine": "https://playtech.ro/wp-content/uploads/2023/07/tarantino-800x533.jpg",
-    "data": "2026-12-02T10:31:39Z"
-  },
-  {
-    "titlu": "Dosar penal pentru trafic de influență în obținerea cetățeniei",
-    "rezumat": "O femeie a fost trimisă în judecată după ce a solicitat 7.500 de euro pentru urgentarea cetățeniei. Aceasta a fost prinsă în flagrant încercând să mituiască membri ai autorității competente.",
-    "sursa": "G4Media",
-    "regiune": "RO",
-    "link": "https://www.g4media.ro/o-femeie-a-fost-trimisa-in-judecata-dupa-ce-a-cerut-7-500-de-euro-pentru-urgentarea-redobandirii-cetateniei-romane.html",
-    "imagine": "https://www.g4media.ro/wp-content/uploads/2021/03/bani-euro-bancnote-pexels-pixabay-164493-e1615299224176.jpg",
-    "data": "2026-12-02T10:31:39Z"
-  },
-  {
-    "titlu": "Efectele endometriozei asupra capacității reproductive a femeilor",
-    "rezumat": "Endometrioza poate complica procesul de concepție, însă nu duce obligatoriu la infertilitate. Specialiștii subliniază că există soluții medicale pentru a susține fertilitatea în diverse stadii ale bolii.",
-    "sursa": "HotNews",
-    "regiune": "RO",
-    "link": "https://hotnews.ro/endometrioza-si-impactul-asupra-fertilitatii-2420208",
-    "imagine": "",
-    "data": "2026-12-02T10:31:39Z"
-  },
-  {
-    "titlu": "Grupul DIGI a virat 1,6 miliarde lei la bugetul de stat",
-    "rezumat": "În primele 11 luni ale anului 2026, Grupul DIGI a contribuit cu peste 1,6 miliarde de lei sub formă de taxe și impozite. Suma reprezintă aportul fiscal al tuturor entităților grupului active în România.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/economie/companii/grupul-digi-contributie-de-peste-16-miliarde-de-lei-la-bugetul-de-stat-in-primele-11-luni-ale-anului-2026-4061923",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAyJTJGMzA5NjE4NF8zMDk2/MTg0X0NvbXVuaWNhdC1kZS1wcmVzYV8x/MjgweDcyMHB4LmpwZyZoYXNoPTA4ZmIy/MzNjNjBjMzIxZmU0ZjVkMDkxNmQ5MWRiYmYz.jpg",
-    "data": "2026-12-02T10:21:55Z"
-  },
-  {
-    "titlu": "Dispute politice privind prețul gazelor naturale în Republica Moldova",
-    "rezumat": "Vasile Costiuc și Dorian Istratii au avut un schimb dur de replici pe tema costurilor energetice. Discuția a vizat evoluția prețurilor și a metodelor de protest utilizate anterior.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/1751886ab44fea68/video-istratii-vs-costiuc-polemici-pe-pretul-la-gaz-acum-suntem-la-mijloc-in-regiune-la-mijlocul-prostiei-cand-protestati-la-anre-cu-maia-sandu-era-4-5-lei-m3.html?utm_source=rss&utm_medium=rss&utm_campaign=rss",
-    "imagine": "https://media.unimedia.info/unimedia/20261202111248/1609eb65f5084d3c8027a276c3e270ef189d21531b3b85188e461d2ef418e637.png",
-    "data": "2026-12-02T10:21:55Z"
   }
 ]
