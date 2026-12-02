@@ -1,20 +1,65 @@
 [
   {
+    "titlu": "Bucureștiul modernizează 92 de intersecții cu fonduri europene",
+    "rezumat": "Primăria Capitalei a primit 85 de milioane de lei pentru implementarea unui sistem inteligent de semaforizare. Proiectul prevede dotarea intersecțiilor cu camere video și senzori moderni.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/bucurestiul-primeste-85-de-milioane-de-lei-pentru-semaforizarea-inteligenta-a-92-de-intersectii-ciprian-ciucu-am-resuscitat-proiectul-23853499",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/931064741_1862073644991796_6761845424736977729_n-1024x631.jpeg",
+    "data": "2026-12-02T19:41:58Z"
+  },
+  {
+    "titlu": "Doru Dăncuș, noi detalii despre incidentul violent din Baia Mare",
+    "rezumat": "Primarul municipiului Baia Mare a relatat experiența traumatizantă a sechestrării sale. Edilul acuză agresorii de tentative de abuz și forțarea consumului de substanțe interzise.",
+    "sursa": "România TV",
+    "regiune": "RO",
+    "link": "https://www.romaniatv.net/exclusiv-primarul-sechestrat-din-baia-mare-face-noi-dezvaluiri-despre-cosmarul-prin-care-a-trecut-au-incercat-un-act-sexual-m-am-zbatut-am-strigat-mi-s-a-oferit-fortat-sa-prizez-cocaina_9955417.html",
+    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/12/primarul-din-baia-mare.jpg",
+    "data": "2026-12-02T19:41:58Z"
+  },
+  {
+    "titlu": "Mihai Rotaru contestă suspendarea de trei etape primită de Adrian Rus",
+    "rezumat": "Patronul Universității Craiova consideră sancțiunea primită de jucătorul său drept exagerată. Acesta acuză Comisia de Disciplină de aplicarea inegală a regulamentelor sportive.",
+    "sursa": "ProSport",
+    "regiune": "RO",
+    "link": "https://www.prosport.ro/fotbal-intern/superliga/mihai-rotaru-iures-suspendare-adrian-rus-20580885",
+    "imagine": "https://www.prosport.ro/wp-content/uploads/2026/11/buget-universitatea-craiova-grupa-ligii-campionilor-anunt-mihai-rotaru-1400x782.jpg",
+    "data": "2026-12-02T19:41:58Z"
+  },
+  {
+    "titlu": "Ubisoft lansează o vânătoare de comori reală inspirată de Assassin’s Creed",
+    "rezumat": "Compania Ubisoft a ascuns o sumă de 500.000 de dolari în Caraibe. Fanii sunt invitați să participe la o competiție inedită de tip vânătoare de comori.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/ubisoft-a-ascuns-o-comoara-de-500-000-de-dolari-in-caraibe-cum-poti-deveni-vanator-de-comori-in-viata-reala-intr-o-aventura-inspirata-de-assassins-creed/",
+    "imagine": "https://playtech.ro/wp-content/uploads/2025/07/ubisoft-renunta-la-jocurile-vechi-800x533.jpg",
+    "data": "2026-12-02T19:41:58Z"
+  },
+  {
+    "titlu": "Opt giganți industriali europeni formează o alianță pentru dezvoltarea AI",
+    "rezumat": "Liderii din Franța și Olanda au lansat o inițiativă pentru accelerarea inteligenței artificiale în Europa. Opt companii europene de top vor colabora pentru a susține progresul tehnologic în regiune.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/macron-anunta-o-alianta-a-opt-giganti-industriali-europeni-in-proiecte-in-vederea-castigatii-cursei-ai-airbus-asml-bmw-ericsson-mistral-ai-nokia-sap-si-siemens-1922403702002026122123025543",
+    "imagine": "http://i0.1616.ro/media/2/2701/33639/23025543/1/macron-uvl-2-nov-reut-lef.jpg?width=800",
+    "data": "2026-12-02T19:41:58Z"
+  },
+  {
+    "titlu": "Răzvan V. Mustață: Bugetul Europei trebuie să prioritizeze transformarea economică",
+    "rezumat": "Decanul FSEGA din cadrul UBB susține că viitoarea strategie financiară europeană trebuie să se concentreze pe schimbare. Investițiile ar trebui să susțină inovația, nu doar menținerea politicilor curente.",
+    "sursa": "Ziarul Financiar",
+    "regiune": "RO",
+    "link": "https://www.zf.ro/opinii/razvan-v-mustata-decanul-facultatii-de-stiinte-economice-si-gestiunea-afacerilor-fsega-din-cadrul-ubb-viitorul-buget-al-europei-trebuie-sa-finanteze-transformarea-nu-continuitatea-23294295",
+    "imagine": "https://storage0.dms.mpinteractiv.ro/media/1/1481/10369/23294295/1/17daef1a-c7f7-44d0-95a6-19760a6ecc53.jpg?width=700",
+    "data": "2026-12-02T19:41:58Z"
+  },
+  {
     "titlu": "Berlinul reafirmă sprijinul pentru Ucraina după atacul asupra ambasadei sale",
     "rezumat": "Ministrul german de externe a declarat că atacurile rusești nu vor intimida Germania. Berlinul își menține angajamentul de a susține Kievul în ciuda riscurilor de securitate.",
     "sursa": "Digi24",
     "regiune": "RO",
     "link": "https://www.digi24.ro/stiri/externe/reactia-germaniei-dupa-ce-ambasada-sa-de-la-kiev-a-fost-avariata-in-urma-unui-atac-rusesc-4062865",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAyJTJGMzA5NzE3NV8zMDk3/MTc1X2FtYmFzYWRhLWdlcm1hbmllaS1r/aWV2LXByb2ZpbWVkaWEtMTE1Njk5ODA2/MC5qcGcmaGFzaD0xYWMzZDhhZWI2YTZjM2I2NWI5NTQzNGNiNzY4MmViNw==.jpg",
-    "data": "2026-12-02T19:31:48Z"
-  },
-  {
-    "titlu": "Scădere drastică a granturilor externe pentru Republica Moldova",
-    "rezumat": "Republica Moldova se confruntă cu o reducere de 86% a finanțărilor nerambursabile în 2026. Statul este nevoit să apeleze la împrumuturi pentru a acoperi cheltuielile publice în creștere.",
-    "sursa": "Forbes România",
-    "regiune": "RO",
-    "link": "https://www.forbes.ro/finantarile-nerambursabile-pentru-moldova-s-au-prabusit-granturile-au-scazut-cu-86-534905",
-    "imagine": "https://www.forbes.ro/wp-content/uploads/2026/09/shutterstock-576966178.jpg",
     "data": "2026-12-02T19:31:48Z"
   },
   {
@@ -4453,50 +4498,5 @@
     "link": "https://www.g4media.ro/premiera-la-cotroceni-presedinta-unui-partid-eurosceptic-care-curteaza-aur-si-sustine-partide-de-extrema-dreapta-din-europa-invitata-la-festivitatea-de-ziua-nationala.html",
     "imagine": "https://www.g4media.ro/wp-content/uploads/2026/12/Adela-Marza.jpg",
     "data": "2026-12-02T09:41:23Z"
-  },
-  {
-    "titlu": "Șase principii de viață și bani de la Warren Buffett",
-    "rezumat": "Investitorul american Warren Buffett împărtășește lecții esențiale pentru succesul financiar. Aceste reguli vizează gestionarea banilor și îmbunătățirea calității vieții.",
-    "sursa": "Antena 3 CNN",
-    "regiune": "RO",
-    "link": "https://www.antena3.ro/life/care-sunt-cele-6-reguli-ale-lui-warren-buffet-despre-bani-si-viata-pe-care-oricine-ar-trebui-sa-le-aplice-813392.html",
-    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/12/02/care-sunt-cele-6-reguli-ale-lui-warren-buffet-despre-bani-si-viata-pe-care-oricine-ar-trebui-sa-le-aplice-1124070.jpg",
-    "data": "2026-12-02T09:41:23Z"
-  },
-  {
-    "titlu": "Protecția datelor personale în aplicațiile de ride-sharing",
-    "rezumat": "Platformele de transport colectează informații sensibile despre utilizatori, precum locația și istoricul plăților. Sediul european al operatorilor precum Bolt influențează nivelul de protecție a acestor date.",
-    "sursa": "HotNews",
-    "regiune": "RO",
-    "link": "https://hotnews.ro/ce-se-intampla-cu-datele-noastre-atunci-cand-folosim-aplicatiile-de-ride-sharingde-ce-conteaza-ca-bolt-are-sediul-in-uniunea-europeana-2420103",
-    "imagine": "",
-    "data": "2026-12-02T09:41:23Z"
-  },
-  {
-    "titlu": "Călin Georgescu, prezent la Curtea de Apel într-un dosar penal",
-    "rezumat": "Călin Georgescu s-a prezentat la un nou termen în dosarul privind tentativa de acțiuni împotriva ordinii constituționale. Cazul este cunoscut în spațiul public drept tentativa de lovitură de stat.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/calin-georgescu-a-ajuns-la-curtea-de-apel-bucuresti-in-dosarul-tentativei-de-lovitura-de-stat-23853096",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/09/calin-georgescu-1024x576.jpeg",
-    "data": "2026-12-02T09:41:23Z"
-  },
-  {
-    "titlu": "Deces la stația de metrou Piața Unirii",
-    "rezumat": "Un bărbat a murit în stația de metrou, blocând temporar traficul în pasajul de legătură. Autoritățile urmează să stabilească împrejurările exacte ale evenimentului.",
-    "sursa": "Cotidianul",
-    "regiune": "RO",
-    "link": "https://www.cotidianul.ro/video-un-barbat-a-murit-la-metrou-in-piata-unirii-pasajul-dintre-magistrale-a-fost-blocat-in-timpul-orelor-de-varf/",
-    "imagine": "",
-    "data": "2026-12-02T09:41:23Z"
-  },
-  {
-    "titlu": "Google transformă motorul de căutare într-un agent personal inteligent",
-    "rezumat": "Compania Google vrea să evolueze de la un instrument de căutare la un agent digital proactiv. Acesta va anticipa nevoile utilizatorilor pentru a efectua acțiuni în numele lor.",
-    "sursa": "Libertatea",
-    "regiune": "RO",
-    "link": "https://www.libertatea.ro/stiri/google-introduce-functii-noi-cu-ai-in-search-motorul-de-cautare-va-deveni-un-partener-digital-incepand-cu-2027-5b7wjge",
-    "imagine": "https://ocdn.eu/pulscms-transforms/1/6MDktkpTURBXy9kNTM0Y2RmYmI1MTA5MzBmODQyMTY0ZjdkZDA3ZjI4My5qcGeRlQMAB80EsM0Cow",
-    "data": "2026-12-02T09:31:34Z"
   }
 ]
