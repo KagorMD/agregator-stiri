@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Bursa de Valori București testează primele contracte futures",
+    "rezumat": "BVB a început testarea infrastructurii pentru tranzacții cu contracte futures printr-o serie de operațiuni restrânse. Accesul complet al investitorilor este programat pentru prima parte a anului 2027.",
+    "sursa": "CursDeGuvernare",
+    "regiune": "RO",
+    "link": "https://cursdeguvernare.ro/primele-tranzactii-cu-futures-la-bvb-dupa-o-lunga-pauza-10-tranzactii-in-doua-zile-in-regim-de-teste-investitorii-vor-avea-acces-abia-in-prima-parte-a-lui-2027.html",
+    "imagine": "",
+    "data": "2026-12-02T14:01:33Z"
+  },
+  {
+    "titlu": "Oana Roman se confruntă cu probleme de sănătate după slăbire",
+    "rezumat": "Vedeta a obținut rezultate vizibile în procesul de slăbire, însă recunoaște că sistemul său imunitar a slăbit în ultimele luni. Aceasta traversează o perioadă solicitantă din punct de vedere medical.",
+    "sursa": "Cancan",
+    "regiune": "RO",
+    "link": "https://www.cancan.ro/probleme-de-sanatate-pentru-oana-roman-dupa-transformarea-din-ultimele-luni-sistemul-meu-imunitar-s-a-fragilizat-un-pic-21558264",
+    "imagine": "https://www.cancan.ro/wp-content/uploads/2026/12/oana-roman-zile-grele.jpg-1200x675.jpeg",
+    "data": "2026-12-02T14:01:33Z"
+  },
+  {
+    "titlu": "Fenomenul meditațiilor în rândul elevilor români",
+    "rezumat": "Articolul analizează evoluția meditațiilor private, transformate dintr-o necesitate pentru examenele dificile într-o practică curentă pentru elevi. Se pune întrebarea dacă acest fenomen este un suport educațional sau rezultatul fricii de eșec.",
+    "sursa": "Forbes România",
+    "regiune": "RO",
+    "link": "https://www.forbes.ro/meditatiile-necesitate-sau-frica-de-esec-534879",
+    "imagine": "https://www.forbes.ro/wp-content/uploads/2026/12/meditatii-shutterstock-1958775382-mica.jpg",
+    "data": "2026-12-02T14:01:33Z"
+  },
+  {
+    "titlu": "Deces neașteptat al unui bărbat într-o agenție loto din Craiova",
+    "rezumat": "Un bărbat de 76 de ani a decedat într-o agenție loto din municipiul Craiova. Polițiștii au deschis o anchetă și așteaptă rezultatele necropsiei pentru a stabili cauza morții.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/un-barbat-a-murit-intr-o-agentie-loto-din-craiova-ce-s-a-intamplat.html",
+    "imagine": "https://stirileprotv.ro/img/2016/08/22/210000/61828569.jpg?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
+    "data": "2026-12-02T14:01:33Z"
+  },
+  {
+    "titlu": "Statul amână schimbarea controlului la compania aeriană Fly One",
+    "rezumat": "Consiliul pentru Examinarea Investițiilor de Importanță pentru Securitatea Statului a prelungit termenul pentru aplicarea deciziei privind schimbarea proprietarilor Fly One. Compania a confirmat prelungirea printr-un comunicat oficial.",
+    "sursa": "Ziarul de Gardă",
+    "regiune": "MD",
+    "link": "https://www.zdg.md/stiri/stiri-economice/desi-considera-necesara-schimbarea-proprietarilor-fly-one-statul-a-amanat-din-nou-aplicarea-deciziei/",
+    "imagine": "",
+    "data": "2026-12-02T14:01:33Z"
+  },
+  {
+    "titlu": "Preferințele românilor privind orașele ideale pentru locuit",
+    "rezumat": "O dezbatere pe Reddit a scos la iveală criteriile de care românii țin cont când aleg orașul ideal. Printre factorii decisivi se numără salariile, traficul și calitatea serviciilor publice.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/salarii-mai-mari-sau-o-viata-mai-buna-orasele-din-2576036.html",
+    "imagine": "https://cdn.adh.reperio.news/image-b/be867883-55ea-4cf6-bf28-c0f8b5cda3e4/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "data": "2026-12-02T14:01:33Z"
+  },
+  {
+    "titlu": "Critici privind revenirea unor practici judiciare controversate",
+    "rezumat": "Jurnalistul Răzvan Savaliuc susține că sistemul judiciar actual reia metode asociate cu perioada Coldea-Koveși. Acesta oferă drept exemplu cazul lui Călin Georgescu, considerând detenția acestuia abuzivă.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/ai-aflat/binomul-coldea-kovesi-renaste-razvan-savaliuc-acum-totul-e-la-vedere-nu-le-mai-pasa-sa-salveze-aparentele-se-poate-intampla-orice-21080100",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/screenshot-2026-12-02-155403-1280x736.png",
+    "data": "2026-12-02T14:01:33Z"
+  },
+  {
+    "titlu": "China impune restricții asupra exporturilor de roboți umanoizi",
+    "rezumat": "Beijingul va restricționa exporturile de roboți umanoizi mari și tehnologii conexe începând cu 29 decembrie. Măsura este motivată de preocupări strategice în acest domeniu tehnologic emergent.",
+    "sursa": "HotNews",
+    "regiune": "RO",
+    "link": "https://hotnews.ro/china-restrictioneaza-exporturile-intr-un-domeniu-de-viitor-in-care-este-lider-mondial-2420477",
+    "imagine": "",
+    "data": "2026-12-02T14:01:33Z"
+  },
+  {
+    "titlu": "Finanțistul și filantropul Warren Buffett a încetat din viață",
+    "rezumat": "Legendarul investitor american Warren Buffett a decedat la vârsta de 96 de ani. Berkshire Hathaway a confirmat trecerea în neființă a unuia dintre cei mai influenți oameni din istoria financiară.",
+    "sursa": "Jurnal TV",
+    "regiune": "MD",
+    "link": "http://www.jurnaltv.md/news/62083235b62079f9/legendarul-investitor-american-warren-buffett-considerat-un-geniu-financiar-a-incetat-marti-din-viata-la-varsta-de-96-de-ani.html?utm_source=RSS&utm_medium=RSS&utm_campaign=RSS",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261202151252/fda287faecb5d4661fbdec8928660ea0367d175f920f81dc69513d520df6ed1c.jpg",
+    "data": "2026-12-02T14:01:33Z"
+  },
+  {
+    "titlu": "Jude Bellingham ratează meciul cu Real Sociedad",
+    "rezumat": "Real Madrid a pierdut apelul depus împotriva suspendării lui Jude Bellingham. Mijlocașul englez nu va putea juca în partida de miercuri din cauza eliminării anterioare.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/sport/jude-bellingham-nu-scapa-de-suspendare-real-madrid-a-pierdut-apelul-iar-englezul-rateaza-meciul-cu-real-sociedad-23853289",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/jude-bellingham-1024x683.jpg",
+    "data": "2026-12-02T14:01:33Z"
+  },
+  {
     "titlu": "Florin Bratu dezvăluie oferta primită de la Gigi Becali în perioada Rapid",
     "rezumat": "Fostul atacant a povestit cum patronul roș-albaștrilor l-a sunat personal pentru a-i propune un transfer important. Oferta financiară înaintată de finanțator se ridica la două milioane de dolari.",
     "sursa": "iAMsport.ro",
@@ -4408,95 +4498,5 @@
     "link": "https://www.prosport.ro/fotbal-extern/cristi-chivu-nota-inter-cupa-italiei-genoa-20580408",
     "imagine": "https://www.prosport.ro/wp-content/uploads/2026/12/cristi-chivu-nota-inter.webp",
     "data": "2026-12-01T22:51:24Z"
-  },
-  {
-    "titlu": "Dana Rogoz, mesaj emoționant după decesul actorului Mihai Coadă",
-    "rezumat": "Actrița Dana Rogoz și-a exprimat durerea după moartea fostului său partener de scenă din serialul „La bloc”. Cei doi au menținut o relație apropiată și în afara platourilor de filmare.",
-    "sursa": "Cancan",
-    "regiune": "RO",
-    "link": "https://www.cancan.ro/dana-rogoz-devastata-dupa-moartea-lui-mihai-coada-am-fost-o-familie-in-fata-camerelor-dar-si-in-spatele-lor-21557953",
-    "imagine": "https://www.cancan.ro/wp-content/uploads/2026/12/dana-rogoz-la-bloc-mihai-coada-1200x675.jpg",
-    "data": "2026-12-01T22:41:37Z"
-  },
-  {
-    "titlu": "Dificultăți majore pentru tinerii aflați la început de carieră în Germania",
-    "rezumat": "Angajatorii germani evită tot mai mult recrutarea candidaților fără experiență. Fenomenul este influențat atât de avansul inteligenței artificiale, cât și de schimbările în strategiile departamentelor de resurse umane.",
-    "sursa": "Aktual24",
-    "regiune": "RO",
-    "link": "https://www.aktual24.ro/germania-perspective-slabe-pentru-cei-care-incep-o-cariera-gasirea-unui-loc-de-munca-devine-din-ce-in-ce-mai-dificila/",
-    "imagine": "https://cdn.aktual24.ro/wp-content/uploads/2026/02/job-center.jpg",
-    "data": "2026-12-01T22:31:30Z"
-  },
-  {
-    "titlu": "CEDO condamnă Rusia pentru ștergerea identității copiilor ucraineni din Crimeea",
-    "rezumat": "Curtea Europeană a Drepturilor Omului a sancționat Rusia pentru organizarea adopțiilor forțate ale copiilor din centrele de plasament după anexarea Crimeei. Decizia vizează încălcarea drepturilor acestor minori și anularea identității lor ucrainene.",
-    "sursa": "HotNews",
-    "regiune": "RO",
-    "link": "https://hotnews.ro/rusia-condamnata-de-cedo-pentru-disparitiile-de-copii-ucraineni-dupa-anexarea-crimeei-2419755",
-    "imagine": "",
-    "data": "2026-12-01T22:31:30Z"
-  },
-  {
-    "titlu": "Fonduri de investiții maghiare negociază achiziția unor mall-uri din România",
-    "rezumat": "Companiile Adventum și Habaita poartă discuții pentru preluarea a trei centre comerciale de la dezvoltatorul MAS. Printre proprietățile vizate se numără Dâmbovița Mall, construit pe locul fostei unități militare din Târgoviște.",
-    "sursa": "Profit.ro",
-    "regiune": "RO",
-    "link": "https://www.profit.ro/povesti-cu-profit/real-estate-constructii/exclusiv-foto-ungurii-discuta-romania-cumpararea-mall-uri-inclusiv-cel-amenajat-locul-unitatii-militare-unde-au-impuscati-nicolae-elena-ceausescu-doua-mari-fonduri-negociaza-mas-pachet-3-mall-uri-23022227?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-    "imagine": "https://i0.1616.ro/media/2/2621/33219/23022227/1/dambovita-mall-1.jpg?width=800",
-    "data": "2026-12-01T22:31:30Z"
-  },
-  {
-    "titlu": "Ziua Națională marcată de dificultăți logistice și austeritate în sudul țării",
-    "rezumat": "Comunitățile din județele Giurgiu și Teleorman au celebrat 1 Decembrie în condiții meteo dificile. Fenomenele meteo extreme au izolat mai multe localități, umbrind manifestările oficiale organizate în zonă.",
-    "sursa": "Jurnalul Național",
-    "regiune": "RO",
-    "link": "https://jurnalul.ro/special-jurnalul/reportaje/ziua-nationala-la-capatul-romaniei-intre-nicusor-dan-cocart-si-revolta-de-pe-ulite-1050941.html",
-    "imagine": "https://jurnalul.ro/thumbs/landscape/2026/12/02/ziua-nationala-la-capatul-romaniei-intre-nicusor-dan-cocart-si-revolta-de-pe-ulite-19038129.jpeg",
-    "data": "2026-12-01T22:21:34Z"
-  },
-  {
-    "titlu": "Bursa de la București începe istoric cea mai profitabilă perioadă a anului",
-    "rezumat": "Datele statistice indică faptul că bursa românească înregistrează creșteri constante din decembrie până în martie. Optimismul specific sărbătorilor și ajustările de portofoliu susțin performanța indicelui BET în acest interval.",
-    "sursa": "Ziarul Financiar",
-    "regiune": "RO",
-    "link": "https://www.zf.ro/burse-fonduri-mutuale/decembrie-luna-da-startul-celui-bun-sezon-anului-bursa-bucuresti-primii-fulgi-pana-ghioceii-martie-adica-patru-luni-bet-castigat-istoric-medie-9-12-ultimii-16-ani-sezonul-s-incheiat-plus-ianuarie-23293519",
-    "imagine": "https://storage0.dms.mpinteractiv.ro/media/1/1481/22467/23293519/2/bursa-de-valori-bucuresti-5.jpg?width=700",
-    "data": "2026-12-01T22:21:34Z"
-  },
-  {
-    "titlu": "Inter Milano, antrenată de Cristian Chivu, s-a calificat în Cupa Italiei",
-    "rezumat": "Echipa condusă de Cristian Chivu a avansat în sferturile de finală ale Cupei Italiei. Inter s-a impus cu scorul de 1-0 în meciul împotriva formației Genoa.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/interul-lui-chivu-s-a-calificat-in-sferturile-cupei-italiei-dupa-1-0-cu-echipa-genoa-patronata-de-dan-sucu-1922405801002026122323023243",
-    "imagine": "http://i0.1616.ro/media/2/2701/33670/23023243/1/copa.jpg?width=800",
-    "data": "2026-12-01T22:11:52Z"
-  },
-  {
-    "titlu": "Rusia solicită un armistițiu temporar pentru reparații la centrala Zaporojie",
-    "rezumat": "Moscova propune o încetare a focului începând cu 5 decembrie. Scopul este repararea liniei electrice care alimentează centrala nucleară Zaporojie.",
-    "sursa": "Realitatea.net",
-    "regiune": "RO",
-    "link": "https://www.realitatea.net/stiri/extern/rusia-cere-un-armistitiu-localizat-in-ucraina-pentru-reparatii-la-centrala-nucleara-zaporojie-bh0pgs",
-    "imagine": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/12/centrala-zaporojie-YJF9JA.webp",
-    "data": "2026-12-01T22:11:52Z"
-  },
-  {
-    "titlu": "Cipru îndeplinește criteriile tehnice pentru aderarea la spațiul Schengen",
-    "rezumat": "Cipru a trecut cu succes evaluările europene necesare pentru integrarea în spațiul Schengen. Extinderea ar putea aduce numărul total al țărilor membre la 30.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/01/spatiul-schengen-s-ar-putea-extinde-la-30-de-tari-ciprul-a-trecut-cu-succes-evaluarile-europene/313652",
-    "imagine": "https://tv8.md/resources/2026/12/01/76a5729c-f27b-42f0-9909-903d5b553717_sabrina-2026-12-01T201105.647.webp",
-    "data": "2026-12-01T22:11:52Z"
-  },
-  {
-    "titlu": "Guvernul confirmă creșterea pensiilor din 2027",
-    "rezumat": "Premierul a dat asigurări că pensiile vor fi majorate începând cu anul 2027. Executivul analizează în prezent diverse formule de calcul pentru implementarea acestei măsuri.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/luca-niculescu-despre-cresterea-pensiilor-asta-este-sigur-ce-spune-premierul-despre-marirea-taxelor-4061331",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjE1JTJGMzAxNTYyOF8zMDE1/NjI4X2x1Y2EtbmljdWxlc2N1LWlucXVh/bS1nZW9yZ2UtY2FsaW4uanBnJmhhc2g9/ZGU2YmNlNWNmYzBkMmQ1YmRhMjM4NzJmY2M5YWJmMDM=.jpg",
-    "data": "2026-12-01T22:11:52Z"
   }
 ]
