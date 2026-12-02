@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Pensiile ar putea crește cu 7,3% anul viitor",
+    "rezumat": "Ministrul Muncii solicită o decizie privind indexarea pensiilor până la 15 decembrie. Măsura este necesară pentru a permite tipărirea taloanelor cu noile valori.",
+    "sursa": "G4Media",
+    "regiune": "RO",
+    "link": "https://www.g4media.ro/video-pensiile-ar-putea-creste-cu-73-ministrul-muncii-anunta-indexarea-cu-rata-inflatiei-si-cere-o-decizie-pana-la-15-decembrie.html",
+    "imagine": "https://www.g4media.ro/wp-content/uploads/2021/12/bani-lei-bancnote-Sursa-foto-Economedia-Ilona-Andrei-6.jpg",
+    "data": "2026-12-02T20:21:29Z"
+  },
+  {
+    "titlu": "NATO nu susține propunerea Poloniei de a doborî rachete deasupra Ucrainei",
+    "rezumat": "Secretarul general al NATO, Mark Rutte, a confirmat lipsa unui consens între statele membre. Aliații se tem că o astfel de acțiune ar putea duce la extinderea conflictului.",
+    "sursa": "HotNews",
+    "regiune": "RO",
+    "link": "https://hotnews.ro/mark-rutte-anunta-ca-nu-exista-consens-in-cadrul-discutiilor-nato-privind-doborarea-rachetelor-rusesti-deasupra-ucrainei-2420821",
+    "imagine": "",
+    "data": "2026-12-02T20:21:29Z"
+  },
+  {
+    "titlu": "Analiză privind scăderea sentimentului patriotic în România",
+    "rezumat": "Profesorul Mihai Manea discută cauzele diminuării patriotismului în societatea actuală. Acesta evocă lecții din istoria Marii Uniri pentru a regăsi identitatea națională.",
+    "sursa": "DCNews",
+    "regiune": "RO",
+    "link": "https://www.dcnews.ro/diminuat-sentimentul-patriotic-lectia-trebuie-invatam_1100175.html",
+    "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/12/02/diminuat-sentimentul-patriotic-lectia-trebuie-invatam-5473101.jpg",
+    "data": "2026-12-02T20:21:29Z"
+  },
+  {
+    "titlu": "Surpriza atacantului Hakim Abdallah după meciul dintre Rapid și UTA",
+    "rezumat": "Hakim Abdallah a aflat după meciul încheiat la egalitate că echipa sa s-a calificat în sferturile Cupei României. Jucătorul a marcat golul decisiv pentru arădeni.",
+    "sursa": "iAMsport.ro",
+    "regiune": "RO",
+    "link": "https://iamsport.ro/fotbal/cupa-romaniei/hakim-abdallah-surprins-dupa-rapid-uta-1-1-atacantul-nu-stia-ca-aradenii-s-au-calificat-in-sferturile-cupei-romaniei-id63172.html",
+    "imagine": "https://iamsport.ro/img.php?u=https%3A%2F%2Fiamsport.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F2%2F63172%2F17962423631ce27667.jpg&w=600",
+    "data": "2026-12-02T20:21:29Z"
+  },
+  {
+    "titlu": "Norvegia schimbă conducerea Comitetului Nobel pentru Pace",
+    "rezumat": "Partidul Laburist a decis demiterea lui Joergen Watne Frydnes din fruntea Comitetului Nobel. Decizia vine cu puțin timp înainte de ceremonia de decernare a premiului.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/politica/norvegia-a-anuntat-ca-l-va-demite-pe-seful-comitetului-care-a-refuzat-sa-i-acorde-premiul-nobel-pentru-pace-lui-trump-doi-ani-la-rand-21080620",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/nobel-1280x853.jpg",
+    "data": "2026-12-02T20:21:29Z"
+  },
+  {
+    "titlu": "Taylor Swift critică insistențele publicului privind viața sa privată",
+    "rezumat": "Artista americană a taxat solicitările insistente legate de rochia sa de mireasă. Aceasta consideră presiunea publicului o formă de judecată inechitabilă la adresa femeilor.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/international/taylor-swift-deranjata-de-insistentele-publicului-de-a-si-arata-rochia-de-mireasa-exista-un-nivel-de-rautate.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/02/201757/taylor-swift.jpg?fm=jpg&q=80&fit=crop&crop=594%2C396%2C0%2C0&w=1280",
+    "data": "2026-12-02T20:21:29Z"
+  },
+  {
+    "titlu": "Manchester United ocupă ultimul loc la eficiență în Premier League",
+    "rezumat": "Un raport realizat de CIES Football Observatory plasează Manchester United pe ultima poziție în privința eficienței. Rezultatele reflectă problemele de performanță ale echipei în campionatul englez.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-extern/ce-dezastru-manchester-united-pe-ultimul-loc-in-premier-league-la-eficienta.html",
+    "imagine": "https://www.sport.ro/img/2026/12/02/201254/gettyimages-2307296050-manchester-united.jpg?fm=jpg&amp;q=80&amp;fit=crop&amp;crop=1024%2C600%2C0%2C0&amp;w=1280",
+    "data": "2026-12-02T20:21:29Z"
+  },
+  {
     "titlu": "Mitropolia Basarabiei explică prezența unui cleric acuzat de abuz",
     "rezumat": "Mitropolia Basarabiei a justificat prezența la slujbă a preotului Andrei Caramalău, acuzat de abuz sexual. Instituția susține că biserica rămâne deschisă pentru orice persoană care dorește să se căiască.",
     "sursa": "UNIMEDIA",
@@ -4435,68 +4498,5 @@
     "link": "https://www.digi24.ro/stiri/externe/ue/in-ciuda-apelurilor-romaniei-si-poloniei-aliatii-nato-sunt-reticenti-in-a-aloca-noi-mijloace-de-aparare-aeriana-pe-flancul-estic-4061883",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMyUyRjIzJTJGMjY1MTQ2OV8yNjUx/NDY5X0lEMzE2NDk0X0lOUVVBTV9QaG90/b3NfQ29ybmVsX1B1dGFuLmpwZyZoYXNo/PTQ5MWE5YmU1NmViMjBmMmMwYjhjNGRkYTkyODNiYmNh.jpg",
     "data": "2026-12-02T10:11:46Z"
-  },
-  {
-    "titlu": "Prețul șaormei în România a atins pragul de 60 de lei",
-    "rezumat": "O analiză a prețurilor la șaorma în 36 de orașe din România indică scumpiri semnificative în ultimul timp. Consumatorii reacționează negativ la creșterea costurilor pentru acest produs alimentar popular.",
-    "sursa": "România TV",
-    "regiune": "RO",
-    "link": "https://www.romaniatv.net/saorma-a-ajuns-sa-coste-si-60-de-lei-in-romania-cum-a-trecut-de-la-pranzul-ieftin-al-studentilor-la-pret-de-restaurant_9953848.html",
-    "imagine": "https://www.romaniatv.net/wp-content/uploads/2025/07/shaorma-1.jpg",
-    "data": "2026-12-02T10:11:46Z"
-  },
-  {
-    "titlu": "Compania IT Span primește certificare Microsoft pentru suport cloud",
-    "rezumat": "Grupul croat Span a obținut certificarea Microsoft Support Services. Această recunoaștere confirmă capacitatea tehnică și operațională a firmei de a oferi suport pentru soluții cloud.",
-    "sursa": "Forbes România",
-    "regiune": "RO",
-    "link": "https://www.forbes.ro/span-grupul-croat-de-it-care-a-intrat-anul-acesta-in-romania-a-primit-o-certificare-microsoft-pentru-suport-in-cloud-534803",
-    "imagine": "https://www.forbes.ro/wp-content/uploads/2026/12/span-microsoft-support-services-designation.jpg",
-    "data": "2026-12-02T10:01:54Z"
-  },
-  {
-    "titlu": "Analiză: Discursul lui Nicușor Dan despre pactul cu partidele politice",
-    "rezumat": "Președintele Nicușor Dan a abordat colaborarea sa cu PSD și alte formațiuni politice în cadrul recepției de 1 Decembrie. Discursul a stârnit critici privind relativizarea fenomenului corupției în sfera publică.",
-    "sursa": "G4Media",
-    "regiune": "RO",
-    "link": "https://www.g4media.ro/discursul-programatic-in-care-presedintele-si-a-justificat-pactul-cu-raul.html",
-    "imagine": "https://www.g4media.ro/wp-content/uploads/2024/11/PANTAZ_C_0005_INQ_Octav_Ganea-e1732491589441.jpg",
-    "data": "2026-12-02T10:01:54Z"
-  },
-  {
-    "titlu": "Dificultățile guvernării în România după Marea Unire",
-    "rezumat": "Istoricul Stelian Tănase analizează provocările complexe întâmpinate de statul român imediat după Primul Război Mondial. Acesta explică contextul dificil al administrării țării după unirea teritoriilor.",
-    "sursa": "DCNews",
-    "regiune": "RO",
-    "link": "https://www.dcnews.ro/romania-jefuita-primul-razboi-mondial-reusit-statul_1100049.html",
-    "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/12/02/romania-jefuita-primul-razboi-mondial-reusit-statul-5472900.jpeg",
-    "data": "2026-12-02T10:01:54Z"
-  },
-  {
-    "titlu": "Explicațiile Ministerului Agriculturii privind revendicările fermierilor",
-    "rezumat": "Ministrul Eugeniu Osmochescu a răspuns nemulțumirilor agricultorilor privind sprijinul financiar. Oficialul a precizat că fermierii mai pot accesa fonduri în valoare de 48 de milioane de lei.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/video-ministrul-agriculturii-reactie-dupa-nemultumirile-fermierilor-ce-spune-despre-cele-48-de-milioane-de-lei/",
-    "imagine": "https://realitatea.md/realitatea.md/wp-content/uploads/2026/07/COVER-OSMOCHESCU-750x420.jpg",
-    "data": "2026-12-02T10:01:54Z"
-  },
-  {
-    "titlu": "Calendarul pentru indexarea pensiilor din 2027 stabilit de autorități",
-    "rezumat": "Guvernul pregătește deciziile privind majorarea pensiilor care ar trebui să intre în vigoare din ianuarie 2027. Ministerele Finanțelor și Muncii negociază procentul final, limitate de constrângerile bugetare.",
-    "sursa": "Realitatea.net",
-    "regiune": "RO",
-    "link": "https://www.realitatea.net/stiri/social/indexarea-pensiilor-din-2027-intra-in-linie-dreapta-realitatea-plus-a-obtinut-calendarul-deciziilor-epdquz",
-    "imagine": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/12/analiza-despre-indexarea-pensiilor-E4c11S.webp",
-    "data": "2026-12-02T10:01:54Z"
-  },
-  {
-    "titlu": "Campanie pentru recunoașterea limbii române în sistemul de învățământ britanic",
-    "rezumat": "Elevi și profesori din Leeds cer oficializarea limbii române ca materie de studiu în UK. Româna este a doua cea mai vorbită limbă străină din Regatul Unit.",
-    "sursa": "HotNews",
-    "regiune": "RO",
-    "link": "https://hotnews.ro/simt-ca-limba-mea-e-neglijata-elevi-si-profesori-dintr-un-oras-din-anglia-cer-ca-limba-romana-sa-fie-recunoscuta-oficial-in-sistemul-britanic-2420130",
-    "imagine": "",
-    "data": "2026-12-02T10:01:54Z"
   }
 ]
