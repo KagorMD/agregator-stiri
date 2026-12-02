@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Ford închide fabrica de mașini electrice din Germania până în 2028",
+    "rezumat": "Ford va opri producția auto în Germania începând cu 2028, decizie ce vizează 2.300 de angajați. Măsura reflectă dificultățile producătorului în contextul competiției cu piața chineză.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/auto/ford-inchide-fabrica-de-masini-electrice-din-germania-tranzitia-tehnologica-si-presiunea-producatorilor-chinezi-schimba-strategia-gigantului-american-19290697/",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/puma-gen-2.png",
+    "data": "2026-12-02T09:21:43Z"
+  },
+  {
+    "titlu": "iPhone Duo a depășit vânzările modelului Galaxy Z Fold8",
+    "rezumat": "Noul telefon pliabil Apple a înregistrat succes pe piață în a treia săptămână de la lansare. Datele Counterpoint Research indică o depășire a vânzărilor față de principalul rival Samsung.",
+    "sursa": "Zona IT",
+    "regiune": "RO",
+    "link": "https://zonait.ro/iphone-duo-galaxy-z-fold8-vanzari/",
+    "imagine": "https://www.youtube.com/embed/W3vxqQMJac0",
+    "data": "2026-12-02T09:21:43Z"
+  },
+  {
+    "titlu": "Parlamentul Poloniei anchetează utilizarea programului spion Pegasus",
+    "rezumat": "Comisia parlamentară a investigat interceptarea ilegală a opoziției politice prin programul Pegasus. Sistemul a fost utilizat de fosta guvernare conservatoare împotriva lui Donald Tusk și a familiei sale.",
+    "sursa": "Aktual24",
+    "regiune": "RO",
+    "link": "https://www.aktual24.ro/scandal-urias-in-polonia-guvernarea-conservatoare-a-folosit-programul-pegasus-pentru-interceptarea-conversatiilor-lui-donald-tusk-si-ale-familiei-sale-datele-puteau-fi-accesate-de-o-companie-israel/",
+    "imagine": "https://cdn.aktual24.ro/wp-content/uploads/2026/08/donald-tusk-1200x675.jpg",
+    "data": "2026-12-02T09:21:43Z"
+  },
+  {
+    "titlu": "Rata șomajului în România a scăzut la 6,3% în octombrie",
+    "rezumat": "Institutul Național de Statistică raportează o scădere ușoară a șomajului, deși rata rămâne ridicată în rândul tinerilor. Aproximativ un sfert din tinerii români nu au un loc de muncă.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/economic/cati-someri-are-romania-unul-din-patru-tineri-nu-isi-gaseste-un-loc-de-munca-674133.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F2%2F674133%2Ffotojet-10-35b333dd.jpg",
+    "data": "2026-12-02T09:21:43Z"
+  },
+  {
+    "titlu": "Petrolier cu motorină rusească evită livrarea către Statele Unite",
+    "rezumat": "O navă cu 40.000 de tone de motorină rusească și-a schimbat brusc cursul, abandonând descărcarea în SUA. Planul energetic al lui Donald Trump întâmpină obstacole politice și comerciale majore.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/international/lovitura-pentru-acordul-dintre-trump-si-putin-un-petrolier-cu-40-000-de-tone-de-motorina-ruseasca-care-trebuia-sa-descarce-in-sua-si-a-schimbat-brusc-destinatia-dupa-trei-saptamani-petrecute-in-lar-21079840",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/nava-ruseasca.jpg",
+    "data": "2026-12-02T09:21:43Z"
+  },
+  {
+    "titlu": "Indicele bursier BET a înregistrat o scădere de 4% în noiembrie",
+    "rezumat": "Majoritatea companiilor de la Bursa de Valori București au încheiat luna pe minus, doar trei acțiuni reușind aprecieri. MedLife a înregistrat cea mai slabă performanță, cu o scădere de 17%.",
+    "sursa": "Ziarul Financiar",
+    "regiune": "RO",
+    "link": "https://www.zf.ro/burse-fonduri-mutuale/bursa-3-dintre-cele-20-actiuni-indicele-bet-adica-banca-transilvania-tts-transelectrica-s-au-apreciat-noiembrie-luna-indicele-scazut-4-actiunile-medlife-au-avut-cea-slaba-dinamica-17-23293415",
+    "imagine": "https://storage0.dms.mpinteractiv.ro/media/1/1481/22467/23293415/1/bursa-de-valori-bucuresti-tranzactionare9.jpg?width=700",
+    "data": "2026-12-02T09:21:43Z"
+  },
+  {
+    "titlu": "Andreea Popescu și-a oficializat relația cu Dragoș Ștefan Barbu",
+    "rezumat": "Vedeta a distribuit imagini cu noul său partener, confirmând că trece printr-o perioadă fericită. Aceasta a ales să împărtășească momentele din viața personală pe rețelele sociale.",
+    "sursa": "Cancan",
+    "regiune": "RO",
+    "link": "https://www.cancan.ro/cum-isi-incepe-andreea-popescu-ziua-in-compania-iubitului-vedeta-a-postat-imagini-din-intimitatea-ei-si-a-lui-dragos-21558057",
+    "imagine": "https://www.cancan.ro/wp-content/uploads/2026/12/andreea-popescu-gagiu.jpg-1200x675.jpeg",
+    "data": "2026-12-02T09:21:43Z"
+  },
+  {
+    "titlu": "Nvidia pregătește noua serie GeForce RTX 60 cu arhitectură Rubin",
+    "rezumat": "Compania dezvoltă patru noi cipuri grafice pentru viitoarele modele RTX 60. Lansarea va fi susținută de noua tehnologie Rubin dezvoltată de Nvidia.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/geforce-rtx-6090-rtx-6080-si-rtx-6070-detalii-despre-cipurile-nvidia-rubin-si-perioada-lansarii/",
+    "imagine": "https://start-up.ro/img/articles/3/9/4/39466/cover-39466-src.jpg",
+    "data": "2026-12-02T09:21:43Z"
+  },
+  {
+    "titlu": "Serialul Yaga atrage atenția utilizatorilor pe platforma HBO Max",
+    "rezumat": "Producția combină elemente de mister și teme supranaturale legate de vrăjitorie. Serialul a reușit să capteze interesul publicului prin povestea sa plină de secrete.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/review-yaga-serialul-de-pe-hbo-max-care-te-prinde-in-mrejele-sale-mister-vrajitoare-si-secrete-bine-ascunse/",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/11/yaga-hbo-max-800x461.jpg",
+    "data": "2026-12-02T09:21:43Z"
+  },
+  {
+    "titlu": "Șomajul în România a scăzut ușor, dar tinerii rămân vulnerabili",
+    "rezumat": "Rata șomajului a ajuns la 6,3% în luna octombrie, marcând o scădere față de luna anterioară. Totuși, integrarea tinerilor pe piața muncii rămâne o provocare persistentă.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/financiar/rata-somajului-a-scazut-la-6-3-in-octombrie-2026-dar-tinerii-raman-cei-mai-afectati.html",
+    "imagine": "https://stirileprotv.ro/img/2026/11/29/060622/oameni-pe-strada-ninsoare-2.jpg?fm=jpg&q=80&fit=crop&crop=5890%2C3929%2C0%2C0&w=1280",
+    "data": "2026-12-02T09:21:43Z"
+  },
+  {
     "titlu": "Cris-Tim Family Holding introduce servicii de Market Maker la bursă",
     "rezumat": "Grupul Cris-Tim a apelat la InterCapital Securities pentru servicii de Market Maker. Compania are o capitalizare de piață ce depășește 3,5 miliarde de lei.",
     "sursa": "Economica.net",
@@ -4408,95 +4498,5 @@
     "link": "https://www.dcnews.ro/roman-romani-anca-murgoci-bogdan-chirieac-deschis-lista-ziua_1099917.html",
     "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/12/01/roman-romani-anca-murgoci-bogdan-chirieac-deschis-lista-ziua-5472735.jpg",
     "data": "2026-12-01T16:31:56Z"
-  },
-  {
-    "titlu": "Nicușor Dan avertizează asupra fragmentării sociale în discursul de Ziua Națională",
-    "rezumat": "Primarul general al Capitalei a susținut un discurs despre identitatea națională și relația dintre cetățeni și stat. Acesta și-a exprimat îngrijorarea față de diviziunile din societatea românească actuală.",
-    "sursa": "România TV",
-    "regiune": "RO",
-    "link": "https://www.romaniatv.net/presedintele-nicusor-dan-mesaj-de-ziua-nationala-a-romaniei-suntem-o-societate-rupta-in-grupuri_9952549.html",
-    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/12/receptie-1-decembrie-2-1.jpg",
-    "data": "2026-12-01T16:31:56Z"
-  },
-  {
-    "titlu": "Reacții mixte ale fanilor după lansarea trailerului noului film Star Wars",
-    "rezumat": "Primele imagini cu Ryan Gosling în noul proiect Star Wars au stârnit controverse. Unii fani critică noul stil vizual, considerându-l lipsit de identitatea francizei.",
-    "sursa": "G4Media",
-    "regiune": "RO",
-    "link": "https://www.g4media.ro/un-sf-generic-primul-trailer-al-noului-film-star-wars-cu-ryan-gosling-dezbina-fanii-unii-il-considera-un-sf-generic.html",
-    "imagine": "https://www.g4media.ro/wp-content/uploads/2026/12/profimedia-1156723794-scaled.jpg",
-    "data": "2026-12-01T16:31:56Z"
-  },
-  {
-    "titlu": "PSD minimizează amenințările UDMR privind o moțiune de cenzură",
-    "rezumat": "Social-democrații au transmis că nu se tem de o posibilă moțiune de cenzură. Reacția vine după declarațiile liderului UDMR, Kelemen Hunor.",
-    "sursa": "Antena 3 CNN",
-    "regiune": "RO",
-    "link": "https://www.antena3.ro/politica/raspuns-din-psd-pentru-kelemen-hunor-dupa-ce-liderul-udmr-a-amenintat-cu-motiune-de-cenzura-nu-ne-pasa-813308.html",
-    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/12/01/raspuns-din-psd-pentru-kelemen-hunor-dupa-ce-liderul-udmr-a-amenintat-cu-motiune-de-cenzura-nu-ne-pasa-1123873.jpg",
-    "data": "2026-12-01T16:31:56Z"
-  },
-  {
-    "titlu": "Rusia propune armistițiu local la centrala nucleară din Zaporojie",
-    "rezumat": "Rosatom solicită încetarea focului pentru repararea unei linii electrice vitale. Centrala nucleară rămâne un punct strategic critic în conflictul din Ucraina.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/rusia-propune-incheierea-unui-armistitiu-local-cu-ucraina-pentru-repararea-unei-linii-electrice-catre-centrala-nucleara-de-la-zaporojie-cea-mai-mare-din-europa_1000758.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/06/zaporojie-654389766767-633x420.jpg",
-    "data": "2026-12-01T16:31:56Z"
-  },
-  {
-    "titlu": "Cetățeană română acuzată de spionaj și complot la asasinat în Germania",
-    "rezumat": "Procurorii germani au inculpat două persoane pentru spionarea unui producător de drone. Suspecții sunt acuzați de implicare în pregătirea unui atentat.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/extern/o-romanca-pusa-sub-acuzare-in-germania-pentru-spionaj-in-favoarea-rusiei-674070.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F1%2F674070%2Ffotojet-38-4a9fde4d.jpg",
-    "data": "2026-12-01T16:31:56Z"
-  },
-  {
-    "titlu": "Zelenski cere sprijin antiaerian după atacul masiv cu rachete",
-    "rezumat": "Președintele Ucrainei a condamnat bombardamentele asupra infrastructurii energetice și a civililor. Oficialul subliniază vulnerabilitatea țării în absența sistemelor de apărare.",
-    "sursa": "HotNews",
-    "regiune": "RO",
-    "link": "https://hotnews.ro/stim-ce-urmareste-rusia-dupa-rarul-atac-pe-zi-cu-40-de-rachete-balistice-lansate-din-bombardiere-strategice-zelenski-are-un-mesaj-despre-frangere-2419398",
-    "imagine": "",
-    "data": "2026-12-01T16:31:56Z"
-  },
-  {
-    "titlu": "Femeie păcălită prin metoda accidentul, curierul banilor a fost reținut",
-    "rezumat": "O victimă a oferit 700.000 de lei unor escroci după ce a împrumutat bani. Autoritățile au reușit să rețină persoana care a colectat sumele.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/6e14f39a2b0f69bf/video-a-adunat-banii-din-casa-si-a-luat-si-credite-o-femeie-le-a-transmis-escrocilor-aproape-700-de-mii-de-lei-curierul-retinut.html?utm_source=rss&utm_medium=rss&utm_campaign=rss",
-    "imagine": "https://media.unimedia.info/unimedia/20261201151236/332c7b0a22a7e6347f6b88904d7e92df62affdfceb46c1d62be2f67285ba2380.png",
-    "data": "2026-12-01T16:31:56Z"
-  },
-  {
-    "titlu": "Încasările Serviciului Fiscal de Stat au crescut cu peste 11%",
-    "rezumat": "Veniturile la bugetul public național au atins 81 de miliarde de lei în 2026. Rezultatele reflectă o evoluție pozitivă a colectării de taxe.",
-    "sursa": "Moldpres",
-    "regiune": "MD",
-    "link": "https://moldpres.md/rom/economie/incasarile-fiscului-la-buget-au-crescut-cu-11-2-la-suta-de-la-inceputul-anului-2026",
-    "imagine": "https://moldpres.md/uploads/0/images/large/mod_img_990a848f8f3e33210195d64d3ffc574d_990a848f8f3e33210195d64d3ffc574d-lei-moldovenesti-bani-2-68710fc206148.jpg",
-    "data": "2026-12-01T16:31:56Z"
-  },
-  {
-    "titlu": "Sanctuarul Nima din Argeș solicită sprijin pentru îngrijirea animalelor salvate",
-    "rezumat": "Sanctuarul Nima, situat în localitatea Brăduleț, oferă protecție animalelor aflate în dificultate. Centrul se confruntă cu nevoi financiare pentru a continua misiunea de salvare a necuvântătoarelor.",
-    "sursa": "Antena 3 CNN",
-    "regiune": "RO",
-    "link": "https://www.antena3.ro/life/lumea-animalelor/povestea-sanctuarului-unde-taurasul-piciorus-si-gasca-motorhead-au-primit-a-doua-viata-acum-au-nevoie-din-nou-de-ajutor-813296.html",
-    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/12/01/povestea-sanctuarului-unde-taurasul-piciorus-si-gasca-motorhead-au-primit-a-doua-viata-acum-au-nevoie-din-nou-de-ajutor-1123871.jpg",
-    "data": "2026-12-01T16:21:42Z"
-  },
-  {
-    "titlu": "Doi cetățeni, acuzați în Germania de spionaj în favoarea Rusiei",
-    "rezumat": "Un român și un ucrainean au fost trimiși în judecată la München. Aceștia sunt suspectați că au spionat un producător german de drone la comanda serviciilor ruse.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/international/romanca-ucrainean-spionaj-rusia-germania-asasinat-21079430",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/profimedia-1143661768-1280x853.jpg",
-    "data": "2026-12-01T16:21:42Z"
   }
 ]
