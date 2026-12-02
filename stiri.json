@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Noi controale în clinici pentru combaterea decontărilor medicale fictive",
+    "rezumat": "Ministrul Sănătății a anunțat efectuarea a 20 de noi verificări în unități medicale publice și private. Acțiunea vizează eliminarea practicilor ilegale privind decontarea serviciilor medicale neefectuate.",
+    "sursa": "Antena 3 CNN",
+    "regiune": "RO",
+    "link": "https://www.antena3.ro/life/sanatate/rogobete-anunta-20-de-noi-controale-in-clinici-publice-si-private-pentru-servicii-medicale-fictive-am-deranjat-mult-se-pare-ca-da-813419.html",
+    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/12/02/rogobete-anunta-20-de-noi-controale-in-clinici-publice-si-private-pentru-servicii-medicale-fictive-am-deranjat-mult-se-pare-ca-da-1124162.jpg",
+    "data": "2026-12-02T11:36:16Z"
+  },
+  {
+    "titlu": "Intesa Sanpaolo Bank trece printr-un proces de rebranding",
+    "rezumat": "Instituția bancară a anunțat adoptarea unei noi identități vizuale. Această schimbare marchează începutul unei noi etape în activitatea băncii.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/02/intesa-sanpaolo-bank-un-nou-brand-un-nou-capitol-p/313683",
+    "imagine": "https://tv8.md/resources/2026/12/02/20e96182-89de-4572-ab6d-4aade3c2e69a_6P6A5452A1.webp",
+    "data": "2026-12-02T11:36:16Z"
+  },
+  {
+    "titlu": "Moldova investește 344 milioane euro în modernizarea drumurilor spre România",
+    "rezumat": "Guvernul de la Chișinău a aprobat finanțarea pentru reabilitarea a 134 de kilometri de drumuri naționale. Proiectul vizează îmbunătățirea infrastructurii rutiere dintre cele două țări.",
+    "sursa": "Aktual24",
+    "regiune": "RO",
+    "link": "https://www.aktual24.ro/republica-moldova-modernizeaza-134-de-kilometri-de-drumuri-care-o-leaga-de-romania-investitie-de-sute-de-milioane-de-euro/",
+    "imagine": "https://cdn.aktual24.ro/wp-content/uploads/2026/05/pexels-mihaigutsan-9420666-1200x800.jpg",
+    "data": "2026-12-02T11:36:16Z"
+  },
+  {
+    "titlu": "Catalyst Romania investește într-o companie de tehnologie din Bulgaria",
+    "rezumat": "Fondul Catalyst Romania a participat la o rundă de finanțare de 10 milioane de dolari. Aceasta este cea de-a 15-a investiție din cel de-al doilea fond al companiei.",
+    "sursa": "StartupCafe",
+    "regiune": "RO",
+    "link": "https://startupcafe.ro/catalyst-romania-bani-pnrr-alaturare-runda-finantare-10-milioane-dolari-companie-it-bulgara-111189",
+    "imagine": "",
+    "data": "2026-12-02T11:36:16Z"
+  },
+  {
+    "titlu": "Coreea de Sud lansează platforma gratuită de inteligență artificială AI for All",
+    "rezumat": "Guvernul sud-coreean a introdus un serviciu național de AI bazat pe modele tehnologice autohtone. Inițiativa urmărește consolidarea suveranității tehnologice a statului.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/inteligenta-artificiala/coreea-de-sud-lanseaza-ai-for-all-un-serviciu-national-gratuit-de-inteligenta-artificiala-19290666/",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/10/coreea-de-sud.jpg",
+    "data": "2026-12-02T11:36:16Z"
+  },
+  {
+    "titlu": "Rezervele valutare ale României au depășit 60 de miliarde de euro",
+    "rezumat": "Conform BNR, rezervele valutare au crescut cu peste 2 miliarde de euro în luna noiembrie. Nivelul actual al rezervelor a atins pragul de 60,98 miliarde de euro.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/economic/bnr-rezervele-valutare-ale-romaniei-au-crescut-la-aproape-61-de-miliarde-de-euro-23853170",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2025/09/7508676-mediafax_foto-alexandra_pandrea-1024x683.jpg",
+    "data": "2026-12-02T11:36:16Z"
+  },
+  {
+    "titlu": "Tiger Technology a obținut 10 milioane dolari pentru stocarea datelor",
+    "rezumat": "Compania Tiger Technology a atras o finanțare de serie A pentru soluții de stocare hibridă. La runda de investiții a participat și fondul Catalyst Romania.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/catalyst-romania-participa-la-runda-de-10-milioane-de-dolari-atrasa-de-tiger-technology-pentru-stocarea-hibrida-a-datelor/",
+    "imagine": "https://start-up.ro/img/articles/3/9/4/39469/cover-39469-src.jpg",
+    "data": "2026-12-02T11:36:16Z"
+  },
+  {
     "titlu": "Ministrul Sănătății anunță 20 de controale în spitale",
     "rezumat": "Ministrul Sănătății a pregătit ordine pentru declanșarea a 20 de controale în clinici publice și private. Verificările vin în urma unor informații privind posibile decontări fictive de servicii medicale.",
     "sursa": "Mediafax",
@@ -4434,69 +4497,6 @@
     "regiune": "RO",
     "link": "https://www.gandul.ro/actualitate/a-murit-gigi-masinuta-barbatul-sarman-care-visa-sa-aiba-o-dacie-timp-de-peste-40-de-ani-a-oferit-un-spectacol-nemaivazut-pe-strazile-din-targoviste-21079580",
     "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/gigi-masinuta-nou-1280x853.jpg",
-    "data": "2026-12-01T18:51:46Z"
-  },
-  {
-    "titlu": "Denis Drăguș a ratat un transfer profitabil în Rusia",
-    "rezumat": "Fotbalistul român a fost aproape de un contract de două milioane de euro cu Lokomotiv Moscova. Transferul a picat în ultimul moment, jucătorul alegând ulterior să evolueze pentru echipa lui Gigi Becali.",
-    "sursa": "ProSport",
-    "regiune": "RO",
-    "link": "https://www.prosport.ro/fotbal-intern/superliga/denis-dragus-transfer-ratat-lokomotiv-moscova-20580284",
-    "imagine": "https://www.prosport.ro/wp-content/uploads/2026/12/dragus-transfer-lokomotiv.webp",
-    "data": "2026-12-01T18:51:46Z"
-  },
-  {
-    "titlu": "Mesajul transmis de Ambasada Rusiei de Ziua Națională a României",
-    "rezumat": "Ambasada Federației Ruse la București a transmis felicitări cetățenilor români cu ocazia zilei de 1 Decembrie. Mesajul a inclus urări de pace, bunăstare și sănătate.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/eveniment/moscova-are-un-mesaj-pentru-romania-de-ziua-nationala-anuntul-ambasadei-rusiei",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/steag-romania-ziua-nationala-Pixabay-onofreid-romania-4180372-1024x670.webp",
-    "data": "2026-12-01T18:51:46Z"
-  },
-  {
-    "titlu": "Legenda cinematografiei Michael Caine a murit la vârsta de 93 de ani",
-    "rezumat": "Celebrul actor britanic, cunoscut pentru rolurile din producții precum „Batman: The Dark Knight” și „Interstellar”, a încetat din viață. Acesta a lăsat în urmă o moștenire artistică remarcabilă.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/a-murit-michael-caine-actorul-din-batman-the-dark-knight-si-interstellar-legenda-cinematografiei-britanice-avea-93-de-ani/",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/profimedia-1038507370-800x517.jpg",
-    "data": "2026-12-01T18:51:46Z"
-  },
-  {
-    "titlu": "Marine Le Pen și Giorgia Meloni discută despre viitorul Uniunii Europene",
-    "rezumat": "Marine Le Pen urmează să se întâlnească la Roma cu premierul Italiei, Giorgia Meloni. Cele două lidere politice vor analiza o schimbare de direcție pentru politicile Uniunii Europene.",
-    "sursa": "G4Media",
-    "regiune": "RO",
-    "link": "https://www.g4media.ro/marine-le-pen-se-intalneste-cu-giorgia-meloni-la-roma-pentru-a-discuta-viitorul-ue.html",
-    "imagine": "https://www.g4media.ro/wp-content/uploads/2026/11/profimedia-1153773368-scaled-e1795361558755.jpg",
-    "data": "2026-12-01T18:51:46Z"
-  },
-  {
-    "titlu": "Florin Lovin critică situația actuală a clubului FCSB",
-    "rezumat": "Fostul fotbalist Florin Lovin susține că doar o retrogradare ar putea schimba lucrurile la FCSB. Acesta a comentat și motivele pentru care Laurențiu Reghecampf a acceptat să revină la echipă.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/liga-1/lovin-singura-metoda-prin-care-s-ar-putea-schimba-ceva-la-fcsb-e-o-retrogradare-de-ce-s-a-intors-reghe-stia-ce-face-becali-4635695",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDkl/MkYyMCUyRjI5Njc5MzBfMjk2NzkzMF9X/aGF0c0FwcC1JbWFnZS0yMDI2LTA5LTIw/LWF0LTIwXzU5XzIwLmpwZWcmaGFzaD00/MzNjNWY1ODMxMjVjYTkwMTMwZDA5OTQ2Y2M2ZjViYw==.jpeg",
-    "data": "2026-12-01T18:51:46Z"
-  },
-  {
-    "titlu": "Sorin Grindeanu susține necesitatea reformei administrativ-teritoriale",
-    "rezumat": "Liderul PSD afirmă că reforma administrativ-teritorială este obligatorie pentru România. Acesta a explicat beneficiile primăriilor care vor opta pentru comasarea voluntară.",
-    "sursa": "România TV",
-    "regiune": "RO",
-    "link": "https://www.romaniatv.net/exclusiv-sorin-grindeanu-explica-reforma-administrativ-teritoriala-e-obligatoriu-s-o-facem-si-o-vom-face-ce-patesc-primarii-care-refuza-comasarea-voluntara_9952945.html",
-    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/12/Screenshot-2026-12-01-204005.jpg",
-    "data": "2026-12-01T18:51:46Z"
-  },
-  {
-    "titlu": "Impactul victoriei lui Stoianoglo asupra relațiilor cu Găgăuzia",
-    "rezumat": "Alegerea lui Alexandr Stoianoglo ca bașcan al Găgăuziei ridică semne de întrebare privind viitoarea colaborare cu autoritățile de la Chișinău. Analiza explorează tranziția sa politică de la criticat „om al Kremlinului” la partener de dialog.",
-    "sursa": "NewsMaker",
-    "regiune": "MD",
-    "link": "https://newsmaker.md/ro/de-la-m%c3%a2na-kremlinului-la-partener-al-chi%c8%99in%c4%83ului-ce-ar-putea-schimba-victoria-lui-stoianoglo-%c3%aen-g%c4%83g%c4%83uzia-analiz%c4%83",
-    "imagine": "",
     "data": "2026-12-01T18:51:46Z"
   }
 ]
