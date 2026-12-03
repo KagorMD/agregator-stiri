@@ -231,7 +231,7 @@ def proceseaza_lot_ai(articole_brute):
         for i, item in enumerate(pregătite)
     )
 
-prompt = (
+    prompt = (
         "Ești un editor de știri cu experiență în presa în limba română. Primești o listă de știri din diverse surse (unele pot fi în engleză sau altă limbă).\n"
         "Traduce și adaptează natural în limba română corectă, fluentă și firească (evită traducerile mot-à-mot, calchiurile din engleză și exprimările greoaie; păstrează corect numele proprii, instituțiile, orașele și termenii cunoscuți).\n"
         "Generează un răspuns STRICT în format JSON valid (o listă de obiecte), fără text extra sau ```json.\n"
