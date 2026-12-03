@@ -1,12 +1,93 @@
 [
   {
-    "titlu": "Premierul Luca Niculescu participă la o conferință OCDE în Paris",
-    "rezumat": "Premierul român va efectua o vizită la Paris pentru a lua parte la un eveniment OCDE. Discuțiile vor viza promovarea investițiilor sustenabile.",
-    "sursa": "Mediafax",
+    "titlu": "IKEA deschide primul magazin-concept de dimensiuni mici în București",
+    "rezumat": "IKEA România a lansat primul său magazin de format redus în centrul comercial Jumbo din sectorul 5. Noul spațiu oferă o selecție a gamei de produse într-o locație mai accesibilă.",
+    "sursa": "Economica.net",
     "regiune": "RO",
-    "link": "https://www.mediafax.ro/politic/premierul-luca-niculescu-va-merge-luni-la-paris-unde-va-participa-la-o-conferinta-organizata-de-ocde-23853595",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8173246-mediafax_foto-alexandru_dobre-1-1024x683.jpg",
-    "data": "2026-12-03T06:51:35Z"
+    "link": "https://www.economica.net/miscare-a-ikea-in-premiera-in-europa-se-intampla-azi-la-bucuresti-cum-arata-noul-magazin-concept-galerie-foto_1001278.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-16.18.45-3-560x420.jpeg",
+    "data": "2026-12-03T07:01:42Z"
+  },
+  {
+    "titlu": "YAY Films aduce povești educative pentru tinerii spectatori",
+    "rezumat": "Inițiativa YAY Films își propune să ofere experiențe cinematografice captivante și educative pentru publicul tânăr. Proiectul explorează impactul poveștilor vizuale asupra dezvoltării și imaginației copiilor.",
+    "sursa": "Forbes România",
+    "regiune": "RO",
+    "link": "https://www.forbes.ro/yay-films-povesti-atent-alese-pentru-cei-mai-tineri-spectatori-534974",
+    "imagine": "https://www.forbes.ro/wp-content/uploads/2026/12/yay-forbeskids-1.jpg",
+    "data": "2026-12-03T07:01:42Z"
+  },
+  {
+    "titlu": "Actorul Chi McBride a încetat din viață la 65 de ani",
+    "rezumat": "Celebrul actor, cunoscut pentru rolurile din „Hawaii Five-0” și „Boston Public”, a decedat neașteptat pe 2 decembrie. Vestea trecerii sale în neființă a fost confirmată oficial de familie.",
+    "sursa": "Cancan",
+    "regiune": "RO",
+    "link": "https://www.cancan.ro/doliu-in-lumea-filmului-celebrul-actor-chi-mcbride-a-murit-la-varsta-de-65-de-ani-21558735",
+    "imagine": "https://www.cancan.ro/wp-content/uploads/2026/12/chi-mcbride.jpg-1200x675.jpeg",
+    "data": "2026-12-03T07:01:42Z"
+  },
+  {
+    "titlu": "Viața lui Catrinel Menghia în Vatican alături de familie",
+    "rezumat": "Catrinel Menghia s-a stabilit în Vatican, unde se bucură de succesul profesional și de viața personală. Vedeta a dezvăluit detalii despre noua sa locuință și dorul de preparatele tradiționale românești.",
+    "sursa": "România TV",
+    "regiune": "RO",
+    "link": "https://www.romaniatv.net/cum-arata-casa-din-vatican-in-care-locuieste-catrinel-menghia-romanca-si-a-facut-si-o-mica-ferma-in-italia-mi-e-dor-foarte-mult-de-preparate-romanesti_9955996.html",
+    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/12/catrinel-menghia.jpg",
+    "data": "2026-12-03T07:01:42Z"
+  },
+  {
+    "titlu": "Cercetătorii din Princeton îmbunătățesc eficiența panourilor solare",
+    "rezumat": "O nouă tehnologie dezvoltată la Universitatea Princeton permite panourilor fotovoltaice să recupereze energia solară pierdută. Inovația crește eficiența panourilor fără a fi necesară extinderea suprafeței acestora.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/diverse/panourile-solare-ar-putea-produce-mai-multa-energie-fara-sa-ocupe-mai-mult-spatiu-descoperirea-cercetatorilor-de-la-princeton-19290732/",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/06/29970.jpg",
+    "data": "2026-12-03T07:01:42Z"
+  },
+  {
+    "titlu": "Masacrul de la Katyn, o pagină întunecată a istoriei europene",
+    "rezumat": "Articolul reamintește tragicele evenimente istorice legate de Katyn și minciunile propagandei sovietice. Această perioadă rămâne un simbol al represiunii care a marcat profund istoria Europei.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/75856d809f02cb09/astazi-in-istorie-katyn-minciuna-lui-stalin-care-a-socat-europa.html?utm_source=rss&utm_medium=rss&utm_campaign=rss",
+    "imagine": "https://media.unimedia.info/unimedia/20261202221256/eb6366bb55f7703006bfeb7d071ad865336ff1dbb4805eeb9b080ab66dd70d41.jpg",
+    "data": "2026-12-03T07:01:42Z"
+  },
+  {
+    "titlu": "Prețurile carburanților în București la începutul lunii decembrie",
+    "rezumat": "Tarifele pentru benzină și motorină au rămas stabile în București în data de 3 decembrie. Șoferii plătesc sub 9 lei pentru benzina standard, în timp ce motorina depășește pragul de 10 lei.",
+    "sursa": "Realitatea.net",
+    "regiune": "RO",
+    "link": "https://www.realitatea.net/stiri/economie/preturi-carburanti-3-decembrie-unde-gasesc-soferii-cea-mai-ieftina-benzina-si-motorina-pghveo",
+    "imagine": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/10/carburanti-profimedia-VryE6X.webp",
+    "data": "2026-12-03T07:01:42Z"
+  },
+  {
+    "titlu": "Vizită oficială în Grecia pentru semnarea unui acord economic",
+    "rezumat": "Premierul Luca Niculescu și ministrul de Finanțe, Alexandru Nazare, se află într-o vizită oficială în Grecia. Aceștia vor purta discuții cu omologii eleni și vor semna un memorandum de cooperare economică.",
+    "sursa": "Antena 3 CNN",
+    "regiune": "RO",
+    "link": "https://www.antena3.ro/politica/luca-niculescu-si-alexandru-nazare-merg-in-grecia-ministrul-de-finante-va-semna-un-memorandum-de-cooperare-economica-cu-omologul-sau-813535.html",
+    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/12/03/luca-niculescu-si-alexandru-nazare-merg-in-grecia-ministrul-de-finante-va-semna-un-memorandum-de-cooperare-economica-cu-omologul-sau-1124430.jpg",
+    "data": "2026-12-03T07:01:42Z"
+  },
+  {
+    "titlu": "România înregistrează un nivel ridicat al șomajului în rândul tinerilor",
+    "rezumat": "Țara ocupă o poziție fruntașă în Europa în ceea ce privește rata șomajului la tineri. Din cauza lipsei oportunităților, o mare parte dintre aceștia iau în calcul emigrarea.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/romania-campioana-europeana-la-somajul-in-randul-tinerilor-de-ce-mai-mult-de-jumatate-dintre-acestia-vor-sa-plece-din-tara/",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/10/profimedia-0258269554-800x533.jpg",
+    "data": "2026-12-03T07:01:42Z"
+  },
+  {
+    "titlu": "Conflict violent în trafic soluționat prin bătaie la Oradea",
+    "rezumat": "Șapte bărbați implicați într-o tamponare ușoară în Oradea au apelat la violență fizică pentru a tranșa incidentul. Judecătoria locală a stabilit sancțiunile pentru scandalagiii care s-au bătut în plină stradă.",
+    "sursa": "BIHOREANUL",
+    "regiune": "RO",
+    "link": "https://www.ebihoreanul.ro/stiri/tamponare-cu-pumni-sapte-barbati-s-au-batut-in-strada-la-oradea-dupa-un-accident-rutier-207032.html",
+    "imagine": "",
+    "data": "2026-12-03T07:01:42Z"
   },
   {
     "titlu": "Salonic, orașul elen recunoscut pentru diversitatea sa gastronomică",
@@ -60,15 +141,6 @@
     "regiune": "RO",
     "link": "https://www.g4media.ro/o-femeie-cu-tripla-cetateni-romana-moldoveana-si-turca-pusa-sub-acuzare-in-germania-pentru-spionaj-in-favoarea-rusiei.html",
     "imagine": "https://www.g4media.ro/wp-content/uploads/2025/03/dreamstime_s_137242244.jpg",
-    "data": "2026-12-03T06:51:35Z"
-  },
-  {
-    "titlu": "Tramvai decorat cu imagini din Moldova circulă prin Sofia",
-    "rezumat": "Un tramvai din capitala Bulgariei a fost transformat într-o galerie mobilă dedicată culturii moldovenești. Acesta promovează personalități marcante din Republica Moldova.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/b0a3ae51af9588bc/foto-galerie-pe-sine-la-sofia-un-tramvai-decorat-cu-imagini-din-moldova-circula-prin-capitala-bulgariei-cine-sunt-cele-5-personalitati-care-apar-pe-vagon.html?utm_source=rss&utm_medium=rss&utm_campaign=rss",
-    "imagine": "https://media.unimedia.info/unimedia/20261202231220/7a12288f7f472512ffe27d37d16265e856fce374b16bf917e54919a12cce1eaf.jpg",
     "data": "2026-12-03T06:51:35Z"
   },
   {
@@ -4426,77 +4498,5 @@
     "link": "https://stirileprotv.ro/stiri/actualitate/un-barbat-a-murit-intr-o-agentie-loto-din-craiova-ce-s-a-intamplat.html",
     "imagine": "https://stirileprotv.ro/img/2016/08/22/210000/61828569.jpg?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
     "data": "2026-12-02T14:01:33Z"
-  },
-  {
-    "titlu": "Statul amână schimbarea controlului la compania aeriană Fly One",
-    "rezumat": "Consiliul pentru Examinarea Investițiilor de Importanță pentru Securitatea Statului a prelungit termenul pentru aplicarea deciziei privind schimbarea proprietarilor Fly One. Compania a confirmat prelungirea printr-un comunicat oficial.",
-    "sursa": "Ziarul de Gardă",
-    "regiune": "MD",
-    "link": "https://www.zdg.md/stiri/stiri-economice/desi-considera-necesara-schimbarea-proprietarilor-fly-one-statul-a-amanat-din-nou-aplicarea-deciziei/",
-    "imagine": "",
-    "data": "2026-12-02T14:01:33Z"
-  },
-  {
-    "titlu": "Preferințele românilor privind orașele ideale pentru locuit",
-    "rezumat": "O dezbatere pe Reddit a scos la iveală criteriile de care românii țin cont când aleg orașul ideal. Printre factorii decisivi se numără salariile, traficul și calitatea serviciilor publice.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/salarii-mai-mari-sau-o-viata-mai-buna-orasele-din-2576036.html",
-    "imagine": "https://cdn.adh.reperio.news/image-b/be867883-55ea-4cf6-bf28-c0f8b5cda3e4/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "data": "2026-12-02T14:01:33Z"
-  },
-  {
-    "titlu": "Critici privind revenirea unor practici judiciare controversate",
-    "rezumat": "Jurnalistul Răzvan Savaliuc susține că sistemul judiciar actual reia metode asociate cu perioada Coldea-Koveși. Acesta oferă drept exemplu cazul lui Călin Georgescu, considerând detenția acestuia abuzivă.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/ai-aflat/binomul-coldea-kovesi-renaste-razvan-savaliuc-acum-totul-e-la-vedere-nu-le-mai-pasa-sa-salveze-aparentele-se-poate-intampla-orice-21080100",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/screenshot-2026-12-02-155403-1280x736.png",
-    "data": "2026-12-02T14:01:33Z"
-  },
-  {
-    "titlu": "China impune restricții asupra exporturilor de roboți umanoizi",
-    "rezumat": "Beijingul va restricționa exporturile de roboți umanoizi mari și tehnologii conexe începând cu 29 decembrie. Măsura este motivată de preocupări strategice în acest domeniu tehnologic emergent.",
-    "sursa": "HotNews",
-    "regiune": "RO",
-    "link": "https://hotnews.ro/china-restrictioneaza-exporturile-intr-un-domeniu-de-viitor-in-care-este-lider-mondial-2420477",
-    "imagine": "",
-    "data": "2026-12-02T14:01:33Z"
-  },
-  {
-    "titlu": "Finanțistul și filantropul Warren Buffett a încetat din viață",
-    "rezumat": "Legendarul investitor american Warren Buffett a decedat la vârsta de 96 de ani. Berkshire Hathaway a confirmat trecerea în neființă a unuia dintre cei mai influenți oameni din istoria financiară.",
-    "sursa": "Jurnal TV",
-    "regiune": "MD",
-    "link": "http://www.jurnaltv.md/news/62083235b62079f9/legendarul-investitor-american-warren-buffett-considerat-un-geniu-financiar-a-incetat-marti-din-viata-la-varsta-de-96-de-ani.html?utm_source=RSS&utm_medium=RSS&utm_campaign=RSS",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261202151252/fda287faecb5d4661fbdec8928660ea0367d175f920f81dc69513d520df6ed1c.jpg",
-    "data": "2026-12-02T14:01:33Z"
-  },
-  {
-    "titlu": "Jude Bellingham ratează meciul cu Real Sociedad",
-    "rezumat": "Real Madrid a pierdut apelul depus împotriva suspendării lui Jude Bellingham. Mijlocașul englez nu va putea juca în partida de miercuri din cauza eliminării anterioare.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/sport/jude-bellingham-nu-scapa-de-suspendare-real-madrid-a-pierdut-apelul-iar-englezul-rateaza-meciul-cu-real-sociedad-23853289",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/jude-bellingham-1024x683.jpg",
-    "data": "2026-12-02T14:01:33Z"
-  },
-  {
-    "titlu": "Florin Bratu dezvăluie oferta primită de la Gigi Becali în perioada Rapid",
-    "rezumat": "Fostul atacant a povestit cum patronul roș-albaștrilor l-a sunat personal pentru a-i propune un transfer important. Oferta financiară înaintată de finanțator se ridica la două milioane de dolari.",
-    "sursa": "iAMsport.ro",
-    "regiune": "RO",
-    "link": "https://iamsport.ro/fotbal/superliga/gigi-becali-a-pus-ochii-pe-un-atacant-si-l-a-sunat-personal-dau-2-000-000-de-dolari-id63153.html",
-    "imagine": "https://iamsport.ro/img.php?u=https%3A%2F%2Fiamsport.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F2%2F63153%2F1796218775591a2d44.jpg&w=600",
-    "data": "2026-12-02T13:51:36Z"
-  },
-  {
-    "titlu": "Rezervele valutare ale României au depășit pragul de 60 miliarde euro",
-    "rezumat": "Banca Națională a României raportează o majorare a rezervelor valutare la sfârșitul lunii noiembrie. Creșterea față de luna precedentă este de peste patru procente.",
-    "sursa": "DCNews",
-    "regiune": "RO",
-    "link": "https://www.dcnews.ro/rezervele-valutare-romaniei-trecut-60-miliarde-euro-bnr_1100106.html",
-    "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/12/02/rezervele-valutare-romaniei-trecut-60-miliarde-euro-bnr-5472990.jpg",
-    "data": "2026-12-02T13:51:36Z"
   }
 ]
