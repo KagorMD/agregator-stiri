@@ -118,8 +118,8 @@ MAX_SURSE_VERIFICATE = 20   # Se oprește din căutat după maximum 20 surse ver
 
 # Ordinea modelelor încercate (primul este principalul, următoarele sunt fallback)
 MODELE_GEMINI = [
-    "gemini-3.1-flash-lite",
     "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
     "gemini-3.6-flash",
     "gemini-3.8-flash"
 ]
