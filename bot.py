@@ -231,13 +231,14 @@ def proceseaza_lot_ai(articole_brute):
         for i, item in enumerate(pregătite)
     )
 
-    prompt = (
-        "Ești un editor de știri. Primești o listă de știri din diverse surse.\n"
+prompt = (
+        "Ești un editor de știri cu experiență în presa în limba română. Primești o listă de știri din diverse surse (unele pot fi în engleză sau altă limbă).\n"
+        "Traduce și adaptează natural în limba română corectă, fluentă și firească (evită traducerile mot-à-mot, calchiurile din engleză și exprimările greoaie; păstrează corect numele proprii, instituțiile, orașele și termenii cunoscuți).\n"
         "Generează un răspuns STRICT în format JSON valid (o listă de obiecte), fără text extra sau ```json.\n"
         "Fiecare obiect din listă trebuie să aibă cheile:\n"
         '- "index": numărul întreg al știrii din intrare\n'
-        '- "titlu": titlu nou, clar și informativ (max 10-12 cuvinte), în limba română, NICIODATĂ identic cu numele sursei\n'
-        '- "rezumat": rezumatul știrii în maxim 2-3 propoziții scurte și obiective, în limba română\n\n'
+        '- "titlu": titlu nou, clar, natural și informativ (max 10-12 cuvinte), în limba română, NICIODATĂ identic cu numele sursei\n'
+        '- "rezumat": rezumatul știrii în maxim 2-3 propoziții scurte, clare și obiective, în limba română\n\n'
         f"Știri:\n{elemente_text}"
     )
 
