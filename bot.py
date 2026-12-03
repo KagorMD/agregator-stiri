@@ -487,8 +487,9 @@ def ruleaza_bot():
             })
 
     toate_stirile = (stiri_noi + stiri_existente)[:MAX_STIRI]
+    a_fost_actualizare = bool(stiri_noi) or (len(toate_stirile) != len(stiri_existente))
 
-    if stiri_noi or len(toate_stirile) != len(stiri_existente):
+    if a_fost_actualizare:
         with open(FISIER_STIRI, "w", encoding="utf-8") as f:
             json.dump(toate_stirile, f, ensure_ascii=False, indent=2)
         print(f"Salvat {FISIER_STIRI}: {len(stiri_noi)} știri noi (surse verificate: {surse_verificate}), {len(toate_stirile)} total.")
@@ -496,7 +497,15 @@ def ruleaza_bot():
         print(f"Nicio știre nouă găsită după {surse_verificate} surse verificate.")
 
     injecteaza_in_index_html(toate_stirile, data_curenta)
-    actualizeaza_sitemap(data_iso_utc)
+
+    lastmod_sitemap = data_iso_utc
+    if not a_fost_actualizare and os.path.exists("sitemap.xml"):
+        with open("sitemap.xml", "r", encoding="utf-8") as f:
+            match_lastmod = re.search(r"<lastmod>([^<]+)</lastmod>", f.read())
+            if match_lastmod:
+                lastmod_sitemap = match_lastmod.group(1).strip()
+
+    actualizeaza_sitemap(lastmod_sitemap)
 
 def actualizeaza_sitemap(data_iso):
     continut_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
