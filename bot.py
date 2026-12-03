@@ -89,14 +89,24 @@ SURSE_RSS = [
     {"nume": "Moldova.org", "url": "https://moldova.org/feed/", "regiune": "MD"},
     {"nume": "UNIMEDIA", "url": "https://unimedia.info/ro/rss/all/", "regiune": "MD"},
     {"nume": "Realitatea.md", "url": "https://realitatea.md/feed/", "regiune": "MD"},
-    {"nume": "Jurnal TV", "url": "https://www.jurnaltv.md/rss/ro/all", "regiune": "MD"},
     {"nume": "Moldpres", "url": "https://moldpres.md/config/rss.php?lang=rom", "regiune": "MD"},
     {"nume": "Moldpres Sinteză", "url": "https://moldpres.md/rssSinteza.php?lang=rom", "regiune": "MD"},
+    {"nume": "Publika.md", "url": "https://www.publika.md/rss", "regiune": "MD"},
+    {"nume": "Deschide.md", "url": "https://deschide.md/ro/rss", "regiune": "MD"},
+    {"nume": "Noi.md", "url": "https://noi.md/rss", "regiune": "MD"},
+    {"nume": "Bani.md", "url": "https://bani.md/rss", "regiune": "MD"},
 
     # --- INTERNAȚIONALE ---
     {"nume": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "regiune": "INT"},
-    {"nume": "Reuters / Euronews", "url": "https://www.euronews.com/rss?level=vertical&name=news", "regiune": "INT"},
-    {"nume": "DW World", "url": "https://rss.dw.com/xml/rss-en-world", "regiune": "INT"}
+    {"nume": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml", "regiune": "INT"},
+    {"nume": "BBC Natură & Mediu", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml", "regiune": "INT"},
+    {"nume": "BBC Tehnologie", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml", "regiune": "INT"},
+    {"nume": "The Guardian Business", "url": "https://www.theguardian.com/uk/business/rss", "regiune": "INT"},
+    {"nume": "The Guardian Natură", "url": "https://www.theguardian.com/uk/environment/rss", "regiune": "INT"},
+    {"nume": "The Guardian Tech", "url": "https://www.theguardian.com/uk/technology/rss", "regiune": "INT"},
+    {"nume": "Euronews", "url": "https://www.euronews.com/rss?level=vertical&name=news", "regiune": "INT"},
+    {"nume": "DW World", "url": "https://rss.dw.com/xml/rss-en-world", "regiune": "INT"},
+    {"nume": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml", "regiune": "INT"}
 ]
 
 FISIER_STIRI = "stiri.json"
