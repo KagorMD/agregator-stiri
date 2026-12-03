@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Primul adăpost antiaerian construit la Atena după mai bine de 80 de ani",
+    "rezumat": "Guvernul elen a anunțat construirea unui nou buncăr de urgență în capitală, pe amplasamentul unui fost complex olimpic. Este prima inițiativă de acest fel din ultimul secol.",
+    "sursa": "Antena 3 CNN",
+    "regiune": "RO",
+    "link": "https://www.antena3.ro/externe/premiera-in-grecia-dupa-aproape-un-secol-un-nou-adapost-antiaerian-va-fi-construit-la-atena-pe-locul-unui-fost-complex-olimpic-813641.html",
+    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/12/03/premiera-in-grecia-dupa-aproape-un-secol-un-nou-adapost-antiaerian-va-fi-construit-la-atena-pe-locul-unui-fost-complex-olimpic-1124652.jpg",
+    "data": "2026-12-03T15:51:34Z"
+  },
+  {
+    "titlu": "O doctoriță a renunțat la medicină după 20 de ani pentru a deveni mecanic",
+    "rezumat": "Karoline Fuchs demonstrează că schimbarea este posibilă la orice vârstă. A renunțat la o carieră medicală de succes pentru o pasiune nouă.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/extern/a-renuntat-la-o-cariera-de-20-de-ani-in-medicina-si-sa-facut-mecanic-ar-fi-trebuit-sa-fac-asta-mai-demult-674318.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F3%2F674318%2Fgermania-04983607.jpg",
+    "data": "2026-12-03T15:51:34Z"
+  },
+  {
+    "titlu": "Ce se ascunde în spatele avertismentelor privind armele chimice din Iran",
+    "rezumat": "Acuzațiile lansate de oficialii israelieni privind o nouă amențizare chimică sunt analizate cu prudență de experți. Aceștia consideră că acuzațiile necesită verificări riguroase, nefiind probat un pericol iminent.",
+    "sursa": "DW World",
+    "regiune": "INT",
+    "link": "https://www.dw.com/en/what-is-behind-iran-chemical-weapons-warning/a-80130691?maca=en-rss-en-world-4025-xml-mrss",
+    "imagine": "",
+    "data": "2026-12-03T15:51:34Z"
+  },
+  {
+    "titlu": "Un nou concept de kituri culinare bio se lansează în România",
+    "rezumat": "Serviciul aduce pe piața locală mese bazate pe ingrediente ecologice, livrate gata pentru a fi preparate acasă. Proiectul este creat de un fost fermier, un bucătar și un nutriționist.",
+    "sursa": "Forbes România",
+    "regiune": "RO",
+    "link": "https://www.forbes.ro/un-nou-concept-alimentar-ajunge-in-romania-bio-meal-cooking-kit-535186",
+    "imagine": "https://www.forbes.ro/wp-content/uploads/2026/12/whatsapp-image-2026-12-03-at-16-44-36-e1796312312147.jpeg",
+    "data": "2026-12-03T15:51:34Z"
+  },
+  {
+    "titlu": "America House Bălți s-a mutat într-un nou sediu în universitate",
+    "rezumat": "Centrul cultural și educațional american din Republica Moldova oferă acces la resurse moderne pentru studenți și antreprenori. Noul sediu a fost inaugurat în campusul Universității „Alecu Russo”.",
+    "sursa": "Moldpres",
+    "regiune": "MD",
+    "link": "https://moldpres.md/rom/societate/foto-acces-facilitat-la-resurse-educationale-din-sua-un-nou-sediu-al-america-house-balti-inaugurat-in-campusul-universitatii-de-stat-alecu-russo",
+    "imagine": "https://moldpres.md/uploads/0/images/large/990a848f8f3e33210195d64d3ffc574d_933119775-1739602331111572-3009589368433041772-n_6b118e63b33b0.jpg",
+    "data": "2026-12-03T15:51:34Z"
+  },
+  {
+    "titlu": "Muzeul Comunismului din Sfântu Gheorghe pregătește un brad retro de Crăciun",
+    "rezumat": "Instituția invită comunitatea să contribuie cu decorațiuni originale din perioada comunistă. Bradul va fi împodobit la mijlocul lunii decembrie cu ornamente specifice „Epocii de Aur”.",
+    "sursa": "BizBrașov",
+    "regiune": "RO",
+    "link": "https://bizbrasov.ro/2026/12/03/muzeul-craciun-ca-pe-vremuri-sfantu-bradul/",
+    "imagine": "https://bizbrasov.ro/wp-content/uploads/2026/12/Craciun-ca-pe-vremuri.jpg",
+    "data": "2026-12-03T15:51:34Z"
+  },
+  {
+    "titlu": "Ministrul Sănătății avertizează: România are nevoie urgentă de centre pentru AVC",
+    "rezumat": "În prezent, doar 10 din cele 25 de centre necesare pentru tratarea accidentelor vasculare cerebrale sunt funcționale. Intervenția rapidă este esențială, fiecare minut pierdut reducând șansele de supraviețuire.",
+    "sursa": "DCNews",
+    "regiune": "RO",
+    "link": "https://www.dcnews.ro/fiecare-minut-pierdut-avc-inseamna-sanse-alexandru-rafila_1100397.html",
+    "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/12/03/fiecare-minut-pierdut-avc-inseamna-sanse-alexandru-rafila-5473410.jpg",
+    "data": "2026-12-03T15:51:34Z"
+  },
+  {
     "titlu": "Șeful Nvidia, audiat în Senatul SUA pe teme de securitate",
     "rezumat": "Directorul general al Nvidia, Jensen Huang, se află în fața senatorilor americani pentru a răspunde unor întrebări legate de securitatea națională. Audierea vizează suspiciuni privind controlul exporturilor și posibile riscuri strategice.",
     "sursa": "The Guardian Business",
@@ -32,15 +95,6 @@
     "sursa": "HotNews",
     "regiune": "RO",
     "link": "https://hotnews.ro/filmele-singur-acasa-fac-valuri-in-streaming-inainte-sa-fie-difuzate-de-pro-tv-2421434",
-    "imagine": "",
-    "data": "2026-12-03T15:42:10Z"
-  },
-  {
-    "titlu": "Peste 120 de posturi vacante la spitalul județean și DGASPC Bihor",
-    "rezumat": "Spitalul Clinic Județean de Urgență și DGASPC Bihor scoate la concurs 126 de posturi. Sunt căutați în special asistenți medicali, infirmieri, brancardieri și personal educativ.",
-    "sursa": "BIHOREANUL",
-    "regiune": "RO",
-    "link": "https://www.ebihoreanul.ro/stiri/angajari-la-stat-in-bihor-peste-120-de-posturi-vacante-la-spitalul-judetean-si-dgaspc-ce-personal-cauta-cele-doua-institutii-207064.html",
     "imagine": "",
     "data": "2026-12-03T15:42:10Z"
   },
@@ -4443,60 +4497,6 @@
     "regiune": "RO",
     "link": "https://www.gandul.ro/actualitate/colindele-lui-hrusca-ar-fi-fost-furate-de-un-presupus-rechin-cibernetic-procurorii-cerceteaza-cea-mai-mare-frauda-care-a-lovit-muzica-romaneasca-21080011",
     "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/melodii-romanesti-de-pe-youtube-jpg-1-1280x720.jpeg",
-    "data": "2026-12-03T04:21:43Z"
-  },
-  {
-    "titlu": "Refuzul unei invitații la Cotroceni în favoarea timpului petrecut cu familia",
-    "rezumat": "O personalitate publică a declinat invitația de a participa la ceremoniile de Ziua Națională. Aceasta a preferat să rămână acasă alături de fiica sa, considerând acest gest drept o datorie civică.",
-    "sursa": "Republica",
-    "regiune": "RO",
-    "link": "https://republica.ro/am-primit-si-eu-invitatie-de-a-merge-la-cotroceni-dar-am-ales-sa-raman-acasa-cu-fiica-mea-ea-est",
-    "imagine": "https://assets.republica.ro/20261202/1280x0/screenshot-2026-12-02-at-12-56-42.jpg",
-    "data": "2026-12-03T04:21:43Z"
-  },
-  {
-    "titlu": "O mireasă a organizat o nuntă de lux folosind platforme second-hand",
-    "rezumat": "O femeie din Marea Britanie a reușit să organizeze o nuntă elegantă la Londra cu un buget redus. Majoritatea accesoriilor vestimentare au fost achiziționate de pe site-uri precum Shein și Vinted.",
-    "sursa": "Libertatea",
-    "regiune": "RO",
-    "link": "https://www.libertatea.ro/stiri/cum-sa-faci-o-nunta-de-lux-cumparand-aproape-totul-de-pe-shein-si-vinted-gdlwnb8",
-    "imagine": "https://ocdn.eu/pulscms-transforms/1/1yHktkpTURBXy85MDEyN2EyOGE0ZmMxNWRmNmMwZGE0Zjg3NWI4MGMwYS5qcGeRlQMAB80EsM0Cow",
-    "data": "2026-12-03T04:21:43Z"
-  },
-  {
-    "titlu": "Vizele pentru tinerii din UE în Marea Britanie, acordate prin loterie",
-    "rezumat": "Marea Britanie a schimbat procedura de acordare a vizelor pentru tinerii din Uniunea Europeană. Procesul se va desfășura acum prin tragere la sorți, conform noilor reglementări.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/cetatenii-ue-vor-participa-la-o-loterie-pentru-obtinerea-vizelor-in-cadrul-programului-de-mobilitate-pentru-tineri-din-regatul-unit-1922400803192026120623026105",
-    "imagine": "http://i0.1616.ro/media/2/2701/33639/23026105/1/uvl-burnham-costa-summit-brejoin-reut-lef.jpg?width=800",
-    "data": "2026-12-03T04:21:43Z"
-  },
-  {
-    "titlu": "Integrama zilei propusă cititorilor pentru testarea atenției și culturii generale",
-    "rezumat": "Publicația oferă cititorilor ocazia de a rezolva zilnic o integramă online. Această activitate este prezentată ca un exercițiu util pentru concentrare și dezvoltare personală.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stil-de-viata/magazin/provocarea-zilei-de-joi-3-decembrie-pe-2576180.html",
-    "imagine": "https://cdn.adh.reperio.news/image-4/47ba7e9f-8d84-47b1-bbb3-ddebefd62329/index.png?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "data": "2026-12-03T04:21:43Z"
-  },
-  {
-    "titlu": "Previziuni astrologice pentru 4 decembrie: O zi marcată de schimbări",
-    "rezumat": "Horoscopul zilei recomandă prudență în relațiile personale și atenție la oportunitățile profesionale. Configurația astrală favorizează comunicarea și planificarea pe termen lung.",
-    "sursa": "România TV",
-    "regiune": "RO",
-    "link": "https://www.romaniatv.net/horoscop-4-decembrie-2026-atentie-la-relatiile-personale-se-anunta-o-zi-cu-aventura-si-schimbari_9953884.html",
-    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/12/horo04.jpeg",
-    "data": "2026-12-03T04:21:43Z"
-  },
-  {
-    "titlu": "Istoria și semnificația culturală a covrigului în tradiția românească",
-    "rezumat": "Articolul explorează originea termenului „covrig” și dispariția treptată a acestuia din tradițiile de sărbători. Se pune accent pe valoarea culturală a acestui simbol alimentar în contextul actual.",
-    "sursa": "Jurnalul Național",
-    "regiune": "RO",
-    "link": "https://jurnalul.ro/cultura/cu-a-ajuns-covrigul-in-limba-si-cultura-romanilor-1051032.html",
-    "imagine": "https://jurnalul.ro/thumbs/landscape/2026/12/03/cu-a-ajuns-covrigul-in-limba-si-cultura-romanilor-19038247.jpg",
     "data": "2026-12-03T04:21:43Z"
   }
 ]
