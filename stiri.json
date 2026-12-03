@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Carantină și zeci de răniți într-un accident în lanț din Italia",
+    "rezumat": "Cel puțin 50 de autovehicule au fost implicate într-o serie de coliziuni pe o autostradă din nordul Italiei. În urma accidentului în lanț, mai multe persoane au fost rănite.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_50-vehicle-pile-up-in-northern-italy-injures-twelve-031226?traffic_source=rss",
+    "imagine": "",
+    "data": "2026-12-03T22:31:33Z"
+  },
+  {
+    "titlu": "O nouă variantă COVID-19, numită Perijove, detectată în 18 țări",
+    "rezumat": "O tulpină nouă de coronavirus, denumită PJ.2.1 și supranumită „Perijove”, intră în atenția specialiștilor după ce a fost identificată în aproape 20 de state. Numărul cazurilor este în creștere, în special în Statele Unite.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/sanatate/noua-varianta-a-covid-19-in-mai-multe-tari-cat-2576315.html",
+    "imagine": "https://cdn.adh.reperio.news/image-d/d70b5275-dc62-4211-acb5-e0d9a2f9d87d/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26c%3D0%252C0%252C1%252C0.747%26f%3Djpeg&file=image.jpeg",
+    "data": "2026-12-03T22:31:33Z"
+  },
+  {
+    "titlu": "Documente secrete din Sectorul 3: blocuri construite în loc de parc",
+    "rezumat": "Un certificat de urbanism din 2024 arată că destinația unui teren din zona Pallady a fost schimbată din spațiu verde în zonă construibilă. Actul scos la iveală de presă explică modul în care au apărut șantierele în locul parcurilor promise.",
+    "sursa": "Snoop",
+    "regiune": "RO",
+    "link": "https://snoop.ro/documente-ascunse-pana-azi-blocuri-in-loc-de-parc-la-negoita-in-sector-in-zona-preponderent-spatii-verzi/",
+    "imagine": "https://snoop.ro/wp-content/uploads/2026/12/santier-pallady-1-edited-scaled.avif",
+    "data": "2026-12-03T22:31:33Z"
+  },
+  {
     "titlu": "CEO-ul Nvidia, audiat în Senat în plină anchetă privind cipurile",
     "rezumat": "Directorul general al Nvidia, Jensen Huang, a fost audiat joi în Senatul SUA. Ancheta vizează o presupusă legătură a acestuia cu o femeie suspectată de spionaj în favoarea Chinei.",
     "sursa": "Al Jazeera",
@@ -4470,33 +4497,6 @@
     "regiune": "MD",
     "link": "https://newsmaker.md/ro/de-la-start-la-finish-guvernul-elimina-etapele-birocratice-inutile-si-costurile-absurde-la-inchiderea-firmelor-inactive",
     "imagine": "",
-    "data": "2026-12-03T10:31:49Z"
-  },
-  {
-    "titlu": "Expoziții de ii cusute manual și icoane pe sticlă la Brașov",
-    "rezumat": "Centrul Cultural Reduta din Brașov găzduiește două expoziții dedicate tradițiilor populare în luna decembrie. Publicul poate admira ii tradiționale și icoane pictate pe sticlă.",
-    "sursa": "BizBrașov",
-    "regiune": "RO",
-    "link": "https://bizbrasov.ro/2026/12/03/brasov-doua-expozitii-de-exceptie-ii/",
-    "imagine": "https://bizbrasov.ro/wp-content/uploads/2026/12/Doua-expozitii-de-exceptie-la-Brasov-ii-cusute-manual-si-icoane-pe-sticla-in-decembrie.jpg",
-    "data": "2026-12-03T10:31:49Z"
-  },
-  {
-    "titlu": "Cel mai mare pod pentru animale sălbatice a fost inaugurat",
-    "rezumat": "A fost inaugurat un pasaj ecologic uriaș care traversează o autostradă cu zece benzi lângă Los Angeles. Proiectul este destinat protejării faunei locale și facilitării migrației în siguranță.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/sua/ni-s-a-spus-ca-este-imposibil-cum-arata-cel-mai-mare-pod-din-lume-pentru-animale-salbatice-care-traverseaza-o-sosea-cu-10-benzi-4063743",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAzJTJGMzA5Nzc2MV8zMDk3/NzYxX3Byb2ZpbWVkaWEtMTE1NzEwNzYw/NC5qcGcmaGFzaD1jYzdjZDdiZjM1M2NhZGFjNGNiODNlNGVlYmIyMzM4ZA==.jpg",
-    "data": "2026-12-03T10:31:49Z"
-  },
-  {
-    "titlu": "Calendarul plăților pentru pensii și ajutoare sociale înainte de Sărbători",
-    "rezumat": "Milioane de români vor primi pensiile, alocațiile și ajutoarele sociale înainte de sărbători. Distribuirea banilor pe carduri începe pe 8 decembrie, iar prin poștă din 10 decembrie.",
-    "sursa": "Antena 3 CNN",
-    "regiune": "RO",
-    "link": "https://www.antena3.ro/actualitate/social/banii-pe-care-ii-mai-primesc-romanii-de-la-stat-pana-la-sarbatori-calendarul-platilor-pentru-pensii-alocatii-si-alte-ajutoare-813583.html",
-    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/12/03/banii-pe-care-ii-mai-primesc-romanii-de-la-stat-pana-la-sarbatori-calendarul-platilor-pentru-pensii-alocatii-si-alte-ajutoare-1124520.jpg",
     "data": "2026-12-03T10:31:49Z"
   }
 ]
