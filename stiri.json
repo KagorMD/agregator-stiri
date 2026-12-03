@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Schimbări controversate ale destinației terenurilor în Sectorul 3 din București",
+    "rezumat": "Documente recente arată că un teren destinat spațiilor verzi a fost convertit în zonă construibilă. Acțiunea permite dezvoltarea unor blocuri în locul parcului prevăzut inițial.",
+    "sursa": "Snoop",
+    "regiune": "RO",
+    "link": "https://snoop.ro/documente-ascunse-pana-azi-blocuri-in-loc-de-parc-la-negoita-in-sector-in-zona-preponderent-spatii-verzi/",
+    "imagine": "https://snoop.ro/wp-content/uploads/2026/12/santier-pallady-1-edited-scaled.avif",
+    "data": "2026-12-03T09:11:33Z"
+  },
+  {
+    "titlu": "Nicuşor Dan despre riscurile de securitate și războiul hibrid rusesc",
+    "rezumat": "Primarul general consideră puțin probabil un război convențional direct între Rusia și NATO. Acesta avertizează însă că țările europene se confruntă cu o intensificare a agresiunilor hibride.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/politic/ce-a-spus-nicusor-dan-despre-posibilitatea-unui-razboi-intre-rusia-si-nato-fenomenul-care-ia-amploare-in-europa.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/02/171923/nicusor-dan.jpg?fm=jpg&q=80&fit=crop&crop=8192%2C5464%2C0%2C0&w=1280",
+    "data": "2026-12-03T09:11:33Z"
+  },
+  {
+    "titlu": "Avantajele sistemului de finanțare auto lease-to-own",
+    "rezumat": "Sistemul lease-to-own oferă o alternativă la creditul auto clasic prin plata unor rate lunare de utilizare. La finalul contractului, clientul are opțiunea de a achiziționa autoturismul.",
+    "sursa": "Profit.ro",
+    "regiune": "RO",
+    "link": "https://www.profit.ro/povesti-cu-profit/financiar/cum-functioneaza-lease-to-own-si-cand-merita-sa-alegi-aceasta-forma-de-finantare-23026481?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+    "imagine": "https://i0.1616.ro/media/2/2621/33210/23026481/1/lease-to-own-backlink.png?width=800",
+    "data": "2026-12-03T09:11:33Z"
+  },
+  {
+    "titlu": "Temperaturi extreme înregistrate în România în a cincea zi de ger",
+    "rezumat": "Vremea rece persistă în România, termometrele coborând până la -17 grade Celsius. Autoritățile monitorizează orașele cele mai afectate de acest val de frig neobișnuit.",
+    "sursa": "Antena 3 CNN",
+    "regiune": "RO",
+    "link": "https://www.antena3.ro/meteo/a-cincea-zi-de-ger-si-anomalii-termice-temperaturile-au-scazut-pana-la-17-c-dimineata-orasele-din-romania-unde-a-fost-cel-mai-frig-813551.html",
+    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/12/03/a-cincea-zi-de-ger-si-anomalii-termice-temperaturile-au-scazut-pana-la-17-c-dimineata-orasele-din-romania-unde-a-fost-cel-mai-frig-1124461.jpg",
+    "data": "2026-12-03T09:11:33Z"
+  },
+  {
+    "titlu": "Succes pentru sportivii brașoveni la Campionatul Național de Badminton",
+    "rezumat": "Juniorii de la ACS Kids Tâmpa Brașov au obținut zece medalii și un titlu național la simplu. Competiția s-a desfășurat recent la București, reunind sportivi de performanță din țară.",
+    "sursa": "BizBrașov",
+    "regiune": "RO",
+    "link": "https://bizbrasov.ro/2026/12/03/medalii-tilul-national-evolutie/",
+    "imagine": "https://bizbrasov.ro/wp-content/uploads/2026/12/10-medalii-si-titlul-national-la-simplu.jpeg",
+    "data": "2026-12-03T09:11:33Z"
+  },
+  {
+    "titlu": "Pierderi financiare în creștere pentru Aeroportul Internațional Sibiu",
+    "rezumat": "Aeroportul estimează pierderi de peste 4 milioane de lei din cauza scăderii numărului de pasageri. Ca urmare, conducerea instituției a decis amânarea mai multor investiții planificate.",
+    "sursa": "G4Media",
+    "regiune": "RO",
+    "link": "https://www.g4media.ro/terminal-nou-pasageri-mai-putini-aeroportul-sibiu-raporteaza-pierderi-in-crestere-si-amana-investitiile-pe-minus-cu-aproape-un-milion-de-euro.html",
+    "imagine": "https://www.g4media.ro/wp-content/uploads/2020/07/Aeroportul-Sibiu.jpg",
+    "data": "2026-12-03T09:11:33Z"
+  },
+  {
+    "titlu": "Siria refuză rambursarea împrumuturilor acordate de Rusia și Iran",
+    "rezumat": "Guvernul sirian a anunțat oficial că nu va mai returna creditele contractate în timpul regimului Bashar al-Assad. Decizia a fost comunicată de ministrul de finanțe în cadrul Consiliului Popular.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/rusia/siria-refuza-sa-i-intoarca-lui-putin-banii-imprumutati-de-fostul-dictator-bashar-al-assad-4063513",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYxMiUyRjE5JTJGMjE1MzgyNV8yMTUz/ODI1X3Byb2ZpbWVkaWEtMDg5MjIwNzkx/NC5qcGcmaGFzaD1kZWY4ZDIwZGMyNmM4ZWUyZmE1MDk0NzI2YTZiZTI5OA==.jpg",
+    "data": "2026-12-03T09:11:33Z"
+  },
+  {
+    "titlu": "România lansează noi inițiative europene pentru combaterea dezinformării în rândul tinerilor",
+    "rezumat": "Premierul Luca Niculescu a anunțat o colaborare extinsă cu Institutul Universitar European. Proiectul vizează dezvoltarea gândirii critice și combaterea fenomenului fake news printre tineri.",
+    "sursa": "Realitatea.net",
+    "regiune": "RO",
+    "link": "https://www.realitatea.net/stiri/politica/noua-miscare-a-premierului-luca-niculescu-pentru-tineri-ce-proiecte-europene-pregateste-romania-impotriva-fake-news-8ppokm",
+    "imagine": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/10/luca-niculescu-govro-MEYMnk.webp",
+    "data": "2026-12-03T09:11:33Z"
+  },
+  {
+    "titlu": "Droguri confiscate de polițiști în urma unor percheziții în Cahul",
+    "rezumat": "Oamenii legii au ridicat aproximativ două kilograme de substanțe narcotice din trei locații diferite. Trei persoane sunt cercetate pentru cultivarea și comercializarea drogurilor.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/video-perchezitii-in-raionul-cahul-politistii-au-gasit-aproape-doua-kilograme-de-droguri/",
+    "imagine": "https://realitatea.md/realitatea.md/wp-content/uploads/2026/12/DROGURI--750x420.jpg",
+    "data": "2026-12-03T09:11:33Z"
+  },
+  {
+    "titlu": "Republica Moldova se aliniază sancțiunilor UE impuse Rusiei și Belarusului",
+    "rezumat": "Ministerul Culturii a notificat operatorii media cu privire la implementarea restricțiilor impuse de Uniunea Europeană. Măsura vizează limitarea activității entităților aflate sub incidența sancțiunilor internaționale.",
+    "sursa": "Ziarul de Gardă",
+    "regiune": "MD",
+    "link": "https://www.zdg.md/stiri/furnizorii-si-distribuitorii-de-servicii-media-din-r-moldova-informati-despre-pregatirea-alinierii-la-sanctiunile-ue-impotriva-rusiei-ce-restrictii-sunt-prevazute/",
+    "imagine": "",
+    "data": "2026-12-03T09:11:33Z"
+  },
+  {
     "titlu": "Nicuşor Dan vizează un nou mandat de președinte al României",
     "rezumat": "Președintele Nicuşor Dan își exprimă intenția de a candida pentru un nou mandat, subliniind importanța stabilității țării. Acesta a menționat existența unor legături între Călin Georgescu și Federația Rusă.",
     "sursa": "News.ro",
@@ -4408,95 +4498,5 @@
     "link": "https://moldpres.md/rom/ue-1/ambasadoarea-iwona-piorko-despre-regiunea-transnistreana-si-aderarea-la-ue-rusia-nu-va-avea-drept-de-veto-asupra-deciziei-republicii-moldova",
     "imagine": "https://moldpres.md/uploads/0/images/large/990a848f8f3e33210195d64d3ffc574d_watermark-990a848f8f3e33210195d64d3ffc574d-dsc-5568-6adb36448489c_6b103e76ec9dd.jpg",
     "data": "2026-12-02T16:01:57Z"
-  },
-  {
-    "titlu": "Popeyes deschide Vineri al nouălea restaurant din București",
-    "rezumat": "Popeyes anunță că va inaugura vineri al nouălea restaurant din București mergând mai departe cu expansiunea în țară. Bucureștiul este al șaptelea oraș din România unde Popeyes își extinde prezența în 2026, după deschider...",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/popeyes-deschide-vineri-al-noualea-restaurant-din-bucuresti_1001155.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2025/12/Popeyes-web-118-of-241-630x420.jpg",
-    "data": "2026-12-02T16:01:57Z"
-  },
-  {
-    "titlu": "O echipă de top din Franța își alege antrenorul de pe o listă cu trei nume importante",
-    "rezumat": "Premier League și Ligue 1, două dintre cele mai puternice campionate de fotbal din lume, sunt transmise exclusiv în România pe VOYO.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/franta/o-echipa-de-top-din-franta-isi-alege-antrenorul-de-pe-o-lista-cu-trei-nume-importante.html",
-    "imagine": "https://www.sport.ro/img/2026/12/02/131809/regragui-2.jpg?fm=jpg&amp;q=80&amp;fit=crop&amp;crop=1024%2C683%2C0%2C0&amp;w=1280",
-    "data": "2026-12-02T16:01:57Z"
-  },
-  {
-    "titlu": "Fostul premier spaniol Pedro Sanchez, în colimatorul Gărzii Civile din Spania pentru un presupus amestec în dosarele judiciare care îi vizează pe apropiaţii săi",
-    "rezumat": "Garda civilă spaniolă care efectuează investigaţii privind un presupus grup în cadrul Partidului socialist suspectat de amestec în dosarele judiciare care îi vizează pe apropiaţii lui Pedro Sanchez cere anchetarea premie...",
-    "sursa": "G4Media",
-    "regiune": "RO",
-    "link": "https://www.g4media.ro/fostul-premier-spaniol-pedro-sanchez-in-colimatorul-garzii-civile-din-spania-pentru-un-presupus-amestec-in-dosarele-judiciare-care-ii-vizeaza-pe-apropiatii-sai.html",
-    "imagine": "https://www.g4media.ro/wp-content/uploads/2023/02/0496950d-8c39-4d3f-853f-261011367858-e1675960952711.jpg",
-    "data": "2026-12-02T16:01:57Z"
-  },
-  {
-    "titlu": "România cere la NATO capabilități suplimentare anti-dronă",
-    "rezumat": "Ministrul de Externe Dan Neculăescu a solicitat aliaților resurse pentru a combate mai eficient încălcările spațiului aerian. Oficialul a subliniat existența unor rezultate tangibile în descurajarea de la Marea Neagră.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/dan-neculaescu-inainte-de-reuniunea-ministrilor-de-externe-din-tarile-nato-solicitam-capabilitati-de-combatere-a-dronelor-4061787",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjIzJTJGMzAyNzYzMl8zMDI3/NjMyX2Rhbi1uZWN1bGFlc2N1LTIuanBn/Jmhhc2g9MmQ3NmNkMDliYjZiMTY2MGUwNTAwOGE2OTRkMTIyY2Q=.jpg",
-    "data": "2026-12-02T15:51:38Z"
-  },
-  {
-    "titlu": "Creșteri semnificative ale facturilor la energie din 2027",
-    "rezumat": "Românii aflați în regimul de Serviciu Universal vor plăti facturi mai mari la energie electrică începând cu 1 ianuarie 2027. Noile tarife comunicate de furnizori ajung până la pragul de 2,25 lei/kWh.",
-    "sursa": "BizBrașov",
-    "regiune": "RO",
-    "link": "https://bizbrasov.ro/2026/12/02/facturi-mai-mari-energia-electrica/",
-    "imagine": "https://bizbrasov.ro/wp-content/uploads/2026/12/Facturi-mai-mari-la-energia-electrica-din-1-ianuarie-2027.-Cine-este-vizat.jpg",
-    "data": "2026-12-02T15:51:38Z"
-  },
-  {
-    "titlu": "Reacția surprinzătoare a jucătorilor după o înțelegere cu Trump",
-    "rezumat": "Patronul unui club sportiv a ajuns la o înțelegere cu Donald Trump. Cu toate acestea, reacția sportivilor implicați a generat surprindere.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/baschet/patronul-a-batut-palma-cu-donald-trump-dar-reactia-jucatorilor-l-a-luat-prin-surprindere-4637691",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDYl/MkYwOSUyRjI3NzY4MTVfMjc3NjgxNV9D/YXB0dXJhLWRlLWVjcmFuLTIwMjYtMDYt/MDktMDgwNzIwLnBuZyZoYXNoPTIyMWNh/ZGU5ZjRkZGU1ODk2ZTg4OGI0ZDBlMTA5ZjY5.png",
-    "data": "2026-12-02T15:51:38Z"
-  },
-  {
-    "titlu": "Controverse privind extinderea procesului de vetting în justiție",
-    "rezumat": "Nemulțumirile legate de extinderea procesului de vetting continuă să crească în rândul magistraților. Judecătoria Centru subliniază că prioritatea este ca cetățenilor să li se facă dreptate.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/7fcdf6127581b9ee/revolta-pe-extinderea-vettingului-ia-amploare-judecatoria-centru-pentru-omul-care-isi-asteapta-dosarul-nu-conteaza-cate-comisii-ne-au-verificat-ci-daca-i-s-a-facut-dreptate.html?utm_source=rss&utm_medium=rss&utm_campaign=rss",
-    "imagine": "https://media.unimedia.info/unimedia/20261202171244/e51ee0f14d105cd51e68f33f4e50a5ec77b4e844a4ae83ff46b04b510886bab6.png",
-    "data": "2026-12-02T15:51:38Z"
-  },
-  {
-    "titlu": "SUA susțin dreptul Poloniei de a doborî rachete deasupra Ucrainei",
-    "rezumat": "Secretarul de stat american Marco Rubio a declarat că Polonia poate intercepta rachete deasupra Ucrainei dacă dorește acest lucru. Subiectul a fost dezbătut în contextul incidentelor recente cu rachete rusești.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/rubio-polonia-poate-sa-doboare-rachete-deasupra-ucrainei-daca-isi-doreste/",
-    "imagine": "https://realitatea.md/realitatea.md/wp-content/uploads/2025/06/Marco-Rubio-1-750x420.jpg",
-    "data": "2026-12-02T15:51:38Z"
-  },
-  {
-    "titlu": "Comisia Europeană lansează primul plan pentru femeile în cercetare",
-    "rezumat": "Executivul UE a adoptat o inițiativă destinată eliminării disparităților de gen în cercetare și inovație. Planul urmărește să sprijine femeile în transformarea ideilor în afaceri și brevete.",
-    "sursa": "G4Media",
-    "regiune": "RO",
-    "link": "https://www.g4media.ro/priimul-plan-de-actiune-pentru-sprijinirea-femeilor-in-cercetare-inovare-si-startup-uri-adoptat-de-comisia-europeana.html",
-    "imagine": "https://www.g4media.ro/wp-content/uploads/2022/03/30172298-403a-4e2b-a03b-fb45cea33d43-e1648041625861.jpg",
-    "data": "2026-12-02T15:51:38Z"
-  },
-  {
-    "titlu": "Andrea Pirlo este aproape de preluarea unei echipe cu români",
-    "rezumat": "Cunoscutul antrenor italian Andrea Pirlo se află în discuții avansate pentru a prelua o echipă la care evoluează un internațional român. Tehnicianul are mai multe opțiuni pentru viitorul său profesional.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/andrea-pirlo-pe-punctul-de-a-antrena-un-international-roman.html",
-    "imagine": "https://www.sport.ro/img/2025/07/25/083249/andrea-pirlo-getty-1.jpg?fm=jpg&amp;q=80&amp;fit=crop&amp;crop=1024%2C683%2C0%2C0&amp;w=1280",
-    "data": "2026-12-02T15:51:38Z"
   }
 ]
