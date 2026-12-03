@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Patru morți după un atac rusesc asupra unui mall din Kiev",
+    "rezumat": "O rachetă a lovit acoperișul unui centru comercial din cartierul Obolon, situat în nordul capitalei ucrainene. Atacul vine după mai multe zile de bombardamente sângeroase asupra orașului.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss",
+    "imagine": "",
+    "data": "2026-12-03T13:41:50Z"
+  },
+  {
+    "titlu": "Peste 300 de milioane de lei spălați prin firme din Republica Moldova",
+    "rezumat": "O schemă financiară complexă, derulată prin intermediul mai multor companii, ar fi funcționat timp de peste zece ani. Fondurile implicate provin din Uniunea Europeană.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/03/peste-300-de-milioane-de-lei-din-ue-spalati-prin-firme-din-moldova-schema-ar-fi-functionat-mai-bine-de-un-deceniu/313759",
+    "imagine": "https://tv8.md/resources/2026/03/25/6db21ddf-fc26-4cbf-a1fd-29623bd06aa7_PLAHOTNIUCPLAHAFULGER-4.webp",
+    "data": "2026-12-03T13:41:50Z"
+  },
+  {
+    "titlu": "Intervenția lui Gică Hagi în scandalul dintre Alibec și Sabău",
+    "rezumat": "Atacantul Denis Alibec a fost exclus din lotul Farului Constanța în urma unui conflict cu antrenorul Ioan Ovidiu Sabău. Situația a generat reacții puternice în fotbalul românesc.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/nu-a-putut-sta-deoparte-ce-i-a-spus-gica-hagi-lui-gica-popescu-sa-faca-in-scandalul-dintre-denis-alibec-si-ioan-ovidiu-sabau.html",
+    "imagine": "https://www.sport.ro/img/2026/12/03/133542/screenshot-2026-12-03-153446.png?fm=jpg&amp;q=80&amp;fit=crop&amp;crop=780%2C456%2C0%2C0&amp;w=1280",
+    "data": "2026-12-03T13:41:50Z"
+  },
+  {
+    "titlu": "Cum influențează inteligența artificială securitatea cibernetică globală",
+    "rezumat": "Specialiștii avertizează că tehnologiile bazate pe inteligență artificială transformă radical atât metodele de atac, cât și măsurile de apărare digitală. Vulnerabilitățile sistemelor conectate rămân o problemă majoră.",
+    "sursa": "Zona IT",
+    "regiune": "RO",
+    "link": "https://zonait.ro/podcast-analiza-scut-securitatea-cibernetica-ai/",
+    "imagine": "https://www.youtube.com/embed/d13ycTdWY7M",
+    "data": "2026-12-03T13:41:50Z"
+  },
+  {
     "titlu": "Horoscopul zilei de vineri, 4 decembrie 2026",
     "rezumat": "Finalul de săptămână aduce agitație și dorință de schimbare pentru nativi. Influențele astrale pot scoate la iveală nemulțumiri mai vechi în carieră și relații.",
     "sursa": "Realitatea.net",
@@ -33,24 +69,6 @@
     "regiune": "RO",
     "link": "https://observatornews.ro/sport/luciano-spalletti-noi-detalii-despre-relatia-cu-randal-kolo-muani-dupa-eliminarea-din-meciul-cu-como-674297.html",
     "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F3%2F674297%2Fjuventus-0c8ac42b.jpg",
-    "data": "2026-12-03T13:31:39Z"
-  },
-  {
-    "titlu": "Noi evenimente culturale și de design la Oradea",
-    "rezumat": "Oradea Heritage, Art Encounters și Facultatea de Arte continuă parteneriatul. Programul aduce în prim-plan perspective actuale asupra artei contemporane și arhitecturii.",
-    "sursa": "BIHOREANUL",
-    "regiune": "RO",
-    "link": "https://www.ebihoreanul.ro/stiri/oradea-heritage-art-encounters-si-facultatea-de-arte-continua-colaborarea-207044.html",
-    "imagine": "",
-    "data": "2026-12-03T13:31:39Z"
-  },
-  {
-    "titlu": "Acord de colaborare între Crucea Roșie din Moldova și Ucraina",
-    "rezumat": "Cele două organizații au semnat un Memorandum de Înțelegere. Parteneriatul vizează sprijinirea comunităților afectate și gestionarea eficientă a dezastrelor.",
-    "sursa": "Moldova.org",
-    "regiune": "MD",
-    "link": "https://www.moldova.org/crucea-rosie-din-moldova-si-crucea-rosie-ucraineana-au-semnat-un-acord-de-cooperare-pentru-dezvoltare-institutionala-pregatire-si-raspuns-la-dezastre-si-sprijinirea-comunitatilor/",
-    "imagine": "https://www.moldova.org/wp-content/uploads/2026/12/cover-CR.jpg",
     "data": "2026-12-03T13:31:39Z"
   },
   {
@@ -4478,24 +4496,6 @@
     "sursa": "Cotidianul",
     "regiune": "RO",
     "link": "https://www.cotidianul.ro/ministrul-florin-manole-anunt-privind-majorarea-pensiilor-termenul-limita-pentru-luarea-unei-decizii/",
-    "imagine": "",
-    "data": "2026-12-02T20:51:42Z"
-  },
-  {
-    "titlu": "Campanie națională de împădurire cu peste 4,5 milioane de puieți",
-    "rezumat": "Romsilva a demarat campania de toamnă, vizând regenerarea a peste 2.100 de hectare de pădure. Proiectul se concentrează cu precădere pe zonele de câmpie și pe Delta Dunării.",
-    "sursa": "Jurnalul Național",
-    "regiune": "RO",
-    "link": "https://jurnalul.ro/stiri/observator/romsilva-efectueaza-campanie-toamna-impaduriri-1050664.html",
-    "imagine": "https://jurnalul.ro/thumbs/landscape/2026/12/02/romsilva-efectueaza-campanie-toamna-impaduriri-19037706.jpg",
-    "data": "2026-12-02T20:51:42Z"
-  },
-  {
-    "titlu": "Schimbări politice majore în Găgăuzia după alegerile recente",
-    "rezumat": "Alegerea lui Alexandr Stoianoglo ca bașcan al Găgăuziei reprezintă un punct de cotitură în politica Republicii Moldova. Rezultatele electorale ar putea avea implicații strategice semnificative pentru regiune și Ucraina.",
-    "sursa": "Contributors",
-    "regiune": "RO",
-    "link": "https://www.contributors.ro/kremlinul-a-pierdut-republica-moldova-cum-au-devenit-alegerile-din-gagauzia-un-cutremur-pentru-rusia-si-agentii-sai/",
     "imagine": "",
     "data": "2026-12-02T20:51:42Z"
   }
