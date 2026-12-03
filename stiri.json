@@ -1,5 +1,50 @@
 [
   {
+    "titlu": "Prognoza meteo: Temperaturi scăzute înregistrate astăzi",
+    "rezumat": "Meteorologii anunță o scădere a valorilor termice pentru ziua de astăzi. Vremea va fi predominant rece la nivelul întregii țări.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/5384b56127d5e885/vreme-rece-astazi-ce-temperaturi-ne-promit-meteorologii.html?utm_source=rss&utm_medium=rss&utm_campaign=rss",
+    "imagine": "https://media.unimedia.info/unimedia/20230724180716/5d1315168372f6334806d531b51abbdf4a11623c41fca818c0d4d64b2aebe8a2.jpg",
+    "data": "2026-12-03T05:21:33Z"
+  },
+  {
+    "titlu": "Bad Bunny domină clasamentul Spotify în 2026",
+    "rezumat": "Artistul portorican Bad Bunny a ocupat primul loc pe Spotify în 2026. Acesta a acumulat peste 19,5 miliarde de ascultări pe platforma de streaming.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/entertainment/bad-bunny-din-nou-locul-1-pe-spotify-in-2026-cu-aproape-20-de-miliarde-de-ascultari-1922401803192026120723026187",
+    "imagine": "http://i0.1616.ro/media/2/2701/33647/23026187/1/bad-bunny.jpg?width=800",
+    "data": "2026-12-03T05:21:33Z"
+  },
+  {
+    "titlu": "Interesul pentru revenirea în țară depășește dorința de emigrare",
+    "rezumat": "Un studiu recent arată că numărul românilor din diaspora care vor să revină în țară este dublu față de cel al persoanelor care doresc să plece. Motivele principale invocate sunt legate de aspecte financiare și de stilul de viață.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/social/studiu-numarul-romanilor-din-diaspora-care-vor-sa-se-intoarca-in-tara-este-dublu-fata-de-al-celor-care-vor-sa-emigreze-4062589",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjMl/MkYwNCUyRjI3JTJGMTcxOTgxOF8xNzE5/ODE4X2NhbGR1cmEtZXh0cmVtYS1wcm9m/aW1lZGlhLmpwZyZoYXNoPTVmZjQ1ZmIyMWJiMWRlNmNiMjUzYjY3ODg2ZTE2YjUz.jpg",
+    "data": "2026-12-03T05:21:33Z"
+  },
+  {
+    "titlu": "Scurt istoric privind statutul Uniunii Scriitorilor din România",
+    "rezumat": "Articolul reamintește contextul înființării Societății Scriitorilor Români în 1908. Aceasta a primit ulterior statutul de utilitate publică din partea Parlamentului.",
+    "sursa": "Contributors",
+    "regiune": "RO",
+    "link": "https://www.contributors.ro/de-ce-nu-suntem-lasati-in-pace-apel-catre-autoritatile-centrale-ale-statului-roman/",
+    "imagine": "https://www.contributors.ro/wp-content/uploads/2026/12/Casa-Vernescu-860x558-1.webp",
+    "data": "2026-12-03T05:21:33Z"
+  },
+  {
+    "titlu": "Compania Orizon lansează servicii de securitate cibernetică în România",
+    "rezumat": "Furnizorul european Orizon intră pe piața locală cu o platformă specializată în soluții de securitate informatică. Serviciile sunt destinate consolidării protecției digitale în România.",
+    "sursa": "Ziarul Financiar",
+    "regiune": "RO",
+    "link": "https://www.zf.ro/info/cybersecurity-orizon-intra-pe-piata-din-romania-cu-o-platforma-europeana-de-servicii-de-securitate-cibernetica-23294061",
+    "imagine": "https://storage0.dms.mpinteractiv.ro/media/401/781/10686/23294061/1/197-syneto-corporativas-felguera-fotografo.jpg?width=700",
+    "data": "2026-12-03T05:21:33Z"
+  },
+  {
     "titlu": "Dificultăți în formarea unei noi coaliții guvernamentale în Israel",
     "rezumat": "Eforturile lui Gadi Eisenkot de a înlătura guvernul Netanyahu sunt îngreunate de retragerea sprijinului din partea lui Naftali Bennett. Această revoltă internă pune sub semnul întrebării stabilitatea noii alianțe politice.",
     "sursa": "Aktual24",
@@ -4452,51 +4497,6 @@
     "regiune": "MD",
     "link": "https://tv8.md/2026/12/02/compensatiile-la-energie-ar-putea-ramane-neschimbate-chiar-daca-tarifele-vor-creste-cat-de-mare-va-fi-ajutorul-de-la-stat/313689",
     "imagine": "https://tv8.md/resources/2025/11/03/28821d4b-4d59-4f8e-a2df-13cfb17f45d6_facturibanienergocomcompensatiicomunalelei-14.webp",
-    "data": "2026-12-02T12:51:41Z"
-  },
-  {
-    "titlu": "România solicită noi fonduri europene pentru înarmare",
-    "rezumat": "Guvernul intenționează să acceseze 2,6 miliarde de euro prin programul european SAFE. Aceste împrumuturi suplimentare vizează consolidarea capabilităților de apărare.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/romania-vrea-sa-contracteze-imprumuturi-suplimentare-de-26-miliarde-de-euro-din-controversatul-program-safe-pe-langa-cele-aproape-17-miliarde-de-euro-anuntul-oficial-al-comisiei-europene-21080045",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/06/safe-3-jpg-1280x720.jpeg",
-    "data": "2026-12-02T12:51:41Z"
-  },
-  {
-    "titlu": "Probleme financiare grave la un club din SuperLigă",
-    "rezumat": "Jucătorii unei echipe din campionatul național de fotbal sunt neplătiți de mai multe luni. Situația a generat reacții de uimire în spațiul public.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/cupa-romaniei/radu-naum-a-ramas-masca-cand-a-auzit-ca-jucatorii-unui-club-din-superliga-sunt-neplatiti-de-luni-de-zile-4637407",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDQl/MkYxNiUyRjI2ODcwOTJfMjY4NzA5Ml9y/YWR1LW5hdW0ucG5nJmhhc2g9Yzg0ZmQx/NTJmNjZlZDAxMmFiNGU4YzEyNmM4NTRiMTI=.png",
-    "data": "2026-12-02T12:51:41Z"
-  },
-  {
-    "titlu": "Nouă inițiativă europeană pentru protecția cercetătorilor și mobilitate",
-    "rezumat": "Comisia Europeană propune o lege pentru simplificarea recunoașterii titlurilor doctorale. Măsura urmărește și protejarea cercetătorilor împotriva hărțuirii și abuzurilor.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/protectie-legala-pentru-cercetatori-in-fata-hartuirii-abuzurilor-sau-dezinformarii-simplificarea-procedurilor-de-recunoastere-a-titlurilor-de-doctor-prevederi-intr-un-nou-proiect-de-lege-europeana/",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2020/12/cercetare-CE-150x150.jpg",
-    "data": "2026-12-02T12:51:41Z"
-  },
-  {
-    "titlu": "Tunelul Momaia se deschide joi, facilitând traficul pe autostradă",
-    "rezumat": "Circulația prin primul tunel forat de autostradă din România va fi deschisă publicului. Astfel, se va putea circula neîntrerupt pe 150 km între București și Tigveni.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/cristian-pistol-cnair-circulatia-tunelul-curtea-arges-momaia-deschide-joi-3-decembrie-maine-circula-neintrerupt-autostrada-bucuresti-pana-tigveni-aproximativ-150-km-1922404602482026121423024590",
-    "imagine": "http://i0.1616.ro/media/2/2701/33613/23024590/1/cnair.jpg?width=800",
-    "data": "2026-12-02T12:51:41Z"
-  },
-  {
-    "titlu": "NVIDIA, investigată de autoritățile SUA pentru exporturi către China",
-    "rezumat": "Autoritățile americane anchetează posibile exporturi ilegale de cipuri performante către piața chineză. Compania NVIDIA este vizată în cadrul acestui efort de control.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/internet/tech-news/nvidia-in-vizorul-unei-anchete-a-autoritatilor-americane-privind-exportul-ilegal-de-cipuri-spre-china-19290668/",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/01/profimedia-1063990086-e1772086010788.jpg",
     "data": "2026-12-02T12:51:41Z"
   }
 ]
