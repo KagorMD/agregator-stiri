@@ -91,7 +91,12 @@ SURSE_RSS = [
     {"nume": "Realitatea.md", "url": "https://realitatea.md/feed/", "regiune": "MD"},
     {"nume": "Jurnal TV", "url": "https://www.jurnaltv.md/rss/ro/all", "regiune": "MD"},
     {"nume": "Moldpres", "url": "https://moldpres.md/config/rss.php?lang=rom", "regiune": "MD"},
-    {"nume": "Moldpres Sinteză", "url": "https://moldpres.md/rssSinteza.php?lang=rom", "regiune": "MD"}
+    {"nume": "Moldpres Sinteză", "url": "https://moldpres.md/rssSinteza.php?lang=rom", "regiune": "MD"},
+
+    # --- INTERNAȚIONALE ---
+    {"nume": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "regiune": "INT"},
+    {"nume": "Reuters / Euronews", "url": "https://www.euronews.com/rss?level=vertical&name=news", "regiune": "INT"},
+    {"nume": "DW World", "url": "https://rss.dw.com/xml/rss-en-world", "regiune": "INT"}
 ]
 
 FISIER_STIRI = "stiri.json"
@@ -339,7 +344,7 @@ def formateaza_data_ssr(valoare_data):
 def construieste_card_html(stire):
     sursa = html.escape(str(stire.get("sursa") or "Sursă"))
     regiune_raw = str(stire.get("regiune") or "RO").upper()
-    regiune = html.escape(regiune_raw if regiune_raw in ("RO", "MD") else "RO", quote=True)
+    regiune = html.escape(regiune_raw if regiune_raw in ("RO", "MD", "INT") else "RO", quote=True)
     titlu = html.escape(str(stire.get("titlu") or ""))
     
     rezumat = html.escape(str(stire.get("rezumat") or ""))
