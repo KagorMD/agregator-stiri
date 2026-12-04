@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "De ce afișează rețelele sociale comentarii diferite pentru fiecare utilizator",
+    "rezumat": "Algoritmii platformelor precum Facebook și Instagram personalizează secțiunea de comentarii pentru fiecare utilizator în parte. Această practică ridică semne de întrebare privind impactul asupra percepției publice și a dezbaterilor online.",
+    "sursa": "BBC Tehnologie",
+    "regiune": "INT",
+    "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+    "imagine": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg",
+    "data": "2026-12-04T01:02:05Z"
+  },
+  {
+    "titlu": "Criză umanitară amplificată de inundații în Fâșia Gaza",
+    "rezumat": "Ploile torențiale și vântul puternic au afectat peste 2.800 de adăposturi din Gaza, lăsând mii de familii în suferință. Organizația Națiunilor Unite solicită Israelului permiterea imediată a ajutoarelor de urgență.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/video/2026/12/04/gaza-thousands-of-families-battle-floodwaters-as-humanitarian-crisis-deepens",
+    "imagine": "",
+    "data": "2026-12-04T01:02:05Z"
+  },
+  {
     "titlu": "Scandal între Ilie Năstase și soția sa, Ioana, la Mamaia",
     "rezumat": "Fostul tenismen Ilie Năstase și soția sa, Ioana, au fost protagoniștii unui conflict în fața unui bloc din stațiunea Mamaia. Sportivul i-ar fi reproșat partenerului de viață o presupusă infidelitate.",
     "sursa": "Libertatea",
@@ -4479,24 +4497,6 @@
     "regiune": "MD",
     "link": "https://unimedia.info/ro/news/f0100fd09938d873/vaccinul-care-protejeaza-impotriva-gripei-si-covid-19-administrat-in-premiera-mondiala-cine-il-poate-primi.html?utm_source=rss&utm_medium=rss&utm_campaign=rss",
     "imagine": "https://media.unimedia.info/unimedia/20261203121248/13610622759f0393145c247a19ca66f114b19d6f7dc9266903bc7dfa58d59344.png",
-    "data": "2026-12-03T11:01:35Z"
-  },
-  {
-    "titlu": "Copil cu origini moldovenești, învingător într-o competiție mondială de matematică",
-    "rezumat": "Un elev de origine moldovenească a câștigat o prestigioasă competiție internațională de matematică. La eveniment au participat peste 10.000 de concurenți din 120 de țări.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/life-entertaiment/un-copil-cu-origini-moldovenesti-a-uimit-lumea-matematicii-a-castigat-o-competitie-la-care-au-participat-10-000-de-concurenti-23853771",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/copil-1024x576.webp",
-    "data": "2026-12-03T11:01:35Z"
-  },
-  {
-    "titlu": "Mii de moldoveni au primit refuz de intrare în spațiul Schengen",
-    "rezumat": "Aproximativ 1700 de cetățeni ai Republicii Moldova au fost refuzați la granițele spațiului Schengen în primul trimestru din 2026. Aceștia se clasează pe locul trei în topul naționalităților respinse, după ucraineni și albanezi.",
-    "sursa": "Ziarul de Gardă",
-    "regiune": "MD",
-    "link": "https://www.zdg.md/stiri/stiri-sociale/moldovenii-printre-cetatenii-carora-le-a-fost-refuzat-accesul-in-spatiul-schengen-cetatenii-ucraineni-au-constituit-cel-mai-numeros-grup/",
-    "imagine": "",
     "data": "2026-12-03T11:01:35Z"
   }
 ]
