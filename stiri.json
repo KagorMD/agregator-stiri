@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Explozie la un centru nuclear rus, soldată cu morți",
+    "rezumat": "Cinque persoane și-au pierdut viața în urma unei explozii produse la un centru rus de cercetare și dezvoltare a armelor nucleare. Autoritățile locale au dat asigurări că incidentul nu reprezintă nicio amenințare pentru populație.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+    "imagine": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
+    "data": "2026-12-04T20:11:33Z"
+  },
+  {
+    "titlu": "Șeful Nvidia ar fi avut acces la secrete nucleare SUA",
+    "rezumat": "Jensen Huang, directorul general al companiei Nvidia, a deținut timp de mai mulți ani o autorizație specială de securitate. Aceasta i-a permis accesul la informații strict secrete referitoare la programul nuclear american.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/international/raport-seful-nvidia-ar-fi-avut-acces-la-informatii-secrete-despre-programul-nuclear-al-sua.html",
+    "imagine": "https://stirileprotv.ro/img/2026/11/25/183317/jensen-huang-afp-000-d8d42ke.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C682%2C0%2C0&w=1280",
+    "data": "2026-12-04T20:11:33Z"
+  },
+  {
+    "titlu": "Atacuri nocturne cu drone asupra orașului Kiev",
+    "rezumat": "Mai multe persoane au fost rănite în urma unui atac rus care a lovit zona centrală a capitalei Ucrainei. O clădire administrativă a fost avariată, iar autoritățile locale intervin la fața locului.",
+    "sursa": "Ziarul de Gardă",
+    "regiune": "MD",
+    "link": "https://www.zdg.md/stiri/live-text-mai-multe-persoane-au-fost-ranite-in-urma-atacurilor-asupra-orasului-kiev-un-baiat-de-15-ani-se-afla-in-stare-grava-razboi-in-ucraina-ziua-1745/",
+    "imagine": "",
+    "data": "2026-12-04T20:11:33Z"
+  },
+  {
+    "titlu": "Rețea de sabotaj rusă destructurată de Ucraina și Polonia",
+    "rezumat": "Autoritățile din Ucraina și Polonia au destrămat o rețea de sabotaj coordonată de Moscova, activă în UE și Ucraina. Aceasta ar fi responsabilă pentru otrăvirea a 13 militari ucraineni.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/retea-de-sabotaj-coordonata-de-rusia-destructurata-de-ucraina-si-polonia-13-militari-ucraineni-otraviti/",
+    "imagine": "https://realitatea.md/realitatea.md/wp-content/uploads/2026/12/militari-ucraineni-750x420.webp",
+    "data": "2026-12-04T20:11:33Z"
+  },
+  {
+    "titlu": "FCSB s-a impus fără probleme pe terenul Farului",
+    "rezumat": "Partida dintre Farul Constanța și FCSB, contând pentru etapa a 18-a din SuperLigă, s-a încheiat cu victoria clară a oaspeților, scor 0-2. Campionatul intern programează noi confruntări importante în această rundă.",
+    "sursa": "iAMsport.ro",
+    "regiune": "RO",
+    "link": "https://iamsport.ro/fotbal/superliga/farul-constanta-fcsb-0-2-ros-albastrii-victorie-facila-la-malul-marii-id63302.html",
+    "imagine": "https://iamsport.ro/img.php?u=https%3A%2F%2Fiamsport.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F4%2F63302%2F17964110770bc32ff6.jpg&w=600",
+    "data": "2026-12-04T20:11:33Z"
+  },
+  {
+    "titlu": "Turcia se opune taxării emisiilor din transportul maritim",
+    "rezumat": "Planul de un deceniu pentru taxarea emisiilor maritime riscă să eșueze la Londra, în urma presiunilor venite din partea Statelor Unite. Turcia se numără printre statele care amenință să blocheze măsurile de reducere a gazelor cu efect de seră.",
+    "sursa": "The Guardian Natură",
+    "regiune": "INT",
+    "link": "https://www.theguardian.com/environment/2026/dec/04/turkey-global-shipping-carbon-levy",
+    "imagine": "https://i.guim.co.uk/img/media/3727fa6cbc66c1bc90105fc4e3c6ecedb3f2066f/0_0_3248_2599/master/3248.jpg?width=140&quality=85&auto=format&fit=max&s=744bc6b5ce68780f130d6febf96ef9b3",
+    "data": "2026-12-04T20:11:33Z"
+  },
+  {
+    "titlu": "Reacția lui Juri Cisotti după meciul cu Farul",
+    "rezumat": "Juri Cisotti a oferit două pase decisive în partida în care FCSB s-a impus cu 2-0 pe terenul celor de la Farul Constanța. Meciul a marcat deschiderea etapei a 18-a din Superligă.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/ce-a-spus-juri-cisotti-dupa-ce-a-dat-doua-pase-decisive-in-farul-fcsb.html",
+    "imagine": "https://www.sport.ro/img/2026/02/05/165859/cisotti-copy.jpg?fm=jpg&amp;q=80&amp;fit=crop&amp;crop=4155%2C2437%2C0%2C0&amp;w=1280",
+    "data": "2026-12-04T20:11:33Z"
+  },
+  {
+    "titlu": "Bănci publice europene investesc în infrastructura de apărare",
+    "rezumat": "Șase bănci publice din Uniunea Europeană, printre care și Banca Europeană de Investiții, pregătesc fonduri de cel puțin 500 de milioane de euro. Banii vor fi direcționați către dezvoltarea infrastructurii de apărare.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/externe/sase-banci-publice-europene-pregatesc-fonduri-de-500-de-milioane-de-euro-pentru-infrastructura-de-aparare-23854519",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/hq_eib.jpeg",
+    "data": "2026-12-04T20:11:33Z"
+  },
+  {
+    "titlu": "Povestea impresionantă a campioanei de squash din Pakistan",
+    "rezumat": "Sana Bahadar, cea mai bine cotată jucătoare de squash din Pakistan, demonstrează că deficiențele de auz și vorbire nu reprezintă un obstacol în calea succesului. Sportiva își transformă provocările în puncte forte pe teren.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/pakistani-female-squash-star-turn-your-deafness-into-a?traffic_source=rss",
+    "imagine": "",
+    "data": "2026-12-04T20:11:33Z"
+  },
+  {
+    "titlu": "Vreme rece, ninsori slabe și ghețuș pe drumuri în weekend",
+    "rezumat": "Meteorologii prognozează ninsori slabe și ghețuș pe drumurile din Republica Moldova pentru sfârșitul de săptămână. Temperaturile diurne vor coborî până la valori de minus 7 grade Celsius.",
+    "sursa": "Moldpres",
+    "regiune": "MD",
+    "link": "https://moldpres.md/rom/societate/ninsori-slabe-si-ghetus-pe-drumuri-prognozate-pentru-zilele-de-odihna-temperaturile-vor-cobori-pana-la-7-grade",
+    "imagine": "https://moldpres.md/uploads/0/images/large/watermark_990a848f8f3e33210195d64d3ffc574d_dsc-757120260126-ghe_____________-_-__________6b131b22e7958.jpg",
+    "data": "2026-12-04T20:11:33Z"
+  },
+  {
     "titlu": "Olguța Vasilescu critică majorarea taxelor locale decisă de Guvern",
     "rezumat": "Primarul Craiovei, Olguța Vasilescu, a calificat drept o surpriză neplăcută decizia Guvernului de a crește taxele și impozitele locale în funcție de inflație. Edilul susține că măsura afectează negativ bugetele comunităților locale.",
     "sursa": "Observator News",
@@ -4408,95 +4498,5 @@
     "link": "https://www.libertatea.ro/stiri/alerta-de-cod-violet-in-bucuresti-dupa-ce-sute-de-senzori-au-inregistrat-un-nivel-critic-de-poluare-cu-risc-pentru-sanatatea-tuturor-ny04ryg",
     "imagine": "https://ocdn.eu/pulscms-transforms/1/lUnktkpTURBXy9hMzc0MWVlOGUwYjkwMzc1NzU5YjA2YTA1ZmM1M2VmMC5qcGeRlQMAB80EsM0Cow",
     "data": "2026-12-04T09:11:53Z"
-  },
-  {
-    "titlu": "Zeci de persoane rănite pe polei; apel urgent la 112",
-    "rezumat": "Peste 90 de oameni au avut nevoie de îngrijiri medicale după ce au căzut pe gheață. Serviciul 112 îndeamnă cetățenii să evite deplasările inutile și să nu sune pentru prognoza meteo.",
-    "sursa": "NewsMaker",
-    "regiune": "MD",
-    "link": "https://newsmaker.md/ro/peste-90-de-persoane-au-solicitat-ajutor-medical-dup%c4%83-ce-au-c%c4%83zut-pe-ghea%c8%9b%c4%83-serviciul-112-cere-s%c4%83-nu-fie-apelat-pentru-prognoza-meteo",
-    "imagine": "",
-    "data": "2026-12-04T09:11:53Z"
-  },
-  {
-    "titlu": "Accident rutier grav la Grigoriopol din cauza ghețușului",
-    "rezumat": "Două autovehicule s-au ciocnit frontal din cauza poleiului de pe carosabil. În urma impactului violent, trei persoane au fost transportate la spital.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/04/accident-violent-la-grigoriopol-doua-automobile-s-au-lovit-frontal-din-cauza-ghetusului-trei-persoane-la-spital/313807",
-    "imagine": "https://tv8.md/resources/2026/12/04/a9c80259-d008-44cb-9d34-581ef6d53bd2_accidentgrigoriopol.webp",
-    "data": "2026-12-04T09:11:53Z"
-  },
-  {
-    "titlu": "Șomajul ridicat afectează grav tinerii din Republica Moldova",
-    "rezumat": "Forța de muncă din Republica Moldova a ajuns la aproape un milion de persoane în trimestrul al treilea. Aproximativ 30% dintre tinerii activi de pe piața muncii nu au un loc de muncă.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/tinerii-din-moldova-cei-mai-afectati-de-somaj-aproape-30-dintre-cei-activi-nu-au-un-loc-de-munca/",
-    "imagine": "https://realitatea.md/realitatea.md/wp-content/uploads/2024/10/Oameni-750x420.jpg",
-    "data": "2026-12-04T09:11:53Z"
-  },
-  {
-    "titlu": "Crucea Roșie din Moldova și Ucraina își unesc eforturile",
-    "rezumat": "Organizațiile de Cruce Roșie din cele două țări au semnat un memorandum de înțelegere. Acordul vizează sprijinirea comunităților vulnerabile și îmbunătățirea intervențiilor în caz de dezastre.",
-    "sursa": "Moldova.org",
-    "regiune": "MD",
-    "link": "https://www.moldova.org/crucea-rosie-din-moldova-si-crucea-rosie-ucraineana-au-semnat-un-acord-de-cooperare-pentru-dezvoltare-institutionala-pregatire-si-raspuns-la-dezastre-si-sprijinirea-comunitatilor/",
-    "imagine": "https://www.moldova.org/wp-content/uploads/2026/12/cover-CR.jpg",
-    "data": "2026-12-04T09:11:53Z"
-  },
-  {
-    "titlu": "Nicolae Stanciu, inclus într-o top negativ al transferurilor",
-    "rezumat": "Mijlocașul echipei naționale a României, Nicolae Stanciu, a fost nominalizat nefericit drept unul dintre cele mai slabe transferuri ale sezonului.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/stranieri/nicolae-stanciu-nominalizat-la-titlul-de-cel-mai-slab-transfer-al-sezonului.html",
-    "imagine": "https://www.sport.ro/img/2025/10/17/140503/nicolae-stanciu-genoa.jpg?fm=jpg&amp;q=80&amp;fit=crop&amp;crop=5560%2C3335%2C0%2C0&amp;w=1280",
-    "data": "2026-12-04T09:11:53Z"
-  },
-  {
-    "titlu": "Irina Vlah critică actuala guvernare pentru nivelul de trai",
-    "rezumat": "Politicianul Irina Vlah pune sub semnul întrebării eficiența actualei puteri. Aceasta susține că, în ciuda sprijinului extern, cetățenii se confruntă cu un nivel de trai tot mai scăzut.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/1196e990370dd885/video-irina-vlah-guvernarea-pas-are-sustinerea-europenilor-dar-de-ce-oamenii-traiesc-mai-rau.html?utm_source=rss&utm_medium=rss&utm_campaign=rss",
-    "imagine": "https://media.unimedia.info/unimedia/2026120411120/025c3e0dc60dc5bc829b6b5aa71ebd2feec35cfa75a4ad32992c13900193750b",
-    "data": "2026-12-04T09:11:53Z"
-  },
-  {
-    "titlu": "Mașinăria de propagandă a Rusiei își intensifică dezinformarea",
-    "rezumat": "Aparatul de propagandă al Kremlinului mizează pe tactici agresive de manipulare. Experții avertizează că o parte a publicului rămâne complet impermeabilă la argumente raționale.",
-    "sursa": "Republica",
-    "regiune": "RO",
-    "link": "https://republica.ro/rusia-apasa-pedala-dezinformarii-putin-stie-ca-exista-oameni-care-refuza-sa-gandeasca-si-cred-orice",
-    "imagine": "https://assets.republica.ro/20260923/1280x0/vladimir-putin-la-vot.jpg",
-    "data": "2026-12-04T09:11:53Z"
-  },
-  {
-    "titlu": "Incendiu la un centru nuclear din Rusia: cinci morți",
-    "rezumat": "Un incendiu izbucnit pe o platformă industrială din centrul de cercetare nucleară de la Sarov s-a soldat cu cinci decese. Autoritățile ruse dau asigurări că instalațiile cu materiale fisionabile nu au fost afectate și că radiațiile sunt în limite normale.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/extern/accident-la-un-centru-nuclear-din-rusia-5-morti-rusii-vorbesc-despre-un-incident-cu-consecinte-grave-674371.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F4%2F674371%2Fwhatsapp-image-2026-12-04-at-10-48-07-86bad94f.jpeg",
-    "data": "2026-12-04T09:01:28Z"
-  },
-  {
-    "titlu": "Suspect reținut pentru viol la Dispensarul de Narcologie",
-    "rezumat": "O tânără de 21 de ani, internată pentru scurt timp la Dispensarul de Narcologie din Chișinău, ar fi fost agresată sexual de un infirmier. Suspectul a fost reținut de autorități în urma plângerii depuse.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/0601d0b6ca0da983/caz-grav-la-dispensarul-de-narcologie-din-capitala-o-tanara-de-21-de-ani-internata-pentru-o-zi-in-spital-ar-fi-fost-violata-de-un-infirmier-suspectul-arestat.html?utm_source=rss&utm_medium=rss&utm_campaign=rss",
-    "imagine": "https://media.unimedia.info/unimedia/20261204101248/0532e114684ad8bfa6bd479401e05a25c99c4a2bf43a50455d3c75ad57a7a1ec.png",
-    "data": "2026-12-04T09:01:28Z"
-  },
-  {
-    "titlu": "Anchetă la spitalele de psihiatrie după nereguli grave",
-    "rezumat": "Mai multe cadavre au fost descoperite pe teritoriul spitalului depsihiatrie de la Costiujeni, în paralel cu acuzații de violență sexuală la un dispensar. Ministerul Sănătății a reacționat la aceste dezvăluiri apărute în spațiul public.",
-    "sursa": "NewsMaker",
-    "regiune": "MD",
-    "link": "https://newsmaker.md/ro/cinci-cadavre-pe-teritoriul-spitalului-de-la-costiujeni-%c8%99i-acuza%c8%9bii-de-violen%c8%9b%c4%83-sexual%c4%83-asupra-unei-paciente-la-dispensarul-narcologic-reac%c8%9bia-ministerului-s%c4%83n",
-    "imagine": "",
-    "data": "2026-12-04T09:01:28Z"
   }
 ]
