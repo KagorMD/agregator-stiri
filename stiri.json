@@ -1,5 +1,50 @@
 [
   {
+    "titlu": "Incident la un centru de cercetare nucleară din regiunea Nijni Novgorod",
+    "rezumat": "Autoritățile ruse au raportat un incident tehnic petrecut joi seară în timpul unor lucrări de rutină. Evenimentul a avut loc la un centru de cercetare nucleară situat la aproximativ 400 de kilometri de Moscova.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/alerta-nucleara-in-rusia-incident-grav-la-400-de-kilometri-de-moscova-la-un-centru-de-cercetare-nucleara-din-regiunea-nijni-novgorod_1001697.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/nuclear-675849345867-708x420.jpg",
+    "data": "2026-12-04T08:01:29Z"
+  },
+  {
+    "titlu": "Condiții meteo dificile pe drumurile din Republica Moldova",
+    "rezumat": "Ghețușul a creat probleme în trafic, forțând autoritățile să restricționeze temporar circulația camioanelor pe anumite trasee. Echipele de salvare au intervenit în numeroase situații pentru a acorda asistență șoferilor blocați.",
+    "sursa": "NewsMaker",
+    "regiune": "MD",
+    "link": "https://newsmaker.md/ro/ghe%c8%9bu%c8%99-pe-drumurile-din-republica-moldova-ma%c8%99ini-care-au-derapat-sau-au-r%c4%83mas-blocate",
+    "imagine": "",
+    "data": "2026-12-04T08:01:29Z"
+  },
+  {
+    "titlu": "Alexandru Mitriță a luat o decizie finală privind interesul celor de la FCSB",
+    "rezumat": "Fotbalistul Alexandru Mitriță a anunțat care este alegerea sa în contextul speculațiilor privind un transfer la formația FCSB.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/liga-1/gata-dorit-de-fcsb-alexandru-mitrita-si-a-anuntat-decizia-4640385",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI1JTJGMDgl/MkYxMCUyRjIzMjUzOTFfMjMyNTM5MV9t/aXRyaXRhLnBuZyZoYXNoPWFmNWZiYWMwYmIwNTdmNzljZDJlOTVlYjBlMWQyNzY1.png",
+    "data": "2026-12-04T08:01:29Z"
+  },
+  {
+    "titlu": "Efectele postului intermitent asupra funcțiilor cognitive",
+    "rezumat": "O analiză amplă publicată în Psychological Bulletin arată că postul pe termen scurt nu afectează memoria sau concentrarea adulților sănătoși. Studiul a agregat date din 71 de cercetări pentru a evalua impactul asupra creierului.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/stiinta/cum-afecteaza-postul-intermitent-creierul-ce-arata-o-ampla-analiza-pe-71-de-studii-despre-concentrare-si-memorie-19290639/",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/pexels-maddyfreddie-39129713.jpg",
+    "data": "2026-12-04T08:01:29Z"
+  },
+  {
+    "titlu": "Controverse privind candidatura unui diplomat din Emirate la șefia ONU",
+    "rezumat": "Lana Nusseibeh, diplomatul emirat vizat de acuzații privind negarea crimelor de război din Sudan, candidează pentru funcția de Secretar General al ONU. Există semne de întrebare privind imparțialitatea acesteia în raport cu interesele statului său.",
+    "sursa": "DW World",
+    "regiune": "INT",
+    "link": "https://www.dw.com/en/will-uae-diplomat-accused-of-denying-war-crimes-be-un-s-next-boss/a-80133156?maca=en-rss-en-world-4025-xml-mrss",
+    "imagine": "",
+    "data": "2026-12-04T08:01:29Z"
+  },
+  {
     "titlu": "Intervenție de urgență pentru salvarea unei persoane căzute în Dâmbovița",
     "rezumat": "Pompierii intervin pe Splaiul Independenței din Capitală, în apropierea Facultății de Medicină, pentru a extrage o persoană căzută în râul Dâmbovița.",
     "sursa": "DCNews",
@@ -60,15 +105,6 @@
     "regiune": "RO",
     "link": "https://jurnalul.ro/auto/legislatie-auto-normele-hibride-plug-in-amanate-1051162.html",
     "imagine": "https://jurnalul.ro/thumbs/landscape/2026/12/04/legislatie-auto-normele-hibride-plug-in-amanate-19038508.png",
-    "data": "2026-12-04T07:51:31Z"
-  },
-  {
-    "titlu": "Avantajele colaborării public-private în administrarea utilităților publice",
-    "rezumat": "Concesiunea serviciilor de apă și canalizare din București ilustrează succesul unui parteneriat pe termen lung între stat și mediul privat. Aceste proiecte reprezintă un model ideal pentru eficiența administrativă.",
-    "sursa": "Cotidianul",
-    "regiune": "RO",
-    "link": "https://www.cotidianul.ro/de-ce-utilitatile-publice-pot-fi-terenul-ideal-pentru-proiecte-de-tip-public-privat/",
-    "imagine": "",
     "data": "2026-12-04T07:51:31Z"
   },
   {
@@ -4462,41 +4498,5 @@
     "link": "https://startupcafe.ro/lantul-romanesc-de-restaurante-mesopotamia-a-ajuns-la-90-de-unitati-in-romania-si-ungaria-fara-franciza-111260",
     "imagine": "",
     "data": "2026-12-03T14:41:37Z"
-  },
-  {
-    "titlu": "Prețurile actuale pentru lăzile frigorifice cu consum redus de energie",
-    "rezumat": "O ladă frigorifică mică, de până la 100 de litri, costă între 600 și 650 de lei. Modelele mai mari, de aproximativ 200 de litri și dotate cu tehnologii moderne, ajung să coste între 900 și 1.800 de lei.",
-    "sursa": "BIHOREANUL",
-    "regiune": "RO",
-    "link": "https://www.ebihoreanul.ro/stiri/cat-costa-o-lada-frigorifica-cu-consum-mic-207066.html",
-    "imagine": "",
-    "data": "2026-12-03T14:41:37Z"
-  },
-  {
-    "titlu": "Psihologul Radu Leca, despre cazurile recente de autoincendiere",
-    "rezumat": "Psihologul Radu Leca explică impactul suferinței asupra deciziilor extreme. Specialistul analizează semnalele de ajutor transmise de persoanele vulnerabile.",
-    "sursa": "DCNews",
-    "regiune": "RO",
-    "link": "https://www.dcnews.ro/doua-persoane-varsta-dat-foc-aceeasi-zi-psihologul-radu-leca_1100364.html",
-    "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/12/03/doua-persoane-varsta-dat-foc-aceeasi-zi-psihologul-radu-leca-5473377.jpg",
-    "data": "2026-12-03T14:31:35Z"
-  },
-  {
-    "titlu": "Andrius Kubilius: Lipsa înarmării poate costa mai mult decât războiul",
-    "rezumat": "Comisarul european pentru Apărare subliniază necesitatea unor investiții masive în securitate. Pentru România, provocarea majoră rămâne echilibrul între cheltuielile militare și deficitul bugetar.",
-    "sursa": "Realitatea.net",
-    "regiune": "RO",
-    "link": "https://www.realitatea.net/stiri/extern/exclusiv-comisarul-european-pentru-aparare-andrius-kubilius-lipsa-inarmarii-poate-costa-mai-mult-decat-razboiul-07iduf",
-    "imagine": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/12/ana-pacuraru-8bMcUS.webp",
-    "data": "2026-12-03T14:31:35Z"
-  },
-  {
-    "titlu": "Pianistul britanic Martin James Bartlett, concert la Sala Radio",
-    "rezumat": "Orchestră de Cameră Radio va fi condusă de pianistul Martin James Bartlett pe 9 decembrie. Artistul va urca pe scenă atât în calitate de solist, cât și ca dirijor.",
-    "sursa": "Jurnalul Național",
-    "regiune": "RO",
-    "link": "https://jurnalul.ro/cultura/muzica/premiat-de-bbc-martin-james-bartlett-la-pian-si-la-pupitrul-orchestrei-de-camera-radio-pe-9-decembrie-1051152.html",
-    "imagine": "https://jurnalul.ro/thumbs/landscape/2026/12/03/premiat-de-bbc-martin-james-bartlett-la-pian-si-la-pupitrul-orchestrei-de-camera-radio-pe-9-decembrie-19038484.jpg",
-    "data": "2026-12-03T14:31:35Z"
   }
 ]
