@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Contracte publice pentru firma soției unui consilier municipal din Chișinău",
+    "rezumat": "O companie deținută de soția unui consilier municipal a obținut contracte de curățenie fără licitație de la Pretura Sectorului Centru. Conducerea preturii a evitat să ofere clarificări cu privire la aceste atribuiri directe.",
+    "sursa": "Ziarul de Gardă",
+    "regiune": "MD",
+    "link": "https://www.zdg.md/investigatii/dosar/bani-publici-fara-licitatie-pentru-firma-sotiei-unui-consilier-municipal-partener-de-afaceri-si-nas-de-cununie-cu-pretorul-subiectul-la-care-vadim-hincu-pretorul-sectorului-centru-a-evitat-sa-disc/",
+    "imagine": "",
+    "data": "2026-12-04T08:51:32Z"
+  },
+  {
+    "titlu": "Noile centre de date din Marea Britanie ar putea consuma jumătate din energia țării",
+    "rezumat": "Planurile de construcție pentru 140 de centre de date în Marea Britanie ar putea genera un consum uriaș de electricitate. Această expansiune masivă amenință să epuizeze resursele energetice naționale în următorii ani.",
+    "sursa": "The Guardian Tech",
+    "regiune": "INT",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
+    "imagine": "https://i.guim.co.uk/img/media/d84a6bf908db0c0abc5013ac73fb7b4a7918c7c2/385_0_4819_3854/master/4819.jpg?width=140&quality=85&auto=format&fit=max&s=522302f51ca9e5069f1720088ad69ce0",
+    "data": "2026-12-04T08:51:32Z"
+  },
+  {
+    "titlu": "CFR Cluj și Petrolul Ploiești, riscă depunctarea din cauza problemelor financiare",
+    "rezumat": "Două dintre echipele importante din SuperLiga se confruntă cu dificultăți financiare majore. Situația ar putea duce la sancțiuni drastice și la scăderea celor două formații în clasament.",
+    "sursa": "iAMsport.ro",
+    "regiune": "RO",
+    "link": "https://iamsport.ro/fotbal/superliga/haos-in-superliga-doua-echipe-vor-fi-luni-depunctate-id63284.html",
+    "imagine": "https://iamsport.ro/img.php?u=https%3A%2F%2Fiamsport.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F4%2F63284%2F17963738503c14871c.jpg&w=600",
+    "data": "2026-12-04T08:51:32Z"
+  },
+  {
+    "titlu": "Ancheită la psihiatrie după decesul unui pacient care a refuzat internarea",
+    "rezumat": "Ministerul Sănătății a demarat verificări la Spitalul Clinic de Psihiatrie și la Dispensarul Narcologic. Controlul vine în urma unor cazuri de deces și a unor suspiciuni privind fapte de violență.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/un-barbat-care-a-refuzat-internarea-la-narcologie-gasit-mort-pe-teritoriului-spitalului-de-psihiatrie-precizarile-ms/",
+    "imagine": "https://realitatea.md/realitatea.md/wp-content/uploads/2024/06/spitalul-clinic-de-psihiatrie-750x420.jpg",
+    "data": "2026-12-04T08:51:32Z"
+  },
+  {
+    "titlu": "Noi tarife pentru ridicarea mașinilor parcate neregulamentar în Sectorul 1",
+    "rezumat": "Consiliul Local Sector 1 a actualizat regulamentul pentru vehiculele ridicate de pe domeniul public. Recuperarea unui autoturism de până la 5 tone va costa în total 1.000 de lei pentru primele 24 de ore.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/economie/cat-va-costa-recuperarea-unei-masini-ridicate-in-sectorul-1-regulamentul-si-tarifele-au-fost-modificate-4065135",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA0dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjEl/MkYxMiUyRjIzJTJGMTQzMzQ4Ml8xNDMz/NDgyX21hc2luYS1yaWRpY2F0YS1wYXJj/YXJlLXBvbGl0aWUtbG9jYWxhLnBuZyZo/YXNoPTNjMDdlYTQ0OTMxYzE3MjU3ZTliMmE3ODc3MDFmODYz.png",
+    "data": "2026-12-04T08:51:32Z"
+  },
+  {
+    "titlu": "De ce energia verde din Europa nu reușește să ieftinească facturile",
+    "rezumat": "Deși investițiile în turbine eoliene și panouri solare au crescut semnificativ, energia curată nu duce automat la scăderea prețurilor. Experții analizează blocajele structurale care mențin costurile ridicate pentru consumatori.",
+    "sursa": "Contributors",
+    "regiune": "RO",
+    "link": "https://www.contributors.ro/motorul-defect-al-sectorului-energetic-european-de-ce-energia-curata-nu-reduce-facturile/",
+    "imagine": "",
+    "data": "2026-12-04T08:51:32Z"
+  },
+  {
     "titlu": "Generalul american Christopher Norrie laudă performanțele Armatei Române",
     "rezumat": "Comandantul interimar al Forțelor Terestre ale SUA din Europa și Africa a dat România drept exemplu pozitiv în cadrul unei conferințe desfășurate în Germania.",
     "sursa": "Știrile ProTV",
@@ -51,15 +105,6 @@
     "regiune": "RO",
     "link": "https://playtech.ro/2026/apple-google-si-microsoft-sustin-schimbarea-care-ar-putea-rescrie-securitatea-internetului-ce-legatura-are-ai-ul-cu-criptarea/",
     "imagine": "https://playtech.ro/wp-content/uploads/2026/10/20220323_155147-800x504.jpg",
-    "data": "2026-12-04T08:41:34Z"
-  },
-  {
-    "titlu": "Negocierile privind taxarea emisiilor din transportul maritim sunt în impas",
-    "rezumat": "Planul global de reducere a poluării navale riscă să eșueze la Londra, în urma presiunilor politice și a opoziției venite din partea Turciei și a altor state.",
-    "sursa": "The Guardian Natură",
-    "regiune": "INT",
-    "link": "https://www.theguardian.com/environment/2026/dec/04/turkey-global-shipping-carbon-levy",
-    "imagine": "https://i.guim.co.uk/img/media/3727fa6cbc66c1bc90105fc4e3c6ecedb3f2066f/0_0_3248_2599/master/3248.jpg?width=140&quality=85&auto=format&fit=max&s=744bc6b5ce68780f130d6febf96ef9b3",
     "data": "2026-12-04T08:41:34Z"
   },
   {
@@ -4453,50 +4498,5 @@
     "link": "https://startupcafe.ro/trei-studenti-din-cluj-vor-sa-transforme-voluntariatul-in-criteriu-de-recrutare-pentru-companii-cum-functioneaza-platforma-voluntx-111271",
     "imagine": "",
     "data": "2026-12-03T15:31:28Z"
-  },
-  {
-    "titlu": "Probleme medicale grave pentru Lamine Yamal la FC Barcelona",
-    "rezumat": "Tânărul atacant spaniol a suferit o accidentare la coapsa dreaptă în meciul cu Atletico Madrid. El va fi indisponibil pentru catalani până după pauza de Crăciun.",
-    "sursa": "iAMsport.ro",
-    "regiune": "RO",
-    "link": "https://iamsport.ro/fotbal-international/laliga/lovitura-pentru-fc-barcelona-lamine-yamal-nu-va-mai-juca-in-2026-id63228.html",
-    "imagine": "https://iamsport.ro/img.php?u=https%3A%2F%2Fiamsport.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F3%2F63228%2F179631018924f97095.jpg&w=600",
-    "data": "2026-12-03T15:31:28Z"
-  },
-  {
-    "titlu": "Vaticanul a înregistrat mii de sesizări privind abuzurile într-un singur an",
-    "rezumat": "O comisie specială a semnalat numeroase cazuri de abuzuri sexuale și spirituale în rândul ordinelor religioase. Aproximativ 24.000 de plângeri au fost adresate Vaticanului pe parcursul anului.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-externe/europa/aproximativ-24000-de-sesizari-privind-abuzurile-2576363.html",
-    "imagine": "https://cdn.adh.reperio.news/image-b/b80068a2-8ccc-48e5-952b-6b91ce039464/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "data": "2026-12-03T15:31:28Z"
-  },
-  {
-    "titlu": "Sondaj privind posibilii candidați la alegerile prezidențiale din SUA",
-    "rezumat": "Un nou sondaj publicat în SUA conturează posibilii favoriți ai democraților și republicanilor pentru cursa de la Casa Albă din 2028. Deși nu și-au anunțat oficial candidaturile, două nume sonore conduc deja în preferințe.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/cine-ar-putea-deveni-urmatorul-presedinte-al-sua-doua-nume-cunoscute-conduc-in-preferintele-democratilor-si-republicanilor-4064273",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAzJTJGMzA5OTg3Nl8zMDk5/ODc2X2FsZWdlcmktc3VhLmpwZyZoYXNo/PTcxNDVlZGFjZWViODMxYzNlYzE1MzMyMWI0YjlhZGZm.jpg",
-    "data": "2026-12-03T15:31:28Z"
-  },
-  {
-    "titlu": "Costi Mocanu, atac dur la adresa lui Laurențiu Reghecampf",
-    "rezumat": "Jurnalistul Costi l-a criticat dur pe antrenorul FCSB, Laurențiu Reghecampf, după reacția nervoasă a acestuia la adresa lui Ofri Arad. Mocanu a avertizat că jucătorii din vestiar vor reacționa împotriva tehnicianului.",
-    "sursa": "ProSport",
-    "regiune": "RO",
-    "link": "https://www.prosport.ro/fotbal-intern/superliga/reghecampf-avertizat-costi-mocanu-vestiar-fcsb-razbunare-20581274",
-    "imagine": "https://www.prosport.ro/wp-content/uploads/2026/12/reghecampf-avertizat-costi-mocanu-vestiar-fcsb-razbunare-1400x784.jpg",
-    "data": "2026-12-03T15:21:33Z"
-  },
-  {
-    "titlu": "Experimente didactice inovatoare pentru a le explica elevilor inteligența artificială",
-    "rezumat": "Un nou model educațional testat în școlile din Bacău îi ajută pe elevi să evalueze critic răspunsurile generate de inteligența artificială. În urma acestor cursuri interactive, rezultatele elevilor s-au îmbunătățit considerabil.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/noua-experimente-pe-care-profesorii-le-pot-face-la-clasa-pentru-a-i-invata-pe-elevii-lor-cum-functioneaza-inteligenta-artificiala-si-de-ce-poate-gresi-resurse-didactice-gratuite-testate-in-scoala/",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/Livia-Duminica-presedinta-Asociatiei-pentru-Invatare-Interactiva_AI-Compas_4-150x150.jpeg",
-    "data": "2026-12-03T15:21:33Z"
   }
 ]
