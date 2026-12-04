@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Intervenție de urgență pentru salvarea unei persoane căzute în Dâmbovița",
+    "rezumat": "Pompierii intervin pe Splaiul Independenței din Capitală, în apropierea Facultății de Medicină, pentru a extrage o persoană căzută în râul Dâmbovița.",
+    "sursa": "DCNews",
+    "regiune": "RO",
+    "link": "https://www.dcnews.ro/interventie-urgenta-capitala-persoana-cazut-raul-dambovita_1100523.html",
+    "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/12/04/interventie-urgenta-capitala-persoana-cazut-raul-dambovita-5473638.jpg",
+    "data": "2026-12-04T07:51:31Z"
+  },
+  {
+    "titlu": "Recenzie noul film Netflix: Distribuție de excepție, dar mister slab",
+    "rezumat": "Cea mai recentă producție a seriei Knives Out de pe Netflix impresionează prin distribuția sa de zile mari. Cu toate acestea, scenariul și intriga polițistă lasă de dorit.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/review-wake-up-dead-man-noul-knives-out-de-pe-netflix-are-un-casting-extraordinar-dar-misterul-lasa-de-dorit/",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/recenzie-wake-up-dead-man-knives-out-iulia-kelt-playtech-800x450.jpg",
+    "data": "2026-12-04T07:51:31Z"
+  },
+  {
+    "titlu": "Fenomen rar în Iran: Ploile abundente au colorat marea în roșu",
+    "rezumat": "Un fenomen natural neobișnuit a transformat apele din jurul insulei Ormuz într-o întindere roșie. Totul s-a petrecut în urma precipitațiilor abundente din ultimele zile.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/international/fenomen-spectaculos-pe-insula-ormuz-din-iran-ploile-au-transformat-marea-in-rosu-care-este-explicatia-video.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/04/074657/apa-rosie-ormuz.jpg?fm=jpg&q=80&fit=crop&crop=2999%2C3600%2C0%2C0&w=1280",
+    "data": "2026-12-04T07:51:31Z"
+  },
+  {
+    "titlu": "Noile atacuri asupra Ucrainei reflectă strategia actuală a lui Putin",
+    "rezumat": "Forțele ruse și-au intensificat atacurile pe timp de zi asupra Kievului și a altor orașe ucrainene. Experții americani analizează aceste acțiuni în lumina noilor obiective militare ale Moscovei.",
+    "sursa": "HotNews",
+    "regiune": "RO",
+    "link": "https://hotnews.ro/ce-spun-ultimele-atacuri-asupra-ucrainei-despre-noua-teorie-a-victoriei-a-lui-vladimir-putin-2421877",
+    "imagine": "",
+    "data": "2026-12-04T07:51:31Z"
+  },
+  {
+    "titlu": "Bursele globale scad din cauza problemelor financiare ale OpenAI și Bitcoin",
+    "rezumat": "Acțiunile din tehnologie au înregistrat scăderi importante pe fondul temerilor privind sustenabilitatea boom-ului AI. Între timp, criptomoneda Bitcoin a atins cel mai scăzut nivel din ultimii doi ani.",
+    "sursa": "The Guardian Business",
+    "regiune": "INT",
+    "link": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+    "imagine": "https://i.guim.co.uk/img/media/901d94b2f16ff25018ebd1b369c0d44e0937ded1/370_0_2760_2209/master/2760.jpg?width=140&quality=85&auto=format&fit=max&s=26961f1a0f03013368c3dbbd08536be7",
+    "data": "2026-12-04T07:51:31Z"
+  },
+  {
+    "titlu": "Jeff Bezos pregătește o constelație de mii de sateliți pe orbită",
+    "rezumat": "Amazon și Blue Origin își unesc forțele pentru a lansa mii de sateliți pe orbita joasă a Pământului. Proiectul reprezintă o nouă etapă în competiția pentru internetul spațial cu Elon Musk.",
+    "sursa": "Antena 3 CNN",
+    "regiune": "RO",
+    "link": "https://www.antena3.ro/externe/jeff-bezos-ii-face-concurenta-lui-elon-musk-in-spatiu-amazon-si-blue-origin-vor-sa-lanseze-5000-de-sateliti-pe-orbita-joasa-813689.html",
+    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/12/04/jeff-bezos-ii-face-concurenta-lui-elon-musk-in-spatiu-amazon-si-blue-origin-vor-sa-lanseze-5000-de-sateliti-pe-orbita-joasa-1124828.jpg",
+    "data": "2026-12-04T07:51:31Z"
+  },
+  {
+    "titlu": "Comisia Europeană amână noile norme de calcul pentru mașinile hibrid",
+    "rezumat": "Termenul pentru introducerea metodei stricte de calcul al emisiilor de CO₂ la hibridele plug-in ar putea fi amânat. Noua propunere mută termenul-limită tocmai până la începutul anului 2030.",
+    "sursa": "Jurnalul Național",
+    "regiune": "RO",
+    "link": "https://jurnalul.ro/auto/legislatie-auto-normele-hibride-plug-in-amanate-1051162.html",
+    "imagine": "https://jurnalul.ro/thumbs/landscape/2026/12/04/legislatie-auto-normele-hibride-plug-in-amanate-19038508.png",
+    "data": "2026-12-04T07:51:31Z"
+  },
+  {
+    "titlu": "Avantajele colaborării public-private în administrarea utilităților publice",
+    "rezumat": "Concesiunea serviciilor de apă și canalizare din București ilustrează succesul unui parteneriat pe termen lung între stat și mediul privat. Aceste proiecte reprezintă un model ideal pentru eficiența administrativă.",
+    "sursa": "Cotidianul",
+    "regiune": "RO",
+    "link": "https://www.cotidianul.ro/de-ce-utilitatile-publice-pot-fi-terenul-ideal-pentru-proiecte-de-tip-public-privat/",
+    "imagine": "",
+    "data": "2026-12-04T07:51:31Z"
+  },
+  {
+    "titlu": "Femeie de 50 de ani, salvată din Dâmbovița și dusă la spital",
+    "rezumat": "O femeie a fost scoasă din râul Dâmbovița de către pompieri, în zona Facultății de Medicină. Victima a primit îngrijiri medicale la fața locului și a fost transportată de urgență la Spitalul Universitar.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/interventie-pompieri-dambovita-persoana-facultatea-de-medicina-bucuresti-21081652",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/main-pe-lat-jpg-1280x720.jpeg",
+    "data": "2026-12-04T07:51:31Z"
+  },
+  {
     "titlu": "Cine sunt românii scutiți de plata CASS în 2027",
     "rezumat": "Copiii, elevii, studenții, gravidele și pensionarii cu pensii de sub 3.000 de lei vor beneficia în continuare de asigurare medicală gratuită. Măsura se aplică conform legislației în vigoare pentru categoriile vulnerabile.",
     "sursa": "Aktual24",
@@ -4417,86 +4498,5 @@
     "link": "https://jurnalul.ro/cultura/muzica/premiat-de-bbc-martin-james-bartlett-la-pian-si-la-pupitrul-orchestrei-de-camera-radio-pe-9-decembrie-1051152.html",
     "imagine": "https://jurnalul.ro/thumbs/landscape/2026/12/03/premiat-de-bbc-martin-james-bartlett-la-pian-si-la-pupitrul-orchestrei-de-camera-radio-pe-9-decembrie-19038484.jpg",
     "data": "2026-12-03T14:31:35Z"
-  },
-  {
-    "titlu": "Producătorul chinez BYD extinde investițiile în Ungaria",
-    "rezumat": "Gigantul auto chinez BYD a anunțat că își va mări investițiile în Ungaria. Compania intenționează, de asemenea, să colaboreze mai strâns cu furnizorii locali din sectorul vehiculelor electrice.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/gigantul-chinez-byd-majoreaza-investitiile-in-ungaria_1001502.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/byd-54678.jpg",
-    "data": "2026-12-03T14:31:35Z"
-  },
-  {
-    "titlu": "Tensiuni în vestiarul lui Dinamo: Echipa s-a împărțit în două",
-    "rezumat": "Fostul fotbalist Cristi Pulhac a dezvăluit un episod tensionat din istoria echipei Dinamo. Situația amintește de celebrul conflict în care a fost implicat Denis Alibec.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-intern/ruptura-in-vestiarul-lui-dinamo-ca-in-cazul-alibec-echipa-s-a-impartit-in-doua.html",
-    "imagine": "https://www.sport.ro/img/2026/06/15/135623/denis-alibec.jpg?fm=jpg&amp;q=80&amp;fit=crop&amp;crop=1076%2C695%2C0%2C0&amp;w=1280",
-    "data": "2026-12-03T14:31:35Z"
-  },
-  {
-    "titlu": "Schimb de replici tăioase în ședința Consiliului Județean Sibiu",
-    "rezumat": "Modificarea organigramei CJ Sibiu a generat discuții aprinse între conducere și reprezentanții AUR. Proiectul vizează schimbarea denumirii a 28 de posturi din cadrul instituției.",
-    "sursa": "Turnul Sfatului",
-    "regiune": "RO",
-    "link": "https://www.turnulsfatului.ro/2026/12/03/ironie-in-sedinta-cj-la-adresa-unui-consilier-aur-probabil-in-ultimii-2-sau-3-ani-ati-lipsit-din-tara-daca-nu-stiti-ca-sunt-blocate-posturile-in-administratia-publica/",
-    "imagine": "",
-    "data": "2026-12-03T14:31:35Z"
-  },
-  {
-    "titlu": "Șeful DIICOT respinge acuzațiile de caracter politic în dosarul lui Călin Georgescu",
-    "rezumat": "Procurorul-șef al DIICOT, Codrin-Horațiu Miron, a oferit detalii despre ancheta care îl vizează pe Călin Georgescu. Acesta a menționat că investigația a implicat cooperare internațională și respinge ideea unui dosar politic.",
-    "sursa": "România TV",
-    "regiune": "RO",
-    "link": "https://www.romaniatv.net/exclusiv-procurorul-sef-al-diicot-noi-informatii-despre-dosarul-de-inselaciune-al-lui-calin-georgescu-au-fost-12-comisii-si-ordine-europene-in-ancheta-in-5-tari-straine-nu-pot-sa-afirm-ca_9957325.html",
-    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/12/diicot.jpg",
-    "data": "2026-12-03T14:21:46Z"
-  },
-  {
-    "titlu": "Anchetă ITM după moartea unui muncitor îngropat sub un mal de pământ în Bihor",
-    "rezumat": "Inspectoratul Teritorial de Muncă Bihor investighează circumstanțele unui accident de muncă mortal. Un muncitor și-a pierdut viața după ce malurile unui șanț de canalizare s-au prăbușit peste el.",
-    "sursa": "BIHOREANUL",
-    "regiune": "RO",
-    "link": "https://www.ebihoreanul.ro/stiri/noi-detalii-despre-moartea-muncitorului-ingropat-sub-un-mal-de-pamant-in-bihor-itm-a-deschis-o-ancheta-207059.html",
-    "imagine": "",
-    "data": "2026-12-03T14:21:46Z"
-  },
-  {
-    "titlu": "Voluntarii SMURD din Sibiu au absolvit Facultatea de Medicină și devin rezidenți",
-    "rezumat": "Mai mulți studenți care au activat ani la rând ca voluntari SMURD în Sibiu au terminat studiile medicale. Aceștia se pregătesc acum să devină medici rezidenți, predând ștafeta noilor generații.",
-    "sursa": "Turnul Sfatului",
-    "regiune": "RO",
-    "link": "https://www.turnulsfatului.ro/2026/12/03/voluntari-smurd-isu-sibiu-devin-medici-rezidenti/",
-    "imagine": "",
-    "data": "2026-12-03T14:21:46Z"
-  },
-  {
-    "titlu": "Arheologii au deschis un mormânt grecesc vechi de 2.200 de ani lângă Mangalia",
-    "rezumat": "O descoperire arheologică fascinantă a avut loc în apropierea stațiunii Mangalia. Un mormânt grecesc antic a fost deschis de specialiști, oferind noi indicii despre legăturile cu zeul Dionysos.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/mormant-grecesc-vechi-de-2-200-de-ani-deschis-de-arheologi-in-romania-descoperirile-fascinante-de-langa-mangalia-si-legatura-lor-cu-zeul-dionysos/",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/arheologie-767x575.jpg",
-    "data": "2026-12-03T14:21:46Z"
-  },
-  {
-    "titlu": "Inteligența artificială pune în pericol securitatea criptografică modernă",
-    "rezumat": "Compania Anthropic a identificat vulnerabilități majore în sisteme criptografice avansate. Descoperirea ridică semne de întrebare privind rezistența acestor tehnologii în fața noilor amenințări cibernetice.",
-    "sursa": "Ziarul Financiar",
-    "regiune": "RO",
-    "link": "https://www.zf.ro/business-hi-tech/inteligenta-artificiala-ameninta-viitorul-securitatii-internet-anthropic-descoperit-potentiale-vulnerabilitati-tehnologiile-criptografie-concepute-reziste-computerelor-cuantice-23294854",
-    "imagine": "https://storage0.dms.mpinteractiv.ro/media/1/1481/21332/23294854/1/1-antropic-listare-2.jpg?width=700",
-    "data": "2026-12-03T14:21:46Z"
-  },
-  {
-    "titlu": "Bulgaria construiește un centru de avertizare pentru inundațiile de pe Dunăre",
-    "rezumat": "Autoritățile din Bulgaria investesc peste 4,3 milioane de euro într-un nou centru de date climatice. Proiectul este menit să îmbunătățească prognozele și avertizările timpurii privind inundațiile de-a lungul Dunării.",
-    "sursa": "Antena 3 CNN",
-    "regiune": "RO",
-    "link": "https://www.antena3.ro/externe/bulgaria-investeste-4-3-milioane-de-euro-intr-un-centru-care-va-avertiza-din-timp-despre-inundatiile-de-pe-dunare-813626.html",
-    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/12/03/bulgaria-investeste-4-3-milioane-de-euro-intr-un-centru-care-va-avertiza-din-timp-despre-inundatiile-de-pe-dunare-1124618.jpeg",
-    "data": "2026-12-03T14:21:46Z"
   }
 ]
