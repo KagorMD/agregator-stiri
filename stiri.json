@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Sezonul de schi a început: Cât costă un weekend la munte",
+    "rezumat": "Mai multe pârtii din țară s-au deschis pentru iubitorii sporturilor de iarnă. Turiștii trebuie să se pregătească însă cu bugete generoase pentru un sejur complet.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/sa-dat-startul-distractiei-pe-partiile-din-romania-cat-scot-romanii-din-buzunar-pe-pachetul-complet-la-munte-674469.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/04/WcMwPlScMxn_3O.jpg",
+    "data": "2026-12-04T18:51:31Z"
+  },
+  {
+    "titlu": "Preot din Moldova, prins beat și fără permis după o urmărire",
+    "rezumat": "Un preot a fost oprit de poliție în stare de ebrietate și fără a deține permis de conducere. Acesta a încercat să scape de autorități, însă a fost prins.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/04/preot-prins-beat-la-volan-si-fara-permis-ce-pedeapsa-a-primit-dupa-ce-a-incercat-sa-fuga-de-politie/313843",
+    "imagine": "https://tv8.md/resources/2026/12/04/014077d3-001c-4dfc-aa0d-90c66043fa15_sabrina-2026-12-04T174910.939.webp",
+    "data": "2026-12-04T18:51:31Z"
+  },
+  {
+    "titlu": "Tragedie în Capitală: O tânără a murit călcată de un utilaj",
+    "rezumat": "O femeie de 28 de ani și-a pierdut viața pe Șoseaua București-Târgoviște după ce a fost lovită de un buldoexcavator. Medicii sosiți la fața locului nu au reușit să o salveze.",
+    "sursa": "Jurnalul Național",
+    "regiune": "RO",
+    "link": "https://jurnalul.ro/stiri/observator/accident-mortal-bucuresti-tanara-28-ani-lovita-buldoexcavator-1051286.html",
+    "imagine": "https://jurnalul.ro/thumbs/landscape/2026/12/04/accident-mortal-bucuresti-tanara-28-ani-lovita-buldoexcavator-19038706.png",
+    "data": "2026-12-04T18:51:31Z"
+  },
+  {
+    "titlu": "Gol spectaculos marcat de Alexandru Stoian în partida Farul - FCSB",
+    "rezumat": "Alexandru Stoian a înscris un gol superb în meciul disputat între formațiile Farul Constanța și FCSB. Execuția sa a atras atenția suporterilor și a specialiștilor.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/liga-1/gol-ce-executie-a-reusit-alexandru-stoian-in-farul-fcsb-4641617",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwNCUyRjMxMTA5NzZfMzExMDk3Nl9T/Y3JlZW5zaG90LTIwMjYtMTItMDQtMjA0/MTQ0LnBuZyZoYXNoPTA0NmJlOWZiZTU4YzJiZTM2YjMzM2E4ODkyYTQxM2Nh.png",
+    "data": "2026-12-04T18:51:31Z"
+  },
+  {
+    "titlu": "Farul Constanța întâlnește FCSB în etapa a 18-a din SuperLigă",
+    "rezumat": "Partida dintre Farul și FCSB contează pentru runda a 18-a a sezonului regular. Meciul poate fi urmărit în direct la televiziunile de sport și pe platformele online.",
+    "sursa": "iAMsport.ro",
+    "regiune": "RO",
+    "link": "https://iamsport.ro/fotbal/superliga/farul-constanta-fcsb-0-1-acum-pe-iamsport-ro-stoian-marcheaza-inainte-de-pauza-id63302.html",
+    "imagine": "https://iamsport.ro/img.php?u=https%3A%2F%2Fiamsport.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F4%2F63302%2F179639150547a298c7.jpg&w=600",
+    "data": "2026-12-04T18:51:31Z"
+  },
+  {
+    "titlu": "Fost consilier de securitate al lui Trump, condamnat la închisoare",
+    "rezumat": "Un cunoscut critic al fostului președinte american a primit o condamnare de șase luni după ce a pledat vinovat. Acesta a recunoscut că a gestionat greșit informații clasificate.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+    "imagine": "",
+    "data": "2026-12-04T18:51:31Z"
+  },
+  {
+    "titlu": "Trafic rutier restricționat în centrul Chișinăului pentru Târgul de Crăciun",
+    "rezumat": "Mai multe artere din centrul capitalei vor fi închise circulației până duminică dimineața. Măsura a fost luată cu ocazia deschideri Târgului de Crăciun, afectând traseul transportului public.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/8ee6bbc0e4368b6f/centrul-chisinaului-va-fi-inchis-pana-duminica-dimineata-pentru-inaugurarea-targului-de-craciun-cum-va-circula-transportul-public.html?utm_source=rss&utm_medium=rss&utm_campaign=rss",
+    "imagine": "https://media.unimedia.info/unimedia/2023072422070/2074db6dc497c9f733b6958b27a4fa0f3bfbbf3b7e71b4bb0f898d914160e1db.jpg",
+    "data": "2026-12-04T18:51:31Z"
+  },
+  {
     "titlu": "Dumitru Dragomir îl critică dur pe noul jucător al FCSB",
     "rezumat": "Fostul președinte al LPF, Dumitru Dragomir, s-a arătat nemulțumit de randamentul noului fotbalist transferat de la FCSB. Acesta susține că jucătorul nu l-a convins deloc prin evoluțiile sale recente pe teren.",
     "sursa": "Fanatik",
@@ -4435,68 +4498,5 @@
     "link": "https://jurnalul.ro/cultura/muzica/festivalul-enescu-2027-va-avea-loc-in-perioada-27-august-26-septembrie-2027-1051203.html",
     "imagine": "https://jurnalul.ro/thumbs/landscape/2026/12/04/festivalul-enescu-2027-va-avea-loc-in-perioada-27-august-26-septembrie-2027-19038581.jpg",
     "data": "2026-12-04T08:11:25Z"
-  },
-  {
-    "titlu": "Incident la un centru de cercetare nucleară din regiunea Nijni Novgorod",
-    "rezumat": "Autoritățile ruse au raportat un incident tehnic petrecut joi seară în timpul unor lucrări de rutină. Evenimentul a avut loc la un centru de cercetare nucleară situat la aproximativ 400 de kilometri de Moscova.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/alerta-nucleara-in-rusia-incident-grav-la-400-de-kilometri-de-moscova-la-un-centru-de-cercetare-nucleara-din-regiunea-nijni-novgorod_1001697.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/nuclear-675849345867-708x420.jpg",
-    "data": "2026-12-04T08:01:29Z"
-  },
-  {
-    "titlu": "Condiții meteo dificile pe drumurile din Republica Moldova",
-    "rezumat": "Ghețușul a creat probleme în trafic, forțând autoritățile să restricționeze temporar circulația camioanelor pe anumite trasee. Echipele de salvare au intervenit în numeroase situații pentru a acorda asistență șoferilor blocați.",
-    "sursa": "NewsMaker",
-    "regiune": "MD",
-    "link": "https://newsmaker.md/ro/ghe%c8%9bu%c8%99-pe-drumurile-din-republica-moldova-ma%c8%99ini-care-au-derapat-sau-au-r%c4%83mas-blocate",
-    "imagine": "",
-    "data": "2026-12-04T08:01:29Z"
-  },
-  {
-    "titlu": "Alexandru Mitriță a luat o decizie finală privind interesul celor de la FCSB",
-    "rezumat": "Fotbalistul Alexandru Mitriță a anunțat care este alegerea sa în contextul speculațiilor privind un transfer la formația FCSB.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/liga-1/gata-dorit-de-fcsb-alexandru-mitrita-si-a-anuntat-decizia-4640385",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI1JTJGMDgl/MkYxMCUyRjIzMjUzOTFfMjMyNTM5MV9t/aXRyaXRhLnBuZyZoYXNoPWFmNWZiYWMwYmIwNTdmNzljZDJlOTVlYjBlMWQyNzY1.png",
-    "data": "2026-12-04T08:01:29Z"
-  },
-  {
-    "titlu": "Efectele postului intermitent asupra funcțiilor cognitive",
-    "rezumat": "O analiză amplă publicată în Psychological Bulletin arată că postul pe termen scurt nu afectează memoria sau concentrarea adulților sănătoși. Studiul a agregat date din 71 de cercetări pentru a evalua impactul asupra creierului.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/stiinta/cum-afecteaza-postul-intermitent-creierul-ce-arata-o-ampla-analiza-pe-71-de-studii-despre-concentrare-si-memorie-19290639/",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/pexels-maddyfreddie-39129713.jpg",
-    "data": "2026-12-04T08:01:29Z"
-  },
-  {
-    "titlu": "Controverse privind candidatura unui diplomat din Emirate la șefia ONU",
-    "rezumat": "Lana Nusseibeh, diplomatul emirat vizat de acuzații privind negarea crimelor de război din Sudan, candidează pentru funcția de Secretar General al ONU. Există semne de întrebare privind imparțialitatea acesteia în raport cu interesele statului său.",
-    "sursa": "DW World",
-    "regiune": "INT",
-    "link": "https://www.dw.com/en/will-uae-diplomat-accused-of-denying-war-crimes-be-un-s-next-boss/a-80133156?maca=en-rss-en-world-4025-xml-mrss",
-    "imagine": "",
-    "data": "2026-12-04T08:01:29Z"
-  },
-  {
-    "titlu": "Intervenție de urgență pentru salvarea unei persoane căzute în Dâmbovița",
-    "rezumat": "Pompierii intervin pe Splaiul Independenței din Capitală, în apropierea Facultății de Medicină, pentru a extrage o persoană căzută în râul Dâmbovița.",
-    "sursa": "DCNews",
-    "regiune": "RO",
-    "link": "https://www.dcnews.ro/interventie-urgenta-capitala-persoana-cazut-raul-dambovita_1100523.html",
-    "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/12/04/interventie-urgenta-capitala-persoana-cazut-raul-dambovita-5473638.jpg",
-    "data": "2026-12-04T07:51:31Z"
-  },
-  {
-    "titlu": "Recenzie noul film Netflix: Distribuție de excepție, dar mister slab",
-    "rezumat": "Cea mai recentă producție a seriei Knives Out de pe Netflix impresionează prin distribuția sa de zile mari. Cu toate acestea, scenariul și intriga polițistă lasă de dorit.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/review-wake-up-dead-man-noul-knives-out-de-pe-netflix-are-un-casting-extraordinar-dar-misterul-lasa-de-dorit/",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/recenzie-wake-up-dead-man-knives-out-iulia-kelt-playtech-800x450.jpg",
-    "data": "2026-12-04T07:51:31Z"
   }
 ]
