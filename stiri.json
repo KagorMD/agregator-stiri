@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Scandal politic uriaș după decizia Guvernului privind taxele locale",
+    "rezumat": "Guvernul a decis majorarea taxelor locale cu 7,3% de la 1 ianuarie 2027. PNL acuză PSD de lipsă de transparență și cere retragerea urgentă a ordonanței.",
+    "sursa": "BIHOREANUL",
+    "regiune": "RO",
+    "link": "https://www.ebihoreanul.ro/stiri/scandal-politic-pe-tema-impozitelor-locale-din-2027-pnl-acuza-psd-ca-le-majoreaza-pe-ascuns-si-cere-retragerea-ordonantei-207124.html",
+    "imagine": "",
+    "data": "2026-12-05T11:51:33Z"
+  },
+  {
+    "titlu": "Podul spectaculos din străinătate care le dă fiori șoferilor experimentați",
+    "rezumat": "O construcție impresionantă, cu o înălțime de nivelul unei clădiri cu 20 de etaje și o pantă extrem de abruptă, atrage atenția șoferilor. Șoseaua pare să se termine brusc într-un abis.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-externe/in-lume/podul-neobisnuit-care-ii-face-pe-soferi-sa-creada-2576770.html",
+    "imagine": "https://cdn.adh.reperio.news/image-c/c2dc2e05-a7e9-49e6-865a-0fc9afc6eac8/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "data": "2026-12-05T11:51:33Z"
+  },
+  {
+    "titlu": "Războiul prețurilor pentru mașini electrice se mută pe piața britanică",
+    "rezumat": "Exportatorii chinezi consideră Marea Britanie o piață atractivă și profitabilă. Noile mărci de mașini electrice ar putea provoca ieftiniri majore pentru consumatori.",
+    "sursa": "The Guardian Business",
+    "regiune": "INT",
+    "link": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+    "imagine": "https://i.guim.co.uk/img/media/8216b25658d9bebac95c8536beeb1e69e8f8cc83/320_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=072d163d034c4198e107710aa3a3524a",
+    "data": "2026-12-05T11:51:33Z"
+  },
+  {
+    "titlu": "ELCEN răspunde acuzațiilor privind agentul termic din Capitală",
+    "rezumat": "Electrocentrale București respinge acuzațiile primarului Ciprian Ciucu privind livrarea insuficientă de agent termic. Compania susține că pierderile din rețea au rămas constante în ultimii ani.",
+    "sursa": "HotNews",
+    "regiune": "RO",
+    "link": "https://hotnews.ro/elcen-explica-de-ce-este-frig-in-apartamentele-din-bucuresti-dupa-acuzatiile-lui-ciucu-2423010",
+    "imagine": "",
+    "data": "2026-12-05T11:51:33Z"
+  },
+  {
+    "titlu": "Detalii neștiute despre despărțirea neașteptată de la Insula Iubirii",
+    "rezumat": "Povestea dintre Marco și Gabriella continuă să stârnească interesul publicului după încheierea emisiunii. Au ieșit la iveală noi detalii despre motivele reale care au dus la separarea celor doi.",
+    "sursa": "Cancan",
+    "regiune": "RO",
+    "link": "https://www.cancan.ro/motivul-real-al-despartirii-dintre-marco-si-gabriella-ce-a-aflat-printul-despre-ispita-dupa-o-luna-de-la-intoarcerea-de-la-insula-iubirii-ce-facea-ea-in-spania-de-fapt-21560147",
+    "imagine": "https://www.cancan.ro/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-12.54.23-1200x686.jpeg",
+    "data": "2026-12-05T11:51:33Z"
+  },
+  {
+    "titlu": "Prognoză meteo extremă: Ger, ninsori și risc major de polei",
+    "rezumat": "Meteorologii anunță vreme de iarnă severă, cu ninsori în mai multe regiuni ale țării, inclusiv în Capitală. Temperaturile minime vor coborî până la -9 grade Celsius.",
+    "sursa": "România TV",
+    "regiune": "RO",
+    "link": "https://www.romaniatv.net/prognoza-meteo-ger-de-crapa-pietrele-si-ninsori-inclusiv-la-bucuresti_9961474.html",
+    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/12/friggg.jpeg",
+    "data": "2026-12-05T11:51:33Z"
+  },
+  {
+    "titlu": "Platforma Disney+ oferă în sfârșit suport nativ pentru noul iPhone",
+    "rezumat": "Ecosistemul software pentru noul smartphone pliabil de la Apple se extinde constant. Cea mai recentă actualizare aduce compatibilitate nativă pentru una dintre cele mai populare aplicații de streaming.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/aplicatii/disney-primeste-suport-nativ-pentru-iphone-duo-ce-aplicatii-populare-se-lasa-inca-asteptate-19290833/",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2024/02/disney-plus-se-pregateste-sa-ia-masuri-impotriva-partajarii-parolelor.jpg",
+    "data": "2026-12-05T11:51:33Z"
+  },
+  {
+    "titlu": "Ancheta privind campania electorală de pe TikTok rămâne în desfășurare",
+    "rezumat": "Parchetul General confirmă că dosarul deschis în 2024 în urma plângerii agenției Kensington Communication este încă în lucru. Reprezentanții acesteia susțin că au fost victimele unei manipulări politice.",
+    "sursa": "Snoop",
+    "regiune": "RO",
+    "link": "https://snoop.ro/doi-ani-de-la-alegerile-anulate-ce-se-intampla-in-cazul-campaniei-pnl-ajunsa-sa-l-sustina-pe-tiktok-pe-calin-georgescu/",
+    "imagine": "https://snoop.ro/wp-content/uploads/2024/12/pnl-echilibru-si-verticalitate-1024x682.avif",
+    "data": "2026-12-05T11:51:33Z"
+  },
+  {
     "titlu": "CS Crișul Oradea își reorganizează secția de polo pe apă",
     "rezumat": "Clubul sportiv orădean mizează pe o nouă generație de tineri sportivi. În prezent, are 45 de copii legitimați și două echipe înscrise în campionatul național.",
     "sursa": "BIHOREANUL",
@@ -4426,77 +4498,5 @@
     "link": "https://www.romaniatv.net/guvernul-a-numit-patru-noi-subprefecti-trei-dintre-ei-au-legaturi-cu-pnl-iar-unul-a-activat-in-unpr-si-pmp_9960508.html",
     "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/12/subprefecti.jpg",
     "data": "2026-12-04T18:01:36Z"
-  },
-  {
-    "titlu": "Succesul remarcabil al unui fermier român în Noua Zeelandă",
-    "rezumat": "Un român stabilit de aproape 30 de ani în Noua Zeelandă a reușit să obțină venituri de peste un milion de dolari pe an. Acesta administrează o fermă performantă pe Insula de Sud, într-un mediu fără subvenții agricole.",
-    "sursa": "Jurnalul Național",
-    "regiune": "RO",
-    "link": "https://jurnalul.ro/bani-afaceri/povestea-romanului-face-peste-un-milion-dolari-an-tara-fara-subventii-agricole-1051241.html",
-    "imagine": "https://jurnalul.ro/thumbs/landscape/2026/12/04/povestea-romanului-face-peste-un-milion-dolari-an-tara-fara-subventii-agricole-19038653.jpg",
-    "data": "2026-12-04T18:01:36Z"
-  },
-  {
-    "titlu": "Noi reguli privind indexarea anuală a taxelor și impozitelor locale",
-    "rezumat": "Impozitele pe clădiri, terenuri și mijloace de transport nu vor scădea sub nivelul actual. Sumele datorate vor fi stabilite în valori fixe și indexate anual în funcție de rata inflației.",
-    "sursa": "Ziarul Financiar",
-    "regiune": "RO",
-    "link": "https://www.zf.ro/eveniment/cresteri-taxe-impozite-locale-mascate-forma-indexare-inflatia-cotele-impozitului-cladiri-terenuri-mijloace-transport-vor-putea-cobori-anul-viitor-nivelul-acestui-an-iar-impozitele-taxele-locale-vor-23295569",
-    "imagine": "https://storage0.dms.mpinteractiv.ro/media/1/1481/21333/23295569/1/calculator-taxe-publimedia-shutterstock-1.jpg?width=700",
-    "data": "2026-12-04T18:01:36Z"
-  },
-  {
-    "titlu": "Trafic rutier închis sâmbătă sub podul feroviar din Oradea",
-    "rezumat": "Circulația auto va fi restricționată sâmbătă, între orele 8:00 și 18:00, pe strada Codrilor, pentru lucrări de decofrare a unei plăci de beton. Restricțiile nu vor afecta traficul pe drumul rapid din apropiere.",
-    "sursa": "BIHOREANUL",
-    "regiune": "RO",
-    "link": "https://www.ebihoreanul.ro/stiri/trafic-inchis-din-nou-sambata-pe-sub-podul-feroviar-de-langa-strandul-dinamo-din-oradea-207108.html",
-    "imagine": "",
-    "data": "2026-12-04T18:01:36Z"
-  },
-  {
-    "titlu": "Vladimir Putin va lipsi de la summitul G20",
-    "rezumat": "Președintele rus Vladimir Putin nu va participa la summitul G20 programat la Miami pe 14 decembrie. Delegația Rusiei la eveniment va fi condusă de ministrul de Externe, Serghei Lavrov.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/international/putin-refuza-trump-g20-miami-serghei-lavrov-21082184",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/11/putin-trump.jpg",
-    "data": "2026-12-04T17:51:34Z"
-  },
-  {
-    "titlu": "Teatru și empatie în limba semnelor la Timișoara",
-    "rezumat": "Un spectacol de teatru jucat simultan în limba semnelor are loc la Timișoara pentru a atrage atenția asupra accesului limitat al persoanelor surde la cultură. În România există peste 24.000 de persoane cu deficiențe de auz și doar 100 de interpreți autorizați.",
-    "sursa": "TION",
-    "regiune": "RO",
-    "link": "https://www.tion.ro/capitala-culturala/dincolo-de-tacere-empatia-si-tandretea-transmise-prin-limba-semnelor-la-timisoara-2400627/?utm_source=rss&utm_medium=referral&utm_campaign=hiraggregator",
-    "imagine": "https://www.tion.ro/wp-content/uploads/2026/12/6383779foto2Dincolodetacere.jpg",
-    "data": "2026-12-04T17:51:34Z"
-  },
-  {
-    "titlu": "Centru de date de miliarde, blocat de o bufniță",
-    "rezumat": "Construcția unui centru de date pentru inteligență artificială în Norvegia, în valoare de 2,4 miliarde de euro, a fost oprită din cauza protecției unei specii de bufnițe pe cale de dispariție. Proiectul s-a lovit de obstacole majore legate de conservarea biodiversității.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/inteligenta-artificiala/un-centru-de-date-ai-de-24-miliarde-de-euro-din-norvegia-blocat-din-cauza-unei-bufnite-pe-cale-de-disparitie-19290776/",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/bufnita_hepta_6904454-1024x672-1.jpg",
-    "data": "2026-12-04T17:51:34Z"
-  },
-  {
-    "titlu": "Impozitele locale vor crește cu inflația în 2027",
-    "rezumat": "Ministerul Finanțelor a explicat efectele ordonanței adoptate de Guvern privind majorarea taxelor locale. Măsurile vizează indexarea acestora cu rata inflației începând cu 1 ianuarie.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/economic/taxele-si-impozitele-locale-vor-fi-indexate-cu-rata-inflatiei-in-2027-ministerul-finantelor-vine-cu-clarificari-in-privinta-cresterilor-23854467",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/08/8061272-mediafax_foto-alexandru_dobre-1024x683.jpg",
-    "data": "2026-12-04T17:51:34Z"
-  },
-  {
-    "titlu": "O nouă ramură a speciei umane descoperită în China",
-    "rezumat": "Cercetătorii au scos la iveală indicii despre existența unei noi ramuri misterioase a speciei umane în China. Această descoperire ar putea schimba radical înțelegerea evoluției umane.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/o-noua-ramura-misterioasa-a-speciei-umane-ar-fi-existat-in-china-descoperirea-care-ar-putea-schimba-ceea-ce-stim-despre-evolutia-oamenilor/",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/craniu-antic-800x450.jpg",
-    "data": "2026-12-04T17:51:34Z"
   }
 ]
