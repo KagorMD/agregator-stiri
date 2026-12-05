@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Șeful Nvidia, audiat în Congresul SUA timp de mai multe ore",
+    "rezumat": "Directorul general al Nvidia, Jensen Huang, a fost audiat de parlamentarii americani în cadrul unor sesiuni publice și private. Discuțiile au vizat aspecte tehnologice majore aflate în atenția autorităților din Washington.",
+    "sursa": "BBC Tehnologie",
+    "regiune": "INT",
+    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+    "imagine": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
+    "data": "2026-12-05T03:01:46Z"
+  },
+  {
+    "titlu": "Mărturii la CPI privind legăturile fostului președinte filipinez cu escadroanele morții",
+    "rezumat": "Un fost investigator ONU a declarat în fața Curții Penale Internaționale că nu are încredere în negările formulate de Rodrigo Duterte. Declarația face parte dintr-o anchetă privind crimele comise de escadroanele morții în Filipine.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
+    "imagine": "",
+    "data": "2026-12-05T03:01:46Z"
+  },
+  {
     "titlu": "FCSB s-a impus fără probleme pe terenul Farului",
     "rezumat": "FCSB a obținut a treia victorie consecutivă în Superligă, după 2-0 în deplasarea de la Ovidiu cu Farul Constanța. Alexandru Stoian a marcat primul gol al partidei în minutul 39.",
     "sursa": "G4Media",
@@ -4479,24 +4497,6 @@
     "regiune": "RO",
     "link": "https://stirileprotv.ro/stiri/actualitate/polonia-a-alertat-sri-dupa-mesajele-de-pe-tiktok-ale-unui-copil-din-constanta-a-amenintat-ca-va-repeta-atacul-din-cracovia.html",
     "imagine": "https://stirileprotv.ro/img/2026/12/04/112609/vlcsnap-2026-12-04-13h25m49s117.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
-    "data": "2026-12-04T11:31:44Z"
-  },
-  {
-    "titlu": "Prelungirea termenului de plată pentru ajutoarele de stat în transporturi",
-    "rezumat": "Ministerul Transporturilor a anunțat că fondurile pentru investițiile în transportul intermodal vor putea fi achitate până la sfârșitul anului 2028. Perioada de aplicare a schemei rămâne însă neschimbată.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/ajutoarele-de-stat-pentru-transportul-intermodal-si-multimodal-vor-putea-fi-platite-pana-la-finele-anului-2028-mti_1001829.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/Ministerul-Transporturilor-mt-45678-560x420.jpg",
-    "data": "2026-12-04T11:31:44Z"
-  },
-  {
-    "titlu": "Republica Moldova cumpără zilnic energie pe ultima sută de metri",
-    "rezumat": "Chișinăul se confruntă cu dificultăți majore în asigurarea necesarului de electricitate. Între 10% și 20% din energia consumată este achiziționată prin contracte pe termen scurt, încheiate chiar și cu câteva ore înainte.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/moldova-traieste-pe-muchie-pana-la-20-din-curentul-zilnic-se-cumpara-in-ultimul-moment/",
-    "imagine": "https://bani.md/wp-content/uploads/2022/11/energie-electrica--750x420.jpg",
     "data": "2026-12-04T11:31:44Z"
   }
 ]
