@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "OpenAI și Anthropic au descoperit vulnerabilități critice de securitate",
+    "rezumat": "Cele două companii au identificat slăbiciuni majore în sistemele de securitate. Despre aceste probleme a fost informată Agenția Națională de Securitate din SUA.",
+    "sursa": "BBC Tehnologie",
+    "regiune": "INT",
+    "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+    "imagine": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+    "data": "2026-12-05T22:11:32Z"
+  },
+  {
+    "titlu": "Danemarca și Muntenegru s-au calificat la EURO 2026 la handbal",
+    "rezumat": "Echipele naționale ale Danemarcei și Muntenegrului și-au asigurat prezența în grupele principale. Competiția europeană este găzduită și de România, alături de alte patru țări.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/handbal/ungaria-risca-eliminarea-de-la-euro-2026-voyo-muntenegru-s-a-calificat-in-grupele-principale.html",
+    "imagine": "https://www.sport.ro/img/2026/12/05/220515/hyy0wavxaaazjml.jpg?fm=jpg&amp;q=80&amp;fit=crop&amp;crop=960%2C561%2C0%2C0&amp;w=1280",
+    "data": "2026-12-05T22:11:32Z"
+  },
+  {
+    "titlu": "Claudia Ion de la „Insula Iubirii”, ajunsă pe perfuzii",
+    "rezumat": "Claudia Ion a avut nevoie de îngrijiri medicale la o zi după ediția specială a emisiunii. Incidentul a survenit în urma unei ieșiri în club alături de partenerul ei.",
+    "sursa": "Cancan",
+    "regiune": "RO",
+    "link": "https://www.cancan.ro/claudia-ion-pe-perfuzii-la-o-zi-de-la-insula-iubirii-reuniuni-ce-a-patit-iubita-pilotului-eduard-vladescu-21560478",
+    "imagine": "https://www.cancan.ro/wp-content/uploads/2026/12/Claudia-Ion-si-Ionut-Mocanita-la-„Reuniuni-5-1200x958.jpeg",
+    "data": "2026-12-05T22:11:32Z"
+  },
+  {
     "titlu": "Atac armat sângeros la o mină din Pakistan: opt morți",
     "rezumat": "Opt oameni, printre care trei cetățeni străini, au fost uciși într-un atac comis de militanți la un șantier minier din provincia Balochistan. Forțele de securitate au intervenit și i-au neutralizat pe toți cei șapte atacatori, un soldat pakistanez pierzându-își viața în schimbul de focuri.",
     "sursa": "DW World",
@@ -4469,33 +4496,6 @@
     "sursa": "CursDeGuvernare",
     "regiune": "RO",
     "link": "https://cursdeguvernare.ro/ue-va-reduce-drastic-exporturile-de-materii-prime-critice-si-deseuri-metalice-pentru-a-combate-dependenta-de-china.html",
-    "imagine": "",
-    "data": "2026-12-05T08:51:24Z"
-  },
-  {
-    "titlu": "Apel comun al aliaților pentru ca Rusia să accepte negocierile de pace",
-    "rezumat": "Liderii NATO, ai UE și ai Ucrainei cer Moscovei să înceapă tratativele de pace fără întârziere. Solicitarea a fost lansată în urma unei discuții video la care au participat și emisarii americani Steve Witkoff și Jared Kushner.",
-    "sursa": "DCNews",
-    "regiune": "RO",
-    "link": "https://www.dcnews.ro/declaratie-comuna-liderilor-nato-ue-ucrainei-apel-rusia_1100730.html",
-    "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/12/05/declaratie-comuna-liderilor-nato-ue-ucrainei-apel-rusia-5473968.jpeg",
-    "data": "2026-12-05T08:51:24Z"
-  },
-  {
-    "titlu": "Agricultura din Dăbuleni se adaptează: prima recoltă de fructe exotice",
-    "rezumat": "Fermierii din Dăbuleni au obținut prima recoltă de culturi exotice, adaptate la verile tot mai toride din sudul României. Un singur pom poate produce până la 12 kilograme din aceste noi fructe.",
-    "sursa": "Jurnalul Național",
-    "regiune": "RO",
-    "link": "https://jurnalul.ro/bani-afaceri/economia/cultura-exotica-schimba-agricultura-sudul-romaniei-prima-recolta-dabuleni-singur-pom-produce-12-kilograme-1051261.html",
-    "imagine": "https://jurnalul.ro/thumbs/landscape/2026/12/05/cultura-exotica-schimba-agricultura-sudul-romaniei-prima-recolta-dabuleni-singur-pom-produce-12-kilograme-19038679.jpg",
-    "data": "2026-12-05T08:51:24Z"
-  },
-  {
-    "titlu": "Atac armat asupra unui proiect minier din Pakistan: cinci morți",
-    "rezumat": "Cinci persoane și-au pierdut viața în urma unui atac care a vizat un proiect minier operat de canadieni în provincia Balochistan din Pakistan. Zona se confruntă de mult timp cu o insurecție separatistă și tensiuni legate de exploatarea resurselor naturale.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five",
     "imagine": "",
     "data": "2026-12-05T08:51:24Z"
   }
