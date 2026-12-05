@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "GapMinder vizează cinci exituri în 2027 pentru companiile din portofoliu",
+    "rezumat": "Fondul de venture capital GapMinder estimează că va realiza cinci exituri în 2027. Companiile sprijinite de fond generează în prezent venituri anualizate de peste 200 de milioane de dolari.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/gapminder-se-pregateste-de-5-exituri-in-2027-companiile-genereaza-venituri-anualizate-de-peste-200-de-milioane-de-dolari/",
+    "imagine": "https://start-up.ro/img/articles/3/9/4/39495/cover-39495-src.jpg",
+    "data": "2026-12-05T09:31:46Z"
+  },
+  {
+    "titlu": "Autobuz răsturnat în județul Timiș: Patru persoane transportate la spital",
+    "rezumat": "Un autobuz cu zece pasageri la bord s-a răsturnat într-o curbă din localitatea Pișchia, județul Timiș. Patru dintre pasageri au necesitat îngrijiri medicale și au fost transportați la spital.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-locale/timisoara/un-autobuz-cu-zece-persoane-s-a-rasturnat-intr-o-2576744.html",
+    "imagine": "https://cdn.adh.reperio.news/image-d/dbf8f859-3e73-4fbf-8080-eefcc13124b3/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26c%3D0%252C0%252C1%252C1%26f%3Djpeg&file=image.jpeg",
+    "data": "2026-12-05T09:31:46Z"
+  },
+  {
+    "titlu": "CFR Cluj – Rapid București: Cine transmite meciul la TV",
+    "rezumat": "Partida dintre CFR Cluj și Rapid București, contând pentru etapa a 18-a a SuperLigii, se joacă sâmbătă, 5 decembrie 2026. Confruntarea de pe stadionul „Dr. Constantin Rădulescu” începe la ora 20:00.",
+    "sursa": "Libertatea",
+    "regiune": "RO",
+    "link": "https://www.libertatea.ro/sport/cine-transmite-cfr-cluj-rapid-bucuresti-la-tv-la-ce-ora-incepe-meciul-2vt6em4",
+    "imagine": "https://ocdn.eu/pulscms-transforms/1/LJ-ktkpTURBXy9iZWViODcwOGM2Mjk0MTNmMzE3NGNjNGQ1YmViYTJhMi5qcGeRlQMAzNzND1HNCJ0",
+    "data": "2026-12-05T09:31:46Z"
+  },
+  {
+    "titlu": "Unde ieșim în weekend: Târgul de Crăciun și iarmaroacele din Chișinău",
+    "rezumat": "Locuitorii din Chișinău au la dispoziție Târgul de Crăciun și diverse iarmaroace ale producătorilor locali pentru a petrece sfârșitul de săptămână. Evenimentele pun în valoare tradițiile și produsele specifice sezonului.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/05/targul-de-craciun-si-iarmaroacele-producatorilor-locali-ce-pot-vizita-chisinauienii-in-weekend/313877",
+    "imagine": "https://tv8.md/resources/2026/12/04/1a57a2b0-3302-425b-bd53-bb2ae862ed86_Untitleddesign4.webp",
+    "data": "2026-12-05T09:31:46Z"
+  },
+  {
+    "titlu": "Investitorul Anthropic avertizează asupra riscului de extincție umană provocat de AI",
+    "rezumat": "Miliardarul Jaan Tallinn, cofondator Skype și investitor Anthropic, a declarat pentru BBC că guvernele nu sunt pregătite pentru impactul real al inteligenței artificiale. El solicită măsuri urgente de reglementare în acest domeniu.",
+    "sursa": "BBC Tehnologie",
+    "regiune": "INT",
+    "link": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+    "imagine": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/83f0/live/aee783f0-f089-11f1-99b6-a35a62fa4264.jpg",
+    "data": "2026-12-05T09:31:46Z"
+  },
+  {
+    "titlu": "Meciurile etapei a 16-a din Liga 2: Lupte strânse pentru play-off",
+    "rezumat": "Primele șase meciuri ale etapei a 16-a din Liga 2 au programul stabilit. Echipe precum Metalul, Reșița, Cetatea și FC Bihor luptă pentru puncte decisive în clasament.",
+    "sursa": "ProSport",
+    "regiune": "RO",
+    "link": "https://www.prosport.ro/fotbal-intern/liga-2/etapa-16-liga-2-primele-sase-meciuri-ale-zilei-incep-la-ora-1100-metalul-ataca-pozitia-de-play-off-a-resitei-cetatea-si-fc-bihor-au-nevoie-de-victorii-pentru-a-continua-sa-spere-si-ele-20582450",
+    "imagine": "https://www.prosport.ro/wp-content/uploads/2026/12/liga-2-etapa-16.jpg",
+    "data": "2026-12-05T09:31:46Z"
+  },
+  {
     "titlu": "Studiu neașteptat: Consumul moderat de alcool ar putea prelungi viața bărbaților",
     "rezumat": "Un studiu desfășurat pe zeci de mii de suedezi sugerează că bărbații care consumă cantități moderate de alcool ar putea trăi mai mult decât cei care beau foarte puțin sau deloc. Cercetarea a fost publicată în „Annals of Internal Medicine”.",
     "sursa": "Gândul",
@@ -78,15 +132,6 @@
     "regiune": "MD",
     "link": "https://tv8.md/2026/12/05/video-pensiile-ar-putea-creste-cu-peste-8-2-in-2027-mai-mult-decat-au-estimat-autoritatile-cand-va-fi-luata-decizia-finala/313861",
     "imagine": "https://tv8.md/resources/2026/12/04/0f044ecd-f3b3-4ff3-bd42-9976c7db06d7_Emilia-2026-12-04T233015.696.webp",
-    "data": "2026-12-05T09:21:38Z"
-  },
-  {
-    "titlu": "Proiectul de reformă bugetară din Republica Moldova aduce reduceri ale celui de-al 13-lea salariu",
-    "rezumat": "Parlamentul de la Chișinău a aprobat în primă lectură o reformă a sistemului de salarizare bugetară care prevede diminuarea celei de-a treisprezecea salarizări începând din 2027. În timp ce autoritățile invocă echitatea, sindicatele avertizează asupra scăderii veniturilor.",
-    "sursa": "România TV",
-    "regiune": "RO",
-    "link": "https://www.romaniatv.net/ce-de-al-13-lea-salariu-al-bugetarilor-redus-din-2027-autoritatile-invoca-echitatea-salariala-iar-sindicatele-avertizeaza-asupra-pierderilor-de-venit_9923020.html",
-    "imagine": "https://www.romaniatv.net/wp-content/uploads/2025/12/Al-13-lea-salariu.jpg",
     "data": "2026-12-05T09:21:38Z"
   },
   {
@@ -4453,50 +4498,5 @@
     "link": "https://www.cotidianul.ro/invita-magia-craciunului-in-casa-ta-cu-colectiile-de-decoratiuni-actuel-de-la-auchan/",
     "imagine": "",
     "data": "2026-12-04T15:51:39Z"
-  },
-  {
-    "titlu": "Alexandra Dariescu, pianista care duce numele României pe marile scene",
-    "rezumat": "Alexandra Dariescu este prima pianistă din România care a susținut un recital la prestigiosul festival BBC Proms. Artistă de renume internațional, ea rămâne profund legată de România, considerând-o adevărata sa casă.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/social/romania-e-acasa-aici-am-pus-toate-bazele-interviu-cu-alexandra-darinescu-pianista-romanca-de-la-bbc-proms-674445.html",
-    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/04/TQBxMGTqwS7_3O.jpg",
-    "data": "2026-12-04T15:51:39Z"
-  },
-  {
-    "titlu": "Cornel Țălnar, critici dure la adresa jucătorilor de la Dinamo",
-    "rezumat": "Fostul tehnician Cornel Țălnar i-a criticat dur pe fotbaliștii lui Dinamo după înfrângerea cu Universitatea Craiova, scor 1-3. El i-a acuzat pe Karamoko și Cîrjan de suficiență și lipsă de randament pe teren.",
-    "sursa": "ProSport",
-    "regiune": "RO",
-    "link": "https://www.prosport.ro/fotbal-intern/superliga/cornel-talnar-atac-furibund-vedete-dinamo-karamoko-cirjan-20581965",
-    "imagine": "https://www.prosport.ro/wp-content/uploads/2026/12/cornel-talnar-atac-furibund-vedete-dinamo-karamoko-cirjan-1400x788.png",
-    "data": "2026-12-04T15:51:39Z"
-  },
-  {
-    "titlu": "Derby în Liga 2: SC Popești Leordeni întâlnește Concordia Chiajna",
-    "rezumat": "Partida dintre SC Popești Leordeni și Concordia Chiajna, considerată derby-ul etapei în Liga 2, a început cu un gol marcat încă din minutul 7. Meciul de la Clinceni pune față în față două dintre cele mai în formă echipe ale sezonului.",
-    "sursa": "ProSport",
-    "regiune": "RO",
-    "link": "https://www.prosport.ro/fotbal-intern/liga-2/sc-popesti-leordeni-concordia-chiajna-se-joaca-acum-meciul-de-la-clinceni-e-derby-ul-rundei-in-liga-2-si-aduce-fata-in-fata-unele-dintre-cele-mai-bune-echipe-din-acest-sezon-20581955",
-    "imagine": "https://www.prosport.ro/wp-content/uploads/2026/12/sc-popesti-leordeni-concordia-chiajna-etapa-16-liga-2.jpg",
-    "data": "2026-12-04T15:41:36Z"
-  },
-  {
-    "titlu": "Zeci de mii de locuri de muncă vacante în Republica Moldova",
-    "rezumat": "Republica Moldova înregistra aproximativ 32.300 de locuri de muncă vacante la sfârșitul lunii septembrie, în timp ce rata șomajului continuă să crească. Datele au fost publicate de Biroul Național de Statistică.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/32-300-de-posturi-libere-dar-somajul-creste-unde-sunt-cele-mai-multe-locuri-vacante-in-moldova/",
-    "imagine": "https://bani.md/wp-content/uploads/2022/08/top-cele-mai-platite-locuri-de-munca-750x420.jpg",
-    "data": "2026-12-04T15:41:36Z"
-  },
-  {
-    "titlu": "Istoria întunecată a „grădinilor umane” din Franța",
-    "rezumat": "Franța a avut nevoie de 134 de ani pentru a returna rămășițele indigenilor expuși în trecut în așa-numitele „grădini umane” din Paris ca fiind „sălbatici”. Rămășițele victimelor au fost păstrate zeci de ani în depozitele muzeelor.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/4/human-zoos-how-france-took-134-years-to-return-indigenous-people?traffic_source=rss",
-    "imagine": "",
-    "data": "2026-12-04T15:41:36Z"
   }
 ]
