@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Ce sunt ambuteiajele-fantomă și cum pot fi evitate de șoferi",
+    "rezumat": "Ambuteiajele-fantomă apar brusc pe autostrăzi, în lipsa unui obstacol vizibil, fiind generate de comportamentul în trafic. Experții arată că aceste blocaje periculoase pot fi prevenite prin aplicarea unor reguli simple de condus.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/ambuteiajele-fantoma-pericolul-ce-apare-din-senin-2576525.html",
+    "imagine": "https://cdn.adh.reperio.news/image-0/0867c8af-cf7d-458a-a142-322e9304ec9e/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
+    "data": "2026-12-05T04:01:30Z"
+  },
+  {
+    "titlu": "Bărbat din Belgia, condamnat la închisoare pentru negarea Holocaustului",
+    "rezumat": "Un tribunal din Namur l-a condamnat pe un cetățean belgian la un an de închisoare cu executare. Instanța l-a găsit vinovat de negarea Holocaustului, hărțuire și transmiterea de amenințări antisemite.",
+    "sursa": "G4Media",
+    "regiune": "RO",
+    "link": "https://www.g4media.ro/un-barbat-belgian-a-fost-condamnat-la-un-an-de-inchisoare-pentru-negarea-holocaustului-si-amenintari-antisemite.html",
+    "imagine": "https://www.g4media.ro/wp-content/uploads/2026/12/Palatul-de-Justitie-Namur.jpg",
+    "data": "2026-12-05T04:01:30Z"
+  },
+  {
+    "titlu": "Directorul Nvidia, acuzat de ignoranță deliberată în timpul unei depoziții",
+    "rezumat": "Documente recente arată că Jensen Huang, șeful Nvidia, a evitat răspunsurile directe în cadrul unei audieri cu ușile închise. Acesta a folosit formulări precum „nu știu” și „nu îmi amintesc” de peste 200 de ori.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
+    "imagine": "",
+    "data": "2026-12-05T04:01:30Z"
+  },
+  {
     "titlu": "OCDE avertizează că o criză în sectorul AI poate afecta economia globală",
     "rezumat": "Deși și-a îmbunătățit prognoza de creștere economică mondială, OCDE atrage atenția asupra riscurilor majore venite dinspre sectorul inteligenței artificiale, inflație și datoriile publice. Aceste vulnerabilități ar putea slăbi economia globală în fața unor eventuale șocuri viitoare.",
     "sursa": "News.ro",
@@ -4470,33 +4497,6 @@
     "regiune": "INT",
     "link": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
     "imagine": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28f6/live/286950f0-efd1-11f1-99b6-a35a62fa4264.png",
-    "data": "2026-12-04T11:41:36Z"
-  },
-  {
-    "titlu": "Șeful Nvidia explică cum ajung cipurile americane în China",
-    "rezumat": "Jensen Huang a recunoscut în fața Senatului SUA că cele mai puternice cipuri de inteligență artificială sunt scoase ilegal din țară. Compania încearcă să gestioneze această problemă a traficului de componente tehnologice.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/componente-pc/cum-folosesc-firmele-chineze-cipurile-nvidia-fara-sa-le-cumpere-explicatiile-lui-jensen-huang-ceo-ul-nvidia-dupa-audierile-din-senatul-sua-19290800/",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/Jensen-Huang-CEO-Nvidia-scaled-e1796383876805-1920x1080.jpg",
-    "data": "2026-12-04T11:41:36Z"
-  },
-  {
-    "titlu": "Accidente rutiere în serie din cauza poleiului pe șoselele din Bihor",
-    "rezumat": "Poliția Bihor a înregistrat mai multe incidente rutiere provocate de poleiul format pe șosele în timpul dimineții. Printre acestea se numără o coliziune între un TIR și o autoutilitară pe Inelul Metropolitan Oradea.",
-    "sursa": "BIHOREANUL",
-    "regiune": "RO",
-    "link": "https://www.ebihoreanul.ro/stiri/dupa-o-dimineata-cu-polei-in-bihor-politia-a-numarat-cinci-incidente-rutiere-inclusiv-o-coliziune-intre-un-tir-si-o-autoutilitara-207091.html",
-    "imagine": "",
-    "data": "2026-12-04T11:41:36Z"
-  },
-  {
-    "titlu": "OCDE îmbunătățește estimările de creștere economică pentru Marea Britanie",
-    "rezumat": "Organizația internațională a revizuit în creștere prognoza economică a Regatului Unit pentru anul viitor. Cu toate acestea, experții avertizează că riscurile legate de costurile energetice și vreme persistă.",
-    "sursa": "BBC Business",
-    "regiune": "INT",
-    "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-    "imagine": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg",
     "data": "2026-12-04T11:41:36Z"
   }
 ]
