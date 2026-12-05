@@ -1,5 +1,50 @@
 [
   {
+    "titlu": "Investitorul Anthropic avertizează: Inteligența Artificială poate provoca extincția umană",
+    "rezumat": "Miliardarul Jaan Tallinn a declarat pentru BBC că lipsa unor reglementări guvernamentale stricte privind inteligența artificială ar putea duce la dispariția omenirii în câțiva ani. Acesta cere măsuri urgente pentru menținerea AI sub control uman.",
+    "sursa": "BBC Tehnologie",
+    "regiune": "INT",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+    "imagine": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+    "data": "2026-12-05T18:21:46Z"
+  },
+  {
+    "titlu": "Reguli pentru telefoane în școli: Cum încearcă statele UE să limiteze ecranele",
+    "rezumat": "În timp ce în România regulile privind telefoanele mobile în școli variază de la o unitate la alta, un proiect de lege propune interzicerea totală a acestora, inclusiv în pauze. Măsura este analizată în contextul eforturilor europene de a reduce timpul petrecut de elevi în fața ecranelor.",
+    "sursa": "HotNews",
+    "regiune": "RO",
+    "link": "https://hotnews.ro/telefoanele-in-scoli-interzise-doar-in-timpul-orelor-sau-de-tot-cum-incearca-romania-si-alte-tari-ue-sa-tina-elevii-departe-de-ecrane-2421356",
+    "imagine": "",
+    "data": "2026-12-05T18:21:46Z"
+  },
+  {
+    "titlu": "Negocieri decisive în Israel pentru formarea unui guvern fără Netanyahu",
+    "rezumat": "Liderul formațiunii Yashar, Gadi Eisenkot, are timp până duminică să își asigure alianțele necesare pentru a forma un nou executiv. Mandatul său reprezintă o încercare critică de a-l înlătura de la putere pe premierul Benjamin Netanyahu.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/international/gadi-eisenkot-negocieri-israel-guvern-benjamin-netanyahu-21082880",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/gadi-eisenkot-si-benjamin-netanyahu-jpg-1280x720.jpeg",
+    "data": "2026-12-05T18:21:46Z"
+  },
+  {
+    "titlu": "Liderul Hezbollah anunță o campanie politică pentru apărarea grupării",
+    "rezumat": "Naim Qassem a criticat guvernul după ce un dosar cu explozibili a fost trimis Consiliului Judiciar. El a subliniat că protestele vor continua pentru a proteja existența organizației.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+    "imagine": "",
+    "data": "2026-12-05T18:21:46Z"
+  },
+  {
+    "titlu": "Ce materiale auxiliare pot fi cerute legal în școlile de stat din România",
+    "rezumat": "Părinții se întreabă frecvent dacă sunt obligați să cumpere materialele auxiliare solicitate de cadrele didactice. Articolul analizează cadrul legal și limitele a ceea ce o școală de stat poate cere în mod oficial.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/parintii-sunt-obligati-sa-cumpere-auxiliarele-cerute-de-profesori-ce-poate-solicita-legal-o-scoala-de-stat/",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/11/Parintii-sunt-obligati-sa-cumpere-auxiliarele-cerute-de-profesori-Ce-poate-solicita-legal-o-scoala-de-stat-800x534.jpg",
+    "data": "2026-12-05T18:21:46Z"
+  },
+  {
     "titlu": "Investitorul Jaan Tallinn cere reguli globale pentru inteligența artificială",
     "rezumat": "Cofondatorul Skype și investitorul în Anthropic, Jaan Tallinn, avertizează că lipsa unor reglementări globale stricte pentru inteligența artificială amenință însăși existența umanității. Acesta solicită o intervenție urgentă a liderilor lumii pentru a preveni riscurile majore.",
     "sursa": "Go4it",
@@ -4453,50 +4498,5 @@
     "link": "https://www.euronews.com/2026/12/05/drone-boat-rescues-pilot-after-f-16-goes-down-near-iran",
     "imagine": "",
     "data": "2026-12-05T06:41:21Z"
-  },
-  {
-    "titlu": "Anchetă în curs după prăbușirea unui avion F-16 american în zona Iranului",
-    "rezumat": "Un aparat F-16 al Statelor Unite s-a prăbușit în apropierea Strâmtorii Ormuz. Donald Trump a sugerat că aeronava ar fi putut fi doborâtă, în timp ce pilotul a fost salvat cu succes.",
-    "sursa": "Cotidianul",
-    "regiune": "RO",
-    "link": "https://www.cotidianul.ro/mister-dupa-prabusirea-unui-avion-f-16-american-langa-iran-donald-trump-poate-ca-a-fost-lovit/",
-    "imagine": "",
-    "data": "2026-12-05T06:41:21Z"
-  },
-  {
-    "titlu": "Drumurile naționale din Republica Moldova, curățate de zăpadă",
-    "rezumat": "Ninsorile recente au îngreunat traficul rutier în mai multe regiuni din Republica Moldova. Drumarii au intervenit prompt, astfel încât niciun traseu național nu este blocat.",
-    "sursa": "Moldpres",
-    "regiune": "MD",
-    "link": "https://moldpres.md/rom/societate/ninsorile-au-mobilizat-drumarii-in-mai-multe-regiuni-ale-tarii-niciun-traseu-national-nu-este-blocat",
-    "imagine": "https://moldpres.md/uploads/0/images/large/990a848f8f3e33210195d64d3ffc574d_928233973-1497316915920638-4970986147156245898-n_6b13a6d1d8f41.jpg",
-    "data": "2026-12-05T06:31:56Z"
-  },
-  {
-    "titlu": "Avion F-16 american prăbușit lângă Strâmtoarea Ormuz",
-    "rezumat": "Un aparat de vânătoare F-16 s-a prăbușit în apele din apropierea Strâmtorii Ormuz în timpul unei misiuni. Pilotul a fost salvat cu succes de o ambarcațiune americană fără echipaj.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/international/avion-f16-prabusit-stramtoarea-ormuz-pilot-salvat-21082320",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/f16.webp",
-    "data": "2026-12-05T06:31:56Z"
-  },
-  {
-    "titlu": "Facturi mai mari la energie electrică din 2027",
-    "rezumat": "Tarifele reglementate de transport și distribuție aprobate de ANRE vor crește de la 1 ianuarie 2027. Măsura se va reflecta direct în facturile a aproape nouă milioane de consumatori casnici.",
-    "sursa": "Libertatea",
-    "regiune": "RO",
-    "link": "https://www.libertatea.ro/stiri/scumpire-energie-electrica-1-ianuarie-2027-tarife-retea-distributie-anre-impact-facturi-8jwkcv2",
-    "imagine": "https://ocdn.eu/pulscms-transforms/1/naektkpTURBXy82OTEzYWNiYWU2NGM2ZjU1ZDBlOWRhMzdjNmMzNWRhYi5qcGeRlQMAAM0FAM0C0A",
-    "data": "2026-12-05T06:31:56Z"
-  },
-  {
-    "titlu": "Trafic îngreunat și polei pe drumurile din vestul țării",
-    "rezumat": "Circulația pe Varianta Ocolitoare Timișoara este blocată din cauza unui TIR care a luat foc. De asemenea, șoferii întâmpină probleme din cauza poleiului, iar utilajele acționează cu material antiderapant.",
-    "sursa": "G4Media",
-    "regiune": "RO",
-    "link": "https://www.g4media.ro/cum-se-circula-pe-principalele-drumuri-din-tara-polei-pe-mai-multe-drumuri-din-vestul-tarii-se-intervine-cu-material-antiderapant.html",
-    "imagine": "https://www.g4media.ro/wp-content/uploads/2021/12/accident-polei-politie.jpeg",
-    "data": "2026-12-05T06:31:56Z"
   }
 ]
