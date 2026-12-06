@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Adama Barrow a câştigat un nou mandat prezidenţial în Gambia",
+    "rezumat": "Actualul președinte al Gambiei, Adama Barrow, a obținut 39% din voturi și l-a învins pe principalul contracandidat al opoziției, Ousainou Darboe. Astfel, el își asigură cel de-al treilea mandat la conducerea țării.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
+    "imagine": "",
+    "data": "2026-12-06T22:11:38Z"
+  },
+  {
+    "titlu": "Accident rutier grav între Codlea și Vulcan: O tânără a murit, alte șapte persoane rănite",
+    "rezumat": "Un accident frontal între un autoturism și un microbuz s-a produs duminică seara pe drumul dintre Codlea și Vulcan. O șoferiță de 21 de ani și-a pierdut viața, iar alte șapte persoane au fost transportate la spital.",
+    "sursa": "România TV",
+    "regiune": "RO",
+    "link": "https://www.romaniatv.net/accident-grav-intre-codlea-si-vulcan-o-soferita-de-21-de-ani-a-murit-dupa-ce-a-derapat-cu-masina-si-a-lovit-frontal-un-vehicul-din-sens-opus-alte-sapte-persoane-au-ajuns-la-spital_9963130.html",
+    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/12/accident-brasov.jpg",
+    "data": "2026-12-06T22:11:38Z"
+  },
+  {
+    "titlu": "Zeci de mii de elevi din România vor fi testați pentru alfabetizare în IA",
+    "rezumat": "Aproximativ 25.000 de elevi din mai multe clase ar urma să participe pe 11 decembrie 2026 la un studiu UNICEF-Brio privind gândirea critică și inteligența artificială. Ministerul Educației nu a anunțat însă public această inițiativă derulată în colaborare cu o companie privată.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/exclusiv-aproximativ-25-000-de-elevi-din-clasele-a-ii-a-a-iv-a-a-vi-a-a-viii-a-a-x-a-si-a-xii-a-din-scoli-publice-ar-urma-sa-fie-testati-pe-11-decembrie-2026-in-timpul-orelor-intr-un-studiu-unic/",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/Captura-info-testare-150x150.jpg",
+    "data": "2026-12-06T22:11:38Z"
+  },
+  {
     "titlu": "Cști inovatoare cu inteligență artificială care citesc pe buze în șoaptă",
     "rezumat": "Compania Tacit din San Francisco dezvoltă un set de căști bazate pe inteligență artificială capabile să citească pe buze și să transforme șptele în text. Dispozitivul va permite și controlul computerelor prin comenzi vocale silențioase.",
     "sursa": "Zona IT",
@@ -4471,32 +4498,5 @@
     "link": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
     "imagine": "https://i.guim.co.uk/img/media/dddb780d086f8ced458540dae4da4ea28cda19bb/2113_142_5278_4224/master/5278.jpg?width=140&quality=85&auto=format&fit=max&s=1a2c6e93095e374ba75c1b48873bc5f2",
     "data": "2026-12-06T08:52:26Z"
-  },
-  {
-    "titlu": "Doliu în medicina din România: Un cunoscut chirurg a încetat din viață",
-    "rezumat": "Un renumit chirurg român a murit brusc chiar înainte de a intra în gardă. Cei care vor să-i aducă un ultim omagiu sunt așteptați duminică și luni la capela bisericii din Galați.",
-    "sursa": "România TV",
-    "regiune": "RO",
-    "link": "https://www.romaniatv.net/doliu-in-medicina-romaneasca-un-renumit-chirurg-a-murit-inainte-de-a-intra-in-garda_9962224.html",
-    "imagine": "https://www.romaniatv.net/wp-content/uploads/2026/12/chirurg.jpg",
-    "data": "2026-12-06T08:41:32Z"
-  },
-  {
-    "titlu": "Prăbușire puternică pentru Bitcoin pe fondul temerilor legate de inteligența artificială",
-    "rezumat": "Bitcoin a coborât sub pragul de 41.000 de dolari, marcând o scădere de aproximativ 50% față de cotația de acum o lună. Căderea vine pe fondul îngrijorărilor privind securitatea criptării în era tehnologiei avansate.",
-    "sursa": "CursDeGuvernare",
-    "regiune": "RO",
-    "link": "https://cursdeguvernare.ro/bitcoin-s-a-depreciat-cu-50-intr-o-luna-pe-fondul-temerilor-legate-de-siguranta-tehnicii-de-criptare-in-era-inteligentiei-artificiale.html",
-    "imagine": "",
-    "data": "2026-12-06T08:41:32Z"
-  },
-  {
-    "titlu": "Investiție de peste un milion de euro într-un traseu de mountain bike în stațiunea Parâng",
-    "rezumat": "Stațiunea Parâng din județul Hunedoara va beneficia de un nou traseu montan destinat bicicliștilor, lung de 4,3 kilometri. Proiectul include peste 300 de elemente specifice și zece zone de popas pentru turiști.",
-    "sursa": "TION",
-    "regiune": "RO",
-    "link": "https://www.tion.ro/turism/un-nou-traseu-spectaculos-de-mountain-bike-in-statiunea-parang-investitie-de-peste-un-milion-de-euro-2400669/?utm_source=rss&utm_medium=referral&utm_campaign=hiraggregator",
-    "imagine": "https://www.tion.ro/wp-content/uploads/2026/12/6386017Parang1.jpeg",
-    "data": "2026-12-06T08:41:32Z"
   }
 ]
