@@ -1,5 +1,14 @@
 [
   {
+    "titlu": "Microsoft va elimina suportul pentru periferice vechi în Windows 11",
+    "rezumat": "Sub pretextul îmbunătățirii securității, Microsoft pregătește eliminarea driverelor pentru numeroase accesorii USB, Bluetooth și FireWire considerate depășite. Măsura vizează componentele care folosesc rutine software vechi, afectând utilizatorii de hardware mai vechi.",
+    "sursa": "Zona IT",
+    "regiune": "RO",
+    "link": "https://zonait.ro/drivere-windows-11/",
+    "imagine": "",
+    "data": "2026-12-06T02:21:57Z"
+  },
+  {
     "titlu": "Tragerea la sorți pentru EURO 2028: Scenariile pentru naționala României",
     "rezumat": "Belfast gazdă astăzi tragerea la sorți a preliminariilor EURO 2028. Naționala României, aflată în urna a treia, își va afla adversarii din grupa de calificare.",
     "sursa": "ProSport",
@@ -4488,15 +4497,6 @@
     "regiune": "RO",
     "link": "https://jurnalul.ro/stiri/observator/autostrada-a3-inchisa-complet-iernut-chetani-polei-ruta-ocolitoare-1051321.html",
     "imagine": "https://jurnalul.ro/thumbs/landscape/2026/12/05/autostrada-a3-inchisa-complet-iernut-chetani-polei-ruta-ocolitoare-19038755.jpg",
-    "data": "2026-12-05T09:41:38Z"
-  },
-  {
-    "titlu": "Trafic blocat pe A3 din cauza poleiului și a chiciurii",
-    "rezumat": "Porțiunea de autostradă dintre Iernut și Chețani a fost închisă complet pe fondul depunerilor de polei. În ciuda intervenției utilajelor de deszăpezire, traficul a fost redirecționat pe DN15.",
-    "sursa": "G4Media",
-    "regiune": "RO",
-    "link": "https://www.g4media.ro/circulatia-pe-autostrada-a3-intre-iernut-si-chetani-inchisa-complet-din-cauza-poleiului-traficul-este-deviat-pe-dn15.html",
-    "imagine": "https://www.g4media.ro/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-11.23.21.png",
     "data": "2026-12-05T09:41:38Z"
   }
 ]
