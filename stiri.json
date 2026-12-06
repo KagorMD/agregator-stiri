@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Jurnalul de știri al dimineții din 6 decembrie 2026",
+    "rezumat": "Cele mai importante evenimente ale zilei din Europa și din întreaga lume. Sunt prezentate noutăți de ultimă oră din domenii precum politică, afaceri, cultură, divertisment și călătorii.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-morning",
+    "imagine": "",
+    "data": "2026-12-06T06:11:21Z"
+  },
+  {
+    "titlu": "Mihai Mincu, surprins la un restaurant din Capitală",
+    "rezumat": "Ginerele lui Gigi Becali a fost surprins de paparazii în timp ce lua masa la un restaurant cunoscut din oraș. Afaceristul a plecat rapid de la local la volanul bolidului său de lux.",
+    "sursa": "Cancan",
+    "regiune": "RO",
+    "link": "https://www.cancan.ro/ginerele-lui-gigi-becali-nu-face-risipa-mihai-mincu-si-a-luat-pachetul-si-a-plecat-in-tromba-cu-rolls-ul-de-15-milioane-euro-21558159",
+    "imagine": "https://www.cancan.ro/wp-content/uploads/2026/12/cancan-3-mihai-mincu-1200x675.jpg",
+    "data": "2026-12-06T06:11:21Z"
+  },
+  {
+    "titlu": "Sc escenarii pentru preliminariile EURO 2028: grupa favorită și cea dificilă",
+    "rezumat": "Naționala României își așteaptă adversarii din preliminariile Campionatului European din 2028. Experții analizează care ar fi cea mai accesibilă grupă, dar și cel mai dificil scenariu pentru „tricolori”.",
+    "sursa": "Fanatik",
+    "regiune": "RO",
+    "link": "https://www.fanatik.ro/grupa-de-vis-si-grupa-de-cosmar-pentru-romania-in-preliminariile-euro-2028-21609046",
+    "imagine": "https://www.fanatik.ro/wp-content/thumbnails/S86_lptxy3OX3RJqmy4NLC8hVO4=/1200x675/smart/filters:contrast(5):format(jpeg):quality(90)/wp-content/uploads/2026/12/grupa-romania-preliminariile-euro-2028.jpg",
+    "data": "2026-12-06T06:11:21Z"
+  },
+  {
     "titlu": "Târgul de Crăciun din Chișinău a fost deschis de 500 de Moși Crăciun",
     "rezumat": "Sărbătorile de iarnă au debutat la Chișinău printr-o paradă inedită a Moșilor de Crăciun. O jumătate de mie de participanți au marcat deschiderea oficială a pomului și a târgului din Piața Marii Adunări Naționale.",
     "sursa": "News.ro",
@@ -4470,33 +4497,6 @@
     "regiune": "RO",
     "link": "https://adevarul.ro/showbiz/moment-stanjenitor-in-direct-la-vocea-romaniei-2576750.html",
     "imagine": "https://cdn.adh.reperio.news/image-7/7ee5f6b3-8086-4f5b-b1e6-f717f393f135/index.png?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "data": "2026-12-05T10:31:31Z"
-  },
-  {
-    "titlu": "Selecționerul Norvegiei lăudă două handbaliste românce",
-    "rezumat": "Ole Gjekstad a remarcat prestațiile excelentă ale jucătoarelor Lorena Ostase și Bianca Curmenț. Antrenorul nordicilor s-a arătat impresionat de evoluția celor două sportive.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/sport/selectionerul-norvegiei-impresionat-de-doua-dintre-jucatoarele-romaniei-excelent",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/Romania-EURO-2026-handbal-1024x683.webp",
-    "data": "2026-12-05T10:31:31Z"
-  },
-  {
-    "titlu": "Rusia își intensifică activitatea militară la granița cu Estonia",
-    "rezumat": "Imaginile din satelit arată o creștere bruscă a activității militare ruse la frontiera cu Estonia. Aceste mișcări ridică suspiciuni privind pregătirea unei posibile invazii într-o țară NATO.",
-    "sursa": "Antena 3 CNN",
-    "regiune": "RO",
-    "link": "https://www.antena3.ro/externe/rusia-pare-ca-pregateste-o-invazie-rapida-intr-o-tara-nato-ce-miscari-la-granita-se-vad-din-satelit-813818.html",
-    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/12/05/rusia-pare-ca-pregateste-o-invazie-rapida-intr-o-tara-nato-ce-miscari-la-granita-se-vad-din-satelit-1125158.jpg",
-    "data": "2026-12-05T10:31:31Z"
-  },
-  {
-    "titlu": "Casă de 8.000 de euro în munți, fără facturi",
-    "rezumat": "Un bărbat a cumpărat o locuință din piatră în Italia și a transformat-o într-un refugiu autonom. Deși nu se poate ajunge cu mașina, casa dispune de utilități proprii și nu generează costuri lunare.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/economic/a-dat-8000-de-euro-pe-o-casa-in-munti-si-a-scapat-si-de-facturi-pana-la-ea-ajunge-doar-pe-jos-674498.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F5%2F674498%2Ffotojet-24-3aee114a.jpg",
     "data": "2026-12-05T10:31:31Z"
   }
 ]
