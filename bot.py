@@ -14,11 +14,49 @@ FUS_SITE = ZoneInfo("Europe/Chisinau")
 
 # 1. Lista surselor (pagini / secțiuni de știri, fără RSS)
 SURSE_PAGINI = [
+    # --- ROMÂNIA ---
     {"nume": "Digi24", "url": "https://www.digi24.ro/stiri/actualitate", "regiune": "RO"},
     {"nume": "HotNews", "url": "https://hotnews.ro/c/actualitate", "regiune": "RO"},
+    {"nume": "G4Media", "url": "https://www.g4media.ro/category/actualitate", "regiune": "RO"},
+    {"nume": "Adevărul", "url": "https://adevarul.ro/stiri-interne", "regiune": "RO"},
+    {"nume": "Libertatea", "url": "https://www.libertatea.ro/stiri", "regiune": "RO"},
+    {"nume": "Știrile ProTV", "url": "https://stirileprotv.ro/stiri/actualitate/", "regiune": "RO"},
+    {"nume": "Observator News", "url": "https://observatornews.ro/actualitate", "regiune": "RO"},
+    {"nume": "Antena 3 CNN", "url": "https://www.antena3.ro/actualitate", "regiune": "RO"},
+    {"nume": "Euronews România", "url": "https://www.euronews.ro/ro/stiri/romania", "regiune": "RO"},
+    {"nume": "News.ro", "url": "https://www.news.ro/stirile-zilei", "regiune": "RO"},
+    {"nume": "SpotMedia", "url": "https://spotmedia.ro/stiri", "regiune": "RO"},
+    {"nume": "Ziare.com", "url": "https://ziare.com/stiri-actualitate", "regiune": "RO"},
+    {"nume": "Gândul", "url": "https://www.gandul.ro/actualitate", "regiune": "RO"},
+    {"nume": "DCNews", "url": "https://www.dcnews.ro/actualitate", "regiune": "RO"},
+    {"nume": "TVR Info", "url": "https://tvrinfo.ro/stiri/", "regiune": "RO"},
+    {"nume": "Ziarul Financiar", "url": "https://www.zf.ro/eveniment", "regiune": "RO"},
+    {"nume": "Profit.ro", "url": "https://www.profit.ro/stiri/economie", "regiune": "RO"},
+    {"nume": "Economica.net", "url": "https://www.economica.net/category/economie", "regiune": "RO"},
+    {"nume": "Gazeta Sporturilor", "url": "https://www.gsp.ro/fotbal", "regiune": "RO"},
+    {"nume": "Digi Sport", "url": "https://www.digisport.ro/fotbal", "regiune": "RO"},
+    {"nume": "Go4it", "url": "https://www.go4it.ro/stiri/", "regiune": "RO"},
+
+    # --- REPUBLICA MOLDOVA ---
     {"nume": "TV8", "url": "https://tv8.md/stiri", "regiune": "MD"},
     {"nume": "Agora.md", "url": "https://agora.md/stiri", "regiune": "MD"},
+    {"nume": "NewsMaker", "url": "https://newsmaker.md/ro/novosti/", "regiune": "MD"},
+    {"nume": "Ziarul de Gardă", "url": "https://www.zdg.md/stiri/", "regiune": "MD"},
+    {"nume": "IPN", "url": "https://www.ipn.md/ro/noutati", "regiune": "MD"},
+    {"nume": "UNIMEDIA", "url": "https://unimedia.info/ro/stiri/", "regiune": "MD"},
+    {"nume": "Realitatea.md", "url": "https://realitatea.md/stiri/", "regiune": "MD"},
+    {"nume": "Publika.md", "url": "https://www.publika.md/stiri/", "regiune": "MD"},
+    {"nume": "Deschide.md", "url": "https://deschide.md/ro/stiri/", "regiune": "MD"},
+    {"nume": "Noi.md", "url": "https://noi.md/md/stiri", "regiune": "MD"},
+    {"nume": "Bani.md", "url": "https://bani.md/stiri/", "regiune": "MD"},
+
+    # --- INTERNAȚIONALE ---
     {"nume": "BBC News", "url": "https://www.bbc.com/news/world", "regiune": "INT"},
+    {"nume": "BBC Business", "url": "https://www.bbc.com/news/business", "regiune": "INT"},
+    {"nume": "BBC Tech", "url": "https://www.bbc.com/news/technology", "regiune": "INT"},
+    {"nume": "The Guardian World", "url": "https://www.theguardian.com/world", "regiune": "INT"},
+    {"nume": "Euronews", "url": "https://www.euronews.com/news/international", "regiune": "INT"},
+    {"nume": "DW World", "url": "https://www.dw.com/en/top-stories/s-9097", "regiune": "INT"},
 ]
 
 FISIER_STIRI = "stiri.json"
