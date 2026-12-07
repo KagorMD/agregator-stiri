@@ -491,7 +491,8 @@ def ruleaza_bot():
                 continue
 
             titlu, descriere_curata, imagine = extrage_detalii_articol(link)
-            if not titlu:
+            if not titlu or not imagine:
+                linkuri_existente.add(link)
                 continue
 
             if este_reclama(titlu, descriere_curata, link):
