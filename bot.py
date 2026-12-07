@@ -9,6 +9,8 @@ from zoneinfo import ZoneInfo
 from urllib.parse import urlparse
 import feedparser
 from google import genai
+import urllib.request
+from urllib.parse import urljoin
 FUS_SITE = ZoneInfo("Europe/Chisinau")
 # 1. Lista surselor RSS
 SURSE_RSS = [
@@ -292,52 +294,70 @@ def proceseaza_lot_ai(articole_brute):
     print("    [FALLBACK] Niciun model nu a răspuns pentru lot; păstrez titlurile și descrierile din RSS.")
     return [(item["titlu_curat"], item["rezumat_fb"]) for item in pregătite]
 
-# def extrage_imagine(entry):
-#     if "media_content" in entry and len(entry.media_content) > 0:
-#         url = entry.media_content[0].get("url", "")
-#         if url:
-#             return url
-#     if "enclosures" in entry and len(entry.enclosures) > 0:
-#         href = entry.enclosures[0].get("href", "")
-#         if href:
-#             return href
-#     return ""
-def extrage_imagine(entry):
-    # 1. media_content
-    if "media_content" in entry and len(entry.media_content) > 0:
-        url = entry.media_content[0].get("url", "")
-        if url:
-            return url
+def curata_url_imagine(url):
+    if not url:
+        return ""
+    if url.startswith("http://"):
+        url = url.replace("http://", "https://", 1)
+    url = re.sub(r"/ace/standard/\d+/", "/ace/standard/1024/", url)
+    url = re.sub(r"-\d{2,4}x\d{2,4}(\.(?:jpg|jpeg|png|webp))$", r"\1", url, flags=re.IGNORECASE)
+    return url
 
-    # 2. media_thumbnail
+def extrage_og_image(link_articol):
+    if not este_url_sigur(link_articol):
+        return ""
+    try:
+        req = urllib.request.Request(
+            link_articol,
+            headers={"User-Agent": "Mozilla/5.0"}
+        )
+        with urllib.request.urlopen(req, timeout=4) as resp:
+            html_head = resp.read(45000).decode("utf-8", errors="ignore")
+        match = re.search(
+            r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\']([^"\']+)["\']',
+            html_head,
+            flags=re.IGNORECASE
+        )
+        if not match:
+            match = re.search(
+                r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\']',
+                html_head,
+                flags=re.IGNORECASE
+            )
+        if match:
+            return urljoin(link_articol, html.unescape(match.group(1).strip()))
+    except Exception:
+        pass
+    return ""
+
+def extrage_imagine(entry):
+    link_articol = (entry.get("link") or "").strip()
+
+    img_og = extrage_og_image(link_articol)
+    if img_og and not any(x in img_og.lower() for x in ["logo", "default", "placeholder", "avatar"]):
+        return curata_url_imagine(img_og)
+
+    if "media_content" in entry and len(entry.media_content) > 0:
+        cel_mai_bun = max(entry.media_content, key=lambda m: int(m.get("width") or 0))
+        if cel_mai_bun.get("url"):
+            return curata_url_imagine(cel_mai_bun["url"])
+
     if "media_thumbnail" in entry and len(entry.media_thumbnail) > 0:
         url = entry.media_thumbnail[0].get("url", "")
         if url:
-            return url
+            return curata_url_imagine(url)
 
-    # 3. enclosures (doar imagini)
     if "enclosures" in entry and len(entry.enclosures) > 0:
         for enc in entry.enclosures:
             href = enc.get("href", "")
             tip = (enc.get("type") or "").lower()
             if href and ("image" in tip or re.search(r"\.(jpg|jpeg|png|webp)(\?|$)", href, re.I)):
-                return href
+                return curata_url_imagine(href)
 
-    # 4. <img src="..."> ascuns în summary / description / content
-    html_sursa = ""
-    if entry.get("summary"):
-        html_sursa += str(entry.get("summary"))
-    if entry.get("description"):
-        html_sursa += " " + str(entry.get("description"))
-    if entry.get("content") and isinstance(entry.get("content"), list):
-        html_sursa += " " + " ".join(str(c.get("value", "")) for c in entry.get("content") if isinstance(c, dict))
-
+    html_sursa = f"{entry.get('summary', '')} {entry.get('description', '')}"
     match = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', html_sursa, flags=re.IGNORECASE)
     if match:
-        url = match.group(1).strip()
-        if url.startswith("http://"):
-            url = url.replace("http://", "https://", 1)
-        return url
+        return curata_url_imagine(match.group(1).strip())
 
     return ""
 def formateaza_data_ssr(valoare_data):
