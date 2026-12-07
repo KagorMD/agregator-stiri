@@ -176,9 +176,13 @@
         }
         .card img {
             width: 100%;
-            height: 180px;
+            height: 190px;
             object-fit: cover;
+            object-position: center 20%;
             background: var(--img-bg);
+        }
+        .card:not(:has(img)) {
+            border-top: 4px solid var(--accent);
         }
         .card-body { padding: 1.2rem; flex-grow: 1; }
         .meta {
