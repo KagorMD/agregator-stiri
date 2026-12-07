@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Cele mai noi opinii și analize pe HotNews",
+    "rezumat": "Descoperă cele mai recente comentarii și opinii publicate pe HotNews.ro. Rămâi la curent cu cele mai noi perspective asupra evenimentelor actuale.",
+    "sursa": "HotNews",
+    "regiune": "RO",
+    "link": "https://hotnews.ro/c/actualitate/opinii",
+    "imagine": "https://hotnews.ro/wp-content/uploads/2024/06/1200x630.png",
+    "data": "2026-12-07T09:01:30Z"
+  },
+  {
+    "titlu": "Soluții pentru provocările climatice și de mediu pe BBC Earth",
+    "rezumat": "BBC Earth prezintă soluții inovatoare în domenii precum schimbările climatice, tehnologie, sănătate și alimentație. Inițiativele urmăresc construirea unui viitor mai durabil pentru întreaga planetă.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/future-planet",
+    "imagine": "https://ichef.bbci.co.uk/images/ic/raw/p0pk35zn.jpg",
+    "data": "2026-12-07T09:01:30Z"
+  },
+  {
+    "titlu": "Transmisiune în direct pe Dance FM",
+    "rezumat": "Ascultă în direct programele și muzica difuzate de postul de radio Dance FM.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/live/dancefm",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA3dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjEl/MkYwOCUyRjAzJTJGMTM2NDg4MF8xMzY0/ODgwX2RhbmNlZm1fNzgweDQ0MC5wbmcm/dz0xMjAwJmg9NjMwJnpjPTEmaGFzaD1l/YWExNjg1ZTE0YjBjOGQ2MTJjNjA3YTQ3M2VhNjE5Nw==.thumb.jpg",
+    "data": "2026-12-07T09:01:30Z"
+  },
+  {
     "titlu": "Transmisiune în direct pe Digi24 FM",
     "rezumat": "Ascultă în direct programele și știrile difuzate de postul de radio Digi24 FM.",
     "sursa": "Digi24",
@@ -4471,32 +4498,5 @@
     "link": "https://www.economica.net/trafic-blocat-pe-dn7-rm-valcea-sibiu-cand-se-estimeaza-reluarea-circulatiei_1002308.html",
     "imagine": "https://www.economica.net/wp-content/uploads/2026/12/dn7-valcea-1-733x420.png",
     "data": "2026-12-06T14:31:32Z"
-  },
-  {
-    "titlu": "Concurenți de la Insula Iubirii iertați de partenere după derapajele cu ispitele",
-    "rezumat": "Prințul Marco nu este singurul concurent din emisiune care și-a înșelat partenera cu o ispită, dar a primit o a doua șansă. Mai multe soții au decis să treacă peste momentele de infidelitate.",
-    "sursa": "Cancan",
-    "regiune": "RO",
-    "link": "https://www.cancan.ro/printul-marco-nu-e-singurul-care-sunt-ceilalti-2-concurenti-care-au-facut-amor-cu-ispitele-de-la-insula-iubirii-dar-au-fost-iertati-de-neveste-21560689",
-    "imagine": "https://www.cancan.ro/wp-content/uploads/2026/12/main-6-1200x686.jpeg",
-    "data": "2026-12-06T14:31:32Z"
-  },
-  {
-    "titlu": "Franța exclude o blocadă a enclavei Kaliningrad",
-    "rezumat": "Ministrul francez de Externe, Jean-Noël Barrot, aflat într-o vizită în Lituania, a declarat că Europa nu intenționează să blocheze Kaliningradul. Oficialul a subliniat că țările occidentale vor pace și resping acuzațiile Kremlinului privind presupuse acțiuni agresive.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/06/europe-has-no-intention-of-blockading-kaliningrad-french-fm-says",
-    "imagine": "",
-    "data": "2026-12-06T14:21:31Z"
-  },
-  {
-    "titlu": "Europa pregătește un plan de pace pentru Ucraina",
-    "rezumat": "Aliații europeni ai Ucrainei au stabilit un cadru de negociere cu Vladimir Putin pentru oprirea războiului. Planul include posibilitatea ridicării treptate a sancțiunilor internaționale în schimbul unui acord de pace.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/international/europa-ii-ofera-lui-putin-perspectiva-ridicarii-sanctiunilor-planul-de-negociere-pentru-incheierea-razboiului-din-ucraina.html",
-    "imagine": "https://stirileprotv.ro/img/2025/12/14/220000/62599380.jpg?fm=jpg&q=80&fit=crop&crop=4000%2C2666%2C0%2C0&w=1280",
-    "data": "2026-12-06T14:21:31Z"
   }
 ]
