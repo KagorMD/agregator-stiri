@@ -9,10 +9,10 @@ from zoneinfo import ZoneInfo
 import urllib.request
 from urllib.parse import urljoin, urlparse
 from google import genai
-import urllib.request
-from urllib.parse import urljoin
+
 FUS_SITE = ZoneInfo("Europe/Chisinau")
-# 1. Lista surselor RSS
+
+# 1. Lista surselor (pagini / secțiuni de știri, fără RSS)
 SURSE_PAGINI = [
     {"nume": "Digi24", "url": "https://www.digi24.ro/stiri/actualitate", "regiune": "RO"},
     {"nume": "HotNews", "url": "https://hotnews.ro/c/actualitate", "regiune": "RO"},
@@ -23,12 +23,11 @@ SURSE_PAGINI = [
 
 FISIER_STIRI = "stiri.json"
 FISIER_HTML = "index.html"
-MAX_STIRI = 500               # Câte știri păstrăm pe site
-MAX_STIRI_SSR = 24            # Câte știri injectăm direct în HTML pentru Google (SEO)
-MAX_STIRI_PER_RULARE = 10     # Caută până găsește maximum 10 știri noi per rulare
-MAX_SURSE_VERIFICATE = 20   # Se oprește din căutat după maximum 20 surse verificate
+MAX_STIRI = 500
+MAX_STIRI_SSR = 24
+MAX_STIRI_PER_RULARE = 10
+MAX_SURSE_VERIFICATE = 20
 
-# Ordinea modelelor încercate (primul este principalul, următoarele sunt fallback)
 MODELE_GEMINI = [
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite",
@@ -36,43 +35,20 @@ MODELE_GEMINI = [
     "gemini-3.8-flash"
 ]
 
-MAX_INCERCARI_PER_MODEL = 1   # O încercare pe model, apoi sare imediat la următorul
-PAUZA_RETRY_SEC = 2           # Pauză scurtă (secunde) între reîncercări
+MAX_INCERCARI_PER_MODEL = 1
+PAUZA_RETRY_SEC = 2
 
 CUVINTE_RECLAME = [
-    "advertorial",
-    "sponsorizat",
-    "publicitate",
-    "parteneriat",
-    "concurs",
-    "cod promo",
-    "cod promotional",
-    "cod promoțional",
-    "oferta speciala",
-    "ofertă specială",
-    "oferte speciale",
-    "reducere",
-    "reduceri",
-    "cazinou",
-    "casino",
-    "pariuri",
-    "rotiri gratuite",
-    "bonus fara depunere",
-    "bonus fără depunere",
-    "free spins",
-    "jackpot",
-    "promo",
-    "/advertorial",
-    "/sponsorizat",
-    "/promo",
-    "/publicitate",
-    "utm_source=advertorial",
-    "utm_medium=cpc",
-    "utm_medium=affiliate",
-    "continut-platit"
+    "advertorial", "sponsorizat", "publicitate", "parteneriat",
+    "concurs", "cod promo", "cod promotional", "cod promoțional",
+    "oferta speciala", "ofertă specială", "oferte speciale",
+    "reducere", "reduceri", "cazinou", "casino", "pariuri",
+    "rotiri gratuite", "bonus fara depunere", "bonus fără depunere",
+    "free spins", "jackpot", "promo", "/advertorial", "/sponsorizat",
+    "/promo", "/publicitate", "utm_source=advertorial",
+    "utm_medium=cpc", "utm_medium=affiliate", "continut-platit"
 ]
 
-# Inițializare client Gemini
 client = genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))
 
 def curata_html(text):
@@ -135,7 +111,6 @@ def pregateste_titlu_si_fallback(titlu_initial, descriere, nume_sursa):
     return titlu_curat, rezumat_fallback
 
 def proceseaza_lot_ai(articole_brute):
-    """Trimite toate știrile noi (până la 10) într-un singur apel AI și întoarce (titlu, rezumat) pentru fiecare."""
     pregătite = []
     for art in articole_brute:
         titlu_curat, rezumat_fb = pregateste_titlu_si_fallback(
@@ -201,75 +176,106 @@ def proceseaza_lot_ai(articole_brute):
                     continue
                 break
 
-    print("    [FALLBACK] Niciun model nu a răspuns pentru lot; păstrez titlurile și descrierile din RSS.")
+    print("    [FALLBACK] Niciun model nu a răspuns pentru lot; păstrez titlurile și descrierile extrase.")
     return [(item["titlu_curat"], item["rezumat_fb"]) for item in pregătite]
 
-def curata_url_imagine(url):
-    if not url:
-        return ""
-    if url.startswith("http://"):
-        url = url.replace("http://", "https://", 1)
-    url = re.sub(r"/ace/standard/\d+/", "/ace/standard/1024/", url)
-    url = re.sub(r"-\d{2,4}x\d{2,4}(\.(?:jpg|jpeg|png|webp))$", r"\1", url, flags=re.IGNORECASE)
-    return url
-
-def extrage_og_image(link_articol):
-    if not este_url_sigur(link_articol):
+def descarca_html(url, max_bytes=300000):
+    if not este_url_sigur(url):
         return ""
     try:
         req = urllib.request.Request(
-            link_articol,
-            headers={"User-Agent": "Mozilla/5.0"}
+            url,
+            headers={
+                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+                "Accept-Language": "ro-RO,ro;q=0.9,en;q=0.8"
+            }
         )
-        with urllib.request.urlopen(req, timeout=4) as resp:
-            html_head = resp.read(45000).decode("utf-8", errors="ignore")
-        match = re.search(
-            r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\']([^"\']+)["\']',
-            html_head,
-            flags=re.IGNORECASE
-        )
-        if not match:
-            match = re.search(
-                r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\']',
-                html_head,
-                flags=re.IGNORECASE
-            )
-        if match:
-            return urljoin(link_articol, html.unescape(match.group(1).strip()))
+        with urllib.request.urlopen(req, timeout=6) as resp:
+            return resp.read(max_bytes).decode("utf-8", errors="ignore")
     except Exception:
-        pass
-    return ""
+        return ""
 
-def extrage_imagine(entry):
-    link_articol = (entry.get("link") or "").strip()
+def extrage_linkuri_din_pagina(html_pagina, url_baza, limita=5):
+    linkuri = []
+    domeniu_baza = urlparse(url_baza).netloc.replace("www.", "")
 
-    img_og = extrage_og_image(link_articol)
-    if img_og and not any(x in img_og.lower() for x in ["logo", "default", "placeholder", "avatar"]):
-        return curata_url_imagine(img_og)
+    for match in re.finditer(r'<a[^>]+href=["\']([^"\']+)["\']', html_pagina, flags=re.IGNORECASE):
+        href = html.unescape(match.group(1).strip())
+        if not href or href.startswith(("#", "mailto:", "javascript:")):
+            continue
+        full_url = urljoin(url_baza, href).split("#")[0]
+        parsed = urlparse(full_url)
+        domeniu_link = parsed.netloc.replace("www.", "")
 
-    if "media_content" in entry and len(entry.media_content) > 0:
-        cel_mai_bun = max(entry.media_content, key=lambda m: int(m.get("width") or 0))
-        if cel_mai_bun.get("url"):
-            return curata_url_imagine(cel_mai_bun["url"])
+        if domeniu_link != domeniu_baza:
+            continue
+        if len(parsed.path.strip("/")) < 12:
+            continue
+        if any(x in full_url.lower() for x in ["/tag/", "/categorie/", "/autor/", "/video/", "/galerie/", "/search"]):
+            continue
+        if full_url not in linkuri:
+            linkuri.append(full_url)
+        if len(linkuri) >= limita:
+            break
 
-    if "media_thumbnail" in entry and len(entry.media_thumbnail) > 0:
-        url = entry.media_thumbnail[0].get("url", "")
-        if url:
-            return curata_url_imagine(url)
+    return linkuri
 
-    if "enclosures" in entry and len(entry.enclosures) > 0:
-        for enc in entry.enclosures:
-            href = enc.get("href", "")
-            tip = (enc.get("type") or "").lower()
-            if href and ("image" in tip or re.search(r"\.(jpg|jpeg|png|webp)(\?|$)", href, re.I)):
-                return curata_url_imagine(href)
+def extrage_detalii_articol(url_articol):
+    html_art = descarca_html(url_articol, max_bytes=250000)
+    if not html_art:
+        return "", "", ""
 
-    html_sursa = f"{entry.get('summary', '')} {entry.get('description', '')}"
-    match = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', html_sursa, flags=re.IGNORECASE)
-    if match:
-        return curata_url_imagine(match.group(1).strip())
+    titlu = ""
+    m_og_title = re.search(
+        r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\']([^"\']+)["\']',
+        html_art,
+        flags=re.IGNORECASE
+    ) or re.search(
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:title["\']',
+        html_art,
+        flags=re.IGNORECASE
+    )
+    if m_og_title:
+        titlu = curata_html(html.unescape(m_og_title.group(1)))
+    if not titlu:
+        m_h1 = re.search(r'<h1[^>]*>(.*?)</h1>', html_art, flags=re.IGNORECASE | re.DOTALL)
+        if m_h1:
+            titlu = curata_html(html.unescape(m_h1.group(1)))
 
-    return ""
+    descriere = ""
+    m_desc = re.search(
+        r'<meta[^>]+(?:name|property)=["\'](?:description|og:description)["\'][^>]+content=["\']([^"\']+)["\']',
+        html_art,
+        flags=re.IGNORECASE
+    ) or re.search(
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:name|property)=["\'](?:description|og:description)["\']',
+        html_art,
+        flags=re.IGNORECASE
+    )
+    if m_desc:
+        descriere = curata_html(html.unescape(m_desc.group(1)))
+
+    imagine = ""
+    m_img = re.search(
+        r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\']([^"\']+)["\']',
+        html_art,
+        flags=re.IGNORECASE
+    ) or re.search(
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\']',
+        html_art,
+        flags=re.IGNORECASE
+    )
+    if m_img:
+        img_url = urljoin(url_articol, html.unescape(m_img.group(1).strip()))
+        if not any(x in img_url.lower() for x in ["logo", "default", "placeholder", "avatar"]):
+            if img_url.startswith("http://"):
+                img_url = img_url.replace("http://", "https://", 1)
+            img_url = re.sub(r"/ace/standard/\d+/", "/ace/standard/1024/", img_url)
+            img_url = re.sub(r"-\d{2,4}x\d{2,4}(\.(?:jpg|jpeg|png|webp))$", r"\1", img_url, flags=re.IGNORECASE)
+            imagine = img_url
+
+    return titlu, descriere, imagine
+
 def formateaza_data_ssr(valoare_data):
     if not valoare_data:
         return ""
@@ -287,7 +293,6 @@ def construieste_card_html(stire):
     regiune_raw = str(stire.get("regiune") or "RO").upper()
     regiune = html.escape(regiune_raw if regiune_raw in ("RO", "MD", "INT") else "RO", quote=True)
     titlu = html.escape(str(stire.get("titlu") or ""))
-    
     rezumat = html.escape(str(stire.get("rezumat") or ""))
     data_raw = str(stire.get("data") or "")
     data_afisata = html.escape(formateaza_data_ssr(data_raw))
@@ -358,104 +363,28 @@ def injecteaza_in_index_html(toate_stirile, data_actualizare):
         f.write(continut_nou)
 
     print(f"    [OK] Injectat {len(stiri_ssr)} știri și data '{data_actualizare}' în {FISIER_HTML}.")
-def descarca_html(url, max_bytes=300000):
-    if not este_url_sigur(url):
-        return ""
-    try:
-        req = urllib.request.Request(
-            url,
-            headers={
-                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-                "Accept-Language": "ro-RO,ro;q=0.9,en;q=0.8"
-            }
-        )
-        with urllib.request.urlopen(req, timeout=6) as resp:
-            return resp.read(max_bytes).decode("utf-8", errors="ignore")
-    except Exception:
-        return ""
 
-def extrage_linkuri_din_pagina(html_pagina, url_baza, limita=5):
-    """Extrage link-uri probabile de articole dintr-o pagină de știri."""
-    linkuri = []
-    domeniu_baza = urlparse(url_baza).netloc.replace("www.", "")
+def actualizeaza_sitemap(data_iso):
+    continut_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="[http://www.sitemaps.org/schemas/sitemap/0.9](http://www.sitemaps.org/schemas/sitemap/0.9)">
+  <url>
+    <loc>[https://musteata.com/](https://musteata.com/)</loc>
+    <lastmod>{data_iso}</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
+"""
+    with open("sitemap.xml", "w", encoding="utf-8") as f:
+        f.write(continut_xml)
+    print("    [OK] Actualizat sitemap.xml.")
 
-    for match in re.finditer(r'<a[^>]+href=["\']([^"\']+)["\']', html_pagina, flags=re.IGNORECASE):
-        href = html.unescape(match.group(1).strip())
-        if not href or href.startswith(("#", "mailto:", "javascript:")):
-            continue
-        full_url = urljoin(url_baza, href).split("#")[0]
-        parsed = urlparse(full_url)
-        domeniu_link = parsed.netloc.replace("www.", "")
+def ruleaza_bot():
+    stiri_existente = incarca_stiri_existente()
+    linkuri_existente = {s.get("link", "") for s in stiri_existente if s.get("link")}
+    canditate_noi = []
 
-        # Doar același domeniu și URL-uri care par articole (au path mai lung)
-        if domeniu_link != domeniu_baza:
-            continue
-        if len(parsed.path.strip("/")) < 12:
-            continue
-        if any(x in full_url.lower() for x in ["/tag/", "/categorie/", "/autor/", "/video/", "/galerie/", "/search"]):
-            continue
-        if full_url not in linkuri:
-            linkuri.append(full_url)
-        if len(linkuri) >= limita:
-            break
-
-    return linkuri
-
-def extrage_detalii_articol(url_articol):
-    """Extrage titlu, descriere/rezumat și imagine og:image direct din pagina articolului."""
-    html_art = descarca_html(url_articol, max_bytes=250000)
-    if not html_art:
-        return "", "", ""
-
-    titlu = ""
-    m_og_title = re.search(
-        r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\']([^"\']+)["\']',
-        html_art,
-        flags=re.IGNORECASE
-    ) or re.search(
-        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:title["\']',
-        html_art,
-        flags=re.IGNORECASE
-    )
-    if m_og_title:
-        titlu = curata_html(html.unescape(m_og_title.group(1)))
-    if not titlu:
-        m_h1 = re.search(r'<h1[^>]*>(.*?)</h1>', html_art, flags=re.IGNORECASE | re.DOTALL)
-        if m_h1:
-            titlu = curata_html(html.unescape(m_h1.group(1)))
-
-    descriere = ""
-    m_desc = re.search(
-        r'<meta[^>]+(?:name|property)=["\'](?:description|og:description)["\'][^>]+content=["\']([^"\']+)["\']',
-        html_art,
-        flags=re.IGNORECASE
-    ) or re.search(
-        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:name|property)=["\'](?:description|og:description)["\']',
-        html_art,
-        flags=re.IGNORECASE
-    )
-    if m_desc:
-        descriere = curata_html(html.unescape(m_desc.group(1)))
-
-    imagine = ""
-    m_img = re.search(
-        r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\']([^"\']+)["\']',
-        html_art,
-        flags=re.IGNORECASE
-    ) or re.search(
-        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\']',
-        html_art,
-        flags=re.IGNORECASE
-    )
-    if m_img:
-        img_url = urljoin(url_articol, html.unescape(m_img.group(1).strip()))
-        if not any(x in img_url.lower() for x in ["logo", "default", "placeholder", "avatar"]):
-            if img_url.startswith("http://"):
-                img_url = img_url.replace("http://", "https://", 1)
-            imagine = img_url
-
-    return titlu, descriere, imagine
-surse_amestecate = list(SURSE_PAGINI)
+    surse_amestecate = list(SURSE_PAGINI)
     random.shuffle(surse_amestecate)
     surse_verificate = 0
 
@@ -503,4 +432,46 @@ surse_amestecate = list(SURSE_PAGINI)
                 "imagine": imagine,
             })
             linkuri_existente.add(link)
-            break  # luăm cel mai recent articol nou de pe această pagină și trecem la următoarea sursă
+            break
+
+    acum_utc = datetime.now(timezone.utc)
+    data_iso_utc = acum_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
+    data_curenta = acum_utc.astimezone(FUS_SITE).strftime("%d.%m.%Y %H:%M")
+    stiri_noi = []
+
+    if canditate_noi:
+        rezultate_ai = proceseaza_lot_ai(canditate_noi)
+        for cand, (titlu_final, rezumat_final) in zip(canditate_noi, rezultate_ai):
+            stiri_noi.append({
+                "titlu": titlu_final,
+                "rezumat": rezumat_final,
+                "sursa": cand["sursa"],
+                "regiune": cand.get("regiune", "RO"),
+                "link": cand["link"],
+                "imagine": cand["imagine"],
+                "data": data_iso_utc
+            })
+
+    toate_stirile = (stiri_noi + stiri_existente)[:MAX_STIRI]
+    a_fost_actualizare = bool(stiri_noi) or (len(toate_stirile) != len(stiri_existente))
+
+    if a_fost_actualizare:
+        with open(FISIER_STIRI, "w", encoding="utf-8") as f:
+            json.dump(toate_stirile, f, ensure_ascii=False, indent=2)
+        print(f"Salvat {FISIER_STIRI}: {len(stiri_noi)} știri noi (surse verificate: {surse_verificate}), {len(toate_stirile)} total.")
+    else:
+        print(f"Nicio știre nouă găsită după {surse_verificate} surse verificate.")
+
+    injecteaza_in_index_html(toate_stirile, data_curenta)
+
+    lastmod_sitemap = data_iso_utc
+    if not a_fost_actualizare and os.path.exists("sitemap.xml"):
+        with open("sitemap.xml", "r", encoding="utf-8") as f:
+            match_lastmod = re.search(r"<lastmod>([^<]+)</lastmod>", f.read())
+            if match_lastmod:
+                lastmod_sitemap = match_lastmod.group(1).strip()
+
+    actualizeaza_sitemap(lastmod_sitemap)
+
+if __name__ == "__main__":
+    ruleaza_bot()
