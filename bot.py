@@ -6,109 +6,19 @@ import re
 import time
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
-from urllib.parse import urlparse
-import feedparser
+import urllib.request
+from urllib.parse import urljoin, urlparse
 from google import genai
 import urllib.request
 from urllib.parse import urljoin
 FUS_SITE = ZoneInfo("Europe/Chisinau")
 # 1. Lista surselor RSS
-SURSE_RSS = [
-# --- ROMÂNIA ---
-    {"nume": "Digi24", "url": "https://www.digi24.ro/rss", "regiune": "RO"},
-    {"nume": "HotNews", "url": "https://hotnews.ro/feed", "regiune": "RO"},
-    {"nume": "G4Media", "url": "https://www.g4media.ro/feed", "regiune": "RO"},
-    {"nume": "Adevărul", "url": "https://adevarul.ro/rss", "regiune": "RO"},
-    {"nume": "Libertatea", "url": "https://www.libertatea.ro/feed", "regiune": "RO"},
-    {"nume": "Știrile ProTV", "url": "https://stirileprotv.ro/rss", "regiune": "RO"},
-    {"nume": "Observator News", "url": "https://observatornews.ro/rss", "regiune": "RO"},
-    {"nume": "Antena 3 CNN", "url": "https://www.antena3.ro/rss", "regiune": "RO"},
-    {"nume": "Euronews România", "url": "https://www.euronews.ro/rss", "regiune": "RO"},
-    {"nume": "Mediafax", "url": "https://www.mediafax.ro/rss", "regiune": "RO"},
-    {"nume": "Agerpres", "url": "https://www.agerpres.ro/rss", "regiune": "RO"},
-    {"nume": "News.ro", "url": "https://www.news.ro/rss", "regiune": "RO"},
-    {"nume": "SpotMedia", "url": "https://spotmedia.ro/feed", "regiune": "RO"},
-    {"nume": "PressOne", "url": "https://pressone.ro/feed", "regiune": "RO"},
-    {"nume": "Recorder", "url": "https://recorder.ro/feed/", "regiune": "RO"},
-    {"nume": "Snoop", "url": "https://snoop.ro/feed/", "regiune": "RO"},
-    {"nume": "Context.ro", "url": "https://context.ro/feed/", "regiune": "RO"},
-    {"nume": "Ziare.com", "url": "https://ziare.com/rss", "regiune": "RO"},
-    {"nume": "Gândul", "url": "https://www.gandul.ro/feed", "regiune": "RO"},
-    {"nume": "Evenimentul Zilei", "url": "https://evz.ro/feed", "regiune": "RO"},
-    {"nume": "România Liberă", "url": "https://romanialibera.ro/feed/", "regiune": "RO"},
-    {"nume": "Jurnalul Național", "url": "https://jurnalul.ro/rss", "regiune": "RO"},
-    {"nume": "Cotidianul", "url": "https://www.cotidianul.ro/feed/", "regiune": "RO"},
-    {"nume": "DCNews", "url": "https://dcnews.ro/feed", "regiune": "RO"},
-    {"nume": "Stiripesurse.ro", "url": "https://www.stiripesurse.ro/rss", "regiune": "RO"},
-    {"nume": "Aktual24", "url": "https://www.aktual24.ro/feed/", "regiune": "RO"},
-    {"nume": "B1TV", "url": "https://www.b1tv.ro/feed", "regiune": "RO"},
-    {"nume": "Realitatea.net", "url": "https://www.realitatea.net/rss", "regiune": "RO"},
-    {"nume": "România TV", "url": "https://www.romaniatv.net/rss", "regiune": "RO"},
-    {"nume": "Prima News", "url": "https://www.primanews.ro/rss", "regiune": "RO"},
-    {"nume": "TVR Info", "url": "https://tvrinfo.ro/feed/", "regiune": "RO"},
-    {"nume": "RFI România", "url": "https://www.rfi.ro/rss", "regiune": "RO"},
-    {"nume": "Ziarul Financiar", "url": "https://www.zf.ro/rss", "regiune": "RO"},
-    {"nume": "Profit.ro", "url": "https://www.profit.ro/rss", "regiune": "RO"},
-    {"nume": "Economica.net", "url": "https://www.economica.net/feed", "regiune": "RO"},
-    {"nume": "Wall-Street.ro", "url": "https://www.wall-street.ro/rss", "regiune": "RO"},
-    {"nume": "StartupCafe", "url": "https://www.startupcafe.ro/rss", "regiune": "RO"},
-    {"nume": "CursDeGuvernare", "url": "https://cursdeguvernare.ro/feed", "regiune": "RO"},
-    {"nume": "Bursa.ro", "url": "https://www.bursa.ro/rss", "regiune": "RO"},
-    {"nume": "Capital", "url": "https://www.capital.ro/feed", "regiune": "RO"},
-    {"nume": "Forbes România", "url": "https://www.forbes.ro/feed", "regiune": "RO"},
-    {"nume": "Business Magazin", "url": "https://www.businessmagazin.ro/rss", "regiune": "RO"},
-    {"nume": "Gazeta Sporturilor", "url": "https://www.gsp.ro/rss", "regiune": "RO"},
-    {"nume": "Digi Sport", "url": "https://www.digisport.ro/rss", "regiune": "RO"},
-    {"nume": "ProSport", "url": "https://www.prosport.ro/feed", "regiune": "RO"},
-    {"nume": "Fanatik", "url": "https://www.fanatik.ro/feed", "regiune": "RO"},
-    {"nume": "Golazo.ro", "url": "https://golazo.ro/rss", "regiune": "RO"},
-    {"nume": "iAMsport.ro", "url": "https://iamsport.ro/rss", "regiune": "RO"},
-    {"nume": "Sport.ro", "url": "https://www.sport.ro/rss", "regiune": "RO"},
-    {"nume": "Edupedu", "url": "https://www.edupedu.ro/feed/", "regiune": "RO"},
-    {"nume": "Go4it", "url": "https://www.go4it.ro/feed", "regiune": "RO"},
-    {"nume": "Zona IT", "url": "https://zonait.ro/feed/", "regiune": "RO"},
-    {"nume": "Start-up.ro", "url": "https://start-up.ro/feed/", "regiune": "RO"},
-    {"nume": "Dilema", "url": "https://dilemaveche.ro/rss", "regiune": "RO"},
-    {"nume": "Republica", "url": "https://republica.ro/rss", "regiune": "RO"},
-    {"nume": "Contributors", "url": "https://www.contributors.ro/feed/", "regiune": "RO"},
-    {"nume": "Click!", "url": "https://click.ro/rss", "regiune": "RO"},
-    {"nume": "Cancan", "url": "https://www.cancan.ro/feed", "regiune": "RO"},
-    {"nume": "Playtech", "url": "https://playtech.ro/feed/", "regiune": "RO"},
-    {"nume": "Știri de Cluj", "url": "https://www.stiridecluj.ro/rss", "regiune": "RO"},
-    {"nume": "Ziarul de Iași", "url": "https://www.ziaruldeiasi.ro/rss", "regiune": "RO"},
-    {"nume": "Turnul Sfatului", "url": "https://www.turnulsfatului.ro/rss", "regiune": "RO"},
-    {"nume": "TION", "url": "https://www.tion.ro/feed/", "regiune": "RO"},
-    {"nume": "BIHOREANUL", "url": "https://www.ebihoreanul.ro/rss", "regiune": "RO"},
-    {"nume": "Ziua de Constanța", "url": "https://www.ziuaconstanta.ro/rss", "regiune": "RO"},
-    {"nume": "BizBrașov", "url": "https://www.bizbrasov.ro/rss", "regiune": "RO"},
-
-    # --- REPUBLICA MOLDOVA ---
-    {"nume": "TV8", "url": "https://tv8.md/rss", "regiune": "MD"},
-    {"nume": "Agora.md", "url": "https://agora.md/rss", "regiune": "MD"},
-    {"nume": "NewsMaker", "url": "https://newsmaker.md/ro/feed/", "regiune": "MD"},
-    {"nume": "Ziarul de Gardă", "url": "https://www.zdg.md/feed/", "regiune": "MD"},
-    {"nume": "IPN", "url": "https://www.ipn.md/ro/feed", "regiune": "MD"},
-    {"nume": "Moldova.org", "url": "https://moldova.org/feed/", "regiune": "MD"},
-    {"nume": "UNIMEDIA", "url": "https://unimedia.info/ro/rss/all/", "regiune": "MD"},
-    {"nume": "Realitatea.md", "url": "https://realitatea.md/feed/", "regiune": "MD"},
-    {"nume": "Moldpres", "url": "https://moldpres.md/config/rss.php?lang=rom", "regiune": "MD"},
-    {"nume": "Moldpres Sinteză", "url": "https://moldpres.md/rssSinteza.php?lang=rom", "regiune": "MD"},
-    {"nume": "Publika.md", "url": "https://www.publika.md/rss", "regiune": "MD"},
-    {"nume": "Deschide.md", "url": "https://deschide.md/ro/rss", "regiune": "MD"},
-    {"nume": "Noi.md", "url": "https://noi.md/rss", "regiune": "MD"},
-    {"nume": "Bani.md", "url": "https://bani.md/rss", "regiune": "MD"},
-
-    # --- INTERNAȚIONALE ---
-    {"nume": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "regiune": "INT"},
-    {"nume": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml", "regiune": "INT"},
-    {"nume": "BBC Natură & Mediu", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml", "regiune": "INT"},
-    {"nume": "BBC Tehnologie", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml", "regiune": "INT"},
-    {"nume": "The Guardian Business", "url": "https://www.theguardian.com/uk/business/rss", "regiune": "INT"},
-    {"nume": "The Guardian Natură", "url": "https://www.theguardian.com/uk/environment/rss", "regiune": "INT"},
-    {"nume": "The Guardian Tech", "url": "https://www.theguardian.com/uk/technology/rss", "regiune": "INT"},
-    {"nume": "Euronews", "url": "https://www.euronews.com/rss?level=vertical&name=news", "regiune": "INT"},
-    {"nume": "DW World", "url": "https://rss.dw.com/xml/rss-en-world", "regiune": "INT"},
-    {"nume": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml", "regiune": "INT"}
+SURSE_PAGINI = [
+    {"nume": "Digi24", "url": "https://www.digi24.ro/stiri/actualitate", "regiune": "RO"},
+    {"nume": "HotNews", "url": "https://hotnews.ro/c/actualitate", "regiune": "RO"},
+    {"nume": "TV8", "url": "https://tv8.md/stiri", "regiune": "MD"},
+    {"nume": "Agora.md", "url": "https://agora.md/stiri", "regiune": "MD"},
+    {"nume": "BBC News", "url": "https://www.bbc.com/news/world", "regiune": "INT"},
 ]
 
 FISIER_STIRI = "stiri.json"
@@ -448,14 +358,104 @@ def injecteaza_in_index_html(toate_stirile, data_actualizare):
         f.write(continut_nou)
 
     print(f"    [OK] Injectat {len(stiri_ssr)} știri și data '{data_actualizare}' în {FISIER_HTML}.")
+def descarca_html(url, max_bytes=300000):
+    if not este_url_sigur(url):
+        return ""
+    try:
+        req = urllib.request.Request(
+            url,
+            headers={
+                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+                "Accept-Language": "ro-RO,ro;q=0.9,en;q=0.8"
+            }
+        )
+        with urllib.request.urlopen(req, timeout=6) as resp:
+            return resp.read(max_bytes).decode("utf-8", errors="ignore")
+    except Exception:
+        return ""
 
-def ruleaza_bot():
-    stiri_existente = incarca_stiri_existente()
-    linkuri_existente = {s.get("link", "") for s in stiri_existente if s.get("link")}
-    canditate_noi = []
+def extrage_linkuri_din_pagina(html_pagina, url_baza, limita=5):
+    """Extrage link-uri probabile de articole dintr-o pagină de știri."""
+    linkuri = []
+    domeniu_baza = urlparse(url_baza).netloc.replace("www.", "")
 
-    # Amestecăm lista completă și căutăm până găsim MAX_STIRI_PER_RULARE sau până verificăm MAX_SURSE_VERIFICATE
-    surse_amestecate = list(SURSE_RSS)
+    for match in re.finditer(r'<a[^>]+href=["\']([^"\']+)["\']', html_pagina, flags=re.IGNORECASE):
+        href = html.unescape(match.group(1).strip())
+        if not href or href.startswith(("#", "mailto:", "javascript:")):
+            continue
+        full_url = urljoin(url_baza, href).split("#")[0]
+        parsed = urlparse(full_url)
+        domeniu_link = parsed.netloc.replace("www.", "")
+
+        # Doar același domeniu și URL-uri care par articole (au path mai lung)
+        if domeniu_link != domeniu_baza:
+            continue
+        if len(parsed.path.strip("/")) < 12:
+            continue
+        if any(x in full_url.lower() for x in ["/tag/", "/categorie/", "/autor/", "/video/", "/galerie/", "/search"]):
+            continue
+        if full_url not in linkuri:
+            linkuri.append(full_url)
+        if len(linkuri) >= limita:
+            break
+
+    return linkuri
+
+def extrage_detalii_articol(url_articol):
+    """Extrage titlu, descriere/rezumat și imagine og:image direct din pagina articolului."""
+    html_art = descarca_html(url_articol, max_bytes=250000)
+    if not html_art:
+        return "", "", ""
+
+    titlu = ""
+    m_og_title = re.search(
+        r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\']([^"\']+)["\']',
+        html_art,
+        flags=re.IGNORECASE
+    ) or re.search(
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:title["\']',
+        html_art,
+        flags=re.IGNORECASE
+    )
+    if m_og_title:
+        titlu = curata_html(html.unescape(m_og_title.group(1)))
+    if not titlu:
+        m_h1 = re.search(r'<h1[^>]*>(.*?)</h1>', html_art, flags=re.IGNORECASE | re.DOTALL)
+        if m_h1:
+            titlu = curata_html(html.unescape(m_h1.group(1)))
+
+    descriere = ""
+    m_desc = re.search(
+        r'<meta[^>]+(?:name|property)=["\'](?:description|og:description)["\'][^>]+content=["\']([^"\']+)["\']',
+        html_art,
+        flags=re.IGNORECASE
+    ) or re.search(
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:name|property)=["\'](?:description|og:description)["\']',
+        html_art,
+        flags=re.IGNORECASE
+    )
+    if m_desc:
+        descriere = curata_html(html.unescape(m_desc.group(1)))
+
+    imagine = ""
+    m_img = re.search(
+        r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\']([^"\']+)["\']',
+        html_art,
+        flags=re.IGNORECASE
+    ) or re.search(
+        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\']',
+        html_art,
+        flags=re.IGNORECASE
+    )
+    if m_img:
+        img_url = urljoin(url_articol, html.unescape(m_img.group(1).strip()))
+        if not any(x in img_url.lower() for x in ["logo", "default", "placeholder", "avatar"]):
+            if img_url.startswith("http://"):
+                img_url = img_url.replace("http://", "https://", 1)
+            imagine = img_url
+
+    return titlu, descriere, imagine
+surse_amestecate = list(SURSE_PAGINI)
     random.shuffle(surse_amestecate)
     surse_verificate = 0
 
@@ -469,25 +469,24 @@ def ruleaza_bot():
             break
 
         surse_verificate += 1
-        print(f"[{surse_verificate}/{MAX_SURSE_VERIFICATE}] Verific sursa: {sursa['nume']}...")
+        print(f"[{surse_verificate}/{MAX_SURSE_VERIFICATE}] Verific pagina: {sursa['nume']}...")
 
-        try:
-            feed = feedparser.parse(sursa["url"])
-        except Exception as e:
-            print(f"  -> Eroare la citirea feed-ului {sursa['nume']}: {e}")
+        html_pagina = descarca_html(sursa["url"])
+        if not html_pagina:
+            print(f"  -> Nu am putut citi pagina {sursa['nume']}")
             continue
 
-        for entry in feed.entries[:1]:
+        linkuri_art = extrage_linkuri_din_pagina(html_pagina, sursa["url"], limita=3)
+
+        for link in linkuri_art:
             if len(canditate_noi) >= MAX_STIRI_PER_RULARE:
                 break
-
-            link = (entry.get("link") or "").strip()
             if not link or link in linkuri_existente:
                 continue
 
-            titlu = curata_html(entry.get("title", "Fără titlu")) or "Fără titlu"
-            descriere_bruta = entry.get("summary") or entry.get("description") or ""
-            descriere_curata = curata_html(descriere_bruta)
+            titlu, descriere_curata, imagine = extrage_detalii_articol(link)
+            if not titlu:
+                continue
 
             if este_reclama(titlu, descriere_curata, link):
                 print(f"  -> Sar peste reclamă: {titlu[:55]}...")
@@ -501,62 +500,7 @@ def ruleaza_bot():
                 "sursa": sursa["nume"],
                 "regiune": sursa.get("regiune", "RO"),
                 "link": link,
-                "imagine": extrage_imagine(entry),
+                "imagine": imagine,
             })
             linkuri_existente.add(link)
-
-    acum_utc = datetime.now(timezone.utc)
-    data_iso_utc = acum_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
-    data_curenta = acum_utc.astimezone(FUS_SITE).strftime("%d.%m.%Y %H:%M")
-    stiri_noi = []
-    if canditate_noi:
-        rezultate_ai = proceseaza_lot_ai(canditate_noi)
-        for cand, (titlu_final, rezumat_final) in zip(canditate_noi, rezultate_ai):
-            stiri_noi.append({
-                "titlu": titlu_final,
-                "rezumat": rezumat_final,
-                "sursa": cand["sursa"],
-                "regiune": cand.get("regiune", "RO"),
-                "link": cand["link"],
-                "imagine": cand["imagine"],
-                "data": data_iso_utc
-            })
-
-    toate_stirile = (stiri_noi + stiri_existente)[:MAX_STIRI]
-    a_fost_actualizare = bool(stiri_noi) or (len(toate_stirile) != len(stiri_existente))
-
-    if a_fost_actualizare:
-        with open(FISIER_STIRI, "w", encoding="utf-8") as f:
-            json.dump(toate_stirile, f, ensure_ascii=False, indent=2)
-        print(f"Salvat {FISIER_STIRI}: {len(stiri_noi)} știri noi (surse verificate: {surse_verificate}), {len(toate_stirile)} total.")
-    else:
-        print(f"Nicio știre nouă găsită după {surse_verificate} surse verificate.")
-
-    injecteaza_in_index_html(toate_stirile, data_curenta)
-
-    lastmod_sitemap = data_iso_utc
-    if not a_fost_actualizare and os.path.exists("sitemap.xml"):
-        with open("sitemap.xml", "r", encoding="utf-8") as f:
-            match_lastmod = re.search(r"<lastmod>([^<]+)</lastmod>", f.read())
-            if match_lastmod:
-                lastmod_sitemap = match_lastmod.group(1).strip()
-
-    actualizeaza_sitemap(lastmod_sitemap)
-
-def actualizeaza_sitemap(data_iso):
-    continut_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://musteata.com/</loc>
-    <lastmod>{data_iso}</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>1.0</priority>
-  </url>
-</urlset>
-"""
-    with open("sitemap.xml", "w", encoding="utf-8") as f:
-        f.write(continut_xml)
-    print("    [OK] Actualizat sitemap.xml.")
-
-if __name__ == "__main__":
-    ruleaza_bot()
+            break  # luăm cel mai recent articol nou de pe această pagină și trecem la următoarea sursă
