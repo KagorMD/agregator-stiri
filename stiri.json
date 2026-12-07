@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Jurnalul de știri Euronews din 7 decembrie 2026",
+    "rezumat": "Cele mai importante evenimente ale zilei din Europa și din întreaga lume. Sunt acoperite subiecte de la politică și afaceri, până la cultură și călătorii.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/video/2026/12/07/latest-news-bulletin-december-7th-2026-morning",
+    "imagine": "",
+    "data": "2026-12-07T06:21:27Z"
+  },
+  {
+    "titlu": "Prețul pâinii a crescut în brutăriile de cartier",
+    "rezumat": "Românii se confruntă cu noi scumpiri în pragul sărbătorilor, prețul franzelei simple fiind majorat. Aceste scumpiri apar în contextul prelungirii plafonării adaosului comercial la alimentele de bază.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/noi-scumpiri-inainte-de-sarbatori-cat-a-ajuns-sa-coste-o-franzela-simpla-in-brutariile-de-cartier-21083589",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2025/07/paine-1280x633.png",
+    "data": "2026-12-07T06:21:27Z"
+  },
+  {
+    "titlu": "Ambasadorul României în SUA, Andrei Muraru, a demisionat",
+    "rezumat": "Andrei Muraru a renunțat la funcția de la Washington, pe care o ocupa din anul 2021. El a subliniat că există o diferență mare între așteptările din țară și realitatea construirii de influență politică în SUA.",
+    "sursa": "Republica",
+    "regiune": "RO",
+    "link": "https://republica.ro/ambasadorul-romaniei-in-sua-andrei-muraru-si-a-dat-demisia-din-functie-stiu-cat-de-mare-este-distant",
+    "imagine": "https://assets.republica.ro/20261207/1280x0/id210898.jpg",
+    "data": "2026-12-07T06:21:27Z"
+  },
+  {
+    "titlu": "Autonomia noii Dacia Spring 2027 pe autostradă",
+    "rezumat": "Jurnaliștii au testat noul model Dacia Spring pentru a afla autonomia reală la drum întins. Testul arată câți kilometri poate parcurge mașina înainte de a fi nevoie de o nouă încărcare.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/noua-dacia-spring-2027-pusa-la-incercare-pe-autostrada-cati-kilometri-poti-parcurge-in-realitate-inainte-de-a-cauta-o-statie-de-incarcare/",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Noua-Dacia-Spring-2027-800x450.jpg",
+    "data": "2026-12-07T06:21:27Z"
+  },
+  {
+    "titlu": "Patru startupuri selectate pentru investiții la PROW 2026",
+    "rezumat": "Printre companiile alese se numără un startup sârbesc care produce căsuțe inteligente pentru câini și o platformă românească de anunțuri imobiliare și auto. Acestea au fost selectate în cadrul evenimentului de la Timișoara.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/prow-2026-startup-talks-de-la-casute-inteligente-pentru-caini-la-o-alternativa-pentru-anunturi-de-vanzare-masini-si-case/",
+    "imagine": "https://start-up.ro/img/articles/3/9/4/39410/cover-39410-src.jpg",
+    "data": "2026-12-07T06:21:27Z"
+  },
+  {
+    "titlu": "Horoscopul zilei: Noroc pentru Raci și succes financiar pentru Săgetători",
+    "rezumat": "Astrele aduc oportunități importante pentru nativii diferitelor zodii în această perioadă. Află ce îți rezervă previziunile astrologice pentru astăzi.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/f0c86420c69858b2/racii-atrag-norocul-iar-sagetatorii-culeg-aplauze-si-bani-afla-ce-ti-prezic-astrele.html?utm_source=rss&utm_medium=rss&utm_campaign=rss",
+    "imagine": "https://media.unimedia.info/unimedia/20261206221244/0a135088e0d9375464e69505780ffad7dfc0861e8c07819d00574aa22dd7f145.png",
+    "data": "2026-12-07T06:21:27Z"
+  },
+  {
+    "titlu": "Vreme de iarnă și ninsori slabe în Republica Moldova",
+    "rezumat": "Meteorologii anunță temperaturi maxime de până la 2 grade Celsius pentru ziua de luni. În centrul țării sunt prognozate ninsori slabe și temperaturi în jurul valorii de zero grade.",
+    "sursa": "Ziarul de Gardă",
+    "regiune": "MD",
+    "link": "https://www.zdg.md/stiri/meteorologii-prognozeaza-ninsori-slabe-pentru-luni-7-decembrie/",
+    "imagine": "",
+    "data": "2026-12-07T06:21:27Z"
+  },
+  {
+    "titlu": "Lucrări de reparații rutiere efectuate de SDM la Timișoara",
+    "rezumat": "Societatea de Drumuri Municipale desfășoară astăzi mai multe intervenții pe străzile din Timișoara. Șoferii sunt sfătuiți să circule cu prudență în zonele unde se lucrează.",
+    "sursa": "TION",
+    "regiune": "RO",
+    "link": "https://www.tion.ro/utile/lucrari-ale-sdm-in-timisoara-astazi-7-decembrie-2-2400774/?utm_source=rss&utm_medium=referral&utm_campaign=hiraggregator",
+    "imagine": "https://www.tion.ro/wp-content/uploads/2024/06/74846791195280santiertrotuarestradasdmdruminlucrufotoarhiva.jpg",
+    "data": "2026-12-07T06:21:27Z"
+  },
+  {
     "titlu": "FCSB a găsit un nou atacant, dar transferul întâmpină obstacole",
     "rezumat": "Clubul FCSB a identificat un posibil atacant pentru lotul său, însă există o problemă care împiedică momentan finalizarea mutării. Detaliile negocierilor rămân deocamdată rezervate.",
     "sursa": "Digi Sport",
@@ -4426,77 +4498,5 @@
     "link": "https://www.digi24.ro/stiri/actualitate/politica/reactia-unui-fost-ministru-psd-dupa-demisia-lui-dumitru-chisalita-unul-a-plecat-urmatorul-trebuie-demis-cel-de-la-finante-4067563",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA2dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjAl/MkYwMiUyRjE3JTJGMTE2MTQ3Nl8xMTYx/NDc2X3Rlb2Rvcm92aWNpLXRha2UtaXQt/ZWFzeS1pbnF1YW0tZ2FuZWEuanBlZyZo/YXNoPWJmZjViZDdhN2M1MWZiNzc5ZTRhZTcwZjk5NDBlNzUx.jpeg",
     "data": "2026-12-06T11:41:31Z"
-  },
-  {
-    "titlu": "Trei persoane din Hunedoara, intoxicate cu monoxid de carbon",
-    "rezumat": "Trei persoane din localitatea Ghelari au fost transportate la spital după ce s-au intoxicat cu monoxid de carbon. Incidentul a fost provocat de un coș de fum care funcționa necorespunzător.",
-    "sursa": "Realitatea.net",
-    "regiune": "RO",
-    "link": "https://www.realitatea.net/stiri/locale/trei-persoane-din-hunedoara-intoxicate-cu-monoxid-de-carbon-cauza-un-cos-de-fum-nefunctional-6tellk",
-    "imagine": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/09/ambulanta-9UW9jJ.webp",
-    "data": "2026-12-06T11:41:31Z"
-  },
-  {
-    "titlu": "Demisia lui Chisăliță demască eșecul tehnocraților din Guvern",
-    "rezumat": "Plecarea lui Dumitru Chisăliță din Executiv scoate la iveală limitele impuse de interesele politice și presiunile din partid asupra așa-zișilor tehnocrați. Episodul confirmă dificultatea acestora de a rezista în fața deciziilor luate de liderii politici.",
-    "sursa": "Republica",
-    "regiune": "RO",
-    "link": "https://republica.ro/cu-demisia-asta-cred-ca-ne-am-lamurit-definitiv-despre-marketingul-cu-tehnocratii-din-guvernul-psd",
-    "imagine": "https://assets.republica.ro/20261119/1280x0/florin-negrutiu-2026.webp",
-    "data": "2026-12-06T11:31:36Z"
-  },
-  {
-    "titlu": "Critici severe din partea AUR privind indexarea impozitelor",
-    "rezumat": "Senatorul AUR Petrișor Peiu critică dur măsurile fiscale ale Guvernului Niculescu și acuză PSD de ezitarea de a-l nominaliza pe adevăratul responsabil, Marian Neacșu. Liderul opoziției consideră că Executivul a ajuns la un nivel alarmant de nepopularitate.",
-    "sursa": "Cotidianul",
-    "regiune": "RO",
-    "link": "https://www.cotidianul.ro/petrisor-peiu-dupa-indexarea-impozitelor-un-semn-ca-guvernul-niculescu-a-ajuns-la-un-punct-incredibil-de-jos/",
-    "imagine": "",
-    "data": "2026-12-06T11:31:36Z"
-  },
-  {
-    "titlu": "Marine Le Pen și Giorgia Meloni se întâlnesc la Roma",
-    "rezumat": "Lidera extremei drepte din Franța, Marine Le Pen, se va întâlni duminică la Roma cu premierul italian Giorgia Meloni. Discuțiile de la festivalul politic Atreju vizează subiecte cheie precum bugetul UE și sprijinul acordat Ucrainei.",
-    "sursa": "DCNews",
-    "regiune": "RO",
-    "link": "https://www.dcnews.ro/bugetul-ue-sprijinul-ucraina-mana-extremei-drepte-marine-pen_1100871.html",
-    "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/12/06/bugetul-ue-sprijinul-ucraina-mana-extremei-drepte-marine-pen-5474259.png",
-    "data": "2026-12-06T11:31:36Z"
-  },
-  {
-    "titlu": "Un „Moș Crăciun zburător” a fost reținut în Germania",
-    "rezumat": "Un incident neobișnuit a avut loc la un târg de Crăciun din Germania, unde un animator îmbrăcat în Moș Crăciun a fost reținut de poliție. Autoritățile nu au oferit încă detalii suplimentare despre motivele arestării.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/06/mos-craciun-zburator-in-catuse-a-fost-retinut-la-un-targ-de-craciun-din-germania/313905",
-    "imagine": "https://tv8.md/resources/2026/12/05/1685d856-c131-4bdb-bdce-0e09367f7615_descrcare.webp",
-    "data": "2026-12-06T11:31:36Z"
-  },
-  {
-    "titlu": "Ministerul Finanțelor infirmă impozitarea proprietăților la valoarea de piață în 2027",
-    "rezumat": "Guvernul a aprobat un proiect de ordonanță care stabilește regulile fiscale pentru anul 2027. Ministerul Finanțelor a clarificat că proprietățile nu vor fi impozitate la valoarea de piață începând cu acel an.",
-    "sursa": "StartupCafe",
-    "regiune": "RO",
-    "link": "https://startupcafe.ro/impozitarea-proprietatilor-la-valoarea-de-piata-nu-se-aplica-in-2027-ministerul-finantelor-111332",
-    "imagine": "",
-    "data": "2026-12-06T11:31:36Z"
-  },
-  {
-    "titlu": "Marea Britanie refuză o nouă lege pentru reglementarea inteligenței artificiale",
-    "rezumat": "Secretarul britanic pentru afaceri, Jonathan Reynolds, a respins cererile privind adoptarea unei legislații stricte pentru inteligența artificială. Oficialul susține că o astfel de lege ar putea limita accesul Marii Britanii la tehnologii avansate dezvoltate internațional.",
-    "sursa": "The Guardian Tech",
-    "regiune": "INT",
-    "link": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
-    "imagine": "https://i.guim.co.uk/img/media/23d440c41f62b110eefae39e00526b8ced544ac4/224_0_2551_2040/master/2551.jpg?width=140&quality=85&auto=format&fit=max&s=d4c2111c8cf5a321cb58e56392802d2d",
-    "data": "2026-12-06T11:31:36Z"
-  },
-  {
-    "titlu": "Noi dezvăluiri făcute de Gino Iorgulescu într-un interviu eveniment",
-    "rezumat": "Președintele LPF, Gino Iorgulescu, vorbește în a doua parte a unui interviu despre momente cheie din cariera sa. Sunt abordate subiecte precum conflictele din fotbalul românesc și culisele preluării conducerii ligii.",
-    "sursa": "iAMsport.ro",
-    "regiune": "RO",
-    "link": "https://iamsport.ro/fotbal/special/interviu-eveniment-cu-gino-iorgulescu-partea-a-ii-a-dezvaluiri-fara-precedent-cearta-cu-mircea-lucescu-scandalul-cu-emeric-ienei-si-culisele-preluarii-sefiei-lpf-id63374.html",
-    "imagine": "https://iamsport.ro/img.php?u=https%3A%2F%2Fiamsport.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2025%2F12%2F16%2F43480%2F1765887169a6c4b072.jpg&w=600",
-    "data": "2026-12-06T11:21:54Z"
   }
 ]
