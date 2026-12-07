@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Pensiile și ajutoarele sociale din decembrie se plătesc mai devreme",
+    "rezumat": "Românii vor primi pensiile și ajutoarele de stat mai devreme în luna decembrie pentru a avea fonduri necesare pregătirilor de Sărbători. Poșta Română a confirmat calendarul accelerat al plăților.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/pensionarii-si-beneficiari-de-ajutor-social-si-alte-ajutoare-primesc-mai-repede-banii-lista-platilor-mai-rapide-si-ce-spune-posta-romana_1002680.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/pensionari.jpg",
+    "data": "2026-12-07T17:42:01Z"
+  },
+  {
+    "titlu": "Probleme majore pentru jurnaliștii din Republica Moldova: stres și epuizare",
+    "rezumat": "Instabilitatea financiară și volumul excesiv de muncă afectează grav productivitatea și sănătatea mintală a angajaților din presă. Mulți jurnaliști aleg să demisioneze din cauza acestor dificultăți cronice din redacții.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/instabilitatea-financiara-si-volumul-mare-de-munca-printre-principalele-probleme-ale-jurnalistilor-din-moldova",
+    "imagine": "https://realitatea.md/wp-content/uploads/2025/05/presa.jpg",
+    "data": "2026-12-07T17:42:01Z"
+  },
+  {
+    "titlu": "Noi vitralii controversate dezvăluite la catedrala Notre-Dame",
+    "rezumat": "Președintele Emmanuel Macron a vizitat catedrala pentru a dezvălui șase vitralii noi, la șase ani și jumătate după incendiul din 2019. Designul lor contemporan a stârnit dezbateri și controverse în rândul publicului.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/07/notre-dame-unveils-six-new-stained-glass-windows-six-and-a-half-years-after-fire",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/37/57/1200x675_cmsv2_435e63ef-d46f-563f-be0b-e84745a4f58e-10023757.jpg",
+    "data": "2026-12-07T17:42:01Z"
+  },
+  {
+    "titlu": "Frații Cămătaru, plasați sub control judiciar",
+    "rezumat": "Cunoscuții interlopi cunoscuți drept frații Cămătaru au fost plasați sub control judiciar în urma unei decizii recente a autorităților. Măsura vine în contextul unor dosare instrumentate de procurori.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/fratii-camataru-pusi-sub-control-judiciar-2577269.html",
+    "imagine": "https://cdn.adh.reperio.news/image-0/0f4aadca-7a14-46f0-9396-9a1145ab6981/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-07T17:42:01Z"
+  },
+  {
+    "titlu": "Forțele Navale Române au primit două noi șalupe militare",
+    "rezumat": "Dotarea Forțelor Navale a fost suplimentată cu două ambarcațiuni militare moderne, destinate executării unor misiuni specifice. Alte patru nave similare urmează să fie livrate până în anul 2027.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/doua-salupe-militare-noi-dotarea-fortelor-navale-romane-21084229",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/barca.png",
+    "data": "2026-12-07T17:42:01Z"
+  },
+  {
+    "titlu": "Guvernul suspendă ordonanța privind indexarea taxelor locale",
+    "rezumat": "Premierul a anunțat că a oprit publicarea în Monitorul Oficial a actului normativ care majora taxele locale în funcție de inflație. Executivul va reanaliza această ordonanță în perioada următoare.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/anuntul-lui-luca-niculescu-privind-ordonanta-care-indexeaza-taxele-locale-vom-reveni-asupra-acestui-act-normativ-4069533",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjI2JTJGMzA4NzMyM18zMDg3/MzIzXzE3OTU2OTA5MTRvcmlnaW5hbF8x/LmpwZWcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD0wY2UyOGVjNzc1YTgyNWY5OTFkODJiZDBlNDE5MTg1MQ==.thumb.jpg",
+    "data": "2026-12-07T17:42:01Z"
+  },
+  {
     "titlu": "Frații Nuțu și Sile Cămătaru au fost eliberați din arest",
     "rezumat": "Frații Ion și Vasile Balint au fost puși în libertate luni, după 11 zile petrecute în arest preventiv. Sile Cămătaru va rămâne sub măsură de control judiciar.",
     "sursa": "Gândul",
@@ -4444,59 +4498,5 @@
     "link": "https://spotmedia.ro/stiri/social/mistreti-care-se-plimba-printre-masini-in-bucuresti-video-usr-sector-1-administratia-condusa-de-george-tuta-a-intrat-deja-in-minivacanta-de-sarbatori",
     "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/mistret-1024x683.webp",
     "data": "2026-12-06T23:01:30Z"
-  },
-  {
-    "titlu": "Elon Musk susține că SpaceX ar putea depăși economia globală",
-    "rezumat": "Fondatorul SpaceX afirmă că valoarea companiei ar putea crește exponențial, ajungând să valoreze de un milion de ori mai mult decât economia mondială actuală, dacă va fi îndeplinită o condiție ambițioasă.",
-    "sursa": "Libertatea",
-    "regiune": "RO",
-    "link": "https://www.libertatea.ro/stiri/elon-musk-soarele-afacerea-suprema-128-trilioane-dolari-spacex-kcgqwbz",
-    "imagine": "https://ocdn.eu/pulscms-transforms/1/J8KktkuTURBXy80YjE0YzI3Zi0zZDkzLTQ2MGItYTAxYy1lNzc5MGM5YTcwYjIuanBlZ5GVAwAZzQ6wzQhD",
-    "data": "2026-12-06T23:01:30Z"
-  },
-  {
-    "titlu": "Mister la Moscova: Un avion guvernamental american a aterizat neanunțat",
-    "rezumat": "O aeronavă Boeing 757 aparținând Departamentului de Justiție din SUA a fost surprinsă aterizând la Moscova și decolând după scurt timp. Zborul misterios a fost monitorizat de platformele de specialitate, în lipsa oricăror comunicări oficiale despre o vizită diplomatică.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/international/avion-al-departamentului-de-justitie-din-sua-a-aterizat-la-moscova-duminica-seara-desi-nu-a-fost-anuntata-nicio-vizita-a-unui-oficial-american-21083574",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/airplane-ascending-into-light-blue-sky-2026-09-24-16-21-30-utc-1280x854.jpg",
-    "data": "2026-12-06T23:01:30Z"
-  },
-  {
-    "titlu": "Incident tensionat cu Andreea Hanca și un oficial al Craiovei",
-    "rezumat": "Soția fotbalistului Sergiu Hanca a fost implicată într-un conflict cu un acționar al Universității Craiova, în parcarea stadionului din Ploiești. Jandarmii au intervenit pentru a aplana scandalul de după meciul dintre Petrolul și formația olteană.",
-    "sursa": "iAMsport.ro",
-    "regiune": "RO",
-    "link": "https://iamsport.ro/fotbal/superliga/andreea-hanca-implicata-intr-un-conflict-cu-un-actionar-al-universitatii-craiova-omul-de-afaceri-s-a-repezit-spre-ea-iar-jandarmii-au-intervenit-id63489.html",
-    "imagine": "https://iamsport.ro/img.php?u=https%3A%2F%2Fiamsport.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F6%2F63489%2F1796594328a364ef89.jpeg&w=600",
-    "data": "2026-12-06T22:51:38Z"
-  },
-  {
-    "titlu": "Tesla introduce o interfață grafică inspirată din jocul GTA",
-    "rezumat": "Noua versiune Full Self-Driving V15 folosește inteligența artificială pentru a reda mediul înconjurător în timp real pe ecranul mașinii. Actualizarea transformă grafica elementelor din trafic într-o simulare similară unui joc video.",
-    "sursa": "Forbes România",
-    "regiune": "RO",
-    "link": "https://www.forbes.ro/tesla-transforma-ecranul-masinilor-intr-o-simulare-asemanatoare-jocului-gta-535549",
-    "imagine": "https://www.forbes.ro/wp-content/uploads/2026/08/shutterstock-2672061473.jpg",
-    "data": "2026-12-06T22:51:38Z"
-  },
-  {
-    "titlu": "Mii de oameni îmbrăcați în Moș Crăciun au alergat pe străzile din Liverpool",
-    "rezumat": "Aproximativ 13.000 de participanți au luat parte la ediția din acest an a marșului festiv Santa Dash. Sărbătoarea a reunit familii, prieteni și animale de companie pe parcursul unui traseu de cinci kilometri.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/video/2026/12/06/uk-13000-santas-take-to-liverpools-streets-for-annual-christmas-run",
-    "imagine": "",
-    "data": "2026-12-06T22:51:38Z"
-  },
-  {
-    "titlu": "Reacție dură a unui jucător de la Petrolul la adresa oltenilor",
-    "rezumat": "Andres Dumitrescu a lansat acuzații grave la adresa Universității Craiova, imediat după fluierul final al partidei de la Ploiești. Fotbalistul și-a exprimat nemulțumirea față de modul în care s-a desfășurat jocul.",
-    "sursa": "Fanatik",
-    "regiune": "RO",
-    "link": "https://www.fanatik.ro/jucatorii-petrolului-atac-devastator-la-adresa-craiovei-suntem-echipa-de-liga-4-21610424",
-    "imagine": "https://www.fanatik.ro/wp-content/thumbnails/i-YBDV1VIRwFhySaZ5hKl8GW018=/1200x675/smart/filters:contrast(5):format(jpeg):quality(90)/wp-content/uploads/2026/12/andres-dumitrescu.jpg",
-    "data": "2026-12-06T22:51:38Z"
   }
 ]
