@@ -57,6 +57,7 @@ SURSE_PAGINI = [
     {"nume": "The Guardian World", "url": "https://www.theguardian.com/world", "regiune": "INT"},
     {"nume": "Euronews", "url": "https://www.euronews.com/news/international", "regiune": "INT"},
     {"nume": "DW World", "url": "https://www.dw.com/en/top-stories/s-9097", "regiune": "INT"},
+    {"nume": "MSN", "url": "https://www.msn.com/ro-ro", "regiune": "RO"},
 ]
 
 FISIER_STIRI = "stiri.json"
