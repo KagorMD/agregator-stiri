@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Regatul Unit va trimite Ucrainei rachete de croazieră Storm Shadow",
+    "rezumat": "Guvernul britanic va furniza Ucrainei un nou pachet de asistență militară ce include rachete Storm Shadow. Aceste arme de precizie sunt folosite de armata ucraineană încă din 2023 împotriva țintelor rusești.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/07/uk-to-provide-ukraine-with-significant-new-package-of-storm-shadow-missiles",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/42/50/1200x675_cmsv2_5fb0cf0f-b7ec-5cda-9c02-09ed412a71cc-10024250.jpg",
+    "data": "2026-12-07T19:41:59Z"
+  },
+  {
+    "titlu": "Trafic îngreunat și polei pe mai multe șosele din țară",
+    "rezumat": "Autoritățile semnalează condiții de iarnă și polei pe drumurile din mai multe județe, inclusiv Mureș și Sălaj, iar pe DN 1 a început să ningă. Poliția le recomandă șoferilor să circule cu prudență și să adapteze viteza.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/pericol-de-polei/conditii-iarna-drumuri-tara-carosabil-alunecos-2052176",
+    "imagine": "https://s2.ziareromania.ro/?mmid=1c92456b3fba0dc052",
+    "data": "2026-12-07T19:41:59Z"
+  },
+  {
+    "titlu": "Guvernul pregătește fonduri pentru diaspora care investește în țară",
+    "rezumat": "Premierul a anunțat la Paris că Executivul va lansa programe de sprijin destinate românilor din afara țării care vor să deschidă afaceri în România. Măsurile vor deveni operaționale începând de anul viitor.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/premierul-anunta-programe-de-sprijin-din-2027-pentru-romanii-din-diaspora-care-vor-sa-investeasca-in-romania-4069673",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA3JTJGMzExNDk0OV8zMTE0/OTQ5X1NjcmVlbnNob3QtMjAyNi0xMi0w/Ny0yMDU2NTMucG5nJnc9MTIwMCZoPTYz/MCZ6Yz0xJmhhc2g9ZGZiZDU3ZWUyMjEzY2E4Y2ZlMTc4NDU3N2ZlMDc4MmM=.thumb.jpg",
+    "data": "2026-12-07T19:41:59Z"
+  },
+  {
+    "titlu": "Zeci de mii de solicitări la ambulanță într-o singură săptămână",
+    "rezumat": "Centrul Național de Asistență Medicală Urgentă a înregistrat peste 14.700 de apeluri la ambulanță la sfârșitul lunii noiembrie și începutul lunii decembrie. Peste 6.000 de pacienți, inclusiv copii, au fost transportați de urgență la spital.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/infarcturi-avc-uri-si-accidente-rutiere-bilantul-interventiilor-ambulantei-intr-o-saptamana",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/ambulanta.jpg",
+    "data": "2026-12-07T19:41:59Z"
+  },
+  {
     "titlu": "Manchester City riscă o anchetă din partea autorităților britanice",
     "rezumat": "Gruparea Manchester City ar putea fi investigată de un organism de reglementare din Regatul Unit. Cazul readuce în discuție și vechi înțelegeri financiare cu UEFA.",
     "sursa": "Euronews",
@@ -4462,41 +4498,5 @@
     "link": "https://www.mediafax.ro/externe/unul-dintre-zgarie-norii-emblematici-ai-capitalei-saudite-a-fost-lovit-intr-un-atac-revendicat-de-rebelii-houthi-este-al-cincilea-atac-asupra-cladirilor-de-birouri-din-riad-in-mai-putin-de-o-luna-23855164",
     "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/turnul-al-faisaliah-atac-houthi-arabia-saudita-1024x576.jpg",
     "data": "2026-12-07T04:32:07Z"
-  },
-  {
-    "titlu": "Un avion militar american a doborât un F-16 din greșeală",
-    "rezumat": "Armata Statelor Unite a confirmat că un aparat de zbor american a doborât din eroare un avion F-16. Incidentul a fost clasificat drept un caz de foc amical.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss",
-    "imagine": "",
-    "data": "2026-12-07T04:11:31Z"
-  },
-  {
-    "titlu": "Nvidia și SpaceX plănuiesc centre de date inteligente în spațiu",
-    "rezumat": "Cele două companii analizează posibilitatea de a amplasa sisteme de inteligență artificială în spațiul cosmic. Aceste supercomputere ar urma să fie alimentate direct cu energie solară, reducând astfel consumul masiv de pe Pământ.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/nvidia-si-spacex-vor-sa-mute-o-parte-din-inteligenta-artificiala-in-spatiu-cum-ar-functiona-calculatoarele-alimentate-de-soare/",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Elon-Musk-CEO-SpaceX-si-Tesla-Jensen-Huang-CEO-Nvidia-800x447.jpg",
-    "data": "2026-12-07T04:01:28Z"
-  },
-  {
-    "titlu": "Susținătorii Hezbollah s-au retras de pe drumul aeroportului din Beirut",
-    "rezumat": "Membrii și simpatizanții grupării Hezbollah au început retragerea de pe artera principală care duce spre aeroportul din Beirut. Măsura a fost luată după ce conducerea organizației a cerut deblocarea șoselei, în a șasea noapte de proteste.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
-    "imagine": "",
-    "data": "2026-12-07T03:51:35Z"
-  },
-  {
-    "titlu": "Opt zile libere din 2027 vor fi în weekend",
-    "rezumat": "Opt dintre cele 17 sărbători legale din anul 2027 coincid cu zilele de sâmbătă și duminică. Printre acestea se numără Ziua Unirii, 1 Mai, Adormirea Maicii Domnului și Crăciunul.",
-    "sursa": "Cotidianul",
-    "regiune": "RO",
-    "link": "https://www.cotidianul.ro/8-din-cele-17-zile-libere-din-2027-cad-in-weekend-care-sunt-si-ce-punti-pregateste-guvernul-pentru-bugetari/",
-    "imagine": "",
-    "data": "2026-12-07T03:51:35Z"
   }
 ]
