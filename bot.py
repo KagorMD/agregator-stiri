@@ -245,12 +245,11 @@ CUVINTE_TITLU_INVALID = [
 
 def pare_link_articol(parsed):
     path = parsed.path.strip("/")
-    if len(path) < 18:
+    if len(path) < 12:
         return False
     slug = path.split("/")[-1]
-    # Un articol are de obicei mai multe cuvinte legate cu '-' sau cifre (ID / dată)
-    are_slug_articol = slug.count("-") >= 3
-    are_cifre = bool(re.search(r"\d{3,}", path))
+    are_slug_articol = slug.count("-") >= 2
+    are_cifre = bool(re.search(r"\d{2,}", path))
     return are_slug_articol or are_cifre
 
 def extrage_linkuri_din_pagina(html_pagina, url_baza, limita=8):
