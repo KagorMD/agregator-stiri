@@ -1,12 +1,93 @@
 [
   {
-    "titlu": "Cum să eviți capcanele și reducerile false de Black Friday",
-    "rezumat": "Multe oferte online de Black Friday pot părea avantajoase, dar se dovedesc a fi mai costisitoare. Există metode simple prin care cumpărătorii pot identifica practicile comerciale înșelătoare.",
+    "titlu": "Tinerii antreprenori investesc în industria de apărare",
+    "rezumat": "Conflictul din Ucraina a generat o creștere globală a numărului de tineri care pun pe roate start-up-uri în sectorul Apărării. Această schimbare de mentalitate vine pe fondul unui nou context geopolitic.",
+    "sursa": "BBC Business",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/articles/c6wy070x0j8do",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/11ef/live/46ae1df0-ed62-11f1-99b6-a35a62fa4264.jpg",
+    "data": "2026-12-07T09:52:06Z"
+  },
+  {
+    "titlu": "Amenințări cu bombă la mai multe spitale din România",
+    "rezumat": "Mai multe instituții medicale din țară, inclusiv Ministerul Sănătății, au primit mesaje de amenințare cu bombă pe e-mail. Autoritățile monitorizează situația și fac apel la calm.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/amenintari-cu-bomba-la-mai-multe-institutii-medicale-din-romania-rogobete-fac-apel-la-calm-si-responsabilitate.html",
+    "imagine": "https://stirileprotv.ro/img/2025/10/01/210000/62579714.jpg?fm=jpg&q=80&fit=crop&crop=3691%2C2076%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-07T09:52:06Z"
+  },
+  {
+    "titlu": "Cele mai noi știri din economia românească",
+    "rezumat": "Portalul economic oferă zilnic noutăți despre mediul de afaceri, analize și studii recente. Sunt vizate atât evoluțiile interne, cât și cele de pe piețele externe.",
+    "sursa": "Ziarul Financiar",
+    "regiune": "RO",
+    "link": "https://www.zf.ro/trendyol-sustine-e-commerce-ul-din-romania",
+    "imagine": "https://www.zf.ro/images/ziarul-financiar.png",
+    "data": "2026-12-07T09:52:06Z"
+  },
+  {
+    "titlu": "Australia a comemorat victimele atacului de la Bondi Beach",
+    "rezumat": "Mii de oameni s-au adunat pe plaja Bondi din Sydney în timpul sărbătorii evreice Hanuka. Evenimentul a marcat împlinirea unui an de la tragicul atac armat.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/videos/c893rw3wkpwxo",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/6e2d/live/0d7dc120-f17c-11f1-99b6-a35a62fa4264.jpg",
+    "data": "2026-12-07T09:52:06Z"
+  },
+  {
+    "titlu": "Apel la calm după amenințările cu bombă din spitale",
+    "rezumat": "Ministrul Sănătății a cerut responsabilitate din partea cetățenilor în urma alertelor primite de mai multe unități medicale. Forțele de ordine au intervenit pentru a verifica situația.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/amenintari-cu-bomba-in-mai-multe-spitale-si-la-ministerul-sanatatii-in-aceasta-dimineata-alexandru-rogobete-fac-apel-la-calm-21083740",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/rogobete1-e1796634196358.jpg",
+    "data": "2026-12-07T09:52:06Z"
+  },
+  {
+    "titlu": "Octavian Popescu a strălucit în campionatul Greciei",
+    "rezumat": "Fotbalistul român a avut o prestație excelentă și o contribuție decisivă în meciul echipei sale, Kalamata. Jucătorul este împrumutat de la FCSB până la finalul sezonului.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/cel-mai-bun-de-pe-teren-octavian-popescu-prima-contributie-decisiva-in-grecia-nota-romanului-4645107",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwNiUyRjMxMTI5NTZfMzExMjk1Nl90/YXZpLnBuZyZ3PTEyMDAmaD02MzAmemM9/MSZoYXNoPWIyYmM4NGQ3YTg4NGEwMWZlZmE4NWQ0NjYyZDIzN2Ri.thumb.jpg",
+    "data": "2026-12-07T09:52:06Z"
+  },
+  {
+    "titlu": "Alertă cu bombă la Ministerul Sănătății și spitale",
+    "rezumat": "Mai multe unități medicale și ministerul de resort au fost vizate de amenințări transmise prin e-mail. SRI și Poliția monitorizează atent evoluția evenimentelor.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/alerta-terorista-in-romania-amenintari-cu-bomba-la-mai-multe-institutii-medicale-si-la-ministerul-sanatatii_1002478.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/sri-764456.jpg",
+    "data": "2026-12-07T09:52:06Z"
+  },
+  {
+    "titlu": "Cum să eviți falsele reduceri de Black Friday",
+    "rezumat": "Multe oferte online nu sunt la fel de avantajoase pe cât par și pot ascunde prețuri umflate. Specialiștii oferă sfaturi simple pentru a identifica reducerile reale.",
     "sursa": "BBC Tech",
     "regiune": "INT",
     "link": "https://www.bbc.com/future/article/20261119-the-black-friday-deals-that-rip-you-off",
     "imagine": "https://ychef.files.bbci.co.uk/624x351/p0pnxt8v.jpg",
-    "data": "2026-12-07T09:42:12Z"
+    "data": "2026-12-07T09:52:06Z"
+  },
+  {
+    "titlu": "Irina Rîngaci, pe podiumul mondial la lupte feminine",
+    "rezumat": "Sportiva din Republica Moldova s-a clasat pe locul al treilea în ierarhia mondială la categoria 65 kg. Clasamentul a fost publicat de United World Wrestling la finalul sezonului.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/moldoveanca-irina-ringaci-pe-locul-trei-in-clasamentul-mondial-la-lupte-feminine",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/ringaci-irina.jpeg",
+    "data": "2026-12-07T09:52:06Z"
+  },
+  {
+    "titlu": "Uzbekistanul vrea relații economice mai strânse cu Qatarul",
+    "rezumat": "Portofoliul de investiții dintre cele două state depășește șase miliarde de dolari. Oficialii subliniază oportunitățile majore existente în energie și infrastructură.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/07/uzbekistan-looks-to-deepen-economic-ties-with-qatar-and-the-gulf",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/27/15/1200x675_cmsv2_5ae5e3aa-2e06-51b6-82db-012059851ef2-10022715.jpg",
+    "data": "2026-12-07T09:52:06Z"
   },
   {
     "titlu": "Ucraina stabilizează frontul și respinge concesiile teritoriale",
@@ -4417,86 +4498,5 @@
     "link": "https://hotnews.ro/cazul-ministrului-chisalita-culisele-demisiei-dupa-doar-46-de-zile-un-ministru-izolat-numirea-care-l-a-convins-sa-plece-2423876",
     "imagine": "",
     "data": "2026-12-06T15:41:27Z"
-  },
-  {
-    "titlu": "Atentat terorist cu mașină-capcană la o mină din Pakistan",
-    "rezumat": "Militanții separatiști au detonat un vehicul încărcat cu două tone de explozibil la un important proiect minier din provincia Balochistan. În urma atacului s-au înregistrat victime, iar mai mulți angajați au fost luați ostatici.",
-    "sursa": "Realitatea.net",
-    "regiune": "RO",
-    "link": "https://www.realitatea.net/stiri/extern/atac-terorist-in-pakistan-la-o-mina-de-aur-si-cupru-militantii-au-detonat-o-masina-capcana-cu-doua-tone-de-explozibil-mesajul-ambasadei-sua-bin75d",
-    "imagine": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/12/atac-terorist-in-pakistan-Ya9BwH.webp",
-    "data": "2026-12-06T15:41:27Z"
-  },
-  {
-    "titlu": "Liceeni din Târgoviște au creat o aplicație cu inteligență artificială pentru limbajul semnelor",
-    "rezumat": "Șase elevi din Târgoviște au dezvoltat o aplicație inovatoare bazată pe inteligență artificială care traduce limbajul semnelor. Proiectul tinerilor a fost premiat și a urcat pe podium la o competiție de profil.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/sase-liceeni-din-targoviste-au-creat-o-aplicatie-cu-ai-pentru-limbajul-semnelor-proiectul-lor-a-ajuns-pe-podium/",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/competitie-AI-liceu-Targoviste-800x506.jpg",
-    "data": "2026-12-06T15:41:27Z"
-  },
-  {
-    "titlu": "Tronsonul Suplacu de Barcău – Chiribiș de pe Autostrada A3 ar putea fi deschis curând",
-    "rezumat": "Sectorul de autostradă dintre Suplacu de Barcău și Chiribiș ar putea fi dat în folosință în următoarele două-trei săptămâni. Estimarea aparține companiei Construcții Erbașu, implicată în lucrări.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/autostrada-a3-transilvania-33_1001548.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/erbasu-a3-viaduct.jpg",
-    "data": "2026-12-06T15:41:27Z"
-  },
-  {
-    "titlu": "Momente de panică și accidentare gravă în partida Botoșani – „U” Cluj",
-    "rezumat": "Meciul dintre FC Botoșani și Universitatea Cluj a fost marcat de o accidentare gravă a unui jucător. Jucătorul a primit îngrijiri medicale de urgență pe teren.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/liga-1/accidentare-grava-in-botosani-u-cluj-4645035",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwNiUyRjMxMTI5MTBfMzExMjkxMF9T/Y3JlZW5zaG90LTIwMjYtMTItMDYtMTcw/NzM4LnBuZyZoYXNoPTQ0Njk5ZDUzOGM1N2NlM2NiZTM5NjRkNDk4OThkZmI0.png",
-    "data": "2026-12-06T15:41:27Z"
-  },
-  {
-    "titlu": "Colaborarea dintre om și inteligența artificială în mediul profesional",
-    "rezumat": "Specialiștii WU Executive Academy analizează provocările integrării unui agent AI alături de un angajat în aceeași echipă. Principalele semne de întrebare vizează responsabilitatea legală și morală pentru rezultatele obținute.",
-    "sursa": "Ziarul Financiar",
-    "regiune": "RO",
-    "link": "https://www.zf.ro/opinii/sibylle-tretera-si-martin-giesswein-wu-executive-academy-un-angajat-si-un-agent-ai-in-aceeasi-echipa-cine-raspunde-pentru-rezultat-23296455",
-    "imagine": "https://storage0.dms.mpinteractiv.ro/media/1/1481/10369/23296455/1/man-and-woman-portrait-collage.jpg?width=700",
-    "data": "2026-12-06T15:41:27Z"
-  },
-  {
-    "titlu": "Cum pot companiile să gestioneze riscurile legate de utilizarea neautorizată a inteligenței artificiale",
-    "rezumat": "Interzicerea instrumentelor de inteligență artificială îi determină pe angajați să le folosească ascuns, crescând riscurile de securitate. Soluția propusă de experți constă în stabilirea unor reguli clare, controlul datelor și aprobări rapide, fără a bloca inovația.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/blogurile-adevarul/cum-opresti-shadow-ai-fara-sa-sufoci-initiativa-2576959.html",
-    "imagine": "https://cdn.adh.reperio.news/image-c/c0ec6dcd-3591-4f0a-b9d5-e37fc9314e0d/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "data": "2026-12-06T15:41:27Z"
-  },
-  {
-    "titlu": "Replica Gabrielei Barbu pentru Prințul Marco după acuzațiile din mediul online",
-    "rezumat": "Gabriella Barbu a reacționat public după ce Prințul Marco a pus la îndoială sentimentele ei și a acuzat-o că s-a afișat rapid cu un alt bărbat. Declarațiile vin la scurt timp după încheierea filmărilor pentru emisiunea „Insula Iubirii”.",
-    "sursa": "Cancan",
-    "regiune": "RO",
-    "link": "https://www.cancan.ro/gabriella-barbu-i-a-dat-replica-lui-marco-dupa-reuniuni-printul-a-acuzat-o-ca-a-fost-falsa-la-o-luna-era-deja-cu-alt-baiat-21560702",
-    "imagine": "https://www.cancan.ro/wp-content/uploads/2026/11/printul-marco-gabriella-suparata.jpg-1200x675.jpeg",
-    "data": "2026-12-06T15:41:27Z"
-  },
-  {
-    "titlu": "Tavi Popescu, ieșire nervoasă și pasă de gol în Grecia",
-    "rezumat": "Fostul fotbalist de la FCSB a avut o prestație remarcabilă în Grecia, unde a reușit o pasă decisivă. În timpul meciului, el a avut însă și o reacție nervoasă la adresa arbitrului, surprinsă de camerele TV.",
-    "sursa": "Fanatik",
-    "regiune": "RO",
-    "link": "https://www.fanatik.ro/gestul-lui-tavi-popescu-in-grecia-cand-a-crezut-ca-nu-l-vede-nimeni-camerele-tv-s-au-mutat-pe-fostul-fotbalist-al-fcsb-video-21609789",
-    "imagine": "https://www.fanatik.ro/wp-content/thumbnails/mj2a1Iycx8pxtazT6caLtbwkw5Y=/1200x675/smart/filters:contrast(5):format(jpeg):quality(90)/wp-content/uploads/2026/12/tavi-popescu-seara-cu-de-toate-in-kalamata-levadiakos-3-1.jpg",
-    "data": "2026-12-06T15:31:31Z"
-  },
-  {
-    "titlu": "Avioanele Poloniei au interceptat un aparat rusesc de spionaj",
-    "rezumat": "Forțele poloneze au interceptat un avion de recunoaștere rus de tip Il-20 deasupra Mării Baltice. Ministrul Apărării de la Varșovia a precizat că aeronava nu a încălcat spațiul aerian, dar a pus în pericol siguranța celorlalte zboruri.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/06/poland-intercepts-russian-il-20-reconnaissance-plane-over-baltic-sea",
-    "imagine": "",
-    "data": "2026-12-06T15:31:31Z"
   }
 ]
