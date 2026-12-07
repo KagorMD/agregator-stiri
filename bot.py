@@ -15,8 +15,7 @@ FUS_SITE = ZoneInfo("Europe/Chisinau")
 # 1. Lista surselor (pagini / secțiuni de știri, fără RSS)
 SURSE_PAGINI = [
     # --- ROMÂNIA ---
-    {"nume": "Digi24", "url": "https://www.digi24.ro/stiri/actualitate", "regiune": "RO"},
-    {"nume": "HotNews", "url": "https://hotnews.ro/c/actualitate", "regiune": "RO"},
+    {"nume": "Digi24", "url": "https://www.digi24.ro/stiri/actualitate", "regiune": "RO"},   
     {"nume": "G4Media", "url": "https://www.g4media.ro/category/actualitate", "regiune": "RO"},
     {"nume": "Adevărul", "url": "https://adevarul.ro/stiri-interne", "regiune": "RO"},
     {"nume": "Libertatea", "url": "https://www.libertatea.ro/stiri", "regiune": "RO"},
