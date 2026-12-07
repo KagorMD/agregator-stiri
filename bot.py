@@ -195,23 +195,45 @@ def descarca_html(url, max_bytes=300000):
     except Exception:
         return ""
 
-def extrage_linkuri_din_pagina(html_pagina, url_baza, limita=5):
+CUVINTE_EXCLUDE_URL = [
+    "/tag/", "/categorie/", "/autor/", "/video/", "/galerie/", "/search",
+    "/live", "/fm", "/radio", "/asculta", "/emisiuni", "/podcast",
+    "/contact", "/despre", "/confidentialitate", "/termeni", "/cookies"
+]
+
+CUVINTE_TITLU_INVALID = [
+    "digi24 fm", "ascultă live", "asculta live", "radio live", "live stream",
+    "știri pe scurt", "actualitate", "ultimele știri"
+]
+
+def pare_link_articol(parsed):
+    path = parsed.path.strip("/")
+    if len(path) < 18:
+        return False
+    slug = path.split("/")[-1]
+    # Un articol are de obicei mai multe cuvinte legate cu '-' sau cifre (ID / dată)
+    are_slug_articol = slug.count("-") >= 3
+    are_cifre = bool(re.search(r"\d{3,}", path))
+    return are_slug_articol or are_cifre
+
+def extrage_linkuri_din_pagina(html_pagina, url_baza, limita=8):
     linkuri = []
     domeniu_baza = urlparse(url_baza).netloc.replace("www.", "")
 
     for match in re.finditer(r'<a[^>]+href=["\']([^"\']+)["\']', html_pagina, flags=re.IGNORECASE):
         href = html.unescape(match.group(1).strip())
-        if not href or href.startswith(("#", "mailto:", "javascript:")):
+        if not href or href.startswith(("#", "mailto:", "javascript:", "tel:")):
             continue
-        full_url = urljoin(url_baza, href).split("#")[0]
+        full_url = urljoin(url_baza, href).split("#")[0].rstrip("/")
         parsed = urlparse(full_url)
         domeniu_link = parsed.netloc.replace("www.", "")
+        path_low = parsed.path.lower()
 
         if domeniu_link != domeniu_baza:
             continue
-        if len(parsed.path.strip("/")) < 12:
+        if any(x in path_low for x in CUVINTE_EXCLUDE_URL):
             continue
-        if any(x in full_url.lower() for x in ["/tag/", "/categorie/", "/autor/", "/video/", "/galerie/", "/search"]):
+        if not pare_link_articol(parsed):
             continue
         if full_url not in linkuri:
             linkuri.append(full_url)
@@ -219,6 +241,13 @@ def extrage_linkuri_din_pagina(html_pagina, url_baza, limita=5):
             break
 
     return linkuri
+
+def este_imagine_generica(img_url):
+    low = (img_url or "").lower()
+    return any(x in low for x in [
+        "logo", "default", "placeholder", "avatar", "favicon",
+        "digi24-fm", "radio", "live-stream", "banner-default"
+    ])
 
 def extrage_detalii_articol(url_articol):
     html_art = descarca_html(url_articol, max_bytes=250000)
@@ -242,6 +271,11 @@ def extrage_detalii_articol(url_articol):
         if m_h1:
             titlu = curata_html(html.unescape(m_h1.group(1)))
 
+    # Dacă titlul pare de radio / live / secțiune generică, îl respingem
+    titlu_low = titlu.lower()
+    if not titlu or any(bad in titlu_low for bad in CUVINTE_TITLU_INVALID):
+        return "", "", ""
+
     descriere = ""
     m_desc = re.search(
         r'<meta[^>]+(?:name|property)=["\'](?:description|og:description)["\'][^>]+content=["\']([^"\']+)["\']',
@@ -255,6 +289,10 @@ def extrage_detalii_articol(url_articol):
     if m_desc:
         descriere = curata_html(html.unescape(m_desc.group(1)))
 
+    # Dacă nu are deloc descriere utilă, probabil nu e un articol complet
+    if len(descriere) < 40:
+        return "", "", ""
+
     imagine = ""
     m_img = re.search(
         r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\']([^"\']+)["\']',
@@ -267,7 +305,7 @@ def extrage_detalii_articol(url_articol):
     )
     if m_img:
         img_url = urljoin(url_articol, html.unescape(m_img.group(1).strip()))
-        if not any(x in img_url.lower() for x in ["logo", "default", "placeholder", "avatar"]):
+        if not este_imagine_generica(img_url):
             if img_url.startswith("http://"):
                 img_url = img_url.replace("http://", "https://", 1)
             img_url = re.sub(r"/ace/standard/\d+/", "/ace/standard/1024/", img_url)
@@ -405,7 +443,7 @@ def ruleaza_bot():
             print(f"  -> Nu am putut citi pagina {sursa['nume']}")
             continue
 
-        linkuri_art = extrage_linkuri_din_pagina(html_pagina, sursa["url"], limita=3)
+        linkuri_art = extrage_linkuri_din_pagina(html_pagina, sursa["url"], limita=8)
 
         for link in linkuri_art:
             if len(canditate_noi) >= MAX_STIRI_PER_RULARE:
