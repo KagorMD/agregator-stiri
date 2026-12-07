@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Provocările mass-media din Republica Moldova în context economic actual",
+    "rezumat": "Directorul Realitatea Media Group, Dumitru Țîra, avertizează asupra scăderii drastice a pieței media din Moldova în ultimii ani. Contextul este marcat de un declin de 25% de la debutul războiului din Ucraina și necesitatea implementării unor noi metode de măsurare a audienței.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/op-ed-de-alexandr-bejenari-cum-readucem-businessul-in-mass-media",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/media.png",
+    "data": "2026-12-07T10:52:17Z"
+  },
+  {
+    "titlu": "UE relaxează regulile pentru fuziuni în vederea creării de giganți industriali",
+    "rezumat": "Comisia Europeană a anunțat măsuri mai flexibile pentru fuziunile și achizițiile între companii. Scopul acestor schimbări este de a sprijini apariția unor lideri industriali europeni capabili să concureze pe piața globală.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/incepe-era-noilor-giganti-ue-noi-reguli-pentru-nasterea-de-campioni-mondiali-in-europa-ce-masuri-a-luat-comisia-europeana_1002509.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/ue-game-of-thrones-45676543.jpg",
+    "data": "2026-12-07T10:52:17Z"
+  },
+  {
+    "titlu": "Rapid infirmă interesul pentru transferul lui Denis Alibec",
+    "rezumat": "Victor Angelescu, acționarul Rapidului, a clarificat situația privind un posibil transfer al lui Denis Alibec la echipa giuleșteană. Oficialul a exclus această mutare în contextul actual al fotbalistului.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/sport/rapid-anunt-despre-transferul-lui-denis-alibec-2",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2025/11/Alibec-FCSB-scaled.jpg",
+    "data": "2026-12-07T10:52:17Z"
+  },
+  {
+    "titlu": "Profilul locuitorilor din Pipera: Mit și realitate statistică",
+    "rezumat": "Cartierul Pipera atrage constant profesioniști cu venituri peste medie, însă datele oficiale despre această zonă sunt greu de centralizat. Lipsa unei delimitări administrative clare îngreunează realizarea unei statistici demografice precise pentru această zonă a capitalei.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/imobiliare/profil-socio-economic-locuitori-cartier-pipera-the-district-report-2029492",
+    "imagine": "https://s2.ziareromania.ro/?mmid=ce8b056b262f0774b5",
+    "data": "2026-12-07T10:52:17Z"
+  },
+  {
+    "titlu": "Sorin Grindeanu cere numirea urgentă a unui nou ministru al Energiei",
+    "rezumat": "Liderul PSD, Sorin Grindeanu, a declarat că respectă demisia lui Dumitru Chisăliță din funcția de ministru al Energiei. Acesta a subliniat necesitatea unei numiri rapide pentru a asigura stabilitatea ministerului.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/reactia-lui-grindeanu-dupa-demisia-lui-chisalita-ce-spune-despre-numirea-unui-nou-ministru-la-energie-4068551",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMyUyRjExJTJGMjYzMzY4Nl8yNjMz/Njg2X3NvcmluLWdyaW5kZWFudS1wYXJs/YW1lbnQuanBnJnc9MTIwMCZoPTYzMCZ6/Yz0xJmhhc2g9ODc2ZWZjYWMxZTk2ZGQ1YzQ1MDIyMzEzZDU2MzY0MTQ=.thumb.jpg",
+    "data": "2026-12-07T10:52:17Z"
+  },
+  {
+    "titlu": "Compania Anthropic, obligată la plata a milioane de euro în procesul privind drepturile de autor",
+    "rezumat": "Anthropic a acceptat o înțelegere record de 1,5 miliarde de dolari după ce a fost găsită responsabilă pentru utilizarea unor cărți piratate. Decizia vine în urma unui proces colectiv masiv privind încălcarea drepturilor de autor prin antrenarea modelelor AI.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/07/harry-potter-publisher-gets-initial-86m-payout-from-anthropic-in-record-copyright-settleme",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/35/35/1200x675_cmsv2_2bf04625-bcb9-5ffd-bd16-4c59fd2533f2-10023535.jpg",
+    "data": "2026-12-07T10:52:17Z"
+  },
+  {
+    "titlu": "Noul Spital Pediatric din Cluj ar putea fi finalizat în 2029",
+    "rezumat": "Autoritățile au anunțat termenul de finalizare pentru Spitalul Pediatric Monobloc din Cluj. Proiectul va fi susținut financiar prin fonduri europene atrase în perioada următoare.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/cand-va-fi-gata-spitalul-pediatric-monobloc-din-cluj-termenul-anuntat-de-autoritati-21083831",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/935030664_1534150768774719_2048990746864466045_n.jpg",
+    "data": "2026-12-07T10:52:17Z"
+  },
+  {
+    "titlu": "Prețurile carburanților în marile orașe: Cât plătesc șoferii pentru plin",
+    "rezumat": "La începutul săptămânii, prețurile benzinei și motorinei variază considerabil în funcție de oraș. În București, tarifele la motorină rămân mai ridicate comparativ cu pragul minim înregistrat la nivel național.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/unde-gasesti-cea-mai-ieftina-motorina-si-benzina-2577110.html",
+    "imagine": "https://cdn.adh.reperio.news/image-c/c9bf90bb-c2f9-46ad-a68e-ec8d0003a3b7/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-07T10:52:17Z"
+  },
+  {
     "titlu": "DNSC: Fără dovezi privind atacuri cibernetice bazate pe AI în România",
     "rezumat": "Reprezentanții DNSC anunță că, până în prezent, nu există probe care să indice folosirea inteligenței artificiale în atacurile cibernetice recente de pe teritoriul României.",
     "sursa": "Știrile ProTV",
@@ -4426,77 +4498,5 @@
     "link": "https://www.zf.ro/profesii/de-ce-dragos-paval-de-la-dedeman-este-cel-mai-admirat-ceo-din-romania-nu-poti-sa-pregatesti-generatia-urmatoare-doar-prin-sfaturi-trebuie-sa-le-oferi-responsabilitati-reale-23296465",
     "imagine": "https://storage0.dms.mpinteractiv.ro/media/1/1481/10382/23296465/2/dragos-paval.jpg?width=700",
     "data": "2026-12-06T17:11:33Z"
-  },
-  {
-    "titlu": "Incendiu violent la un bloc în construcție din Capitală",
-    "rezumat": "Un bloc cu 10 etaje aflat în construcție în București a fost cuprins de flăcări. Pompierii au intervenit pentru lichidarea incendiului.",
-    "sursa": "Profit.ro",
-    "regiune": "RO",
-    "link": "https://www.profit.ro/stiri/social/foto-incendiu-la-un-bloc-de-10-etaje-in-constructie-din-bucuresti-23034403?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-    "imagine": "https://i0.1616.ro/media/2/2621/33239/23034403/3/pompierii.jpg?width=800",
-    "data": "2026-12-06T17:11:33Z"
-  },
-  {
-    "titlu": "Max Verstappen a câștigat ultima cursă a sezonului 2026",
-    "rezumat": "Olandezul Max Verstappen s-a impus duminică în Marele Premiu de la Abu Dhabi, încheind cu o victorie sezonul de Formula 1. Colegasul său de echipă, Isack Hadjar, a plecat din pole position, dar a terminat cursa doar pe locul al optulea.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/sport/victorie-pentru-verstappen-la-marele-premiu-de-la-abu-dhabi-in-ultima-cursa-a-sezonului-2026-din-formula-1-674580.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F6%2F674580%2Fpilotul-olandez-max-verstappen-6-decembrie-2026-28eb8d83.jpg",
-    "data": "2026-12-06T17:01:29Z"
-  },
-  {
-    "titlu": "Eugen Tomac a participat la Gala ALIANȚA din Washington",
-    "rezumat": "Consilierul prezidențial Eugen Tomac a luat parte la evenimentul organizat în capitala SUA de către ambasadorul Adrian Zuckerman. Oficialul a subliniat importanța relațiilor bilaterale și a prieteniei dintre cele două țări.",
-    "sursa": "DCNews",
-    "regiune": "RO",
-    "link": "https://www.dcnews.ro/tomac-gala-alianta-organizata-washington-zuckerman-iata_1100937.html",
-    "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/12/06/tomac-gala-alianta-organizata-washington-zuckerman-iata-5474343.jpg",
-    "data": "2026-12-06T17:01:29Z"
-  },
-  {
-    "titlu": "Alegeri legislative și locale în nordul Ciprului",
-    "rezumat": "Ciprioții turci au început duminică votul pentru un nou scrutin legislativ și local. Rezultatele ar putea relansa negocierile pentru reunificarea insulei mediteraneene, divizată de peste o jumătate de secol.",
-    "sursa": "HotNews",
-    "regiune": "RO",
-    "link": "https://hotnews.ro/alegeri-cruciale-pe-insula-divizata-din-ue-rezultatul-votului-ar-putea-relansa-negocierile-2423920",
-    "imagine": "",
-    "data": "2026-12-06T17:01:29Z"
-  },
-  {
-    "titlu": "Spectacol caritabil la Teatrul Țăndărică pentru copiii din centre de plasament",
-    "rezumat": "Piesa „Să nu te pierzi” aduce pe scenă o poveste despre identitatea adolescenților într-o epocă dominată de tehnologie. Evenimentul are un scop caritabil, sprijinind copiii și tinerii dintr-un centru de plasament.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stil-de-viata/cultura/sa-nu-te-pierzi-un-spectacol-despre-curajul-de-2576967.html",
-    "imagine": "https://cdn.adh.reperio.news/image-d/d9d5ce32-3e3c-49b9-ad52-e924cc06144d/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "data": "2026-12-06T17:01:29Z"
-  },
-  {
-    "titlu": "Record de migranți care au traversat Canalul Mînecii într-o singură zi",
-    "rezumat": "Aproximativ 823 de migranți au trecut din Franța în Marea Britanie la bordul a 13 ambarcațiuni, stabilind un record pentru anul 2026. Cu toate acestea, bilanțul general al sosirilor este în scădere cu peste o treime față de anul precedent.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/06/823-migrants-cross-from-france-to-britain-in-13-boats-in-a-single-day-a-record-for-2026-so",
-    "imagine": "",
-    "data": "2026-12-06T17:01:29Z"
-  },
-  {
-    "titlu": "Oficialii Manchester City au indus în eroare ancheta financiară",
-    "rezumat": "Premierul englez a făcut publică decizia comisiei, la săptămâni după ce clubul a fost găsit vinovat de numeroase încălcări ale regulilor financiare. Ancheta a scos la iveală că oficialii grupării au furnizat informații înșelătoare.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
-    "imagine": "",
-    "data": "2026-12-06T16:51:45Z"
-  },
-  {
-    "titlu": "Stimularea comasărilor voluntare prin fonduri europene dedicate",
-    "rezumat": "Ministrul Investițiilor și Proiectelor Europene, Alexandru-Mihai Ghigiu, a anunțat că localitățile care se vor comasa voluntar vor primi acces facil la fonduri europene. Măsura va fi inclusă printr-un program dedicat în viitorul exercițiu bugetar din 2028.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/cum-incurajeaza-comasarile-voluntare-ministrul-proiectelor-europene_1002340.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/fonduri_europene_europa_68186400_71876300.jpg",
-    "data": "2026-12-06T16:51:45Z"
   }
 ]
