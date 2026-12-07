@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "OpenAI și Anthropic trec urgent la criptografia post-cuantică",
+    "rezumat": "Cele două companii își modernizează sistemele de securitate până în 2027. Măsura vine după ce au fost descoperite vulnerabilități în timpul testării unor modele AI.",
+    "sursa": "Cotidianul",
+    "regiune": "RO",
+    "link": "https://www.cotidianul.ro/openai-si-anthropic-grabesc-trecerea-la-criptografia-post-cuantica-dupa-teste-pe-modele-ai-nelansate-bitcoin-a-coborat-spre-40-900-de-dolari/",
+    "imagine": "",
+    "data": "2026-12-07T05:21:26Z"
+  },
+  {
+    "titlu": "Elena Ionescu vorbește despre perioada petrecută în trupa Mandinga",
+    "rezumat": "Artista a povestit cum a ajuns să facă parte din celebră trupă la doar 17 ani. Ea recunoaște că această experiență i-a definit cariera muzicală.",
+    "sursa": "Cancan",
+    "regiune": "RO",
+    "link": "https://www.cancan.ro/elena-ionescu-adevarul-despre-despartirea-de-mandinga-cum-a-ajuns-in-trupa-la-doar-17-ani-daca-n-ar-fi-fost-ei-viata-mea-poate-era-altfel-21560172",
+    "imagine": "https://www.cancan.ro/wp-content/uploads/2026/12/cancan-3-elena-ionescu-1200x675.jpg",
+    "data": "2026-12-07T05:21:26Z"
+  },
+  {
+    "titlu": "Loviturile Ucrainei scot la iveală vulnerabilitățile Rusiei în Africa",
+    "rezumat": "Atacurile asupra navelor rusești din Libia pun în pericol rețeaua logistică a Moscovei. Operațiunea subminează capacitatea Kremlinului de a-și susține aliații de pe continent.",
+    "sursa": "Jurnalul Național",
+    "regiune": "RO",
+    "link": "https://jurnalul.ro/stiri/externe/ucraina-loveste-imperiul-african-al-lui-putin-vulnerabilitate-rusia-1051387.html",
+    "imagine": "https://jurnalul.ro/thumbs/landscape/2026/12/07/ucraina-loveste-imperiul-african-al-lui-putin-vulnerabilitate-rusia-19038867.jpg",
+    "data": "2026-12-07T05:21:26Z"
+  },
+  {
+    "titlu": "Metodă simplă pentru a elimina microplasticele din apa potabilă",
+    "rezumat": "Cercetătorii au descoperit că simpla fierbere și filtrare a apei poate elimina până la 90% din particulele de plastic. Această tehnică poate fi aplicată cu ușurință acasă.",
+    "sursa": "Libertatea",
+    "regiune": "RO",
+    "link": "https://www.libertatea.ro/lifestyle/cum-sa-elimini-plasticul-din-apa-cu-un-truc-simplu-jgbgd2d",
+    "imagine": "https://ocdn.eu/pulscms-transforms/1/RzPktkpTURBXy82Yjc4N2Q0OTY0YzA1MjM2OWJmM2Q1MTk4NTcxZDA2Mi5qcGeRlQMAB80EsM0Cow",
+    "data": "2026-12-07T05:21:26Z"
+  },
+  {
+    "titlu": "Un avion F-16 american a fost doborât din greșeală în Orientul Mijlociu",
+    "rezumat": "Armata SUA a confirmat că aparatul de zbor prăbușit în apropierea Iranului a fost lovit de o altă aeronavă americană. Pilotul a reușit să se ejecteze în siguranță.",
+    "sursa": "HotNews",
+    "regiune": "RO",
+    "link": "https://hotnews.ro/avionul-de-vanatoare-f-16-prabusit-langa-iran-a-fost-doborat-din-greseala-de-o-alta-aeronava-americana-anunta-armata-sua-2424136",
+    "imagine": "",
+    "data": "2026-12-07T05:21:26Z"
+  },
+  {
+    "titlu": "Probleme neobișnuite la Dacia Jogger: defecțiunea la sistemul de spălare",
+    "rezumat": "Șoferii pot întâmpina situații în care lichidul pentru parbriz ajunge în plafon din cauza cedării furtunului către lunetă.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/dacia-jogger-cu-lichid-de-spalare-care-ajunge-in-plafon-cum-poate-ceda-furtunul-catre-luneta/",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Dacia-Jogger-hybrid-155-Extreme-version-31-800x533.jpg",
+    "data": "2026-12-07T05:21:26Z"
+  },
+  {
+    "titlu": "Prognoza meteo pentru 7 decembrie 2026: Ninsori și ploi în mai multe regiuni",
+    "rezumat": "Săptămâna începe cu vreme instabilă, incluzând ninsori și averse de ploi în anumite zone ale țării.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/07/meteo-vremea-azi-7-decembrie-2026-saptamana-incepe-cu-ninsori-si-averse-de-ploi-in-unele-regiuni/313929",
+    "imagine": "https://tv8.md/resources/2026/12/03/22b3ac67-666e-43d4-9a55-2e0f94e47132_IARNAMETEOFRIGGERINGHETPROMOROACAGHEATA-22.webp",
+    "data": "2026-12-07T05:21:26Z"
+  },
+  {
     "titlu": "Armata SUA confirmă doborârea unui F-16 propriu din cauza unei erori",
     "rezumat": "O anchetă preliminară arată că un avion F-16 al SUA a fost doborât din greșeală de o altă aeronavă americană, în apropierea Strâmtorii Ormuz. Incidentul s-a produs vineri, fiind anunțat oficial duminică de autoritățile militare.",
     "sursa": "Observator News",
@@ -4435,68 +4498,5 @@
     "link": "https://www.g4media.ro/inca-singur-de-sarbatori-este-posibil-sa-fii-litoromantic.html",
     "imagine": "https://www.g4media.ro/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-12.46.10.png",
     "data": "2026-12-06T10:51:48Z"
-  },
-  {
-    "titlu": "Femeie din Parcani, anchetată după ce a ascuns droguri în mașina poliției",
-    "rezumat": "O locuitoare din Parcani riscă până la trei ani de închisoare. Aceasta a încercat să ascundă substanțe interzise sub bancheta unui autovehicul al poliției.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/06/a-incercat-sa-ascunda-drogurile-sub-bancheta-masinii-politiei-o-femeie-din-parcani-risca-pana-la-trei-ani-de-inchisoare/313899",
-    "imagine": "https://tv8.md/resources/2026/11/23/1edc385a-60d7-4cb1-962d-3ba7c401ee73_Emilia-2026-11-23T125106.666.webp",
-    "data": "2026-12-06T10:41:53Z"
-  },
-  {
-    "titlu": "Elena Lasconi: „De doi ani s-a lăsat întunericul peste democraţie”",
-    "rezumat": "La împlinirea a doi ani de la anularea alegerilor prezidenţiale, fostul candidat Elena Lasconi a declarat că este în zadar să mai comenteze situația. Aceasta a subliniat că democraţia şi ţara se află într-o perioadă foarte întunecată.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/elena-lasconi-la-doi-ani-de-la-anularea-alegerilor-prezidentiale-de-doi-ani-s-a-lasat-intunericul-peste-democratie-si-tara-1922403506162026121223033287",
-    "imagine": "http://i0.1616.ro/media/2/2701/33605/23033287/1/lasconi-3-feb.jpg?width=800",
-    "data": "2026-12-06T10:41:53Z"
-  },
-  {
-    "titlu": "Marine Le Pen a discutat cu premierul italian Giorgia Meloni",
-    "rezumat": "Cele două lidere de dreapta s-au întâlnit în contextul în care Le Pen urmăreşte formarea unor alianțe europene. Franța ar putea crea o minoritate de blocaj în Consiliul UE împreună cu alte guverne de dreapta.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/06/le-pen-meets-italian-pm-meloni-as-she-eyes-european-alliances",
-    "imagine": "",
-    "data": "2026-12-06T10:41:53Z"
-  },
-  {
-    "titlu": "Marinar român rănit în urma unui atac asupra unui petrolier",
-    "rezumat": "Un petrolier aflat în largul Emiratelor Arabe Unite a fost lovit de un proiectil, provocând moartea unui membru al echipajului și rănirea altora. Un marinar român a suferit arsuri la mâini și a fost transportat la spital.",
-    "sursa": "Realitatea.net",
-    "regiune": "RO",
-    "link": "https://www.realitatea.net/stiri/extern/marinar-roman-ranit-intr-un-atac-asupra-unui-petrolier-in-largul-emiratelor-arabe-unite-video-js6lqm",
-    "imagine": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/12/atac-asupra-unui-petrolier-YBf35s.webp",
-    "data": "2026-12-06T10:41:53Z"
-  },
-  {
-    "titlu": "Dinamo o întâlnește pe Oțelul Galați în campionat",
-    "rezumat": "Echipa din Ștefan cel Mare caută să iasă din criză în meciul programat luni, de la ora 20:00. Bucureștenii vin după o serie negativă de patru înfrângeri consecutive.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/liga-1/dinamo-otelul-live-video-luni-2000-dgs-1-bucurestenii-au-patru-infrangeri-la-rand-4644559",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwNiUyRjMxMTI2MzhfMzExMjYzOF9w/cmV2aWV3LWN1LXBlcnNvbmFqZS1zdXBl/cmxpZ2EtMy5qcGcmaGFzaD04MWZlNmY1/N2VlZjQyYjZmYmQ3YTVkMTQxNmUyNGE5ZA==.jpg",
-    "data": "2026-12-06T10:41:53Z"
-  },
-  {
-    "titlu": "Șeful CIA avertizează: Putin nu vrea pace până în primăvară",
-    "rezumat": "Președintele rus intenționează să slăbească Ucraina pe parcursul iernii. Potrivit șefului CIA, liderul de la Kremlin nu ia în calcul un acord de pace în viitorul apropiat.",
-    "sursa": "Antena 3 CNN",
-    "regiune": "RO",
-    "link": "https://www.antena3.ro/externe/putin-nu-ia-in-calcul-un-acord-de-pace-pana-la-primavara-avertizeaza-seful-cia-liderul-vrea-sa-ingenuncheze-kievul-iarna-aceasta-813867.html",
-    "imagine": "https://www.antena3.ro/thumbs/landscape/2026/12/06/putin-nu-ia-in-calcul-un-acord-de-pace-pana-la-primavara-avertizeaza-seful-cia-liderul-vrea-sa-ingenuncheze-kievul-iarna-aceasta-1125281.jpg",
-    "data": "2026-12-06T10:41:53Z"
-  },
-  {
-    "titlu": "Declarație dură a lui Gigi Becali la adresa lui Mihai Rotaru",
-    "rezumat": "Patronul FCSB a avut o replică tăioasă după declarațiile finanțatorului oltean. Reacția vine în urma victoriei obținute de Universitatea Craiova în Cupa României.",
-    "sursa": "iAMsport.ro",
-    "regiune": "RO",
-    "link": "https://iamsport.ro/fotbal/superliga/gigi-becali-mesaj-razboinic-pentru-mihai-rotaru-o-decapitez-pe-craiova-anul-asta-id63447.html",
-    "imagine": "https://iamsport.ro/img.php?u=https%3A%2F%2Fiamsport.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F6%2F63447%2F179655323330345574.jpg&w=600",
-    "data": "2026-12-06T10:41:53Z"
   }
 ]
