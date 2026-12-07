@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Summitul pentru inovație de la Baku s-a concentrat pe AI și energie",
+    "rezumat": "Summitul INMerge din Baku a abordat teme precum inteligența artificială, calculul cuantic și viitorul muncii în sectorul energetic. În cadrul evenimentului au fost anunțate trei acorduri majore de investiții, iar marele premiu de 50.000 de dolari a fost câștigat de o firmă ce transformă deșeurile agricole în adezivi.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/07/baku-tech-innovation-summit-turns-to-ai-energy-and-the-future-of-work",
+    "imagine": "https://images.euronews.com/articles/stories/10/01/66/46/1200x675_cmsv2_f8a37629-7b63-5dfc-8e3a-6253790d7049-10016646.jpg",
+    "data": "2026-12-07T12:32:14Z"
+  },
+  {
+    "titlu": "Minor salvat de carabinieri de pe acoperișul unui bloc din Cahul",
+    "rezumat": "Un minor a fost observat de carabinieri pe acoperișul unei clădiri cu mai multe etaje din Cahul. Oamenii legii au intervenit rapid pentru a preveni o tragedie și l-au coborât pe copil în siguranță.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/la-un-pas-de-tragedie-un-minor-a-fost-surprins-pe-acoperisul-unei-cladiri-din-cahul",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/carabinieri.jpeg",
+    "data": "2026-12-07T12:32:14Z"
+  },
+  {
+    "titlu": "Un val de aer arctic amenință sud-estul Europei pe fondul El Niño",
+    "rezumat": "Intensitatea record a fenomenului El Niño din acest an provoacă anomalii termice severe la nivel global. Slăbirea vortexului polar ar putea aduce un val de aer arctic deosebit de rece în sud-estul Europei.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/vortexul-polar-slabeste-pe-fondul-unui-el-nino-de-intensitate-record-un-val-de-aer-arctic-ameninta-sud-estul-europei-21083931",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/09/shutterstock_2444743821-scaled.jpg",
+    "data": "2026-12-07T12:32:14Z"
+  },
+  {
+    "titlu": "Digi24 lansează o serie de interviuri online cu lideri de opinie",
+    "rezumat": "Platforma Digi24.ro găzduiește o serie de interviuri exclusive în mediul online cu reprezentanți importanți din politică și societatea civilă. Printre invitați se numără miniștri, parlamentari, primari și lideri ai organizațiilor negvernamentale.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/interviurile-digi24-ro",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
+    "data": "2026-12-07T12:32:14Z"
+  },
+  {
+    "titlu": "Bărbatul care a aruncat trupul iubitei în Olt, trimis în judecată",
+    "rezumat": "Procurorii din Vâlcea au finalizat ancheta în cazul bărbatului acuzat că și-a ucis partenera și i-a ascuns trupul într-o valiză aruncată în râul Olt. Suspectul a fost trimis în judecată pentru omor calificat și profanare de cadavre.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/omor/barbat-acuzat-ucidere-iubita-valentina-valiza-raul-olt-trimis-judecata-2052091",
+    "imagine": "https://s2.ziareromania.ro/?mmid=f774d56b2ea608bc2b",
+    "data": "2026-12-07T12:32:14Z"
+  },
+  {
+    "titlu": "IKEA deschide primul studio de planificare și comandă din județul Argeș",
+    "rezumat": "Retailerul suedez de mobilă IKEA își extinde prezența în România prin deschiderea primului său studio de planificare și comandă din județul Argeș. Noul spațiu va fi inaugurat până la sfârșitul acestui an în centrul comercial Supernova din Pitești.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/ikea-deschide-un-nou-studio-de-planificare-si-comanda-in-judetul-arges_1002527.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Supernova-Pitesti.jpg",
+    "data": "2026-12-07T12:32:14Z"
+  },
+  {
     "titlu": "Noutăți despre mediu, poluare și protejarea naturii",
     "rezumat": "Platforma oferă știri și informații actualizate despre fenomene naturale, dezastre ecologice și măsuri pentru protejarea mediului înconjurător la nivel global.",
     "sursa": "Digi24",
@@ -4444,59 +4498,5 @@
     "link": "https://www.libertatea.ro/sport/grupa-romaniei-preliminarii-euro-2028-adversari-belfast-live-text-2h13jkz",
     "imagine": "https://ocdn.eu/pulscms-transforms/1/VGnktkpTURBXy9lM2U0YTZiZmIyZjZlMTM2ZGYyNTA0ZDBlMDZmNmJjZC5qcGeRlQMAC80EsM0Cow",
     "data": "2026-12-06T18:41:51Z"
-  },
-  {
-    "titlu": "Producătorii chinezi de mașini depășesc treptat constructorii auto din Uniunea Europeană",
-    "rezumat": "Industria auto europeană se confruntă cu dificultăți majore în fața concurenței venite din China. Autoturismele chinezești câștigă tot mai mult teren pe piața internațională.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/masinile-chinezesti-le-iau-fata-celor-europene-cum-a-ajuns-industria-auto-din-ue-in-pana/",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/AP1GczMrUJvROdjrDlLBjFUZv9521o1cIhWxaReyL9-I782tiNva3qmBl00o6ww2118-h1191-s-no-gm-800x488.jpg",
-    "data": "2026-12-06T18:41:51Z"
-  },
-  {
-    "titlu": "Diana Șoșoacă a adus elogii mișcării legionare la Târgul Gaudeamus",
-    "rezumat": "Europarlamentarul Diana Șoșoacă a făcut declarații controversate în favoarea legionarilor în cadrul unei lansări de carte. Evenimentul a avut loc sâmbătă la cea de-a 33-a ediție a Târgului de Carte Gaudeamus.",
-    "sursa": "PressOne",
-    "regiune": "RO",
-    "link": "https://pressone.ro/lansare-de-carte-cu-elogii-aduse-extremistilor-la-gaudeamus-diana-sosoaca-ar-fi-bine-sa-fim-legionari",
-    "imagine": "https://img.pressone.ro/ZE3ZtkaJSi11PvcAQ8Bk5KEJwps=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F06190831%2FUntitled-Design-6.png",
-    "data": "2026-12-06T18:41:51Z"
-  },
-  {
-    "titlu": "Misiune dificilă pentru naționala României în preliminariile EURO 2028",
-    "rezumat": "Tragerea la sorți de la Belfast a stabilit adversarii României pentru Campionatul European din 2028. Tricolorii vor juca în grupă cu Suedia, Belarus și riscă un duel dificil cu Anglia.",
-    "sursa": "DCNews",
-    "regiune": "RO",
-    "link": "https://www.dcnews.ro/romania-aflat-adversarele-euro-2028-tricolorii-dau-anglia_1100952.html",
-    "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/12/06/romania-aflat-adversarele-euro-2028-tricolorii-dau-anglia-5474361.jpeg",
-    "data": "2026-12-06T18:41:51Z"
-  },
-  {
-    "titlu": "Donald Trump promite intervenție federală într-un comitat din Virginia",
-    "rezumat": "Președintele Donald Trump a anunțat că va interveni într-o regiune din SUA invocând infracționalitatea ridicată a imigranților. Datele oficiale locale contrazic însă cifrele alarmante invocate de liderul american.",
-    "sursa": "Jurnalul Național",
-    "regiune": "RO",
-    "link": "https://jurnalul.ro/stiri/externe/donald-trump-regiune-bogata-sigura-sua-ordine-1051180.html",
-    "imagine": "https://jurnalul.ro/thumbs/landscape/2026/12/06/donald-trump-regiune-bogata-sigura-sua-ordine-19038544.jpg",
-    "data": "2026-12-06T18:41:51Z"
-  },
-  {
-    "titlu": "Tendințe de design interior și eleganță contemporană la târgul din Paris",
-    "rezumat": "Ediția din septembrie a târgului internațional Maison&Objet a adus în prim-plan inovația și creativitatea în designul interior. Evenimentul reflectă îmbinarea armonioasă dintre stilul parizian clasic și tendințele moderne.",
-    "sursa": "Forbes România",
-    "regiune": "RO",
-    "link": "https://www.forbes.ro/parisian-interior-design-maisonobjet-trends-2026-535537",
-    "imagine": "https://www.forbes.ro/wp-content/uploads/2025/09/Irina-Androne_color_mare_2024.jpg",
-    "data": "2026-12-06T18:41:51Z"
-  },
-  {
-    "titlu": "Aeronavă guvernamentală americană, aterizare neanunțată la Moscova",
-    "rezumat": "Un avion guvernamental american de tip Boeing 757-200 a aterizat duminică seară la Moscova. Zborul a fost detectat prin intermediul datelor de monitorizare publicate de Reuters.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/un-avion-guvernamental-inregistrat-in-sua-a-aterizat-la-moscova-fara-a-fi-anuntata-vreo-vizita-indica-datele-de-zbor-1922400706252026122023034725",
-    "imagine": "http://i0.1616.ro/media/2/2701/33639/23034725/1/captura-de-ecran-2026-12-06-200916.png?width=800",
-    "data": "2026-12-06T18:31:24Z"
   }
 ]
