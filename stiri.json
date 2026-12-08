@@ -1,5 +1,50 @@
 [
   {
+    "titlu": "Ministrul belgian al Sănătății respinge acuzațiile lui Trump privind prețul medicamentelor",
+    "rezumat": "Frank Vandenbroucke susține că majorarea prețurilor medicamentelor în Europa nu va ieftini tratamentele din SUA. Acesta critică sistemul american, considerându-l ineficient în negocierea prețurilor cu companiile farmaceutice.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/08/belgian-health-minister-sees-no-link-between-us-and-eu-drug-prices-as-trump-suggests",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/44/94/1200x675_cmsv2_aa2e1694-1144-5c79-ae45-d4ac67458d37-10024494.jpg",
+    "data": "2026-12-08T10:22:18Z"
+  },
+  {
+    "titlu": "Reacția Guvernului Republicii Moldova după descinderile CNA la Ministerul Apărării",
+    "rezumat": "În urma perchezițiilor efectuate la Agenția de Asigurare a Resurselor a Ministerului Apărării, Executivul de la Chișinău promite toleranță zero față de corupție. Guvernul subliniază necesitatea gestionării riguroase a banului public.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/guvernul-dupa-perchezitiile-cna-fiecare-leu-din-banul-public-trebuie-cheltuit-corect",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/guvern.jpg",
+    "data": "2026-12-08T10:22:18Z"
+  },
+  {
+    "titlu": "BNR va calcula ROBOR prin metodologie proprie în situații excepționale",
+    "rezumat": "Banca Națională a României a adoptat o procedură de urgență pentru determinarea ratelor ROBID și ROBOR. Aceasta se va aplica în cazurile în care băncile comerciale nu pot transmite cotațiile necesare conform regulilor standard.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/economie/bnr-introduce-o-procedura-speciala-pentru-calcularea-robor-ce-se-intampla-daca-bancile-nu-pot-furniza-cotatiile-4070367",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA3dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjEl/MkYwMSUyRjE1JTJGMTI3NjIzNF8xMjc2/MjM0X2Juci5qcGcmdz0xMjAwJmg9NjMw/JnpjPTEmaGFzaD1kMTA1NzE4NzBlMTY2OTVkMzkxMWNhODk5ZjJjNjYyMg==.thumb.jpg",
+    "data": "2026-12-08T10:22:18Z"
+  },
+  {
+    "titlu": "Ministrul Muncii confirmă indexarea pensiilor începând cu 1 ianuarie",
+    "rezumat": "Florin Manole a anunțat că procesul de indexare a pensiilor va intra în vigoare la începutul anului viitor. Măsura face parte din planurile guvernamentale privind veniturile pensionarilor.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/pensiile-vor-fi-indexate-de-la-1-ianuarie-ce-spune-ministrul-muncii-florin-manole-21084665",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/04/florin-manole-explica-situatia-lucratorilor-din-sanatate-niciun-venit-nu-va-scadea-ce-spune-despre-noua-lege-a-salarizarii-bugetare-1-scaled-e1796724470253.jpg",
+    "data": "2026-12-08T10:22:18Z"
+  },
+  {
+    "titlu": "Facturi mai mici la energie: Scăderi estimate în următorii ani",
+    "rezumat": "Oficialii PPC România anticipează o reducere a prețurilor la electricitate pe termen mediu. Această scădere ar urma să fie susținută de noi investiții în capacități de producție și stocare a energiei.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/vesti-bune-pentru-toti-clientii-ppc-si-nu-numai-director-preturile-energiei-vor-scadea-in-urmatorii-2-3-ani_1002862.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2025/12/factura-546567643436474-scaled-e1765796075372.jpg",
+    "data": "2026-12-08T10:22:18Z"
+  },
+  {
     "titlu": "Florinel Coman a refuzat revenirea la FCSB",
     "rezumat": "Atacantul a declinat propunerea lui Gigi Becali de a reveni la FCSB în perioada de iarnă. Patronul roș-albaștrilor își dorea un transfer sau un împrumut până la finalul contractului.",
     "sursa": "Digi Sport",
@@ -4453,50 +4498,5 @@
     "link": "https://hotnews.ro/c/actualitate",
     "imagine": "https://hotnews.ro/wp-content/uploads/2024/06/1200x630.png",
     "data": "2026-12-07T08:52:22Z"
-  },
-  {
-    "titlu": "Știri de ultimă oră în direct la BBC News",
-    "rezumat": "Urmărește transmisiunile în direct cu cele mai importante evenimente ale momentului din întreaga lume, 24 de ore din 24.",
-    "sursa": "BBC News",
-    "regiune": "INT",
-    "link": "https://www.bbc.com/watch-live-news/",
-    "imagine": "https://ichef.bbci.co.uk/images/ic/raw/p0pk35zn.jpg",
-    "data": "2026-12-07T08:52:22Z"
-  },
-  {
-    "titlu": "Incertitudini majore privind nivelul accizelor pentru anul 2027",
-    "rezumat": "Companiile din sectoarele vizate de accize nu știu ce taxe vor achita începând din 2027. Deși autoritățile exclud noi impozite, mediul de afaceri rămâne extrem de rezervat.",
-    "sursa": "StartupCafe",
-    "regiune": "RO",
-    "link": "https://startupcafe.ro/accizele-marea-necunoscuta-de-la-1-ianuarie-2027-mediul-de-afaceri-nu-cere-taxe-mai-mici-cu-orice-pret-nimeni-nu-stie-ce-se-va-intampla-peste-cateva-saptamani-111348",
-    "imagine": "https://startupcafe.ro/wp-content/uploads/2026/12/taxe-2027-dreamstime.jpg",
-    "data": "2026-12-07T08:41:41Z"
-  },
-  {
-    "titlu": "Vidrele revin spectaculoase în râurile britanice după o jumătate de secol",
-    "rezumat": "Populațiile de vidre s-au redresat considerabil datorită protecției legale, scăderii nivelului de poluare și măsurilor extinse de conservare a mediului. Specialiștii consideră această revenire drept un succes remarcabil pentru natură.",
-    "sursa": "BBC Natură & Mediu",
-    "regiune": "INT",
-    "link": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo?at_medium=RSS&at_campaign=rss",
-    "imagine": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3cd8/live/5cf90190-f20f-11f1-a094-5fdc692f3e33.jpg",
-    "data": "2026-12-07T08:41:41Z"
-  },
-  {
-    "titlu": "Alertă cu bombă la Primăria Timișoara, investigată de autorități",
-    "rezumat": "Echipele speciale de intervenție s-au deplasat luni dimineață la sediul Primăriei Timișoara în urma unei amenințări primite prin e-mail. Mesaje similare au fost transmise recent și către alte instituții publice din țară.",
-    "sursa": "Antena 3 CNN",
-    "regiune": "RO",
-    "link": "https://www.antena3.ro/actualitate/amenintare-cu-bomba-la-primaria-timisoara-autorul-a-mai-trimis-amenintari-similare-si-altor-institutii-813936.html",
-    "imagine": "https://www.antena3.ro/thumbs/amp/2026/12/07/amenintare-cu-bomba-la-primaria-timisoara-autorul-a-mai-trimis-amenintari-similare-si-altor-institutii-1125409.webp",
-    "data": "2026-12-07T08:41:41Z"
-  },
-  {
-    "titlu": "Proiect de reintroducere a castorilor într-o fostă zonă industrială din Marea Britanie",
-    "rezumat": "Autoritățile locale analizează readucerea castorilor sălbatici pe un fost sit minier pentru a reduce riscul de inundații. Măsura ar contribui semnificativ și la stimularea biodiversității locale.",
-    "sursa": "The Guardian Natură",
-    "regiune": "INT",
-    "link": "https://www.theguardian.com/environment/2026/dec/07/could-wild-beavers-be-reintroduced-to-a-post-industrial-landscape-in-wigan",
-    "imagine": "https://i.guim.co.uk/img/media/ee3d25084c2efbef96d8bf6cdbc811357ec6af5b/710_0_7066_5656/master/7066.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a881ef94c6e27ad5cbdd5d363a1c4d16",
-    "data": "2026-12-07T08:41:41Z"
   }
 ]
