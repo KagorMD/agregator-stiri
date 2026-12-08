@@ -1,5 +1,131 @@
 [
   {
+    "titlu": "Politico lansează un buletin informativ zilnic dedicat politicilor digitale și AI",
+    "rezumat": "Politico le oferă cititorilor un nou buletin informativ zilnic axat pe politicile digitale și inteligența artificială. Ghidul este publicat în fiecare zi lucrătoare, la ora 6:00, oferind analize despre deciziile din sectorul tehnologic.",
+    "sursa": "Politico Europe",
+    "regiune": "INT",
+    "link": "https://www.politico.eu/politico-pro-technologie-newsletter-trial",
+    "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2025/10/21/Technology-FA.png",
+    "data": "2026-12-08T13:23:56Z"
+  },
+  {
+    "titlu": "Pedeapsă severă în California pentru bărbatul care a provocat incendiul Park Fire",
+    "rezumat": "Un tribunal din California l-a condamnat pe autorul incendiului de vegetație Park Fire la o pedeapsă cuprinsă între 34 de ani de închisoare și închisoare pe viață. Decizia reprezintă una dintre cele mai severe sancțiuni aplicate în statul american pentru incendieri intenționate.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b177c2ad716f-1796701226.jpg?resize=1920%2C1440",
+    "data": "2026-12-08T13:23:56Z"
+  },
+  {
+    "titlu": "NATO estimează că 700.000 de soldați ruși au murit în Ucraina",
+    "rezumat": "Alianța Nord-Atlantică estimează că aproximativ 700.000 de soldați ruși și-au pierdut viața de la începutul invaziei pe scară largă în Ucraina. Secretarul general al NATO, Mark Rutte, a subliniat ritmul alarmant al pierderilor umane suferite de armata rusă.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/nato-estimeaza-ca-700000-de-soldati-rusi-au-murit-in-razboiul-din-ucraina-mark-ru",
+    "imagine": "https://www.datocms-assets.com/43475/1774531001-profimedia-mark-rutte.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-08T13:23:56Z"
+  },
+  {
+    "titlu": "Reconstrucția Siriei întâmpină dificultăți financiare la doi ani de la căderea lui Assad",
+    "rezumat": "La doi ani de la înlăturarea de la putere a lui Bashar al-Assad, reconstrucția Siriei este îngreunată de lipsa fondurilor publice. Guvernul președintelui Ahmed Shaara este nevoit să se bazeze în principal pe investiții private pentru refacerea țării.",
+    "sursa": "France 24",
+    "regiune": "INT",
+    "link": "https://www.france24.com/en/middle-east/20261208-two-years-after-assad-fall-syrians-face-rebuilding-challenges",
+    "imagine": "https://s.france24.com/media/display/4852f04e-f2d6-11f1-ab73-bb901a9e300d/w:1280/p:16x9/syria-rebuild.jpg",
+    "data": "2026-12-08T13:23:56Z"
+  },
+  {
+    "titlu": "Știri și actualități despre mediu, schimbări climatice și protejarea naturii",
+    "rezumat": "Secțiunea oferă informații actualizate privind mediul înconjurător, ecologia și fenomenele meteorologice extreme la nivel global. Sunt prezentate articole și analize despre combaterea poluării și conservarea naturii.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/sci-tech/natura-si-mediu",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
+    "data": "2026-12-08T13:23:56Z"
+  },
+  {
+    "titlu": "Veniturile din impozitarea chiriilor au depășit 117 milioane de lei în Republica Moldova",
+    "rezumat": "Încasările fiscale din închirierea locuințelor au crescut cu peste 36% în primele 11 luni ale anului, ajungând la 117,2 milioane de lei. Cu toate acestea, inspectorii fiscali au depistat peste o mie de proprietari care dădeau imobile în chirie fără a înregistra contractele.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/peste-117-milioane-de-lei-incasati-din-chirii-de-la-inceputul-anului-cati-proprietari-nu-aveau-contracte",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/chirii.jpg",
+    "data": "2026-12-08T13:23:56Z"
+  },
+  {
+    "titlu": "Agenția Servicii Publice din Moldova riscă penalități de 186 de milioane de lei",
+    "rezumat": "Neregulile legate de schema pașapoartelor continuă să reprezinte o amenințare la adresa bugetului de stat din Republica Moldova. Agenția Servicii Publice riscă să fie supusă unor pretenții financiare de până la 186 de milioane de lei.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/08/exclusiv-schema-pasapoartelor-inca-ameninta-bugetul-statului-asp-risca-pretentii-de-pana-la-186-de-milioane-de-lei/313983",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2023%2F06%2F20%2F6b437286-eab8-47b0-adf6-2dda23dc8397_Designfrtitlu55.jpg&width=1200&height=630",
+    "data": "2026-12-08T13:23:56Z"
+  },
+  {
+    "titlu": "Ghiduri de carieră, piața muncii și emisiuni în direct",
+    "rezumat": "Secțiunea aduce în atenția cititorilor noutăți privind piața muncii și oportunitățile de angajare. De asemenea, sunt disponibile interviuri exclusive și articole bine documentate pe teme socio-economice.",
+    "sursa": "Libertatea",
+    "regiune": "RO",
+    "link": "https://www.libertatea.ro/locuri-de-munca",
+    "imagine": "https://images.libertatea.ro/1/2EVk9mVaHR0cHM6Ly9pbWFnZXMubGliZXJ0YXRlYS5yby8xL2F4Z2s5bEVhSFIwY0hNNkx5OWhjM05sZEhNdWJHbGlaWEowWVhSbFlTNXlieTloYzNObGRITXZhVzFoWjJWekwyeHBZbVZ5ZEdGMFpXRXRiM0JsYmkxbmNtRndhQzVxY0dlUmt3WE5CTEROQXFQZUFBR2hNUVGRkwXNBLDNAqPeAAKhMAKhMQQ",
+    "data": "2026-12-08T13:23:56Z"
+  },
+  {
+    "titlu": "Restaurant din Oradea suspendat de DSVSA pe fondul teoriilor conspirației",
+    "rezumat": "Activitatea unui restaurant din Oradea a fost suspendată temporar de inspectorii DSVSA Bihor în urma identificării unor nereguli igienico-sanitare. Decizia a declanșat un val de reacții conspiraționiste în mediul online, patronul fiind un susținător al lui Călin Georgescu.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/sa-iesim-in-strada-cu-furci-si-topoare-val-de-2577463.html",
+    "imagine": "https://cdn.adh.reperio.news/image-e/e7c1fdfa-e085-43c4-bf28-d5d2f1401676/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-08T13:23:56Z"
+  },
+  {
+    "titlu": "Un copil din Lupeni a predat poliției aproape 10.000 de lei găsiți",
+    "rezumat": "Un băiat de 9 ani din localitatea Lupeni a găsit pe stradă suma de 9.700 de lei și a mers împreună cu bunica sa la poliție pentru a-i preda. Oamenii legii au reușit ulterior să identifice persoana care pierduse banii.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/un-copil-de-9-ani-din-lupeni-a-gasit-pe-strada-9-700-lei-si-s-a-dus-cu-bunica-sa-la-politie-sa-predea-banii-video.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/08/132011/shutterstock-2824773353.jpg?fm=jpg&q=80&fit=crop&crop=5472%2C3078%2C0%2C114&watermark=og&w=1280",
+    "data": "2026-12-08T13:23:56Z"
+  },
+  {
+    "titlu": "Celebrul microbist „Lumumba” din RD Congo a fost bătut și internat în spital",
+    "rezumat": "Lumumba Vea, cel mai cunoscut suporter din Republica Democrată Congo, a fost agresat fizic într-un bar din Kinshasa. Atacatorii, fani ai echipei AS Vita Club, i-au reproșat că a lipsit de la ultimele meciuri ale formației după ce a devenit celebru.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/celebrul-suporter-din-rd-congo-lumumba-a-fost-agresat-si-internat-in-spital-in-urma-unei-batai-intr-un-bar-1922401208272026121523036825",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23036825/1/lumumba.jpg?width=640",
+    "data": "2026-12-08T13:23:56Z"
+  },
+  {
+    "titlu": "Banca maib din Republica Moldova se extinde pe piața din România",
+    "rezumat": "Cea mai mare bancă comercială din Republica Moldova, maib, își începe activitatea pe piața financiar-bancară din România. Decizia vine în urma aprobării primite de la Banca Națională a României și a fost anunțată de acționarul principal.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/o-noua-banca-in-romania-planurile-unui-miliardar-baltic-dupa-ce-bnr-a-dat-unda-verde-maib-celei-mai-mari-banci-din-republica-moldova_1002973.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/maib.png",
+    "data": "2026-12-08T13:23:56Z"
+  },
+  {
+    "titlu": "Gabriela Firea cere Comisiei Europene măsuri de protecție a copiilor pe internet",
+    "rezumat": "Eurodeputata Gabriela Firea i-a adresat o scrisoare președintei Comisiei Europene, Ursula von der Leyen, privind siguranța minorilor în mediul online. Ea solicită recunoașterea dreptului legal al bunicilor și tutorilor de a autoriza accesul copiilor la rețelele sociale.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/gabriela-firea-scrisoare-catre-ursula-von-der-leyen-privind-protectia-copiilor-in-mediul-online-21084797",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2024/07/firea-alegeri.png",
+    "data": "2026-12-08T13:23:56Z"
+  },
+  {
+    "titlu": "Fitch reduce prognoza de creștere economică a Moldovei pentru anul 2026",
+    "rezumat": "Agenția de evaluare financiară Fitch Ratings a revizuit în scădere estimarea de creștere economică a Republicii Moldova pentru anul 2026, la 1,3%. Pentru anul 2027, agenția estimează o accelerare a avansului PIB-ului la 3,2%.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/fitch-taie-prognoza-pentru-moldova-economia-ar-urma-sa-creasca-cu-doar-13-in-2026",
+    "imagine": "https://bani.md/wp-content/uploads/2022/06/fitch-rating.jpg",
+    "data": "2026-12-08T13:23:56Z"
+  },
+  {
     "titlu": "Discuții privind comasarea localităților în Dolj",
     "rezumat": "Mai multe localități din Dolj sunt deschise spre o comasare voluntară în cadrul reorganizării administrative. Un primar liberal a propus chiar unirea comunei sale cu o unitate dintr-un județ vecin.",
     "sursa": "News.ro",
@@ -4372,131 +4498,5 @@
     "link": "https://www.euronews.com/2026/12/07/germanys-white-tiger-jailed-for-over-nine-years-for-coercing-us-teen-to-end-their-life",
     "imagine": "https://images.euronews.com/articles/stories/10/02/37/74/1200x675_cmsv2_7b44d827-d979-5f1f-8713-6d9b0b262d37-10023774.jpg",
     "data": "2026-12-07T13:32:14Z"
-  },
-  {
-    "titlu": "O companie germană va extrage uraniu în Ucraina",
-    "rezumat": "Firma germană Hades Resources a semnat un memorandum cu compania de stat SkhidGZK. Cele două entități vor colabora pentru extracția de uraniu pe teritoriul ucrainean.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/compania-germana-hades-resources-a-semnat-un-memorandum-de-intelegere-pentru-a-extrage-uraniu-in-ucraina_1002571.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/uraniu-92-238.jpg",
-    "data": "2026-12-07T13:32:14Z"
-  },
-  {
-    "titlu": "Ucraina acuză Rusia că a destabilizat ordinea globală de securitate",
-    "rezumat": "În cadrul Forumului de la Doha, adjunctul ministrului ucrainean de Externe a declarat că Rusia a atacat întreaga ordine de securitate globală. Oficialul a subliniat că Ucraina a devenit o veritabilă supraputere militară și politică, având o experiență unică.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/07/russia-attacked-global-security-in-europe-and-middle-east-ukrainian-deputy-fm-tells-eurone",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/27/10/1200x675_cmsv2_7e374aa8-c9b0-5c76-89dd-207850659509-10022710.jpg",
-    "data": "2026-12-07T13:22:12Z"
-  },
-  {
-    "titlu": "Sorin Grindeanu susține rămânerea lui Alexandru Nazare la Ministerul Finanțelor",
-    "rezumat": "Președintele PSD, Sorin Grindeanu, a declarat că sprijină menținerea lui Alexandru Nazare în funcția de ministru al Finanțelor. Totuși, liderul social-democrat a precizat că acesta ar trebui să renunțe la unele obiceiuri deprinse în fosta guvernare.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/psd-spune-ca-sustine-pastrarea-ministrului-alexandru-nazare-in-guvern-la-finante_1002559.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/08/nazare-5789-e1787114957252.jpg",
-    "data": "2026-12-07T13:22:12Z"
-  },
-  {
-    "titlu": "Mario Iorgulescu, transmisiune în direct pe TikTok dintr-un restaurant italian",
-    "rezumat": "Mario Iorgulescu s-a filmat petrecând într-un restaurant din Italia și a transmis imaginile în direct pe rețelele de socializare. Fiul lui Gino Iorgulescu continuă să se afle în străinătate, deși a fost condamnat definitiv la 8 ani și 8 luni de închisoare.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/mario-iorgulescu-live-pe-tiktok-dintr-un-2577155.html",
-    "imagine": "https://cdn.adh.reperio.news/image-0/0505e00f-21b4-449e-9467-51848f68cf13/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-07T13:22:12Z"
-  },
-  {
-    "titlu": "Doliu în fotbalul african: un jucător de 26 de ani a murit pe teren",
-    "rezumat": "Mijlocașul Sindou Lona Yeo, în vârstă de 26 de ani, a încetat din viață duminică, în urma unui stop cardiac suferit chiar în timpul meciului. Tragedia a provocat un val de regret în sportul african.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/tragedie-in-fotbalul-african-un-jucator-de-26-de-ani-a-murit-chiar-in-timpul-meciului-dupa-ce-a-suferit-un-stop-cardiac-21083814",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/screenshot-2026-12-07-122247.png",
-    "data": "2026-12-07T13:22:12Z"
-  },
-  {
-    "titlu": "UEFA a stabilit calendarul partidelor României din preliminariile EURO 2028",
-    "rezumat": "UEFA a anunțat luni programul meciurilor din preliminariile pentru EURO 2028, în urma tragerii la sorți desfășurate la sfârșitul săptămânii. Echipa națională a României și-a aflat astfel traseul complet din grupa de calificare.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/sport/fotbal/euro-2028-programul-meciurilor-din-grupa-romaniei-in-preliminariile-anuntat-de-uefa-4068991",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOSUyRjI1JTJGMjk3NzQ3MV8yOTc3/NDcxX25hdGlvbmFsYS1kZS1mb3RiYWwt/ZW1ibGVtYS1sb2dvLXJvbWFuaWEtZm90/by1mcmYuanBnJnc9MTIwMCZoPTYzMCZ6/Yz0xJmhhc2g9NjRkYzRjNjUwZGE5ZTk4MTE3YmMwMWUzNmFlZGI3NWQ=.thumb.jpg",
-    "data": "2026-12-07T13:22:12Z"
-  },
-  {
-    "titlu": "Un tânăr din Cluj și-a transformat casa într-un târg de Crăciun",
-    "rezumat": "Un tânăr din satul Dezmir, județul Cluj, a investit peste 15.000 de euro pentru a-și împodobi curtea cu mii de luminițe și figurine festive. Proprietatea sa s-a transformat într-o adevărată atracție locală de Crăciun.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/spectacol-intr-un-sat-de-langa-cluj-cum-arata-2577141.html",
-    "imagine": "https://cdn.adh.reperio.news/image-7/7106723f-b2bb-4bcc-b0c6-a9d6e31e3f3f/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-07T13:12:16Z"
-  },
-  {
-    "titlu": "Aderarea României la OCDE, discutată la Paris cu secretarul general Mathias Cormann",
-    "rezumat": "Progresele României în procesul de aderare la OCDE au fost analizate în cadrul unei întâlniri oficiale la Paris. Discuțiile au avut loc în marja Săptămânii Investițiilor la Nivel Înalt 2026.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/economie/aderarea-romaniei-la-ocde-pe-agenda-discutiilor-de-la-paris-cu-cine-s-a-intalnit-premierul-luca-niculescu-4068967",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA3JTJGMzExNDI2NF8zMTE0/MjY0X3NuYXBseXRpY3NfaW9fcGhvdG9f/MS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD0wYTViMjg4ZTQ0ZDY2MzA3YTEyOWE5MzRkNzMyZDk4ZQ==.thumb.jpg",
-    "data": "2026-12-07T13:12:16Z"
-  },
-  {
-    "titlu": "Bărbatul care și-a ascuns iubita ucisă într-o valiză, trimis în judecată",
-    "rezumat": "Procurorii din Vâlcea au finalizat ancheta în cazul tinerei al cărei cadavru a fost găsit într-un geamantan aruncat în râul Olt. Iubitul acesteia, în vârstă de 30 de ani, a fost trimis în judecată pentru omor.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/tanarul-din-romania-suspectat-ca-si-a-ucis-iubita-si-i-a-pus-trupul-intr-o-valiza-trimis-in-judecata",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/suspect-omor-romania.png",
-    "data": "2026-12-07T13:12:16Z"
-  },
-  {
-    "titlu": "Schimbare la vârful topului celor mai bogați oameni din Europa",
-    "rezumat": "Clasamentul celor mai bogați europeni are un nou lider, potrivit ultimelor date financiare. Acesta l-a devansat pe miliardarul francez Bernard Arnault, patronul grupului LVMH.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/cine-este-cel-mai-bogat-om-din-europa-tocmai-l-a-depasit-pe-francezul-bernard-arnault-louis-vuitton-21083688",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/close-up-of-euro-coins-scattered-on-us-dollar-bank-2026-09-01-00-14-17-utc-scaled.jpg",
-    "data": "2026-12-07T13:12:16Z"
-  },
-  {
-    "titlu": "Chişinăul cere urmărirea internațională prin Interpol a fostului premier Iurie Leancă",
-    "rezumat": "Autoritățile din Republica Moldova au solicitat Interpolului emiterea unei urmăriri internaționale pe numele fostului prim-ministru Iurie Leancă. Acesta a fost condamnat la șase ani de închisoare în dosarul concesionării Aeroportului Internațional Chișinău. În prezent, fostul oficial se află la București.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/chisinaul-a-cerut-interpolului-sa-l-dea-in-urmarire-internationala-pe-iurie-leanca-fostul-premier-moldovean-se-afla-la-bucuresti-4068963",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA3JTJGMzExNDI3M18zMTE0/MjczX2l1cmllLWVhbmNhLXByb2ZpbWVk/aWEtMDU4NzQ2OTc2Ni5qcGcmdz0xMjAw/Jmg9NjMwJnpjPTEmaGFzaD1mZWI3OThl/NjAyZjJlMTQwMWY3MTcwNzZkNzFkMmY0Ng==.thumb.jpg",
-    "data": "2026-12-07T13:02:12Z"
-  },
-  {
-    "titlu": "Elon Musk renunță la mega-fuziunea dintre Tesla și SpaceX",
-    "rezumat": "Companiile Tesla și SpaceX au oprit negocierile privind o eventuală fuziune de proporții. O comasare între cele două entități conduse de Elon Musk ar fi reprezentat una dintre cele mai mari tranzacții din istoria afacerilor.",
-    "sursa": "BBC Business",
-    "regiune": "INT",
-    "link": "https://www.bbc.com/news/articles/cmq5v9qpz638o",
-    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/5a51/live/e18a2cb0-f23a-11f1-9612-abaec9679cc0.jpg",
-    "data": "2026-12-07T13:02:12Z"
-  },
-  {
-    "titlu": "Spania majorează vârsta standard de pensionare la 67 de ani",
-    "rezumat": "Începând cu 1 ianuarie 2027, Spania va modifica condițiile de pensionare, măsură ce îi va afecta și pe românii stabiliți acolo. Vârsta standard de pensionare va crește la 67 de ani, fiind ajustat totodată și pragul pentru pensionarea anticipată.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/ce-se-schimba-din-1-ianuarie-2027-pentru-romanii-care-se-pensioneaza-in-spania-varsta-de-pensionare-ajunge-la-67-de-ani-la-cati-ani-ajunge-pensionarea-anticipata-21083678",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/senior-hand-opens-retirement-jar-on-wooden-table-2026-09-22-13-53-59-utc-scaled.jpg",
-    "data": "2026-12-07T13:02:12Z"
-  },
-  {
-    "titlu": "Au început lucrările la un parc fotovoltaic masiv în județul Dâmbovița",
-    "rezumat": "Eurowind Energy România și ENEVO Group au demarat construcția unui parc fotovoltaic în localitatea Vișina, județul Dâmbovița. Proiectul va avea o capacitate de producție de 220 MW și un sistem de stocare a energiei de 440 MWh.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/a-inceput-constructia-parcului-fotovoltaic-de-220-mw-cu-stocare-de-440-mwh-din-localitatea-visina-dambovita_1002552.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/visina-foto.jpeg",
-    "data": "2026-12-07T13:02:12Z"
   }
 ]
