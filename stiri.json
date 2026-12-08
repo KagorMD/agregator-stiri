@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Consiliul de Securitate ONU caută succesorul lui Antonio Guterres",
+    "rezumat": "Consiliul de Securitate ONU se pregătește pentru o rundă decisivă de vot în vederea desemnării unui nou secretar general. Mandatul actualului șef al ONU, Antonio Guterres, expiră la finalul acestui an.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/8/un-security-council-plans-record-11th-poll-to-agree-on-new-un-chief",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-24T210421Z_944215378_RC2SPNAF174L_RTRMADP_3_UN-ASSEMBLY-1796713040.jpg?resize=1920%2C1440",
+    "data": "2026-12-08T12:33:17Z"
+  },
+  {
+    "titlu": "Cristian Mungiu despre succesul filmului „Fjord” la Globurile de Aur",
+    "rezumat": "Regizorul Cristian Mungiu a comentat nominalizările recente ale filmului său, subliniind importanța acestora. Cineastul și-a exprimat optimismul moderat cu privire la o eventuală nominalizare la premiile Oscar.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/exclusiv-cristian-mungiu-regizorul-fjord-oricat-de-international-e-filmul-publicul-din-romania-conteaza-cel-mai-mult",
+    "imagine": "https://www.datocms-assets.com/43475/1779685632-cristian-mungiu.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-08T12:33:17Z"
+  },
+  {
+    "titlu": "Percheziții CNA: Suspiciuni de trucare a licitațiilor la Ministerul Apărării",
+    "rezumat": "Ofițerii CNA au descins la sediul Ministerului Apărării și la mai mulți agenți economici într-un dosar de corupție. Autoritățile investighează trucarea unor contracte în valoare de 263 de milioane de lei destinate Taberei Militare din Băcioi.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/d8c37849f4f8d888/foto-teancuri-de-lei-euro-si-dollar-gasite-la-perchezitiile-cna-functionari-din-aparare-suspectati-de-trucarea-contractelor-de-263-mil-lei-pentru-tabara-militara-din-bacioi.html?icid=widget:numbers:header-strip:fa-gavel_263_mln_lei",
+    "imagine": "https://media.unimedia.info/unimedia/20261208101228/62e6a46602f138e12d40bd6dad58319593dce0c81a274f5583bf5fa40c4c48de.jpg",
+    "data": "2026-12-08T12:33:17Z"
+  },
+  {
+    "titlu": "Proteste masive în Germania după ascensiunea partidului de extremă dreapta AfD",
+    "rezumat": "Mii de manifestanți au ieșit în stradă la Magdeburg, protestând față de alegerea premierului susținut de AfD. Partidul de extremă dreapta a preluat puterea în landul Saxonia-Anhalt, provocând o undă de șoc în societate.",
+    "sursa": "France 24",
+    "regiune": "INT",
+    "link": "https://www.france24.com/en/europe/20261208-live-thousands-protest-in-eastern-german-state-as-far-right-afd-takes-power",
+    "imagine": "https://s.france24.com/media/display/b77f9956-f301-11f1-9ab4-7347ce762d59/w:1280/p:16x9/2026-12-08T121058Z-1683404107-RC2O3PA1U4G0-RTRMADP-3-GERMANY-POLITICS-SAXONY-ANHALT-PROTESTS.jpg",
+    "data": "2026-12-08T12:33:17Z"
+  },
+  {
+    "titlu": "Stonehenge deschide porțile pentru ceremonii de nuntă civile",
+    "rezumat": "Celebrul monument britanic Stonehenge va găzdui pentru prima dată nunți civile începând cu anul 2027. Pentru a proteja situl arheologic, ceremoniile vor fi limitate la un număr maxim de 30 de participanți.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/08/love-in-a-close-circle-stonehenge-opens-for-weddings-for-first-time-in-5000-years",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/41/29/1200x675_cmsv2_34c86146-ca0e-5a1c-b483-80321779be54-10024129.jpg",
+    "data": "2026-12-08T12:33:17Z"
+  },
+  {
+    "titlu": "Ministerul Agriculturii reacționează la ultimatumul fermierilor",
+    "rezumat": "Ministerul Agriculturii susține că protestele nu accelerează soluționarea problemelor din sectorul agricol. Instituția dă asigurări că autoritățile depun eforturi constante, în limitele bugetare disponibile, pentru a sprijini fermierii.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/replica-ministerului-agriculturii-la-ultimatumul-fermierilor-amenintarile-cu-proteste-nu-accelereaza-solutiile",
+    "imagine": "https://bani.md/wp-content/uploads/2026/05/ministerul-agriculturii.jpg",
+    "data": "2026-12-08T12:33:17Z"
+  },
+  {
+    "titlu": "Actualizări privind situația războiului din Ucraina",
+    "rezumat": "Secțiunea dedicată monitorizează evoluțiile conflictului militar din Ucraina. Aici puteți consulta cele mai recente informații despre situația de pe front și implicațiile internaționale.",
+    "sursa": "HotNews",
+    "regiune": "RO",
+    "link": "https://hotnews.ro/c/actualitate/razboi-in-ucraina",
+    "imagine": "https://hotnews.ro/wp-content/uploads/2024/06/1200x630.png",
+    "data": "2026-12-08T12:33:17Z"
+  },
+  {
+    "titlu": "România investește 160 milioane euro în sisteme moderne de apărare",
+    "rezumat": "Statul român va achiziționa sisteme de apărare aeriană și antirachetă prin intermediul unui program european. Contractul încheiat cu Airbus prevede livrarea echipamentelor etapizat, până în anul 2030.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/sisteme-de-aparare/romania-achizitie-160-milioane-drone-livrate-etapizat-2052299",
+    "imagine": "https://s2.ziareromania.ro/?mmid=9c1a256b3ff20efb5e",
+    "data": "2026-12-08T12:33:17Z"
+  },
+  {
+    "titlu": "Atenționare de viscol și vânt puternic la munte",
+    "rezumat": "Meteorologii au emis o avertizare de vânt puternic și viscol pentru zonele montane înalte. La peste 1600 de metri altitudine, rafalele vor atinge 120 km/h, iar vizibilitatea va scădea drastic.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/doua-zile-vant-puternic-multe-regiuni-carpatii-meridionali-curbura-apuseni-peste-1600-metri-viscol-puternic-viteze-pana-120-km-h-vizibilitate-50-metri-harti-1922402408002026121023038570",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23038570/1/viscol-bucuresti-foto-inquam-octav-ganea.jpg?width=640",
+    "data": "2026-12-08T12:33:17Z"
+  },
+  {
+    "titlu": "Revolta bucureștenilor: Apartamente înghețate în ciuda facturilor mari",
+    "rezumat": "Locuitorii din București racordați la sistemul centralizat reclamă lipsa căldurii și a apei calde. Deși plătesc întreținerea la zi, unii cetățeni se confruntă cu temperaturi de doar 14 grade Celsius în propriile case.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/ca-pe-vremea-lui-ceausescu-dar-pe-bani-multi-2577441.html",
+    "imagine": "https://cdn.adh.reperio.news/image-6/6e6ea0c4-4349-4d96-b2cf-3b5264b461e4/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-08T12:33:17Z"
+  },
+  {
+    "titlu": "Prețul motorinei continuă să scadă în benzinăriile din România",
+    "rezumat": "Companiile petroliere au operat noi ieftiniri ale motorinei în ultimele zile. Prețul carburantului se apropie tot mai mult de pragul de 10 lei pe litru.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/ziua-si-ieftinirea-in-benzinarii-noi-scaderi-de-pret-cat-costa-acum-motorina-in-marile-lanturi-din-romania_1002944.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/03/diesel.jpg",
+    "data": "2026-12-08T12:33:17Z"
+  },
+  {
+    "titlu": "Servicii de informare bazate pe fondul documentar al Moldpres",
+    "rezumat": "Arhiva de documente acumulată în peste două decenii oferă acces public la legislație și decrete prezidențiale. Instituția facilitează informarea cetățenilor prin punerea la dispoziție a actelor normative oficiale.",
+    "sursa": "Moldpres",
+    "regiune": "MD",
+    "link": "https://www.moldpres.md/arhiva-de-documente-documentare",
+    "imagine": "https://www.moldpres.md/getimages/0x0x0/large/moldpres-agentia-informationala-de-stat.png",
+    "data": "2026-12-08T12:33:17Z"
+  },
+  {
+    "titlu": "O companie românească, studiu de caz la Harvard Business School",
+    "rezumat": "O afacere din România a ajuns subiect de studiu la prestigioasa universitate Harvard datorită integrării cu succes a Inteligenței Artificiale. Majoritatea angajaților companiei folosesc deja instrumente AI în activitatea cotidiană.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/inteligenta-artificiala/o-companie-romaneasca-ajunge-studiu-de-caz-la-harvard-business-school-cum-a-schimbat-ai-ul-modul-de-lucru-al-angajatilor-19290928",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/companie-romaneasca-studiu-de-caz-harvard.jpg",
+    "data": "2026-12-08T12:33:17Z"
+  },
+  {
+    "titlu": "Ghid de achiziție pentru dispozitive de tip Smart Home",
+    "rezumat": "Evoluția tehnologiei face casa inteligentă tot mai accesibilă pentru consumatori. Analiza noastră detaliază cele mai bune termostate, boxe și sisteme de securitate potrivite pentru nevoile fiecărei locuințe.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/smart-home-review",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B6927_e6db04.jpeg?quality=90&strip=all&crop=0%2C6.9923008450148%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-08T12:33:17Z"
+  },
+  {
+    "titlu": "Spania se pregătește de alegeri electorale în noiembrie",
+    "rezumat": "Principalele teme de campanie pentru alegerile din Spania de pe 29 noiembrie includ criza locuințelor și costul ridicat al vieții. Imigrația reprezintă, de asemenea, un subiect central pe agenda candidaților.",
+    "sursa": "Politico Europe",
+    "regiune": "INT",
+    "link": "https://www.politico.eu/spain-general-election-2026",
+    "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/09/15/MADRID_PB_Rectangle-scaled.png",
+    "data": "2026-12-08T12:33:17Z"
+  },
+  {
     "titlu": "Evoluția politică din Franța și Europa",
     "rezumat": "Platforma oferă acoperire constantă asupra evenimentelor politice franceze și europene. Utilizatorii au acces la analize exclusive, interviuri aprofundate și reportaje speciale.",
     "sursa": "Politico Europe",
@@ -4363,140 +4498,5 @@
     "link": "https://www.euronews.com/2026/12/07/lg-energy-solution-resumes-production-at-seven-factories-after-cyberattack",
     "imagine": "https://images.euronews.com/articles/stories/10/02/34/64/1200x675_cmsv2_500e9376-3da8-57a2-8f95-ca68db58199f-10023464.jpg",
     "data": "2026-12-07T11:12:11Z"
-  },
-  {
-    "titlu": "PSD cere retragerea taxelor locale și indexarea pensiilor cu 7,3%",
-    "rezumat": "Social-democrații cer eliminarea ordonanței privind indexarea taxelor locale cu inflația. Totodată, liderul PSD, Sorin Grindeanu, cere Ministerului Finanțelor includerea pensiilor majorate cu 7,3% în bugetul pe 2027.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/psd-cere-ca-ordonanta-care-prevede-indexarea-cu-inflatia-a-taxelor-locale-sa-fie-retrasa-de-la-publicare-si-solicita-ferm-ministrului-de-finante-includerea-in-bugetul-pe-2027-a-indexarii-pensiilor-cu_1002516.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/03/Grindeanu.jpg",
-    "data": "2026-12-07T11:12:11Z"
-  },
-  {
-    "titlu": "Evoluție remarcabilă pentru un jucător-cheie de la Universitatea Craiova",
-    "rezumat": "Universitatea Craiova culege roadele transferului lui David Matei, în vârstă de 20 de ani. Fotbalistul a avut o ascensiune importantă, confirmând așteptările conducerii tehnice.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/sport/universitatea-craiova-alegere-inspirata-progres-facut-de-jucatorul-cheie-al-alb-albastrilor",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/hepta_9139310-scaled.jpg",
-    "data": "2026-12-07T11:12:11Z"
-  },
-  {
-    "titlu": "Daniel Băluță exclude noi majorări de taxe în Sectorul 4",
-    "rezumat": "Primarul Daniel Băluță a dat asigurări că va bloca orice indexare sau creștere a impozitelor locale în Sectorul 4. Edilul motivează că cetățenii nu mai pot suporta alte presiuni financiare după perioada de inflație ridicată.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/ce-se-va-intampla-cu-impozitele-in-sectorul-4-din-bucuresti-daniel-baluta-e-imposibil-pentru-oameni-sa-mai-suporte-inca-o-majorare-4068573",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMiUyRjEwJTJGMjU4NjA1NF8yNTg2/MDU0X2RhbmllbC1iYWx1dGEtMS5qcGcm/dz0xMjAwJmg9NjMwJnpjPTEmaGFzaD01/OGI5MTY5ZmY1MDQzYjljYTc4OTkwNTlkY2EzNzhhYQ==.thumb.jpg",
-    "data": "2026-12-07T11:12:11Z"
-  },
-  {
-    "titlu": "Sika România absoarbe producătorul de materiale de construcții Adeplast",
-    "rezumat": "Gigantul elvețian Sika finalizează fuziunea cu Adeplast începând din ianuarie 2027. Tranzacția anterioară din 2019 a integrat compania locală cumpărată de la familia regretatului antreprenor Marcel Bărbuț.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/fuziune-sika-adeplast_1002515.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/fabrica-Adeplast_Sika-Romania.png",
-    "data": "2026-12-07T11:02:10Z"
-  },
-  {
-    "titlu": "Politicianul israelian Gadi Eisenkot, deschis la o ofensivă împotriva Iranului",
-    "rezumat": "Poziția lui Gadi Eisenkot privind un atac asupra Iranului a stârnit controverse în politica israeliană. Criticii de extremă dreaptă îi reproșează deschiderea spre colaborarea cu partidele arabe.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/07/israels-gadi-eisenkot-looks-to-broaden-coalition-after-announcing-minority-government",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/34/96/1200x675_cmsv2_ecdd7248-0c95-55b5-8cd3-7176fef9022b-10023496.jpg",
-    "data": "2026-12-07T11:02:10Z"
-  },
-  {
-    "titlu": "Cele mai importante știri economice și de business din România",
-    "rezumat": "Ziarul Financiar oferă zilnic analize, studii și noutăți de ultimă oră din mediul economic intern și internațional. Platforma actualizează constant informațiile esențiale pentru piața de afaceri.",
-    "sursa": "Ziarul Financiar",
-    "regiune": "RO",
-    "link": "https://www.zf.ro/afaceri-de-la-zero",
-    "imagine": "https://www.zf.ro/images/ziarul-financiar.png",
-    "data": "2026-12-07T11:02:10Z"
-  },
-  {
-    "titlu": "Sorin Grindeanu respinge eticheta de dizident pentru ministrul Finanțelor",
-    "rezumat": "Liderul PSD Sorin Grindeanu a infirmat zvonurile privind tensiunile cu ministrul Finanțelor, Alexandru Nazare. El a subliniat că are o colaborare foarte bună cu acesta în cadrul Guvernului.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/grindeanu-neaga-ca-l-a-numit-dizident-pe-nazare-colaborez-foarte-bine-cu-domnul-ministru-4068585",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOSUyRjI5JTJGMjk4MTgyMl8yOTgx/ODIyX3Byb2ZpbWVkaWEtMTEzNzA0MzMy/NC5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1iMzZiZmU5MTQ1ZGQ2Y2JmMzk1NGYyZGE2OTI4ZDg3ZA==.thumb.jpg",
-    "data": "2026-12-07T11:02:10Z"
-  },
-  {
-    "titlu": "Val de escrocherii telefonice cu pagube de peste 2,5 milioane de lei",
-    "rezumat": "Poliția a înregistrat șapte cazuri de înșelăciune prin telefon în ultimele 24 de ore, prejudiciul depășind 2,5 milioane de lei. Alte 71 de tentative au fost prevenite datorită vigilenței cetățenilor.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/sapte-cazuri-de-escrocherie-telefonica-inregistrate-in-ultimele-24-de-ore-care-este-prejudiciul",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/09/escrocherie-2.jpg",
-    "data": "2026-12-07T11:02:10Z"
-  },
-  {
-    "titlu": "Evoluția spectaculoasă a prețurilor imobiliare în zona Pipera",
-    "rezumat": "Investițiile imobiliare făcute în zona Pipera la începutul anilor 2000 au adus profituri uriașe. Prețul mediu pe metru pătrat a ajuns în prezent între 2.100 și 2.700 de euro în nordul Capitalei.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/imobiliare-pipera/investitie-termen-lung-evolutie-preturi-2027205",
-    "imagine": "https://s2.ziareromania.ro/?mmid=200a956b236604cb4e",
-    "data": "2026-12-07T11:02:10Z"
-  },
-  {
-    "titlu": "Provocările mass-media din Republica Moldova în context economic actual",
-    "rezumat": "Directorul Realitatea Media Group, Dumitru Țîra, avertizează asupra scăderii drastice a pieței media din Moldova în ultimii ani. Contextul este marcat de un declin de 25% de la debutul războiului din Ucraina și necesitatea implementării unor noi metode de măsurare a audienței.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/op-ed-de-alexandr-bejenari-cum-readucem-businessul-in-mass-media",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/media.png",
-    "data": "2026-12-07T10:52:17Z"
-  },
-  {
-    "titlu": "UE relaxează regulile pentru fuziuni în vederea creării de giganți industriali",
-    "rezumat": "Comisia Europeană a anunțat măsuri mai flexibile pentru fuziunile și achizițiile între companii. Scopul acestor schimbări este de a sprijini apariția unor lideri industriali europeni capabili să concureze pe piața globală.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/incepe-era-noilor-giganti-ue-noi-reguli-pentru-nasterea-de-campioni-mondiali-in-europa-ce-masuri-a-luat-comisia-europeana_1002509.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/ue-game-of-thrones-45676543.jpg",
-    "data": "2026-12-07T10:52:17Z"
-  },
-  {
-    "titlu": "Rapid infirmă interesul pentru transferul lui Denis Alibec",
-    "rezumat": "Victor Angelescu, acționarul Rapidului, a clarificat situația privind un posibil transfer al lui Denis Alibec la echipa giuleșteană. Oficialul a exclus această mutare în contextul actual al fotbalistului.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/sport/rapid-anunt-despre-transferul-lui-denis-alibec-2",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2025/11/Alibec-FCSB-scaled.jpg",
-    "data": "2026-12-07T10:52:17Z"
-  },
-  {
-    "titlu": "Profilul locuitorilor din Pipera: Mit și realitate statistică",
-    "rezumat": "Cartierul Pipera atrage constant profesioniști cu venituri peste medie, însă datele oficiale despre această zonă sunt greu de centralizat. Lipsa unei delimitări administrative clare îngreunează realizarea unei statistici demografice precise pentru această zonă a capitalei.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/imobiliare/profil-socio-economic-locuitori-cartier-pipera-the-district-report-2029492",
-    "imagine": "https://s2.ziareromania.ro/?mmid=ce8b056b262f0774b5",
-    "data": "2026-12-07T10:52:17Z"
-  },
-  {
-    "titlu": "Sorin Grindeanu cere numirea urgentă a unui nou ministru al Energiei",
-    "rezumat": "Liderul PSD, Sorin Grindeanu, a declarat că respectă demisia lui Dumitru Chisăliță din funcția de ministru al Energiei. Acesta a subliniat necesitatea unei numiri rapide pentru a asigura stabilitatea ministerului.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/reactia-lui-grindeanu-dupa-demisia-lui-chisalita-ce-spune-despre-numirea-unui-nou-ministru-la-energie-4068551",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMyUyRjExJTJGMjYzMzY4Nl8yNjMz/Njg2X3NvcmluLWdyaW5kZWFudS1wYXJs/YW1lbnQuanBnJnc9MTIwMCZoPTYzMCZ6/Yz0xJmhhc2g9ODc2ZWZjYWMxZTk2ZGQ1YzQ1MDIyMzEzZDU2MzY0MTQ=.thumb.jpg",
-    "data": "2026-12-07T10:52:17Z"
-  },
-  {
-    "titlu": "Compania Anthropic, obligată la plata a milioane de euro în procesul privind drepturile de autor",
-    "rezumat": "Anthropic a acceptat o înțelegere record de 1,5 miliarde de dolari după ce a fost găsită responsabilă pentru utilizarea unor cărți piratate. Decizia vine în urma unui proces colectiv masiv privind încălcarea drepturilor de autor prin antrenarea modelelor AI.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/07/harry-potter-publisher-gets-initial-86m-payout-from-anthropic-in-record-copyright-settleme",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/35/35/1200x675_cmsv2_2bf04625-bcb9-5ffd-bd16-4c59fd2533f2-10023535.jpg",
-    "data": "2026-12-07T10:52:17Z"
   }
 ]
