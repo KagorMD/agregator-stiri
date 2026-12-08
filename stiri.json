@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Iranul a decretat zi liberă pentru a reduce consumul de carburant",
+    "rezumat": "Guvernul iranian a declarat miercuri zi liberă la nivel național pentru a limita răspândirea gripei și a economisi energie. Măsura vine pe fondul riscului de penurie generat de conflictul din Orientul Mijlociu.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/iranul-decreteaza-o-zi-libera-miercuri-cu-scopul-de-a-economisi-carburant-1922404408072026121623039444",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23039444/1/teheran-trafic-rutier-afp.jpg?width=640",
+    "data": "2026-12-08T14:53:15Z"
+  },
+  {
+    "titlu": "Noua platformă auto Lucid pune accent pe reducerea costurilor de producție",
+    "rezumat": "După ce s-a concentrat pe autonomie și performanță, compania Lucid își îndreaptă atenția spre eficiența producției. Noul său sistem vizează scăderi importante ale costurilor.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM261203_DSGNTechDay-2.jpg",
+    "data": "2026-12-08T14:53:15Z"
+  },
+  {
+    "titlu": "Serviciile de livrare cu drona Wing și DoorDash se extind în SUA",
+    "rezumat": "Companiile Wing, deținută de Alphabet, și DoorDash își extind parteneriatul privind livrările cu drona. Planul prevede lansarea în 50 de comunități din zece mari zone metropolitane americane până în 2027.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Wing-DoorDash-02.jpg?resize=1200,801",
+    "data": "2026-12-08T14:53:15Z"
+  },
+  {
+    "titlu": "Șapte investitori interesați de preluarea combinatului siderurgic Liberty Galați",
+    "rezumat": "Șapte potențiali cumpărători au achiziționat documentația pentru achiziția combinatului Liberty Galați și a fabricii de țevi. Termenul limită pentru depunerea ofertelor a fost prelungit până în decembrie.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/ultima-ora-termen-schimbat-la-liberty-galati-fostul-sidex-soarta-combinatului-poate-fi-decisa-inainte-de-revelion-cine-sunt-cei-sapte-interesati-sa-cumpere_1003013.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/liberty-galati.jpg",
+    "data": "2026-12-08T14:53:15Z"
+  },
+  {
+    "titlu": "Comasarea localităților ar putea aduce reduceri de personal în primării",
+    "rezumat": "Reprezentantul Claudiu Manda a anunțat că reorganizarea administrativă și comasarea localităților vor duce la scăderea numărului de angajați din primării. Unele funcții administrative ar putea fi menținute însă temporar.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/primariile-ar-putea-avea-mai-putini-angajati-dupa-comasarea-localitatilor-21084901",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/06/claudiu-manda-anunta-incheierea-erei-bolojan-dupa-parerea-mea-guvernul-tomac-va-trece-scaled.jpg",
+    "data": "2026-12-08T14:53:15Z"
+  },
+  {
+    "titlu": "Cine este Ulrich Siegmund, primul șef de guvern regional din partea AfD",
+    "rezumat": "Politicianul Ulrich Siegmund a devenit primul premier de extremă dreapta din Germania de după cel de-al Doilea Război Mondial. În vârstă de 36 de ani, acesta a lucrat anterior ca vânzător de parfumuri.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/cine-este-ulrich-siegmund-premier-afd-land-saxonia-anhalt",
+    "imagine": "https://www.datocms-assets.com/43475/1796738482-ulrich-siegmund-3.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-08T14:53:15Z"
+  },
+  {
+    "titlu": "Reacția Kremlinului după refuzul NATO de a negocia prezența militară pe flancul estic",
+    "rezumat": "Kremlinul susține că poziția NATO privind menținerea trupelor pe flancul estic complică perspectivele unei soluții pașnice. Dmitri Peskov a reiterat că Rusia își va continua acțiunile în acest context.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/rusia/kremlinul-dupa-ce-rutte-a-spus-ca-prezenta-nato-pe-flancul-estic-nu-va-fi-discutata-complica-perspectivele-unei-solutionari-4070895",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjI2JTJGMzA4NzIyOV8zMDg3/MjI5X3Byb2ZpbWVkaWEtMTE0MDExNzY5/MC5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD02N2U4NmQ2ZTkxYjczODcwZTJiNWQzYmIxYjUxNjZmNA==.thumb.jpg",
+    "data": "2026-12-08T14:53:15Z"
+  },
+  {
+    "titlu": "România și Germania cumpără în comun sisteme moderne de apărare aeriană",
+    "rezumat": "Ministerul Apărării din România, în colaborare cu cel din Germania, derulează achiziția unor centre de operațiuni pentru rachete sol-aer. Valoarea contractului depășește pragul de 158 de milioane de euro.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/romania-cumpara-impreuna-cu-germania-doua-sisteme-de-aparare-aeriana-contractul-depaseste-158-de-milioane-de-euro.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/08/141243/profimedia-aparare.jpg?fm=jpg&q=80&fit=crop&crop=3507%2C1973%2C0%2C146&watermark=og&w=1280",
+    "data": "2026-12-08T14:53:15Z"
+  },
+  {
+    "titlu": "Albumul legendar „The Dark Side Of The Moon” bifează un record istoric în SUA",
+    "rezumat": "Materialul discografic semnat Pink Floyd a ajuns la o mie de săptămâni petrecute în topul albumelor din Statele Unite. Este primul disc din istorie care atinge această performanță pe piața americană.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/08/pink-floyds-the-dark-side-of-the-moon-becomes-first-album-to-spend-1000-weeks-on-us-chart",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/55/43/1200x675_cmsv2_d2fba77e-f424-506b-b51e-7824d2e83b1b-10025543.jpg",
+    "data": "2026-12-08T14:53:15Z"
+  },
+  {
     "titlu": "Cele mai noi știri din țară și din lume",
     "rezumat": "Platforma prezintă cele mai recente evenimente, interviuri exclusive și materiale video live. Utilizatorii au acces la informații actualizate în timp real.",
     "sursa": "Libertatea",
@@ -33,15 +114,6 @@
     "regiune": "MD",
     "link": "https://unimedia.info/ro/news/c9a1bbc5ed35ebbc/nu-parcati-masinile-sub-copaci-si-evitati-deplasarea-pe-langa-panouri-publicitare-recomandarile-politiei-pe-durata-codului-galben-de-vant-puternic.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
     "imagine": "https://media.unimedia.info/unimedia/20261208161228/efa344f4-e8de-4696-a464-cdefeefe6e0e.png",
-    "data": "2026-12-08T14:43:16Z"
-  },
-  {
-    "titlu": "Livrările cu drone se extind în Statele Unite",
-    "rezumat": "Companiile Wing și DoorDash își extind parteneriatul pentru livrări aeriene. Serviciul urmează să fie lansat în 50 de comunități americane până în 2027.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Wing-DoorDash-02.jpg?resize=1200,801",
     "data": "2026-12-08T14:43:16Z"
   },
   {
@@ -4426,77 +4498,5 @@
     "link": "https://www.economica.net/pensionarii-si-beneficiari-de-ajutor-social-si-alte-ajutoare-primesc-mai-repede-banii-lista-platilor-mai-rapide-si-ce-spune-posta-romana_1002680.html",
     "imagine": "https://www.economica.net/wp-content/uploads/2026/10/pensionari.jpg",
     "data": "2026-12-07T17:42:01Z"
-  },
-  {
-    "titlu": "Probleme majore pentru jurnaliștii din Republica Moldova: stres și epuizare",
-    "rezumat": "Instabilitatea financiară și volumul excesiv de muncă afectează grav productivitatea și sănătatea mintală a angajaților din presă. Mulți jurnaliști aleg să demisioneze din cauza acestor dificultăți cronice din redacții.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/instabilitatea-financiara-si-volumul-mare-de-munca-printre-principalele-probleme-ale-jurnalistilor-din-moldova",
-    "imagine": "https://realitatea.md/wp-content/uploads/2025/05/presa.jpg",
-    "data": "2026-12-07T17:42:01Z"
-  },
-  {
-    "titlu": "Noi vitralii controversate dezvăluite la catedrala Notre-Dame",
-    "rezumat": "Președintele Emmanuel Macron a vizitat catedrala pentru a dezvălui șase vitralii noi, la șase ani și jumătate după incendiul din 2019. Designul lor contemporan a stârnit dezbateri și controverse în rândul publicului.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/07/notre-dame-unveils-six-new-stained-glass-windows-six-and-a-half-years-after-fire",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/37/57/1200x675_cmsv2_435e63ef-d46f-563f-be0b-e84745a4f58e-10023757.jpg",
-    "data": "2026-12-07T17:42:01Z"
-  },
-  {
-    "titlu": "Frații Cămătaru, plasați sub control judiciar",
-    "rezumat": "Cunoscuții interlopi cunoscuți drept frații Cămătaru au fost plasați sub control judiciar în urma unei decizii recente a autorităților. Măsura vine în contextul unor dosare instrumentate de procurori.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/fratii-camataru-pusi-sub-control-judiciar-2577269.html",
-    "imagine": "https://cdn.adh.reperio.news/image-0/0f4aadca-7a14-46f0-9396-9a1145ab6981/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-07T17:42:01Z"
-  },
-  {
-    "titlu": "Forțele Navale Române au primit două noi șalupe militare",
-    "rezumat": "Dotarea Forțelor Navale a fost suplimentată cu două ambarcațiuni militare moderne, destinate executării unor misiuni specifice. Alte patru nave similare urmează să fie livrate până în anul 2027.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/doua-salupe-militare-noi-dotarea-fortelor-navale-romane-21084229",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/barca.png",
-    "data": "2026-12-07T17:42:01Z"
-  },
-  {
-    "titlu": "Guvernul suspendă ordonanța privind indexarea taxelor locale",
-    "rezumat": "Premierul a anunțat că a oprit publicarea în Monitorul Oficial a actului normativ care majora taxele locale în funcție de inflație. Executivul va reanaliza această ordonanță în perioada următoare.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/anuntul-lui-luca-niculescu-privind-ordonanta-care-indexeaza-taxele-locale-vom-reveni-asupra-acestui-act-normativ-4069533",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjI2JTJGMzA4NzMyM18zMDg3/MzIzXzE3OTU2OTA5MTRvcmlnaW5hbF8x/LmpwZWcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD0wY2UyOGVjNzc1YTgyNWY5OTFkODJiZDBlNDE5MTg1MQ==.thumb.jpg",
-    "data": "2026-12-07T17:42:01Z"
-  },
-  {
-    "titlu": "Frații Nuțu și Sile Cămătaru au fost eliberați din arest",
-    "rezumat": "Frații Ion și Vasile Balint au fost puși în libertate luni, după 11 zile petrecute în arest preventiv. Sile Cămătaru va rămâne sub măsură de control judiciar.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/surse-nutu-si-sile-camataru-ar-fi-fost-eliberati-din-puscarie-dupa-11-zile-de-arest-preventiv-vor-fi-plasati-in-arest-la-domiciliu-sau-control-judiciar-in-dosarul-de-santaj-trafic-de-persoane-si-p-21084255",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/whatsapp-image-2026-12-07-at-19-11-08.jpeg",
-    "data": "2026-12-07T17:32:29Z"
-  },
-  {
-    "titlu": "Zeci de oferte pentru lucrări feroviare de miliarde de lei",
-    "rezumat": "CFR SA a înregistrat 44 de oferte în cadrul licitației pentru lucrări de întreținere a căii ferate, împărțite pe șapte regionale. Valoarea totală a contractelor depășește patru miliarde de lei.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/concurenta-mare-pentru-lucrari-de-intretinere-cale-ferata-de-peste-patru-miliarde-de-lei-44-de-oferte-in-sapte-regionale-cfr-infrastructura_1002661.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/cfr-infra-poza.jpg",
-    "data": "2026-12-07T17:32:29Z"
-  },
-  {
-    "titlu": "Utilajele de deszăpezire acționează în centrul Republicii Moldova",
-    "rezumat": "Drumarii intervin cu utilaje și material antiderapant în zona centrală a țării pentru a preveni formarea poleiului. Carosabilul se menține umed pe principalele trasee rutiere.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/ninge-in-centrul-tarii-drumarii-sunt-mobilizati-pentru-prevenirea-poleiului",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/trasee-drumari.jpg",
-    "data": "2026-12-07T17:32:29Z"
   }
 ]
