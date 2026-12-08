@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Alertă în India după ce un tigru a eșuat din rezervație",
+    "rezumat": "Autoritățile din sudul Indiei le-au cerut localnicilor să rămână în case după ce un tigru a reușit să scape. India adăpostește în prezent circa 70% din populația mondială de tigri în sălbăticie.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/08/escaped-tiger-t37-prompts-school-closures-and-stay-indoors-orders-in-south-india",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/47/37/1200x675_cmsv2_a094f24d-5959-53f5-9122-d106804e186f-10024737.jpg",
+    "data": "2026-12-08T07:52:09Z"
+  },
+  {
+    "titlu": "Imagini noi cu intervenția poliției în cazul adolescentului răpit la Ocnița",
+    "rezumat": "Poliția a făcut publice imagini video de la salvarea unui adolescent de 15 ani, care a fost sechestrat și amenințat cu moartea într-un cimitir. Incidentul a avut loc în seara zilei de 7 decembrie 2026, minorul fiind scăpat din mâinile agresorilor de oamenii legii.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/sunati-o-va-rog-pe-mama-imagini-video-cu-interventia-politistilor-la-ocnita",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/politia-ocnita.jpg",
+    "data": "2026-12-08T07:52:09Z"
+  },
+  {
+    "titlu": "Koç Holding, proprietarul uzinei Ford din Craiova, preia un business de miliarde",
+    "rezumat": "Conglomeratul turc Koç Holding a anunțat achiziția unei participații de 75% în grupul german Güntner. Tranzacția a fost încheiată cu proprietarul grupului Therme, valoarea afacerii ridicându-se la 1,68 miliarde de euro.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/koc-holding-therme-guntner_1002765.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/fabrici-guntner.jpg",
+    "data": "2026-12-08T07:52:09Z"
+  },
+  {
     "titlu": "Economia Japoniei a scăzut în al treilea trimestru",
     "rezumat": "Economia japoneză s-a contractat în al treilea trimestru din cauza exporturilor mai slabe și a presiunilor inflaționiste. Situația testează măsurile economice propuse de premierul Sanae Takaichi și deciziile viitoare ale băncii centrale.",
     "sursa": "Euronews",
@@ -24,15 +51,6 @@
     "regiune": "RO",
     "link": "https://www.gandul.ro/actualitate/primele-concluzii-ale-anchetei-de-la-hotelul-alpin-din-poiana-brasov-de-la-ce-ar-fi-pornit-incendiul-21084516",
     "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/httpswww-g4media-rowp-contentupl-8.jpg",
-    "data": "2026-12-08T07:42:44Z"
-  },
-  {
-    "titlu": "Coreea de Sud vrea să scadă vârsta răspunderii penale",
-    "rezumat": "Autoritățile din Coreea de Sud analizează reducerea vârstei de la care minorii pot răspunde penal, de la 14 la 13 ani. Măsura vine pe fondul unei îngrijorări crescute legate de infracțiunile grave comise de tineri.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/mapamond/coreea-de-sud-inaspreste-legislatia-pentru-minorii-care-comit-infractiuni-grave-varsta-raspunderii-penale-ar-putea-scadea-la-13-ani-4070153",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA4JTJGMzExNjM2MV8zMTE2/MzYxX0dldHR5SW1hZ2VzLTE0NzQxNzI4/OTAuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9MWU2OGViODU4NDdiM2Q3YWY0ZmUwYjMyOGYyODg0ZTI=.thumb.jpg",
     "data": "2026-12-08T07:42:44Z"
   },
   {
@@ -4479,24 +4497,6 @@
     "regiune": "RO",
     "link": "https://www.edupedu.ro/licitatia-manualelor-de-primar-si-gimnaziu-prelungita-din-cauza-numarului-mare-de-oferte-intre-timp-207-din-256-de-loturi-au-fost-anulate-bogdan-cristescu-cnce-evaluarea-s-a-incheiat-pentru-man/",
     "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2019/04/manuale-pe-banci-150x150.jpg",
-    "data": "2026-12-07T07:01:34Z"
-  },
-  {
-    "titlu": "Marea Britanie refuză adoptarea unei noi legi pentru inteligența artificială",
-    "rezumat": "Secretarul britanic pentru afaceri, Jonathan Reynolds, a respins cererile privind reglementarea legislativă strictă a inteligenței artificiale. El susține că o astfel de lege ar putea limita accesul Marii Britanii la tehnologii de vârf dezvoltate în străinătate.",
-    "sursa": "The Guardian Tech",
-    "regiune": "INT",
-    "link": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
-    "imagine": "https://i.guim.co.uk/img/media/23d440c41f62b110eefae39e00526b8ced544ac4/224_0_2551_2040/master/2551.jpg?width=140&quality=85&auto=format&fit=max&s=d4c2111c8cf5a321cb58e56392802d2d",
-    "data": "2026-12-07T07:01:34Z"
-  },
-  {
-    "titlu": "Cristian Terheș s-a întâlnit cu Volodimir Zelenski la Kiev",
-    "rezumat": "Europarlamentarul român Cristian Terheș a participat la Kiev, în perioada 4-5 decembrie, la o conferință dedicată securității. În cadrul evenimentului, oficialul s-a întâlnit cu președintele ucrainean Volodimir Zelenski.",
-    "sursa": "DCNews",
-    "regiune": "RO",
-    "link": "https://www.dcnews.ro/cristian-terhes-intalnit-zelenski-kiev-securitatea-marii_1101000.html",
-    "imagine": "https://www.dcnews.ro/thumbs/landscape/2026/12/07/cristian-terhes-intalnit-zelenski-kiev-securitatea-marii-5474418.jpeg",
     "data": "2026-12-07T07:01:34Z"
   }
 ]
