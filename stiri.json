@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Probleme majore pe site-urile gigantului Woolworths din Australia",
+    "rezumat": "Platformele online ale retailerului Woolworths din Australia au căzut în urma unui presupus atac cibernetic. Incidentul vine la doar câteva zile după ce compania a anunțat o breșă de securitate ce a afectat baza de date a 14 milioane de clienți.",
+    "sursa": "BBC Business",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/articles/ckn90q9y3geyo",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/c7d9/live/5b901920-f2c7-11f1-a190-a516dc9616d3.jpg",
+    "data": "2026-12-08T06:41:47Z"
+  },
+  {
+    "titlu": "Volodimir Zelenski va găzdui un summit de apărare în Finlanda",
+    "rezumat": "Președintele ucrainean încearcă să obțină mai mult sprijin din partea Europei. Această mișcare vine după ce Zelenski a confirmat că nu a fost invitat la summitul G20 din Statele Unite, unde va participa o delegație rusă.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/08/zelenskyy-to-host-defence-summit-in-finland-on-tuesday-finnish-pms-office-says",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/46/15/1200x675_cmsv2_1b1b10ac-9d64-5e89-b90b-d7f2bdc66e24-10024615.jpg",
+    "data": "2026-12-08T06:41:47Z"
+  },
+  {
+    "titlu": "Contradicții la vârful Nvidia privind scandalul din Singapore",
+    "rezumat": "Directorul juridic al Nvidia, Tim Teter, l-a contrazis sub jurământ pe CEO-ul Jensen Huang. Acesta susține că l-a avertizat imediat despre oprirea vânzărilor către o firmă din Singapore legată de fosta parteneră a șefului său.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/un-director-al-nvidia-il-contrazice-pe-jensen-huang-cu-privire-la-compania-din-singapore-aflata-in-centrul-scandalului_1002739.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/jensen-huang.jpg",
+    "data": "2026-12-08T06:41:47Z"
+  },
+  {
+    "titlu": "Curtea Constituțională marchează Ziua Constituției printr-un simpozion",
+    "rezumat": "CCR organizează un eveniment dedicat împlinirii a 35 de ani de la adoptarea Legii fundamentale a României. Printre invitații de marcă prezenți la simpozion se numără și președintele Nicușor Dan.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/ccr-organizeaza-un-simpozion-dedicat-zilei-constitutiei-participa-nicusor-dan-si-luca-niculescu-4070057",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwMyUyRjExJTJGMjIwOTU0Nl8yMjA5/NTQ2X0lEMjk2MTI0X0lOUVVBTV9QaG90/b3NfR2VvcmdlX0NhbGluLmpwZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPWFlYzNk/Yjk5YzI5ODdlZDZhNjdlYzU2M2IyM2ZlZjEw.thumb.jpg",
+    "data": "2026-12-08T06:41:47Z"
+  },
+  {
     "titlu": "Accident mortal în Ilfov: Un șofer fără permis a murit după ce a lovit patru mașini",
     "rezumat": "Un tânăr de 19 ani a decedat luni seară în localitatea Clinceni, după ce a pierdut controlul volanului și a intrat într-un stâlp și patru autoturisme. O pasageră în vârstă de 18 ani a fost rănită și transportată la spital.",
     "sursa": "Adevărul",
@@ -4462,41 +4498,5 @@
     "link": "https://unimedia.info/ro/news/117334eb30d7881d/video-rebelii-houthi-ataca-arabia-saudita-unul-dintre-cele-mai-cunoscute-turnuri-din-orientul-mijlociu-s-a-numarat-printre-tinte.html?utm_source=rss&utm_medium=rss&utm_campaign=rss",
     "imagine": "https://media.unimedia.info/unimedia/20261207081232/f64b7df65144f09a97b6415765c99e80f5f5118f65805993ffa7cad4175498c0.png",
     "data": "2026-12-07T06:41:53Z"
-  },
-  {
-    "titlu": "Producătorul auto BYD recrutează sute de muncitori români",
-    "rezumat": "Compania chineză BYD a extins campania de angajări în vestul României pentru noua fabrică din Ungaria. Uzina de mașini electrice din Szeged oferă pachete salariale pentru a atrage personal calificat.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/byd-angajari-romania-arad-uzina-szeged-salarii_1002413.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/03/BYD-Blade-2.0-battery-3-630x420.jpg",
-    "data": "2026-12-07T06:41:53Z"
-  },
-  {
-    "titlu": "Sensul ascuns al crestelor de pe tastele F și J",
-    "rezumat": "Micutele linii în relief de pe tastele F și J au un rol practic esențial în dactilografierea modernă. Ele îi ajută pe utilizatori să își poziționeze corect degetele fără să privească spre tastatură.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/inedit/de-ce-tastele-f-si-j-de-pe-tastatura-au-mici-linii-in-relief-detaliul-pe-care-multi-nu-il-cunosc-674622.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F7%2F674622%2Fshutterstock-2711440267-7d3a6433.jpg",
-    "data": "2026-12-07T06:31:58Z"
-  },
-  {
-    "titlu": "Stelian Tănase analizează viitorul politic al primarului general Nicușor Dan",
-    "rezumat": "Scriitorul Stelian Tănase susține că Nicușor Dan ar putea avea nevoie de susținerea unui partid pentru un nou mandat. În acest context, el a comentat și despre o posibilă dinamică politică favorabilă între edil și reprezentanții PSD.",
-    "sursa": "Cotidianul",
-    "regiune": "RO",
-    "link": "https://www.cotidianul.ro/nicusor-dan-ar-avea-nevoie-de-un-partid-pentru-al-doilea-mandat-ce-sprijin-reciproc-cu-psd-anticipeaza-stelian-tanase/",
-    "imagine": "",
-    "data": "2026-12-07T06:31:58Z"
-  },
-  {
-    "titlu": "Accident rutier grav în raionul Orhei: o persoană și-a pierdut viața",
-    "rezumat": "Un tragic accident s-a soldat cu un decedat și trei răniți în zona Orhei. Impactul s-ar fi produs după ce unul dintre autovehicule a pătruns pe contrasens.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/07/accident-cumplit-la-orhei-un-mort-si-3-raniti-dupa-ce-o-masina-ar-fi-intrat-pe-contrasens/313934",
-    "imagine": "https://tv8.md/resources/2026/12/07/8235d6d6-9216-4a7c-8dd7-c35d847dcdb6_Emilia-2026-12-07T080857.448.webp",
-    "data": "2026-12-07T06:31:58Z"
   }
 ]
