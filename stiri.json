@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Reacții politice după demisia ministrului Apărării",
+    "rezumat": "Alexandru Berlinschi a comentat demisia ministrului Anatolie Nosatîi, cerută anterior de formațiunea sa. Ac Acesta a subliniat că plecarea din funcție nu înseamnă însă închiderea problemelor semnalate.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/nu-vom-permite-ca-acest-subiect-sa-fie-uitat-berlinschi-dupa-demisia-lui-nosatii",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/berlinschii-reactie.jpg",
+    "data": "2026-12-08T14:03:09Z"
+  },
+  {
+    "titlu": "California cere operatorilor hărți precise de acperire mobilă",
+    "rezumat": "Autoritățile din California obligă principalii operatori de telefonie mobilă să publice hărți exacte privind semnalul. Măsura vine în contextul în care companiile au preferat anterior să păstreze aceste date secrete.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cellular-tower-1152x648-1796672423.jpg",
+    "data": "2026-12-08T14:03:09Z"
+  },
+  {
+    "titlu": "Noi detalii despre comportamentul seismic în Vrancea",
+    "rezumat": "Cercetătorii au analizat 40 de cutremure produse în România și au descoperit că rocile din adâncime interacționează cu straturile superioare. Această dinamică poate explica diferențele dintre mecanismele seismice din regiune.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/noi-descoperiri-despre-cutremurele-din-vrancea-ce-2577487.html",
+    "imagine": "https://cdn.adh.reperio.news/image-b/b374dfa1-0cd0-442e-b985-42df355d8ca5/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-08T14:03:09Z"
+  },
+  {
+    "titlu": "Igor Grosu cere investigarea cazurilor de corupție fără protecție politică",
+    "rezumat": "Președintele Parlamentului a declarat că suspiciunile de fraudare a banilor publici trebuie investigate riguros. Declurația a fost făcută în urma perchezițiilor efectuate de CNA la Ministerul Apărării.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/igor-grosu-dupa-perchezitiile-cna-la-ministerul-apararii-nimeni-nu-trebuie-protejat-indiferent-de-functie-sau-apartenenta-politica",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796738243100-ydo2q6vahod.jpg",
+    "data": "2026-12-08T14:03:09Z"
+  },
+  {
+    "titlu": "Descoperire științifică importantă privind cutremurele din Vrancea",
+    "rezumat": "O echipă internațională de experți a scos la iveală noi mecanisme care stau la baza producerii seismelor în această zonă. Studiul aduce clarificări esențiale pentru înțelegerea activității tectonice din regiune.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/descoperire-majora-in-zona-seismica-vrancea-ce-au-gasit-cercetatorii-in-adancurile-pamantului.html",
+    "imagine": "https://stirileprotv.ro/img/2026/11/25/135649/shutterstock-2766480429.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C562%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-08T14:03:09Z"
+  },
+  {
+    "titlu": "The York Times dă în judecată compania SpaceX",
+    "rezumat": "Publicația americană acuză compania lui Elon Musk de folosirea neautorizată a milioane de articole. Conținutul ar fi fost utilizat pentru antrenarea chatbotului cu inteligență artificială Grok.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/business/o-publicatie-din-statele-unite-ale-americii-da-in-judecata-spacexsi-ce-acuza-the-new-york-times-ca-a-facut-compania-lui-elon-musk-19291011",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/The-New-York-Times.jpg",
+    "data": "2026-12-08T14:03:09Z"
+  },
+  {
+    "titlu": "Microscopul cu diamant care ar putea scana creierul uman",
+    "rezumat": "O companie dezvoltă un dispozitiv cu diamant cuantificator capabil să detecteze semnale electrice cerebrale cu o viteză remarcabilă. Această tehnologie ar putea revoluționa investigațiile neurologice.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2024/08/brain-brain.jpg?resize=1200,675",
+    "data": "2026-12-08T14:03:09Z"
+  },
+  {
+    "titlu": "Kelemen Hunor susține reducerea taxelor pentru stimularea consumului",
+    "rezumat": "Liderul UDMR se opune majorării taxelor și propune scăderi fiscale începând cu 2027 sau 2028. Măsura ar fi necesară pentru a revigora economia și a încuraja investițiile.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/kelemen-hunor-spune-ca-e-nevoie-de-scaderea-unor-taxe-vrei-nu-vrei-trebuie-sa-stimulezi-consumul-4070787",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMiUyRjA0JTJGMjU3ODkzOF8yNTc4/OTM4X0tlbGVtZW4uanBnJnc9MTIwMCZo/PTYzMCZ6Yz0xJmhhc2g9ZmY5MjNkNjhkNDQ5MDFlN2Q5ODIwMTQ3MTIwNmQxYmE=.thumb.jpg",
+    "data": "2026-12-08T14:03:09Z"
+  },
+  {
+    "titlu": "Cele mai performante sisteme de inteligență artificială testate de experți",
+    "rezumat": "Un nou studiu analizează opt chatboturi gratuite bazate pe inteligență artificială pentru a stabili standardele anului 2026. Ghidul oferă o trecere în revistă a celor mai bune opțiuni disponibile pe piață.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/article/best-ai-chatbot",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/gettyimages-2239372581_864305.jpg",
+    "data": "2026-12-08T14:03:09Z"
+  },
+  {
+    "titlu": "Unirea comunelor mici s-ar putea face fără referendum",
+    "rezumat": "Secretarul general al PSD, Claudiu Manda, a explicat că prima etapă a reorganizării teritoriale ar putea fi realizată prin hotărâri ale consiliilor locale. Mai mulți primari au susținut această variantă pentru simplificarea procesului.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/manda-despre-unirea-benevola-a-localitatilor-mici-s-ar-putea-sa-nu-avem-referendum-in-prima-etapa-1922405408472026121523039385",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23039385/1/manda.jpg?width=640",
+    "data": "2026-12-08T14:03:09Z"
+  },
+  {
+    "titlu": "AOC intră în cursa pentru Senatul american",
+    "rezumat": "Congreswoman-ul din New York și-a anunțat candidatura pentru un loc în Senat. Funcția va deveni vacantă în urma retragerii lui Chuck Schumer.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1805bca7f27-1796736444.jpg?resize=1920%2C1440",
+    "data": "2026-12-08T14:03:09Z"
+  },
+  {
+    "titlu": "Ultimele evoluții de pe frontul din Ucraina",
+    "rezumat": "Platforma oferă o sinteză actualizată a conflictului armat dintre Rusia și Ucraina. Publicul are acces la materiale video, imagini și relatări exclusive de la fața locului.",
+    "sursa": "Libertatea",
+    "regiune": "RO",
+    "link": "https://www.libertatea.ro/subiect/conflict-rusia-ucraina",
+    "imagine": "https://images.libertatea.ro/1/2EVk9mVaHR0cHM6Ly9pbWFnZXMubGliZXJ0YXRlYS5yby8xL2F4Z2s5bEVhSFIwY0hNNkx5OWhjM05sZEhNdWJHbGlaWEowWVhSbFlTNXlieTloYzNObGRITXZhVzFoWjJWekwyeHBZbVZ5ZEdGMFpXRXRiM0JsYmkxbmNtRndhQzVxY0dlUmt3WE5CTEROQXFQZUFBR2hNUVGRkwXNBLDNAqPeAAKhMAKhMQQ",
+    "data": "2026-12-08T14:03:09Z"
+  },
+  {
+    "titlu": "Evoluție favorabilă pentru băiatul rănit în accidentul de la Răuțel",
+    "rezumat": "Băiatul de 9 ani implicat în tragicul accident rutier în care și-a pierdut viața o fetiță dă semne de recuperare. Medicii confirmă că starea sa de sănătate s-a îmbunătățit vizibil.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/b3f481c4de2f48f7/baiatul-de-9-ani-lovit-de-o-masina-la-rautel-alaturi-de-o-fetite-de-11-ani-care-a-decedat-se-simte-mai-bine-ce-spun-medicii.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
+    "imagine": "https://media.unimedia.info/unimedia/20261208151240/b2485389006041f2a5486f2ad6767a3e42e62b6b1b0fc9270f40b0c64abdfab8.png",
+    "data": "2026-12-08T14:03:09Z"
+  },
+  {
+    "titlu": "Deșeurile miniere transformate în metenale esențiale pentru viitor",
+    "rezumat": "State asiatice valorifică reziduurile provenite din decenii de activitate minieră pentru a extrage minerale critice. Demersul vine pe fondul creșterii cererii globale pentru baterii și centre de date.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/08/uzbekistan-turns-old-mining-waste-into-new-metals-for-the-green-transition",
+    "imagine": "https://images.euronews.com/articles/stories/10/00/44/01/1200x675_cmsv2_fac9aace-347d-559c-8298-31a98a491f95-10004401.jpg",
+    "data": "2026-12-08T14:03:09Z"
+  },
+  {
+    "titlu": "Marea Britanie interzice rețelele sociale pentru minorii sub 16 ani",
+    "rezumat": "După modelul australian, Marea Britanie va bloca accesul tinerilor la platformele sociale începând cu 26 mai 2027. Autoritățile au confirmat oficial calendarul de implementare a acestei măsuri.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/dupa-australia-marea-britanie-interzice-oficial-accesul-la-retelele-de-socializare-pentru-tinerii-sub-16-ani-din-26-mai-2027-21084708",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/group-of-young-people-texting-in-an-urban-setting-2026-09-21-06-03-04-utc-scaled.jpg",
+    "data": "2026-12-08T14:03:09Z"
+  },
+  {
     "titlu": "Cercetătorii brazilieni au cartografiat cea mai mare pădure marină tropicală",
     "rezumat": "Oamenii de știință au identificat și cartografiat cea mai mare pădure marină tropicală din lume. Aceasta se află în largul coastei Braziliei.",
     "sursa": "Al Jazeera",
@@ -87,15 +222,6 @@
     "regiune": "RO",
     "link": "https://www.libertatea.ro/subiect/razboi-israel-iran",
     "imagine": "https://images.libertatea.ro/1/2EVk9mVaHR0cHM6Ly9pbWFnZXMubGliZXJ0YXRlYS5yby8xL2F4Z2s5bEVhSFIwY0hNNkx5OWhjM05sZEhNdWJHbGlaWEowWVhSbFlTNXlieTloYzNObGRITXZhVzFoWjJWekwyeHBZbVZ5ZEdGMFpXRXRiM0JsYmkxbmNtRndhQzVxY0dlUmt3WE5CTEROQXFQZUFBR2hNUVGRkwXNBLDNAqPeAAKhMAKhMQQ",
-    "data": "2026-12-08T13:53:37Z"
-  },
-  {
-    "titlu": "Comisia Europeană pregătește un nou pachet comercial anti-China",
-    "rezumat": "Bruxellesul va propune măsuri pentru reducerea dependenței economice a Uniunii Europene față de China. Pachetul include instrumente de protecție rapidă și reguli stricte de securitate.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/08/kill-switch-diversification-connected-cars-whats-in-the-eus-new-china-trade-package",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/53/00/1200x675_cmsv2_ce9e0f6a-86cf-505c-9146-a0523f2a0c3b-10025300.jpg",
     "data": "2026-12-08T13:53:37Z"
   },
   {
@@ -4372,131 +4498,5 @@
     "link": "https://adevarul.ro/stiri-interne/societate/nu-este-o-comuna-oarecare-localitatea-unde-2577219.html",
     "imagine": "https://cdn.adh.reperio.news/image-b/b49050e5-9c5a-4eec-a1e9-b71e55418559/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
     "data": "2026-12-07T15:32:21Z"
-  },
-  {
-    "titlu": "Greenvolt ajunge la 55 de proiecte fotovoltaice contractate în Transilvania",
-    "rezumat": "Compania Greenvolt Next Romania și-a extins portofoliul din Transilvania, ajungând la 55 de proiecte fotovoltaice destinate mediului de afaceri. Capacitatea totală instalată depășește 12 MWp și le permite companiilor să producă energie regenerabilă direct la locul de consum.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/energie-mai-ieftina-pentru-firmele-din-romania-instalatie-fotovoltaica-gratuita-si-contract-ppa-de-cumparare-a-energiei-pe-termen-lung-greenvolt-a-ajuns-la-55-de-proiecte-in-transilvania-1_1002615.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/fotovoltaice-acoperis.jpg",
-    "data": "2026-12-07T15:32:21Z"
-  },
-  {
-    "titlu": "Moțiune simplă depusă de AUR împotriva ministrului Apărării, Radu Oprea",
-    "rezumat": "Partidul AUR a inițiat o moțiune simplă împotriva ministrului Apărării, Radu Oprea. Inițiatorii cer explicații oficiale cu privire la derularea contractelor SAFE, situația pensiilor militare și procesul de recrutare în armată.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/aur-motiune-simpla-radu-oprea-contracte-safe-21084114",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/aur-si-radu-oprea-min-apararii-2.jpg",
-    "data": "2026-12-07T15:32:21Z"
-  },
-  {
-    "titlu": "Filmul „The Odyssey”, în fruntea nominalizărilor la Globurile de Aur 2027",
-    "rezumat": "Producția regizată de Christopher Nolan domină nominalizările pentru ediția din 2027 a Globurilor de Aur. Lista aduce atât surprize majore, cât și absențe neașteptate ale unor pelicule importante.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/07/golden-globe-2027-nominations-the-odyssey-dominates-digger-shocks-and-you-can-see-everythi",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/38/20/1200x675_cmsv2_e5b4c8ab-98fa-51b9-8e06-2d752d5f5dad-10023820.jpg",
-    "data": "2026-12-07T15:22:12Z"
-  },
-  {
-    "titlu": "Ultimele noutăți și interviuri exclusive despre un stil de viață sănătos",
-    "rezumat": "Află cele mai recente informații, materiale video și articole dedicate menținerii unei stări bune de sănătate. Conținutul include interviuri exclusive și sfaturi practice pentru viața de zi cu zi.",
-    "sursa": "Libertatea",
-    "regiune": "RO",
-    "link": "https://www.libertatea.ro/subiect/sanatate-stil-viata",
-    "imagine": "https://images.libertatea.ro/1/2EVk9mVaHR0cHM6Ly9pbWFnZXMubGliZXJ0YXRlYS5yby8xL2F4Z2s5bEVhSFIwY0hNNkx5OWhjM05sZEhNdWJHbGlaWEowWVhSbFlTNXlieTloYzNObGRITXZhVzFoWjJWekwyeHBZbVZ5ZEdGMFpXRXRiM0JsYmkxbmNtRndhQzVxY0dlUmt3WE5CTEROQXFQZUFBR2hNUVGRkwXNBLDNAqPeAAKhMAKhMQQ",
-    "data": "2026-12-07T15:22:12Z"
-  },
-  {
-    "titlu": "Prețul energiei electrice ar putea scădea semnificativ până în 2035",
-    "rezumat": "Tariful la energia electrică pe piața angro din România ar putea ajunge la 85 de euro/MWh în 2030. O scădere și mai mare, până la 66 de euro/MWh, este estimată pentru 2035, în cazul unor investiții coordonate.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/pretul-energiei-electrice-ar-putea-scadea-la-85-de-euro-mwh-in-2030-si-la-66-de-euro-mwh-in-2035-in-conditiile-unor-investitii-coordonate-studiu_1002628.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/04/contor-retea.jpg",
-    "data": "2026-12-07T15:22:12Z"
-  },
-  {
-    "titlu": "Noi rachete Storm Shadow promise Ucrainei în cadrul Platformei Crimeea",
-    "rezumat": "Președintele Volodimir Zelenski a primit asigurări privind livrarea unui nou lot de rachete Storm Shadow. Anunțul a fost făcut în contextul reuniunii la nivel înalt a Platformei Crimeea.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/platforma-crimeea-burnham-ii-promite-lui-zelenski-un-nou-lot-de-shadow-storm",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/10/zelenski-burnham.jpg",
-    "data": "2026-12-07T15:22:12Z"
-  },
-  {
-    "titlu": "Pacienți grav bolnavi de la Fundeni, afectați de lipsa căldurii și a apei calde",
-    "rezumat": "Asociația pentru Protecția Pacienților Cronici solicită intervenția de urgență a autorităților din cauza condițiilor critice de pe Platforma Medicală Fundeni. Lipsa utilităților de bază pune în pericol sănătatea bolnavilor.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/lipsa-caldura-apa-calda-spitale-fundeni-protest-apcr-pacienti-21084093",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/bolnavi-gandul.webp",
-    "data": "2026-12-07T15:22:12Z"
-  },
-  {
-    "titlu": "Băncile au pierdut procesele pentru suspendarea amenzii record pe ROBOR",
-    "rezumat": "Curtea de Apel București a respins solicitările băncilor de suspendare a amenzii record de 3,7 miliarde de lei aplicată de Consiliul Concurenței. Instituțiile bancare rămân obligate să plătească sancțiunile și să oprească practicile anticoncurențiale.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/toate-bancile-au-pierdut-procesele-in-care-au-cerut-suspendarea-amenzii-record-de-la-concurenta-pentru-manipularea-robor-de-37-miliarde-de-lei_1002637.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/02/chiritoiu.jpeg",
-    "data": "2026-12-07T15:12:17Z"
-  },
-  {
-    "titlu": "YouTube va monetiza mai greu sau va tăia veniturile pentru muzica AI",
-    "rezumat": "Platforma YouTube introduce măsuri noi pentru a proteja industria muzicală de conținutul generat exclusiv de inteligența artificială. Piesele create integral cu ajutorul AI nu vor mai putea genera venituri din monetizare.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/07/no-cash-for-slop-youtube-to-demonetize-ai-generated-music",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/40/96/1200x675_cmsv2_d5866c3d-7422-5251-87b0-61d12bf67b1c-10024096.jpg",
-    "data": "2026-12-07T15:12:17Z"
-  },
-  {
-    "titlu": "China pregătește lansarea celui mai rapid tren din lume",
-    "rezumat": "Noua generație de trenuri de mare viteză din China, modelul CR450, a atins 453 km/h în timpul testelor. Când va intra în circulație comercială, acesta va deveni cel mai rapid tren de pasageri de pe glob.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/cel-mai-rapid-tren-din-lume-gata-de-lansare-in-china-a-atins-453-km-h-la-teste",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/tren.jpg",
-    "data": "2026-12-07T15:12:17Z"
-  },
-  {
-    "titlu": "Autorizație finală pentru tronsonul 4 al autostrăzii Sibiu-Făgăraș",
-    "rezumat": "Ministerul Transporturilor a emis ultima autorizație de construire pentru tronsonul 4 al Autostrăzii Sibiu-Făgăraș. Este al doilea tronson din proiect pentru care constructorul turc Makyol obține toate actele necesare.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/autostrada-a13-sibiu-fagaras-33_1002625.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/a13-sib-fag1.png",
-    "data": "2026-12-07T15:01:53Z"
-  },
-  {
-    "titlu": "Companiile ar putea achita datoriile la stat prin active",
-    "rezumat": "Un proiect PSD aflat în dezbaterea Senatului le permite firmelor să scape de datoriile la stat cedând în schimb active. Măsura vizează companiile care nu își mai pot rambursa creditele.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/companiile-cu-datorii-la-stat-ar-putea-scapa-de-restante-cedandu-si-activele-proiectul-psd-in-dezbaterea-senatului-4069187",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNiUyRjE4JTJGMjc5NjE1MF8yNzk2/MTUwX2xpYmVydHktZ2FsYXRpLWlucXVh/bS1vdmlkaXUtaW9yZGFjaGkuanBnJnc9/MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9MzNh/YjIxNjkzN2VlM2JiZDA1YzEwZjU5NTY4MjVlYmE=.thumb.jpg",
-    "data": "2026-12-07T15:01:53Z"
-  },
-  {
-    "titlu": "Ultimele știri și noutăți despre premiile Globurile de Aur",
-    "rezumat": "Află cele mai importante informații, transmisii în direct și analize despre gala Globurile de Aur. Platforma oferă acoperire completă și reportaje exclusive despre eveniment.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/cautare/globurile-de-aur",
-    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
-    "data": "2026-12-07T15:01:53Z"
-  },
-  {
-    "titlu": "Avertismentul SRI privind radicalizarea online a adolescenților",
-    "rezumat": "Un experiment al Brigăzii Antiteroriste arată cum algoritmii rețelelor sociale îi pot atrage pe tineri în grupări extremiste. Specialiștii explică mecanismele prin care începe radicalizarea în mediul online.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/experimentul-sri-care-arata-cum-pot-ajunge-2577195.html",
-    "imagine": "https://cdn.adh.reperio.news/image-8/8666fedf-b5fe-4967-b987-c92b5336ee16/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-07T15:01:53Z"
   }
 ]
