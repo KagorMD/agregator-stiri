@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Avertisment OMS: Epidemia de Ebola din RDC riscă să se agraveze",
+    "rezumat": "Organizația Mondială a Sănătății avertizează că situația epidemiologică se va înrăutăți din cauza conflictelor armate. Violențele au blocat transportul de ajutoare medicale și au provocat strămutarea personalului sanitar.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b18252d-1796744493.jpg?resize=1920%2C1440",
+    "data": "2026-12-08T21:04:06Z"
+  },
+  {
+    "titlu": "Cameră de supraveghere Ring, redusă masiv la jumătate de preț",
+    "rezumat": "Modelul Ring Floodlight Cam Wired Plus beneficiază de o reducere considerabilă de preț. Dispozitivul poate fi achiziționat în variantele alb și negru cu mult sub tariful inițial.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/home-and-office/ring-floodlight-cam-deal",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/ring-floodlight-camera.png",
+    "data": "2026-12-08T21:04:06Z"
+  },
+  {
+    "titlu": "Ilie Bolojan explică demisia ministrului Energiei: Lipsa de susținere blochează reformele",
+    "rezumat": "Liderul PNL susține că este imposibil ca un ministru să lucreze eficient fără sprijinul echipei guvernamentale. Izolarea politică și lipsa de susținere fac dificilă numirea conducerii în companiile energetice de stat.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/bolojan-dupa-demisia-ministrului-energiei-nu-poti-sa-lucrezi-singur-intr-un-minister-daca-ceilalti-sunt-pe-pozitii-te-izoleaza-nu-te-sustin-si-au-o-alta-agenda-1922404308002026122223040365",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23040365/1/cd1.jpg?width=640",
+    "data": "2026-12-08T21:04:06Z"
+  },
+  {
+    "titlu": "A murit legendarul creator de benzi desenate Frank Miller, la 69 de ani",
+    "rezumat": "Autorul celebrelor romane grafice „Sin City” și „300” s-a stins din viață la vârsta de 69 de ani. Cauza decesului a fost o afecțiune cardiovasculară.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/a-murit-frank-miller-la-69-de-ani-21085332",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/a-murit-frank-miller-la-69-de-ani-a-fost-unul-dintre-cei-mai-cunoscuti-creatori-de-benzi-desenate.png",
+    "data": "2026-12-08T21:04:06Z"
+  },
+  {
+    "titlu": "Ilie Bolojan susține indexarea pensiilor în 2027 în funcție de inflație",
+    "rezumat": "Fostul premier consideră necesară ajustarea pensiilor după doi ani de plafonare, corelând procentul cu rata inflației. Totodată, el subliniază importanța reducerii cheltuielilor bugetare ale statului.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/ilie-bolojan-despre-indexarea-pensiilor-se-cuvine-sa-se-faca-dupa-doi-ani-de-plafonare-e-greu-sa-nu-vii-cu-o-indexare-4071387",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYwNCUyRjE3JTJGMTk1NTEwMV8xOTU1/MTAxX1kyRmpZakV4T0RRNVpqY3paREEx/TVRWbFlXVXpZMlppTmdfdGh1bWJfLmpw/ZyZ3PTEyMDAmaD02MzAmemM9MSZoYXNo/PTI5YTQ2Y2Q0MDUwNDJlNzI2N2ExYjRjYTFhYTc5NWYz.thumb.jpg",
+    "data": "2026-12-08T21:04:06Z"
+  },
+  {
+    "titlu": "Frații Pavăl parteneriază cu grupul Hilton pentru hotelul de lux din Elveția",
+    "rezumat": "Proprietarii Dedeman au încheiat un acord cu celebrul lanț hotelier pentru unitatea de cinci stele achiziționată în Alpi. Hotelul se află în prezent în proces de renovare și va fi redeschis anul viitor.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/paval-dedeman-hotel-elvetia_1002877.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Adrian-Dragos-Paval.jpg",
+    "data": "2026-12-08T21:04:06Z"
+  },
+  {
+    "titlu": "Platforma de design Canva lansează un nou asistent bazat pe inteligență artificială",
+    "rezumat": "Canva a introdus asistentul virtual Cora pentru a stimula atragerea de noi utilizatori. Această lansare vine în contextul unei încetiniri a ritmului de creștere și al unor restructurări de personal.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
+    "data": "2026-12-08T21:04:06Z"
+  },
+  {
+    "titlu": "Programul complet și rezultatele meciurilor din SuperLiga României",
+    "rezumat": "Consultă lista integrală a partidelor programate în ediția 2026-2027 a campionatului de fotbal. Află cele mai noi rezultate, clasamentele actualizate și modificările din etape.",
+    "sursa": "Gazeta Sporturilor",
+    "regiune": "RO",
+    "link": "https://www.gsp.ro/rezultate-live/campionat/meciuri/18",
+    "imagine": "https://sportal365images.com/process/smp-images-production/sports-data-statscore-rsmg-v2/11082026/5f2254b3-fb47-42df-b234-9e0c094031aa.png?operations=fit(70:70)",
+    "data": "2026-12-08T21:04:06Z"
+  },
+  {
+    "titlu": "Ministrul Apărării din Republica Moldova, Anatolie Nosatîi, a demisionat",
+    "rezumat": "Anatolie Nosatîi a renunțat la conducerea ministerului pe fondul unui scandal de corupție în care sunt implicați funcționari ai instituției. El a dat asigurări că va coopera pe deplin cu anchetatorii pentru clarificarea situației.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/c89a9da04a4b4b59/ultima-ora-anatolie-nosatii-a-demisionat-din-functia-de-ministru-dupa-scandalul-de-coruptie-de-la-ministerul-apararii.html",
+    "imagine": "https://media.unimedia.info/unimedia/2026120811120/965291ecc0f912df480c8c65d04be8415932d8cddc627c892547212e387c21ed.jpg",
+    "data": "2026-12-08T21:04:06Z"
+  },
+  {
     "titlu": "Atac iranian asupra unei nave qatariene în Strâmtoarea Hormuz",
     "rezumat": "Un nou atac iranian vizând o navă din Qatar arată determinarea Teheranului de a-și menține controlul în Strâmtoarea Hormuz. Liderii din Golf încearcă să gestioneze această nouă realitate de securitate regională.",
     "sursa": "Euronews",
@@ -18,30 +99,12 @@
     "data": "2026-12-08T20:53:45Z"
   },
   {
-    "titlu": "Frații Pavăl colaborează cu Hilton pentru un hotel elvețian",
-    "rezumat": "Proprietarii Dedeman au încheiat un parteneriat cu grupul Hilton pentru redeschiderea unui hotel de 5 stele cumpărat în Elveția. Unitatea din Alpi va fi relansată anul viitor, după lucrări ample de renovare.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/paval-dedeman-hotel-elvetia_1002877.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Adrian-Dragos-Paval.jpg",
-    "data": "2026-12-08T20:53:45Z"
-  },
-  {
     "titlu": "Start-up-ul Concept obține 18 milioane de dolari pentru inteligența artificială",
     "rezumat": "Compania a atras o finanțare de 18 milioane de dolari pentru a dezvolta sisteme de inteligență artificială capabile să colaboreze eficient. Fondatorii subliniază că agenții AI au nevoie de o mai bună înțelegere a obiectivelor corporative.",
     "sursa": "TechCrunch",
     "regiune": "INT",
     "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers",
     "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/concept-team.jpg?resize=1200,800",
-    "data": "2026-12-08T20:53:45Z"
-  },
-  {
-    "titlu": "Ilie Bolojan susține necesitatea indexării pensiilor în 2027",
-    "rezumat": "Liderul PNL consideră că pensiile ar trebui indexate în raport cu inflația, după doi ani de plafonare. El avertizează însă că această măsură trebuie însoțită de o reducere a cheltuielilor bugetare.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/ilie-bolojan-despre-indexarea-pensiilor-se-cuvine-sa-se-faca-dupa-doi-ani-de-plafonare-e-greu-sa-nu-vii-cu-o-indexare-4071387",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYwNCUyRjE3JTJGMTk1NTEwMV8xOTU1/MTAxX1kyRmpZakV4T0RRNVpqY3paREEx/TVRWbFlXVXpZMlppTmdfdGh1bWJfLmpw/ZyZ3PTEyMDAmaD02MzAmemM9MSZoYXNo/PTI5YTQ2Y2Q0MDUwNDJlNzI2N2ExYjRjYTFhYTc5NWYz.thumb.jpg",
     "data": "2026-12-08T20:53:45Z"
   },
   {
@@ -4435,68 +4498,5 @@
     "link": "https://hotnews.ro/c/alegeri-pentru-primaria-bucuresti-2025",
     "imagine": "https://hotnews.ro/wp-content/uploads/2024/06/1200x630.png",
     "data": "2026-12-08T12:14:01Z"
-  },
-  {
-    "titlu": "Andrei Zapșa pleacă de la Ministerul Culturii",
-    "rezumat": "Secretarul de stat Andrei Zapșa a demisionat în urma criticilor dure apărute după numirea sa. Decizia a fost motivată de suspiciunile ridicate de avizul negativ al SIS.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/5560b083abbee844/ultima-ora-secretar-de-stat-pentru-o-zi-andrei-zapsa-a-demisionat-de-la-cultura-dupa-valul-de-critici-pe-numirea-sa-cu-aviz-negativ-de-la-sis.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261208131216/3f02859b-752e-46b9-8910-8f0b00beeae9.jpg",
-    "data": "2026-12-08T12:14:01Z"
-  },
-  {
-    "titlu": "Programul și rezultatele meciurilor din Liga 2",
-    "rezumat": "Platforma oferă acces la calendarul complet, clasamentele actualizate și rezultatele fiecărei etape din sezonul 2026/2027 al Ligii 2.",
-    "sursa": "Gazeta Sporturilor",
-    "regiune": "RO",
-    "link": "https://www.gsp.ro/rezultate-live/campionat/meciuri/369",
-    "imagine": "https://sportal365images.com/process/smp-images-production/assets/12082022/4ef82c41-1b7c-43da-b6cb-368508bc8e91.png",
-    "data": "2026-12-08T12:14:01Z"
-  },
-  {
-    "titlu": "Aeroportul Chișinău atinge un număr record de pasageri",
-    "rezumat": "Traficul pe Aeroportul Chișinău a depășit 6,5 milioane de pasageri în primele 11 luni ale anului 2026. Sharm el-Sheikh a devenit destinația preferată a călătorilor, devansând Istanbulul.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/aeroportul-chisinau-in-zbor-spre-sapte-milioane-de-pasageri-egiptul-a-detronat-istanbulul",
-    "imagine": "https://bani.md/wp-content/uploads/2026/11/aeroport_.jpg",
-    "data": "2026-12-08T12:14:01Z"
-  },
-  {
-    "titlu": "Nicușor Dan despre importanța Constituției și democrației",
-    "rezumat": "La 35 de ani de la adoptarea Constituției, Nicușor Dan subliniază necesitatea unei participări mai active a cetățenilor la decizii. Acesta atrage atenția că democrația nu trebuie considerată garantată.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/ziua-constitutiei-nicusor-dan-efortul-facut-urma-35-ani-unul-valid-locul-unde-ajungem-participare-mare-societatii-decizii-democratia-dat-locuri-cetatenii-pot-exprime-opinia-1922402508002026121123038725",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23038725/1/nicusor-dan-8-dec-26.jpg?width=640",
-    "data": "2026-12-08T12:14:01Z"
-  },
-  {
-    "titlu": "Ministrul Apărării, Anatolie Nosatîi, și-a prezentat demisia",
-    "rezumat": "Anatolie Nosatîi a demisionat din funcția de ministru al Apărării în urma perchezițiilor CNA. Oficialul a precizat că gestul său urmărește protejarea imaginii instituției.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/breaking-news-anatolie-nosatii-isi-depune-demisia-de-onoare-din-functia-de-ministru-al-apararii-in-urma-perchezitiilor-cna",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796723857538-3icnj70hc2i.jpg",
-    "data": "2026-12-08T12:14:01Z"
-  },
-  {
-    "titlu": "Boccia lansează un ceas digital premium din titan",
-    "rezumat": "Brandul Boccia a scos pe piață un ceas digital din titan placat cu aur, caracterizat prin design minimalist și rezistență la apă. Accesoriul combină tehnologia modernă cu materiale durabile.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/ceasuri-analog/alternativa-premium-la-casio-si-timex-boccia-lanseaza-un-ceas-digital-din-titan-placat-cu-aur-19290998",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/Untitled-1.jpg",
-    "data": "2026-12-08T12:14:01Z"
-  },
-  {
-    "titlu": "Prețul petrolului se stabilizează în pofida tensiunilor din Orientul Mijlociu",
-    "rezumat": "Cotațiile petrolului s-au stabilizat pe fondul perspectivelor favorabile privind oferta mondială. Această evoluție contrabalansează temerile legate de perturbarea transportului maritim prin Strâmtoarea Ormuz.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/petrolierele-ard-in-stramtoarea-ormuz-dor-cotatiile-se-mentin-la-90-de-dolari",
-    "imagine": "https://bani.md/wp-content/uploads/2026/09/hormuz.jpg",
-    "data": "2026-12-08T12:05:53Z"
   }
 ]
