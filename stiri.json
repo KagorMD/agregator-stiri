@@ -1,5 +1,122 @@
 [
   {
+    "titlu": "Cercetătorii brazilieni au cartografiat cea mai mare pădure marină tropicală",
+    "rezumat": "Oamenii de știință au identificat și cartografiat cea mai mare pădure marină tropicală din lume. Aceasta se află în largul coastei Braziliei.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b174b52-1796688722.jpg?resize=1920%2C1440",
+    "data": "2026-12-08T13:53:37Z"
+  },
+  {
+    "titlu": "George Simion acuză o tentativă de arestare în dosarul de la Parchet",
+    "rezumat": "Liderul AUR, George Simion, susține că se urmărește arestarea sa într-un dosar voluminos. Peste zece parlamentari ai formațiunii au fost citați ca martori.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/george-simion-dosar-penal-parlamentari-aur-martori-21084876",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/screenshot-2026-12-08-at-15-28-58.png",
+    "data": "2026-12-08T13:53:37Z"
+  },
+  {
+    "titlu": "Noi descoperiri privind cauzele seismelor din zona Vrancea",
+    "rezumat": "O echipă de cercetători internaționali a identificat două regimuri distincte de tensiune tectonică în adâncurile Vrancei. Descoperirea ar putea îmbunătăți evaluarea riscului seismic în regiune.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/cutremure-vrancea/zona-seismica-descoperire-studiu-international-2052324",
+    "imagine": "https://s2.ziareromania.ro/?mmid=01cec56b12118ee52a",
+    "data": "2026-12-08T13:53:37Z"
+  },
+  {
+    "titlu": "Șeful Allstate numește pana majoră de IT o acțiune intenționată",
+    "rezumat": "Conducerea companiei Allstate a discutat despre amenințările la adresa securității informatice într-un videoclip intern. Aceasta nu a confirmat însă în mod direct existența unui atac cibernetic.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640",
+    "data": "2026-12-08T13:53:37Z"
+  },
+  {
+    "titlu": "APIA stabilește termenul limită pentru ajutoarele de stat în zootehnie",
+    "rezumat": "Agenția de Plăți și Intervenție pentru Agricultură anunță că cererile pentru zootehnie aferente anului 2027 se pot depune până la 15 decembrie 2026. Solicitările sunt primite la centrele județene ale instituției.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/apia-15-decembrie-2026-este-termenul-limita-de-depunere-a-cererilor-anuale-pentru-ajutorul-de-stat-in-zootehnie-pe-2027-cererile-se-depun-la-centrele-judetene-ale-agentiei-1922401108312026121523039292",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23039292/1/bani-romania-shutterstock.jpg?width=640",
+    "data": "2026-12-08T13:53:37Z"
+  },
+  {
+    "titlu": "Cele mai performante inele inteligente testate de experți",
+    "rezumat": "Specialiștii au testat mai multe modele de inele inteligente disponibile pe piață, inclusiv noul Oura Ring 5. Dispozitivele recomandate oferă funcții avansate de monitorizare a sănătății.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/article/best-smart-ring",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/img-0793_fc71ce.jpg",
+    "data": "2026-12-08T13:53:37Z"
+  },
+  {
+    "titlu": "România conduce clasamentul european la consumul de alcool",
+    "rezumat": "România ocupă primul loc în Europa la consumul de alcool, cu o medie de peste 17 litri pe adult anual. Datele Organizației Mondiale a Sănătății plasează și Republica Moldova în topul consumatorilor.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/romania-pe-primul-loc-in-europa-in-privinta-consumului-de-alcool-si-republica-moldova-se-afla-in-top-10",
+    "imagine": "https://realitatea.md/wp-content/uploads/2024/01/alcool-1280x720-1.jpg",
+    "data": "2026-12-08T13:53:37Z"
+  },
+  {
+    "titlu": "Kelemen Hunor critică proiectul de reorganizare teritorială",
+    "rezumat": "Liderul UDMR se opune comasării comunelor și județelor, afirmând că reforma nu aduce beneficii economice. În opinia sa, o astfel de măsură nu va ajuta nici bugetul statului, nici cetățenii.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/kelemen-hunor-se-opune-reorganizarii-teritoriale-nici-bugetul-nici-cetatenii-nu-au-de-castigat-4070805",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwOSUyRjAxJTJGMjM0MDgwMF8yMzQw/ODAwX3Bob3RvLWNvbGxhZ2VfcG5nLTIw/MjUtMDktMDFUMjE0MjM0XzE1MS5wbmcm/dz0xMjAwJmg9NjMwJnpjPTEmaGFzaD1h/MjlhOTg0N2ZmZjRlMzMwMzlhNDNjYWY5Yzg1ZjA4NA==.thumb.jpg",
+    "data": "2026-12-08T13:53:37Z"
+  },
+  {
+    "titlu": "Luminox lansează ceasul tactic inspirat de țestoasele marine",
+    "rezumat": "Noua serie Green Sea Turtle 0320 de la Luminox folosește un material ușor brevetat. Designul ceasului preia elemente vizuale inspirate din mediul marin.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/ceasuri-analog/luminox-lanseaza-green-sea-turtle-0320-un-ceas-tactic-usor-inspirat-de-testoasa-de-mare-19290920",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/Luminox-Green-Sea-Turtle-0320.jpg",
+    "data": "2026-12-08T13:53:37Z"
+  },
+  {
+    "titlu": "Evoluția conflictului din Orientul Mijlociu dintre Israel și Iran",
+    "rezumat": "Platformele de știri oferă actualizări constante, imagini video și interviuri exclusive despre conflictul armat. Urmăriți cele mai recente evoluții și analize pe marginea crizei.",
+    "sursa": "Libertatea",
+    "regiune": "RO",
+    "link": "https://www.libertatea.ro/subiect/razboi-israel-iran",
+    "imagine": "https://images.libertatea.ro/1/2EVk9mVaHR0cHM6Ly9pbWFnZXMubGliZXJ0YXRlYS5yby8xL2F4Z2s5bEVhSFIwY0hNNkx5OWhjM05sZEhNdWJHbGlaWEowWVhSbFlTNXlieTloYzNObGRITXZhVzFoWjJWekwyeHBZbVZ5ZEdGMFpXRXRiM0JsYmkxbmNtRndhQzVxY0dlUmt3WE5CTEROQXFQZUFBR2hNUVGRkwXNBLDNAqPeAAKhMAKhMQQ",
+    "data": "2026-12-08T13:53:37Z"
+  },
+  {
+    "titlu": "Comisia Europeană pregătește un nou pachet comercial anti-China",
+    "rezumat": "Bruxellesul va propune măsuri pentru reducerea dependenței economice a Uniunii Europene față de China. Pachetul include instrumente de protecție rapidă și reguli stricte de securitate.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/08/kill-switch-diversification-connected-cars-whats-in-the-eus-new-china-trade-package",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/53/00/1200x675_cmsv2_ce9e0f6a-86cf-505c-9146-a0523f2a0c3b-10025300.jpg",
+    "data": "2026-12-08T13:53:37Z"
+  },
+  {
+    "titlu": "Un nou medicament anti-obezitate demonstrează eficiență maximă în studii",
+    "rezumat": "Tratamentul cu retatrutide a generat o scădere în greutate de până la 29% la pacienți. Noul medicament depășește performanțele altor opțiuni terapeutice similare testate anterior.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682.jpg",
+    "data": "2026-12-08T13:53:37Z"
+  },
+  {
+    "titlu": "ELCEN precizează că furnizează agent termic în parametri normali",
+    "rezumat": "Electrocentrale București susține că produce și livrează căldură fără întrerupere până la punctele de predare. Compania subliniază că problemele de aprovizionare nu îi aparțin.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/motivul-pentru-care-mai-multe-locuinte-si-spitale-din-bucuresti-nu-au-caldura-elcen-problema-nu-este-la-producator.html",
+    "imagine": "https://stirileprotv.ro/img/2026/10/02/160306/shutterstock-oameni-pe-stradaa.jpg?fm=jpg&q=80&fit=crop&crop=6000%2C3377%2C0%2C623&watermark=og&w=1280",
+    "data": "2026-12-08T13:53:37Z"
+  },
+  {
     "titlu": "Termoenergetica și ELCEN, la cuțite din cauza agentului termic",
     "rezumat": "Termoenergetica acuză ELCEN că livrează agent termic la parametri insuficienți. Această situație a afectat grav mai multe locuințe și trei spitale din Capitală.",
     "sursa": "Gândul",
@@ -4381,122 +4498,5 @@
     "link": "https://adevarul.ro/stiri-interne/societate/experimentul-sri-care-arata-cum-pot-ajunge-2577195.html",
     "imagine": "https://cdn.adh.reperio.news/image-8/8666fedf-b5fe-4967-b987-c92b5336ee16/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
     "data": "2026-12-07T15:01:53Z"
-  },
-  {
-    "titlu": "Inundații violente în Arhipelagul Azore: zeci de sinistrați",
-    "rezumat": "Viiturile puternice din Azore au provocat răniți și numeroși sinistrați, distrugând infrastructura publică. Pagubele materiale au depășit deja 2 milioane de euro, iar meteorologii prognozează noi ploi torențiale.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/07/dozens-displaced-and-18-injured-after-flash-floods-hit-portugals-azores-islands",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/34/61/1200x675_cmsv2_3e6eb613-268b-571a-9275-13dd74b3c138-10023461.jpg",
-    "data": "2026-12-07T15:01:53Z"
-  },
-  {
-    "titlu": "Cele mai noi știri, interviuri și materiale exclusive",
-    "rezumat": "Urmărește cele mai recente știri, videoclipuri și fotografii de actualitate. Secțiunea oferă conținut exclusiv și interviuri pe teme de interes general.",
-    "sursa": "Libertatea",
-    "regiune": "RO",
-    "link": "https://www.libertatea.ro/subiect/cinci-stiri-libertatea",
-    "imagine": "https://images.libertatea.ro/1/2EVk9mVaHR0cHM6Ly9pbWFnZXMubGliZXJ0YXRlYS5yby8xL2F4Z2s5bEVhSFIwY0hNNkx5OWhjM05sZEhNdWJHbGlaWEowWVhSbFlTNXlieTloYzNObGRITXZhVzFoWjJWekwyeHBZbVZ5ZEdGMFpXRXRiM0JsYmkxbmNtRndhQzVxY0dlUmt3WE5CTEROQXFQZUFBR2hNUVGRkwXNBLDNAqPeAAKhMAKhMQQ",
-    "data": "2026-12-07T15:01:53Z"
-  },
-  {
-    "titlu": "Traian și Maria Băsescu au celebrat nunta de aur",
-    "rezumat": "Traian și Maria Băsescu au marcat 51 de ani de căsnicie. Fiica lor, Ioana, le-a dedicat un mesaj emoționant pe rețelele de socializare.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/traian-maria-basescu-aniversare-casnicie-mesaj-ioana-basescu-21084038",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/traian-basescu-jpg.jpeg",
-    "data": "2026-12-07T14:52:13Z"
-  },
-  {
-    "titlu": "Trimiterea în judecată a iubitului în cazul crimei din Olt",
-    "rezumat": "Procurorii au finalizat ancheta privind uciderea tinerei de 28 de ani găsită într-o valiză în râul Olt. Principalul suspect, iubitul victimei, a fost trimis în judecată.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/cum-a-fost-ucisa-tanara-gasita-intr-o-valiza-in-2577183.html",
-    "imagine": "https://cdn.adh.reperio.news/image-b/bf31288e-e61a-439c-b741-d1303135d1b9/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0.306%252C1%252C0.45",
-    "data": "2026-12-07T14:52:13Z"
-  },
-  {
-    "titlu": "Moldindconbank relansează depozitul special pentru economii",
-    "rezumat": "Începând cu 1 decembrie 2026, Moldindconbank readuce în ofertă „Depozitul Colind”, disponibil cu dobânzi avantajoase exclusiv în aplicația de mobile banking.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/mult-asteptatul-depozit-colind-revine-la-moldindconbank",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/cover-5.jpg",
-    "data": "2026-12-07T14:52:13Z"
-  },
-  {
-    "titlu": "Frunzele de căpșuni ar putea proteja celulele cerebrale",
-    "rezumat": "Cercetătorii analizează dacă anumiți compuși din frunzele aruncate de căpșuni pot proteja creierul împotriva afecțiunilor asociate bolii Parkinson.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/07/strawberry-leaves-could-help-protect-brain-cells-against-parkinsons-study-finds",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/40/21/1200x675_cmsv2_b3cde89c-e691-5346-ba94-6d23b7c304b2-10024021.jpg",
-    "data": "2026-12-07T14:52:13Z"
-  },
-  {
-    "titlu": "China deține jumătate din capacitatea globală de energie eoliană offshore",
-    "rezumat": "China a depășit pragul de 50 de gigawați în domeniul energiei eoliene offshore, consolidându-și poziția de lider mondial. Această cifră reprezintă aproximativ jumătate din capacitatea totală instalată pe mare la nivel global, potrivit datelor oficiale de la Beijing.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/china-domina-energia-eoliana-offshore-la-nivel-mondial-ce-capacitate-a-atins",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/02/china-flag-wallpapers-2.webp",
-    "data": "2026-12-07T14:42:36Z"
-  },
-  {
-    "titlu": "Cum exprimă nordicii politețea fără a folosi cuvântul „te rog”",
-    "rezumat": "În țări precum Norvegia, nu există un cuvânt specific echivalent pentru expresia „te rog”. În aceste culturi, solicitările și politețea sunt exprimate prin intonație și zâmbet.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/de-ce-in-limbile-nordice-nu-exista-un-cuvant-care-sa-insemne-te-rog-cum-se-exprima-politetea-in-aceste-culturi-21084065",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/detailed-map-of-scandanavia-highlighting-norway-an-2026-09-22-22-39-49-utc-scaled.jpg",
-    "data": "2026-12-07T14:42:36Z"
-  },
-  {
-    "titlu": "Libertatea oferă știri de ultimă oră și interviuri exclusive",
-    "rezumat": "Platforma Libertatea publică noutăți din România și din întreaga lume. Oferta editorială include articole documentate, interviuri exclusive și emisiuni video live.",
-    "sursa": "Libertatea",
-    "regiune": "RO",
-    "link": "https://www.libertatea.ro/stiri-verificate-factual",
-    "imagine": "https://images.libertatea.ro/1/2EVk9mVaHR0cHM6Ly9pbWFnZXMubGliZXJ0YXRlYS5yby8xL2F4Z2s5bEVhSFIwY0hNNkx5OWhjM05sZEhNdWJHbGlaWEowWVhSbFlTNXlieTloYzNObGRITXZhVzFoWjJWekwyeHBZbVZ5ZEdGMFpXRXRiM0JsYmkxbmNtRndhQzVxY0dlUmt3WE5CTEROQXFQZUFBR2hNUVGRkwXNBLDNAqPeAAKhMAKhMQQ",
-    "data": "2026-12-07T14:42:36Z"
-  },
-  {
-    "titlu": "Spitalele de la Fundeni, din nou fără căldură: semnal de alarmă",
-    "rezumat": "Alianța Pacienților Cronici din România își exprimă profunda îngrijorare față de criza de pe Platforma Medicală Fundeni. Spitalele de importanță națională din complex se confruntă din nou cu sistări în furnizarea căldurii.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/sanatate/cat-mai-pot-rezista-bolnavii-in-spitalele-fara-caldura-scrisoare-deschisa-pentru-salvarea-pacientilor-de-la-platforma-medicala-fundeni-4069159",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYwNyUyRjE2JTJGMjAyNjU2NV8yMDI2/NTY1X0lEMTk5OTI4X0lOUVVBTV9QaG90/b3NfT2N0YXZfR2FuZWEtc2NhbGVkLTEu/anBnJnc9MTIwMCZoPTYzMCZ6Yz0xJmhh/c2g9MjUzODBkN2U4NjM5ZDFmMzI2ZTdjOTc5MzhiZjNkNDQ=.thumb.jpg",
-    "data": "2026-12-07T14:42:36Z"
-  },
-  {
-    "titlu": "Ultimele trenuri Alstom cumpărate de România pleacă în curând din Germania",
-    "rezumat": "Ultimele rame electrice Alstom comandate de România vor părăsi fabrica din Germania până la jumătatea lunii decembrie. Autoritatea pentru Reformă Feroviară a anunțat calendarul livrărilor finale pentru acest lot.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/trenuri-alstom-romania_1002613.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/alstom-36.jpg",
-    "data": "2026-12-07T14:42:36Z"
-  },
-  {
-    "titlu": "Polițistul dispărut în urmă cu două săptămâni, găsit mort în râul Lăpuș",
-    "rezumat": "Trupul neînsuflețit al unui polițist de 45 de ani a fost descoperit în râul Lăpuș, în zona localității Remetea Chioarului. Autoritățile au demarat o anchetă pentru a stabili împrejurările exacte în care a survenit decesul.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/a-fost-gasit-politistul-disparut-in-urma-cu-doua-2577197.html",
-    "imagine": "https://cdn.adh.reperio.news/image-b/b7471160-1a44-4a15-90ae-08e1719438cc/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-07T14:42:36Z"
-  },
-  {
-    "titlu": "Bulgaria avertizează că Marea Neagră a devenit teatru de operațiuni militare",
-    "rezumat": "Un oficial bulgar a avertizat că atacurile asupra transportului maritim din Marea Neagră fac mai multe victime decât cele din Strâmtoarea Hormuz. În cadrul Forumului de la Doha, Bulgaria a pledat pentru adoptarea unui moratoriu de oprire a acestor atacuri.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/07/black-sea-is-now-a-theatre-of-military-activity-bulgarian-foreign-minister-tells-euronews",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/22/44/1200x675_cmsv2_e5cdbaff-ebd0-5f9a-99fb-1962dcff8404-10022244.jpg",
-    "data": "2026-12-07T14:42:36Z"
   }
 ]
