@@ -18,7 +18,7 @@ SURSE_PAGINI = [
     {"nume": "Digi24", "url": "https://www.digi24.ro/stiri", "regiune": "RO"},
     {"nume": "G4Media", "url": "https://www.g4media.ro/", "regiune": "RO"},
     {"nume": "Adevărul", "url": "https://adevarul.ro/stiri-interne", "regiune": "RO"},
-    {"nume": "Libertatea", "url": "https://www.libertatea.ro/stiri", "regiune": "RO"},
+    {"nume": "Libertatea", "url": "https://www.libertatea.ro/", "regiune": "RO"},
     {"nume": "Știrile ProTV", "url": "https://stirileprotv.ro/stiri/actualitate/", "regiune": "RO"},
     {"nume": "Observator News", "url": "https://observatornews.ro/", "regiune": "RO"},
     {"nume": "Antena 3 CNN", "url": "https://www.antena3.ro/actualitate", "regiune": "RO"},
