@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Noile căști Bose de 99 de dolari combină firul cu anularea zgomotului",
+    "rezumat": "Bose lansează noi căști cu fir care oferă o experiență audio hibridă, incluzând tehnologia ANC, la un preț accesibil de 100 de dolari.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/tech/bose-noise-cancelling-wired-earbuds-review",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/bose-1.jpg",
+    "data": "2026-12-08T21:43:48Z"
+  },
+  {
+    "titlu": "Hezbollah cere grevă generală în Liban în plină criză politică",
+    "rezumat": "Gruparea Hezbollah a convocat o grevă națională în urma protestelor de stradă. Măsura vine pe fondul acuzațiilor că acțiunile guvernamentale amenință existența organizației.",
+    "sursa": "France 24",
+    "regiune": "INT",
+    "link": "https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case",
+    "imagine": "https://s.france24.com/media/display/807b8982-f33e-11f1-95a6-bb901a9e300d/w:1280/p:16x9/dc788b32075b71622beb0a431d9bccb953eba454.jpg",
+    "data": "2026-12-08T21:43:48Z"
+  },
+  {
+    "titlu": "Noile prețuri la carburanți: Se scumpește benzina, scade prețul motorinei",
+    "rezumat": "ANRE a publicat noile prețuri de referință pentru carburanți. Litrul de benzină se va scumpi ușor, în timp ce motorina va înregistra o ieftinire.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/3718b9fe098288a6/litrul-de-benzina-se-scumpeste-cu-8-bani-maine-cat-va-costa-motorina.html?icid=widget:numbers:header-strip:fa-car_27_89_lei_l",
+    "imagine": "https://media.unimedia.info/unimedia/20260402110448/26887e378e36f4ef0acdce1ff96a1adebb41cb874c2fef932a77da59a81b4766.jpg",
+    "data": "2026-12-08T21:43:48Z"
+  },
+  {
+    "titlu": "Actualitate politică din Franța și Europa pe Politico",
+    "rezumat": "Platforma oferă știri, analize exclusive, interviuri și reportaje despre scena politică din Franța și de la nivel european.",
+    "sursa": "Politico Europe",
+    "regiune": "INT",
+    "link": "https://www.politico.eu/france-politics-news",
+    "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2022/10/06/parishubheader-edited.png",
+    "data": "2026-12-08T21:43:48Z"
+  },
+  {
+    "titlu": "Arbitrul român Radu Petrescu delegat într-un meci din Liga Europa",
+    "rezumat": "Centralul român va conduce la centru partida dintre Benfica și OFI Creta. Meciul contează pentru etapa a șasea din faza principală a UEFA Europa League.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/radu-petrescu-delegat-la-partida-benfica-ofi-creta-din-liga-europa-1922402308002026122323039743",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23039743/1/rpetr.jpg?width=640",
+    "data": "2026-12-08T21:43:48Z"
+  },
+  {
+    "titlu": "Sirienii marchează doi ani de la căderea regimului Assad",
+    "rezumat": "Populația din Siria continuă să se confrunte cu sărăcia extremă. Promisiunile internaționale de investiții pentru reconstrucție au rămas neîndeplinite.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1857734078-1796757363.jpg?resize=1920%2C1440",
+    "data": "2026-12-08T21:43:48Z"
+  },
+  {
+    "titlu": "Marea Britanie va interzice rețelele sociale pentru minorii sub 16 ani",
+    "rezumat": "Începând din mai 2027, platforme precum YouTube, Instagram sau TikTok vor fi interzise copiilor în Marea Britanie. Măsura face parte dintr-o serie de reglementări stricte pentru protejarea minorilor online.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/social-media/marea-britanie-interzice-accesul-copiilor-de-sub-16-ani-la-retelele-de-socializare-youtube-instagram-sau-tiktok-interzise-din-mai-2027-19290963",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2024/09/australia-stabileste-varsta-minima-pentru-utilizarea-retelelor-sociale-ce-trebuie-sa-stim.jpg",
+    "data": "2026-12-08T21:43:48Z"
+  },
+  {
     "titlu": "Coaliție europeană: 100 de milioane de euro pentru Ucraina",
     "rezumat": "Mai multe țări europene și organizații internaționale reunite în Finlanda au promis peste 100 de milioane de euro pentru consolidarea protecției civile din Ucraina. Ajutorul vine în contextul evoluțiilor politice internaționale recente legate de poziția SUA.",
     "sursa": "France 24",
@@ -4434,69 +4497,6 @@
     "regiune": "INT",
     "link": "https://www.euronews.com/2026/12/08/love-in-a-close-circle-stonehenge-opens-for-weddings-for-first-time-in-5000-years",
     "imagine": "https://images.euronews.com/articles/stories/10/02/41/29/1200x675_cmsv2_34c86146-ca0e-5a1c-b483-80321779be54-10024129.jpg",
-    "data": "2026-12-08T12:33:17Z"
-  },
-  {
-    "titlu": "Ministerul Agriculturii reacționează la ultimatumul fermierilor",
-    "rezumat": "Ministerul Agriculturii susține că protestele nu accelerează soluționarea problemelor din sectorul agricol. Instituția dă asigurări că autoritățile depun eforturi constante, în limitele bugetare disponibile, pentru a sprijini fermierii.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/replica-ministerului-agriculturii-la-ultimatumul-fermierilor-amenintarile-cu-proteste-nu-accelereaza-solutiile",
-    "imagine": "https://bani.md/wp-content/uploads/2026/05/ministerul-agriculturii.jpg",
-    "data": "2026-12-08T12:33:17Z"
-  },
-  {
-    "titlu": "Actualizări privind situația războiului din Ucraina",
-    "rezumat": "Secțiunea dedicată monitorizează evoluțiile conflictului militar din Ucraina. Aici puteți consulta cele mai recente informații despre situația de pe front și implicațiile internaționale.",
-    "sursa": "HotNews",
-    "regiune": "RO",
-    "link": "https://hotnews.ro/c/actualitate/razboi-in-ucraina",
-    "imagine": "https://hotnews.ro/wp-content/uploads/2024/06/1200x630.png",
-    "data": "2026-12-08T12:33:17Z"
-  },
-  {
-    "titlu": "România investește 160 milioane euro în sisteme moderne de apărare",
-    "rezumat": "Statul român va achiziționa sisteme de apărare aeriană și antirachetă prin intermediul unui program european. Contractul încheiat cu Airbus prevede livrarea echipamentelor etapizat, până în anul 2030.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/sisteme-de-aparare/romania-achizitie-160-milioane-drone-livrate-etapizat-2052299",
-    "imagine": "https://s2.ziareromania.ro/?mmid=9c1a256b3ff20efb5e",
-    "data": "2026-12-08T12:33:17Z"
-  },
-  {
-    "titlu": "Atenționare de viscol și vânt puternic la munte",
-    "rezumat": "Meteorologii au emis o avertizare de vânt puternic și viscol pentru zonele montane înalte. La peste 1600 de metri altitudine, rafalele vor atinge 120 km/h, iar vizibilitatea va scădea drastic.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/doua-zile-vant-puternic-multe-regiuni-carpatii-meridionali-curbura-apuseni-peste-1600-metri-viscol-puternic-viteze-pana-120-km-h-vizibilitate-50-metri-harti-1922402408002026121023038570",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23038570/1/viscol-bucuresti-foto-inquam-octav-ganea.jpg?width=640",
-    "data": "2026-12-08T12:33:17Z"
-  },
-  {
-    "titlu": "Revolta bucureștenilor: Apartamente înghețate în ciuda facturilor mari",
-    "rezumat": "Locuitorii din București racordați la sistemul centralizat reclamă lipsa căldurii și a apei calde. Deși plătesc întreținerea la zi, unii cetățeni se confruntă cu temperaturi de doar 14 grade Celsius în propriile case.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/ca-pe-vremea-lui-ceausescu-dar-pe-bani-multi-2577441.html",
-    "imagine": "https://cdn.adh.reperio.news/image-6/6e6ea0c4-4349-4d96-b2cf-3b5264b461e4/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-08T12:33:17Z"
-  },
-  {
-    "titlu": "Prețul motorinei continuă să scadă în benzinăriile din România",
-    "rezumat": "Companiile petroliere au operat noi ieftiniri ale motorinei în ultimele zile. Prețul carburantului se apropie tot mai mult de pragul de 10 lei pe litru.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/ziua-si-ieftinirea-in-benzinarii-noi-scaderi-de-pret-cat-costa-acum-motorina-in-marile-lanturi-din-romania_1002944.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/03/diesel.jpg",
-    "data": "2026-12-08T12:33:17Z"
-  },
-  {
-    "titlu": "Servicii de informare bazate pe fondul documentar al Moldpres",
-    "rezumat": "Arhiva de documente acumulată în peste două decenii oferă acces public la legislație și decrete prezidențiale. Instituția facilitează informarea cetățenilor prin punerea la dispoziție a actelor normative oficiale.",
-    "sursa": "Moldpres",
-    "regiune": "MD",
-    "link": "https://www.moldpres.md/arhiva-de-documente-documentare",
-    "imagine": "https://www.moldpres.md/getimages/0x0x0/large/moldpres-agentia-informationala-de-stat.png",
     "data": "2026-12-08T12:33:17Z"
   }
 ]
