@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Coaliție europeană: 100 de milioane de euro pentru Ucraina",
+    "rezumat": "Mai multe țări europene și organizații internaționale reunite în Finlanda au promis peste 100 de milioane de euro pentru consolidarea protecției civile din Ucraina. Ajutorul vine în contextul evoluțiilor politice internaționale recente legate de poziția SUA.",
+    "sursa": "France 24",
+    "regiune": "INT",
+    "link": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
+    "imagine": "https://s.france24.com/media/display/ebd01c6c-f2f7-11f1-a4cb-7347ce762d59/w:1280/p:16x9/2026-12-08T082932Z-1791486203-RC2K3PAMR3OO-RTRMADP-3-UKRAINE-CRISIS-FINLAND.jpg",
+    "data": "2026-12-08T21:36:35Z"
+  },
+  {
+    "titlu": "Ultimele știri și actualizări despre sprijinul acordat Ucrainei",
+    "rezumat": "Platforma centralizează cele mai recente informații, evoluții și analize privind ajutoarele umanitare și militare oferite Ucrainei în contextul conflictului actual.",
+    "sursa": "HotNews",
+    "regiune": "RO",
+    "link": "https://hotnews.ro/c/actualitate/ajutor-pentru-ucraina",
+    "imagine": "https://hotnews.ro/wp-content/uploads/2024/06/1200x630.png",
+    "data": "2026-12-08T21:36:35Z"
+  },
+  {
+    "titlu": "Grupul grec Olympus poate deveni al doilea jucător lactat",
+    "rezumat": "Tranzacția dintre Hellenic Dairies și FrieslandCampina așteaptă aprobarea consiliului concurenței. O finalizare a preluării ar propulsa producătorul pe locul al doilea pe piața lactatelor din România.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/sah-la-grupul-francez-lactalis-cel-mai-mare-jucator-pe-piata-lactatelor-din-romania-ce-impact-ar-putea-avea-tranzactia-napolact-olympus_1002909.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/05/lapte-78659476840.jpg",
+    "data": "2026-12-08T21:36:35Z"
+  },
+  {
+    "titlu": "Falsul lui Vasile Costiuc, preluat masiv de presa rusă",
+    "rezumat": "O declarație falsă a politicianului Vasile Costiuc despre un presupus transport secret de armament pe ruta Chișinău-Kiev a fost intens mediatizată de propaganda Kremlinului pentru a justifica amenințări la adresa trenului de pasageri.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/falsul-lui-costiuc-rostogolit-masiv-de-presa-kremlinului-trenul-chisinau-kiev-tinta-legitima-pentru-armata-rusa",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796720024262-3fpc3ice69n.png",
+    "data": "2026-12-08T21:36:35Z"
+  },
+  {
+    "titlu": "Netanyahu promite proteste împotriva potențialului guvern condus de Eisenkot",
+    "rezumat": "Premierul israelian Benjamin Netanyahu își îndeamnă susținătorii să iște proteste în fața Knessetului. Acesta contestă vehement posibila învestire a unui guvern alternativ.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b184d372a3c-1796754743.jpg?resize=1920%2C1440",
+    "data": "2026-12-08T21:36:35Z"
+  },
+  {
+    "titlu": "Siria, între bucurie și incertitudine la doi ani de la căderea lui Assad",
+    "rezumat": "În timp ce unii cetățeni consideră că prăbușirea regimului a marcat un nou început, alții sunt nemulțumiți că schimbarea politică nu le-a îmbunătățit viața cotidiană.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/08/celebrations-and-uncertainty-syria-two-years-after-assads-fall",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/51/56/1200x675_cmsv2_caa58387-db2e-5906-ae93-7dc2092ff445-10025156.jpg",
+    "data": "2026-12-08T21:36:35Z"
+  },
+  {
+    "titlu": "Charlie Ottley a salvat un centru muzeal și îl va transforma în han",
+    "rezumat": "Jurnalistul britanic Charlie Ottley și partenera sa au salvat de la ruină un fost centru comunitar din satul brașovean Șirnea. Imobilul urmează să fie transformat într-un han tradițional.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/magazin/timp-liber/cultura/cum-a-fost-salvat-de-la-prabusire-primul-centru-de-vizitare-a-vietii-la-sat-din-perioada-comunista-charlie-ottley-va-fi-un-han-4071395",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA4JTJGMzExODg1MV8zMTE4/ODUxX1NjcmVlbnNob3QtMjAyNi0xMi0w/OC0yMjM3NDQtMS5wbmcmdz0xMjAwJmg9/NjMwJnpjPTEmaGFzaD0xZjA1NmZmODdhNDk2NjYwZmJiYTNiYTRlNGRjNGI3Ng==.thumb.jpg",
+    "data": "2026-12-08T21:36:35Z"
+  },
+  {
+    "titlu": "Facilități moderne pentru evenimente oferite de agenția Moldpres",
+    "rezumat": "Agenția de presă Moldpres pune la dispoziție o sală modernă complet echipată pentru conferințe, briefinguri și dezbateri publice. Agenda actualizată a instituției poate fi consultată online pentru viitoarele evenimente.",
+    "sursa": "Moldpres",
+    "regiune": "MD",
+    "link": "https://www.moldpres.md/centrul-de-presa",
+    "imagine": "https://www.moldpres.md/uploads/0/images/large/aebd809012fd3601610fc4ebe6361861_37-big1413379319.jpg",
+    "data": "2026-12-08T21:36:35Z"
+  },
+  {
     "titlu": "Guvernul francez riscă o moțiune de cenzură pe fondul bugetului",
     "rezumat": "Prim-ministrul Lecornu se confruntă cu prima sa moțiune de cenzură. Demersul face parte dintr-o serie de măsuri pentru adoptarea bugetului până la sfârșitul anului.",
     "sursa": "Al Jazeera",
@@ -4426,77 +4498,5 @@
     "link": "https://www.moldpres.md/arhiva-de-documente-documentare",
     "imagine": "https://www.moldpres.md/getimages/0x0x0/large/moldpres-agentia-informationala-de-stat.png",
     "data": "2026-12-08T12:33:17Z"
-  },
-  {
-    "titlu": "O companie românească, studiu de caz la Harvard Business School",
-    "rezumat": "O afacere din România a ajuns subiect de studiu la prestigioasa universitate Harvard datorită integrării cu succes a Inteligenței Artificiale. Majoritatea angajaților companiei folosesc deja instrumente AI în activitatea cotidiană.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/inteligenta-artificiala/o-companie-romaneasca-ajunge-studiu-de-caz-la-harvard-business-school-cum-a-schimbat-ai-ul-modul-de-lucru-al-angajatilor-19290928",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/companie-romaneasca-studiu-de-caz-harvard.jpg",
-    "data": "2026-12-08T12:33:17Z"
-  },
-  {
-    "titlu": "Ghid de achiziție pentru dispozitive de tip Smart Home",
-    "rezumat": "Evoluția tehnologiei face casa inteligentă tot mai accesibilă pentru consumatori. Analiza noastră detaliază cele mai bune termostate, boxe și sisteme de securitate potrivite pentru nevoile fiecărei locuințe.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/smart-home-review",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B6927_e6db04.jpeg?quality=90&strip=all&crop=0%2C6.9923008450148%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-08T12:33:17Z"
-  },
-  {
-    "titlu": "Spania se pregătește de alegeri electorale în noiembrie",
-    "rezumat": "Principalele teme de campanie pentru alegerile din Spania de pe 29 noiembrie includ criza locuințelor și costul ridicat al vieții. Imigrația reprezintă, de asemenea, un subiect central pe agenda candidaților.",
-    "sursa": "Politico Europe",
-    "regiune": "INT",
-    "link": "https://www.politico.eu/spain-general-election-2026",
-    "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/09/15/MADRID_PB_Rectangle-scaled.png",
-    "data": "2026-12-08T12:33:17Z"
-  },
-  {
-    "titlu": "Evoluția politică din Franța și Europa",
-    "rezumat": "Platforma oferă acoperire constantă asupra evenimentelor politice franceze și europene. Utilizatorii au acces la analize exclusive, interviuri aprofundate și reportaje speciale.",
-    "sursa": "Politico Europe",
-    "regiune": "INT",
-    "link": "https://www.politico.eu/france-politics-news",
-    "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2022/10/06/parishubheader-edited.png",
-    "data": "2026-12-08T12:23:24Z"
-  },
-  {
-    "titlu": "Impactul uriaș al inteligenței artificiale în tehnologie",
-    "rezumat": "Inteligența artificială a devenit o prezență constantă și transformatoare în viața cotidiană. Mari companii precum OpenAI, Google, Microsoft și Apple investesc masiv în dezvoltarea de asistenți virtuali și chatboturi avansați.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/ai-artificial-intelligence",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&strip=all&crop=0%2C10.726602525648%2C100%2C78.546794948703&w=1200",
-    "data": "2026-12-08T12:23:24Z"
-  },
-  {
-    "titlu": "Modificări ale prețurilor la carburanți",
-    "rezumat": "Benzina se va scumpi ușor, în timp ce motorina va înregistra O ieftinire. Noile tarife maximale stabilite de ANRE intră în vigoare.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/3718b9fe098288a6/litrul-de-benzina-se-scumpeste-cu-8-bani-maine-cat-va-costa-motorina.html?icid=widget:numbers:header-strip:fa-car_27_89_lei_l",
-    "imagine": "https://media.unimedia.info/unimedia/20260402110448/26887e378e36f4ef0acdce1ff96a1adebb41cb874c2fef932a77da59a81b4766.jpg",
-    "data": "2026-12-08T12:23:24Z"
-  },
-  {
-    "titlu": "Marea Britanie interzice rețelele sociale pentru minorii sub 16 ani",
-    "rezumat": "Marea Britanie va implementa o interdicție privind accesul minorilor sub 16 ani la platforme majore precum YouTube, Instagram sau TikTok. Măsura va intra în vigoare începând din mai 2027.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/social-media/marea-britanie-interzice-accesul-copiilor-de-sub-16-ani-la-retelele-de-socializare-youtube-instagram-sau-tiktok-interzise-din-mai-2027-19290963",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2024/09/australia-stabileste-varsta-minima-pentru-utilizarea-retelelor-sociale-ce-trebuie-sa-stim.jpg",
-    "data": "2026-12-08T12:23:24Z"
-  },
-  {
-    "titlu": "Premieră politică de extremă dreapta în Germania",
-    "rezumat": "Un reprezentant al extremei drepte a fost ales premier al unui land german. Este un moment politic fără precedent de la căderea regimului nazist.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/extern/zi-istorica-in-germania-siegmund-primul-premier-de-extrema-dreapta-al-unui-land-de-la-cadereanazismului-674840.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F8%2F674840%2Fzi-istorica-in-germania-ulrich-siegmund-primul-premier-de-c72b6676.jpeg&w=1200&h=630&c=1",
-    "data": "2026-12-08T12:23:24Z"
   }
 ]
