@@ -15,7 +15,7 @@ FUS_SITE = ZoneInfo("Europe/Chisinau")
 # 1. Lista surselor (pagini / secțiuni de știri, fără RSS)
 SURSE_PAGINI = [
     # --- ROMÂNIA ---
-    {"nume": "Digi24", "url": "https://www.digi24.ro/stiri/actualitate", "regiune": "RO"},
+    {"nume": "Digi24", "url": "https://www.digi24.ro/stiri", "regiune": "RO"},
     {"nume": "G4Media", "url": "https://www.g4media.ro/", "regiune": "RO"},
     {"nume": "Adevărul", "url": "https://adevarul.ro/stiri-interne", "regiune": "RO"},
     {"nume": "Libertatea", "url": "https://www.libertatea.ro/stiri", "regiune": "RO"},
@@ -60,7 +60,7 @@ SURSE_PAGINI = [
     {"nume": "AP News", "url": "https://apnews.com/world-news", "regiune": "INT"},
     {"nume": "Al Jazeera", "url": "https://www.aljazeera.com/news/", "regiune": "INT"},
     {"nume": "Sky News", "url": "https://news.sky.com/world", "regiune": "INT"},
-    {"nume": "Politico Europe", "url": "https://www.politico.eu/", "regiune": "INT"},
+    {"nume": "Politico Europe", "url": "https://www.politico.eu/latest", "regiune": "INT"},
     {"nume": "CNBC World", "url": "https://www.cnbc.com/world/", "regiune": "INT"},
     {"nume": "TechCrunch", "url": "https://techcrunch.com/", "regiune": "INT"},
     {"nume": "Ars Technica", "url": "https://arstechnica.com/", "regiune": "INT"},
