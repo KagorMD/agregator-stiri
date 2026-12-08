@@ -1,20 +1,65 @@
 [
   {
+    "titlu": "Director executiv de la Megaspeed acuzat de deturnarea cipurilor Nvidia",
+    "rezumat": "Un executiv al companiei Megaspeed a fost pus sub acuzare pentru implicarea în deturnarea unor cipuri Nvidia către China. Scandalul a scos la iveală suspiciuni de spionaj în favoarea Beijingului.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/08/ceo-linked-to-megaspeed-charged-with-conspiring-to-divert-nvidia-chips-to-china",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/59/18/1200x675_cmsv2_6781f696-be39-51ad-be25-6e6494ea8e41-10025918.jpg",
+    "data": "2026-12-08T19:03:05Z"
+  },
+  {
+    "titlu": "Eșec pentru CSO Voluntari în meciul cu Spartak Pleven din ENBL",
+    "rezumat": "Echipa CSO Voluntari a fost învinsă de Spartak Pleven cu scorul de 74-81 în grupele European North Basketball League. Partida s-a desfășurat în deplasare, gazdele controlând jocul încă din prima repriză.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/baschet-masculin-cso-voluntari-esec-in-deplasare-cu-spartak-pleven-in-grupa-a-a-enbl-1922405408542026122023040103",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23040103/1/vol-enbl-1.jpg?width=640",
+    "data": "2026-12-08T19:03:05Z"
+  },
+  {
+    "titlu": "Republica Moldova și Azerbaidjan își consolidează cooperarea economică",
+    "rezumat": "Autoritățile de la Chișinău și Baku vizează o colaborare mai strânsă în energie, transporturi și agricultură. Se urmărește totodată atragerea investițiilor azere și facilitarea exporturilor de cereale moldovenești.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/r-moldova-si-azerbaidjan-vor-sa-extinda-cooperarea-in-domeniile-transporturilor-energiei-si-agriculturii",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796746019255-8etvep5xq2w.jpg",
+    "data": "2026-12-08T19:03:05Z"
+  },
+  {
+    "titlu": "Întreruperi programate ale furnizării energiei electrice în Moldova",
+    "rezumat": "Premier Energy anunță deconectări de curent pentru ziua de miercuri, 9 decembrie, din cauza unor lucrări de modernizare a rețelelor. Clienții sunt sfătuiți să verifice lista adreselor vizate de aceste operațiuni.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/9fc4377e4d1738f7/deconectari-masive-de-lumina-maine-in-moldova-lista-adreselor-care-nu-vor-avea-curent-electric.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
+    "imagine": "https://media.unimedia.info/unimedia/20261110191136/5753d1657016c7ef9dee8b9c9c8d8ed50ec14f56b81e8d3945863837c5ac110d.png",
+    "data": "2026-12-08T19:03:05Z"
+  },
+  {
+    "titlu": "Mark Rutte, despre amenințările lui Trump: Am încredere în administrația SUA",
+    "rezumat": "Secretarul general al NATO, Mark Rutte, a declarat că are încredere în capacitatea administrației Donald Trump de a gestiona relația cu Alianța. Declarația vine după speculațiile privind o posibilă retragere a trupelor americane din Europa.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/ue/seful-nato-dupa-amenintarea-lui-trump-privind-retragerea-trupelor-sua-din-europa-am-toata-increderea-in-aceasta-administratie-4071299",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwNiUyRjI1JTJGMjI5MTAyMV8yMjkx/MDIxX3J1dHRlLXNpLXRydW1wLW5hdG8t/cHJvZmltZWRpYS0xMDE0ODQ3NTA4Lmpw/ZyZ3PTEyMDAmaD02MzAmemM9MSZoYXNo/PTFjOWU3NmI1MGM2NzM3ODVmYTRkYzE3ZGFjYWRhM2Yz.thumb.jpg",
+    "data": "2026-12-08T19:03:05Z"
+  },
+  {
+    "titlu": "Deficitul comercial al SUA se adâncește în ciuda tarifelor vamale",
+    "rezumat": "Importurile americane au atins un nivel record în octombrie, ducând la o creștere a deficitului comercial al țării. Datele sugerează că cererea internă solidă contracarează măsurile protecționiste aplicate recent.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/tarifele-lui-donald-trump-functiuoneaza-dar-in-sens-invers-importurile-explodeaza-in-sua-deficitrul-deja-urias-se-adanceste_1003097.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/08/dolar-57484857.jpg",
+    "data": "2026-12-08T19:03:05Z"
+  },
+  {
     "titlu": "Sirienii au sărbătorit doi ani de la căderea regimului Assad",
     "rezumat": "Zeci de mii de sirieni au ieșit marți pe străzile marilor orașe pentru a marca doi ani de la înlăturarea de la putere a lui Bashar al-Assad. Evenimentul a coincis cu sfârșitul a 13 ani de război civil în țară.",
     "sursa": "France 24",
     "regiune": "INT",
     "link": "https://www.france24.com/en/middle-east/20261208-thousands-of-syrians-rally-in-streets-to-celebrate-two-years-since-fall-of-assad",
     "imagine": "https://s.france24.com/media/display/7736b780-f31a-11f1-ad75-bb901a9e300d/w:1280/p:16x9/8c380b6773902aff7dd0d46760c3e32550c16378.jpg",
-    "data": "2026-12-08T18:53:43Z"
-  },
-  {
-    "titlu": "Republica Moldova și Azerbaidjanul vor o cooperare economică mai strânsă",
-    "rezumat": "Chișinăul și Baku urmăresc extinderea parteneriatului în domenii cheie precum transporturile, energia și agricultura. Autoritățile moldovene își doresc atragerea de investiții azere și noi piețe pentru exportul de cereale.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/r-moldova-si-azerbaidjan-vor-sa-extinda-cooperarea-in-domeniile-transporturilor-energiei-si-agriculturii",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796746019255-8etvep5xq2w.jpg",
     "data": "2026-12-08T18:53:43Z"
   },
   {
@@ -4453,50 +4498,5 @@
     "link": "https://www.gandul.ro/actualitate/orasul-din-romania-unde-targul-de-craciun-s-a-inchis-deja-n-au-fost-de-acord-consilierii-locali-sa-se-organizeze-21084669",
     "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/targ-craciun.webp",
     "data": "2026-12-08T10:12:10Z"
-  },
-  {
-    "titlu": "Șefa CCR avertizează asupra riscurilor majore ale dezinformării",
-    "rezumat": "Preşedinta Curţii Constituţionale a subliniat că dezinformarea poate amenința suveranitatea națională a României. Instituțiile statului au datoria de a comunica transparent și de a răspunde nevoilor cetățenilor.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/presedinta-ccr-dezinformarea-poate-atinge-dimensiunile-unei-tentative-de-subminare-a-suveranitatii-nationale-4070331",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwNyUyRjEzJTJGMjMwNDYxN18yMzA0/NjE3X0lEMzA1NzY2X0lOUVVBTV9QaG90/b3NfR2VvcmdlX0NhbGluLmpwZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPWYxYTU1/MzY4MmM0MGVkNGNjNGU2ZTYxYWZlNmI2OGNl.thumb.jpg",
-    "data": "2026-12-08T10:12:10Z"
-  },
-  {
-    "titlu": "Trump condiționează invitația lui Zelenski la G20 de încheierea războiului",
-    "rezumat": "Președintele american a declarat că omologul său ucrainean va primi o invitație la summitul din Miami doar dacă oprește conflictul. În același timp, Vladimir Putin a fost invitat, deși a refuzat constant propunerile de armistițiu.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/08/trump-says-zelenskyy-will-get-g20-invitation-if-he-ends-the-war",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/49/87/1200x675_cmsv2_598bc6b7-24cd-572f-8a78-b21dc0a26a51-10024987.jpg",
-    "data": "2026-12-08T10:12:10Z"
-  },
-  {
-    "titlu": "Inteligența artificială este folosită împotriva flotei din umbră a Rusiei",
-    "rezumat": "Tehnologia AI ajută la monitorizarea tancurilor petroliere rusești care ocolesc sancțiunile occidentale. Această flotă secretă operează intens de la invadarea Ucrainei în 2022.",
-    "sursa": "BBC Tech",
-    "regiune": "INT",
-    "link": "https://www.bbc.com/future/article/20261204-the-ai-helping-to-hunt-down-russias-illegal-shadow-fleet",
-    "imagine": "https://ychef.files.bbci.co.uk/624x351/p0pryh1m.jpg",
-    "data": "2026-12-08T10:12:10Z"
-  },
-  {
-    "titlu": "Noi imagini cu investirea lui Umbrărescu la Oțelu Roșu",
-    "rezumat": "Grupul UMB investește 120 de milioane de euro pentru a revitaliza fostul laminor din Oțelu Roșu. Unitatea va produce materiale esențiale pentru proiectele de infrastructură rutieră din țară.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/otelu-rosu-laminor-umbrarescu_1002841.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/otelu-rosu-laminor.jpg",
-    "data": "2026-12-08T10:12:10Z"
-  },
-  {
-    "titlu": "Tânărul fotbalist Dro Fernandez, exclus de la PSG după plecarea de la Barcelona",
-    "rezumat": "În vârstă de 18 ani, Dro Fernandez a părăsit-o pe FC Barcelona la începutul anului. Mutarea a lăsat un gust amar clubului catalan, iar acum jucătorul se confruntă cu probleme la PSG.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/out-de-la-psg-luis-enrique-i-a-semnat-sentinta-dupa-ce-a-tradat-o-pe-barcelona-4648431",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDUl/MkYwOCUyRjI3MTc3ODBfMjcxNzc4MF9w/cm9maW1lZGlhLTA4NzAxMDIxMzcuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/ZWY1YzE1ZjExMjY1ZTQxYzYxOTA3N2EyYjY2NzY3MjE=.thumb.jpg",
-    "data": "2026-12-08T10:02:11Z"
   }
 ]
