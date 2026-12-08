@@ -15,38 +15,39 @@ FUS_SITE = ZoneInfo("Europe/Chisinau")
 # 1. Lista surselor (pagini / secțiuni de știri, fără RSS)
 SURSE_PAGINI = [
     # --- ROMÂNIA ---
-    {"nume": "Digi24", "url": "https://www.digi24.ro/stiri/actualitate", "regiune": "RO"},   
-    {"nume": "G4Media", "url": "https://www.g4media.ro/category/actualitate", "regiune": "RO"},
+    {"nume": "Digi24", "url": "https://www.digi24.ro/stiri/actualitate", "regiune": "RO"},
+    {"nume": "G4Media", "url": "https://www.g4media.ro/", "regiune": "RO"},
     {"nume": "Adevărul", "url": "https://adevarul.ro/stiri-interne", "regiune": "RO"},
     {"nume": "Libertatea", "url": "https://www.libertatea.ro/stiri", "regiune": "RO"},
     {"nume": "Știrile ProTV", "url": "https://stirileprotv.ro/stiri/actualitate/", "regiune": "RO"},
-    {"nume": "Observator News", "url": "https://observatornews.ro/actualitate", "regiune": "RO"},
+    {"nume": "Observator News", "url": "https://observatornews.ro/", "regiune": "RO"},
     {"nume": "Antena 3 CNN", "url": "https://www.antena3.ro/actualitate", "regiune": "RO"},
-    {"nume": "Euronews România", "url": "https://www.euronews.ro/ro/stiri/romania", "regiune": "RO"},
-    {"nume": "News.ro", "url": "https://www.news.ro/stirile-zilei", "regiune": "RO"},
+    {"nume": "Euronews România", "url": "https://www.euronews.ro/", "regiune": "RO"},
+    {"nume": "News.ro", "url": "https://www.news.ro/", "regiune": "RO"},
     {"nume": "SpotMedia", "url": "https://spotmedia.ro/stiri", "regiune": "RO"},
     {"nume": "Ziare.com", "url": "https://ziare.com/stiri-actualitate", "regiune": "RO"},
     {"nume": "Gândul", "url": "https://www.gandul.ro/actualitate", "regiune": "RO"},
-    {"nume": "DCNews", "url": "https://www.dcnews.ro/actualitate", "regiune": "RO"},
-    {"nume": "TVR Info", "url": "https://tvrinfo.ro/stiri/", "regiune": "RO"},    
-    {"nume": "Profit.ro", "url": "https://www.profit.ro/stiri/economie", "regiune": "RO"},
+    {"nume": "DCNews", "url": "https://www.dcnews.ro/", "regiune": "RO"},
+    {"nume": "HotNews", "url": "https://hotnews.ro/", "regiune": "RO"},
+    {"nume": "Profit.ro", "url": "https://www.profit.ro/", "regiune": "RO"},
     {"nume": "Economica.net", "url": "https://www.economica.net/category/economie", "regiune": "RO"},
-    {"nume": "Gazeta Sporturilor", "url": "https://www.gsp.ro/fotbal", "regiune": "RO"},
+    {"nume": "Gazeta Sporturilor", "url": "https://www.gsp.ro/", "regiune": "RO"},
     {"nume": "Digi Sport", "url": "https://www.digisport.ro/fotbal", "regiune": "RO"},
-    {"nume": "Go4it", "url": "https://www.go4it.ro/stiri/", "regiune": "RO"},
+    {"nume": "Go4it", "url": "https://www.go4it.ro/", "regiune": "RO"},
 
     # --- REPUBLICA MOLDOVA ---
-    {"nume": "TV8", "url": "https://tv8.md/stiri", "regiune": "MD"},
-    {"nume": "Agora.md", "url": "https://agora.md/stiri", "regiune": "MD"},
+    {"nume": "TV8", "url": "https://tv8.md/", "regiune": "MD"},
+    {"nume": "Agora.md", "url": "https://agora.md/", "regiune": "MD"},
     {"nume": "NewsMaker", "url": "https://newsmaker.md/ro/novosti/", "regiune": "MD"},
-    {"nume": "Ziarul de Gardă", "url": "https://www.zdg.md/stiri/", "regiune": "MD"},
+    {"nume": "ProTV Chișinău", "url": "https://protv.md/", "regiune": "MD"},
     {"nume": "IPN", "url": "https://www.ipn.md/ro/noutati", "regiune": "MD"},
-    {"nume": "UNIMEDIA", "url": "https://unimedia.info/ro/stiri/", "regiune": "MD"},
+    {"nume": "UNIMEDIA", "url": "https://unimedia.info/", "regiune": "MD"},
     {"nume": "Realitatea.md", "url": "https://realitatea.md/stiri/", "regiune": "MD"},
-    {"nume": "Publika.md", "url": "https://www.publika.md/stiri/", "regiune": "MD"},
-    {"nume": "Deschide.md", "url": "https://deschide.md/ro/stiri/", "regiune": "MD"},
-    {"nume": "Noi.md", "url": "https://noi.md/md/stiri", "regiune": "MD"},
-    {"nume": "Bani.md", "url": "https://bani.md/stiri/", "regiune": "MD"},
+    {"nume": "Moldpres", "url": "https://www.moldpres.md/", "regiune": "MD"},
+    {"nume": "Deschide.md", "url": "https://deschide.md/", "regiune": "MD"},
+    {"nume": "Noi.md", "url": "https://noi.md/md", "regiune": "MD"},
+    {"nume": "Bani.md", "url": "https://bani.md/", "regiune": "MD"},
+    {"nume": "cna.md", "url": "https://cna.md/", "regiune": "MD"},
 
     # --- INTERNAȚIONALE ---
     {"nume": "BBC News", "url": "https://www.bbc.com/news/world", "regiune": "INT"},
@@ -54,8 +55,9 @@ SURSE_PAGINI = [
     {"nume": "BBC Tech", "url": "https://www.bbc.com/news/technology", "regiune": "INT"},
     {"nume": "The Guardian World", "url": "https://www.theguardian.com/world", "regiune": "INT"},
     {"nume": "Euronews", "url": "https://www.euronews.com/news/international", "regiune": "INT"},
-    {"nume": "DW World", "url": "https://www.dw.com/en/top-stories/s-9097", "regiune": "INT"},
-    {"nume": "MSN", "url": "https://www.msn.com/ro-ro", "regiune": "INT"},
+    {"nume": "DW World", "url": "https://www.dw.com/en/top-stories/s-9097", "regiune": "INT"},    
+    {"nume": "Reuters World", "url": "https://www.reuters.com/world/", "regiune": "INT"},
+    {"nume": "MSN", "url": "https://www.msn.com.com", "regiune": "INT"},
 ]
 
 FISIER_STIRI = "stiri.json"
@@ -83,7 +85,8 @@ CUVINTE_RECLAME = [
     "rotiri gratuite", "bonus fara depunere", "bonus fără depunere",
     "free spins", "jackpot", "promo", "/advertorial", "/sponsorizat",
     "/promo", "/publicitate", "utm_source=advertorial",
-    "utm_medium=cpc", "utm_medium=affiliate", "continut-platit"
+    "utm_medium=cpc", "utm_medium=affiliate", "continut-platit",
+    "emag"
 ]
 
 client = genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))
@@ -260,8 +263,9 @@ def pare_link_articol(parsed):
 def extrage_linkuri_din_pagina(html_pagina, url_baza, limita=8):
     linkuri = []
     domeniu_baza = urlparse(url_baza).netloc.replace("www.", "")
+    html_curat = re.sub(r"<!--.*?-->", "", html_pagina, flags=re.DOTALL)
 
-    for match in re.finditer(r'<a[^>]+href=["\']([^"\']+)["\']', html_pagina, flags=re.IGNORECASE):
+    for match in re.finditer(r'<a[^>]+href=["\']([^"\']+)["\']', html_curat, flags=re.IGNORECASE):
         href = html.unescape(match.group(1).strip())
         if not href or href.startswith(("#", "mailto:", "javascript:", "tel:")):
             continue
