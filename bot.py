@@ -61,8 +61,7 @@ SURSE_PAGINI = [
     {"nume": "Politico Europe", "url": "https://www.politico.eu/latest", "regiune": "INT"},
     {"nume": "CNBC World", "url": "https://www.cnbc.com/", "regiune": "INT"},
     {"nume": "TechCrunch", "url": "https://techcrunch.com/", "regiune": "INT"},
-    {"nume": "Ars Technica", "url": "https://arstechnica.com/", "regiune": "INT"},
-    {"nume": "Engadget", "url": "https://www.engadget.com/", "regiune": "INT"},
+    {"nume": "Ars Technica", "url": "https://arstechnica.com/", "regiune": "INT"},    
     {"nume": "ZDNET", "url": "https://www.zdnet.com/", "regiune": "INT"},
     {"nume": "MIT Tech Review", "url": "https://www.technologyreview.com/", "regiune": "INT"},
 ]
