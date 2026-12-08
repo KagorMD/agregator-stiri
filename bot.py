@@ -367,10 +367,19 @@ def formateaza_data_ssr(valoare_data):
     except Exception:
         return str(valoare_data)
 
+def eticheta_regiune(cod):
+    c = str(cod or "RO").upper()
+    if c == "MD":
+        return "Moldova"
+    if c == "INT":
+        return "Internațional"
+    return "România"
+
 def construieste_card_html(stire):
     sursa = html.escape(str(stire.get("sursa") or "Sursă"))
     regiune_raw = str(stire.get("regiune") or "RO").upper()
     regiune = html.escape(regiune_raw if regiune_raw in ("RO", "MD", "INT") else "RO", quote=True)
+    eticheta_reg = html.escape(eticheta_regiune(regiune_raw))
     titlu = html.escape(str(stire.get("titlu") or ""))
     rezumat = html.escape(str(stire.get("rezumat") or ""))
     data_raw = str(stire.get("data") or "")
@@ -394,7 +403,7 @@ def construieste_card_html(stire):
         f'<div>'
         f'{img_html}'
         f'<div class="card-body">'
-        f'<div class="meta"><span data-data-iso="{data_attr}">{data_afisata}</span></div>'
+        f'<div class="meta"><span class="badge">{eticheta_reg}</span><span data-data-iso="{data_attr}">{data_afisata}</span></div>'
         f'<h2>{titlu}</h2>'
         f'<p>{rezumat}</p>'
         f'</div>'
