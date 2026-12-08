@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Cele mai noi știri din țară și din lume",
+    "rezumat": "Platforma prezintă cele mai recente evenimente, interviuri exclusive și materiale video live. Utilizatorii au acces la informații actualizate în timp real.",
+    "sursa": "Libertatea",
+    "regiune": "RO",
+    "link": "https://www.libertatea.ro/stiri-verificate-factual",
+    "imagine": "https://images.libertatea.ro/1/2EVk9mVaHR0cHM6Ly9pbWFnZXMubGliZXJ0YXRlYS5yby8xL2F4Z2s5bEVhSFIwY0hNNkx5OWhjM05sZEhNdWJHbGlaWEowWVhSbFlTNXlieTloYzNObGRITXZhVzFoWjJWekwyeHBZbVZ5ZEdGMFpXRXRiM0JsYmkxbmNtRndhQzVxY0dlUmt3WE5CTEROQXFQZUFBR2hNUVGRkwXNBLDNAqPeAAKhMAKhMQQ",
+    "data": "2026-12-08T14:43:16Z"
+  },
+  {
+    "titlu": "Român agresiv într-un avion spre București",
+    "rezumat": "Un pasager în vârstă de 46 de ani a provocat incidente violente la bordul unei curse Barcelona-București. Din cauza comportamentului său, aeronava a fost nevoită să aterizeze neprogramat.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/mapamond/un-roman-beat-a-provocat-haos-intr-un-avion-care-zbura-spre-bucuresti-atacand-pasagerii-si-insotitorii-de-bord-4070849",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA4JTJGMzExODE4M18zMTE4/MTgzX3Byb2ZpbWVkaWEtMTA5OTMzNDAy/My5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD0xYjA1YjBiOTJhNjc4NDg3MjI2NmVkOTA4MDU4ZjBhNQ==.thumb.jpg",
+    "data": "2026-12-08T14:43:16Z"
+  },
+  {
+    "titlu": "Încrederea globală, la cel mai scăzut nivel istoric",
+    "rezumat": "Un oficial al Forumului Economic Mondial a declarat la Doha că dialogul este vital într-o lume fragmentată. Acesta a subliniat că economia globală a devenit extrem de vulnerabilă la șocuri.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/08/trust-at-its-lowest-point-since-ww2-but-global-economy-stays-resilient-wef-official-tells-",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/53/54/1200x675_cmsv2_e55f4e9f-93d5-5c4b-ad00-2d8355f3a05f-10025354.jpg",
+    "data": "2026-12-08T14:43:16Z"
+  },
+  {
+    "titlu": "Cod galben de vânt puternic în Republica Moldova",
+    "rezumat": "Poliția le recomandă cetățenilor să evite parcarea mașinilor sub copaci pe durata avertizării meteo. Alerta de vânt puternic este valabilă 24 de ore pe tot teritoriul țării.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/c9a1bbc5ed35ebbc/nu-parcati-masinile-sub-copaci-si-evitati-deplasarea-pe-langa-panouri-publicitare-recomandarile-politiei-pe-durata-codului-galben-de-vant-puternic.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
+    "imagine": "https://media.unimedia.info/unimedia/20261208161228/efa344f4-e8de-4696-a464-cdefeefe6e0e.png",
+    "data": "2026-12-08T14:43:16Z"
+  },
+  {
+    "titlu": "Livrările cu drone se extind în Statele Unite",
+    "rezumat": "Companiile Wing și DoorDash își extind parteneriatul pentru livrări aeriene. Serviciul urmează să fie lansat în 50 de comunități americane până în 2027.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Wing-DoorDash-02.jpg?resize=1200,801",
+    "data": "2026-12-08T14:43:16Z"
+  },
+  {
+    "titlu": "Mărturisirile lui Elon Musk despre viața sa personală",
+    "rezumat": "Directorul general al Tesla a vorbit despre provocările cotidiene într-un interviu recent. El a descris propria minte ca fiind o furtună lipsită de liniște.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/marturisirea-rara-a-lui-elon-musk-despre-viata-sa-foarte-putini-si-ar-dori-sa-fie-in-locul-meu-mintea-mea-este-o-furtuna-si-nu-una-fericita-21084821",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/hepta_9194945-scaled.jpg",
+    "data": "2026-12-08T14:43:16Z"
+  },
+  {
+    "titlu": "O pensionară din Chișinău, victimă a unei escrocherii",
+    "rezumat": "O femeie de 71 de ani a pierdut peste 200.000 de lei în urma unei înșelăciuni telefonice. Suspecții s-au dat repetați ai unei companii de telefonie și ai Băncii Naționale.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/escrocherie-de-peste-200-de-mii-de-lei-in-capitala-victima-este-o-batrana-de-71-de-ani",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796740610533-xerjz4zbe.jpg",
+    "data": "2026-12-08T14:43:16Z"
+  },
+  {
+    "titlu": "Dezbatere online despre impactul pozitiv al inteligenței artificiale",
+    "rezumat": "Publicul este invitat la o discuție cu expertul Alondra Nelson. Evenimentul se concentrează pe crearea unor norme etice și drepturi în domeniul inteligenței artificiale.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401.jpg",
+    "data": "2026-12-08T14:43:16Z"
+  },
+  {
+    "titlu": "Urmărire ca în filme și șofer imobilizat în județul Olt",
+    "rezumat": "Un conducător auto a fugit de polițiști după ce a ignorat un semnal regulamentar de oprire. După ce a pierdut controlul volanului, acesta a refuzat testarea pentru alcool și recoltarea de probe biologice.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/olt-sofer-urmarit-politisti-dupa-refuzat-opreasca-semnal-incatusat-dupa-pierdut-controlul-masinii-barbatul-refuzat-testarea-consum-alcool-recoltarea-probe-sange-1922403708182026121623039484",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23039484/1/catuse.jpg?width=640",
+    "data": "2026-12-08T14:43:16Z"
+  },
+  {
+    "titlu": "Linus Torvalds pregătește noua versiune Linux de Crăciun",
+    "rezumat": "Creatorul sistemului de operare intenționează să lanseze Linux 7.4 în perioada sărbătorilor. El le-a cerut tuturor dezvoltatorilor să se relaxeze de Crăciun, incluzându-se și pe sine.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/linux/linus-torvalds-on-linux-kernel-7-4",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/12_577b76.jpg",
+    "data": "2026-12-08T14:43:16Z"
+  },
+  {
     "titlu": "Propunerea lui Marine Le Pen de alianță cu Giorgia Meloni: în interesul Italiei?",
     "rezumat": "Leonardo Puleo, profesor de științe politice la Universitatea din Bruxelles, a analizat oportunitatea unei alianțe de dreapta între Marine Le Pen și Giorgia Meloni. În cadrul emisiunii Europe Tonight, expertul a discutat dacă o astfel de colaborare ar servi cu adevărat intereselor premierului italian.",
     "sursa": "Euronews",
@@ -45,15 +135,6 @@
     "data": "2026-12-08T14:33:44Z"
   },
   {
-    "titlu": "Wing și DoorDash extind livrările cu drone în mari orașe din SUA",
-    "rezumat": "Companiile Wing, deținută de Alphabet, și DoorDash își extind parteneriatul privind serviciile de livrare cu drone. Până în 2027, cele două companii intenționează să lanseze serviciul în 50 de comunități din 10 mari zone metropolitane americane.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Wing-DoorDash-02.jpg?resize=1200,801",
-    "data": "2026-12-08T14:33:44Z"
-  },
-  {
     "titlu": "Filmul „Odiseea” de Christopher Nolan conduce nominalizările la Globurile de Aur",
     "rezumat": "Noul film al regizorului Christopher Nolan, „Odiseea”, a obținut nouă nominalizări la premiile Globurile de Aur. Producția se află în fruntea clasamentului la ediția din acest an.",
     "sursa": "Go4it",
@@ -72,30 +153,12 @@
     "data": "2026-12-08T14:33:44Z"
   },
   {
-    "titlu": "Producătorul auto Lucid își concentrează noua platformă pe reducerea costurilor",
-    "rezumat": "Producătorul de vehicule electrice Lucid își reorientează strategia noilor platforme tehnologice către eficientizarea costurilor de fabricație. După ce s-a concentrat pe performanță și autonomie, compania urmărește acum optimizarea procesului de producție.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM261203_DSGNTechDay-2.jpg",
-    "data": "2026-12-08T14:33:44Z"
-  },
-  {
     "titlu": "Noutăți și materiale exclusive oferite în secțiunea „Bine pentru tine”",
     "rezumat": "Secțiunea include cele mai recente știri, interviuri exclusive, fotografii și materiale video. Conținutul este structurat pentru a oferi cititorilor informații de interes general și articole dedicate stării de bine.",
     "sursa": "Libertatea",
     "regiune": "RO",
     "link": "https://www.libertatea.ro/subiect/bine-pentru-tine",
     "imagine": "https://images.libertatea.ro/1/2EVk9mVaHR0cHM6Ly9pbWFnZXMubGliZXJ0YXRlYS5yby8xL2F4Z2s5bEVhSFIwY0hNNkx5OWhjM05sZEhNdWJHbGlaWEowWVhSbFlTNXlieTloYzNObGRITXZhVzFoWjJWekwyeHBZbVZ5ZEdGMFpXRXRiM0JsYmkxbmNtRndhQzVxY0dlUmt3WE5CTEROQXFQZUFBR2hNUVGRkwXNBLDNAqPeAAKhMAKhMQQ",
-    "data": "2026-12-08T14:33:44Z"
-  },
-  {
-    "titlu": "Reduceri de personal în primării în cazul comasării localităților",
-    "rezumat": "Europarlamentarul Claudiu Manda a declarat că o eventuală comasare a localităților va duce la scăderea numărului de angajați din primării. Acesta a precizat că doar anumite funcții vor mai fi păstrate temporar în administrația locală.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/primariile-ar-putea-avea-mai-putini-angajati-dupa-comasarea-localitatilor-21084901",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/06/claudiu-manda-anunta-incheierea-erei-bolojan-dupa-parerea-mea-guvernul-tomac-va-trece-scaled.jpg",
     "data": "2026-12-08T14:33:44Z"
   },
   {
@@ -4435,68 +4498,5 @@
     "link": "https://realitatea.md/ninge-in-centrul-tarii-drumarii-sunt-mobilizati-pentru-prevenirea-poleiului",
     "imagine": "https://realitatea.md/wp-content/uploads/2026/12/trasee-drumari.jpg",
     "data": "2026-12-07T17:32:29Z"
-  },
-  {
-    "titlu": "Școlile nu mai întocmesc dosare pentru evidența militară a elevilor",
-    "rezumat": "Ministerul Educației și Cercetării a decis că gimnaziile, liceele și școlile profesionale nu mai trebuie să transmită dosare sau caracteristici pentru luarea elevilor în evidența militară. Măsura se aplică atât instituțiilor publice, cât și celor private.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/scolile-nu-vor-mai-intocmi-dosare-si-caracteristici-pentru-luarea-elevilor-in-evidenta-militara",
-    "imagine": "https://realitatea.md/wp-content/uploads/2025/07/uniforma-militari.jpg",
-    "data": "2026-12-07T17:22:10Z"
-  },
-  {
-    "titlu": "Senatul a respins proiectul privind amnistia bancară pentru creditele neperformante",
-    "rezumat": "Senatul a respins inițiativa PSD care viza ștergerea unor credite neperformante garantate de stat prin darea în plată a unor active. Potrivit PNL, măsura ar fi favorizat mari datornici ai statului.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/senatul-respinge-amnistia-bancara-pentru-marii-datornici-de-stat-gabriela-horga-pnl-ar-fi-dorit-ca-in-urma-acordarii-unor-credite-neperformante-de-catre-institutii-bancare-ale-statului-cu-garant_1002665.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/06/gabriela-horga.jpeg",
-    "data": "2026-12-07T17:22:10Z"
-  },
-  {
-    "titlu": "Consiliul Național al Elevilor cere respingerea legii privind Educația pentru sănătate",
-    "rezumat": "Reprezentanții elevilor solicită respingerea proiectului legislativ care limitează educația sexuală doar la nivelul liceului. Aceștia consideră că forma actuală a legii ridică semne de întrebare și nu oferă soluții reale.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/educatie/controverse-pe-educatia-pentru-sanatate-elevii-cer-respingerea-legii-care-limiteaza-educatia-sexuala-doar-la-liceu-4069519",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA2dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjAl/MkYwMSUyRjI1JTJGMTE1MzkyOV8xMTUz/OTI5X2VkdWNhdGllLXNleHVhbGEtc2Nv/YWxhR2V0dHlJbWFnZXMtMTY3MjAxODY1/LmpwZyZ3PTEyMDAmaD02MzAmemM9MSZo/YXNoPTdhNjk3ZjdmYTExOTc1NTg0ZjI5ZGJjYjU3NzNiOGE0.thumb.jpg",
-    "data": "2026-12-07T17:22:10Z"
-  },
-  {
-    "titlu": "Calea ferată București - Pitești ar putea fi electrificată",
-    "rezumat": "CFR SA a semnat contractul pentru studiul de fezabilitate privind electrificarea liniei feroviare București-Pitești. Valoarea contractului se ridică la 24,4 milioane de lei, fără TVA.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/linie-ferata/bucuresti-pitesti-2052155",
-    "imagine": "https://s2.ziareromania.ro/?mmid=141cf56b1f5687a668",
-    "data": "2026-12-07T17:22:10Z"
-  },
-  {
-    "titlu": "Val de amenințări cu bombă la spitale, școli și aeroporturi din țară",
-    "rezumat": "Autoritățile au fost puse în alertă în ultimele 24 de ore din cauza unui mesaj electronic care anunța amplasarea unor dispozitive explozive. Printre țintele vizate se numără spitale, școli, aeroporturi, secții de poliție și instituții de cultură.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/spitale-scoli-aeroporturi-si-teatre-vizate-de-amenintarile-cu-bomba-inceputul-razbunarii-impotriva-guvernului-rusofob.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/07/170908/vlcsnap-2026-12-07-19h07m14s782.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-07T17:12:06Z"
-  },
-  {
-    "titlu": "UE pregătește restricții comerciale pentru a reduce dependența de China",
-    "rezumat": "Uniunea Europeană propune un pachet de tarife, cote și restricții la export pentru a limita dependența de furnizorii străini de risc. De asemenea, blocul comunitar are în vedere mecanisme de tip „kill switch” pentru a proteja industriile vitale în fața interferențelor economice.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/ue-pregateste-tarife-si-restrictii-la-export-pentru-a-reduce-dependenta-de-china",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/08/uniunea-europeana.jpg",
-    "data": "2026-12-07T17:12:06Z"
-  },
-  {
-    "titlu": "Forțele Navale Române au fost dotate cu două noi șalupe de cercetare",
-    "rezumat": "Ministerul Apărării a anunțat intrarea în dotarea Forțelor Navale Române a două ambarcațiuni speciale de cercetare. Acestea sunt destinate misiunilor de navigație pe Dunăre, pe canalele de legătură și în zona lagunară.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/evenimente/fortele-navale-romane-au-primit-doua-noi-salupe-speciale-de-cercetare-la-ce-misiuni-vor-fi-folosite-4069463",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA3JTJGMzExNDc3Nl8zMTE0/Nzc2XzYtRG91YS1ub2ktYW1iYXJjYXRp/dW5pLXNwZWNpYWxlLWRlLWNlcmNldGFy/ZS1hdS1pbnRyYXQtaW4tc2VydmljaXVs/LUZvcnRlbG9yLU5hdmFsZS1Sb21hbmUu/anBnJnc9MTIwMCZoPTYzMCZ6Yz0xJmhh/c2g9YzIyOTZlMWI3ZWI2ZDQzYzExYzJkZWQzMGRhMWU0YjI=.thumb.jpg",
-    "data": "2026-12-07T17:12:06Z"
   }
 ]
