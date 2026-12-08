@@ -186,6 +186,8 @@
         .meta {
             display: flex;
             justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
             font-size: 0.8rem;
             color: var(--muted);
             margin-bottom: 0.6rem;
@@ -498,7 +500,14 @@
         window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    function creeazaCardElement(stire) {
+function etichetaRegiune(cod) {
+        const c = (cod || 'RO').toUpperCase();
+        if (c === 'MD') return 'Moldova';
+        if (c === 'INT') return 'Internațional';
+        return 'România';
+    }
+
+function creeazaCardElement(stire) {
         const article = document.createElement('article');
         article.className = 'card';
 
@@ -522,9 +531,14 @@
         const meta = document.createElement('div');
         meta.className = 'meta';
 
+        const regiuneBadge = document.createElement('span');
+        regiuneBadge.className = 'badge';
+        regiuneBadge.textContent = etichetaRegiune(stire.regiune);
+
         const dataSpan = document.createElement('span');
         dataSpan.textContent = formateazaDataPrietenos(stire.data);
 
+        meta.appendChild(regiuneBadge);
         meta.appendChild(dataSpan);
 
         const h2 = document.createElement('h2');
