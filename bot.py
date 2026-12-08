@@ -29,7 +29,7 @@ SURSE_PAGINI = [
     {"nume": "Gândul", "url": "https://www.gandul.ro/actualitate", "regiune": "RO"},
     {"nume": "DCNews", "url": "https://www.dcnews.ro/", "regiune": "RO"},
     {"nume": "HotNews", "url": "https://hotnews.ro/", "regiune": "RO"},
-    {"nume": "Profit.ro", "url": "https://www.profit.ro/", "regiune": "RO"},
+    {"nume": "Profit.ro", "url": "https://www.profit.ro/stiri", "regiune": "RO"},
     {"nume": "Economica.net", "url": "https://www.economica.net/category/economie", "regiune": "RO"},
     {"nume": "Gazeta Sporturilor", "url": "https://www.gsp.ro/", "regiune": "RO"},
     {"nume": "Digi Sport", "url": "https://www.digisport.ro/fotbal", "regiune": "RO"},
@@ -55,9 +55,14 @@ SURSE_PAGINI = [
     {"nume": "BBC Tech", "url": "https://www.bbc.com/news/technology", "regiune": "INT"},
     {"nume": "The Guardian World", "url": "https://www.theguardian.com/world", "regiune": "INT"},
     {"nume": "Euronews", "url": "https://www.euronews.com/news/international", "regiune": "INT"},
-    {"nume": "DW World", "url": "https://www.dw.com/en/top-stories/s-9097", "regiune": "INT"},    
-    {"nume": "Reuters World", "url": "https://www.reuters.com/world/", "regiune": "INT"},
-    {"nume": "MSN", "url": "https://www.msn.com.com", "regiune": "INT"},
+    {"nume": "DW World", "url": "https://www.dw.com/en/top-stories/s-9097", "regiune": "INT"},
+    {"nume": "France 24", "url": "https://www.france24.com/en/", "regiune": "INT"},
+    {"nume": "AP News", "url": "https://apnews.com/world-news", "regiune": "INT"},
+    {"nume": "Al Jazeera", "url": "https://www.aljazeera.com/news/", "regiune": "INT"},
+    {"nume": "Sky News", "url": "https://news.sky.com/world", "regiune": "INT"},
+    {"nume": "Politico Europe", "url": "https://www.politico.eu/", "regiune": "INT"},
+    {"nume": "CNBC World", "url": "https://www.cnbc.com/world/", "regiune": "INT"},
+    {"nume": "The Verge", "url": "https://www.theverge.com/tech", "regiune": "INT"},
 ]
 
 FISIER_STIRI = "stiri.json"
