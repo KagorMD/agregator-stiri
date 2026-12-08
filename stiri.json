@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Germania: Liderul AfD, ales premier în Saxonia-Anhalt",
+    "rezumat": "Ulrich Siegmund, candidatul partidului de extremă-dreapta Alternativa pentru Germania, a fost ales marți în funcția de guvernator al landului Saxonia-Anhalt. Este o premieră în istoria postbelică a Germaniei pentru un reprezentant al acestei formațiuni.",
+    "sursa": "France 24",
+    "regiune": "INT",
+    "link": "https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state",
+    "imagine": "https://s.france24.com/media/display/bed6aef0-f2fd-11f1-8fae-7347ce762d59/w:1280/p:16x9/2026-12-08T110346Z-703424317-RC2M3PADHOS4-RTRMADP-3-GERMANY-POLITICS-SAXONY-ANHALT.jpg",
+    "data": "2026-12-08T22:13:50Z"
+  },
+  {
+    "titlu": "Prețuri record la locuințele noi din cartierul Aviației",
+    "rezumat": "Prețul mediu al apartamentelor noi din Zona Aviației a ajuns la 3.230 de euro pe metru pătrat plus TVA. Valoarea este cu 40% mai mare decât media din București, impulsionată de proximitatea față de principalele huburi de afaceri.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/imobiliare-bucuresti/preturile-zona-aviatiei-mai-mari-40-la-suta-2030207",
+    "imagine": "https://s1.ziareromania.ro/?mmid=479ce56b23fe835157",
+    "data": "2026-12-08T22:13:50Z"
+  },
+  {
+    "titlu": "Ultimele știri din domeniul asigurărilor și pensijų private",
+    "rezumat": "Secțiunea dedicată asigurărilor și pensijų private aduce cele mai recente informații și analize din piață. Citește noutățile economice actualizate constant pe HotNews.",
+    "sursa": "HotNews",
+    "regiune": "RO",
+    "link": "https://hotnews.ro/c/economie/asigurari-si-pensii-private",
+    "imagine": "https://hotnews.ro/wp-content/uploads/2024/06/1200x630.png",
+    "data": "2026-12-08T22:13:50Z"
+  },
+  {
     "titlu": "Percheziții CNA la Apărare: Contracte trucate și sume uriașe de bani",
     "rezumat": "Centrul Național Anticorupție a efectuat peste o sută de percheziții într-un dosar de corupție privind trucarea unor contracte de milioane pentru taberă militară de la Băcioi. Anchetatorii au ridicat sume importante de bani în lei și valută de la funcționari și reprezentanți ai unor firme.",
     "sursa": "UNIMEDIA",
@@ -4470,33 +4497,6 @@
     "regiune": "INT",
     "link": "https://www.politico.eu/politico-pro-energie-klima-am-morgen-newsletter-trial",
     "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/05/12/Vertical-Cover-EK.png",
-    "data": "2026-12-08T12:43:48Z"
-  },
-  {
-    "titlu": "Despre portalul de tehnologie și impactul său digital",
-    "rezumat": "Publicația oferă din 2011 o gamă largă de materiale, de la știri de ultimă oră și recenzii până la anchete premiate. Conținutul este disponibil pe site, în format video și prin intermediul podcasturilor.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/version-history-podcast",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/iPad_Site.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-08T12:43:48Z"
-  },
-  {
-    "titlu": "Artiștii boicotează platforma Etsy din cauza nemulțumirilor legate de inteligența artificială",
-    "rezumat": "Micii producători și artizani își închid magazinele virtuale în plin sezon de cumpărături. Protestul vine ca o reacție la politicile platformei privind utilizarea tehnologiilor AI.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/inteligenta-artificiala/revolta-impotriva-inteligentei-artificiale-platforma-etsy-parasita-de-artisti-in-plin-sezon-al-sarbatorilor-19290891",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/sigla-platformei-etsy-afisata-pe-ecranul-unui-telefon-mobil-imagine-ilustrativa-1024x683-1.jpg",
-    "data": "2026-12-08T12:43:48Z"
-  },
-  {
-    "titlu": "Șofer băut la volan, reținut după ce a plonjat cu mașina în râul Bîc",
-    "rezumat": "Un bărbat de 36 de ani a ajuns cu autoturismul în albia râului din Capitală, în urma unui accident. Testul cu etilotestul a arătat că acesta se afla sub influența a o mare cantitate de alcool.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/da5a19e4c8dc7af4/soferul-care-s-a-rasturnat-cu-masina-in-raul-bic-in-capitala-era-beat-crita-la-volan-si-a-fost-retinut-ce-alcoolemie-avea.html?icid=widget:numbers:header-strip:fa-ambulance_0_84_mg_l",
-    "imagine": "https://media.unimedia.info/unimedia/20261208091216/1ec99bfc-07a3-464c-974e-4c67bacd0d60.jpg",
     "data": "2026-12-08T12:43:48Z"
   }
 ]
