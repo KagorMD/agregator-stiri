@@ -1,5 +1,14 @@
 [
   {
+    "titlu": "Microsoft renunță la migrarea automată la noul Outlook",
+    "rezumat": "Gigantul tehnologic a decis să prelungească viața clasicului Outlook. Controlul asupra trecerii la noua versiune a fost predat administratorilor IT.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/new_MS_Outlook.png",
+    "data": "2026-12-08T23:13:09Z"
+  },
+  {
     "titlu": "Donald Tusk și Xi Jinping discută despre evitarea unui conflict comercial",
     "rezumat": "Preşedintele chinez, Xi Jinping, l-a asigurat pe premierul polonez, Donald Tusk, aflat în vizită la Beijing, că divergenţele dintre China şi Europa sunt doar temporare. Oficialii au subliniat necesitatea de a evita un război comercial.",
     "sursa": "Digi24",
@@ -4488,15 +4497,6 @@
     "regiune": "MD",
     "link": "https://bani.md/de-la-razboiul-petrolului-la-razboiul-internetului-iranul-ameninta-sa-taie-cablurile-submarine-din-ormuz",
     "imagine": "https://bani.md/wp-content/uploads/2026/09/ormuz.jpg",
-    "data": "2026-12-08T12:53:17Z"
-  },
-  {
-    "titlu": "Partidul german AfD vrea să elimine azilul bisericesc în Saxonia-Anhalt",
-    "rezumat": "Formațiunea extremistă AfD urmărește interzicerea practicii prin care bisericile oferă adăpost temporar solicitanților de azil. Această formă de protecție nu are bază legală și funcționează pe baza unor acorduri informale cu autoritățile.",
-    "sursa": "France 24",
-    "regiune": "INT",
-    "link": "https://www.france24.com/en/tv-shows/focus/20261207-germany-s-far-right-afd-party-seeks-to-end-church-asylum-in-saxony-anhalt",
-    "imagine": "https://s.france24.com/media/display/d7da00a4-f23b-11f1-8383-6f4f4903fd92/w:1280/p:16x9/capture-df15f93b.jpg",
     "data": "2026-12-08T12:53:17Z"
   }
 ]
