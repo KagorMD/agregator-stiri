@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Lanțul american de restaurante TGI Fridays se lansează în România",
+    "rezumat": "Grupul elen Pax Hospitality a semnat un precontract pentru a aduce celebrul lanț american TGI Fridays pe piața din România. Aceasta este prima incursiune a brandului în țară, potrivit unor publicații din Grecia.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/tgi-fridays-in-romania_1003126.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/tgi-fridays.jpg",
+    "data": "2026-12-08T23:32:58Z"
+  },
+  {
+    "titlu": "Bărbat ajuns la Terapie Intensivă după ce a consumat carne de urs",
+    "rezumat": "Un bărbat a fost internat de urgență la Terapie Intensivă în urma unei infecții grave cu paraziți. Infecția a fost contractată după consumul unei salate care conținea carne de urs insuficient preparată.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-601067166.jpg",
+    "data": "2026-12-08T23:32:58Z"
+  },
+  {
+    "titlu": "Dezinformarea și temerile legate de criptarea online în Silicon Valley",
+    "rezumat": "Lipsa de comunicare clară a generat îngrijorări majore privind presupusa compromitere a criptării online. Amenințarea reală este însă mult mai complexă și puțin probabil să se materializeze curând.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2020/01/GettyImages-934310080.2020-01-14-16_05_45.gif?resize=1200,674",
+    "data": "2026-12-08T23:32:58Z"
+  },
+  {
     "titlu": "Microsoft renunță la migrarea automată la noul Outlook",
     "rezumat": "Gigantul tehnologic a decis să prelungească viața clasicului Outlook. Controlul asupra trecerii la noua versiune a fost predat administratorilor IT.",
     "sursa": "Ars Technica",
@@ -4470,33 +4497,6 @@
     "regiune": "MD",
     "link": "https://www.moldpres.md/rom/stiri-in-imagini",
     "imagine": "https://www.moldpres.md/getimages/0x0x0/large/moldpres-agentia-informationala-de-stat.png",
-    "data": "2026-12-08T12:53:17Z"
-  },
-  {
-    "titlu": "Noua conducere a CSM: Claudiu Drăgușin președinte, Cătălina Sîntion vicepreședintă",
-    "rezumat": "Judecătorul Marian Claudiu Drăgușin și procuroarea Cătălina Marioara Sîntion au fost aleși la conducerea Consiliului Superior al Magistraturii. Noile mandate vor intra în vigoare începând cu 7 ianuarie 2027.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/alegeri-csm/presedinte-claudiu-dragusin-judecator-2052305",
-    "imagine": "https://s1.ziareromania.ro/?mmid=432e356b3ff30179ce",
-    "data": "2026-12-08T12:53:17Z"
-  },
-  {
-    "titlu": "Nicușor Dan semnalează persistența abuzurilor instituționale la 35 de ani de la Constituție",
-    "rezumat": "Președintele a criticat existența instituțiilor care încalcă legea și a cerut o implicare mai activă a societății civile. Declarația a fost făcută în contextul marcării a 35 de ani de la adoptarea Constituției României.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/nicusor-dan-la-35-de-ani-de-la-adoptarea-constitutiei-exista-institutii-care-inca",
-    "imagine": "https://www.datocms-assets.com/43475/1796719782-live-euronews-romania-12-59-57-screenshot.png?auto=format&fit=max&w=1200",
-    "data": "2026-12-08T12:53:17Z"
-  },
-  {
-    "titlu": "Iranul amenință cu tăierea cablurilor de internet din Strâmtoarea Ormuz",
-    "rezumat": "Un oficial iranian a declarat că țara sa ar putea secționa cablurile submarine de fibră optică din Strâmtoarea Ormuz. Măsura ar putea fi aplicată ca represalii dacă blocada economică împotriva Iranului va continua.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/de-la-razboiul-petrolului-la-razboiul-internetului-iranul-ameninta-sa-taie-cablurile-submarine-din-ormuz",
-    "imagine": "https://bani.md/wp-content/uploads/2026/09/ormuz.jpg",
     "data": "2026-12-08T12:53:17Z"
   }
 ]
