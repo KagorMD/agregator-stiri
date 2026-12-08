@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Politico lansează un nou buletin informativ despre energie și climă",
+    "rezumat": "Noul buletin informativ oferă știri exclusive, analize și culise despre politicile energetice și climatice din Germania și Europa. Abonații pot înțelege și anticipa mai ușor deciziile politice strategice.",
+    "sursa": "Politico Europe",
+    "regiune": "INT",
+    "link": "https://www.politico.eu/politico-pro-energie-klima-am-morgen-newsletter-trial",
+    "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/05/12/Vertical-Cover-EK.png",
+    "data": "2026-12-08T22:33:40Z"
+  },
+  {
+    "titlu": "Barcelona a învins Manchester City în Liga Campionilor",
+    "rezumat": "FC Barcelona s-a impus pe teren propriu cu 2-1 în fața celor de la Manchester City, în etapa a șasea din Liga Campionilor. Într-o altă partidă, Bayern Munchen a fost învinsă surprinzător acasă de Slavia Praga, scor 3-5.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/liga-campionilor-fc-barcelona-manchester-city-2-1-bayern-a-primit-cinci-goluri-acasa-3-5-cu-slavia-praga-1922400209222026120023040504",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23040504/1/uefa-champions-league.jpg?width=640",
+    "data": "2026-12-08T22:33:40Z"
+  },
+  {
     "titlu": "Protest pe Etsy: Artiștii își închid magazinele din cauza inteligenței artificiale",
     "rezumat": "Micii producători își închid magazinele online pe platforma Etsy în plin sezon de cumpărături. Decizia vine ca o formă de protest față de politicile legate de inteligența artificială.",
     "sursa": "Go4it",
@@ -4479,24 +4497,6 @@
     "regiune": "RO",
     "link": "https://stirileprotv.ro/stiri/actualitate/o-fabrica-din-romania-a-fost-inchisa-dupa-un-control-al-dsvsa-ce-au-descoperit-inspectorii-in-otetul-de-vin.html",
     "imagine": "https://stirileprotv.ro/img/2025/09/22/210000/62577218.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C561%2C0%2C84&watermark=og&w=1280",
-    "data": "2026-12-08T12:53:17Z"
-  },
-  {
-    "titlu": "Guvernul Braziliei propune impozitarea giganților din sectorul tehnologic",
-    "rezumat": "Administrația președintelui Lula da Silva vizează introducerea unei taxe pentru marile companii tech. Obiectivul principal al măsurii este creșterea veniturilor la bugetul de stat și echilibrarea situației fiscale.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b17aee619-1796714214.jpg?resize=1920%2C1440",
-    "data": "2026-12-08T12:53:17Z"
-  },
-  {
-    "titlu": "Actualități privind reglementările financiare din Marea Britanie",
-    "rezumat": "Politico oferă analize și știri despre evoluțiile din sectorul financiar britanic. Secțiunea urmărește intersecția dintre politicile guvernamentale, reglementări și piața economică din UK.",
-    "sursa": "Politico Europe",
-    "regiune": "INT",
-    "link": "https://www.politico.eu/section/financial-services-uk",
-    "imagine": "https://www.politico.eu/wp-content/themes/politico/assets/images/politico-billboard.png",
     "data": "2026-12-08T12:53:17Z"
   }
 ]
