@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Bursa de Valori București a închis pe minus ședința de marți",
+    "rezumat": "Bursa de Valori București a înregistrat scăderi la ședința de marți. Valoarea totală a tranzacțiilor efectuate s-a ridicat la 60,64 milioane de lei.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/bursa-de-valori-bucuresti-a-inchis-pe-rosu-sedinta-de-marti_1003111.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/BVB.jpg",
+    "data": "2026-12-08T19:43:25Z"
+  },
+  {
+    "titlu": "Poliția britanică a descoperit rețele globale de abuzuri asupra femeilor",
+    "rezumat": "Oamenii legii din Marea Britanie au identificat sute de rețele online unde bărbații își abuzau soțiile adormite. Infractorii vindeau inclusiv înregistrări video cu aceste agresiuni.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/acc2e1d4db400922/sute-de-retele-globale-in-care-barbatii-isi-violeaza-sotiile-adormite-descoperite-de-politia-britanica.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
+    "imagine": "https://media.unimedia.info/unimedia/20261208211232/717aa020c2a11264f0e32c2796c5c73377c331d8228875c115a67a885ba0f4ff.png",
+    "data": "2026-12-08T19:43:25Z"
+  },
+  {
+    "titlu": "Cristina Gherasimov: Uniunea Europeană monitorizează cazurile de corupție din Republica Moldova",
+    "rezumat": "Vicepremierul pentru integrare europeană susține că Bruxelles-ul urmărește modul în care autoritățile de la Chișinău gestionează corupția. Se așteaptă ca instituțiile de drept să finalizeze investigațiile în instanță.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/gherasimov-scandaluri-de-coruptie-exista-peste-tot-important-este-cum-sunt-solutionate-cazurile",
+    "imagine": "https://realitatea.md/wp-content/uploads/2024/06/Cristina-Gherasimov-3-scaled.jpg",
+    "data": "2026-12-08T19:43:25Z"
+  },
+  {
+    "titlu": "Avertisment privind lipsa de specializare a profesorilor în cazurile de autism",
+    "rezumat": "Psihologul Anda Băcanu semnalează că profesorii din România nu sunt pregătiți să gestioneze comportamentele copiilor cu autism. Costurile lunare pentru terapiile necesare unui astfel de copil pot ajunge la 4.000 de lei.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/sanatate/psihologul-anda-bacanu-profesorii-realmente-vorbind-nu-au-specializarea-de-asa-natura-incat-sa-poata-sa-gestioneze-toate-comportamentele-care-apar-la-copii-diagnosticati-cu-autism-1922403908332026122123040225",
+    "imagine": "https://i0.1616.ro/media/2/2701/33588/23040225/1/whatsapp-image-2026-12-08-at-20-12-31-1.jpg?width=640",
+    "data": "2026-12-08T19:43:25Z"
+  },
+  {
+    "titlu": "Microsoft a lansat actualizări de securitate pentru sistemul de operare Windows",
+    "rezumat": "Cel mai recent pachet de securitate de la Microsoft aduce corecturi pentru numeroase vulnerabilități din Windows. De asemenea, actualizarea include noi funcționalități pentru sistemul Windows 11.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/1000045124.jpg",
+    "data": "2026-12-08T19:43:25Z"
+  },
+  {
+    "titlu": "Mark Rutte are încredere totală în administrația condusă de Donald Trump",
+    "rezumat": "Secretarul general al NATO a reacționat la posibilitatea retragerii trupelor americane din Europa. El a menționat că are deplină încredere în actuala administrație de la Washington.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/seful-nato-dupa-amenintarea-lui-trump-privind-retragerea-trupelor-sua-din-europa-am-toata-increderea-in-aceasta-administratie",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796758337277-r77ghpm07fs.jpg",
+    "data": "2026-12-08T19:43:25Z"
+  },
+  {
+    "titlu": "Studenții solicită o întrevedere cu premierul după eșecul discuțiilor cu Ministerul Educației",
+    "rezumat": "Reprezentanții studenților cer o întâlnire directă cu prim-ministrul României. Decizia vine în urma unor discuții sterile purtate cu ministrul Educației, care nu s-au soldat cu angajamente concrete.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/educatie/studentii-cer-o-intalnire-cu-premierul-dupa-discutiile-fara-rezultate-concrete-cu-ministrul-educatiei-nu-mai-acceptam-4071329",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA3JTJGMzExNDU4OF8zMTE0/NTg4X04xNi1QUk9URVNULVNUVURFTlRJ/LUxJVkUtVk9fMDA4MTIuanBnJnc9MTIw/MCZoPTYzMCZ6Yz0xJmhhc2g9ZTJjZmQy/NjJhMGZjZTgxZTU2ZTVmZWZiZDY4NTM4MGM=.thumb.jpg",
+    "data": "2026-12-08T19:43:25Z"
+  },
+  {
     "titlu": "Servere Nvidia de ultimă generație, exportate ilegal în China",
     "rezumat": "Departamentul de Justiție al SUA a pus sub acuzare un om de afaceri chinez. Acesta este suspectat că a deturnat servere performante echipate cu tehnologie Nvidia spre China, prin intermediul unei firme din Singapore, încălcând embargoul american.",
     "sursa": "Digi24",
@@ -4435,68 +4498,5 @@
     "link": "https://www.euronews.com/2026/12/08/nine-bison-hauled-to-safety-after-getting-trapped-in-polish-bog",
     "imagine": "https://images.euronews.com/articles/stories/10/02/49/79/1200x675_cmsv2_ecf28209-91e5-54c0-bb05-41b2fa676361-10024979.jpg",
     "data": "2026-12-08T11:22:38Z"
-  },
-  {
-    "titlu": "Șef bucătar ucis de un coleg în Brașov, chiar de ziua numelui",
-    "rezumat": "O crimă violentă a avut loc la un restaurant premium din Brașov, unde un bucătar-șef și-a pierdut viața. Agresorul este un coleg de la locul de muncă.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/bucatarul-sef-al-unui-restaurant-de-lux-din-brasov-ucis-de-un-coleg-chiar-de-ziua-numelui-ce-povestesc-rudele-victimei.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/08/112046/screenshot-2026-12-08-132027.png?fm=jpg&q=80&fit=crop&crop=1456%2C818%2C0%2C56&watermark=og&w=1280",
-    "data": "2026-12-08T11:22:38Z"
-  },
-  {
-    "titlu": "Tineri din Republica Moldova au lansat zece inițiative pentru valorile europene",
-    "rezumat": "Mai multe echipe de tineri au finalizat proiecte comunitare precum biblioteci vii și festivaluri locale. Inițiativele fac parte dintr-un program de pregătire pentru integrarea europeană.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/video-tinerii-transforma-comunitatile-10-initiative-pentru-valorile-europene",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/cover-6.jpg",
-    "data": "2026-12-08T11:22:38Z"
-  },
-  {
-    "titlu": "București: Doi bărbați anchetați pentru vânzarea de bilete false",
-    "rezumat": "Poliția a deschis o anchetă pe numele a doi bărbați acuzați că au înșelat opt persoane. Aceștia au vândut bilete contrafăcute la un eveniment sportiv, provocând un prejudiciu de peste 37.000 de lei.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/doi-barbati-cercetati-dupa-ce-ar-fi-vandut-bilete-false-la-o-competitie-sportiva-prejudiciul-depaseste-37-000-de-lei-21084704",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/https___www-gandul-ro_wp-content_uploads_2026_11_shutterstock_1970150425-scaled-1-1280x854-1.webp",
-    "data": "2026-12-08T11:22:38Z"
-  },
-  {
-    "titlu": "Economistul Ionuț Dumitru cere indexări raționale pentru pensii și salarii în 2027",
-    "rezumat": "Fostul președinte al Consiliului Fiscal susține că veniturile românilor ar trebui indexate în 2027, după doi ani de înghețare. El subliniază însă că aceste majorări trebuie să fie unele echibrate și sustenabile.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/economie/ionut-dumitru-pensiile-si-salariile-trebuie-indexate-in-2027-dar-cresterile-trebuie-sa-fie-rationale-explicatiile-date-de-economist-4070489",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA4JTJGMzExNzU1Ml8zMTE3/NTUyX0ptZzlORFF3Sm1oaGMyZzlPRE0z/TXpjNE9URm1aalV4TURrMU1EVTFNVFUw/WmpNME5HWmhPV0UyT0RZX3RodW1iXy5q/cGcmdz0xMjAwJmg9NjMwJnpjPTEmaGFz/aD1kMTFmYzQzN2FjMTc5MjBjODIyMzkxMGIyMmY4YzkzOA==.thumb.jpg",
-    "data": "2026-12-08T11:12:05Z"
-  },
-  {
-    "titlu": "Fost purtător de cuvânt israelian despre posibilitatea unui guvern condus de Eisenkot",
-    "rezumat": "Eylon Levi analizează într-un interviu perspectivele formării unui nou guvern condus de Eisenkot. Acesta evidențiază dificultățile majore pe care politicianul le întâmpină în obținerea sprijinului parlamentar.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/08/eisenkot-led-government-by-no-means-in-the-bag-says-former-israeli-spokesperson-eylon-levi",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/45/09/1200x675_cmsv2_91c4f0f1-ed6a-5be0-8c9f-bd2b164831f0-10024509.jpg",
-    "data": "2026-12-08T11:12:05Z"
-  },
-  {
-    "titlu": "Ce presupune preluarea a aproape o mie de solicitanți de azil de către România",
-    "rezumat": "România va prelua 949 de solicitanți de azil în schimbul contribuției financiare la mecanismul european de solidaritate. Specialiștii subliniază că aceștia nu trebuie confundați cu muncitorii străini și explică filtrele de securitate aplicate.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/securitate-si-aparare/ce-obligatii-isi-asuma-romania-prin-preluarea-a-2577286.html",
-    "imagine": "https://cdn.adh.reperio.news/image-d/d171be62-6648-4ed0-bae1-e9b76d04e866/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-08T11:12:05Z"
-  },
-  {
-    "titlu": "Cristina Gherasimov, invitată în această seară la emisiunea Rezoomat",
-    "rezumat": "Viceprim-ministra pentru Integrare Europeană este invitata emisiunii moderate de Ileana Pîrgaru. În cadrul ediției vor fi abordate subiecte de actualitate, inclusiv deschiderea ultimelor clustere de negociere.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/viceprim-ministra-pentru-integrare-europeana-cristina-gherasimov-este-invitata-emisiunii-rezoomat",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/photo_2026-12-08_13-01-54.jpg",
-    "data": "2026-12-08T11:12:05Z"
   }
 ]
