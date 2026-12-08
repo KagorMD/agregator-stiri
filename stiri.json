@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Salariul încasat de Edi Iordănescu la conducerea echipei Watford",
+    "rezumat": "Edi Iordănescu a preluat banca tehnică a echipei Watford la sfârșitul lunii noiembrie 2026. Astfel, el a devenit primul antrenor român din istoria fotbalului profesionist din Anglia.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/s-a-aflat-ce-salariu-are-edi-iordanescu-la-watford-4648311",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwNSUyRjMxMTIwMTFfMzExMjAxMV9w/cm9maW1lZGlhLTExNTc3NTI4MzIuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/YzdkZDJlYmRjMjBlZDhkNjkxZWI0MDc0YThlNjBiZDE=.thumb.jpg",
+    "data": "2026-12-08T09:22:09Z"
+  },
+  {
+    "titlu": "Poziția Chinei privind cadrul global pentru siguranța inteligenței artificiale",
+    "rezumat": "Beijingul a anunțat că susține măsurile pentru menținerea siguranței în domeniul inteligenței artificiale. Declarația vine după ce șeful Anthropic, Dario Amodei, a propus o încetinire globală a dezvoltării în acest sector, cu implicarea Chinei.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/08/china-says-it-backs-global-framework-for-ai-safety",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/48/49/1200x675_cmsv2_3a8257f2-72f1-5d50-b31b-2dced12fff6c-10024849.jpg",
+    "data": "2026-12-08T09:22:09Z"
+  },
+  {
+    "titlu": "Primele imagini spectaculoase publicate de NASA de la telescopul Roman",
+    "rezumat": "NASA a făcut publice primele fotografii capturate de telescopul spațial Roman. Instrumentul a fost lansat pe orbită la data de 30 august 2026.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/nasa-a-publicat-primele-imagini-surprinse-de-telescopul-spatial-roman-cum-arata-universul-21084603",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/934423505_1192640456611635_7301641737301951464_n-e1796720507100.jpg",
+    "data": "2026-12-08T09:22:09Z"
+  },
+  {
+    "titlu": "Lituania reafirmă sprijinul ferm pentru parcursul european al Republicii Moldova",
+    "rezumat": "Lituania își exprimă susținerea totală pentru integrarea europeană a Republicii Moldova și acordarea de asistență pentru reforme. Extinderea UE va reprezenta o prioritate majoră în timpul președinției lituaniene a Consiliului UE din 2027.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/locul-moldovei-este-in-uniunea-europeana-lituania-reafirma-sprijinul-ferm-pentru-chisinau-in-procesul-de-integrare",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/captura-de-ecran.png",
+    "data": "2026-12-08T09:22:09Z"
+  },
+  {
+    "titlu": "Așteptările românilor privind proiectul Neptun Deep și prețul carburanților",
+    "rezumat": "Majoritatea românilor speră că exploatarea gazelor din Marea Neagră va duce la scăderea facturilor la energie. În același timp, aproape jumătate dintre cetățeni pun scumpirile carburanților pe seama taxelor percepute de Guvern.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/sapte-din-zece-romani-cred-ca-gazele-din-marea-2577383.html",
+    "imagine": "https://cdn.adh.reperio.news/image-7/73455b9f-1956-47dd-bc8f-edcb73359b3d/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-08T09:22:09Z"
+  },
+  {
+    "titlu": "Probleme cu căldura în București: Termoenergetica și ELCEN își aruncă vina",
+    "rezumat": "Locuitorii din sectoarele 2 și 3 ale Capitalei se confruntă în continuare cu probleme la furnizarea agentului termic. Termoenergetica acuză ELCEN că nu a pornit turbina promisă, ceea ce a dus la parametri insuficienți în rețea.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/bucurestenii-din-doua-sectoare-continua-sa-sufere-de-frig-termoenergetica-acuza-elcen-ca-nu-a-pornit-turbina-promisa.html",
+    "imagine": "https://stirileprotv.ro/img/2026/06/04/101936/elceninquam-photos-octav-ganea.jpg?fm=jpg&q=80&fit=crop&crop=5867%2C3300%2C0%2C122&watermark=og&w=1280",
+    "data": "2026-12-08T09:22:09Z"
+  },
+  {
     "titlu": "Academia Română propune o nouă reorganizare teritorială a țării",
     "rezumat": "Academia Română analizează o nouă împărțire administrativă a României pe baza regiunilor istorice. Unul dintre scenarii prevede extinderea administrativă a Capitalei spre județul Giurgiu.",
     "sursa": "Adevărul",
@@ -4443,60 +4497,6 @@
     "regiune": "RO",
     "link": "https://www.cancan.ro/armina-a-facut-anuntul-despre-divort-la-o-luna-dupa-nunta-in-ce-conditii-l-ar-parasi-pe-marcel-maluma-21560943",
     "imagine": "https://www.cancan.ro/wp-content/uploads/2026/12/armina-marcel-maluma-1200x675.jpeg",
-    "data": "2026-12-07T08:11:29Z"
-  },
-  {
-    "titlu": "Prăbușire istorică a numărului de căsătorii în România",
-    "rezumat": "În anul 2024, în România s-au înregistrat sub 100.000 de căsătorii, în premieră absolută în afara perioadei pandemice. Specialiștii avertizează că această tendință de scădere va continua și în viitor.",
-    "sursa": "Contributors",
-    "regiune": "RO",
-    "link": "https://www.contributors.ro/casatoria-la-romani-mai-rar-mai-tarziu-mai-putin-sub-100-000-iar-declinul-abia-incepe/",
-    "imagine": "https://www.contributors.ro/wp-content/uploads/2026/12/1-2.png",
-    "data": "2026-12-07T08:11:29Z"
-  },
-  {
-    "titlu": "Primul magazin pop-up DJI s-a deschis în Capitală",
-    "rezumat": "Brandul DJI a inaugurat primul său magazin de tip pop-up din România, situat în centrul comercial AFI Cotroceni. Spațiul oferă publicului pasionat de tehnologie o gamă variată de drone, camere și echipamente audio.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stil-de-viata/tehnologie/dji-deschide-primul-pop-up-store-din-romania-in-2577053.html",
-    "imagine": "https://cdn.adh.reperio.news/image-4/4b586aea-9835-46f9-9a24-90a6436e0704/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&file=image.jpeg",
-    "data": "2026-12-07T08:11:29Z"
-  },
-  {
-    "titlu": "Brazilia a inaugurat un brad gigant de Crăciun la Rio de Janeiro",
-    "rezumat": "Un brad de Crăciun înalt de 80 de metri, iluminat de peste 2,3 milioane de leduri, a fost dezvelit pe plaja Botafogo din Rio de Janeiro. Spectacolul a inclus și un foc de artificii care marchează debutul sezonului festiv.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/video/2026/12/07/brazil-rio-de-janeiro-unveils-giant-80-metre-christmas-tree-on-botafogo-beach",
-    "imagine": "",
-    "data": "2026-12-07T08:11:29Z"
-  },
-  {
-    "titlu": "România respinge ferm pretențiile teritoriale ale Rusiei",
-    "rezumat": "Ministerul Afacerilor Externe a subliniat că Bucureștiul respinge orice încercare a Moscovei de a impune din nou sfere de influență. Oficialii români au catalogat drept inacceptabile solicitările recente adresate NATO.",
-    "sursa": "HotNews",
-    "regiune": "RO",
-    "link": "https://hotnews.ro/solicitarile-rusiei-sunt-inacceptabile-romania-raspunde-revendicarilor-kremlinului-care-vizeaza-direct-tara-noastra-2424255",
-    "imagine": "",
-    "data": "2026-12-07T08:11:29Z"
-  },
-  {
-    "titlu": "Vânzările globale de armament au atins un nivel record",
-    "rezumat": "Veniturile celor mai mari 100 de producători de armament au ajuns la 766 de miliarde de dolari în 2025. Creșterea este stimulată de conflictele internaționale și de majorarea bugetelor de apărare în Europa.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/vanzarile-globale-de-armament-au-atins-un-nou-record-766-de-miliarde-de-dolari-crestere-alimentata-de-tarile-europene-4068277",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjMl/MkYwOCUyRjAyJTJGMTc3NTMwM18xNzc1/MzAzX211bml0aWUtZGUtcmF6Ym9pLmpw/ZyZoYXNoPWU0MWNhYmYxMGM4OTc2YzhlNDI3OGM3YjEzZTMwN2Uy.jpg",
-    "data": "2026-12-07T08:11:29Z"
-  },
-  {
-    "titlu": "Mii de oameni au alergat îmbrăcați în Moș Crăciun la Liverpool",
-    "rezumat": "Aproximativ 13.000 de persoane au participat la ediția din acest an a cursei tradiționale Santa Dash din Liverpool. Evenimentul a stabilit un nou record de participare și a adunat numeroși amatori de mișcare în costume festive.",
-    "sursa": "Realitatea.net",
-    "regiune": "RO",
-    "link": "https://www.realitatea.net/stiri/extern/record-inedit-13000-de-oameni-au-alergat-deghizati-in-mos-craciun-pe-strazile-din-liverpool-video-zpmxfy",
-    "imagine": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/12/cursa-mos-craciun-liverpool-2026-sursa-foto-captura-ecran-no-comment-tvyoutube-9OEALL.webp",
     "data": "2026-12-07T08:11:29Z"
   }
 ]
