@@ -62,7 +62,12 @@ SURSE_PAGINI = [
     {"nume": "Sky News", "url": "https://news.sky.com/world", "regiune": "INT"},
     {"nume": "Politico Europe", "url": "https://www.politico.eu/", "regiune": "INT"},
     {"nume": "CNBC World", "url": "https://www.cnbc.com/world/", "regiune": "INT"},
-    {"nume": "The Verge", "url": "https://www.theverge.com/tech", "regiune": "INT"},
+    {"nume": "TechCrunch", "url": "https://techcrunch.com/", "regiune": "INT"},
+    {"nume": "Ars Technica", "url": "https://arstechnica.com/", "regiune": "INT"},
+    {"nume": "Engadget", "url": "https://www.engadget.com/", "regiune": "INT"},
+    {"nume": "Engadget", "url": "https://www.engadget.com/", "regiune": "INT"},
+    {"nume": "ZDNET", "url": "https://www.zdnet.com/", "regiune": "INT"},
+    {"nume": "MIT Tech Review", "url": "https://www.technologyreview.com/", "regiune": "INT"},
 ]
 
 FISIER_STIRI = "stiri.json"
