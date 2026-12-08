@@ -6,8 +6,8 @@ import re
 import time
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
-import urllib.request
 from urllib.parse import urljoin, urlparse
+from curl_cffi import requests as cffi_requests
 from google import genai
 
 FUS_SITE = ZoneInfo("Europe/Chisinau")
@@ -62,8 +62,8 @@ FISIER_STIRI = "stiri.json"
 FISIER_HTML = "index.html"
 MAX_STIRI = 500
 MAX_STIRI_SSR = 24
-MAX_STIRI_PER_RULARE = 10
-MAX_SURSE_VERIFICATE = 30
+MAX_STIRI_PER_RULARE = 15
+MAX_SURSE_VERIFICATE = len(SURSE_PAGINI)
 
 MODELE_GEMINI = [
     "gemini-3.5-flash-lite",
@@ -216,20 +216,25 @@ def proceseaza_lot_ai(articole_brute):
     print("    [FALLBACK] Niciun model nu a răspuns pentru lot; păstrez titlurile și descrierile extrase.")
     return [(item["titlu_curat"], item["rezumat_fb"]) for item in pregătite]
 
-def descarca_html(url, max_bytes=300000):
+def descarca_html(url, max_bytes=400000):
     if not este_url_sigur(url):
         return ""
     try:
-        req = urllib.request.Request(
+        resp = cffi_requests.get(
             url,
+            impersonate="chrome",
+            timeout=10,
             headers={
-                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-                "Accept-Language": "ro-RO,ro;q=0.9,en;q=0.8"
-            }
+                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+                "Accept-Language": "ro-RO,ro;q=0.9,en;q=0.8",
+            },
         )
-        with urllib.request.urlopen(req, timeout=6) as resp:
-            return resp.read(max_bytes).decode("utf-8", errors="ignore")
-    except Exception:
+        if resp.status_code == 200:
+            return resp.text[:max_bytes]
+        print(f"    [HTTP {resp.status_code}] {url}")
+        return ""
+    except Exception as e:
+        print(f"    [ERR] {url} -> {type(e).__name__}: {e}")
         return ""
 
 CUVINTE_EXCLUDE_URL = [
@@ -440,9 +445,9 @@ def injecteaza_in_index_html(toate_stirile, data_actualizare):
 
 def actualizeaza_sitemap(data_iso):
     continut_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="[http://www.sitemaps.org/schemas/sitemap/0.9](http://www.sitemaps.org/schemas/sitemap/0.9)">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>[https://musteata.com/](https://musteata.com/)</loc>
+    <loc>https://musteata.com/</loc>
     <lastmod>{data_iso}</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
