@@ -1,5 +1,131 @@
 [
   {
+    "titlu": "Termoenergetica și ELCEN, la cuțite din cauza agentului termic",
+    "rezumat": "Termoenergetica acuză ELCEN că livrează agent termic la parametri insuficienți. Această situație a afectat grav mai multe locuințe și trei spitale din Capitală.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/termoenergetica-explicatii-acuzatii-elcen-lipsa-caldurii-spitale-bucuresti-21084848",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/termoenergetica-vine-cu-explicatii-dupa-ce-elcen-a-acuzat-compania-pentru-frigul-din-casele-bucurestenilor-si-lipsa-caldurii-din-spitalele-din-sectoarele-2-si-32-scaled.jpg",
+    "data": "2026-12-08T13:43:25Z"
+  },
+  {
+    "titlu": "Buletin informativ despre influența politică și lobby în Uniunea Europeană",
+    "rezumat": "O publicație săptămânală analizează strategiile de campanie, activitățile de lobby și influența politică la nivelul Uniunii Europene.",
+    "sursa": "Politico Europe",
+    "regiune": "INT",
+    "link": "https://www.politico.eu/newsletter/politico-eu-influence",
+    "imagine": "https://www.politico.eu/wp-content/uploads/2025/02/04/EU-Influence.png",
+    "data": "2026-12-08T13:43:25Z"
+  },
+  {
+    "titlu": "Spectacolul „Mowgli” se joacă timp de trei seri la Chișinău",
+    "rezumat": "Teatrul „Eugène Ionesco” găzduiește spectacolul „Mowgli”, o adaptare scenică după celebra operă a lui Rudyard Kipling. Reprezentațiile beneficiază și de supratitrare în limba engleză și rusă.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/mowgli-o-aventura-in-inima-junglei-spectacolul-va-fi-prezentat-in-trei-seri-la-teatrul-eugene-ionesco",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/spectacol-mowgli.jpg",
+    "data": "2026-12-08T13:43:25Z"
+  },
+  {
+    "titlu": "Iranul declară zi nelucrătoare pentru economisirea energiei",
+    "rezumat": "Autoritățile din Iran au decretat miercuri zi liberă la nivel național pentru a reduce consumul de combustibil și a preveni răspândirea gripei. Măsura vine în contextul riscurilor de penurie generate de conflictul din Orientul Mijlociu.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/zi-libera-in-iran-autoritatile-de-la-teheran-declara-miercuri-zi-nelucratoare-pentru-a-economisi-combustibil_1002982.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/03/iran-teheran-2543565.jpg",
+    "data": "2026-12-08T13:43:25Z"
+  },
+  {
+    "titlu": "Marea Britanie interzice rețelele sociale pentru minorii sub 16 ani",
+    "rezumat": "Guvernul britanic va aplica o interdicție privind accesul minorilor la rețelele sociale începând din mai 2027. Platformele care nu se conformează riscă amenzi uriașe de până la 10% din veniturile globale.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/10/reuters_6ad9b938-1792653624.jpg?resize=1920%2C1440",
+    "data": "2026-12-08T13:43:25Z"
+  },
+  {
+    "titlu": "Victorie istorică pentru Mitropolia Basarabiei la Curtea Supremă",
+    "rezumat": "După 16 ani de procese, Curtea Supremă de Justiție a respins recursul structurii subordonate Moscovei. Decizia anulează contractele care ofereau privilegii discriminatorii mitropoliei pro-ruse.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/mihai-isac-umbra-moscovei-peste-altarele-basarabiei-sau-cum-o-nedreptate-istorica-poate-fi-indreptata",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796737013634-yybf47a6qh.jpg",
+    "data": "2026-12-08T13:43:25Z"
+  },
+  {
+    "titlu": "Acordul secret dintre Nvidia și Beijing a ajutat laboratoarele chineze",
+    "rezumat": "Dezvoltatorii modelului DeepSeek au utilizat o tehnologie obținută printr-o înțelegere secretă între Nvidia și autoritățile chineze. Această colaborare a facilitat antrenarea unor sisteme avansate de inteligență artificială în 2024.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
+    "data": "2026-12-08T13:43:25Z"
+  },
+  {
+    "titlu": "Crimă între angajații unui restaurant din județul Brașov",
+    "rezumat": "Un ajutor de bucătar în vârstă de 42 de ani a fost arestat preventiv după ce și-a înjunghiat șeful. Tragedia a avut loc în urma unui conflict spontan izbucnit într-un local din Săcele.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/crima-intre-bucatari-intr-un-restaurant-brasov-un-barbat-si-a-injunghiat-mortal-seful-4070785",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA0dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjIl/MkYwMiUyRjA2JTJGMTQ1NjI1N18xNDU2/MjU3X2NyaW1hLXBvbGl0aWUtY2FwdHVy/YS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD04OTM3ZjU4NTRkMzMxMWM2Y2M4M2Y1Y2JlZjY3ZGRhOQ==.thumb.jpg",
+    "data": "2026-12-08T13:43:25Z"
+  },
+  {
+    "titlu": "Claudiu Manda îi ia apărarea vicepremierului Marian Neacșu",
+    "rezumat": "Secretarul general al PSD susține că Marian Neacșu trebuie să rămână în Guvern, considerându-l un profesionist. Manda a evitat să spună dacă vicepremierul știa de introducerea taxelor locale prin ordonanță de urgență.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/claudiu-manda-intrebat-certitudinea-marian-neacsu-stia-indexarea-taxelor-locale-stiu-certitudini-domnul-neacsu-ramana-guvern-e-profesionist-psd-incredere-1922402208052026121523039308",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23039308/2/neacsumanda.jpg?width=640",
+    "data": "2026-12-08T13:43:25Z"
+  },
+  {
+    "titlu": "Albumul legendar Pink Floyd atinge un record istoric",
+    "rezumat": "Materialul discografic „The Dark Side of the Moon” a devenit primul album din istorie care adună 1000 de săptămâni în clasamentul Billboard 200. Performanța vine la mai bine de cinci decenii de la lansare.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/muzica-si-filme/record-pentru-trupa-pink-floyd-albumul-the-dark-side-of-the-moon-scrie-istorie-la-peste-cinci-decenii-de-la-aparitie-19290981",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/pink-floyd-the-dark-side-of-the-moon-1200x820-1.jpg",
+    "data": "2026-12-08T13:43:25Z"
+  },
+  {
+    "titlu": "Primarul din New York propune impozite mai mari pentru bogați",
+    "rezumat": "Edilul a anunțat un plan de majorare a taxelor pentru corporații și contribuabilii înstăriți. Măsura vizează atragerea a peste 8 miliarde de dolari anual pentru combaterea costului ridicat al vieții.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/21816f9dc9d19a46/primarul-new-yorkului-vrea-sa-creasca-impozitele-pentru-bogati-ce-plan-are-pentru-banii-colectati-in-plus.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
+    "imagine": "https://media.unimedia.info/unimedia/20261208151236/a899cc01809ff1b36d84bb5d8f24e81c5f878b7b939072d25c78a547d4e6b054.png",
+    "data": "2026-12-08T13:43:25Z"
+  },
+  {
+    "titlu": "Telescopul Roman al NASA dezvăluie imagini spectaculoase din cosmos",
+    "rezumat": "Noul instrument astronomic a început să transmită imagini impresionante din univers. Descoperirile oferă o perspectivă inedită asupra minunilor galactice și a vastității spațiului.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg",
+    "data": "2026-12-08T13:43:25Z"
+  },
+  {
+    "titlu": "Cele mai bune ceasuri inteligente pentru măsurarea tensiunii arteriale",
+    "rezumat": "Un set de modele populare de ceasuri cu funcție de monitorizare a tensiunii au fost testate riguros. Evaluarea a ținut cont de cercetările medicale actuale și de recomandările oficiale.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/article/best-blood-pressure-watch",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc06429_4e2c2d.jpg",
+    "data": "2026-12-08T13:43:25Z"
+  },
+  {
+    "titlu": "Topul celor mai performante tablete cu ecran E Ink",
+    "rezumat": "Specialiștii au realizat o selecție a celor mai bune dispozitive dedicate cititului și scrisului. Aceste tablete oferă o experiență optimizată pentru utilizatorii pasionați de lectură digitală.",
+    "sursa": "Engadget",
+    "regiune": "INT",
+    "link": "https://www.engadget.com/mobile/tablets/best-e-ink-tablet-130037939.html",
+    "imagine": "https://www.engadget.com/engadget/best-e-ink-tablet-130037939/1ccb20d0-d75d-11f0-aeff-61a83ba6683c.jpg",
+    "data": "2026-12-08T13:43:25Z"
+  },
+  {
     "titlu": "Cele mai noi tendințe și recenzii pentru tehnologia din locuință",
     "rezumat": "Platforma oferă noutăți și analize detaliate despre dispozitive smart, sisteme home theater și tehnologie dedicată bucătăriei.",
     "sursa": "Engadget",
@@ -4372,131 +4498,5 @@
     "link": "https://www.euronews.com/2026/12/07/black-sea-is-now-a-theatre-of-military-activity-bulgarian-foreign-minister-tells-euronews",
     "imagine": "https://images.euronews.com/articles/stories/10/02/22/44/1200x675_cmsv2_e5cdbaff-ebd0-5f9a-99fb-1962dcff8404-10022244.jpg",
     "data": "2026-12-07T14:42:36Z"
-  },
-  {
-    "titlu": "Criminalul din Olt, trimis în judecată pentru uciderea iubitei",
-    "rezumat": "Bărbatul care și-a ucis iubita de 28 de ani și i-a ascuns trupul într-o valiză aruncată în râul Olt a fost trimis în judecată. Procurorii au finalizat ancheta și au stabilit circumstanțele comiterii faptei.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/crima-valcea-tanara-valiza-olt-iubit-trimis-in-judecata-21084041",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/https___www-gandul-ro_wp-content_uploads_2026_10_befunky-collage-2026-10-07t185622-426-1280x689-1.webp",
-    "data": "2026-12-07T14:32:16Z"
-  },
-  {
-    "titlu": "Afacere ilegală cu tutun de 1,4 milioane lei descoperită în Olt",
-    "rezumat": "Doi bărbați sunt cercetați după ce au vândut ilegal 6.000 de colete cu tutun prin intermediul unei platforme online. În urma perchezițiilor dintr-un depozit din Caracal, polițiștii au ridicat 1,5 tone de tutun.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/afacere-ilegala-in-judetul-olt-doi-barbati-au-vandut-ilegal-6-000-de-colete-de-1-4-milioane-de-lei.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/07/140852/frunze-de-tutun-getty.jpg?fm=jpg&q=80&fit=crop&crop=2121%2C1193%2C0%2C44&watermark=og&w=1280",
-    "data": "2026-12-07T14:32:16Z"
-  },
-  {
-    "titlu": "Malaezia a început repatrierea a mii de migranți din Myanmar",
-    "rezumat": "Aproximativ 1.450 de cetățeni din Myanmar s-au îmbarcat pe nave militare în Malaezia pentru a fi repatriați. Decizia a stârnit îngrijorarea organizațiilor pentru drepturile omului, din cauza riscurilor la care aceștia se expun întorcându-se într-o țară sfâșiată de război.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/07/malaysia-begins-repatriating-myanmar-migrants-aboard-naval-vessels",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/33/39/1200x675_cmsv2_0ad842ac-d896-531f-aa8b-d9c6a1eaf265-10023339.jpg",
-    "data": "2026-12-07T14:32:16Z"
-  },
-  {
-    "titlu": "Cauza probabilă a incendiului de la Hotelul Alpin din Poiana Brașov",
-    "rezumat": "Incendiul puternic care a afectat luna trecută Hotelul Alpin din Poiana Brașov a fost provocat, cel mai probabil, de un cablu electric defect sau cu izolația deteriorată. Aceasta este concluzia preliminară a procurorilor care instrumentează dosarul.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/parchetul-a-anuntat-cauza-probabila-a-izbucnirii-incendiului-de-la-hotelul-alpin-din-poiana-brasov-4069141",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjIyJTJGMzA4MjAwOV8zMDgy/MDA5X0lOU1RBTlRfUE9JQU5BX0JSQVNP/Vl9JTkNFTkRJVV9BTFBJTl8wNl9JTlFV/QU1fUGhvdG9zX0FsZXhfTmljb2RpbS5q/cGcmdz0xMjAwJmg9NjMwJnpjPTEmaGFz/aD05ZGE4MWYzNDIwOWZmZDEzMTVhZDU5Mjg5NzE0YWFkNg==.thumb.jpg",
-    "data": "2026-12-07T14:32:16Z"
-  },
-  {
-    "titlu": "Prețurile mari la energie alungă investitorii din România, avertizează șeful E.ON",
-    "rezumat": "Prețurile ridicate la energie descurajează sosirea marilor investitori în România și determină companiile deja existente să își relocheze afacerile pe piețe mai ieftine. Semnalul de alarmă a fost tras de Volker Raffel, CEO al E.ON România și președinte al federației ACUE, în cadrul unui eveniment de specialitate.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/marii-investitori-ocolesc-romania-cei-care-sunt-aici-isi-muta-afacerile-din-cauza-cresterii-alarmante-ale-preturilor-la-energie-seful-e-on-romania_1002608.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/romania-energie-europa-43567.jpg",
-    "data": "2026-12-07T14:22:18Z"
-  },
-  {
-    "titlu": "Trei cutremure au fost înregistrate în România în doar cinci ore",
-    "rezumat": "Trei seisme s-au produs în zonele Vrancea și Bacău pe parcursul nopții și dimineții de luni. Aparatele Institutului Național de Fizică a Pământului au monitorizat întregul episod seismic, care a durat aproape cinci ore.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/cutremure-romania/trei-seisme-vrancea-bacau-mai-putin-5-ore-2052111",
-    "imagine": "https://s2.ziareromania.ro/?mmid=7018c56b3fa482bf65",
-    "data": "2026-12-07T14:22:18Z"
-  },
-  {
-    "titlu": "Avertismentele de călătorie pentru Moldova de sărbători sunt generale",
-    "rezumat": "MAEIE precizează că alertele de securitate emise de unele state pentru perioada sărbătorilor au caracter general. Între timp, autoritățile de la Chișinău au implementat măsuri sporite pentru menținerea ordinii publice.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/mai-multe-state-recomanda-prudenta-cetatenilor-care-vin-in-republica-moldova-de-sarbatori-ce-spun-autoritatilor",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/targ.png",
-    "data": "2026-12-07T14:12:24Z"
-  },
-  {
-    "titlu": "Noi kilometri de autostradă ar putea fi deschiși anul acesta",
-    "rezumat": "Șoferii care circulă spre Moldova ar putea circula pe un nou tronson din Autostrada A7 încă din perioada sărbătorilor de iarnă. Această deschidere va reduce semnificativ timpul petrecut în trafic pe rutele principale.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/inca-30-de-kilometri-de-autostrada-ar-putea-fi-gata-pana-la-finalul-anului-va-lega-doua-orase-importante.html",
-    "imagine": "https://stirileprotv.ro/img/2026/08/25/153905/autostrada-moldovei-2.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-07T14:12:24Z"
-  },
-  {
-    "titlu": "Angajații Mercedes acceptă ore suplimentare neplătite pentru salvarea fabricilor",
-    "rezumat": "Salariații constructorului german Mercedes-Benz au decis să lucreze în plus 2,5 ore pe săptămână fără remunerație suplimentară. Măsura a fost luată pentru a preveni închiderea unităților de producție din Germania.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/angajatii-mercedes-au-acceptat-sa-lucreze-mai-multe-ore-in-plus-fara-plata-pentru-a-evita-inchiderea-fabricilor-din-germania-21083771",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/cars-with-open-hoods-on-assembly-line-2026-09-21-20-06-09-utc-scaled.jpg",
-    "data": "2026-12-07T14:12:24Z"
-  },
-  {
-    "titlu": "Măsuri de prevenire a unei noi crize ecologice pe Nistru",
-    "rezumat": "ONU recomandă măsuri urgente, inclusiv rezerve de apă și monitorizarea permanentă, în urma poluării râului Nistru. Pentru implementarea acestora, Republica Moldova are nevoie de aproape 6 milioane de euro.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/moldova-are-nevoie-de-aproape-6-milioane-de-euro-pentru-a-preveni-o-noua-criza-pe-nistru",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/03/poluare-nistru.png",
-    "data": "2026-12-07T14:02:16Z"
-  },
-  {
-    "titlu": "Cele mai interesante maratoane europene pentru vacanțe active în 2027",
-    "rezumat": "Tot mai mulți călători își aleg destinațiile de vacanță în funcție de competițiile de alergare. Această tendință combină turismul cu pasiunea pentru maratoane și evenimente de anvergură.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/07/fancy-a-european-racecation-in-2027-here-are-the-marathons-and-running-events-worth-travel",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/36/59/1200x675_cmsv2_bfa71794-ecd8-5137-819c-a961042375b4-10023659.jpg",
-    "data": "2026-12-07T14:02:16Z"
-  },
-  {
-    "titlu": "Amenzi uriașe pentru firmele care asigură masa elevilor în Galați",
-    "rezumat": "Operatorii economici care furnizează hrană pentru școlile din Galați au fost sancționați cu peste 234.000 de lei. Neregulile au fost descoperite în cadrul programului național „Masă sănătoasă”.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/firmele-care-asigura-masa-elevilor-in-galati-au-primit-amenzi-de-peste-234-000-de-lei-ce-nereguli-au-fost-gasite.html",
-    "imagine": "https://stirileprotv.ro/img/2026/09/07/123415/id256659-inquam-photos-casian-mitu.jpg?fm=jpg&q=80&fit=crop&crop=8192%2C4613%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-07T14:02:16Z"
-  },
-  {
-    "titlu": "Ultimele evoluții și informații despre conflictul din Orientul Mijlociu",
-    "rezumat": "Platforma oferă acoperire extinsă, imagini video, fotografii și interviuri exclusive privind conflictul actual dintre Israel și Iran. Urmăriți cele mai recent actualizate informații de pe front.",
-    "sursa": "Libertatea",
-    "regiune": "RO",
-    "link": "https://www.libertatea.ro/subiect/razboi-israel-iran",
-    "imagine": "https://images.libertatea.ro/1/2EVk9mVaHR0cHM6Ly9pbWFnZXMubGliZXJ0YXRlYS5yby8xL2F4Z2s5bEVhSFIwY0hNNkx5OWhjM05sZEhNdWJHbGlaWEowWVhSbFlTNXlieTloYzNObGRITXZhVzFoWjJWekwyeHBZbVZ5ZEdGMFpXRXRiM0JsYmkxbmNtRndhQzVxY0dlUmt3WE5CTEROQXFQZUFBR2hNUVGRkwXNBLDNAqPeAAKhMAKhMQQ",
-    "data": "2026-12-07T14:02:16Z"
-  },
-  {
-    "titlu": "Ministerul Finanțelor s-a împrumutat cu peste un miliard de lei",
-    "rezumat": "Ministerul Finanțelor a atras de la bănci suma de 1,024 miliarde de lei prin intermediul a două emisiuni de obligațiuni de stat. Tranzacția a fost realizată prin titluri de tip benchmark cu scadențe pe termen mediu și lung.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/inca-un-imprumut-al-romaniei-finantele-au-luat-peste-un-miliarde-de-lei-de-la-banci-date-7-decembrie-2026_1002586.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/09/finante_minister_78023500.jpg",
-    "data": "2026-12-07T14:02:16Z"
   }
 ]
