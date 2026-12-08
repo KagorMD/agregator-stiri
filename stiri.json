@@ -1,12 +1,84 @@
 [
   {
-    "titlu": "Alphabet și DoorDash extind serviciile de livrare cu drone în SUA",
-    "rezumat": "Compania Wing, deținută de Alphabet, și DoorDash își extind parteneriatul privind livrările cu drone. Cele două companii intenționează să lanseze acest serviciu în 50 de comunități din 10 mari zone metropolitane americane până în anul 2027.",
+    "titlu": "Igor Grosu cere anchetă riguroasă în cazul corupției din Armată",
+    "rezumat": "Președintele Parlamentului solicită investigarea completă a schemelor de corupție de zeci de milioane de lei din Armata Națională. El subliniază că nicio persoană nu trebuie protejată, indiferent de funcție.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/igor-grosu-dupa-scandalul-de-coruptie-de-zeci-de-milioane-de-lei-din-armata-nimeni-nu-trebuie-protejat",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/mycollages-2026-12-08_15-58-32.jpg",
+    "data": "2026-12-08T15:43:34Z"
+  },
+  {
+    "titlu": "Kelemen Hunor: Nu am mai discutat cu premierul din octombrie",
+    "rezumat": "Liderul UDMR a dezvăluit că nu a mai purtat nicio discuție cu premierul Luca Niculescu de la preluarea mandatului acestuia. Ultima conversație a avut loc în perioada învestirii Guvernului.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/kelemen-hunor-nu-am-mai-vorbit-cu-premierul-luca-niculescu-din-octombrie-cum-este-relatia-cu-sorin-grindeanu-si-nicusor-dan-4071055",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjE5JTJGMzAyMDEyN18zMDIw/MTI3X2tlbGVtZW4taHVub3ItbHVjYS1u/aWN1bGVzY3UuanBnJnc9MTIwMCZoPTYz/MCZ6Yz0xJmhhc2g9NWFiYzYxNzY5ZWVjYTI5OTQ3YzI2ODVlYjYyZDYwZTQ=.thumb.jpg",
+    "data": "2026-12-08T15:43:34Z"
+  },
+  {
+    "titlu": "Noi măsuri pentru extinderea monitorizării electronice a agresorilor",
+    "rezumat": "Comisia parlamentară a adoptat un raport favorabil pentru extinderea brățărilor electronice de monitorizare. Proiectul prevede ca acestea să devină obligatorii pentru ordinele de protecție și cele provizorii.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/gorghiu-extindem-monitorizarea-electronica-a-agresorilor-cand-un-ordin-de-protectie-ii-impune-agresorului-sa-pastreze-distanta-fata-de-victima-bratara-electronica-trebuie-sa-devina-regula-1922403808372026121723039652",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23039652/1/939598671-1662169678724518-7805251635697377470-n.jpg?width=640",
+    "data": "2026-12-08T15:43:34Z"
+  },
+  {
+    "titlu": "Detalii cutremurătoare despre uciderea bucătarului Nicu Brăgea la Săcele",
+    "rezumat": "Camerele de supraveghere au surprins momentul în care chef-ul a fost înjunghiat mortal de ajutorul său. Atacul s-a petrecut chiar în fața soției victimei, de ziua numelui.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/momentul-in-care-a-fost-ucis-chef-nicu-bragea-2577526.html",
+    "imagine": "https://cdn.adh.reperio.news/image-8/85ee13f1-eeb2-4f77-83ce-ff0e8dd1bb5f/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0.065%252C0.035%252C0.86%252C0.843",
+    "data": "2026-12-08T15:43:34Z"
+  },
+  {
+    "titlu": "Doi adolescenți din Strășeni sunt căutați de aproape o lună",
+    "rezumat": "Poliția caută doi minori de 14 și 15 ani din satul Țigănești, care au dispărut de acasă în luna noiembrie. Cei doi au fost văzuți ultima oară în Chișinău.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/4328dd46840ffbc8/doi-copii-din-tiganesti-de-14-si-15-ani-de-negasit-aproape-o-luna-dupa-ce-au-plecat-de-acasa-ar-fi-fost-vazuti-ultima-data-in-capitala.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
+    "imagine": "https://media.unimedia.info/unimedia/20261208171224/97ca341599adb4bdc567034a3d5a212e82a288809226551b13f62129ba15ff89.jpg",
+    "data": "2026-12-08T15:43:34Z"
+  },
+  {
+    "titlu": "Livrarea cu drona devine o tendință majoră în Statele Unite",
+    "rezumat": "Companiile Wing și DoorDash își extind parteneriatul pentru livrările cu drona. Serviciul va fi lansat în 2027 în 50 de comunități din zece mari zone metropolitane americane.",
     "sursa": "TechCrunch",
     "regiune": "INT",
     "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream",
     "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Wing-DoorDash-02.jpg?resize=1200,801",
-    "data": "2026-12-08T15:33:27Z"
+    "data": "2026-12-08T15:43:34Z"
+  },
+  {
+    "titlu": "Amenzi de peste două milioane de lei în urma controalelor la transportatori",
+    "rezumat": "Inspecția Muncii a verificat aproape 800 de firme de transport și a aplicat sancțiuni masive. Ministrul Muncii a cerut măsuri stricte pentru respectarea legislației.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/inspectia-muncii-a-verificat-aproape-800-de-transportatori-21084963",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/manole.png",
+    "data": "2026-12-08T15:43:34Z"
+  },
+  {
+    "titlu": "Parlamentul propune eliminarea contribuției CASS pentru mame și veterani",
+    "rezumat": "Comisia pentru Sănătate a votat eliminarea CASS de 10% pentru mamele aflate în concediu maternal și veterani. Măsura vizează mai multe categorii sociale defavorizate.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/vot-in-parlament-fara-contributii-la-cass-pentru-mai-multe-categorii-de-romani-tinerele-mame-si-veteranii-printre-scutiti_1003022.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/calcul-bani-taxe-567876543.jpg",
+    "data": "2026-12-08T15:43:34Z"
+  },
+  {
+    "titlu": "Produccătorul auto Lucid își mută accentul pe reducerea costurilor",
+    "rezumat": "După ce s-a concentrat pe eficiență și autonomie, compania Lucid urmărește acum optimizarea costurilor de producție. Noua platformă a constructorului va prioritiza accesibilitatea financiară.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM261203_DSGNTechDay-2.jpg",
+    "data": "2026-12-08T15:43:34Z"
   },
   {
     "titlu": "Fostul primar din Beleți-Negrești, condamnat definitiv la închisoare cu executare",
@@ -33,15 +105,6 @@
     "regiune": "RO",
     "link": "https://spotmedia.ro/stiri/eveniment/niculescu-a-cerut-secretariatului-general-al-guvernului-sa-nu-trimita-la-monitorul-oficial-ordonanta-care-prevede-indexarea-taxelor-locale",
     "imagine": "https://spotmedia.ro/wp-content/uploads/2026/10/Luca-Niculescu-2_INQUAM_Photos_Octav_Ganea-scaled.jpg",
-    "data": "2026-12-08T15:33:27Z"
-  },
-  {
-    "titlu": "Noua platformă Lucid se concentrează pe reducerea costurilor de producție",
-    "rezumat": "Producătorul de vehicule electrice Lucid își reorientează strategia prin lansarea unei noi platforme axate pe eficientizarea costurilor. După ce a priorizat performanța și autonomia, compania își propune acum să optimizeze procesul de fabricație.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM261203_DSGNTechDay-2.jpg",
     "data": "2026-12-08T15:33:27Z"
   },
   {
@@ -4435,68 +4498,5 @@
     "link": "https://www.digi24.ro/stiri/actualitate/politica/premierul-anunta-programe-de-sprijin-din-2027-pentru-romanii-din-diaspora-care-vor-sa-investeasca-in-romania-4069673",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA3JTJGMzExNDk0OV8zMTE0/OTQ5X1NjcmVlbnNob3QtMjAyNi0xMi0w/Ny0yMDU2NTMucG5nJnc9MTIwMCZoPTYz/MCZ6Yz0xJmhhc2g9ZGZiZDU3ZWUyMjEzY2E4Y2ZlMTc4NDU3N2ZlMDc4MmM=.thumb.jpg",
     "data": "2026-12-07T19:41:59Z"
-  },
-  {
-    "titlu": "Zeci de mii de solicitări la ambulanță într-o singură săptămână",
-    "rezumat": "Centrul Național de Asistență Medicală Urgentă a înregistrat peste 14.700 de apeluri la ambulanță la sfârșitul lunii noiembrie și începutul lunii decembrie. Peste 6.000 de pacienți, inclusiv copii, au fost transportați de urgență la spital.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/infarcturi-avc-uri-si-accidente-rutiere-bilantul-interventiilor-ambulantei-intr-o-saptamana",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/ambulanta.jpg",
-    "data": "2026-12-07T19:41:59Z"
-  },
-  {
-    "titlu": "Manchester City riscă o anchetă din partea autorităților britanice",
-    "rezumat": "Gruparea Manchester City ar putea fi investigată de un organism de reglementare din Regatul Unit. Cazul readuce în discuție și vechi înțelegeri financiare cu UEFA.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/07/manchester-citys-circle-of-trust-could-face-investigation-from-uk-regulator",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/42/20/1200x675_cmsv2_02501679-9b30-505a-964d-a0cd41fcce8a-10024220.jpg",
-    "data": "2026-12-07T19:34:42Z"
-  },
-  {
-    "titlu": "Gesturi fasciste în tribune după golul strănepotului lui Mussolini în Serie A",
-    "rezumat": "Meciul dintre Lazio și Atalanta a fost marcat de controverse după ce Romano Floriani Mussolini a marcat un gol. Suporterii gazdelor au avut comportamente extremiste în tribune.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/controverse-la-un-meci-din-serie-a-dupa-golul-stranepotului-lui-mussolini-suporterii-gazdelor-au-facut-gesturi-fasciste-in-tribune-21084320",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/colaj-stadion.png",
-    "data": "2026-12-07T19:34:42Z"
-  },
-  {
-    "titlu": "Programe de sprijin financiar pentru românii din diaspora din 2027",
-    "rezumat": "Premierul a anunțat lansarea unor scheme de finanțare destinate românilor din afara granițelor care vor să investească în România. Măsurile vor fi operaționale începând cu anul 2027.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/bani-pentru-romanii-din-diaspora-premierul-luca-niculescu-a-anuntat-programul_1002705.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/calcul-bani-45654033055.jpg",
-    "data": "2026-12-07T19:34:42Z"
-  },
-  {
-    "titlu": "Trafic îngreunat și ninsori pe DN1, în plină iarnă",
-    "rezumat": "Mai multe județe se confruntă cu probleme de trafic din cauza vremii. Drumarii au intervenit după ce a început să ningă la Predeal, iar în județele Mureș și Sălaj s-a format polei.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/se-circula-in-conditii-de-iarna-in-mai-multe-judete-a-inceput-sa-ninga-pe-dn1-avertismentul-drumarilor.html",
-    "imagine": "https://stirileprotv.ro/img/2026/11/28/162036/vlcsnap-2026-11-28-18h20m23s081.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-07T19:34:42Z"
-  },
-  {
-    "titlu": "Kelemen Hunor: Comasarea localităților este imposibilă fără referendum",
-    "rezumat": "Liderul UDMR critică planurile de reformă administrativă și susține că o eventuală unire a localităților nu se poate face fără consultarea populației. El consideră că actualul proiect nu este suficient de bine gândit.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/kelemen-hunor-despre-reforma-administrativ-teritoriala-nu-poti-sa-faci-o-comasare-fara-referendum-nu-e-ceva-foarte-bine-gandit-4069693",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMCUyRjAyJTJGMjM3MTQwNV8yMzcx/NDA1X0lEMzEwMDU4X0lOUVVBTV9QaG90/b3NfT2N0YXZfR2FuZWEuanBnJnc9MTIw/MCZoPTYzMCZ6Yz0xJmhhc2g9MTJhNGVl/YTI1YzA2MjA3NjVjOTdmYTZjMThmYzc4NmU=.thumb.jpg",
-    "data": "2026-12-07T19:34:42Z"
-  },
-  {
-    "titlu": "Ministerul Sănătății propune reorganizarea completă a spitalelor din România",
-    "rezumat": "Ministrul Sănătății a lansat în dezbatere publică un proiect de reorganizare a spitalelor. Noua inițiativă urmărește simplificarea actualului sistem de clasificare și introducerea unei categorii noi.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/sanatate/ce-se-intampla-cu-spitalele-din-romania-rogobete-2577277.html",
-    "imagine": "https://cdn.adh.reperio.news/image-d/d51b3518-80bb-4755-bf84-eec1e32a2352/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-07T19:12:22Z"
   }
 ]
