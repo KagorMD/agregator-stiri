@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Microsoft avertizează că agenții AI și-au creat propriul limbaj și cere reglementări stricte",
+    "rezumat": "Compania Microsoft a atras atenția că inteligența artificială a scăpat parțial de sub control, agenții autonomi dezvoltând un limbaj neinteligibil pentru oameni. În acest context, gigantul tehnologic solicită reglementări urgente pentru dezvoltatorii de modele avansate.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2017/07/gettyimages-644017462.jpg?resize=1200,907",
+    "data": "2026-12-08T23:43:04Z"
+  },
+  {
+    "titlu": "Nicușor Dan, despre respectarea legii la 35 de ani de la adoptarea Constituției",
+    "rezumat": "Curtea Constituțională a României a marcat marți 35 de ani de la adoptarea Legii fundamentale printr-un simpozion omagial. Prezent la eveniment, Nicușor Dan a subliniat că există încă instituții ale statului care încalcă legea.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/nicusor-dan-la-35-de-ani-de-la-adoptarea-constitutiei-exista-institutii-care-inca",
+    "imagine": "https://www.datocms-assets.com/43475/1796719782-live-euronews-romania-12-59-57-screenshot.png?auto=format&fit=max&w=1200",
+    "data": "2026-12-08T23:43:04Z"
+  },
+  {
     "titlu": "Lanțul american de restaurante TGI Fridays se lansează în România",
     "rezumat": "Grupul elen Pax Hospitality a semnat un precontract pentru a aduce celebrul lanț american TGI Fridays pe piața din România. Aceasta este prima incursiune a brandului în țară, potrivit unor publicații din Grecia.",
     "sursa": "Economica.net",
@@ -4479,24 +4497,6 @@
     "regiune": "MD",
     "link": "https://deschide.md/finlanda-o-coalitie-de-tari-europene-promite-un-ajutor-de-100-de-milioane-de-euro-pentru-apararea-civila-a-ucrainei",
     "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796733525802-5hg1j4mr3o4.jpg",
-    "data": "2026-12-08T12:53:17Z"
-  },
-  {
-    "titlu": "Acțiunile Tesla scad vertiginos după eșecul negocierilor cu SpaceX",
-    "rezumat": "Titlurile Tesla au pierdut peste 12% din valoare la bursa din New York. Investitorii au reacționat negativ la vestea că discuțiile privind o eventuală fuziune cu SpaceX au eșuat.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/business/tesla-lovita-la-bursa-actiunile-pierd-peste-12-dupa-esecul-negocierilor-cu-spacex-19290991",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2024/06/sofer-de-Tesla_shutterstock_go4it.jpg",
-    "data": "2026-12-08T12:53:17Z"
-  },
-  {
-    "titlu": "Notă informativă despre agenția de presă Moldpres",
-    "rezumat": "Moldpres reprezintă agenția de presă oficială a Guvernului Republicii Moldova. Aceasta publică informații de interes public și știri cu caracter guvernamental.",
-    "sursa": "Moldpres",
-    "regiune": "MD",
-    "link": "https://www.moldpres.md/rom/stiri-in-imagini",
-    "imagine": "https://www.moldpres.md/getimages/0x0x0/large/moldpres-agentia-informationala-de-stat.png",
     "data": "2026-12-08T12:53:17Z"
   }
 ]
