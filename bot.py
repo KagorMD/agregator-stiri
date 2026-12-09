@@ -172,10 +172,10 @@ CUVINTE_RECLAME = [
     "free spins", "jackpot", "promo", "/advertorial", "/sponsorizat",
     "/promo", "/publicitate", "utm_source=advertorial",
     "utm_medium=cpc", "utm_medium=affiliate", "continut-platit",
-    "emag","/tag/", "/categorie/", "/category/", "/autor/", "/video/", "/galerie/", "/search",
-    "/live", "/fm", "/radio", "/asculta", "/emisiuni", "/podcast",
-    "/contact", "/despre", "/confidentialitate", "/termeni", "/cookies",
-    "/editia-", "/arhiva", "/subiecte/"
+    "emag","/tag/", "/categorie/", "/category/", "/autor/", "/author/",
+    "/video/", "/galerie/", "/search", "/live", "/fm", "/radio",
+    "/asculta", "/emisiuni", "/podcast", "/contact", "/despre",
+    "/confidentialitate", "/termeni", "/cookies"
 ]
 
 client = genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))
