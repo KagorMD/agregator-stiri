@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Inteligența artificială aduce progrese majore în fizica cuantică",
+    "rezumat": "Două descoperiri recente au revitalizat un domeniu adormit al fizicii matematice. Cercetătorii își redefinesc metodele de lucru pentru a ține pasul cu noile realități tehnologice.",
+    "sursa": "Quanta Magazine",
+    "regiune": "INT",
+    "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209",
+    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Social.jpg",
+    "data": "2026-12-09T17:43:42Z"
+  },
+  {
+    "titlu": "Portalul financiar oferă știri și analize actualizate în timp real",
+    "rezumat": "Platforma asigură informații riguroase și de primă mână din economie, finanțe, afaceri și alte domenii de interes. Utilizatorii au acces la actualizări permanente și o revistă a presei detaliată.",
+    "sursa": "Bursa.ro",
+    "regiune": "RO",
+    "link": "https://www.bursa.ro/ziar-prima-pagina/2026",
+    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
+    "data": "2026-12-09T17:43:42Z"
+  },
+  {
+    "titlu": "Leul moldovenesc s-a depreciat ușor în fața principalelor valute",
+    "rezumat": "Banca Națională a Moldovei a afișat un curs în creștere pentru moneda europeană și pentru dolarul american. Euro a ajuns la 20,1454 lei, iar dolarul a urcat la 18,5843 lei.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/d13f20d96cdc69fe/euro-si-dolarul-cresc-cursul-valutar-afisat-de-bnm-pentru-astazi.html?icid=widget:numbers:header-strip:fa-exchange_20_1454___18_5843_lei",
+    "imagine": "https://media.unimedia.info/unimedia/20231102151128/037d839e50adb458cc5326e7a89ae17340b470d749e4f3c80985110b906173b7.jpg",
+    "data": "2026-12-09T17:43:42Z"
+  },
+  {
+    "titlu": "Alerta de siguranță pentru mii de avioane Airbus la nivel global",
+    "rezumat": "Anchetatorii din Noua Zeelandă cer inspecții extinse pentru peste 13.000 de aeronave. Măsura vine după descoperirea unor vulnerabilități la comutatorul de incendiu al motorului.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/09/faulty-switches-could-shut-down-engines-on-thousands-of-airbus-jets-investigators-warn",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/72/91/1200x675_cmsv2_d4dcab68-8465-5c51-91b7-58176595510d-10027291.jpg",
+    "data": "2026-12-09T17:43:42Z"
+  },
+  {
+    "titlu": "Noi numiri și revocări de ambasadori aprobate de șeful statului",
+    "rezumat": "Președintele a aprobat numirea a trei noi reprezentanți diplomatici, inclusiv la NATO și UNESCO. De asemenea, alți șapte ambasadori au fost rechemați din funcție.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/politic/nicusor-dan-a-aprobat-trei-propuneri-de-numire-a-unor-ambasadori-inclusiv-la-nato-alti-sapte-rechemati-675053.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F9%2F675053%2Fnicusor-dan-10-noiembrie-2026-9508c4c7.jpg&w=1200&h=630&c=1",
+    "data": "2026-12-09T17:43:42Z"
+  },
+  {
+    "titlu": "Noile cercetări despre supervulcanul Toba și riscurile erupțiilor viitoare",
+    "rezumat": "Supervulcanul Toba din Sumatra a provocat acum 74.000 de ani cea mai mare erupție din ultimele milenii. Oamenii de știință analizează acum semnificația acestor descoperiri pentru viitor.",
+    "sursa": "Știință & Tehnică",
+    "regiune": "RO",
+    "link": "https://stiintasitehnica.com/supervulcanul-toba-ce-ne-spun-noile-descoperiri-despre-riscul-unor-mari-eruptii-viitoare",
+    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/GettyImages-1149741066-1152x648-1.jpg",
+    "data": "2026-12-09T17:43:42Z"
+  },
+  {
+    "titlu": "Serviciul de plată mobilă Samsung Pay este disponibil în România",
+    "rezumat": "Utilizatorii locali pot face plăti contactless direct de pe dispozitivele compatibile. Funcția este integrată prin intermediul aplicației Samsung Wallet.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/aplicatii/samsung-pay-este-disponibil-oficial-si-in-romania-cerintele-pe-care-dispozitivul-trebuie-sa-le-respecte-19291038",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/Saumsung-Pay.jpg",
+    "data": "2026-12-09T17:43:42Z"
+  },
+  {
+    "titlu": "Materia întunecată ar putea influența temperatura stelelor din centrul galaxiei",
+    "rezumat": "Stelele care orbitează în apropierea găurii negre supermasive se confruntă cu riscuri suplimentare. Printre acestea se numără efectul de încălzire sau răcire provocat de materia întunecată.",
+    "sursa": "New Scientist",
+    "regiune": "INT",
+    "link": "https://www.newscientist.com/article/2603392-dark-matter-could-be-heating-up-stars-at-the-centre-of-our-galaxy",
+    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323610803.jpg",
+    "data": "2026-12-09T17:43:42Z"
+  },
+  {
+    "titlu": "BCE va plafona conturile în euro digital la circa 3.000 de euro",
+    "rezumat": "Măsura anunțată de Christine Lagarde are rolul de a proteja depozitele băncilor comerciale. Plafonul va fi de aproximativ 3.000 de euro de persoană.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/christine-lagarde-bce-conturile-in-euro-digital-vor-fi-plafonate-la-circa-3-000-de-euro_1003491.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/09/Christine-Lagarde.jpg",
+    "data": "2026-12-09T17:43:42Z"
+  },
+  {
+    "titlu": "Reguli mai stricte pentru șoferii începători la volanul mașinilor puternice",
+    "rezumat": "Tinerii șoferi cu mai puțin de doi ani vechime nu vor mai putea conduce singuri autoturisme foarte puternice. Un proiect de lege în acest sens a fost adoptat de Parlament.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/soferii-incepatori-nu-mai-au-voie-la-volanul-2577861.html",
+    "imagine": "https://cdn.adh.reperio.news/image-f/f8706ddf-850d-4a21-93b8-815038593db0/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-09T17:43:42Z"
+  },
+  {
+    "titlu": "Dispozitivul inteligent lansat de Amazon ridică semne de întrebare privind confidențialitatea",
+    "rezumat": "Noul gadget bazat pe inteligență artificială înregistrează în mod continuu conversațiile din jur. Produsul reaprinde dezbaterea legată de riscurile aduse de tehnologiile mereu active.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?resize=1200,675",
+    "data": "2026-12-09T17:43:42Z"
+  },
+  {
+    "titlu": "AEP vrea să recupereze milioane de lei de la PNL pentru panouri electorale",
+    "rezumat": "Autoritatea Electorală Permanentă a decis să confiște aproape 10 milioane de lei de la partid. Decizia a fost luată în urma unor nereguli constatate în utilizarea subvenției.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/politica/nota-de-plata-pentru-panourile-cu-ostasul-nicolae-ciuca-aep-a-decis-confiscarea-a-aproape-2-milioane-de-euro-de-la-pnl-snoop",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2024/08/panou-Ciuca-scaled.jpg",
+    "data": "2026-12-09T17:43:42Z"
+  },
+  {
+    "titlu": "Amenințări false cu atacuri au creat panică în școlile din Chișinău",
+    "rezumat": "Mai multe instituții de învățământ au fost vizate de mesaje alarmante privind presupuse atentate. Autoritățile și părinții s-au arătat îngrijorați de situația creată pe rețelele sociale.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92293/pretins-mesaj-de-amenintare-a-pus-pe-jar-mai-multe-scoli-din-capitala--directorii-sunt-ingrijorati-la-fel-si-comunitatea-educationala-",
+    "imagine": "https://storage.moldova1.md/images/ce7a6da6-ac4e-4e7a-a885-524b1d91066a.jpg",
+    "data": "2026-12-09T17:43:42Z"
+  },
+  {
+    "titlu": "Campbell's a depășit estimările privind veniturile în primul trimestru",
+    "rezumat": "Vânzările nete ale companiei au scăzut ușor cu 1,3%, fiind afectate și de segmentul de gustări. Totodată, conducerea și-a menținut prognoza financiară pentru întregul an fiscal.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/campbells-revenue-beat-snacks-slump-meals-growth-120926",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-910271400.jpg",
+    "data": "2026-12-09T17:43:42Z"
+  },
+  {
+    "titlu": "Un designer originar din Chișinău a fost premiat în Statele Unite",
+    "rezumat": "Mădălina Caminschi a fost desemnată „Fashion Designer of the Year” la o gală internațională din Miami. Evenimentul a reunit creatori și influenceri din întreaga lume.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/madalina-caminschi-din-chisinau-desemnata-fashion-designer-of-the-year-in-sua",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/cover-premiu.jpg",
+    "data": "2026-12-09T17:43:42Z"
+  },
+  {
     "titlu": "Marea Britanie investighează poziția dominantă a Meta pe WhatsApp",
     "rezumat": "Autoritatea de concurență din Marea Britanie a lansat o investigație asupra companiei Meta. Se verifică dacă restricționarea accesului pentru roboții conversaționali rivali pe WhatsApp afectează negativ piața.",
     "sursa": "Euronews Green",
@@ -105,24 +240,6 @@
     "regiune": "INT",
     "link": "https://www.businessinsider.com/best-cruise-rooms-to-book-worst-cabins-avoid-frequent-cruiser-2026-12",
     "imagine": "https://i.insider.com/6b0dc7fe73f126f9eccbbd30?width=1200&format=jpeg",
-    "data": "2026-12-09T17:32:36Z"
-  },
-  {
-    "titlu": "Un militar este judecat pentru pariuri pe acțiuni militare secrete",
-    "rezumat": "Un juriu va decide dacă un soldat din forțele speciale a încălcat legea privind utilizarea de informații privilegiate. Acesta a plasat pariuri pe platforma Polymarket legate de un raid din Venezuela.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308159837.jpg",
-    "data": "2026-12-09T17:32:36Z"
-  },
-  {
-    "titlu": "Tineri din Republica Moldova, instruiți electoral la Moscova",
-    "rezumat": "Mai multe persoane din Republica Moldova au participat la cursuri de consultantă politică și tehnici electorale în Rusia. Inițiativa a fost promovată de actori politici locali.",
-    "sursa": "RISE Moldova",
-    "regiune": "MD",
-    "link": "https://www.rise.md/articol/planul-lui-gagauz-instruire-electorala-la-moscova-pentru-tineri-din-moldova",
-    "imagine": "https://www.rise.md/wp-content/uploads/2026/11/Gagauz-cover-instruire-electorala_01.jpg",
     "data": "2026-12-09T17:32:36Z"
   },
   {
@@ -6181,122 +6298,5 @@
     "link": "https://green-report.ro/parcul-national-fagaras-intre-promisiunea-prosperitatii-si-temerile-comunitatilor-locale",
     "imagine": "https://green-report.ro/wp-content/uploads/2026/07/Dezbatere-Fagaras-Fest-ok.jpg",
     "data": "2026-12-09T09:42:40Z"
-  },
-  {
-    "titlu": "Impactul inteligenței artificiale și al noilor competențe asupra locurilor de muncă",
-    "rezumat": "O platformă de analiză explorează modul în care inteligența artificială și recrutarea bazată pe competențe transformă piața muncii. Schimbările sunt axate pe îmbunătățirea productivității și succesul organizațional.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/sc/introducing-the-better-work-project-hub",
-    "imagine": "https://cdn.prod.website-files.com/68f82a2343ed7bfc9219a959/69446e623389185b8dd9e416_Indeed_Hub_2x1.png",
-    "data": "2026-12-09T09:42:40Z"
-  },
-  {
-    "titlu": "Bilanțul investigațiilor realizate de Europa Liberă România",
-    "rezumat": "În ultimii șapte ani, publicația a investigat modul în care sunt cheltuite fondurile publice și cum funcționează instituțiile statului. Activitatea jurnalistică a lăsat în urmă o arhivă vastă de anchete de presă.",
-    "sursa": "Europa Liberă România",
-    "regiune": "RO",
-    "link": "https://romania.europalibera.org/a/restul-e-arhiva-52-341-de-motive-sa-cititi-ce-ramane-dupa-europa-libera-romania/33713552.html",
-    "imagine": "https://gdb.rferl.org/beebbf3d-9a2e-493d-441a-08de3c92853e_w1200_h630.jpg",
-    "data": "2026-12-09T09:42:40Z"
-  },
-  {
-    "titlu": "Noua legislație din SUA deschide perspective noi pentru energia eoliană",
-    "rezumat": "Industria energiei eoliene din Statele Unite traversează o perioadă de transformare datorită noilor reglementări legislative. Dezbaterile vizează atât parcurile eoliene terestre, cât și cele maritime.",
-    "sursa": "Știință & Tehnică",
-    "regiune": "RO",
-    "link": "https://stiintasitehnica.com/vantul-schimbarii-cum-legislatia-americana-deschide-noi-orizonturi-pentru-energia-eoliana",
-    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/GettyImages-2204378076-1152x648-1.jpg",
-    "data": "2026-12-09T09:42:40Z"
-  },
-  {
-    "titlu": "Actualizări economice și financiare în timp real de pe bursa românească",
-    "rezumat": "Publicația ofera informații actualizate din domeniul economic, financiar și politic. Jurnaliștii asigură relatări riguroase și știri de primă mână pentru publicul interesat de afaceri.",
-    "sursa": "Bursa.ro",
-    "regiune": "RO",
-    "link": "https://www.bursa.ro/ziar/2026-12-09",
-    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
-    "data": "2026-12-09T09:42:40Z"
-  },
-  {
-    "titlu": "Volodimir Zelenski lansează acuzații dure la adresa administrației Trump",
-    "rezumat": "Relațiile tensionate dintre liderul de la Kiev și Donald Trump s-au deteriorat considerabil în ultimii ani. Zelenski s-a declarat convins că Washingtonul nu își dorește o victorie militară a Ucrainei.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/zelenski-lanseaza-o-acuzatie-fara-precedent-la-adresa-lui-trump-intr-un-moment-complicat-al-razboiului",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796808548433-uj0cvs742ae.webp",
-    "data": "2026-12-09T09:42:40Z"
-  },
-  {
-    "titlu": "FlyOne transferă o parte din avioane în registrul românesc",
-    "rezumat": "Cea mai mare companie aeriană din Republica Moldova intenționează să mute aproape jumătate dintre aeronavele sale sub jurisdicția Autorității Aeronautice Civile Române.",
-    "sursa": "Mold-Street",
-    "regiune": "MD",
-    "link": "https://www.mold-street.com/noutate/de-ce-flyone-cea-mai-mare-companie-aeriana-din-moldova-transfera-o-parte-din-aeronavele-sale-in-registrul-romanesc",
-    "imagine": "https://www.mold-street.com/storage/news_img/2018/08/16/news1_mediu.jpg",
-    "data": "2026-12-09T09:31:50Z"
-  },
-  {
-    "titlu": "Volkswagen va concedia 7.500 de angajați și reduce prognoza",
-    "rezumat": "Producătorul auto german se așteaptă la costuri majore de restructurare în acest an. Compania și-a revizuit în jos estimările privind vânzările pentru 2026.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/volkswagen-job-cuts-sales-forecast-2026-120826",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2306572209.jpg",
-    "data": "2026-12-09T09:31:50Z"
-  },
-  {
-    "titlu": "Mediul de afaceri din Moldova cere tranziție pentru normele UE",
-    "rezumat": "Autoritățile de la Chișinău intenționează să solicite perioade de tranziție. Măsura vine în sprijinul economiei, pentru a evita costurile prea mari de adaptare.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/economic/mediul-de-afaceri-din-moldova-are-nevoie-de-o-perioada-de-tranzitie-pentru-adaptarea-la-cerintele-ue",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/63a7f5a494adcc4f2284a120c74a10da.jpg",
-    "data": "2026-12-09T09:31:50Z"
-  },
-  {
-    "titlu": "Noi reguli stabilite de NASA pentru utilizarea brandului",
-    "rezumat": "Agenția spațială americană a implementat ghiduri stricte. Acestea reglementează modul în care pot fi folosite marca, produsele derivate și materialele media.",
-    "sursa": "NASA News",
-    "regiune": "INT",
-    "link": "https://www.nasa.gov/nasa-brand-center",
-    "imagine": "https://www.nasa.gov/wp-content/uploads/2023/07/lrc-2016-h1-p-meatball-092805.jpg",
-    "data": "2026-12-09T09:31:50Z"
-  },
-  {
-    "titlu": "Pacienți în frig în spitalele din Capitală din cauza ELCEN",
-    "rezumat": "Primăria Capitalei critică dur compania ELCEN pentru lipsa de responsabilitate. Mai multe spitale din București au rămas fără agent termic adecvat.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/social/bolnavii-din-trei-spitale-din-bucuresti-stau-in-frig-primaria-capitalei-este-inimaginabil",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/03/calorifer-rece-Spotmedia.png",
-    "data": "2026-12-09T09:31:50Z"
-  },
-  {
-    "titlu": "Centrul de date majorează facturile la energie ale consumatorilor",
-    "rezumat": "Costurile în creștere generate de centrele de date sunt transferate treptat către consumatori. Experții avertizează asupra impactului negativ al acestor tarife suplimentare.",
-    "sursa": "Inside Climate News",
-    "regiune": "INT",
-    "link": "https://insideclimatenews.org/news/08122026/maryland-pjm-data-centers-electric-bills",
-    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2283604617.jpg",
-    "data": "2026-12-09T09:31:50Z"
-  },
-  {
-    "titlu": "Startup-ul de securitate AI Formal atrage finanțare de 35 milioane",
-    "rezumat": "Compania fondată de Mokhtar Bacha a impresionat investitorii importanți. Aceasta oferă soluții inovatoare pentru controlul agenților AI la nivel de rețea.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Formal-founder-Mokhtar-Bacha.png?resize=1200,818",
-    "data": "2026-12-09T09:31:50Z"
-  },
-  {
-    "titlu": "Coreea de Nord a lansat o serie de rachete balistice",
-    "rezumat": "Phenianul a testat aproximativ o duzină de rachete cu rază scurtă de acțiune. Lansarea vine pe fondul escaladării tensiunilor cu Coreea de Sud.",
-    "sursa": "France 24",
-    "regiune": "INT",
-    "link": "https://www.france24.com/en/asia-pacific/20261029-north-korea-launches-around-a-dozen-ballistic-missiles-amid-rising-tensions-with-south-korea",
-    "imagine": "https://s.france24.com/media/display/0ac746ca-d365-11f1-9273-47de50b3c1e4/w:1280/p:16x9/8efcd0312653794523a7f6070b46e97a42de8d92.jpg",
-    "data": "2026-12-09T09:31:50Z"
   }
 ]
