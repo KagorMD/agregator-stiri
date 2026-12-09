@@ -14,9 +14,11 @@ FUS_SITE = ZoneInfo("Europe/Chisinau")
 
 # 1. Lista surselor (pagini / secțiuni de știri, fără RSS)
 SURSE_PAGINI = [
-    # --- ROMÂNIA ---
+# --- ROMÂNIA ---
+    # Actualitate, Politică & Investigații
     {"nume": "Digi24", "url": "https://www.digi24.ro/stiri", "regiune": "RO"},
     {"nume": "G4Media", "url": "https://www.g4media.ro/", "regiune": "RO"},
+    {"nume": "HotNews", "url": "https://hotnews.ro/", "regiune": "RO"},
     {"nume": "Adevărul", "url": "https://adevarul.ro/stiri-interne", "regiune": "RO"},
     {"nume": "Libertatea", "url": "https://www.libertatea.ro/stiri-noi/", "regiune": "RO"},
     {"nume": "Știrile ProTV", "url": "https://stirileprotv.ro/stiri/actualitate/", "regiune": "RO"},
@@ -28,14 +30,46 @@ SURSE_PAGINI = [
     {"nume": "Ziare.com", "url": "https://ziare.com/stiri-actualitate", "regiune": "RO"},
     {"nume": "Gândul", "url": "https://www.gandul.ro/actualitate", "regiune": "RO"},
     {"nume": "DCNews", "url": "https://www.dcnews.ro/", "regiune": "RO"},
-    {"nume": "HotNews", "url": "https://hotnews.ro/", "regiune": "RO"},
+    {"nume": "Europa Liberă România", "url": "https://romania.europalibera.org/", "regiune": "RO"},
+    {"nume": "Recorder", "url": "https://recorder.ro/", "regiune": "RO"},
+    {"nume": "PressOne", "url": "https://pressone.ro/", "regiune": "RO"},
+    {"nume": "Snoop", "url": "https://snoop.ro/", "regiune": "RO"},
+    {"nume": "Context.ro", "url": "https://context.ro/", "regiune": "RO"},
+    {"nume": "Stiripesurse", "url": "https://www.stiripesurse.ro/", "regiune": "RO"},
+    {"nume": "Mediafax", "url": "https://www.mediafax.ro/", "regiune": "RO"},
+
+    # Economie, Finanțe & Energie
     {"nume": "Profit.ro", "url": "https://www.profit.ro/stiri", "regiune": "RO"},
     {"nume": "Economica.net", "url": "https://www.economica.net/category/economie", "regiune": "RO"},
+    {"nume": "Ziarul Financiar", "url": "https://www.zf.ro/ultima-ora", "regiune": "RO"},
+    {"nume": "Wall-Street.ro", "url": "https://www.wall-street.ro/", "regiune": "RO"},
+    {"nume": "CursDeGuvernare", "url": "https://cursdeguvernare.ro/", "regiune": "RO"},
+    {"nume": "Economedia", "url": "https://economedia.ro/", "regiune": "RO"},
+    {"nume": "Bursa.ro", "url": "https://www.bursa.ro/", "regiune": "RO"},
+    {"nume": "e-nergia.ro", "url": "https://e-nergia.ro/", "regiune": "RO"},
+
+    # Știință, Tehnologie & Inovare
+    {"nume": "Go4it", "url": "https://www.go4it.ro/", "regiune": "RO"},
+    {"nume": "Start-up.ro", "url": "https://start-up.ro/", "regiune": "RO"},
+    {"nume": "Playtech", "url": "https://playtech.ro/", "regiune": "RO"},
+    {"nume": "Zona IT", "url": "https://zonait.ro/", "regiune": "RO"},
+    {"nume": "Știință & Tehnică", "url": "https://stiintasitehnica.com/", "regiune": "RO"},
+    {"nume": "Edupedu", "url": "https://www.edupedu.ro/", "regiune": "RO"},
+    {"nume": "Mindcraft Stories", "url": "https://mindcraftstories.ro/", "regiune": "RO"},
+
+    # Natură, Mediu & Agricultură
+    {"nume": "Green Report", "url": "https://www.green-report.ro/", "regiune": "RO"},
+    {"nume": "InfoClima", "url": "https://www.infoclima.ro/", "regiune": "RO"},
+    {"nume": "G4Media Mediu", "url": "https://www.g4media.ro/mediu", "regiune": "RO"},
+    {"nume": "Agrointeligența", "url": "https://agrointel.ro/", "regiune": "RO"},
+
+    # Sport
     {"nume": "Gazeta Sporturilor", "url": "https://www.gsp.ro/", "regiune": "RO"},
     {"nume": "Digi Sport", "url": "https://www.digisport.ro/fotbal", "regiune": "RO"},
-    {"nume": "Go4it", "url": "https://www.go4it.ro/", "regiune": "RO"},
+    {"nume": "Golazo.ro", "url": "https://golazo.ro/", "regiune": "RO"},
+    {"nume": "Sport.ro", "url": "https://www.sport.ro/", "regiune": "RO"},
 
-    # --- REPUBLICA MOLDOVA ---
+# --- REPUBLICA MOLDOVA ---
     {"nume": "TV8", "url": "https://tv8.md/", "regiune": "MD"},
     {"nume": "Agora.md", "url": "https://agora.md/", "regiune": "MD"},
     {"nume": "NewsMaker", "url": "https://newsmaker.md/ro/novosti/", "regiune": "MD"},
@@ -64,9 +98,10 @@ SURSE_PAGINI = [
     {"nume": "SP Bălți", "url": "https://esp.md/ro", "regiune": "MD"},
     {"nume": "Nokta.md", "url": "https://nokta.md/", "regiune": "MD"},
 
-    # --- INTERNAȚIONALE ---
-    {"nume": "BBC News", "url": "https://www.bbc.com/", "regiune": "INT"},
-    {"nume": "The Guardian World", "url": "https://www.theguardian.com/", "regiune": "INT"},
+# --- INTERNAȚIONALE ---
+    # General & Politică internațională
+    {"nume": "BBC News", "url": "https://www.bbc.com/news", "regiune": "INT"},
+    {"nume": "The Guardian World", "url": "https://www.theguardian.com/world", "regiune": "INT"},
     {"nume": "Euronews", "url": "https://www.euronews.com/news", "regiune": "INT"},
     {"nume": "DW World", "url": "https://www.dw.com/en/top-stories/s-9097", "regiune": "INT"},
     {"nume": "France 24", "url": "https://www.france24.com/en/", "regiune": "INT"},
@@ -74,16 +109,48 @@ SURSE_PAGINI = [
     {"nume": "Al Jazeera", "url": "https://www.aljazeera.com/news/", "regiune": "INT"},
     {"nume": "Sky News", "url": "https://news.sky.com/world", "regiune": "INT"},
     {"nume": "Politico Europe", "url": "https://www.politico.eu/latest", "regiune": "INT"},
-    {"nume": "CNBC World", "url": "https://www.cnbc.com/", "regiune": "INT"},
+    {"nume": "NPR World", "url": "https://www.npr.org/sections/world/", "regiune": "INT"},
+    {"nume": "ABC News International", "url": "https://abcnews.go.com/International", "regiune": "INT"},
+    {"nume": "CBS News World", "url": "https://www.cbsnews.com/world/", "regiune": "INT"},
+    {"nume": "Independent World", "url": "https://www.independent.co.uk/news/world", "regiune": "INT"},
+    # Economie & Finanțe globale
+    {"nume": "CNBC World", "url": "https://www.cnbc.com/world/", "regiune": "INT"},
+    {"nume": "Yahoo Finance", "url": "https://finance.yahoo.com/news/", "regiune": "INT"},
+    {"nume": "MarketWatch", "url": "https://www.marketwatch.com/latest-news", "regiune": "INT"},
+    {"nume": "Business Insider", "url": "https://www.businessinsider.com/latest", "regiune": "INT"},
+    {"nume": "Fortune", "url": "https://fortune.com/latest/", "regiune": "INT"},
+    {"nume": "Quartz", "url": "https://qz.com/latest", "regiune": "INT"},
+    {"nume": "Euronews Business", "url": "https://www.euronews.com/business", "regiune": "INT"},
+    # Știință, Spațiu & Cercetare
+    {"nume": "ScienceDaily", "url": "https://www.sciencedaily.com/news/top/science/", "regiune": "INT"},
+    {"nume": "Phys.org", "url": "https://phys.org/latest-news/", "regiune": "INT"},
+    {"nume": "Live Science", "url": "https://www.livescience.com/news", "regiune": "INT"},
+    {"nume": "New Scientist", "url": "https://www.newscientist.com/subject/space/", "regiune": "INT"},
+    {"nume": "Space.com", "url": "https://www.space.com/news", "regiune": "INT"},
+    {"nume": "NASA News", "url": "https://www.nasa.gov/news/all-news/", "regiune": "INT"},
+    {"nume": "Quanta Magazine", "url": "https://www.quantamagazine.org/", "regiune": "INT"},
+    # Natură, Mediu, Climă & Energie verde
+    {"nume": "The Guardian Environment", "url": "https://www.theguardian.com/uk/environment", "regiune": "INT"},
+    {"nume": "Mongabay", "url": "https://news.mongabay.com/", "regiune": "INT"},
+    {"nume": "Inside Climate News", "url": "https://insideclimatenews.org/", "regiune": "INT"},
+    {"nume": "Carbon Brief", "url": "https://www.carbonbrief.org/", "regiune": "INT"},
+    {"nume": "Yale Environment 360", "url": "https://e360.yale.edu/", "regiune": "INT"},
+    {"nume": "Euronews Green", "url": "https://www.euronews.com/green", "regiune": "INT"},
+    {"nume": "CleanTechnica", "url": "https://cleantechnica.com/", "regiune": "INT"},
+    # Tehnologie & Inovare
     {"nume": "TechCrunch", "url": "https://techcrunch.com/", "regiune": "INT"},
-    {"nume": "Ars Technica", "url": "https://arstechnica.com/", "regiune": "INT"},    
+    {"nume": "Ars Technica", "url": "https://arstechnica.com/", "regiune": "INT"},
     {"nume": "ZDNET", "url": "https://www.zdnet.com/", "regiune": "INT"},
     {"nume": "MIT Tech Review", "url": "https://www.technologyreview.com/", "regiune": "INT"},
+    {"nume": "The Verge", "url": "https://www.theverge.com/tech", "regiune": "INT"},
+    {"nume": "Wired", "url": "https://www.wired.com/most-recent/", "regiune": "INT"},
+    {"nume": "IEEE Spectrum", "url": "https://spectrum.ieee.org/", "regiune": "INT"},
+    {"nume": "Engadget", "url": "https://www.engadget.com/news/", "regiune": "INT"},
 ]
 
 FISIER_STIRI = "stiri.json"
 FISIER_HTML = "index.html"
-MAX_STIRI = 500
+MAX_STIRI = 700
 MAX_STIRI_SSR = 24
 MAX_STIRI_PER_RULARE = 15
 MAX_SURSE_VERIFICATE = len(SURSE_PAGINI)
