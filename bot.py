@@ -17,7 +17,6 @@ SURSE_PAGINI = [
 # --- ROMÂNIA ---
     # Actualitate, Politică & Investigații
     {"nume": "Digi24", "url": "https://www.digi24.ro/stiri", "regiune": "RO"},    
-    {"nume": "HotNews", "url": "https://hotnews.ro/", "regiune": "RO"},
     {"nume": "Adevărul", "url": "https://adevarul.ro/stiri-interne", "regiune": "RO"},    
     {"nume": "Știrile ProTV", "url": "https://stirileprotv.ro/stiri/actualitate/", "regiune": "RO"},
     {"nume": "Observator News", "url": "https://observatornews.ro/", "regiune": "RO"},
