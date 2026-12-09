@@ -36,10 +36,8 @@ SURSE_PAGINI = [
     {"nume": "Stiripesurse", "url": "https://www.stiripesurse.ro/", "regiune": "RO"},
     {"nume": "Mediafax", "url": "https://www.mediafax.ro/", "regiune": "RO"},
 
-    # Economie, Finanțe & Energie
-    {"nume": "Profit.ro", "url": "https://www.profit.ro/", "regiune": "RO"},
-    {"nume": "Economica.net", "url": "https://www.economica.net/category/economie", "regiune": "RO"},
-    {"nume": "Ziarul Financiar", "url": "https://www.zf.ro/", "regiune": "RO"},
+    # Economie, Finanțe & Energie    
+    {"nume": "Economica.net", "url": "https://www.economica.net/category/economie", "regiune": "RO"},    
     {"nume": "Wall-Street.ro", "url": "https://www.wall-street.ro/", "regiune": "RO"},
     {"nume": "CursDeGuvernare", "url": "https://cursdeguvernare.ro/", "regiune": "RO"},
     {"nume": "Economedia", "url": "https://economedia.ro/", "regiune": "RO"},
@@ -68,8 +66,7 @@ SURSE_PAGINI = [
 
 # --- REPUBLICA MOLDOVA ---
     {"nume": "TV8", "url": "https://tv8.md/", "regiune": "MD"},
-    {"nume": "Agora.md", "url": "https://agora.md/", "regiune": "MD"},
-    {"nume": "NewsMaker", "url": "https://newsmaker.md/ro/novosti/", "regiune": "MD"},
+    {"nume": "Agora.md", "url": "https://agora.md/", "regiune": "MD"},    
     {"nume": "ProTV Chișinău", "url": "https://protv.md/", "regiune": "MD"},
     {"nume": "IPN", "url": "https://www.ipn.md/ro/noutati", "regiune": "MD"},
     {"nume": "UNIMEDIA", "url": "https://unimedia.info/", "regiune": "MD"},
@@ -98,8 +95,7 @@ SURSE_PAGINI = [
     {"nume": "The Guardian World", "url": "https://www.theguardian.com/world", "regiune": "INT"},
     {"nume": "Euronews", "url": "https://www.euronews.com/news", "regiune": "INT"},
     {"nume": "DW World", "url": "https://www.dw.com/en/top-stories/s-9097", "regiune": "INT"},
-    {"nume": "France 24", "url": "https://www.france24.com/en/", "regiune": "INT"},
-    {"nume": "AP News", "url": "https://apnews.com/world-news", "regiune": "INT"},
+    {"nume": "France 24", "url": "https://www.france24.com/en/", "regiune": "INT"},    
     {"nume": "Al Jazeera", "url": "https://www.aljazeera.com/news/", "regiune": "INT"},
     {"nume": "Channel 4 News", "url": "https://www.channel4.com/news/", "regiune": "INT"},
     {"nume": "Politico Europe", "url": "https://www.politico.eu/latest", "regiune": "INT"},
