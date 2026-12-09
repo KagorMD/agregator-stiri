@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Companiile aeriene, afectate de stocuri minime și prețuri record la combustibil",
+    "rezumat": "Stocurile globale de combustibil pentru aviație sunt aproape de minime istorice, generând costuri uriașe pentru companiile aeriene. Asociația Internațională a Transportului Aerian avertizează că operatorii trebuie să își adapteze strategiile financiare.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/industria-aviatica-se-confrunta-cu-stocuri-de-combustibil-aproape-de-minime-istorice-si-costuri-record-1922405709002026120523040176",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23040176/1/avion-zbor-shutterstock.jpg?width=640",
+    "data": "2026-12-09T04:03:34Z"
+  },
+  {
+    "titlu": "Pakistanul a lansat atacuri mortale la granița cu Afganistanul",
+    "rezumat": "Armata pakistaneză a efectuat raiduri majore în provincia afgană Nimroz, ucigând zeci de persoane. Acțiunea vine ca răspuns la un atac sângeros comis anterior cu mine terestre.",
+    "sursa": "France 24",
+    "regiune": "INT",
+    "link": "https://www.france24.com/en/asia-pacific/20261208-pakistan-launches-deadly-attack-on-afghanistan-border-site",
+    "imagine": "https://s.france24.com/media/display/4f3cb1b4-f2f5-11f1-854b-6f4f4903fd92/w:1280/p:16x9/f0e711fc778da05ed00072ade75cb3e622d83ca2.jpg",
+    "data": "2026-12-09T04:03:34Z"
+  },
+  {
+    "titlu": "Noi probleme la macazurile STB după accidentul tramvaielor Imperio",
+    "rezumat": "Ancheta privind coliziunea frontală dintre două tramvaie Imperio de pe Calea 13 Septembrie scoate la iveală posibile probleme similare și la alte macazuri din rețea. Incidentul a avut loc în urmă cu trei săptămâni.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/social/macazul-de-pe-13-septembrie-care-s-ar-fi-declansat-de-la-incalzirea-tramvaiului-nu-ar-fi-singurul-si-in-intersectia-rahovei-cu-sebastian-a-existat-un-astfel-de-sistem-automat-dar-a-21085056",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/stb.webp",
+    "data": "2026-12-09T04:03:34Z"
+  },
+  {
+    "titlu": "Turnul Kingdom Centre din Riad, lovit de un proiectil",
+    "rezumat": "Celebrul zgârie-nori Kingdom Centre din capitala Arabiei Saudite a fost lovit de un proiectil, în urma unor amenințări venite din partea rebelilor houthi din Yemen. În urma atacului, 13 persoane au fost rănite.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/alerta-in-arabia-saudita-video-celebrul-turn-kingdom-centre-a-fost-lovit-de-un-proiectil-atacul-ar-putea-fi-al-rebelilor-houthi_1003152.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/riad-kingdom-centre-arabia-saudita-riad-5345657.jpg",
+    "data": "2026-12-09T04:03:34Z"
+  },
+  {
     "titlu": "Anchete și reportaje în premieră la România, te iubesc!",
     "rezumat": "Emisiunea aduce în fața publicului noi investigații și dezvăluiri de impact. Echipa de jurnaliști de la Pro TV continuă seria reportajelor despre realitățile din România.",
     "sursa": "Știrile ProTV",
@@ -4461,42 +4497,6 @@
     "regiune": "RO",
     "link": "https://www.news.ro/politic-intern/un-primar-din-dolj-ar-vrea-comasarea-comunei-pe-care-o-conduce-cu-o-comuna-dintr-un-judet-vecin-reactia-secretarului-general-al-psd-claudiu-manda-1922405808442026121423039245",
     "imagine": "https://i0.1616.ro/media/2/2701/33605/23039245/1/manda-8-dec-26.jpg?width=640",
-    "data": "2026-12-08T13:12:51Z"
-  },
-  {
-    "titlu": "Ultimele noutăți din domeniul fiscalității",
-    "rezumat": "Secțiunea prezintă cele mai recente informații și actualizări legislative referitoare la fiscalitate.",
-    "sursa": "HotNews",
-    "regiune": "RO",
-    "link": "https://hotnews.ro/c/economie/fiscalitatea-la-zi",
-    "imagine": "https://hotnews.ro/wp-content/uploads/2024/06/1200x630.png",
-    "data": "2026-12-08T13:12:51Z"
-  },
-  {
-    "titlu": "Piața laptopurilor în 2026: Inovație și prețuri mari",
-    "rezumat": "Anul aduce dispozitive inovatoare, precum laptopuri cu ecran tactil și procesoare avansate de la branduri de top. Cu toate acestea, cumpărătorii se confruntă cu prețuri extrem de ridicate.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LAPTOPS.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-08T13:12:51Z"
-  },
-  {
-    "titlu": "Actualizări din lumea tehnologiei de afaceri",
-    "rezumat": "Platforma oferă știri de ultimă oră și materiale despre tendințele tehnologice în mediul de afaceri.",
-    "sursa": "BBC Business",
-    "regiune": "INT",
-    "link": "https://www.bbc.com/business/technology-of-business",
-    "imagine": "https://ichef.bbci.co.uk/images/ic/raw/p0pk35zn.jpg",
-    "data": "2026-12-08T13:12:51Z"
-  },
-  {
-    "titlu": "Ghiduri și destinații turistice în Australia și Pacific",
-    "rezumat": "Articole recente și recomandări de călătorie pentru regiunea Australiei și a Pacificului.",
-    "sursa": "BBC Tech",
-    "regiune": "INT",
-    "link": "https://www.bbc.com/travel/destinations/australia-and-pacific",
-    "imagine": "https://ichef.bbci.co.uk/images/ic/raw/p0pk35zn.jpg",
     "data": "2026-12-08T13:12:51Z"
   }
 ]
