@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Documentarul despre viața Regelui Mihai, prezentat la Londra",
+    "rezumat": "Institutul Cultural Român din Londra găzduiește vineri proiecția specială a documentarului „Exil”. Evenimentul va fi urmat de o dezbatere cu realizatoarele filmului și istoricul Stelian Tănase.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/cultura-media/povestea-vietii-regelui-mihai-departe-de-romania-prezentata-la-londra-1922402709062026120823041003",
+    "imagine": "https://i0.1616.ro/media/2/2701/33658/23041003/1/exil-regele-mihai-icr-londra.jpg?width=640",
+    "data": "2026-12-09T06:33:56Z"
+  },
+  {
+    "titlu": "Incendiu violent în zona Moșilor din Capitală",
+    "rezumat": "Un incendiu puternic a izbucnit la o clădire de birouri din București. Flăcările au distrus acoperișurile a două corpuri de imobil lipite.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/evenimente/video-incendiu-puternic-in-bucuresti-acoperisurile-a-doua-cladiri-au-fost-distruse-4071579",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA5JTJGMzExODk3N18zMTE4/OTc3X2luY2VuZGl1LWJ1Y3VyZXN0aS1p/c3ViaWYtMS5qcGcmdz0xMjAwJmg9NjMw/JnpjPTEmaGFzaD1mYWQ5NWFhNzU2ZTkyOTFlYjliNTM2MjAzNzI4ODAxNg==.thumb.jpg",
+    "data": "2026-12-09T06:33:56Z"
+  },
+  {
+    "titlu": "Turcia a primit semnale pozitive de la Washington privind avioanele F-35",
+    "rezumat": "Ministrul turc al apărării a anunțat că a obținut răspunsuri favorabile din partea SUA în urma vizitei oficiale de la Washington. Discuțiile au vizat în principal achiziția avioanelor de vânătoare F-35.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/turcia-a-obtinut-de-la-sua-raspunsuri-pozitive-privind-avioanele-f-35-ministru_1003167.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/07/f-35-000000098765423456765.jpg",
+    "data": "2026-12-09T06:33:56Z"
+  },
+  {
+    "titlu": "Bărbat de 66 de ani, strivit de propriul microbuz după un accident la Criuleni",
+    "rezumat": "Un șofer aflat sub influența alcoolului a intrat într-un microbuz oprit, sub care se afla o persoană care efectua reparații. În urma impactului violent, bărbatul de 66 de ani a decedat pe loc.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/a9d2d7f1c429397a/tragedie-la-criuleni-un-barbat-a-murit-strivit-de-microbuzul-sau-pe-care-incerca-sa-l-repare-fiind-lovit-din-spate-de-un-sofer-beat-crita.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
+    "imagine": "https://media.unimedia.info/unimedia/20261209081216/5c4b7e5e7bc938575af99fa5690fca3ab3eae90511f5805450d994ceb2f6710d.jpg",
+    "data": "2026-12-09T06:33:56Z"
+  },
+  {
+    "titlu": "Accident mortal în raionul Criuleni: un șofer băut a lovit un vehicul oprit",
+    "rezumat": "Un bărbat și-a pierdut viața în satul Cimișeni după ce microbuzul sub care lucra a fost lovit din spate de o altă mașină. Șoferul vinovat conducea sub influența băuturilor alcoolice.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/un-barbat-a-murit-sub-rotile-unui-microbuz-la-criuleni-soferul-care-a-provocat-accidentul-a-urcat-baut-la-volan",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796796961456-g5jzf32x79p.jfif",
+    "data": "2026-12-09T06:33:56Z"
+  },
+  {
+    "titlu": "Mișcarea de scurtă durată poate reduce riscul de demență",
+    "rezumat": "Un studiu recent arată că doar unul sau două minute de activitate fizică intensă pot proteja sănătatea creierului. Astfel de pauze scurte scad considerabil riscul de apariție a demenței.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/09/climbing-stairs-or-carrying-groceries-short-bursts-of-everyday-activity-could-help-protect",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/57/44/1200x675_cmsv2_9337ba2e-998e-5d63-8b0a-f167c61e4c9a-10025744.jpg",
+    "data": "2026-12-09T06:33:56Z"
+  },
+  {
+    "titlu": "Amazon și Microsoft, desemnate platforme dominante în cloud de către UE",
+    "rezumat": "Comisia Europeană a inclus serviciile cloud oferite de Amazon și Microsoft sub incidența noilor reguli stricte ale legislației privind piețele digitale. Acestea au fost clasificate drept jucători-cheie pe piață.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/business/comisia-europeana-desemneaza-amazon-aws-si-microsoft-azure-drept-primii-gardieni-din-cloud-sub-regulamentul-privind-pietele-digitale-dma-19291014",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/01/2149399285.jpg",
+    "data": "2026-12-09T06:33:56Z"
+  },
+  {
+    "titlu": "Regizorul Radu Nica respinge acuzațiile legate de moartea actriței Gabriela Butuc",
+    "rezumat": "Fostul manager al Teatrului Metropolis neagă orice legătură între mandatul său și decesul actriței. Radu Nica a precizat că va recurge la instanță pentru a-și proteja imaginea.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/moartea-actritei-gabriela-butuc-regizorul-radu-2577634.html",
+    "imagine": "https://cdn.adh.reperio.news/image-a/a918aab6-ef96-4c5a-a17a-68f49474e17f/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0.101%252C1%252C0.548",
+    "data": "2026-12-09T06:33:56Z"
+  },
+  {
     "titlu": "Tinerii din Europa amână întemeierea unei familii din cauza locuinței",
     "rezumat": "Un sondaj arată că aproximativ unu din cinci europeni fără locuință proprie amână să aibă copii până când reușesc să cumpere o casă. Nesiguranța locativă devine astfel un obstacol major în planurile de viitor ale tinerilor.",
     "sursa": "Euronews",
@@ -4426,77 +4498,5 @@
     "link": "https://www.gandul.ro/actualitate/george-simion-virgil-popescu-case-in-strainatate-21084903",
     "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/simion-virgil-popescu.jpg",
     "data": "2026-12-08T14:23:55Z"
-  },
-  {
-    "titlu": "România, printre țările UE cu cele mai ridicate rate ale sărăciei",
-    "rezumat": "România s-a clasat în 2025 printre statele membre UE cu cea mai ridicată rată a persoanelor care se consideră sărace. Grecia și Bulgaria ocupă primele poziții în acest clasament european, unde media a fost de 17,6%.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/eurostat-romania-in-topul-tarilor-ue-cu-cea-mai-ridicata-rata-a-saraciei-in-2025-grecia-si-bulgaria-pe-primele-pozitii-1922400108092026121623039405",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23039405/1/euro-digital-tw.png?width=640",
-    "data": "2026-12-08T14:12:54Z"
-  },
-  {
-    "titlu": "O nouă subvariantă COVID-19 este monitorizată atent în Europa",
-    "rezumat": "Autoritățile sanitare europene monitorizează subvirianta PJ.2.1 a coronavirusului. Între timp, în Grecia, testele pozitive pentru gripă au depășit pragul epidemic, generând o creștere a spitalizărilor.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/o-noua-subvarianta-covid-19-monitorizata-in-europa-grecia-a-depasit-pragul-epidemic-de-gripa",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/covid.jpg",
-    "data": "2026-12-08T14:12:54Z"
-  },
-  {
-    "titlu": "Ultimele noutăți și analize despre schimbările climatice",
-    "rezumat": "Platforma pune la dispoziție cele mai recente știri, videoclipuri, fotografii și interviuri exclusive axate pe problematica schimbărilor climatice.",
-    "sursa": "Libertatea",
-    "regiune": "RO",
-    "link": "https://www.libertatea.ro/subiect/schimbari-climatice-mediu",
-    "imagine": "https://images.libertatea.ro/1/2EVk9mVaHR0cHM6Ly9pbWFnZXMubGliZXJ0YXRlYS5yby8xL2F4Z2s5bEVhSFIwY0hNNkx5OWhjM05sZEhNdWJHbGlaWEowWVhSbFlTNXlieTloYzNObGRITXZhVzFoWjJWekwyeHBZbVZ5ZEdGMFpXRXRiM0JsYmkxbmNtRndhQzVxY0dlUmt3WE5CTEROQXFQZUFBR2hNUVGRkwXNBLDNAqPeAAKhMAKhMQQ",
-    "data": "2026-12-08T14:12:54Z"
-  },
-  {
-    "titlu": "Primele imagini spectaculoase cu Universul surprinse de telescopul Roman",
-    "rezumat": "Supertelescopul Roman a trimis primele imagini detaliate din cosmos, de la zone de formare a stelelor și până la galaxii îndepărtate. Reprezentanții NASA spun că descoperirile depășesc așteptările inițiale.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/primele-imagini-cu-universul-de-la-supertelescopul-roman-nasa-descoperim-lucruri-despre-care-nici-nu-stiam-ca-ar-trebui-sa-le-cautam-21084726",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/screenshot-2026-12-08-132952.png",
-    "data": "2026-12-08T14:12:54Z"
-  },
-  {
-    "titlu": "Cele mai bune telefoane Samsung pe care le poți cumpăra",
-    "rezumat": "Gama actuală de la Samsung include opțiuni pentru orice buget, de la modelul accesibil Galaxy A16 5G până la vârful de gamă pliabil Galaxy Z Fold 8 Ultra. Testele recente ajută utilizatorii să aleagă dispozitivul potrivit.",
-    "sursa": "ZDNET",
-    "regiune": "INT",
-    "link": "https://www.zdnet.com/article/best-samsung-phone",
-    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/b0ef447c-382c-462d-a250-763624931a93-1-201-a_a2987f.jpg",
-    "data": "2026-12-08T14:12:54Z"
-  },
-  {
-    "titlu": "Noi detalii despre uciderea lui chef Nicu Brăgea în Săcele",
-    "rezumat": "Camerele de supraveghere au surprins momentul în care cunoscutul bucătar Nicu Brăgea a fost atacat și ucis de propriul ajutor. Tragedia s-a petrecut în fața soției victimei, la o pensiune din Dâmbu Morii.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/eveniment/momentul-cand-chef-nicu-bragea-a-fost-ucis-in-fata-sotiei-surprins-de-camere-filmul-crimei-din-sacele-674856.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F8%2F674856%2Fchef-nicu-5aed281d.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-08T14:12:54Z"
-  },
-  {
-    "titlu": "Costurile reale ale mutării într-o casă cu curte lângă Brașov",
-    "rezumat": "Achiziționarea unei locuințe cu grădină în apropierea Brașovului poate părea mai avantajoasă la prima vedere. Cu toate acestea, costurile lunare ajung să depășească cheltuielile unui apartament din oraș cu peste 1.000 de lei.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/cat-costa-visul-unei-case-cu-gradina-langa-2577486.html",
-    "imagine": "https://cdn.adh.reperio.news/image-6/60fbb3a9-468d-4e58-b5a4-604303329af3/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-08T14:12:54Z"
-  },
-  {
-    "titlu": "Zelenski speră că SUA nu vor sista ajutorul financiar pentru Ucraina",
-    "rezumat": "Președintele ucrainean își exprimă speranța că Washingtonul va menține sprijinul acordat. Declarația vine în contextul în care Donald Trump a amenințat cu retragerea fondurilor internaționale și a sprijinului militar.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-08T115851Z_153456808_RC2N3PAITP40_RTRMADP_3_UKRAINE-CRISIS-FINLAND-1796731721.jpg?resize=1920%2C1440",
-    "data": "2026-12-08T14:12:54Z"
   }
 ]
