@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Cele mai recente noutăți din fiscalitate pe HotNews",
+    "rezumat": "Află cele mai noi informații și actualizări din domeniul fiscalității. Urmărește știrile de ultimă oră publicate pe HotNews.ro.",
+    "sursa": "HotNews",
+    "regiune": "RO",
+    "link": "https://hotnews.ro/c/economie/fiscalitatea-la-zi",
+    "imagine": "https://hotnews.ro/wp-content/uploads/2024/06/1200x630.png",
+    "data": "2026-12-09T04:13:16Z"
+  },
+  {
+    "titlu": "Ultimele știri și actualizări din lumea tehnologiei de afaceri",
+    "rezumat": "Descoperă cele mai recente articole, actualizări în timp real și conținut dedicat tehnologiei de business oferite de BBC. Rămâi la curent cu tendințele globale din sector.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/business/technology-of-business",
+    "imagine": "https://ichef.bbci.co.uk/images/ic/raw/p0pk35zn.jpg",
+    "data": "2026-12-09T04:13:16Z"
+  },
+  {
+    "titlu": "Verificarea faptei: Talibanii și presupusa interdicție a numelor feminine",
+    "rezumat": "Informațiile apărute online potrivit cărora talibanii ar fi înlocuit numele femeilor afgane cu termeni precum „capre” sau „vaci” s-au viralizat. Cu toate acestea, investigațiile arată că nu există dovezi privind o astfel de politică la nivel național.",
+    "sursa": "France 24",
+    "regiune": "INT",
+    "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261207-did-the-taliban-really-replace-afghan-women-s-names-with-goats-and-cows",
+    "imagine": "https://s.france24.com/media/display/4cc11078-f279-11f1-8c5e-bb901a9e300d/w:1280/p:16x9/capture-7cdf928e.jpg",
+    "data": "2026-12-09T04:13:16Z"
+  },
+  {
+    "titlu": "Incendiu la acoperișul a două clădiri din Sectorul 2",
+    "rezumat": "Un incendiu a izbucnit miercuri dimineață la acoperișurile a două clădiri alăturate din Sectorul 2 al Capitalei. Pompierii intervin la fața locului pentru localizarea și stingerea flăcărilor, nefiind înregistrate victime până în prezent.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/incendiu-la-acoperisurile-a-doua-cladiri-lipite-in-sectorul-2-al-capitalei-pompierii-intervin-pentru-a-localiza-si-stinge-focul-foto-video-1922400109402026120623040745",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23040745/1/incendiu-s2-9-dec-26.jpg?width=640",
+    "data": "2026-12-09T04:13:16Z"
+  },
+  {
     "titlu": "Companiile aeriene, afectate de stocuri minime și prețuri record la combustibil",
     "rezumat": "Stocurile globale de combustibil pentru aviație sunt aproape de minime istorice, generând costuri uriașe pentru companiile aeriene. Asociația Internațională a Transportului Aerian avertizează că operatorii trebuie să își adapteze strategiile financiare.",
     "sursa": "News.ro",
@@ -4462,41 +4498,5 @@
     "link": "https://www.news.ro/sport/celebrul-suporter-din-rd-congo-lumumba-a-fost-agresat-si-internat-in-spital-in-urma-unei-batai-intr-un-bar-1922401208272026121523036825",
     "imagine": "https://i0.1616.ro/media/2/2701/33670/23036825/1/lumumba.jpg?width=640",
     "data": "2026-12-08T13:23:56Z"
-  },
-  {
-    "titlu": "Banca maib din Republica Moldova se extinde pe piața din România",
-    "rezumat": "Cea mai mare bancă comercială din Republica Moldova, maib, își începe activitatea pe piața financiar-bancară din România. Decizia vine în urma aprobării primite de la Banca Națională a României și a fost anunțată de acționarul principal.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/o-noua-banca-in-romania-planurile-unui-miliardar-baltic-dupa-ce-bnr-a-dat-unda-verde-maib-celei-mai-mari-banci-din-republica-moldova_1002973.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/maib.png",
-    "data": "2026-12-08T13:23:56Z"
-  },
-  {
-    "titlu": "Gabriela Firea cere Comisiei Europene măsuri de protecție a copiilor pe internet",
-    "rezumat": "Eurodeputata Gabriela Firea i-a adresat o scrisoare președintei Comisiei Europene, Ursula von der Leyen, privind siguranța minorilor în mediul online. Ea solicită recunoașterea dreptului legal al bunicilor și tutorilor de a autoriza accesul copiilor la rețelele sociale.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/gabriela-firea-scrisoare-catre-ursula-von-der-leyen-privind-protectia-copiilor-in-mediul-online-21084797",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2024/07/firea-alegeri.png",
-    "data": "2026-12-08T13:23:56Z"
-  },
-  {
-    "titlu": "Fitch reduce prognoza de creștere economică a Moldovei pentru anul 2026",
-    "rezumat": "Agenția de evaluare financiară Fitch Ratings a revizuit în scădere estimarea de creștere economică a Republicii Moldova pentru anul 2026, la 1,3%. Pentru anul 2027, agenția estimează o accelerare a avansului PIB-ului la 3,2%.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/fitch-taie-prognoza-pentru-moldova-economia-ar-urma-sa-creasca-cu-doar-13-in-2026",
-    "imagine": "https://bani.md/wp-content/uploads/2022/06/fitch-rating.jpg",
-    "data": "2026-12-08T13:23:56Z"
-  },
-  {
-    "titlu": "Discuții privind comasarea localităților în Dolj",
-    "rezumat": "Mai multe localități din Dolj sunt deschise spre o comasare voluntară în cadrul reorganizării administrative. Un primar liberal a propus chiar unirea comunei sale cu o unitate dintr-un județ vecin.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/un-primar-din-dolj-ar-vrea-comasarea-comunei-pe-care-o-conduce-cu-o-comuna-dintr-un-judet-vecin-reactia-secretarului-general-al-psd-claudiu-manda-1922405808442026121423039245",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23039245/1/manda-8-dec-26.jpg?width=640",
-    "data": "2026-12-08T13:12:51Z"
   }
 ]
