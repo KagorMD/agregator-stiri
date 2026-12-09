@@ -1,20 +1,146 @@
 [
   {
+    "titlu": "Marea Britanie investighează poziția dominantă a Meta pe WhatsApp",
+    "rezumat": "Autoritatea de concurență din Marea Britanie a lansat o investigație asupra companiei Meta. Se verifică dacă restricționarea accesului pentru roboții conversaționali rivali pe WhatsApp afectează negativ piața.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/09/uk-launches-investigation-into-metas-ai-dominance-on-whatsapp",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/74/32/1200x675_cmsv2_6be111d0-f1f4-57c5-a3b5-1d2207569fff-10027432.jpg",
+    "data": "2026-12-09T17:32:36Z"
+  },
+  {
+    "titlu": "Liverpool pregătește un transfer spectaculos de 60 de milioane de euro",
+    "rezumat": "Gruparea „cormoranilor” este gata să dea o lovitură importantă pe piața transferurilor. Manchester United monitorizează și ea atent situația.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/anglia/revenire-de-senzatie-pregatita-de-liverpool-60-000-000-de-miscarea-facuta-de-manchester-united.html",
+    "imagine": "https://www.sport.ro/img/2026/12/09/171835/669cc250-a9cb-11f0-aa13-0b0479f6f42a.png?fm=jpg&q=80&fit=crop&crop=1920%2C1080%2C0%2C0&w=1280",
+    "data": "2026-12-09T17:32:36Z"
+  },
+  {
+    "titlu": "Probleme cu căldura în București: Agentul termic livrat este insuficient",
+    "rezumat": "Locuitorii racordați la sistemul centralizat din Capitală se confruntă în continuare a cu temperaturi scăzute în locuințe. O turbină pornită la CET Sud pentru suplimentarea energiei a fost oprită după doar câteva ore.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/cata-caldura-primesc-de-fapt-bucurestenii-in-apartamente-agentul-termic-livrat-cu-mult-sub-temperatura-necesara.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/09/163731/bucuresti-gettyimages-1485154207.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C575%2C0%2C112&watermark=og&w=1280",
+    "data": "2026-12-09T17:32:36Z"
+  },
+  {
+    "titlu": "Componenta principală pentru forarea Tunelului Poiana a ajuns pe șantier",
+    "rezumat": "Cel mai greu ansamblu al utilajului TBM a fost livrat pe șantierul Autostrăzii A1 Sibiu – Pitești. Această piesă centrală va pune în mișcare capul de foraj pentru noul tunel.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/autostrada-a1-sibiu-pitesti-99_1003468.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/a1_cartita3.png",
+    "data": "2026-12-09T17:32:36Z"
+  },
+  {
+    "titlu": "Evoluția conflictului dintre Statele Unite, Israel și Iran",
+    "rezumat": "Cele mai recente actualizări, știri și materiale video despre tensiunile militare și situația din regiune. Conflictul continuă să atragă atenția presei internaționale.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/us-iran-tensions",
+    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/03/05/7cd4c6d9-72c6-4312-8272-9fd50e1b4d3e/thumbnail/1200x630/69e37c73b1aec0e500b885ccea837373/gettyimages-2264013096.jpg",
+    "data": "2026-12-09T17:32:36Z"
+  },
+  {
+    "titlu": "Ajutor financiar pentru peste 200 de copii vulnerabili din Chișinău",
+    "rezumat": "Primăria Chișinău va acorda sprijin financiar copiilor din familii defavorizate. Comisia municipală a aprobat alocarea sumei de peste 670.000 de lei din bugetul local.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/peste-200-de-copii-din-familii-vulnerabile-din-chisinau-vor-primi-ajutor-financiar-din-bugetul-municipal",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796837303898-9ka8mtwf86d.jpeg",
+    "data": "2026-12-09T17:32:36Z"
+  },
+  {
+    "titlu": "Modalități de sprijin financiar pentru publicația Inside Climate News",
+    "rezumat": "Organizația de presă oferă cititorilor diverse opțiuni pentru a susține activitatea jurnalistică. Donațiile se pot face online, prin cec sau prin fonduri direcționate de donatori.",
+    "sursa": "Inside Climate News",
+    "regiune": "INT",
+    "link": "https://insideclimatenews.org/ways-to-give",
+    "imagine": "https://widgets.guidestar.org/gximage2?o=7858034&l=v4",
+    "data": "2026-12-09T17:32:36Z"
+  },
+  {
+    "titlu": "Rapoarte și ghiduri despre mobilitatea electrică și vehicule verzi",
+    "rezumat": "Platforma publică analizeze detaliate despre biciclete electrice, stații de încărcare și accesorii pentru vehicule. Sunt vizate în special inovațiile din domeniul transportului ecologic.",
+    "sursa": "CleanTechnica",
+    "regiune": "INT",
+    "link": "https://cleantechnica.com/cleantechnica-reports-guides",
+    "imagine": "https://cleantechnica.com/wp-content/uploads/2025/04/thenewlogisticsthumbnail.png",
+    "data": "2026-12-09T17:32:36Z"
+  },
+  {
+    "titlu": "Conflict de interese în acreditarea cursurilor pentru fizioterapeuți",
+    "rezumat": "Președintele comisiei care avizează cursurile obligatorii pentru fizioterapeuți este acuzat de afaceri în domeniu alături de soția sa. Un specialist care a criticat public această situație a fost suspendat.",
+    "sursa": "Context.ro",
+    "regiune": "RO",
+    "link": "https://context.ro/afacerile-familiei-presedintelui-comisiei-care-acrediteaza-furnizorii-de-cursuri-pentru-fizioterapeuti-sotia-vinde-cursuri-el-avizeaza-fizioterapeutul-care-a-criticat-public-situatia-a-fost-su",
+    "imagine": "https://context.ro/wp-content/uploads/2026/12/cover.png",
+    "data": "2026-12-09T17:32:36Z"
+  },
+  {
+    "titlu": "Cod portocaliu de viscol și ninsori în mai multe zone",
+    "rezumat": "Meteorologii au emis avertizări de vreme severă, incluzând intensificări puternice ale vântului și ninsori viscolite. Vremea rea va afecta mai multe regiuni ale țării până vineri.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/meteo/alerta-de-viscol-si-polei-in-mai-multe-regiuni-ale-tarii-cod-portocaliu-si-ninsori-pana-vineri",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2023/11/blizzard-15850_1280.jpg",
+    "data": "2026-12-09T17:32:36Z"
+  },
+  {
+    "titlu": "Olimpici la matematică și părinți cer modificarea regulamentului pentru 2027",
+    "rezumat": "Aproape o sută de elevi și părinți solicită Ministerului Educației să elimine probabilitatea ca Olimpiada din 2027 să se țină online. De asemenea, sunt cerute clarificări privind contestațiile și notarea.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/aproximativ-100-de-elevi-olimpici-si-parinti-cer-ministerului-educatiei-sa-modifice-regulamentului-care-permite-organizarea-online-a-olimpiadei-nationale-de-matematica-2027-solicitari-si-in-ceea-ce",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2025/07/dreamstime_m_157340579-e1767882868139.jpg",
+    "data": "2026-12-09T17:32:36Z"
+  },
+  {
+    "titlu": "Cele mai bune și mai rele cabine de rezervat pe un vas de croazieră",
+    "rezumat": "Un pasionat de croaziere explică ce tipuri de camere ar trebui evitate pe o navă. Sunt recomandate cu precădere cabinele poziționate în centrul vasului pentru un confort sporit.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/best-cruise-rooms-to-book-worst-cabins-avoid-frequent-cruiser-2026-12",
+    "imagine": "https://i.insider.com/6b0dc7fe73f126f9eccbbd30?width=1200&format=jpeg",
+    "data": "2026-12-09T17:32:36Z"
+  },
+  {
+    "titlu": "Un militar este judecat pentru pariuri pe acțiuni militare secrete",
+    "rezumat": "Un juriu va decide dacă un soldat din forțele speciale a încălcat legea privind utilizarea de informații privilegiate. Acesta a plasat pariuri pe platforma Polymarket legate de un raid din Venezuela.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308159837.jpg",
+    "data": "2026-12-09T17:32:36Z"
+  },
+  {
+    "titlu": "Tineri din Republica Moldova, instruiți electoral la Moscova",
+    "rezumat": "Mai multe persoane din Republica Moldova au participat la cursuri de consultantă politică și tehnici electorale în Rusia. Inițiativa a fost promovată de actori politici locali.",
+    "sursa": "RISE Moldova",
+    "regiune": "MD",
+    "link": "https://www.rise.md/articol/planul-lui-gagauz-instruire-electorala-la-moscova-pentru-tineri-din-moldova",
+    "imagine": "https://www.rise.md/wp-content/uploads/2026/11/Gagauz-cover-instruire-electorala_01.jpg",
+    "data": "2026-12-09T17:32:36Z"
+  },
+  {
+    "titlu": "JPMorgan dezvoltă un laborator de inteligență artificială pentru tranzacții",
+    "rezumat": "Banca americană lansează un nou centru de cercetare dedicat modelelor financiare predictive. Proiectul este coordonat de un profesor universitar și urmărește optimizarea gestionării riscurilor.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/jpmorgan-ai-lab-foundation-models-trading-120926",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2304438118.jpg",
+    "data": "2026-12-09T17:32:36Z"
+  },
+  {
     "titlu": "Autoritățile caută responsabilii pentru atacul cibernetic asupra datelor cetățenilor",
     "rezumat": "Ministrul Dezvoltării Economice a declarat că autoritățile încă nu au identificat autorii atacului cibernetic în masă. Incidentul a vizat datele a circa 450.000 de cetățeni din Republica Moldova.",
     "sursa": "Realitatea.md",
     "regiune": "MD",
     "link": "https://realitatea.md/cine-se-afla-in-spatele-atacului-cibernetic-care-a-furat-datele-moldovenilor-raspunsul-ministrului-economiei",
     "imagine": "https://realitatea.md/wp-content/uploads/2026/08/atac-cibernetic-franta.jpg",
-    "data": "2026-12-09T17:24:07Z"
-  },
-  {
-    "titlu": "Un militar riscă un proces lung pentru pariuri pe o operațiune secretă",
-    "rezumat": "Un soldat din forțele speciale va fi judecat pentru încălcarea legislației privind utilizarea informațiilor confidențiale. Acesta a plasat pariuri pe o acțiune militară folosind platforma Polymarket.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308159837.jpg",
     "data": "2026-12-09T17:24:07Z"
   },
   {
@@ -6172,131 +6298,5 @@
     "link": "https://www.france24.com/en/asia-pacific/20261029-north-korea-launches-around-a-dozen-ballistic-missiles-amid-rising-tensions-with-south-korea",
     "imagine": "https://s.france24.com/media/display/0ac746ca-d365-11f1-9273-47de50b3c1e4/w:1280/p:16x9/8efcd0312653794523a7f6070b46e97a42de8d92.jpg",
     "data": "2026-12-09T09:31:50Z"
-  },
-  {
-    "titlu": "22 de ani de închisoare pentru un bărbat care și-a violat fiica",
-    "rezumat": "Un individ în vârstă de 40 de ani a fost condamnat sever. El și-a abuzat sistematic fiica vitregă începând de la vârsta de 11 ani.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/o-copila-violata-sistematic-de-tatal-vitreg-de-la-varsta-de-11-ani-agresorul-a-primit-22-de-ani-de-inchisoare",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796807658138-aqooljqdzi.jpg",
-    "data": "2026-12-09T09:31:50Z"
-  },
-  {
-    "titlu": "Noi cercetări despre riscurile viitoare ale supervulcanului Toba",
-    "rezumat": "Acum 74.000 de ani, supervulcanul din Sumatra a provocat o erupție catastrofală. Oamenii de știință analizează acum semnificația acestor evenimente pentru viitor.",
-    "sursa": "Știință & Tehnică",
-    "regiune": "RO",
-    "link": "https://stiintasitehnica.com/supervulcanul-toba-ce-ne-spun-noile-descoperiri-despre-riscul-unor-mari-eruptii-viitoare",
-    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/GettyImages-1149741066-1152x648-1.jpg",
-    "data": "2026-12-09T09:31:50Z"
-  },
-  {
-    "titlu": "Ghiduri și recenzii pentru echipamentele de locuințe inteligente",
-    "rezumat": "Specialiștii analizează cele mai recente termostate și sisteme de securitate. Recenziile ajută utilizatorii să aleagă dispozitivele potrivite pentru casele lor.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/smart-home-review",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B6927_e6db04.jpeg?quality=90&strip=all&crop=0%2C6.9923008450148%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-09T09:31:50Z"
-  },
-  {
-    "titlu": "Tragedie la Criuleni: Un șofer beat a ucis un bărbat",
-    "rezumat": "Un șofer aflat sub influența alcoolului a lovit un microbuz oprit pe marginea drumului. Proprietarul, aflat sub vehicul pentru reparații, a murit pe loc.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/a9d2d7f1c429397a/tragedie-la-criuleni-un-barbat-a-murit-strivit-de-microbuzul-sau-pe-care-incerca-sa-l-repare-fiind-lovit-din-spate-de-un-sofer-beat-crita.html?icid=widget:numbers:header-strip:fa-gavel_1_decedat",
-    "imagine": "https://media.unimedia.info/unimedia/20261209081216/5c4b7e5e7bc938575af99fa5690fca3ab3eae90511f5805450d994ceb2f6710d.jpg",
-    "data": "2026-12-09T09:31:50Z"
-  },
-  {
-    "titlu": "Ascensiunea lui Petru Popescu, de la ligile inferioare la naționala Moldovei",
-    "rezumat": "În urmă cu doi ani și jumătate, Petru Popescu evolua în ligile inferioare și la fotbal pe plajă. Astăzi, el a devenit un jucător de bază și erou al echipei naționale a Moldovei.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/tretiia-liga-rossii-amoliga-futzal-pliaz",
-    "imagine": "https://moldfootball.com/upfiles/info_line/ea5cbe7917293a422e68bd267c8e949137938800.jpg",
-    "data": "2026-12-09T09:21:53Z"
-  },
-  {
-    "titlu": "Noi semafoare montate într-o intersecție aglomerată din Ialoveni",
-    "rezumat": "Primăria Ialoveni a finalizat reamenajarea unei intersecții circulate. Noua instalație de semaforizare este funcțională și se află în prezent în perioada de testare.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/schimbari-importante-in-orasul-ialoveni-au-fost-conectate-semafoarele-intr-o-intersectie-aglomerata",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/ialoveni4.jpeg",
-    "data": "2026-12-09T09:21:53Z"
-  },
-  {
-    "titlu": "Atolii tropicali, amenințați de creșterea nivelului mării până în 2100",
-    "rezumat": "Cel puțin o treime din terenurile în prezent sigure de pe insulele tropicale joase riscă să fie acoperite de ape până la sfârșitul secolului. Fenomenul este provocat de încălzirea globală și creșterea nivelului oceanelor.",
-    "sursa": "Carbon Brief",
-    "regiune": "INT",
-    "link": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
-    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/12/A6T74X.webp",
-    "data": "2026-12-09T09:21:53Z"
-  },
-  {
-    "titlu": "Norvegia a monitorizat un convoi rus întors din drum după un atac ucrainean",
-    "rezumat": "Autoritățile norvegiene au urmărit două nave de marfă rusești care s-au întors din drum în urma unei acțiuni militare ucrainene. Ambele vase se află sub sancțiuni internaționale și au fost utilizate anterior pentru transporturi între Coreea de Nord și Rusia.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/09/norway-tracks-russian-convoy-in-baltic-that-turned-back-after-ukrainian-strike",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/63/08/1200x675_cmsv2_629b97cf-85e8-57a6-ae56-b1812d816c06-10026308.jpg",
-    "data": "2026-12-09T09:21:53Z"
-  },
-  {
-    "titlu": "Reguli noi privind interzicerea rețelelor sociale pentru minorii sub 16 ani",
-    "rezumat": "Autoritățile analizează modalitățile prin care va fi implementată interdicția accesului la rețelele de socializare pentru copii. Măsura vizează protejarea minorilor în mediul online.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/cum-va-fi-aplicata-interdictia-retelelor-sociale-pentru-copiii-sub-16-ani",
-    "imagine": "https://www.ziarulnational.md/getimages/1024x576x2/large/6b18f22eeddf0_3cd4ce10-f33d-11f1-bf02-8d4190b3cf30.webp",
-    "data": "2026-12-09T09:21:53Z"
-  },
-  {
-    "titlu": "Mary Barra exclude o retragere iminentă din fruntea General Motors",
-    "rezumat": "Directorul general al gigantului auto General Motors a declarat că nu intenționează să se retragă. Declarația vine la scurt timp după ce compania a început să analizeze și posibili candideri externi pentru această funcție.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/gm-mary-barra-not-ready-retire-succession-120826",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GM%20CEO%20Mary%20Barra.jpg",
-    "data": "2026-12-09T09:21:53Z"
-  },
-  {
-    "titlu": "Unul din trei români din diaspora ia în calcul revenirea definitivă acasă",
-    "rezumat": "Aproape 30% dintre românii stabiliți în străinătate își exprimă dorința de a se întoarce definitiv în România. Printre motive se numără legăturile emoționale și dorul de casă.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/economic/1-din-3-romani-plecati-peste-hotare-vrea-sa-revina-definitiv-in-romania-de-ce-iau-in-calcul-intoarcerea-674958.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F9%2F674958%2Ffotojet-37-a9d38ef7.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-09T09:21:53Z"
-  },
-  {
-    "titlu": "Inteligența artificială remodelează din temelii industria tehnologică",
-    "rezumat": "Inteligența artificială a devenit o prezență constantă și transformatoare în viața cotidiană. De la asistenți virtuali precum ChatGPT și Gemini până la proiecte majore, tehnologia schimbă radical industria IT.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/ai-artificial-intelligence",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-09T09:21:53Z"
-  },
-  {
-    "titlu": "Atac cu droni al rebelilor houthi asupra unui zgârie-nori din Riad",
-    "rezumat": "Rebelii houthi din Yemen au lovit celebrul Kingdom Tower din capitala Arabiei Saudite. În urma atacului, 13 persoane au fost rănite, iar clădirea a suferit pagube materiale.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/rebelii-houthi-au-lovit-kingdom-tower-un-simbol-al-riadului-13-persoane-au-fost-ranite/33916219.html",
-    "imagine": "https://gdb.rferl.org/1F0486BF-857B-4A87-8D58-AFFCEBE6B885.jpg",
-    "data": "2026-12-09T09:21:53Z"
-  },
-  {
-    "titlu": "Portalul Bursa.ro oferă actualizări economice și financiare în timp real",
-    "rezumat": "Platforma de știri economice furnizează informații verificate și analize din domeniul financiar, afaceri și politici publice. Cititorii au acces la date actualizate direct de la sursă.",
-    "sursa": "Bursa.ro",
-    "regiune": "RO",
-    "link": "https://www.bursa.ro/ziar-prima-pagina/2026",
-    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
-    "data": "2026-12-09T09:21:53Z"
   }
 ]
