@@ -19,8 +19,7 @@ SURSE_PAGINI = [
     {"nume": "Digi24", "url": "https://www.digi24.ro/stiri", "regiune": "RO"},
     {"nume": "G4Media", "url": "https://www.g4media.ro/", "regiune": "RO"},
     {"nume": "HotNews", "url": "https://hotnews.ro/", "regiune": "RO"},
-    {"nume": "Adevărul", "url": "https://adevarul.ro/stiri-interne", "regiune": "RO"},
-    {"nume": "Libertatea", "url": "https://www.libertatea.ro/stiri-noi/", "regiune": "RO"},
+    {"nume": "Adevărul", "url": "https://adevarul.ro/stiri-interne", "regiune": "RO"},    
     {"nume": "Știrile ProTV", "url": "https://stirileprotv.ro/stiri/actualitate/", "regiune": "RO"},
     {"nume": "Observator News", "url": "https://observatornews.ro/", "regiune": "RO"},
     {"nume": "Antena 3 CNN", "url": "https://www.antena3.ro/actualitate", "regiune": "RO"},
@@ -93,7 +92,6 @@ SURSE_PAGINI = [
     {"nume": "CU SENS", "url": "https://cusens.md/", "regiune": "MD"},
     {"nume": "Moldfootball", "url": "https://moldfootball.com/", "regiune": "MD"},
     {"nume": "SP Bălți", "url": "https://esp.md/ro", "regiune": "MD"},
-    {"nume": "Nokta.md", "url": "https://nokta.md/", "regiune": "MD"},
 
 # --- INTERNAȚIONALE ---
     # General & Politică internațională
