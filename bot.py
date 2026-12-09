@@ -54,8 +54,7 @@ SURSE_PAGINI = [
 
     # Natură, Mediu & Agricultură
     {"nume": "Green Report", "url": "https://www.green-report.ro/", "regiune": "RO"},
-    {"nume": "InfoClima", "url": "https://www.infoclima.ro/", "regiune": "RO"},
-    {"nume": "G4Media Mediu", "url": "https://www.g4media.ro/mediu", "regiune": "RO"},
+    {"nume": "InfoClima", "url": "https://www.infoclima.ro/", "regiune": "RO"},    
     {"nume": "Agrointeligența", "url": "https://agrointel.ro/", "regiune": "RO"},
 
     # Sport
@@ -94,8 +93,7 @@ SURSE_PAGINI = [
     {"nume": "BBC News", "url": "https://www.bbc.com/news", "regiune": "INT"},
     {"nume": "The Guardian World", "url": "https://www.theguardian.com/world", "regiune": "INT"},
     {"nume": "Euronews", "url": "https://www.euronews.com/news", "regiune": "INT"},
-    {"nume": "DW World", "url": "https://www.dw.com/en/top-stories/s-9097", "regiune": "INT"},
-    {"nume": "France 24", "url": "https://www.france24.com/en/", "regiune": "INT"},    
+    {"nume": "DW World", "url": "https://www.dw.com/en/top-stories/s-9097", "regiune": "INT"},      
     {"nume": "Al Jazeera", "url": "https://www.aljazeera.com/news/", "regiune": "INT"},
     {"nume": "Channel 4 News", "url": "https://www.channel4.com/news/", "regiune": "INT"},
     {"nume": "Politico Europe", "url": "https://www.politico.eu/latest", "regiune": "INT"},
@@ -106,13 +104,11 @@ SURSE_PAGINI = [
     # Economie & Finanțe globale
     {"nume": "CNBC World", "url": "https://www.cnbc.com/world/", "regiune": "INT"},
     {"nume": "Yahoo Finance", "url": "https://finance.yahoo.com/news/", "regiune": "INT"},    
-    {"nume": "Business Insider", "url": "https://www.businessinsider.com/latest", "regiune": "INT"},
-    {"nume": "Fortune", "url": "https://fortune.com/latest/", "regiune": "INT"},
+    {"nume": "Business Insider", "url": "https://www.businessinsider.com/latest", "regiune": "INT"},    
     {"nume": "Quartz", "url": "https://qz.com/latest", "regiune": "INT"},
     {"nume": "Euronews Business", "url": "https://www.euronews.com/business", "regiune": "INT"},
     # Știință, Spațiu & Cercetare
-    {"nume": "ScienceDaily", "url": "https://www.sciencedaily.com/news/top/science/", "regiune": "INT"},
-    {"nume": "Phys.org", "url": "https://phys.org/", "regiune": "INT"},
+    {"nume": "ScienceDaily", "url": "https://www.sciencedaily.com/news/top/science/", "regiune": "INT"},    
     {"nume": "Live Science", "url": "https://www.livescience.com/news", "regiune": "INT"},
     {"nume": "New Scientist", "url": "https://www.newscientist.com/subject/space/", "regiune": "INT"},
     {"nume": "Space.com", "url": "https://www.space.com/news", "regiune": "INT"},
