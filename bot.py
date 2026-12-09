@@ -16,8 +16,7 @@ FUS_SITE = ZoneInfo("Europe/Chisinau")
 SURSE_PAGINI = [
 # --- ROMÂNIA ---
     # Actualitate, Politică & Investigații
-    {"nume": "Digi24", "url": "https://www.digi24.ro/stiri", "regiune": "RO"},
-    {"nume": "G4Media", "url": "https://www.g4media.ro/", "regiune": "RO"},
+    {"nume": "Digi24", "url": "https://www.digi24.ro/stiri", "regiune": "RO"},    
     {"nume": "HotNews", "url": "https://hotnews.ro/", "regiune": "RO"},
     {"nume": "Adevărul", "url": "https://adevarul.ro/stiri-interne", "regiune": "RO"},    
     {"nume": "Știrile ProTV", "url": "https://stirileprotv.ro/stiri/actualitate/", "regiune": "RO"},
