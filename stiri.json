@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Noua cursă spațială: SUA și China se întrec pentru Lună",
+    "rezumat": "Competiția pentru cucerirea Lunii se intensifică în acest secol. SUA mizează pe o abordare colaborativă, în timp ce China dezvoltă un program spațial secret.",
+    "sursa": "New Scientist",
+    "regiune": "INT",
+    "link": "https://www.newscientist.com/article/2602530-china-and-the-us-are-racing-to-put-astronauts-on-the-moon-who-will-win",
+    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322902409.jpg",
+    "data": "2026-12-09T11:22:53Z"
+  },
+  {
+    "titlu": "Impactul războiului din Ucraina asupra Deltei Dunării",
+    "rezumat": "Un baraj de 6,5 metri afectează grav ecosistemul Deltei Dunării. România resimte astfel efectele directe ale conflictului de la graniță.",
+    "sursa": "Green Report",
+    "regiune": "RO",
+    "link": "https://green-report.ro/65-metri-care-sufoca-delta-dunarii-cum-plateste-romania-pretul-razboiului-din-ucraina",
+    "imagine": "https://green-report.ro/wp-content/uploads/2015/06/DSC2776b.jpg",
+    "data": "2026-12-09T11:22:53Z"
+  },
+  {
+    "titlu": "Reacții internaționale împărțite după încheierea conferinței COP31",
+    "rezumat": "Presa din întreaga lume oferă perspective diverse și divergente cu privire la rezultatele și concluziile summitului climatic COP31.",
+    "sursa": "Carbon Brief",
+    "regiune": "INT",
+    "link": "https://www.carbonbrief.org/media-reaction-who-is-to-blame-for-cop31-failure",
+    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/11/media-reax-china.jpg",
+    "data": "2026-12-09T11:22:53Z"
+  },
+  {
+    "titlu": "Bărbat din Galați, atacat grav de fosta soție",
+    "rezumat": "Un bărbat de 46 de ani a fost rănit grav cu un cuțit de către fosta sa soție. Alarma la numărul 112 a fost dată chiar de fiul lor în vârstă de 13 ani.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/un-galatean-risca-sa-ramana-mutilat-dupa-ce-a-fost-atacat-de-sotie-copilul-lor-de-13-ani-a-sunat-la-112.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/09/104848/vlcsnap-2026-12-09-12h43m21s313.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-09T11:22:53Z"
+  },
+  {
+    "titlu": "Nicuşor Dan l-a numit interimar pe Luca Niculescu la Energie",
+    "rezumat": "Președintele Nicușor Dan a luat act de demisia lui Dumitru Chisăliță din fruntea Ministerului Energiei. Premierul Luca Niculescu va prelua interimatul portofoliu.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/nicusor-dan-a-semnat-decretul-prin-care-ia-act-de-demisia-lui-chisalita-si-pe-cel-privind-desemnarea-premierului-niculescu-ca-interimar-la-sefia-ministerului-energiei-1922402009272026121123041526",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23041526/1/screenshot-2025-07-25-191954.jpg?width=640",
+    "data": "2026-12-09T11:22:53Z"
+  },
+  {
+    "titlu": "Reflecții despre valoarea libertății în vremuri dificile",
+    "rezumat": "O incursiune în semnificația libertății prin prisma unor citate celebre. Articolul subliniază importanța acestui concept fundamental pentru societate.",
+    "sursa": "Europa Liberă România",
+    "regiune": "RO",
+    "link": "https://romania.europalibera.org/a/vom-muri-si-vom-fi-liberi-sau-dictionar-politic-10-cuvinte-invatate-in-vremuri-bune-de-tinut-minte-in-vremuri-grele/33713525.html",
+    "imagine": "https://gdb.rferl.org/41f05258-3c90-4bab-a97a-6b1521eb9def_cx10_cy5_cw88_w1200_h630.jpg",
+    "data": "2026-12-09T11:22:53Z"
+  },
+  {
+    "titlu": "Anunțul surprinzător făcut de Gheorghe Hagi",
+    "rezumat": "Selecționerul echipei naționale a vorbit despre bilanțul din 2026 și obiectivele viitoare. În plan personal, acesta a dezvăluit o poreclă inedită pe care a adoptat-o.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/nationala/gica-hagi-a-surprins-pe-toata-lumea-asa-ma-cheama-de-acum-inainte.html",
+    "imagine": "https://www.sport.ro/img/2026/11/17/181357/deschidere-hagi.jpg?fm=jpg&q=80&fit=crop&crop=1200%2C676%2C0%2C0&w=1280",
+    "data": "2026-12-09T11:22:53Z"
+  },
+  {
+    "titlu": "Pink și Carey Hart divorțează după 21 de ani",
+    "rezumat": "Cântăreața Pink și soțul ei, Carey Hart, au decis să se despartă. Cei doi au confirmat vestea printr-o declarație comună adresată publicului.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/pink-si-sotul-ei-carey-hart-divorteaza-21085736",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/profimedia-1078569524.jpg",
+    "data": "2026-12-09T11:22:53Z"
+  },
+  {
+    "titlu": "Cele mai performante tablete cu ecran E Ink",
+    "rezumat": "O selecție a celor mai bune dispozitive bazate pe cerneală electronică disponibile pe piață. Aceste tablete sunt ideale pentru pasionații de lectură și scris.",
+    "sursa": "Engadget",
+    "regiune": "INT",
+    "link": "https://www.engadget.com/mobile/tablets/best-e-ink-tablet-130037939.html",
+    "imagine": "https://www.engadget.com/engadget/best-e-ink-tablet-130037939/1ccb20d0-d75d-11f0-aeff-61a83ba6683c.jpg",
+    "data": "2026-12-09T11:22:53Z"
+  },
+  {
+    "titlu": "Ghid simplificat pentru instalarea panourilor solare acasă",
+    "rezumat": "Materialul explică pașii esențiali pentru succesul montării sistemelor fotovoltaice rezidențiale. Sunt evidențiate și beneficiile combinării acestora cu pompe de căldură sau mașini electrice.",
+    "sursa": "CleanTechnica",
+    "regiune": "INT",
+    "link": "https://cleantechnica.com/home-solar-and-electrification",
+    "imagine": "https://cleantechnica.com/wp-content/uploads/2023/11/Electrum-BS-card-1-1-800x450-1.jpg",
+    "data": "2026-12-09T11:22:53Z"
+  },
+  {
+    "titlu": "Cele mai căutate subiecte de pe Google în România",
+    "rezumat": "Google a dat publicității topul căutărilor efectuate de români de-a lungul anului. Clasamentul reflectă principalele interese, evenimente și personalități care au marcat perioada recentă.",
+    "sursa": "Zona IT",
+    "regiune": "RO",
+    "link": "https://zonait.ro/cautarile-romanilor-pe-google-2026",
+    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/Cautarile-romanilor-pe-Google-in-2026.png",
+    "data": "2026-12-09T11:22:53Z"
+  },
+  {
+    "titlu": "Nuclearelectrica renunță la parteneriatul cu NuScale pentru Doicești",
+    "rezumat": "Compania românească a decis să oprească colaborarea cu americanii de la NuScale pentru reactoarele modulare mici. Nuclearelectrica va căuta un nou partener pentru acest proiect energetic.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/economie/nuclearelectrica-renunta-la-nuscale-si-cauta-un-alt-partener-pentru-mini-reactoarele-nucleare-de-la-doicesti",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2024/03/doicesti-centrala-nuscale-scaled.jpg",
+    "data": "2026-12-09T11:22:53Z"
+  },
+  {
+    "titlu": "Emmanuel Macron propune consultări privind datele alegerilor prezidențiale",
+    "rezumat": "Președintele Franței a cerut deschiderea unor discuții oficiale referitoare la posibila modificare a calendarului electoral pentru alegerile din 2027.",
+    "sursa": "France 24",
+    "regiune": "INT",
+    "link": "https://www.france24.com/en/france/20261209-macron-asks-for-consultations-regarding-french-presidential-election-dates",
+    "imagine": "https://s.france24.com/media/display/dfde6024-f3bc-11f1-9554-39135063a4e7/w:1280/p:16x9/2026-12-08T163241Z-1474159279-RC2S3PAGCOM4-RTRMADP-3-FRANCE-POLITICS.jpg",
+    "data": "2026-12-09T11:22:53Z"
+  },
+  {
+    "titlu": "Incendiu de proporții în Chișinău stins după ore de intervenție",
+    "rezumat": "Peste 100 de angajați ai Ministerului Afacerilor Interne au fost mobilizați pentru a lichida flăcările. Incendiul a fost localizat cu succes după mai bine de trei ore de eforturi.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/5ed2a3dad22b09f1/update-peste-100-de-angajati-ai-mai-mobilizati-la-incendiul-din-chisinau-focul-a-fost-localizat-dupa-mai-bine-de-trei-ore.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261209121220/cd83c386-7341-45a2-8d65-560ce2b6d289.jpg",
+    "data": "2026-12-09T11:22:53Z"
+  },
+  {
+    "titlu": "Atac cibernetic major asupra sistemului de plăți din SUA",
+    "rezumat": "Departamentul de Stat al SUA a fost ținta unei breșe informatice semnificative. Mai multe misiuni diplomatice americane au fost nevoite temporar să efectueze tranzacții exclusiv în numerar.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/securitate-informatica/hackerii-au-spart-sistemul-de-plati-al-departamentului-de-stat-al-sua-ambasadele-americane-fortate-sa-plateasca-in-numerar-19291047",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2020/07/hacker.jpg",
+    "data": "2026-12-09T11:22:53Z"
+  },
+  {
     "titlu": "Târgu Neamț: Bărbat căzut de la etaj încercând să scape de tâlhari",
     "rezumat": "Un bărbat de 30 de ani a ajuns în stare gravă la spital după ce a căzut de la fereastra unui hotel. Doi tineri bănuiți de tâlhărie au fost reținuți pentru 24 de ore.",
     "sursa": "Adevărul",
