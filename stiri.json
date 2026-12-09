@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Buletinul informativ Politico Pro Sănătate: Abonați-vă acum",
+    "rezumat": "Politico oferă un briefing zilnic dedicat schimbărilor din sistemul de sănătate. Abonații primesc analize matinale despre deciziile majore din sectorul sanitar.",
+    "sursa": "Politico Europe",
+    "regiune": "INT",
+    "link": "https://www.politico.eu/politico-pro-gesundheit-newsletter-trial",
+    "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2025/10/21/Health-Care-FA.png",
+    "data": "2026-12-09T02:43:04Z"
+  },
+  {
+    "titlu": "Curtea Supremă din SUA analizează cerințele de cetățenie pentru vot",
+    "rezumat": "Judecătorii americani dezbat cerințele stricte impuse de statul Arizona privind dovedirea cetățeniei la vot. Republicanii susțin măsura, în timp ce asociațiile civice avertizează că aceasta ar putea exclude alegători eligibili.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18b766a7f7-1796781926.jpg?resize=1920%2C1440",
+    "data": "2026-12-09T02:43:04Z"
+  },
+  {
     "titlu": "Noi sancțiuni americane împotriva Iranului anunțate de Trezorerie",
     "rezumat": "Departamentul Trezoreriei SUA a impus sancțiuni vizând companii de transport maritim, persoane fizice și două petroliere. Măsurile fac parte dintr-o nouă operațiune economică destinată exercitării de presiuni asupra Iranului.",
     "sursa": "Al Jazeera",
@@ -4479,24 +4497,6 @@
     "regiune": "RO",
     "link": "https://www.digi24.ro/magazin/stil-de-viata",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
-    "data": "2026-12-08T13:02:53Z"
-  },
-  {
-    "titlu": "O româncă de 28 de ani devine parlamentar în Spania",
-    "rezumat": "Elena Arafat va reprezenta Partidul Socialist Muncitoresc Spaniol (PSOE) în Parlamentul de la Madrid. Aceasta este o reușită notabilă pentru comunitatea românească din Spania.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/o-romanca-de-28-de-ani-ajunge-in-parlamentul-spaniei-elena-arafat-va-reprezenta-p",
-    "imagine": "https://www.datocms-assets.com/43475/1796725897-elena-arafat-sursa-foto-facebook-victor-negrescu.png?auto=format&fit=max&w=1200",
-    "data": "2026-12-08T13:02:53Z"
-  },
-  {
-    "titlu": "Cele mai noi analize și știri de pe blogul PwC România",
-    "rezumat": "Secțiunea dedicată blogului PwC România oferă perspective de specialitate asupra subiectelor economice și de afaceri actuale.",
-    "sursa": "HotNews",
-    "regiune": "RO",
-    "link": "https://hotnews.ro/c/economie/blogul-pwc-romania",
-    "imagine": "https://hotnews.ro/wp-content/uploads/2024/06/1200x630.png",
     "data": "2026-12-08T13:02:53Z"
   }
 ]
