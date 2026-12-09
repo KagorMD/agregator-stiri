@@ -159,7 +159,7 @@ CUVINTE_RECLAME = [
     "emag","/tag/", "/categorie/", "/category/", "/autor/", "/author/",
     "/video/", "/galerie/", "/search", "/live", "/fm", "/radio",
     "/asculta", "/emisiuni", "/podcast", "/contact", "/despre",
-    "/confidentialitate", "/termeni", "/cookies"
+    "/confidentialitate", "/termeni", "/cookies","gateway"
 ]
 
 client = genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))
