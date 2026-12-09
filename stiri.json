@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Lenovo pregătește un laptop inovator cu ecran rotativ",
+    "rezumat": "Imagini recent scurate indică faptul că modelul conceptual ThinkBook 14 VertiFlex de la Lenovo ar putea ajunge în curând pe piață. Dispozitivul dispune de un ecran de 14 inch care se poate roti pentru a oferi o orientare verticală.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1052700/lenovos-rotating-laptop-concept-might-become-reality",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Lenovo-ThinkBook-14-Vertiflex-with-its-screen-rotated-into-portrait-mode-front-and-rear.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+    "data": "2026-12-09T12:53:23Z"
+  },
+  {
+    "titlu": "Uniunea Europeană monitorizează atent dosarele de corupție din Apărare",
+    "rezumat": "Evoluția dosarelor de corupție de la Ministerul Apărării va juca un rol important în viitoarele evaluări ale Republicii Moldova de către Uniunea Europeană. Deciziile instanțelor vor fi decisive pentru parcursul european al țării.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/09/ue-cu-ochii-pe-dosarele-de-coruptie-de-la-aparare-verdictele-vor-conta-in-evaluarea-republicii-moldova/314118",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F09%2F025c56df-1c83-40ca-9dfe-5187a48b3aae_Emilia35.webp&width=1200&height=630",
+    "data": "2026-12-09T12:53:23Z"
+  },
+  {
+    "titlu": "Parisul va renunța treptat la indicatoarele rutiere clasice",
+    "rezumat": "Autoritățile pariziene au decis să elimine aproximativ 1.800 de indicatoare direcționale în următorii cinci ani. Măsura face parte dintr-un amplu proiect de reorganizare a spațiului urban.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/adio-indicatoare-o-mare-capitala-europeana-pregateste-o-schimbare-majora-in-trafic",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/indicatoare-rutiere-paris.jpg",
+    "data": "2026-12-09T12:53:23Z"
+  },
+  {
+    "titlu": "Consumul frecvent de gustări sărate, asociat cu riscuri intestinale",
+    "rezumat": "Adolescenții care consumă des produse sărate pot prezenta un risc mai mare de a dezvolta boli inflamatorii intestinale la vârsta adultă. În schimb, dietele bogate în fructe și pește reduc considerabil acest risc.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261208005144.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/asian-woman-eating-potato-chips.webp",
+    "data": "2026-12-09T12:53:23Z"
+  },
+  {
+    "titlu": "Guvernul majorează ajutorul pentru încălzire în sezonul rece",
+    "rezumat": "Executivul urmează să aprobe dublarea ajutorului financiar acordat populației pentru energie în perioada iernii. Valoarea sprijinului va crește de la 50 la 100 de lei pentru beneficiari.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/economic/guvernul-va-adopta-dublarea-ajutorului-la-energie-pe-perioada-iernii-de-la-50-la-100-lei-cine-beneficiaza-675003.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F9%2F675003%2Fscreenshot-2026-12-09-144839-cc14e775.png&w=1200&h=630&c=1",
+    "data": "2026-12-09T12:53:23Z"
+  },
+  {
+    "titlu": "Șase destinații europene ideale pentru vacanța de Crăciun",
+    "rezumat": "Descoperă șase orașe spectaculoase din Europa, renumite pentru târgurile tradiționale și atmosfera de sărbătoare. Aceste destinații oferă experiențe de neuitat pentru călătorii în perioada Crăciunului.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/6-destinatii-europene-de-poveste-de-craciun-21085769",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/shutterstock_1249070626-scaled.jpg",
+    "data": "2026-12-09T12:53:23Z"
+  },
+  {
+    "titlu": "Performanță notabilă pentru micii fotbaliști români la Madrid",
+    "rezumat": "Echipa U12 de la ACS Mediaș 2022, antrenată de Eric de Oliveira, s-a clasat pe locul al treilea la ESEI Madrid Elite Cup. Tinerii jucători au obținut rezultate remarcabile în fața unor academii de renume.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/surpriza-la-madrid-juniorii-lui-eric-de-oliveira-pe-podium-alaturi-de-barcelona-si-atletico-4650957",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwOSUyRjMxMTk2NjRfMzExOTY2NF9X/aGF0c0FwcC1JbWFnZS0yMDI2LTEyLTA5/LWF0LTE0XzI1XzE3LTEuanBlZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTc4NjMz/MDgyOTYzZjg4MTU5ZTc4NDczZDc2Y2E3M2E0.thumb.jpg",
+    "data": "2026-12-09T12:53:23Z"
+  },
+  {
+    "titlu": "Incendiu violent la un complex acvatic din apropierea Parisului",
+    "rezumat": "Un foc puternic a izbucnit miercuri dimineață la centrul acvatic Camille-Muffat din localitatea Rosny-sous-Bois. Pompierii au intervenit de urgență pentru a lichida flăcările care au cuprins întreaga clădire.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/09/footage-shows-flames-engulfing-aquatic-centre-near-paris",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/69/31/1200x675_cmsv2_66aa3b1a-bb0a-51c7-95e5-689617e8d599-10026931.jpg",
+    "data": "2026-12-09T12:53:23Z"
+  },
+  {
+    "titlu": "Tensiuni politice pe marginea unei posibile moțiuni de cenzură",
+    "rezumat": "UDMR nu exclude depunerea unei moțiuni împotriva Guvernului în cazul asumării răspunderii pe reforma administrativă. Reprezentanții formațiunii resping însă orice apropiere de partidul AUR.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/contre-aur-udmr-privind-o-motiune-peiu-eu-ii-vad-destul-de-apropiati-pe-colegii-nostri-csoma-aur-este-un-partid-extremist-4072247",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA5JTJGMzExOTY3M18zMTE5/NjczX3BldHJpc29yLXBlaXUtY3NvbWEt/Ym90b25kLmpwZyZ3PTEyMDAmaD02MzAm/emM9MSZoYXNoPWNlNzQyMzQ3ZWNjMDk4MDkzMjc5MTA4NmQwYTkzZmYy.thumb.jpg",
+    "data": "2026-12-09T12:53:23Z"
+  },
+  {
+    "titlu": "Noi cercetări privind conservarea păsărilor în Peru",
+    "rezumat": "Oamenii de știință analizează coronamentul pădurilor pentru a înțelege mai bine lacunele din programele de protecție a speciilor de păsări din Peru. Studiul aduce perspective noi în domeniul conservării mediului.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/scanning-forest-canopy-offers-insights-into-gaps-in-peruvian-bird-conservation",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07191708/Image_4.png",
+    "data": "2026-12-09T12:53:23Z"
+  },
+  {
+    "titlu": "Publicul poate susține investigațiile PressOne printr-un simplu SMS",
+    "rezumat": "Platforma de presă independentă a lansat o nouă metodă de finanțare lunară prin abonament SMS. Cititorii pot contribui cu 4 euro trimitând un mesaj simplu, fără a fi nevoie de card sau cont.",
+    "sursa": "PressOne",
+    "regiune": "RO",
+    "link": "https://pressone.ro/de-azi-poti-finanta-o-ancheta-pressone-cu-un-sms-trimite-aflu-la-8864",
+    "imagine": "https://img.pressone.ro/EN7RkbsjoRNzewiOYWNS8TNllEg=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F07%2F08133732%2FSustine-PressOne-2.jpg",
+    "data": "2026-12-09T12:53:23Z"
+  },
+  {
+    "titlu": "Primarul Bacăului, Lucian Viziteu, vizat într-un nou dosar DNA",
+    "rezumat": "Edilul Bacăului a anunțat că are calitatea de suspect într-o investigație a Direcției Naționale Anticorupție. Surse locale indică faptul că ancheta vizează numirea conducerii unui spital din oraș.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/lucian-viziteu-usr-anunta-ca-are-calitatea-de-suspect-intr-un-nou-dosar-al-dna-alaturi-de-alte-persoane-am-incredere-in-justitie-ca-va-actiona-corect-si-rapid-si-ca-adevarul-va-iesi-la-iveala-1922404409142026121423042191",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23042191/1/viziteu.jpg?width=640",
+    "data": "2026-12-09T12:53:23Z"
+  },
+  {
+    "titlu": "Inteligența artificială poate sparge sisteme de criptare bancară",
+    "rezumat": "Evoluția rapidă a modelelor de inteligență artificială ridică semnale de alarmă privind securitatea datelor. Aceste tehnologii ar putea identifica vulnerabilități critice în sistemele financiare și aplicațiile digitale.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/modelele-ai-ar-fi-identificat-o-vulnerabilitate-in-criptarea-folosita-de-banci-aplicatii-si-portofele-crypto",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/08/Sisteme-ai-securitate-cibernetica.jpg",
+    "data": "2026-12-09T12:53:23Z"
+  },
+  {
+    "titlu": "AUR preia șefia Comisiei de Apărare din Senatul României",
+    "rezumat": "Liderii grupurilor parlamentare au decis ca partidul AUR să preia conducerea Comisiei de apărare din Senat. Funcția de președinte i-a revenit senatorului Mircia Chelaru.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/aur-preia-conducerea-comisiei-de-aparare-din-senat-mircia-chelaru-numit-presedint",
+    "imagine": "https://www.datocms-assets.com/43475/1757239625-george-simion.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-09T12:53:23Z"
+  },
+  {
+    "titlu": "Brazilia investește masiv într-un supercomputer pentru inteligență artificială",
+    "rezumat": "Autoritățile braziliene au demarat noi proiecte pentru a-și sponsoriza infrastructura tehnologică națională. Printre acestea se numără dezvoltarea unui supercomputer de mare putere destinat inovațiilor locale în AI.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
+    "imagine": "https://spectrum.ieee.org/media-library/president-lula-of-brazil-holding-up-a-miniature-model-of-a-supercomputer.jpg?id=68840224&width=1200&height=600&coordinates=0%2C296%2C0%2C731",
+    "data": "2026-12-09T12:53:23Z"
+  },
+  {
     "titlu": "PSD propune introducerea unui sistem de vot uninominal mixt",
     "rezumat": "Social-democrații vor propune revenirea la votul uninominal pentru Parlament. Potrivit conducerii partidului, noul sistem ar putea combina listele electorale cu colegiile uninominale.",
     "sursa": "Digi24",
@@ -6163,140 +6298,5 @@
     "link": "https://spotmedia.ro/stiri/economie/ministerul-de-finante-renunta-la-indexarea-obligatorie-a-taxelor-locale-in-2027-majorarea-impozitelor-va-fi-la-alegerea-primariilor",
     "imagine": "https://spotmedia.ro/wp-content/uploads/2022/01/Depositphotos_233881802_L.jpg",
     "data": "2026-12-08T20:42:55Z"
-  },
-  {
-    "titlu": "Ilie Bolojan acuză PSD de schizofrenie politică și fuga de responsabilitate",
-    "rezumat": "Liderul PNL critică atitudinea social-democraților, despre care spune că încearcă să pozeze în opoziție deși se află la guvernare. Bolojan susține că PSD evită asumarea deciziilor dificile și nu mai are pe cine da vina.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/bolojan-psd-intr-forma-schizofrenie-politica-guvernare-singur-acum-incercat-dupa-trei-zile-joace-rolul-opozitiei-acum-dea-vina-da-ceva-greu-psd-fuge-1922403208002026122223040338",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23040338/1/bologrindi.jpg?width=640",
-    "data": "2026-12-08T20:42:55Z"
-  },
-  {
-    "titlu": "Discuții militare la Bruxelles pentru viitorul Ucrainei post-război",
-    "rezumat": "Reprezentanți militari din SUA, Ucraina și state europene se vor reuni la Bruxelles pentru a discuta despre securitatea post-conflict. Anunțul a fost făcut de emisarul american Jared Kushner.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/jared-kushner-anunta-discutii-militare-cu-ucraina-ue-si-tari-europene-cheie-la-bruxelles-pentru-viitorul-post-razboi-4071373",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA3dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMTcl/MkYwMyUyRjAzJTJGNzQ3Nzc1Xzc0Nzc3/NV9qYXJlZC1rdXNobmVyLUdldHR5SW1h/Z2VzLTYzMjQxOTU2NC5qcGcmdz0xMjAw/Jmg9NjMwJnpjPTEmaGFzaD0wMTE2ZTA3/NWM0NDQ1ZmRkY2FjNWUzMzQ2ODEyZDJmZQ==.thumb.jpg",
-    "data": "2026-12-08T20:42:55Z"
-  },
-  {
-    "titlu": "Justiția americană acuză un director că a trimis cipuri AI în China",
-    "rezumat": "Departamentul de Justiție din SUA a pus sub acuzare mai mulți oameni de afaceri. Aceștia sunt bănuiți că au încercat să ocolească sancțiunile pentru a exporta cipuri Nvidia în China.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b18450080-1796752640.jpg?resize=1920%2C1440",
-    "data": "2026-12-08T20:42:55Z"
-  },
-  {
-    "titlu": "Anthropic interzice utilizarea inteligenței artificiale Claude pentru cercetarea în criptografie",
-    "rezumat": "Compania Anthropic a introdus noi măsuri de siguranță pentru asistentul său AI. Utilizatorii nu mai pot folosi modelul Claude pentru a căuta vulnerabilități în algoritmii cunoscuți de criptare.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
-    "data": "2026-12-08T20:42:55Z"
-  },
-  {
-    "titlu": "BCE cere politici fiscale prudente pe fondul ascensiunii extremismului",
-    "rezumat": "Vicepreședintele BCE, Boris Vujčić, avertizează actorii politici asupra necesității unor politici economice sănătoase. Apelul vine în contextul în care partidele extremiste câștigă teren și intră la guvernare în mai multe state europene.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/08/exclusive-ecb-vice-president-vujcic-urges-sound-policies-as-fringe-parties-gain-ground-acr",
-    "imagine": "https://images.euronews.com/articles/stories/10/01/69/57/1200x675_cmsv2_9f835694-9645-5ef6-ad5a-7e136cdc4335-10016957.jpg",
-    "data": "2026-12-08T20:33:30Z"
-  },
-  {
-    "titlu": "Ilie Bolojan exclude o moțiune de cenzură semnată alături de AUR",
-    "rezumat": "Liderul PNL declară că liberalii nu vor semna o moțiune de cenzură împreună cu AUR în viitorul apropiat. Totuși, el nu exclude o astfel de acțiune în caz de disfuncționalități majore la nivel guvernamental.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/raspunsul-lui-ilie-bolojan-intrebat-daca-pnl-va-semna-sau-va-vota-alaturi-de-aur-o-motiune-de-cenzura-impotriva-guvernului-4071349",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjIwJTJGMzA4MDY0OV8zMDgw/NjQ5X2lsaWUtYm9sb2phbi1pbnF1YW0t/bWFsaW5hLW5vcm9jZWEuanBnJnc9MTIw/MCZoPTYzMCZ6Yz0xJmhhc2g9MzFmNWM0/YWM1OTJhNWFhMDcwNDJhZDc5NDZlNDRkOTU=.thumb.jpg",
-    "data": "2026-12-08T20:33:30Z"
-  },
-  {
-    "titlu": "Un congresman american își retrage acuzația de genocid la adresa Israelului",
-    "rezumat": "Democratul Jerry Nadler și-a nuanțat declarațiile făcute într-un interviu de rămas-bun, înainte de a se retrage din Congresul Statelor Unite. El a refuzat ulterior termenul de genocid folosit anterior pentru a descrie războiul din Fâșia Gaza.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/8/us-congressman-backtracks-on-calling-israels-war-in-gaza-a-genocide",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b18168bb2e79-1796740747.jpg?resize=1920%2C1440",
-    "data": "2026-12-08T20:33:30Z"
-  },
-  {
-    "titlu": "PNL ia în calcul un congres pentru fuziunea cu Forța Dreptei",
-    "rezumat": "Președintele PNL, Ilie Bolojan, a anunțat că formațiunea s-ar putea reuni în congres. Măsura este pregătită pe fondul discuțiilor avansate privind absorbția partidului Forța Dreptei.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/bolojan-este-posibil-sa-avem-un-congres-pentru-ca-suntem-intr-o-faza-avansata-de-fuziune-prin-absortie-cu-forta-dreptei-1922402608002026122223040331",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23040331/1/congres-pnl-21-iunie.jpg?width=640",
-    "data": "2026-12-08T20:33:30Z"
-  },
-  {
-    "titlu": "Steven Cheung părăsește Casa Albă",
-    "rezumat": "Directorul de comunicare al lui Donald Trump a decis să plece din funcție. Plecarea sa vine după demisiile altor figuri cheie din administrație, precum Karoline Leavitt și Susie Wiles.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/08/trumps-communications-director-steven-cheung-leaving-white-house",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/60/46/1200x675_cmsv2_c5d52deb-e632-510c-80d3-62ace56cf670-10026046.jpg",
-    "data": "2026-12-08T20:23:35Z"
-  },
-  {
-    "titlu": "SUA relaxează restricțiile pentru aprobarea parcurilor eoliene",
-    "rezumat": "Guvernul american a simplificat procesul de avizare pentru energia eoliană. Măsura este susținută, cel mai probabil, de noua legislație privind infrastructura.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2204378076.jpg",
-    "data": "2026-12-08T20:23:35Z"
-  },
-  {
-    "titlu": "A murit Frank Miller, creatorul benzilor desenate „Sin City”",
-    "rezumat": "Legendarul creator de benzi desenate Frank Miller s-a stins din viață la New York, la vârsta de 69 de ani. Anunțul a fost făcut marți de compania sa de producție.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/magazin/timp-liber/cultura/frank-miller-a-murit-creatorul-benzilor-desenate-sin-city-avea-69-de-ani-4071351",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA4JTJGMzExODc3OV8zMTE4/Nzc5X3Byb2ZpbWVkaWEtMTE0NzkyNjA1/Ny5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD0xZjAzY2FiZWFjODY5MGEzOWRhM2MwMzMzZjQ1NDJmNw==.thumb.jpg",
-    "data": "2026-12-08T20:23:35Z"
-  },
-  {
-    "titlu": "Soprana Maria Pleșca lansează un colind emoționant",
-    "rezumat": "Artista aduce în pragul sărbătorilor o interpretare proprie a colindului „Vino, Iisuse, în inima mea”. Piesa are un mesaj spiritual puternic și unește publicul de pe ambele maluri ale Prutului.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/soprana-maria-plesca-lanseaza-un-colind-emotionant-vino-iisuse-in-inima-mea-uneste-de-sarbatori-republica-moldova-si-romania",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/soprana-maria-plesca.webp",
-    "data": "2026-12-08T20:23:35Z"
-  },
-  {
-    "titlu": "Focare de pestă porcină africană descoperite în Chișinău",
-    "rezumat": "Trei focare de pestă porcină africană au fost confirmate în capitală. Ancheta arată că animalele au fost hrănite cu resturi din cantinele unor școli, practică strict interzisă de autorități.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/5a87e0b4f11f08df/alerta-in-moldova-trei-cazuri-de-pesta-porcina-africana-depistate-in-capitala.html?icid=widget:numbers:header-strip:fa-stethoscope_3_cazuri",
-    "imagine": "https://media.unimedia.info/unimedia/20261208141248/047079a39dfc8c24347ea90e713e8a25dd400dcccae1b28b27b4e491648a2f16.png",
-    "data": "2026-12-08T20:13:01Z"
-  },
-  {
-    "titlu": "Trafic rutier în condiții de iarnă pe drumurile din țară",
-    "rezumat": "Circulația pe drumurile naționale se desfășoară în condiții de iarnă, deși carosabilul este în general curat. Temperaturile la nivelul țării oscilează în jurul valorilor de zero grade.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/drumurile-nationale-sunt-practicabile-dar-se-circula-in-conditii-de-iarna-unde-au-intervenit-drumarii",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/drumuri-AND.jpg",
-    "data": "2026-12-08T20:13:01Z"
-  },
-  {
-    "titlu": "O nouă aplicație open-source înlocuiește cu succes un popular lansator",
-    "rezumat": "Supernova Launcher este o alternativă gratuită și fără reclame pentru utilizatorii de Android care duc dorul vechiului Nova Launcher. Noua aplicație open-source oferă o experiență similară și foarte apreciată.",
-    "sursa": "ZDNET",
-    "regiune": "INT",
-    "link": "https://www.zdnet.com/tech/supernova-launcher-free-open-source-nova-alternative",
-    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/supernovahero.jpg",
-    "data": "2026-12-08T20:13:01Z"
   }
 ]
