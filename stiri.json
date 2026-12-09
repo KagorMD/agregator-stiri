@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Campaniile Digi24: Reportaje speciale și anchete de actualitate",
+    "rezumat": "Urmăriți reportajele speciale realizate de jurnaliștii Digi24 în cadrul campaniilor de informare și sociale. Materialele jurnalistice abordează evenimente de actualitate și teme de interes public.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/special/campanii-digi24",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
+    "data": "2026-12-09T03:13:30Z"
+  },
+  {
+    "titlu": "Anthropic interzice folosirea modelelor Claude pentru spargerea criptării",
+    "rezumat": "Compania americană Anthropic a interzis utilizarea inteligenței sale artificiale Claude pentru dezvoltarea de metode menite să compromită sistemele criptografice. Măsura vine însoțită de extinderea mecanismelor de securitate pentru a asigura respectarea noilor reguli.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/anthropic-interzice-utilizarea-modelelor-claude-pentru-dezvoltarea-de-metode-de-spargere-a-criptarii-1922400109002026120523040166",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23040166/1/anthropic-afp3.jpg?width=640",
+    "data": "2026-12-09T03:13:30Z"
+  },
+  {
     "titlu": "Fondul CVC negociază crearea unui gigant european de tip off-price",
     "rezumat": "Grupul CVC Capital Partners poartă discuții pentru a prelua și dezvolta divizia de magazine off-price a retailerului Modivo. Tranzacția vizează extinderea rețelelor HalfPrice și ShockPrice la nivel european.",
     "sursa": "Economica.net",
@@ -4479,24 +4497,6 @@
     "regiune": "RO",
     "link": "https://www.economica.net/romanii-modernizeaza-reteaua-electrica-din-olanda-cu-oameni-si-echipamente-de-la-noi-nou-contract-intre-electromontaj-si-tennet_1002968.html",
     "imagine": "https://www.economica.net/wp-content/uploads/2026/12/electromontaj-olanda.png",
-    "data": "2026-12-08T13:12:51Z"
-  },
-  {
-    "titlu": "WhatsApp lansează o funcție de securitate anti-fraudă",
-    "rezumat": "Noua opțiune „Scam Alert” avertizează utilizatorii în timp real despre mesaje suspecte primite de la necunoscuți. Analiza datelor se face direct pe dispozitiv, menținând criptarea mesajelor.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/8e4edd8903ba499a/whatsapp-introduce-o-noua-functie-de-securitate-ce-trebuie-sa-activeze-utilizatorii-pentru-a-evita-fraudele-online.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
-    "imagine": "https://media.unimedia.info/unimedia/20261208141224/0516f2002238025aee8a512c98b80f54c3bd22fe1bdcd0fcf835e6f8acb6b9aa.png",
-    "data": "2026-12-08T13:12:51Z"
-  },
-  {
-    "titlu": "Trei focare de pestă porcină africană depistate la Chișinău",
-    "rezumat": "Autoritățile sanitare-veterinare au confirmat apariția a trei focare de pestă porcină africană în municipiul Chișinău.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/trei-focare-de-pesta-porcina-inregistrate-in-chisinau",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796735112757-766bsls99f2.jpg",
     "data": "2026-12-08T13:12:51Z"
   }
 ]
