@@ -32,13 +32,11 @@ SURSE_PAGINI = [
     {"nume": "Recorder", "url": "https://recorder.ro/", "regiune": "RO"},
     {"nume": "PressOne", "url": "https://pressone.ro/", "regiune": "RO"},
     {"nume": "Snoop", "url": "https://snoop.ro/", "regiune": "RO"},
-    {"nume": "Context.ro", "url": "https://context.ro/", "regiune": "RO"},
-    {"nume": "Stiripesurse", "url": "https://www.stiripesurse.ro/", "regiune": "RO"},
+    {"nume": "Context.ro", "url": "https://context.ro/", "regiune": "RO"},    
     {"nume": "Mediafax", "url": "https://www.mediafax.ro/", "regiune": "RO"},
 
     # Economie, Finanțe & Energie    
     {"nume": "Economica.net", "url": "https://www.economica.net/category/economie", "regiune": "RO"},    
-    {"nume": "Wall-Street.ro", "url": "https://www.wall-street.ro/", "regiune": "RO"},
     {"nume": "CursDeGuvernare", "url": "https://cursdeguvernare.ro/", "regiune": "RO"},
     {"nume": "Economedia", "url": "https://economedia.ro/", "regiune": "RO"},
     {"nume": "Bursa.ro", "url": "https://www.bursa.ro/", "regiune": "RO"},
