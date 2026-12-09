@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "FlyOne transferă o parte din avioane în registrul românesc",
+    "rezumat": "Cea mai mare companie aeriană din Republica Moldova intenționează să mute aproape jumătate dintre aeronavele sale sub jurisdicția Autorității Aeronautice Civile Române.",
+    "sursa": "Mold-Street",
+    "regiune": "MD",
+    "link": "https://www.mold-street.com/noutate/de-ce-flyone-cea-mai-mare-companie-aeriana-din-moldova-transfera-o-parte-din-aeronavele-sale-in-registrul-romanesc",
+    "imagine": "https://www.mold-street.com/storage/news_img/2018/08/16/news1_mediu.jpg",
+    "data": "2026-12-09T09:31:50Z"
+  },
+  {
+    "titlu": "Volkswagen va concedia 7.500 de angajați și reduce prognoza",
+    "rezumat": "Producătorul auto german se așteaptă la costuri majore de restructurare în acest an. Compania și-a revizuit în jos estimările privind vânzările pentru 2026.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/volkswagen-job-cuts-sales-forecast-2026-120826",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2306572209.jpg",
+    "data": "2026-12-09T09:31:50Z"
+  },
+  {
+    "titlu": "Mediul de afaceri din Moldova cere tranziție pentru normele UE",
+    "rezumat": "Autoritățile de la Chișinău intenționează să solicite perioade de tranziție. Măsura vine în sprijinul economiei, pentru a evita costurile prea mari de adaptare.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/economic/mediul-de-afaceri-din-moldova-are-nevoie-de-o-perioada-de-tranzitie-pentru-adaptarea-la-cerintele-ue",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/63a7f5a494adcc4f2284a120c74a10da.jpg",
+    "data": "2026-12-09T09:31:50Z"
+  },
+  {
+    "titlu": "Noi reguli stabilite de NASA pentru utilizarea brandului",
+    "rezumat": "Agenția spațială americană a implementat ghiduri stricte. Acestea reglementează modul în care pot fi folosite marca, produsele derivate și materialele media.",
+    "sursa": "NASA News",
+    "regiune": "INT",
+    "link": "https://www.nasa.gov/nasa-brand-center",
+    "imagine": "https://www.nasa.gov/wp-content/uploads/2023/07/lrc-2016-h1-p-meatball-092805.jpg",
+    "data": "2026-12-09T09:31:50Z"
+  },
+  {
+    "titlu": "Pacienți în frig în spitalele din Capitală din cauza ELCEN",
+    "rezumat": "Primăria Capitalei critică dur compania ELCEN pentru lipsa de responsabilitate. Mai multe spitale din București au rămas fără agent termic adecvat.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/social/bolnavii-din-trei-spitale-din-bucuresti-stau-in-frig-primaria-capitalei-este-inimaginabil",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/03/calorifer-rece-Spotmedia.png",
+    "data": "2026-12-09T09:31:50Z"
+  },
+  {
+    "titlu": "Centrul de date majorează facturile la energie ale consumatorilor",
+    "rezumat": "Costurile în creștere generate de centrele de date sunt transferate treptat către consumatori. Experții avertizează asupra impactului negativ al acestor tarife suplimentare.",
+    "sursa": "Inside Climate News",
+    "regiune": "INT",
+    "link": "https://insideclimatenews.org/news/08122026/maryland-pjm-data-centers-electric-bills",
+    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2283604617.jpg",
+    "data": "2026-12-09T09:31:50Z"
+  },
+  {
+    "titlu": "Clinici din România vând „hărți ale creierului” pentru diagnostic",
+    "rezumat": "Mai multe clinici private promovează servicii controversate bazate pe scanări cerebrale. Acestea promit diagnosticarea precoce a unor boli grave precum Alzheimer sau ADHD.",
+    "sursa": "Snoop",
+    "regiune": "RO",
+    "link": "https://snoop.ro/clinici-din-romania-vand-harti-ale-creierului-cu-care-promit-sa-depisteze-alzheimerul-si-sa-trateze-adhd-ul",
+    "imagine": "https://snoop.ro/wp-content/uploads/2026/12/brainmapping-dariana-snoop-scaled.avif",
+    "data": "2026-12-09T09:31:50Z"
+  },
+  {
+    "titlu": "Startup-ul de securitate AI Formal atrage finanțare de 35 milioane",
+    "rezumat": "Compania fondată de Mokhtar Bacha a impresionat investitorii importanți. Aceasta oferă soluții inovatoare pentru controlul agenților AI la nivel de rețea.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Formal-founder-Mokhtar-Bacha.png?resize=1200,818",
+    "data": "2026-12-09T09:31:50Z"
+  },
+  {
+    "titlu": "Coreea de Nord a lansat o serie de rachete balistice",
+    "rezumat": "Phenianul a testat aproximativ o duzină de rachete cu rază scurtă de acțiune. Lansarea vine pe fondul escaladării tensiunilor cu Coreea de Sud.",
+    "sursa": "France 24",
+    "regiune": "INT",
+    "link": "https://www.france24.com/en/asia-pacific/20261029-north-korea-launches-around-a-dozen-ballistic-missiles-amid-rising-tensions-with-south-korea",
+    "imagine": "https://s.france24.com/media/display/0ac746ca-d365-11f1-9273-47de50b3c1e4/w:1280/p:16x9/8efcd0312653794523a7f6070b46e97a42de8d92.jpg",
+    "data": "2026-12-09T09:31:50Z"
+  },
+  {
+    "titlu": "22 de ani de închisoare pentru un bărbat care și-a violat fiica",
+    "rezumat": "Un individ în vârstă de 40 de ani a fost condamnat sever. El și-a abuzat sistematic fiica vitregă începând de la vârsta de 11 ani.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/o-copila-violata-sistematic-de-tatal-vitreg-de-la-varsta-de-11-ani-agresorul-a-primit-22-de-ani-de-inchisoare",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796807658138-aqooljqdzi.jpg",
+    "data": "2026-12-09T09:31:50Z"
+  },
+  {
+    "titlu": "Noi soluții digitale românești prezentate în platforma Idea Playground",
+    "rezumat": "Proiectul evidențiază inițiative locale inovatoare, printre care o aplicație împotriva risipei alimentare. Sunt promovate, de asemenea, soluții pentru programul teatrelor și situații de urgență.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/idea-playground-mancare-salvata-de-la-risipa-programul-teatrelor-si-un-ghid-pentru-situatii-de-urgenta",
+    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39510/image-39510-760x400-00-65.jpg?v=1796736891",
+    "data": "2026-12-09T09:31:50Z"
+  },
+  {
+    "titlu": "Cele mai recente noutăți și recenzii despre tehnologia casnică",
+    "rezumat": "Platforma oferă o privire de ansamblu asupra celor mai noi gadgeturi. Sunt analizate dispozitive pentru bucătărie, divertisment acasă și case inteligente.",
+    "sursa": "Engadget",
+    "regiune": "INT",
+    "link": "https://www.engadget.com/category/home-product-reviews",
+    "imagine": "https://www.engadget.com/img/engadget-meta-image.png",
+    "data": "2026-12-09T09:31:50Z"
+  },
+  {
+    "titlu": "Noi cercetări despre riscurile viitoare ale supervulcanului Toba",
+    "rezumat": "Acum 74.000 de ani, supervulcanul din Sumatra a provocat o erupție catastrofală. Oamenii de știință analizează acum semnificația acestor evenimente pentru viitor.",
+    "sursa": "Știință & Tehnică",
+    "regiune": "RO",
+    "link": "https://stiintasitehnica.com/supervulcanul-toba-ce-ne-spun-noile-descoperiri-despre-riscul-unor-mari-eruptii-viitoare",
+    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/GettyImages-1149741066-1152x648-1.jpg",
+    "data": "2026-12-09T09:31:50Z"
+  },
+  {
+    "titlu": "Ghiduri și recenzii pentru echipamentele de locuințe inteligente",
+    "rezumat": "Specialiștii analizează cele mai recente termostate și sisteme de securitate. Recenziile ajută utilizatorii să aleagă dispozitivele potrivite pentru casele lor.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/smart-home-review",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B6927_e6db04.jpeg?quality=90&strip=all&crop=0%2C6.9923008450148%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-09T09:31:50Z"
+  },
+  {
+    "titlu": "Tragedie la Criuleni: Un șofer beat a ucis un bărbat",
+    "rezumat": "Un șofer aflat sub influența alcoolului a lovit un microbuz oprit pe marginea drumului. Proprietarul, aflat sub vehicul pentru reparații, a murit pe loc.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/a9d2d7f1c429397a/tragedie-la-criuleni-un-barbat-a-murit-strivit-de-microbuzul-sau-pe-care-incerca-sa-l-repare-fiind-lovit-din-spate-de-un-sofer-beat-crita.html?icid=widget:numbers:header-strip:fa-gavel_1_decedat",
+    "imagine": "https://media.unimedia.info/unimedia/20261209081216/5c4b7e5e7bc938575af99fa5690fca3ab3eae90511f5805450d994ceb2f6710d.jpg",
+    "data": "2026-12-09T09:31:50Z"
+  },
+  {
     "titlu": "Ascensiunea lui Petru Popescu, de la ligile inferioare la naționala Moldovei",
     "rezumat": "În urmă cu doi ani și jumătate, Petru Popescu evolua în ligile inferioare și la fotbal pe plajă. Astăzi, el a devenit un jucător de bază și erou al echipei naționale a Moldovei.",
     "sursa": "Moldfootball",
