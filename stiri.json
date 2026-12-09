@@ -1,12 +1,138 @@
 [
   {
-    "titlu": "Militar trimis în judecată după pariuri pe un raid militar",
-    "rezumat": "Un juriu urmează să decidă dacă un soldat din forțele speciale a încălcat legile privind utilizarea de informații privilegiate. Acesta a plasat pariuri pe acțiuni militare folosind platforma Polymarket.",
-    "sursa": "Ars Technica",
+    "titlu": "Primarul Bacăului, cercetat de DNA pentru numiri ilegale la spital",
+    "rezumat": "Lucian-Daniel Stanciu-Viziteu este vizat într-un dosar de abuz în serviciu privind numirea unui manager fără studii corespunzătoare. DNA a efectuat percheziții în cadrul anchetei.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/dna-il-cerceteaza-pe-primarul-bacaului-pentru-numirea-ilegala-a-unui-manager-de-spital-23857096",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/7565298-mediafax_foto-alexandru_dobre-scaled.jpg",
+    "data": "2026-12-09T16:33:38Z"
+  },
+  {
+    "titlu": "Franța dezvoltă rachete cu rază lungă pe fondul incertitudinii americane",
+    "rezumat": "Parisul analizează posibilitatea unei colaborări cu Germania și Marea Britanie pentru un nou program de rachete. Demersul survine pe măsură ce încrederea în sprijinul militar al SUA scade.",
+    "sursa": "Independent World",
     "regiune": "INT",
-    "link": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308159837.jpg",
-    "data": "2026-12-09T16:23:30Z"
+    "link": "https://www.independent.co.uk/news/world/europe/france-long-range-missile-us-deep-strike-russia-b3099756.html",
+    "imagine": "https://static.independent.co.uk/2026/12/09/16/12/GettyImages-2298702068.jpg?trim=338,0,802,1708&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-09T16:33:38Z"
+  },
+  {
+    "titlu": "Fuziunea Tesla-SpaceX, un scenariu considerat neviabil de analiști",
+    "rezumat": "Deși o fuziune între companiile lui Elon Musk este exclusă din motive practice, colaborarea dintre cele două entități va continua să se intensifice.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/10/spacex-starman-tesla.jpg?resize=1200,675",
+    "data": "2026-12-09T16:33:38Z"
+  },
+  {
+    "titlu": "Bruxelles-ul adoptă o poziție dură față de China",
+    "rezumat": "Comisia Europeană lansează un set de măsuri comerciale pentru a reduce dependența de China. Succesul acestora depinde însă de dorința statelor membre și a companiilor de a face schimbări structurale.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/09/europe-is-arming-itself-for-a-trade-fight-with-china-will-it-pull-the-trigger",
+    "imagine": "https://images.euronews.com/articles/stories/09/97/08/96/1200x675_cmsv2_04570115-acf0-58c9-b573-6e31d30b336d-9970896.jpg",
+    "data": "2026-12-09T16:33:38Z"
+  },
+  {
+    "titlu": "Prețuri record la apartamentele din Chișinău la final de 2026",
+    "rezumat": "Costul mediu al unui metru pătrat de locuință în Chișinău a urcat la 1.790 de euro. Cifra marchează un maxim istoric după o perioadă de stagnare a pieței imobiliare.",
+    "sursa": "Mold-Street",
+    "regiune": "MD",
+    "link": "https://www.mold-street.com/noutate/record-imobiliar-la-chisinau-1790-de-euro-pentru-un-metru-patrat-la-final-de-2026",
+    "imagine": "https://www.mold-street.com/storage//mediu_gallery//1796795211.jpg",
+    "data": "2026-12-09T16:33:38Z"
+  },
+  {
+    "titlu": "Bărbat reținut pentru furturi din bancomate în Capitală",
+    "rezumat": "Un suspect de 33 de ani este cercetat pentru că bloca fantele bancomatelor cu dispozitive improvizate. Acesta reușea astfel să sustragă banii utilizatorilor din Sectorul 2.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/metoda-prin-care-un-barbat-ar-fi-furat-aproape-2577845.html",
+    "imagine": "https://cdn.adh.reperio.news/image-3/38075988-5139-4bdc-a424-9d554355313e/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-09T16:33:38Z"
+  },
+  {
+    "titlu": "Gigi Becali pregătește remanierea lotului FCSB",
+    "rezumat": "Patronul FCSB caută soluții pentru a renunța la jucătorii care nu au convins. Obiectivul este evitarea unei noi ratări a calificării în play-off.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/diamantul-pe-care-l-are-fcsb-in-curte-daca-as-fi-la-craiova-sau-rapid-as-sta-pe-varfuri-sa-il-iau.html",
+    "imagine": "https://www.sport.ro/img/2026/10/30/191924/gigi-becali.jpg?fm=jpg&q=80&fit=crop&crop=5566%2C3137%2C0%2C106&w=1280",
+    "data": "2026-12-09T16:33:38Z"
+  },
+  {
+    "titlu": "Caz șocant în Orhei: tată beat pus să conducă mașina pe fiul de 12 ani",
+    "rezumat": "Un bărbat aflat sub influența alcoolului a fost surprins de poliție în timp ce își lăsa copilul de 12 ani la volan. Incidentul face parte dintr-o serie de contravenții grave înregistrate în raion.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/3a358a253d92491d/video-caz-revoltator-la-orhei-un-tata-si-a-pus-fiul-de-12-ani-sa-conduca-masina-pentru-ca-era-beat-barbatul-statea-pe-bancheta-din-spate-cand-i-a-oprit-politia.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
+    "imagine": "https://media.unimedia.info/unimedia/20261209171240/521b63a0d14ce76b850d621bdebc2727ff18e42dbbafc608cd92b8af65f31d39.png",
+    "data": "2026-12-09T16:33:38Z"
+  },
+  {
+    "titlu": "Proteste în Canada împotriva noii legislații economice",
+    "rezumat": "Premierul Carney promovează o lege destinată accelerării marilor proiecte pentru a contracara tarifele impuse de SUA. Măsura a generat nemulțumiri și demonstrații în țară.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18b8d9b88a-1796782297.jpg?resize=1920%2C1440",
+    "data": "2026-12-09T16:33:38Z"
+  },
+  {
+    "titlu": "Statul, prejudiciat prin importul ilegal de mașini pentru persoane cu dizabilități",
+    "rezumat": "Curtea de Conturi a descoperit că peste 1.200 de vehicule scutite de taxe au fost utilizate ilegal de terți. Pierderile la bugetul R. Moldova se ridică la zeci de milioane de lei.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/masini-importate-fara-taxe-pentru-persoane-cu-dizabilitati-dar-conduse-de-altii-statul-a-pierdut-zeci-de-milioane-de-lei/33916528.html",
+    "imagine": "https://gdb.rferl.org/BFAA9CE5-86FA-4239-9BB8-2ADDA4C4A035.jpg",
+    "data": "2026-12-09T16:33:38Z"
+  },
+  {
+    "titlu": "Gilead și Chai Discovery dezvoltă medicamente cu ajutorul inteligenței artificiale",
+    "rezumat": "Parteneriatul vizează utilizarea AI-ului pentru designul unor molecule medicamentoase complexe. Testele au demonstrat rezultate promițătoare în ceea ce privește afinitatea țintelor terapeutice.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/gilead-chai-discovery-ai-drug-design-partnership-120926",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2207830290.jpg",
+    "data": "2026-12-09T16:33:38Z"
+  },
+  {
+    "titlu": "Copil de 10 ani din Chișinău, găsit în siguranță de polițiști",
+    "rezumat": "Un minor care a plecat de acasă în zori a fost localizat și readus familiei. Poliția a intervenit prompt după sesizarea tatălui.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/incidente/la-chisinau-politistii-au-gasit-un-baiat-de-10-ani-si-l-au-inapoiat-parintilor",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/c91141cac7283ebb28cc841d1afe6473.jpg",
+    "data": "2026-12-09T16:33:38Z"
+  },
+  {
+    "titlu": "Parlamentul stabilește calendarul dezbaterilor pentru bugetul anului 2027",
+    "rezumat": "Biroul permanent a definit agenda legislativă pentru perioada 10-18 decembrie. Prioritatea principală o reprezintă examinarea proiectelor bugetare pentru anul 2027.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/biroul-permanent-a-stabilit-agenda-parlamentului-pentru-1018-decembrie-bugetele-pentru-2027-in-dezbatere",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b197c3bdc1ba_6b19752d35bb4_R3_23034.webp",
+    "data": "2026-12-09T16:33:38Z"
+  },
+  {
+    "titlu": "Aneta Gonța despre reglementarea audiovizualului și provocările actuale",
+    "rezumat": "Președinta Consiliului Audiovizualului discută despre independența instituției și monitorizarea mediului online. Interviul atinge subiecte sensibile precum închiderea unor posturi TV și alegerile din Găgăuzia.",
+    "sursa": "CU SENS",
+    "regiune": "MD",
+    "link": "https://cusens.md/ro/interviu-cu-sens/aneta-gonta-monitorizarea-audiovizualului-si-a-online-ului-alegeri-in-utag-inchiderea-unor-tv-uri",
+    "imagine": "https://cusens.md/wp-content/uploads/2026/12/cover-clean-3.png",
+    "data": "2026-12-09T16:33:38Z"
+  },
+  {
+    "titlu": "Topul celor mai bogate 50 de familii din SUA",
+    "rezumat": "O clasificare recentă prezintă cele mai prospere dinastii americane. Averile acestora provin din domenii variate, de la industria hotelieră și retail până la industria cosmetică.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/richest-families-in-america-ranked",
+    "imagine": "https://i.insider.com/6a720185a62e6e00bc53a4be?width=1200&format=jpeg",
+    "data": "2026-12-09T16:33:38Z"
   },
   {
     "titlu": "Pădurea din Gironde, refuzată contra cronometru după incendii",
@@ -6172,131 +6298,5 @@
     "link": "https://www.bbc.com/news/articles/cm04w2vdw7d0o",
     "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/35db/live/8085d050-f3a6-11f1-99b6-a35a62fa4264.jpg",
     "data": "2026-12-09T08:32:59Z"
-  },
-  {
-    "titlu": "Reguli noi pentru transmiterea în folosință a lăcașurilor de cult",
-    "rezumat": "Ministerul Culturii pregătește o metodologie pentru reglementarea transmiterii în folosință a bisericilor cu statut de monument istoric. Decizia vine în urma unei hotărâri recente a Curții Supreme de Justiție.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92246/ministerul-culturii-pregateste-noi-reguli-privind-transmiterea-in-folosinta-a-lacasurilor-de-cult-dupa-decizia-csj",
-    "imagine": "https://storage.moldova1.md/images/e5f5c3c8-2ea7-484a-b0b8-5b4a31f1959b.jpg",
-    "data": "2026-12-09T08:32:59Z"
-  },
-  {
-    "titlu": "Program de business de la Londra, organizat în premieră în Moldova",
-    "rezumat": "Republica Moldova a găzduit în premieră programul educațional 'Leading AI in Financial Services' al London Business School. Evenimentul a fost organizat cu sprijinul companiei Mastercard.",
-    "sursa": "Mold-Street",
-    "regiune": "MD",
-    "link": "https://www.mold-street.com/noutate/v-moldove-vpervye-prosla-programma-london-business-school-leading-ai-in-financial-services-pri-podderzke-mastercard",
-    "imagine": "https://www.mold-street.com/storage//mediu_gallery//1796784388.jpg",
-    "data": "2026-12-09T08:32:59Z"
-  },
-  {
-    "titlu": "O bancă importantă din Republica Moldova se extinde în România",
-    "rezumat": "Maib, cea mai mare bancă din Republica Moldova, a primit aprobarea Băncii Naționale a României pentru a începe activitatea de creditare. Aceasta este prima extindere a instituției pe piața din Uniunea Europeană.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/un-gigant-bancar-de-la-chisinau-trece-prutul-vrea-o-felie-din-piata-creditelor-din-romania",
-    "imagine": "https://bani.md/wp-content/uploads/2024/08/bnr-scaled.jpeg",
-    "data": "2026-12-09T08:32:59Z"
-  },
-  {
-    "titlu": "Atac rusesc asupra orașului Zaporojie: șapte răniți și pagube materiale",
-    "rezumat": "Orașul ucrainean Zaporojie a fost ținta unui atac rus care s-a soldat cu rănirea a șapte persoane. Mai multe locuințe din zonă au fost avariate.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/atac-rusesc-asupra-orasului-zaporojie-sapte-persoane-ranite-si-locuinte-avariate",
-    "imagine": "https://www.ziarulnational.md/getimages/860x570x2/large/6b18ff137d791_amstor-tw1.webp",
-    "data": "2026-12-09T08:32:59Z"
-  },
-  {
-    "titlu": "România și Austria, în topul neîncrederii în Uniunea Europeană",
-    "rezumat": "Un nou sondaj Eurobarometru arată că 23% dintre români consideră negativă apartenența țării la Uniunea Europeană. Același procent de neîncredere a fost înregistrat și în Austria.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/romani-apartenenta-ue-eurobarometru-21085559",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/shutterstock_2242889629.jpg",
-    "data": "2026-12-09T08:32:59Z"
-  },
-  {
-    "titlu": "Dronă căzută în raionul Edineț după o explozie puternică",
-    "rezumat": "O dronă care dispăruse de pe radar în raionul Edineț a fost găsită în satul Tîrnova. Înainte de descoperire, localnicii au auzit o bubuitură puternică în zonă.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/09/drona-disparuta-de-pe-radar-in-raionul-edinet-gasita-in-satul-tirnova-in-zona-a-fost-auzita-o-explozie-puternica/314107",
-    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F04%2F18%2Ff5c3d5b3-0fc0-40ed-b797-87c1c05e1f89_Politiapanglicanutreceti.webp&width=1200&height=630",
-    "data": "2026-12-09T08:32:59Z"
-  },
-  {
-    "titlu": "Aerotermă compactă la preț redus pentru sezonul rece",
-    "rezumat": "Retailerul Dedeman a inclus în ofertă o aerotermă electrică modernă, disponibilă la un preț special. Dispozitivul este ideal pentru încălzirea locuinței în zilele geroase.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/oferte/aeroterma-compacta-cu-design-modern-numai-buna-pentru-zilele-friguroase-de-iarna-19291029",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/Paxton-AE-2000D-PTC.jpg",
-    "data": "2026-12-09T08:32:59Z"
-  },
-  {
-    "titlu": "Poliția investighează amenințări la adresa școlilor din Republica Moldova",
-    "rezumat": "Oamenii legii au deschis o anchetă după ce pe un canal de Telegram au fost publicate mesaje amenințătoare. Ținta acestora erau instituțiile de învățământ și elevii.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/social/amenintari-la-adresa-elevilor-si-scolilor-din-moldova-politia-a-deschis-o-ancheta",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/41ca28410ddcdde547e2d7d7661c2361.jpg",
-    "data": "2026-12-09T08:32:59Z"
-  },
-  {
-    "titlu": "Fragmente de dronă, descoperite în raionul Edineț",
-    "rezumat": "Resturile unei drone au fost găsite între localitățile Tîrnova și Trinca din raionul Edineț. Zona a fost izolată de poliție, iar pirotehniștii intervin la fața locului.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/fragmentele-unei-drone-descoperite-la-edinet-in-urma-unei-bubuituri-puternice",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796803924240-ploa6vksjnl.jpg",
-    "data": "2026-12-09T08:32:59Z"
-  },
-  {
-    "titlu": "Cod galben și portocaliu de viscol și rafale de 120 km/h",
-    "rezumat": "Meteorologii au emis avertizări de vreme severă pentru mai multe regiuni din țară. Sunt așteptate ninsori abundente, vânt puternic și viscol la munte.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/vremea/alerta-de-viscol-in-mai-multe-zone-din-tara-unde-sunt-anuntate-ninsori-si-rafale-de-120-kmh-674950.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F9%2F674950%2Ffotojet-34-b65a9b27.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-09T08:32:59Z"
-  },
-  {
-    "titlu": "Vreme severă în România: ninsori, viscol și strat de zăpadă",
-    "rezumat": "ANM a emis coduri de vreme rea valabile până vineri dimineață, incluzând ninsori, polei și viscol la munte. În mai multe regiuni sunt anuntați vânt puternic și rafale de până la 70 km/h.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/anm-ninsori-depunerea-unui-strat-zapada-polei-pana-vineri-dimineata-cod-galben-vant-puternic-vestul-sud-vestul-olteniei-estul-sud-estul-transilvaniei-moldova-local-nordul-munteniei-cod-portocaliu-1922402109072026121023041267",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23041267/1/170104-zapada-dn-viscol-04-inquam-tudor-c-costache.jpg?width=640",
-    "data": "2026-12-09T08:32:59Z"
-  },
-  {
-    "titlu": "Șofer băut, implicat într-un accident mortal la Cimișeni",
-    "rezumat": "Un bărbat de 66 de ani a murit în raionul Criuleni în timp ce își repara microbuzul. Acesta a fost lovit din spate de un autovehicul condus de un șofer aflat sub influența alcoolului.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/05aadd958a95cb47/tragedie-la-cimiseni-un-barbat-a-murit-in-timp-ce-isi-repara-microbuzul-lovit-din-spate-de-un-sofer-beat.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261209091228/54022d91-03c1-411c-a069-60cdbff267ca.jpg",
-    "data": "2026-12-09T08:22:51Z"
-  },
-  {
-    "titlu": "Poliția investighează amenințări la adresa școlilor pe Telegram",
-    "rezumat": "Oamenii legii s-au autosesizat după ce pe o rețea de socializare au apărut mesaje de amenințare la adresa elevilor și a unităților de învățământ. Au fost demarate investigații pentru identificarea administratorilor canalului.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/un-canal-de-telegram-ar-fi-distribuit-amenintari-la-adresa-scolilor-si-elevilor-politia-s-a-autosesizat",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/09/politia-1-1.jpg",
-    "data": "2026-12-09T08:22:51Z"
-  },
-  {
-    "titlu": "Ultimele noutăți despre conflictul armat din Ucraina",
-    "rezumat": "Platforma oferă o sinteză a celor mai recente evenimente, materiale video, fotografii și interviuri exclusive legate de războiul din Ucraina.",
-    "sursa": "Libertatea",
-    "regiune": "RO",
-    "link": "https://www.libertatea.ro/subiect/conflict-rusia-ucraina",
-    "imagine": "https://images.libertatea.ro/1/2EVk9mVaHR0cHM6Ly9pbWFnZXMubGliZXJ0YXRlYS5yby8xL2F4Z2s5bEVhSFIwY0hNNkx5OWhjM05sZEhNdWJHbGlaWEowWVhSbFlTNXlieTloYzNObGRITXZhVzFoWjJWekwyeHBZbVZ5ZEdGMFpXRXRiM0JsYmkxbmNtRndhQzVxY0dlUmt3WE5CTEROQXFQZUFBR2hNUVGRkwXNBLDNAqPeAAKhMAKhMQQ",
-    "data": "2026-12-09T08:22:51Z"
   }
 ]
