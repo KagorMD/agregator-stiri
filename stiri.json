@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "ASE acoperă toate cererile pentru burse sociale în acest semestru",
+    "rezumat": "Academia de Studii Economice din București acordă peste 4.200 de burse sociale în primul semestru. Instituția alocă lunar un fond de peste 4,5 milioane de lei pentru studenți.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/educatie/efortul-de-a-studia-trebuie-incurajat-ase-asigura-2577560.html",
+    "imagine": "https://cdn.adh.reperio.news/image-b/b7d4370e-7e95-4028-9102-6f9bb00f24fe/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-09T07:03:18Z"
+  },
+  {
+    "titlu": "Incendiu puternic izbucnit în cartierul Poșta Veche din Chișinău",
+    "rezumat": "Un nor dens de fum negru a fost surprins deasupra Chișinăului în urma unui incendiu izbucnit dimineață. Autoritățile nu au confirmat deocamdată cauza incidentului sau existența unor victime.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/47945e11601ae902/video-ultima-ora-incendiu-urias-la-posta-veche-un-nor-dens-de-fum-negru-se-ridica-in-regiune.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
+    "imagine": "https://media.unimedia.info/unimedia/20261209081256/489c2aa48954490392df23f6ed27c0d6e6a4d0a82ea779ef5e00c72a7529b8ef.jpg",
+    "data": "2026-12-09T07:03:18Z"
+  },
+  {
+    "titlu": "Donație uriașă din partea lui Michael Jordan pentru foștii baschetbaliști",
+    "rezumat": "Legendarul baschetbalist Michael Jordan a donat 20 de milioane de dolari către „NBA Players Legacy Fund”. Fondul oferă sprijin financiar foștilor jucători din ligile NBA și ABA.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/michael-jordan-a-donat-20-de-milioane-de-dolari-unui-fond-de-ajutor-destinat-fostilor-baschetbalisti-1922405109232026120823040211",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23040211/2/twitter.jpg?width=640",
+    "data": "2026-12-09T07:03:18Z"
+  },
+  {
+    "titlu": "Noi scumpiri la combustibili, sucuri și țigări de la 1 ianuarie",
+    "rezumat": "Guvernul pregătește majorarea accizelor, ceea ce va duce la scumpirea carburanților, a băuturilor răcoritoare și a produselor din tutun. Un plin de combustibil ar putea costa cu până la 13 lei în plus.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/economic/cu-cat-se-scumpesc-carburantii-sucurile-si-tigarile-de-la-1-ianuarie-guvernul-vrea-sa-creasca-accizele-674944.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/09/gPpOlApKPsI_4O.jpg",
+    "data": "2026-12-09T07:03:18Z"
+  },
+  {
+    "titlu": "One United Properties intră pe piața magazinelor de proximitate",
+    "rezumat": "Dezvoltatorul imobiliar a preluat controlul companiei MK Discount pentru a se extinde în sectorul comerțului local. Aceasta este prima mutare a grupului pe segmentul spațiilor comerciale de închiriat.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/one-united-properties-se-diversifica-a-preluat-controlul-mk-discount-companie-care-dezvolta-spatii-pentru-magazine_1003189.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/Victor-Capitanu-One-United.png",
+    "data": "2026-12-09T07:03:18Z"
+  },
+  {
+    "titlu": "Google lansează sistemul AI Nano Banana 3 cu randare 8K",
+    "rezumat": "Noua generație de inteligență artificială de la Google aduce funcții avansate de editare și generare de imagini la rezoluție 8K. Software-ul include și capabilități suplimentare integrate în platforma Gemini.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/inteligenta-artificiala/google-lanseaza-nano-banana-3-noul-generator-ai-poate-crea-imagini-la-rezolutie-8k-si-edita-individual-obiectele-19291021",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/google-lanseaza-nano-banana-3.png",
+    "data": "2026-12-09T07:03:18Z"
+  },
+  {
+    "titlu": "Instituțiile publice din Iran, închise din cauza crizei energetice și a gripei",
+    "rezumat": "Autoritățile iraniene au decretat o zi liberă la nivel național și au suspendat activitatea instituțiilor. Măsura are scopul de a reduce consumul ridicat de gaze și de a stopa epidemia de gripă.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/mapamond/iranul-inchide-institutiile-publice-in-toata-tara-din-cauza-epidemiei-de-gripa-si-a-crizei-gazelor-4071629",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOCUyRjE4JTJGMjkxNDk1MV8yOTE0/OTUxX3Byb2ZpbWVkaWEtMTEyMTU0MjUw/NS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD04N2JmOGNjMTUwYjg4N2E0M2FlMmQ0ZDAxY2U3MjcxNg==.thumb.jpg",
+    "data": "2026-12-09T07:03:18Z"
+  },
+  {
+    "titlu": "Centru comercial din Cernăuți, distrus complet în urma unui atac cu drone",
+    "rezumat": "Un atac rus cu drone a provocat un incendiu devastator care a mistuit complet complexul comercial Epicentr din Cernăuți. Incidentul a avut loc în apropierea graniței cu Republica Moldova.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/atac-rusesc-cu-drone-in-apropiere-de-r-moldova-un-centru-comercial-din-cernauti-a-ars-complet",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796799242306-iyoh22b0z8f.webp",
+    "data": "2026-12-09T07:03:18Z"
+  },
+  {
+    "titlu": "Fum dens și intervenție în forță după un incendiu în Chișinău",
+    "rezumat": "Un incendiu violent a izbucnit în cartierul Poșta Veche din capitală, generând coloane groase de fum negru. Locuitorii au surprins imagini cu amploarea evenimentului de la distanță.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/09/ultima-ora-incendiu-la-posta-veche-fum-dens-filmat-deasupra-chisinaului/314102",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F09%2Fef908447-dcf7-422f-a6fe-19f6d367e195_incendiufoto.webp&width=1200&height=630",
+    "data": "2026-12-09T07:03:18Z"
+  },
+  {
     "titlu": "Google prezintă noul model de inteligență artificială Nano Banana 3",
     "rezumat": "La doar două luni de la lansarea versiunii precedente, Google a dezvăluit Nano Banana 3. Compania susține că acesta este cel mai avansat și precis model de generare a imaginilor de până acum.",
     "sursa": "News.ro",
@@ -4417,86 +4498,5 @@
     "link": "https://www.zdnet.com/article/best-power-banks",
     "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/img-8229_38aa61.jpg",
     "data": "2026-12-08T14:33:44Z"
-  },
-  {
-    "titlu": "Șeful postului de poliție din Tătăruși, destituit pentru luare de mită",
-    "rezumat": "Șeful postului de poliție din comuna Tătăruși, județul Iași, a fost destituit din funcție de conducerea IPJ Iași. Decizia a fost luată după ce polițistul a fost plasat în arest la domiciliu într-un dosar de luare de mită.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/justitie/seful-postului-de-politie-din-comuna-ieseana-tatarusi-a-fost-destituit-din-functie-pentru-luare-de-mita-dupa-ce-a-fost-plasat-in-arest-la-domiciliu-1922402308472026121623039443",
-    "imagine": "https://i0.1616.ro/media/2/2701/33598/23039443/1/politia-noua.jpg?width=640",
-    "data": "2026-12-08T14:33:44Z"
-  },
-  {
-    "titlu": "Povestea inginerului român care s-a întors din Austria pentru afacerea familiei",
-    "rezumat": "La vârsta de 30 de ani, inginerul Olimpiu Simionca a decis în 2011 să renunțe la traiul din Austria și să revină în țară. El s-a întors în România cu un plan ambițios de a revitaliza o veche afacere de familie.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/povestea-inginerului-care-a-lasat-austria-pentru-a-2577480.html",
-    "imagine": "https://cdn.adh.reperio.news/image-8/89dbb2bb-2826-46a1-98ac-b35d04f530b2/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-08T14:33:44Z"
-  },
-  {
-    "titlu": "Primarul din Pașcani riscă să-și piardă funcția în urma anchetei ANI",
-    "rezumat": "Autoritatea Națională de Integritate a constatat că primarul comunei Pașcani din raionul Criuleni, Vasile Gîrbea, deține o avere nejustificată de peste 946.000 de lei. ANI a solicitat confiscarea sumei și a trimis dosarul în instanță pentru încălcarea regimului declarării averii.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/4e8ec3497a9eb8fe/primarul-de-pascani-la-un-pas-de-a-si-pierde-functia-ani-cere-confiscarea-a-peste-946-de-mii-de-lei-si-trimite-cauza-in-instanta-ce-bunuri-a-uitat-sa-declare.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
-    "imagine": "https://media.unimedia.info/unimedia/20261208161224/cbcd9f5055907a66b00600f092568e69e72939d6534a33f1f180f469450c33ee.png",
-    "data": "2026-12-08T14:33:44Z"
-  },
-  {
-    "titlu": "Filmul „Odiseea” de Christopher Nolan conduce nominalizările la Globurile de Aur",
-    "rezumat": "Noul film al regizorului Christopher Nolan, „Odiseea”, a obținut nouă nominalizări la premiile Globurile de Aur. Producția se află în fruntea clasamentului la ediția din acest an.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/muzica-si-filme/odiseea-lui-christopher-nolan-domina-globurile-de-aur-cu-noua-nominalizari-19290993",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/07/odiseea.jpg",
-    "data": "2026-12-08T14:33:44Z"
-  },
-  {
-    "titlu": "Kelemen Hunor respinge posibila reintroducere a votului uninominal la parlamentare",
-    "rezumat": "Potrivit unor surse politice, PSD ar lua în calcul modificarea legii electorale prin reintroducerea votului uninominal la alegerile parlamentare. Liderul UDMR, Kelemen Hunor, se opune ferm acestei inițiative, avertizând că sistemul uninominal generează o reprezentare foarte dezechilibrată.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/kelemen-hunor-respinge-revenirea-la-votul-uninominal-un-sistem-foarte-dezechilibrat-surse-psd-ar-vrea-schimbarea-legii-electorale-4070841",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA4JTJGMzExODE2NV8zMTE4/MTY1X3Byb2ZpbWVkaWEtMTExMDc1MjQ4/Ni5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1mNDgyYTAwYTZhNGFkMDc3ZGJjZDljNjJlMjljMTY5Zg==.thumb.jpg",
-    "data": "2026-12-08T14:33:44Z"
-  },
-  {
-    "titlu": "Noutăți și materiale exclusive oferite în secțiunea „Bine pentru tine”",
-    "rezumat": "Secțiunea include cele mai recente știri, interviuri exclusive, fotografii și materiale video. Conținutul este structurat pentru a oferi cititorilor informații de interes general și articole dedicate stării de bine.",
-    "sursa": "Libertatea",
-    "regiune": "RO",
-    "link": "https://www.libertatea.ro/subiect/bine-pentru-tine",
-    "imagine": "https://images.libertatea.ro/1/2EVk9mVaHR0cHM6Ly9pbWFnZXMubGliZXJ0YXRlYS5yby8xL2F4Z2s5bEVhSFIwY0hNNkx5OWhjM05sZEhNdWJHbGlaWEowWVhSbFlTNXlieTloYzNObGRITXZhVzFoWjJWekwyeHBZbVZ5ZEdGMFpXRXRiM0JsYmkxbmNtRndhQzVxY0dlUmt3WE5CTEROQXFQZUFBR2hNUVGRkwXNBLDNAqPeAAKhMAKhMQQ",
-    "data": "2026-12-08T14:33:44Z"
-  },
-  {
-    "titlu": "Review binoclu inteligent Unistellar Envision: Tehnologie interesantă, dar un preț exagerat",
-    "rezumat": "Noul binoclu inteligent Unistellar Envision oferă câteva funcții inovatoare, însă performanțele sale nu justifică costul ridicat. Raportul calitate-preț rămâne un dezavantaj major pentru acest dispozitiv.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Envision-header.jpg",
-    "data": "2026-12-08T14:23:55Z"
-  },
-  {
-    "titlu": "Comisia Europeană a aprobat preluarea diviziei home entertainment a Sony de către TCL",
-    "rezumat": "Comisia Europeană a autorizat achiziționarea diviziei de divertisment la domiciliu a grupului Sony de către compania TCL Electronics. Tranzacția a fost analizată și aprobată în conformitate cu reglementările europene privind concurența.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/business/comisia-europeana-a-aprobat-preluarea-diviziei-de-divertisment-la-domiciliu-a-sony-de-catre-tcl-electronics-19291016",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/119650.jpg",
-    "data": "2026-12-08T14:23:55Z"
-  },
-  {
-    "titlu": "Sinteza celor mai importante știri și materiale exclusive publicate recent",
-    "rezumat": "Sunt prezentate cele mai noi știri ale zilei, alături de materiale media exclusive. Pachetul informativ include videoclipuri, fotografii și interviuri de interes general.",
-    "sursa": "Libertatea",
-    "regiune": "RO",
-    "link": "https://www.libertatea.ro/subiect/cinci-stiri-libertatea",
-    "imagine": "https://images.libertatea.ro/1/2EVk9mVaHR0cHM6Ly9pbWFnZXMubGliZXJ0YXRlYS5yby8xL2F4Z2s5bEVhSFIwY0hNNkx5OWhjM05sZEhNdWJHbGlaWEowWVhSbFlTNXlieTloYzNObGRITXZhVzFoWjJWekwyeHBZbVZ5ZEdGMFpXRXRiM0JsYmkxbmNtRndhQzVxY0dlUmt3WE5CTEROQXFQZUFBR2hNUVGRkwXNBLDNAqPeAAKhMAKhMQQ",
-    "data": "2026-12-08T14:23:55Z"
   }
 ]
