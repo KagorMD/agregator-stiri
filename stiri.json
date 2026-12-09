@@ -1,5 +1,14 @@
 [
   {
+    "titlu": "Calendarul alegerilor din SUA pentru anul 2026",
+    "rezumat": "Află datele oficiale pentru alegerile primare și generale din 2026 în toate cele 50 de state americane. Urmărește competițiile pentru Senat, Camera Reprezentanților și funcțiile de guvernator.",
+    "sursa": "AP News",
+    "regiune": "INT",
+    "link": "https://apnews.com/projects/elections-2026/calendar",
+    "imagine": "https://apnews.com/projects/elections-2026/election-calendar-social-image.png",
+    "data": "2026-12-09T01:03:09Z"
+  },
+  {
     "titlu": "Afganistanul lansează lovituri aeriene de represalii în Pakistan",
     "rezumat": "Autoritățile de la Kabul au anunțat miercuri efectuarea unor atacuri aeriene împotriva unor obiective militare și de intelligence din provincia pakistaneză Balochistan. Această acțiune amplifică conflictul transfrontalier, pe care Islamabadul l-a calificat drept un «război deschis».",
     "sursa": "France 24",
@@ -4488,15 +4497,6 @@
     "regiune": "MD",
     "link": "https://deschide.md/zelenski-rusii-au-distrus-nave-in-romania-dar-nato-nu-a-vrut-sa-reactioneze-nu-mai-exista-nicio-linie-rosie",
     "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796730528404-rzagt8eemfn.jpg",
-    "data": "2026-12-08T13:02:53Z"
-  },
-  {
-    "titlu": "Acuzații la adresa NATO după atacurile rusești asupra navelor",
-    "rezumat": "Volodimir Zelenski critică refuzul NATO de a reacționa la incidentele din Marea Neagră. Liderul ucrainean consideră că evitarea escaladării a dus la dispariția oricărei linii roșii.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/volodimir-zelenski/rusii-distrugere-nave-romania-acuzatii-adresa-nato-2052312",
-    "imagine": "https://s2.ziareromania.ro/?mmid=dadfd56b054a85f444",
     "data": "2026-12-08T13:02:53Z"
   }
 ]
