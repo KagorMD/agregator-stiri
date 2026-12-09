@@ -39,7 +39,7 @@ SURSE_PAGINI = [
     {"nume": "Mediafax", "url": "https://www.mediafax.ro/", "regiune": "RO"},
 
     # Economie, Finanțe & Energie
-    {"nume": "Profit.ro", "url": "https://www.profit.ro/stiri", "regiune": "RO"},
+    {"nume": "Profit.ro", "url": "https://www.profit.ro/", "regiune": "RO"},
     {"nume": "Economica.net", "url": "https://www.economica.net/category/economie", "regiune": "RO"},
     {"nume": "Ziarul Financiar", "url": "https://www.zf.ro/", "regiune": "RO"},
     {"nume": "Wall-Street.ro", "url": "https://www.wall-street.ro/", "regiune": "RO"},
@@ -106,7 +106,7 @@ SURSE_PAGINI = [
     {"nume": "France 24", "url": "https://www.france24.com/en/", "regiune": "INT"},
     {"nume": "AP News", "url": "https://apnews.com/world-news", "regiune": "INT"},
     {"nume": "Al Jazeera", "url": "https://www.aljazeera.com/news/", "regiune": "INT"},
-    {"nume": "Sky News", "url": "https://news.sky.com/", "regiune": "INT"},
+    {"nume": "Channel 4 News", "url": "https://www.channel4.com/news/", "regiune": "INT"},
     {"nume": "Politico Europe", "url": "https://www.politico.eu/latest", "regiune": "INT"},
     {"nume": "NPR World", "url": "https://www.npr.org/sections/world/", "regiune": "INT"},
     {"nume": "ABC News International", "url": "https://abcnews.go.com/International", "regiune": "INT"},
