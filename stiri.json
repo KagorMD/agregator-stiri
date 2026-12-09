@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Prețurile produselor electronice au crescut semnificativ în acest an",
+    "rezumat": "Criza componentelor pentru memorie și stocare a forțat companiile tech să majoreze prețurile. Gadgeturile Apple și consolele de jocuri au devenit mult mai scumpe pentru consumatori.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1049200/tech-expensive-price-hikes",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PRICE-HIKES.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-09T12:03:16Z"
+  },
+  {
+    "titlu": "Deficitul de profesori afectează reziliența elevilor în fața dezinformării",
+    "rezumat": "Lipsa cadrelor didactice la materiile STEM limitează capacitatea elevilor de a înțelege tehnologiile moderne. Experții avertizează că strategiile naționale anti-dezinformare riscă să rămână ineficiente fără investiții reale.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/raport-deficitul-de-profesori-de-matematica-fizica-si-informatica-ii-lasa-pe-elevi-mai-putin-pregatiti-sa-identifice-informatiile-false-iar-strategiile-nationale-privind-combaterea-dezinformarii-ris",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2023/07/dreamstime_s_154770568.jpg",
+    "data": "2026-12-09T12:03:16Z"
+  },
+  {
+    "titlu": "Bruxelles-ul monitorizează ancheta privind corupția în armata Republicii Moldova",
+    "rezumat": "Comisia Europeană va supraveghea investigația privind fraudele din achizițiile pentru apărare de la Chișinău. Oficialii europeni avertizează că vor interveni dacă se confirmă gestionarea defectuoasă a fondurilor comunitare.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/scandalul-achizitiilor-militare-ajunge-la-bruxelles-comisia-europeana-avertizeaza-chisinaul",
+    "imagine": "https://bani.md/wp-content/uploads/2024/01/ue-1.jpg",
+    "data": "2026-12-09T12:03:16Z"
+  },
+  {
+    "titlu": "Vremea extremă face victime și provoacă pagube materiale în țară",
+    "rezumat": "O femeie de 88 de ani din Iași a decedat din cauza hipotermiei severe. În paralel, rafalele puternice de vânt au produs daune considerabile în județul Prahova.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/vremea-extrema-face-ravagii-o-femeie-din-iasi-a-murit-de-hipotermie-iar-vantul-puternic-a-provocat-pagube-in-prahova.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/09/111434/vlcsnap-2026-12-09-13h14m04s454.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-09T12:03:16Z"
+  },
+  {
+    "titlu": "Episcopul Marchel refuză decizia Curții Supreme și cere rezistență",
+    "rezumat": "Episcopul de Bălți și Fălești îndeamnă clerul și enoriașii să ignore o hotărâre a Curții Supreme de Justiție. Acesta susține că este pregătit să apere bisericile împotriva a ceea ce numește o „invazie”.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/social/episcopul-marchel-dupa-decizia-csj-a-declarat-ca-este-gata-sa-apere-bisericile-de-invazie",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/8f31849d64db901065fc0839c80d434e.jpg",
+    "data": "2026-12-09T12:03:16Z"
+  },
+  {
+    "titlu": "Emmanuel Macron ar putea reveni în cursa prezidențială după pauză",
+    "rezumat": "Deși Constituția franceză îi interzice un al treilea mandat consecutiv, președintele Macron a sugerat într-un interviu că ar putea candida din nou în viitor. Acesta își apără moștenirea politică în fața criticilor.",
+    "sursa": "France 24",
+    "regiune": "INT",
+    "link": "https://www.france24.com/en/tv-shows/a-week-in-france/20261205-emmanuel-macron-defends-his-legacy",
+    "imagine": "https://s.france24.com/media/display/16d6855e-f0c8-11f1-a80b-bb901a9e300d/w:1280/p:16x9/capture-9f015bd1.jpg",
+    "data": "2026-12-09T12:03:16Z"
+  },
+  {
+    "titlu": "Guvernul propune o majorare a pensiilor cu 7,3%",
+    "rezumat": "Ministrul Muncii a anunțat o propunere de indexare a pensiilor cu 7,3%, conform formulei prevăzute de lege. Măsura vizează sprijinirea pensionarilor afectați de costurile ridicate ale vieții.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/florin-manole-propune-indexarea-pensiilor-cu-73-sunt-oameni-care-isi-calculeaza-fiecare-leu-pentru-medicamente-facturi-si-alimente-23856697",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8144197-mediafax_foto-alexandru_dobre-scaled.jpg",
+    "data": "2026-12-09T12:03:16Z"
+  },
+  {
+    "titlu": "Zelenski: Administrația Trump se teme de victoria Ucrainei",
+    "rezumat": "Președintele Ucrainei susține că liderii de la Casa Albă evită victoria Kievului de teama unei escaladări. Zelenski consideră că Washingtonul preferă gestionarea conflictului în detrimentul unei înfrângeri totale a Rusiei.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/zelenski-acuza-administratia-trump-ca-nu-isi-doreste-victoria-ucrainei-in-razboiul-cu-rusia",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/zelenski-trump.jpg",
+    "data": "2026-12-09T12:03:16Z"
+  },
+  {
+    "titlu": "Timișoara respinge noile taxe guvernamentale: „Buget dur pentru 2027”",
+    "rezumat": "Viceprimarul Ruben Lațcău critică politica fiscală a Guvernului, considerând-o o presiune inutilă asupra orașelor mari. Administrația locală anticipează dificultăți bugetare majore din cauza inflației ridicate.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/viceprimarul-timisoarei-anunta-ca-nu-va-creste-taxele-decizia-guvernului-psd-inseamna-a-baga-mana-adanc-in-buzunarele-oraselor-mari-4072233",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA5JTJGMzExOTU0NV8zMTE5/NTQ1X3J1YmVuLWxhdGNhdS1mYWNlYm9v/ay5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD0zM2E0YjQxMjMyNDlkZGZkZDI3NGZiNWI4ZDA1YjI5ZQ==.thumb.jpg",
+    "data": "2026-12-09T12:03:16Z"
+  },
+  {
+    "titlu": "Uniunea Europeană lansează o strategie comună pentru turism",
+    "rezumat": "Bruxelles-ul a prezentat prima politică europeană integrată dedicată turismului. Obiectivele principale vizează dezvoltarea durabilă, competitivitatea firmelor și sprijinirea forței de muncă din sector.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/09/eu-presents-first-common-tourism-policy-in-athens-and-signs-un-tourism-cooperation-agreeme",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/48/12/1200x675_cmsv2_c5b039f1-71d1-578d-be75-b5dae2a045bf-10024812.jpg",
+    "data": "2026-12-09T12:03:16Z"
+  },
+  {
+    "titlu": "Diana Șoșoacă, controverse la Gaudeamus: Elogii aduse legionarilor",
+    "rezumat": "În cadrul Târgului de Carte Gaudeamus, europarlamentara Diana Șoșoacă a promovat ideologia legionară. Declarațiile au fost făcute în cadrul unei lansări de carte găzduite de o instituție publică.",
+    "sursa": "PressOne",
+    "regiune": "RO",
+    "link": "https://pressone.ro/lansare-de-carte-cu-elogii-aduse-extremistilor-la-gaudeamus-diana-sosoaca-ar-fi-bine-sa-fim-legionari",
+    "imagine": "https://img.pressone.ro/ZE3ZtkaJSi11PvcAQ8Bk5KEJwps=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F06190831%2FUntitled-Design-6.png",
+    "data": "2026-12-09T12:03:16Z"
+  },
+  {
+    "titlu": "Marea Britanie introduce noi reglementări împotriva infracțiunilor cibernetice",
+    "rezumat": "Guvernul britanic adoptă măsuri stricte pentru combaterea atacurilor informatice. Noile reguli vizează monitorizarea mai eficientă a suspecților de infracțiuni în mediul online.",
+    "sursa": "Știință & Tehnică",
+    "regiune": "RO",
+    "link": "https://stiintasitehnica.com/cum-vrea-marea-britanie-sa-opreasca-hackerii-noi-reguli-pentru-suspectii-de-infractiuni-cibernetice",
+    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/923c4d30-f3bd-11f1-a094-5fdc692f3e33.jpg",
+    "data": "2026-12-09T12:03:16Z"
+  },
+  {
+    "titlu": "Locuitoare din Rîșcani, păcălită de falși polițiști cu sute de mii de lei",
+    "rezumat": "O femeie a fost victima unei escrocherii prin telefon, pierzând 685.000 de lei. Autorii s-au dat drept reprezentanți ai Poliției și ai altor instituții de stat.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/escrocherie-de-685-de-mii-de-lei-la-riscani-o-femeie-si-a-pierdut-economiile-si-banii-obtinuti-din-vanzarea-apartamentului",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796817494197-zbhtp0bbi2h.jpg",
+    "data": "2026-12-09T12:03:16Z"
+  },
+  {
+    "titlu": "Pierderi uriașe pentru armata rusă după cinci ani de război",
+    "rezumat": "Invazia rusă în Ucraina a intrat în al cincilea an, generând costuri umane imense pentru Moscova. Rezistența armatei ucrainene a provocat pierderi record forțelor ruse.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/russia-ukraine-putin-war-russian-troops-losses-b3097468.html",
+    "imagine": "https://static.independent.co.uk/2026/12/01/14/2290910425..?trim=0,13,0,13&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-09T12:03:16Z"
+  },
+  {
+    "titlu": "Eliminarea CASS pentru mamele aflate în concediu de maternitate",
+    "rezumat": "Părinții aflați în concediu de creștere a copilului vor fi scutiți de plata contribuțiilor la sănătate. Măsura vizează relaxarea poverii fiscale pentru această categorie socială.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/cass-eliminata-pentru-mamele-aflate-in-concediu-de-crestere-a-copilului-ce-alte-c",
+    "imagine": "https://www.datocms-assets.com/43475/1712222380-femeie-gravida.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-09T12:03:16Z"
+  },
+  {
     "titlu": "Echipamente JCB de 200 de milioane de lire sterline au ajuns în Rusia",
     "rezumat": "Documente vamale internaționale arată că utilaje britanice JCB în valoare de 200 de milioane de lire sterline au fost livrate în Rusia în ciuda sancțiunilor impuse după invazia din Ucraina.",
     "sursa": "Channel 4 News",
@@ -6163,140 +6298,5 @@
     "link": "https://www.economica.net/autostrada-unirii-a8-a_1003073.html",
     "imagine": "https://www.economica.net/wp-content/uploads/2026/12/grinda-a81.png",
     "data": "2026-12-08T18:53:43Z"
-  },
-  {
-    "titlu": "Personalități culturale medaliate de președintele Trump la Kennedy Center",
-    "rezumat": "Artiști precum Paul Anka, Andy Garcia și David Mamet au fost decorați personal de Donald Trump la Kennedy Center. Între timp, o instanță a aprobat închiderea temporară a clădirii pentru lucrări de renovare.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/c581228a3cb08805/personalitati-recompensate-la-kennedy-center-paul-anka-andy-garcia-si-david-mamet-medaliati-personal-de-trump.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
-    "imagine": "https://media.unimedia.info/unimedia/2025031601038/29f26eea1ece5347a39138d9e2b8621b431ebdcbcd4ff0c6c0de1fd409b97ac7.png",
-    "data": "2026-12-08T18:53:43Z"
-  },
-  {
-    "titlu": "România s-a calificat în grupele principale la Campionatul European de handbal",
-    "rezumat": "Naționala feminină a României a învins Elveția cu scorul de 33-22 în ultimul meci din grupa preliminară. În urma acestui rezultat obținut la Cluj-Napoca, tricolorele au acces în grupa principală a competiției.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/sport/handbal-feminin-romania-se-califica-in-grupele-principale-ce2026-dupa-o-victorie-entuziasmanta-cu-elvetia-4071269",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA4JTJGMzExODYyMl8zMTE4/NjIyX3Byb2ZpbWVkaWEtMTE1ODYzNTU3/OS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD02ZGE0OTJhNzExY2UxYmM4MTE3NzNkMTFiNWI2ZWQzNg==.thumb.jpg",
-    "data": "2026-12-08T18:53:43Z"
-  },
-  {
-    "titlu": "Iulia Dumanska are încredere în forța echipei după calificare",
-    "rezumat": "Portarul naționalei de handbal, Iulia Dumanska, a recunoscut că meciurile din etapele următoare vor fi mult mai dificile. Aceasta a subliniat însă că are mare încredere în spiritul extraordinar al echipei.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/portarul-iulia-dumanska-dupa-calificare-va-fi-mult-mai-greu-dar-cred-in-spiritul-extraordinar-al-echipei-1922404808202026122023040083",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23040083/1/rom-happy.jpg?width=640",
-    "data": "2026-12-08T18:53:43Z"
-  },
-  {
-    "titlu": "Sute de comune mici din România au termen până în 2027 să se unească",
-    "rezumat": "Comunele cu sub 1.500 de locuitori au termen până în martie 2027 să decidă fuziunea voluntară. Executivul urmează să adopte ordonanța de urgență în perioada următoare.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/429-de-comune-din-romania-trebuie-sa-decida-daca-2577577.html",
-    "imagine": "https://cdn.adh.reperio.news/image-e/e633855d-b6f9-45ee-a74e-7a7a25144e45/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0%252C1%252C0.994",
-    "data": "2026-12-08T18:43:35Z"
-  },
-  {
-    "titlu": "Întrevedere la Palatul Victoria cu ministrul de Externe din Maroc",
-    "rezumat": "Premierul român l-a primit la București pe șeful diplomației marocane. Marocul rămâne principalul partener comercial al României în Africa de Nord.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/luca-niculescu-intalnire-cu-ministrul-de-externe-din-maroc-principalul-partener-comercial-din-n-africii-cu-schimburi-de-peste-15-m-4071283",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA4JTJGMzExODY1M18zMTE4/NjUzXzkzNTIxMzYxOF8yMTg0ODU4NzQ4/ODA4ODAxXzY4NDA2NzczMTE1NDgwMTUz/NTVfbi5qcGcmdz0xMjAwJmg9NjMwJnpj/PTEmaGFzaD04Y2MzMTdmNTZjMzA5YzFkMWM2ZmM4NDY2ZjBlM2NiZQ==.thumb.jpg",
-    "data": "2026-12-08T18:43:35Z"
-  },
-  {
-    "titlu": "Prioritățile Lituaniei la preluarea președinției Consiliului UE",
-    "rezumat": "Unul dintre cei mai vehemente critici ai Kremlinului preia conducerea Consiliului UE. Agenda include independența energetică față de Rusia, securitatea și competitivitatea economică.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/08/security-competitiveness-and-ukraine-lithuanias-agenda-for-europe",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/54/71/1200x675_cmsv2_b16d8738-3e15-58a3-a861-48d3b3f95458-10025471.jpg",
-    "data": "2026-12-08T18:43:35Z"
-  },
-  {
-    "titlu": "Detalii despre contractul lui Edi Iordănescu la FC Watford",
-    "rezumat": "Edi Iordănescu a preluat conducerea tehnică a echipei engleze la finalul lunii noiembrie 2026. El a scris istorie devenind primul antrenor român din fotbalul profesionist din Anglia.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/s-a-aflat-ce-salariu-are-edi-iordanescu-la-watford-4648311",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwNSUyRjMxMTIwMTFfMzExMjAxMV9w/cm9maW1lZGlhLTExNTc3NTI4MzIuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/YzdkZDJlYmRjMjBlZDhkNjkxZWI0MDc0YThlNjBiZDE=.thumb.jpg",
-    "data": "2026-12-08T18:43:35Z"
-  },
-  {
-    "titlu": "Noi sancțiuni europene pregătite împotriva Rusiei",
-    "rezumat": "Comisia Europeană a propus un nou pachet de sancțiuni vizând energia, sectorul financiar și sportul. Măsurile vin ca răspuns la continuarea invaziei din Ucraina.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/ue-pregateste-noi-sanctiuni-impotriva-rusiei-vizand-energia-sectorul-financiar-si-sportul-1922400208462026122023040003",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23040003/1/steag-ue.jpg?width=640",
-    "data": "2026-12-08T18:33:10Z"
-  },
-  {
-    "titlu": "Masa de sărbători: comandată sau gătită acasă?",
-    "rezumat": "Românii care aleg să comande un meniu complet pentru sărbători vor cheltui dublu față de cei care preferă să gătească acasă. Pregătirile și calculele pentru masa de Crăciun au început deja în bucătării.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/cat-costa-sa-comanzi-un-meniu-complet-pentru-masa-de-sarbatori-gatitul-acasa-reduce-la-jumatate-cheltuielile.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/08/175524/mancare-masa-sarbatori-craciun.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-08T18:33:10Z"
-  },
-  {
-    "titlu": "Academia Română propune o nouă reorganizare teritorială",
-    "rezumat": "Academia Română analizează un plan de reorganizare administrativă pe modelul regiunilor istorice. Proiectul prevede reintroducerea plaselor și extinderea zonei metropolitane București spre Giurgiu.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/reorganizarea-romaniei-pe-modelul-regiunilor-2577363.html",
-    "imagine": "https://cdn.adh.reperio.news/image-e/ebfb674b-28cf-465f-b8e8-bb3c25eceb4b/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-08T18:33:10Z"
-  },
-  {
-    "titlu": "Lituania sprijină extinderea UE în timpul președinției Consiliului",
-    "rezumat": "Lituania va acorda prioritate extinderii Uniunii Europene în timpul mandatului la preşedinţia Consiliului UE. Guvernul de la Vilnius va susține avansarea negocierilor de aderare pentru Republica Moldova și Ucraina.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/mesaj-din-ue-cu-trimitere-spre-rusia-lituania-va-acorda-prioritate-extinderii-ue-in-timpul-presedintiei-consiliului-ue-declara-premierul-lituanian_1003072.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/rusia-ue-5346576.png",
-    "data": "2026-12-08T18:33:10Z"
-  },
-  {
-    "titlu": "Doliu în lumea științei: a murit cercetătorul Teodor Obadă",
-    "rezumat": "Cunoscutul cercetător și paleontolog Teodor Obadă s-a stins din viață. Vestea tragică a fost confirmată de Muzeul Naţional de Etnografie şi Istorie Naturală.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/c74d48762312f894/doliu-la-muzeul-national-de-etnografie-cercetatorul-teodor-obada-s-a-stins-din-viata-memoria-sa-va-dainui-prin-contributia-adusa-stiintei.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
-    "imagine": "https://media.unimedia.info/unimedia/20261208181252/4399451518f0cc5414051407e32097282cbb90f403cfd851050be00fdca6db7c.png",
-    "data": "2026-12-08T18:33:10Z"
-  },
-  {
-    "titlu": "Demisia ministrului Apărării de la Chișinău, Anatolie Nosatîi",
-    "rezumat": "Ministrul moldovean al Apărării și-a dat demisia la doar câteva ore după o serie de percheziții. Acestea au vizat posibile fraude în achizițiile militare și s-au soldat cu 13 rețineri.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/moldova/reactii-politice-de-la-chisinau-dupa-demisia-ministrului-moldovean-al-apararii-anatolie-nosatii-4071267",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjMl/MkYwNCUyRjEzJTJGMTcxMjc2M18xNzEy/NzYzX2FuYXRvbGllLW5vc2F0aWktcHJv/ZmltZWRpYS5qcGcmdz0xMjAwJmg9NjMw/JnpjPTEmaGFzaD03NDFmMmVhNmRjNDc0MWIxMjVjNDY4ZWY3YWQzM2FiNQ==.thumb.jpg",
-    "data": "2026-12-08T18:33:10Z"
-  },
-  {
-    "titlu": "Probleme cu căldura la spitalele de pe platforma Fundeni",
-    "rezumat": "Marile spitale din zona Fundeni se confruntă din nou cu întreruperi în furnizarea agentului termic. Pentru a face față frigului din saloane, unitățile medicale folosesc aparate de aer condiționat.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/cu-ce-se-incalzesc-pacientii-de-la-fundeni-cand-caloriferele-sunt-reci-managerul",
-    "imagine": "https://www.datocms-assets.com/43475/1706800464-profimedia-spital-tratament-cancer.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-08T18:33:10Z"
-  },
-  {
-    "titlu": "Lionel Messi devine primul fotbalist cu propria păpușă Ken",
-    "rezumat": "Compania Mattel a lansat marți o păpușă Ken inspirată de Lionel Messi. Cunoscutul fotbalist devine astfel primul sportiv din această disciplină inclus în celebra colecție.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/sunt-mandru-sa-colaborez-cu-barbie-lionel-messi-devine-primul-fotbalist-care-are-propria-papusa-ken-foto-1922401708202026122023039986",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23039986/2/messi.jpg?width=640",
-    "data": "2026-12-08T18:23:02Z"
   }
 ]
