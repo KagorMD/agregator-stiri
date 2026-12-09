@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Platforma de știri economice și financiare în timp real",
+    "rezumat": "Bursa.ro oferă actualizări rapide și informații de primă mână din domenii precum economia, finanțele, politica și tehnologia.",
+    "sursa": "Bursa.ro",
+    "regiune": "RO",
+    "link": "https://www.bursa.ro/strategia-nationala-anticoruptie",
+    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
+    "data": "2026-12-09T18:54:08Z"
+  },
+  {
+    "titlu": "Vidrele marine pot proteja ecosistemul marin din Oregon",
+    "rezumat": "Prezența vidrelor marine ajută la combaterea aricilor de mare și protejează pădurile de alge, însă pescarii locali sunt îngrijorați de impactul asupra crabului Dungeness.",
+    "sursa": "Inside Climate News",
+    "regiune": "INT",
+    "link": "https://insideclimatenews.org/news/09122026/oregon-sea-otter-reintroduction",
+    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/Newport_BobEder044.jpg",
+    "data": "2026-12-09T18:54:08Z"
+  },
+  {
+    "titlu": "Investigație privind averile ascunse ale parlamentarilor români",
+    "rezumat": "O nouă investigație publicată de Info Sud-Est și Context.ro scoate la iveală topul aleșilor cu cele mai mari sume în conturi. Materialul detaliază și legături financiare surprinzătoare din mediul public și politic.",
+    "sursa": "Context.ro",
+    "regiune": "RO",
+    "link": "https://context.ro/info-sud-est-si-context-ro-publica-lista-parlamentarilor-care-detin-cei-mai-multi-bani-in-conturi-afla-in-material-cine-este-magistratul-devenit-milionar-doar-din-functii-publice-cine-l-a-imprumut",
+    "imagine": "https://context.ro/wp-content/uploads/2026/12/parlamentari-covers-1.png",
+    "data": "2026-12-09T18:54:08Z"
+  },
+  {
+    "titlu": "România primește un miliard de euro de la UE",
+    "rezumat": "Comisia Europeană a aprobat prima cerere de plată din cadrul programului SAFE, valoroasă de aproape un miliard de euro. Fondurile vor fi direcționate către proiecte de apărare și infrastructură de transport.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/aproape-un-miliard-de-euro-pentru-romania-ce-a-aprobat-prima-cerere-de-plata-prin-safe-unde-ajung-banii-23857166",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/05/safe-e1777975452808.png",
+    "data": "2026-12-09T18:54:08Z"
+  },
+  {
+    "titlu": "Kodak reia producția de microfilm pentru arhivare analogică",
+    "rezumat": "Compania revine la fabricarea microfilmului ca metodă de siguranță împotriva atacurilor cibernetice. Această tehnologie analogică oferă o durată de păstrare de până la 500 de ani.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/microfilm-strip.jpg",
+    "data": "2026-12-09T18:54:08Z"
+  },
+  {
+    "titlu": "O nouă ediție satirică despre problemele justiției române",
+    "rezumat": "Mihai Radu prezintă în noua ediție a emisiunii realitatea românească în care faptele se prescriu rapid. Caracalul devine simbolul principal al acestor situații absurde.",
+    "sursa": "Recorder",
+    "regiune": "RO",
+    "link": "https://recorder.ro/ce-ne-enerveaza-68-cum-a-furat-olguta-craciunul",
+    "imagine": "https://recorder.ro/wp-content/uploads/2026/12/Thumb_CNE68-1.jpg",
+    "data": "2026-12-09T18:54:08Z"
+  },
+  {
+    "titlu": "Doina Gradea o susține pe Claudia Pătrășcanu în scandalul custodiei",
+    "rezumat": "Fosta șefă a TVR critică dur decizia instanței prin care fiul cel mic al artistei va locui cu tatăl său. Aceasta și-a exprimat public nemulțumirea față de hotărârea judecătorilor.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/doina-gradea-reactie-claudia-patrascanu-gabi-badalau-21086340",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/colaj-doina-gradea.png",
+    "data": "2026-12-09T18:54:08Z"
+  },
+  {
+    "titlu": "Guvernul de la Chișinău verifică activitatea Yandex Moldova",
+    "rezumat": "Consiliul pentru Examinarea Investițiilor de Importanță pentru Securitatea Statului a inițiat o evaluare a companiei. Demersul este condus de premierul Vasile Tofan.",
+    "sursa": "RISE Moldova",
+    "regiune": "MD",
+    "link": "https://www.rise.md/articol/cine-controleaza-yandex-moldova-si-unde-ajung-datele-clientilor",
+    "imagine": "https://www.rise.md/wp-content/uploads/2026/10/Yandex-cover_01.jpg",
+    "data": "2026-12-09T18:54:08Z"
+  },
+  {
+    "titlu": "Experiențe turistice într-un oraș istoric din Florida",
+    "rezumat": "O vizită de o zi în St. Augustine scoate în evidență atracțiile care merită atenția turiștilor. Degustarea gratuită la crama locală este recomandată, în timp ce farul poate fi ocolit.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/best-things-to-do-st-augustine-florida-not-worth-it-2026-12",
+    "imagine": "https://i.insider.com/6b198b56efeedefff8b7b0e9?width=1200&format=jpeg",
+    "data": "2026-12-09T18:54:08Z"
+  },
+  {
+    "titlu": "Transformarea fizică spectaculoasă a actorului Jake Gyllenhaal",
+    "rezumat": "La 45 de ani, actorul american a impresionat fanii cu fizicul său musculos din noul film „Road House 2”. Imaginile cu starul de la Hollywood au devenit rapid virale.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/23c632c687ca09a1/video-jake-gyllenhaal-transformare-uluitoare-la-45-de-ani-imaginile-cu-actorul-care-au-facut-furori-pe-internet.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
+    "imagine": "https://media.unimedia.info/unimedia/20261209191256/38f1b924c446c8bfc676b56b626a55d2156ae810109bd1254820bcc0281beb92.jpg",
+    "data": "2026-12-09T18:54:08Z"
+  },
+  {
+    "titlu": "Startup-ul AgentPhone obține finanțare pentru numere de telefon destinate IA",
+    "rezumat": "Compania sprijinită de Y Combinator permite agenților bazați pe inteligență artificială să obțină propriile numere de telefon. Această tehnologie le facilitează comunicarea pe diverse platforme de mesagerie.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/agentphone.png?resize=1200,630",
+    "data": "2026-12-09T18:54:08Z"
+  },
+  {
+    "titlu": "Antrenorul Philippe Clement a fost diagnosticat cu cancer pancreatic",
+    "rezumat": "Clubul englez Norwich City a confirmat că managerul echipei, belgianul Philippe Clement, suferă de cancer pancreatic. Anunțul a fost făcut oficial de către conducerea clubului.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/fotbal-philippe-clement-managerul-lui-norwich-a-fost-diagnosticat-cu-cancer-pancreatic-1922403709202026122023043191",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23043191/1/clement.jpg?width=640",
+    "data": "2026-12-09T18:54:08Z"
+  },
+  {
+    "titlu": "Rusia prelungește arestul unui jurnalist japonez acuzat de spionaj",
+    "rezumat": "Yuki Imai, corespondentul publicației Hokkaido Shumbun, rămâne în detenție după ce a fost reținut la jumătatea lunii octombrie. Acesta este acuzat oficial de spionaj.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/russia-japan-journalist-yuki-imai-b3099735.html",
+    "imagine": "https://static.independent.co.uk/2026/12/09/15/2308440636..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-09T18:54:08Z"
+  },
+  {
+    "titlu": "Lituania a interceptat un camion cu zeci de migranți ilegali",
+    "rezumat": "Polițiștii de frontieră lituanieni au oprit un vehicul care transporta 120 de migranți veniți din Letonia. Incidentul reflectă o creștere a migrației secundare spre Europa Occidentală.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/09/lithuania-intercepts-truck-carrying-120-migrants-from-latvia-further-into-europe",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/74/02/1200x675_cmsv2_3244bc00-64e7-5df4-93ed-d772a91a0200-10027402.jpg",
+    "data": "2026-12-09T18:54:08Z"
+  },
+  {
+    "titlu": "Portal de știri și actualitate despre carne de porc",
+    "rezumat": "Secțiunea dedicată de pe Știrile ProTV oferă cele mai importante informații, analize și reportaje pe această temă. Utilizatorii pot urmări transmisiuni live și știri actualizate zilnic.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/cautare/carne-de-porc",
+    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
+    "data": "2026-12-09T18:54:08Z"
+  },
+  {
     "titlu": "Ghid pentru alegerea celor mai bune dispozitive inteligente pentru locuință",
     "rezumat": "Piața dispozitivelor smart home oferă opțiuni variate pentru toate tipurile de locuințe. Noile recenzii pentru termostate, boxe inteligente și sisteme de securitate ajută utilizatorii să facă alegerea potrivită.",
     "sursa": "The Verge",
@@ -96,15 +231,6 @@
     "regiune": "MD",
     "link": "https://realitatea.md/edward-zone-si-olga-verbitchi-vor-sa-reprezinte-moldova-la-eurovision-2027-si-au-depus-dosarul-cu-piesa-rockstar",
     "imagine": "https://realitatea.md/wp-content/uploads/2026/12/cover-eurovision.jpg",
-    "data": "2026-12-09T18:43:01Z"
-  },
-  {
-    "titlu": "Critici severe privind metodele nevalidate folosite de unele clinici din România",
-    "rezumat": "Mai multe clinici private din România promovează presupuse diagnosticuri precoce pentru Alzheimer și ADHD folosind tehnologii nevalidate științific. Specialiștii avertizează asupra riscurilor acestor practici comerciale.",
-    "sursa": "PressOne",
-    "regiune": "RO",
-    "link": "https://pressone.ro/video-mi-au-gasit-in-creier-simptome-pe-care-le-inventasem-clinici-din-romania-vand-harti-ale-creierului-cu-care-promit-sa-depisteze-alzheimerul-si-sa-trateze-adhd-ul",
-    "imagine": "https://img.pressone.ro/gLo5PwN0SKWlcD8b2cT_o71A_nE=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F07185206%2Fimagine-deschidere-brainmapping.jpeg",
     "data": "2026-12-09T18:43:01Z"
   },
   {
@@ -6172,131 +6298,5 @@
     "link": "https://moldova1.md/p/92258/orasul-in-care-r-moldova-ar-putea-semna-tratatul-de-aderare-la-ue--daca-toate-conditiile-vor-fi-indeplinite-",
     "imagine": "https://storage.moldova1.md/images/b99e58d9-a236-4981-9cca-a410a8d07d79.jpg",
     "data": "2026-12-09T10:52:34Z"
-  },
-  {
-    "titlu": "Ultimele noutăți despre burse și fonduri mutuale",
-    "rezumat": "Platforma oferă acces la analize și articole de actualitate dedicate piețelor financiare. Utilizatorii pot urmări evoluția investițiilor și a fondurilor mutuale.",
-    "sursa": "Ziarul Financiar",
-    "regiune": "RO",
-    "link": "https://www.zf.ro/burse-fonduri-mutuale",
-    "imagine": "https://www.zf.ro/images/ziarul-financiar.png",
-    "data": "2026-12-09T10:52:34Z"
-  },
-  {
-    "titlu": "Platforma de tehnologie care combină știrile cu recenziile detaliate",
-    "rezumat": "Site-ul oferă o gamă largă de conținut din domeniul tehnologic, de la știri de ultimă oră la investigații ample. De asemenea, producțiile includ formate video și podcasturi.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/verge-product-updates",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Verge-Homepage-Announcement-Post-1x1-1.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-09T10:52:34Z"
-  },
-  {
-    "titlu": "Lululemon renunță la linia de încălțăminte sub conducerea noului CEO",
-    "rezumat": "Compania se pregătește să își prezinte rezultatele financiare trimestriale. Aceasta este prima raportare sub conducerea noului director executiv Heidi O'Neill.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/lululemon-dropping-footwear-ceo-heidi-oneill-120826",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2270906615.jpg",
-    "data": "2026-12-09T10:52:34Z"
-  },
-  {
-    "titlu": "Beijingul acuză SUA că subminează concurența loială în domeniul AI",
-    "rezumat": "Autoritățile chineze și-au exprimat îngrijorarea după apariția unor informații privind implicarea CIA. Serviciile secrete americane ar oferi sprijin companiilor locale de Inteligență Artificială.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/09/china-alarmed-by-report-that-the-cia-is-helping-us-ai-companies-stay-ahead",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/66/77/1200x675_cmsv2_65522f92-b1c0-58b9-8808-adc03dcab4ff-10026677.jpg",
-    "data": "2026-12-09T10:52:34Z"
-  },
-  {
-    "titlu": "Mașini de lux lăsate fără oglinzi retrovizoare în Capitală",
-    "rezumat": "Poliția investighează furtul oglinzilor de pe mai multe autoturisme parțiale în Sectorul 6. Oamenii legii suspectează că acțiunea a fost făcută la comandă.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/masini-de-lux-lasate-fara-oglinzi-in-sectorul-6-din-bucuresti-piesele-ar-fi-fost-furate-pe-comanda-4072141",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
-    "data": "2026-12-09T10:52:34Z"
-  },
-  {
-    "titlu": "Lucrările la un baraj major din Alabama au fost oprite",
-    "rezumat": "O importantă companie de utilități a oprit un proiect costisitor de stabilizare a unui lac de acumulare. Inginerii avertizează că riscurile unui eșec catastrofal rămân ridicate.",
-    "sursa": "Inside Climate News",
-    "regiune": "INT",
-    "link": "https://insideclimatenews.org/news/08122026/central-alabama-water-halted-lake-purdy-dam-repairs",
-    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/DJI_20261118162342_0017_D_2.jpg",
-    "data": "2026-12-09T10:52:34Z"
-  },
-  {
-    "titlu": "Reglementările bancare din Republica Moldova vor fi aliniate la standardele UE",
-    "rezumat": "Platformele de știri oferă actualizări constante privind politicile economice și legislative. Noile măsuri vizează adaptarea sectorului financiar la cerințele europene.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/cadrul-de-reglementare-bancara-va-fi-aliniat-la-normele-ue",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x801x2/large/6b1927fbee740_6b1920cee9bcf_55698756223_9669d0c720_k.webp",
-    "data": "2026-12-09T10:52:34Z"
-  },
-  {
-    "titlu": "Un bărbat din Moldova, condamnat la 22 de ani de închisoare",
-    "rezumat": "Inculpatul a primit o sentință dură pentru violul repetat asupra fiicei sale vitrege. Faptele s-au petrecut la domiciliul acestuia pe parcursul mai multor ani.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/nu-si-recunoaste-vina-un-moldovean-condamnat-pentru-violul-fiicei-vitrege",
-    "imagine": "https://realitatea.md/wp-content/uploads/2024/08/inchisoare.png",
-    "data": "2026-12-09T10:52:34Z"
-  },
-  {
-    "titlu": "Cartea de vizită digitală devine un instrument esențial în B2B",
-    "rezumat": "Tehnologia NFC și designul premium reinventează clasicul ritual de networking profesional. Schimbul rapid de date rămâne o etapă importantă în negocierile de afaceri.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/cartea-de-vizita-in-era-digitala-executia-premium-si-tehnologia-nfc-atuuri-pentru-networking-in-b2b",
-    "imagine": "https://bani.md/wp-content/uploads/2026/12/carte-de-vizita.png",
-    "data": "2026-12-09T10:52:34Z"
-  },
-  {
-    "titlu": "Incendiul de pe strada Studenților din Chișinău a fost localizat",
-    "rezumat": "Pompierii IGSU au reușit să localizeze incendiul izbucnit la un depozit din capitală. Echipele de intervenție continuă eforturile pentru lichidarea completă a focului.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/foto-incendiul-de-pe-strada-studentilor-a-fost-localizat-pompierii-continua-lupta-cu-flacarile",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796812649794-7dqghapdnnl.jpg",
-    "data": "2026-12-09T10:42:24Z"
-  },
-  {
-    "titlu": "Cimitirele, încadrate drept spații verzi doar în documentele oficiale",
-    "rezumat": "Autoritățile sunt criticate pentru menținerea unei contradicții legale prin care cimitirele sunt considerate spații verzi. Această clasificare ridică semne de întrebare privind gestiunea mediului urban.",
-    "sursa": "Green Report",
-    "regiune": "RO",
-    "link": "https://green-report.ro/cimitirele-sunt-spatii-verzi-doar-pe-hartie-cum-perpetueaza-autoritatile-o-contradictie-legala",
-    "imagine": "https://green-report.ro/wp-content/uploads/2026/01/cimitero-kerepesi.jpg",
-    "data": "2026-12-09T10:42:24Z"
-  },
-  {
-    "titlu": "Incendiu masiv la un depozit din Chișinău; IGSU anunță că nu există pericol chimic",
-    "rezumat": "Un depozit de 5.000 de metri pătrați a ars în Chișinău, unde erau stocate materiale de construcție și pesticide. Autoritățile susțin că gazele degajate nu pun în pericol viața locuitorilor.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92238/foto-video--ard-pesticide-in-chisinau-gazele-degajate-nu-prezinta-la-aceasta-ora-pericol-pentru-viata-cetatenilor-transmite-igsu",
-    "imagine": "https://storage.moldova1.md/images/bfe77d84-bf6d-4009-a0e1-871b39ceec7e.jpg",
-    "data": "2026-12-09T10:42:24Z"
-  },
-  {
-    "titlu": "O adolescentă a ajutat la evadarea mamei sale condamnate",
-    "rezumat": "Planul metodic pus la cale de fiicele unei deținute a permis evadarea acesteia din închisoare. Anterior, tinerele au militat public pe rețelele sociale pentru nevinovăția mamei lor.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/belgium-prison-escape-lancini-dauughters-b3099016.html",
-    "imagine": "https://static.independent.co.uk/2026/12/08/10/23/jessica-lancini-2f50927d.jpeg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-09T10:42:24Z"
-  },
-  {
-    "titlu": "Proiect pentru un nou pod peste Dunăre între România și Ucraina",
-    "rezumat": "Un pod de un kilometru ar putea conecta Isaccea de Orlivka, facilitând legătura dintre România și Ucraina. Investiția, estimată la 320 de milioane de euro, beneficiază de sprijin financiar japonez.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/romania-si-ucraina-la-un-pod-distanta-noua-trecere-peste-dunare-va-costa-aproape-320-de-milioane-de-euro",
-    "imagine": "https://bani.md/wp-content/uploads/2026/12/trecerea-dunarii-cu-bacul-intre-isaccea-si-orlivka-a-fost-reluata-dupa-atacurile-cu-drone-rusesti-1098717.webp",
-    "data": "2026-12-09T10:42:24Z"
   }
 ]
