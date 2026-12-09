@@ -41,7 +41,7 @@ SURSE_PAGINI = [
     # Economie, Finanțe & Energie
     {"nume": "Profit.ro", "url": "https://www.profit.ro/stiri", "regiune": "RO"},
     {"nume": "Economica.net", "url": "https://www.economica.net/category/economie", "regiune": "RO"},
-    {"nume": "Ziarul Financiar", "url": "https://www.zf.ro/ultima-ora", "regiune": "RO"},
+    {"nume": "Ziarul Financiar", "url": "https://www.zf.ro/", "regiune": "RO"},
     {"nume": "Wall-Street.ro", "url": "https://www.wall-street.ro/", "regiune": "RO"},
     {"nume": "CursDeGuvernare", "url": "https://cursdeguvernare.ro/", "regiune": "RO"},
     {"nume": "Economedia", "url": "https://economedia.ro/", "regiune": "RO"},
@@ -54,8 +54,7 @@ SURSE_PAGINI = [
     {"nume": "Playtech", "url": "https://playtech.ro/", "regiune": "RO"},
     {"nume": "Zona IT", "url": "https://zonait.ro/", "regiune": "RO"},
     {"nume": "Știință & Tehnică", "url": "https://stiintasitehnica.com/", "regiune": "RO"},
-    {"nume": "Edupedu", "url": "https://www.edupedu.ro/", "regiune": "RO"},
-    {"nume": "Mindcraft Stories", "url": "https://mindcraftstories.ro/", "regiune": "RO"},
+    {"nume": "Edupedu", "url": "https://www.edupedu.ro/", "regiune": "RO"},    
 
     # Natură, Mediu & Agricultură
     {"nume": "Green Report", "url": "https://www.green-report.ro/", "regiune": "RO"},
@@ -115,8 +114,7 @@ SURSE_PAGINI = [
     {"nume": "Independent World", "url": "https://www.independent.co.uk/news/world", "regiune": "INT"},
     # Economie & Finanțe globale
     {"nume": "CNBC World", "url": "https://www.cnbc.com/world/", "regiune": "INT"},
-    {"nume": "Yahoo Finance", "url": "https://finance.yahoo.com/news/", "regiune": "INT"},
-    {"nume": "MarketWatch", "url": "https://www.marketwatch.com/latest-news", "regiune": "INT"},
+    {"nume": "Yahoo Finance", "url": "https://finance.yahoo.com/news/", "regiune": "INT"},    
     {"nume": "Business Insider", "url": "https://www.businessinsider.com/latest", "regiune": "INT"},
     {"nume": "Fortune", "url": "https://fortune.com/latest/", "regiune": "INT"},
     {"nume": "Quartz", "url": "https://qz.com/latest", "regiune": "INT"},
@@ -174,7 +172,10 @@ CUVINTE_RECLAME = [
     "free spins", "jackpot", "promo", "/advertorial", "/sponsorizat",
     "/promo", "/publicitate", "utm_source=advertorial",
     "utm_medium=cpc", "utm_medium=affiliate", "continut-platit",
-    "emag"
+    "emag","/tag/", "/categorie/", "/category/", "/autor/", "/video/", "/galerie/", "/search",
+    "/live", "/fm", "/radio", "/asculta", "/emisiuni", "/podcast",
+    "/contact", "/despre", "/confidentialitate", "/termeni", "/cookies",
+    "/editia-", "/arhiva", "/subiecte/"
 ]
 
 client = genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))
