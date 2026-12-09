@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Atac cibernetic masiv asupra unui important retailer australian",
+    "rezumat": "Lanțul de magazine Woolworths a fost obligat să își suspende cumpărăturile online, după ce hackeri au reușit să spargă o bază de date cu informațiile a 14 milioane de clienți. Incidentul vine pe fondul unei creșteri alarmante a atacurilor cibernetice bazate pe inteligență artificială.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T041420Z_731767238_RC244PAX5X9D_RTRMADP_3_AUSTRALIA-CYBER-1796796837.jpg?resize=1920%2C1440",
+    "data": "2026-12-09T17:15:08Z"
+  },
+  {
+    "titlu": "Peste 21 de tone de rodii, distruse de inspectorii ANSA",
+    "rezumat": "Un lot mare de rodii importate a fost nimicit după ce analizele de laborator au scos la iveală reziduuri de pesticide care depășeau semnificativ limitele admise. Fructele au fost oprite la frontieră și nu au ajuns pe piață.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/18ba3501f7d1a804/peste-21-de-tone-de-rodii-nimicite-de-ansa-inainte-sa-ajunga-pe-rafturile-magazinelor-ce-au-aratat-analizele.html?icid=widget:numbers:header-strip:fa-stethoscope_21_100_kg",
+    "imagine": "https://media.unimedia.info/unimedia/20261209141232/2b2621cd956f50bab440824e09bc9acfa10feca79d6485a897d9823efb443122.png",
+    "data": "2026-12-09T17:15:08Z"
+  },
+  {
+    "titlu": "Guvernul pregătește modificări privind concediile suplimentare",
+    "rezumat": "Executivul a avizat un proiect de lege care vizează actualizarea modului de acordare a concediilor de odihnă. Măsura urmărește uniformizarea garanțiilor sociale și clarificarea normelor privind concediile suplimentare din Codul muncii.",
+    "sursa": "Mold-Street",
+    "regiune": "MD",
+    "link": "https://www.mold-street.com/noutate/cum-vrea-guvernul-sa-uniformizeze-concediile-suplimentare",
+    "imagine": "https://www.mold-street.com/storage//mediu_gallery//1796755533.jpg",
+    "data": "2026-12-09T17:15:08Z"
+  },
+  {
+    "titlu": "Noi acuzații grave formulate de poliția britanică împotriva lui Andrew Tate",
+    "rezumat": "Oamenii legii din Marea Britanie l-au pus sub acuzare pe influencerul Andrew Tate pentru alte patru infracțiuni de natură sexuală comise asupra unei minore de 15 ani. Aceste capete de acuzare se adaugă celorlalte dosare de trafic de persoane și viol cu care acesta se confruntă deja.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/news/uk-police-charge-andrew-tate-alleged-sexual-activity-girl",
+    "imagine": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/09/04/e0075c5f-994f-46d7-90ee-4d3768d2d815/thumbnail/1200x630/73847e1b84997dcd8ec97ae9489e69b8/andrew-tate.jpg",
+    "data": "2026-12-09T17:15:08Z"
+  },
+  {
+    "titlu": "Tendințe și decizii politice pe agenda capitalei europene",
+    "rezumat": "Analiză detaliată privind principalele mișcări politice și strategice din Europa care vor influența deciziile viitoare de la Bruxelles. Inițiativele legislative modelează direcția politică a Uniunii Europene.",
+    "sursa": "Politico Europe",
+    "regiune": "INT",
+    "link": "https://www.politico.eu/newsletter/brussels-playbook-capitals",
+    "imagine": "https://www.politico.eu/wp-content/uploads/2026/10/19/Brussels-Playbook-Capitals-scaled.png",
+    "data": "2026-12-09T17:15:08Z"
+  },
+  {
+    "titlu": "Poziția României în clasamentul economic european bazat pe PIB",
+    "rezumat": "România se situează pe locul 15 în noua ierarhie a statelor europene realizată în funcție de produsul intern brut. Economia națională continuă să joace un rol important în regiune.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/romania-ocupa-locul-15-pe-harta-europei-redimensionata-dupa-pib",
+    "imagine": "https://www.ziarulnational.md/getimages/1112x1414x2/large/6b197e6b64a33_europe-euro-gdp-dots.webp",
+    "data": "2026-12-09T17:15:08Z"
+  },
+  {
+    "titlu": "Reacții politice după scandalul de corupție de la Ministerul Apărării",
+    "rezumat": "Autoritățile analizează acțiunile desfășurate de Centrul Național Anticorupție în cadrul anchetei de la Ministerul Apărării. Demisia ministrului Anatolie Nosatîi a survenit pe fondul acuzațiilor că unii dintre cei implicați au primit funcții în timpul mandatului său.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/politica/carp-actiunile-cna-in-dosarul-de-coruptie-de-la-ministerul-apararii-vor-fi-analizate",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/6b84e71e666119ec1f649fe6f525692a.jpg",
+    "data": "2026-12-09T17:15:08Z"
+  },
+  {
+    "titlu": "Jalonul PNRR pentru reforma ANAF, considerat neîndeplinit de Comisia Europeană",
+    "rezumat": "România riscă să piardă fonduri europene din cauza nerespectării termenelor pentru reforma structurală a ANAF. Experții avertizează că modificările făcute pe ultima sută de metri nu au convins Comisia Europeană.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/jalonul-pnrr-referitor-la-reforma-anaf-neindeplinit-la-evaluarea-preliminara-a-comisiei-romania-a-inlocuit-un-jalon-pe-care-nu-l-a-putut-atinge-cu-unul-pe-care-nu-l-a-facut-la-timp_1003483.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Cornelia-Nastase.jpg",
+    "data": "2026-12-09T17:15:08Z"
+  },
+  {
+    "titlu": "Un cetățean britanico-iranian, acuzat de spionaj în favoarea Iranului",
+    "rezumat": "Poliția din Marea Britanie l-a pus sub acuzare pe șoferul Siavash Rastinifard pentru spionaj în beneficiul Iranului. Acesta ar fi urmărit angajați ai Ministerului de Externe britanic, generând noi tensiuni diplomatice.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/09/british-iranian-man-charged-with-spying-on-uk-ministry-staff",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/64/93/1200x675_cmsv2_f7aa9bb3-a3b2-5c0a-b7d5-f994bcf6da03-10026493.jpg",
+    "data": "2026-12-09T17:15:08Z"
+  },
+  {
+    "titlu": "Virgil Popescu îl dă în judecată pe George Simion",
+    "rezumat": "Fostul ministru Virgil Popescu a anunțat că va acționa în instanță liderul AUR, George Simion. Acțiunea vine ca urmare a unor acuzații directe lansate în spațiul public la adresa sa și a familiei sale.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/virgil-popescu-il-da-in-judecata-pe-george-simion-21086220",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/simion-bun.jpg",
+    "data": "2026-12-09T17:15:08Z"
+  },
+  {
+    "titlu": "Acțiunile Cogent au scăzut brusc în urma unei alerte sanitare",
+    "rezumat": "Titlurile companiei Cogent au înregistrat o prăbușire de până la 32% după ce autoritățile americane au semnalat riscuri hepatice asociate unui tratament. FDA va impune un program strict de siguranță pentru medicamentul bezuclastinib.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/cogent-biosciences-stock-fda-liver-safety-bezuclastinib-120926",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2239226565.jpg",
+    "data": "2026-12-09T17:15:08Z"
+  },
+  {
+    "titlu": "Canada își reconfigurează politica externă pentru a reduce dependența de SUA",
+    "rezumat": "Guvernul Canadian a lansat o nouă strategie externă menită să scadă influența economică și politică a Statelor Unite. Această direcție oficializează viziunea prezentată anterior de premierul Mark Carney la Davos.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/canada-mark-carney-donald-trump-davos-toronto-b3099799.html",
+    "imagine": "https://static.independent.co.uk/2026/12/09/16/Canada_Carney_95146.jpg?width=1200&height=800&crop=1200:800",
+    "data": "2026-12-09T17:15:08Z"
+  },
+  {
+    "titlu": "Investiții masive în infrastructura pentru inteligență artificială din Arizona",
+    "rezumat": "Miliardarul Chamath Palihapitiya și partenerii săi investesc sume considerabile pentru a transforma statul Arizona într-un pol regional pentru centrele de date. Inițiativa vine în contextul în care alte regiuni se confruntă cu lipsuri energetice și opoziție comunitară.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1022316902.jpg?resize=1200,675",
+    "data": "2026-12-09T17:15:08Z"
+  },
+  {
+    "titlu": "Cristiano Ronaldo mai are nevoie de 12 goluri pentru borna 1000",
+    "rezumat": "Atacantul portughez nu a reușit să înscrie în ultimul meci disputat pentru Al-Nassr. Acesta a ajuns la 988 de reușite în carieră, apropiindu-se tot mai mult de obiectivul istoric de o mie de goluri.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/fotbal-cristiano-ronaldo-ramane-la-12-goluri-de-borna-1000-1922400909432026121823042788",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23042788/1/cristiano-ronaldo-al-nassr-foto-x-actucr7.jpg?width=640",
+    "data": "2026-12-09T17:15:08Z"
+  },
+  {
+    "titlu": "Moment controversat la aniversarea Colegiului „Goethe” din Capitală",
+    "rezumat": "Copii de grădiniță au intonat o strofă cu conotații naziste în cadrul festivităților dedicate împlinirii a 275 de ani de existență a instituției. Reprezentanții Forumului Democrat al Germanilor au calificat incidentul drept o eroare regretabilă.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/copii-de-gradinita-au-cantat-la-aniversarea-a-275-de-ani-de-la-infiintarea-colegiului-goethe-strofa-asociata-cu-propaganda-nazista-care-nu-mai-face-parte-din-imnul-oficial-al-germ",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/cover-G.jpg",
+    "data": "2026-12-09T17:15:08Z"
+  },
+  {
     "titlu": "Campanii rusești de dezinformare vizând candidații la prezidențialele din Franța",
     "rezumat": "Peste 200 de informații false au vizat trei candidați la alegerile prezidențiale din Franța. Campania de dezinformare a fost desfășurată pe rețelele de socializare.",
     "sursa": "Digi24",
@@ -45,15 +180,6 @@
     "data": "2026-12-09T17:04:19Z"
   },
   {
-    "titlu": "Tesla și SpaceX își mențin o relație benefică în ciuda speculațiilor",
-    "rezumat": "Directorul financiar al SpaceX a declarat că parteneriatul cu Tesla aduce avantaje reciproce ambelor companii. Legătura strânsă dintre cele două entități rămâne una solidă și productivă.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/spacex-cfo-tesla-relationship-merger-relationship-2026-12",
-    "imagine": "https://i.insider.com/6b1969ac05ebedb9d388a39a?width=1200&format=jpeg",
-    "data": "2026-12-09T17:04:19Z"
-  },
-  {
     "titlu": "John Legend, concert surpriză în gara St Pancras din Londra",
     "rezumat": "Cunoscutul artist american a interpretat mai multe piese la pianul public din gară. Călătorii prezenți au fost încântați să asculte hituri precum „Ordinary People”.",
     "sursa": "Euronews Green",
@@ -87,15 +213,6 @@
     "regiune": "INT",
     "link": "https://www.theverge.com/tech/1052944/fcc-6g-now-hype-cycle",
     "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2265766953.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-09T17:04:19Z"
-  },
-  {
-    "titlu": "Noua strategie externă a Canadei vizează reducerea dependenței de SUA",
-    "rezumat": "Guvernul de la Ottawa a prezentat o politică externă menită să limiteze influența americană. Noua direcție oficializează viziunea prezentată de premierul Mark Carney la Forumul de la Davos.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/canada-mark-carney-donald-trump-davos-toronto-b3099799.html",
-    "imagine": "https://static.independent.co.uk/2026/12/09/16/Canada_Carney_95146.jpg?width=1200&height=800&crop=1200:800",
     "data": "2026-12-09T17:04:19Z"
   },
   {
@@ -6181,122 +6298,5 @@
     "link": "https://moldova1.md/p/92238/foto-video--ard-pesticide-in-chisinau-oamenii-indemnati-sa-evite-deplasarile-in-aer-liber-si-sa-tina-ferestrele-si-usile-inchise",
     "imagine": "https://storage.moldova1.md/images/da00a690-ab85-4c10-8e1f-833b40e8c9cf.jpg",
     "data": "2026-12-09T09:12:13Z"
-  },
-  {
-    "titlu": "Concerte live și intime în studioul NPR",
-    "rezumat": "Artiști din diverse genuri muzicale interpretează piese înregistrări acustice direct din sediul central. Seria de concerte este recunoscută pentru atmosfera sa restrânsă și apropiată de public.",
-    "sursa": "NPR World",
-    "regiune": "INT",
-    "link": "https://www.npr.org/series/tiny-desk-concerts",
-    "imagine": "https://media.npr.org/assets/img/2022/05/17/anderson-paak-cameron-robert_wide-32fd4ecbeed13f772abb2758f1b238d2ef3316d2.jpeg?s=1400&c=85&f=webp",
-    "data": "2026-12-09T09:12:13Z"
-  },
-  {
-    "titlu": "Amintiri din fotbalul moldovenesc al anilor '90",
-    "rezumat": "Fostul jucător Ruslan Sclelea povestește despre culisele sportului rege din acea perioadă. Acesta își amintește condițiile de cantonament și modul neobișnuit de plată a salariilor.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/ruslan-skrelia-o-zimbru-agro-i-pereezde",
-    "imagine": "https://moldfootball.com/upfiles/info_line/c18c0f6e5af3e61a355e6b8f5e11d38121821782.jpg",
-    "data": "2026-12-09T09:12:13Z"
-  },
-  {
-    "titlu": "Evoluția conflictului dintre Statele Unite, Israel și Iran",
-    "rezumat": "Platforma centralizează cele mai noi știri, analize video și raportează despre tensiunile din Orientul Mijlociu. Sunt urmărite îndeaproape reacțiile internaționale și evoluțiile militare.",
-    "sursa": "CBS News World",
-    "regiune": "INT",
-    "link": "https://www.cbsnews.com/us-iran-tensions",
-    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/03/05/7cd4c6d9-72c6-4312-8272-9fd50e1b4d3e/thumbnail/1200x630/69e37c73b1aec0e500b885ccea837373/gettyimages-2264013096.jpg",
-    "data": "2026-12-09T09:12:13Z"
-  },
-  {
-    "titlu": "Modalități de sprijin pentru jurnaliștii de mediu",
-    "rezumat": "Organizația de presă oferă cititorilor posibilitatea de a contribui financiar prin donații online sau cecuri poștale. Fondurile sunt direcționate către susținerea investigațiilor climatice independente.",
-    "sursa": "Inside Climate News",
-    "regiune": "INT",
-    "link": "https://insideclimatenews.org/ways-to-give",
-    "imagine": "https://widgets.guidestar.org/gximage2?o=7858034&l=v4",
-    "data": "2026-12-09T09:12:13Z"
-  },
-  {
-    "titlu": "Autoritățile verifică activitatea și securitatea datelor Yandex în Republica Moldova",
-    "rezumat": "Consiliul pentru Examinarea Investițiilor de Importanță pentru Securitatea Statului a inițiat o investigație asupra companiei Yandex Moldova. Evaluarea vizează modul în care sunt gestionate și protejate datele clienților.",
-    "sursa": "RISE Moldova",
-    "regiune": "MD",
-    "link": "https://www.rise.md/articol/cine-controleaza-yandex-moldova-si-unde-ajung-datele-clientilor",
-    "imagine": "https://www.rise.md/wp-content/uploads/2026/10/Yandex-cover_01.jpg",
-    "data": "2026-12-09T09:02:45Z"
-  },
-  {
-    "titlu": "Sistemul VAR ar putea fi introdus în fotbalul moldovenesc din 2027",
-    "rezumat": "Federația Moldovenească de Fotbal a discutat cu reprezentanții cluburilor din prima ligă despre implementarea sistemului VAR. Majoritatea echipelor și-au exprimat acordul pentru introducerea tehnologiei începând cu sezonul 2027-2028.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/v-chempionate-moldovy-mogu-vnedriti-var",
-    "imagine": "https://moldfootball.com/upfiles/info_line/8f321e50d2c208959cdc068b28c651d834495600.jpg",
-    "data": "2026-12-09T09:02:45Z"
-  },
-  {
-    "titlu": "Fabrică de oțet din Slatina, închisă după ce vindea acid acetic sintetic",
-    "rezumat": "Inspectorii DSVSA Olt au oprit activitatea unei fabrici din Slatina care comercializa acid acetic sintetic etichetat drept oțet din vin. Autoritățile au deschis un dosar penal pentru înșelăciune.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/fabrica-din-slatina-inchisa-dupa-controalele-2577677.html",
-    "imagine": "https://cdn.adh.reperio.news/image-7/71e86ec3-7c42-49d6-9438-da1d2b95c840/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0.189%252C0.485%252C0.752",
-    "data": "2026-12-09T09:02:45Z"
-  },
-  {
-    "titlu": "Fost cămin din Reșița, transformat în apartamente și premiat la Londra",
-    "rezumat": "Un proiect de regenerare urbană din Reșița, care a transformat un fost cămin muncitoresc în locuințe moderne, a fost premiat la SHARE Architecture Awards. Proiectul a fost realizat de un birou românesc de arhitectură.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/un-fost-camin-muncitoresc-din-resita-transformat-in-50-de-apartamente-moderne-proiectul-a-fost-premiat-la-londra.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/09/084138/screenshot-2026-12-09-104058.png?fm=jpg&q=80&fit=crop&crop=445%2C249%2C0%2C285&watermark=og&w=1280",
-    "data": "2026-12-09T09:02:45Z"
-  },
-  {
-    "titlu": "Percheziții masive la Ministerul Apărării și demisia ministrului Anatolie Nosatîi",
-    "rezumat": "Centrul Național Anticorupție a efectuat peste o sută de percheziții într-un dosar de trucare a achizițiilor publice. În urma anchetei, ministrul Apărării și-a dat demisia, iar mai multe persoane au fost reținute.",
-    "sursa": "Mold-Street",
-    "regiune": "MD",
-    "link": "https://www.mold-street.com/noutate/descinderi-la-ministerul-apararii-108-perchezitii-prejudicii-de-peste-60-de-milioane-de-lei-si-demisia-ministrului-anatolie-nosatii",
-    "imagine": "https://www.mold-street.com/storage//mediu_gallery//1796727482.jpg",
-    "data": "2026-12-09T09:02:45Z"
-  },
-  {
-    "titlu": "Incendiu violent la un depozit din Chișinău cu zeci de pompieri mobilizați",
-    "rezumat": "Un incendiu puternic a izbucnit la un depozit de materiale și pesticide din sectorul Poșta Veche. Aproximativ 80 de pompieri intervin cu zeci de autospeciale pentru lichidarea flăcărilor care au cuprins o suprafață mare.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/8648151144869ad8/mobilizare-masiva-la-posta-veche-80-de-pompieri-lupta-cu-flacarile-care-au-cuprins-depozitul-de-5000-m2.html?icid=widget:numbers:header-strip:fa-ambulance_80_pompieri",
-    "imagine": "https://media.unimedia.info/unimedia/20261209091240/397e5b96c67b50bfe41ef79fcc37701646f572fed318712082a01a2439755696.png",
-    "data": "2026-12-09T09:02:45Z"
-  },
-  {
-    "titlu": "India plasează sute de oameni în carantină din cauza virusului Nipah",
-    "rezumat": "Autoritățile sanitare din sudul Indiei au impus măsuri stricte de carantină și igienă după ce patru persoane au decedat din cauza infecției cu virusul Nipah.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2018-05-24T000000Z_1423847810_RC1FF21676A0_RTRMADP_3_INDIA-VIRUS-1796800058.jpg?resize=1920%2C1392",
-    "data": "2026-12-09T09:02:45Z"
-  },
-  {
-    "titlu": "Novak Djokovici stabilește un nou record de participări la Australian Open",
-    "rezumat": "Tenismanul sârb va bifa a 22-a sa prezență la Australian Open, stabilind un record absolut în era Open. Jucătorul va concura din nou pentru un nou titlu de Grand Slam.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/tenis-djokovici-aproape-de-un-nou-record-in-era-open-a-22-a-participare-la-australian-open-nadal-nu-va-ajunge-la-25-de-titluri-de-grand-slam-1922405609102026121023041323",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23041323/1/fb-novak-djokovici.jpg?width=640",
-    "data": "2026-12-09T09:02:45Z"
-  },
-  {
-    "titlu": "Intervenție de urgență a pompierilor la un incendiu puternic în Capitală",
-    "rezumat": "Echipele Inspectoratului General pentru Situații de Urgență acționează pentru stingerea unui incendiu izbucnit la un depozit din Chișinău. Pompierii depun eforturi pentru localizarea rapidă a focului.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/noi-detalii-despre-incendiul-devastator-din-capitala-flacarile-au-cuprins-un-depozit",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/incendiu-chisinau.jpg",
-    "data": "2026-12-09T09:02:45Z"
   }
 ]
