@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Alertă în spațiul aerian al Republicii Moldova după atacurile asupra Ucrainei",
+    "rezumat": "Două zboruri neautorizate au fost detectate marți dimineață în spațiul aerian al Republicii Moldova. Incidentul a survenit pe fondul atacurilor masive lansate de Rusia asupra Ucrainei, potrivit Armatei Naționale.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/f1c2cc6bc93ff85a/ultima-ora-alerta-in-spatiul-aerian-al-r-moldova-doua-zboruri-neautorizate-detectate-in-aceasta-dimineata-pe-fondul-atacurilor-rusesti-asupra-ucrainei.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261209071224/81df489a0550fc46e72640bb560218161b77292f72d61626ba550dab48241498.png",
+    "data": "2026-12-09T06:03:31Z"
+  },
+  {
+    "titlu": "Atac masiv cu rachete și drone asupra unor obiective din Ucraina",
+    "rezumat": "Forțele ruse au lansat un atac nocturn de amploare vizând infrastructura militar-industrială și sectorul metalurgic din Ucraina. Principalele zone afectate au fost Kievul și Zaporijjea.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/razboiul-din-ucraina-atac-masiv-asupra-kievului-si-zaporijjei-rachete-si-drone-asupra-obiectivelor-militar-industriale",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796795815863-u5m9tgnsywm.webp",
+    "data": "2026-12-09T06:03:31Z"
+  },
+  {
+    "titlu": "Ministrul Muncii anunță majorarea sprijinului financiar pentru veteranii de război",
+    "rezumat": "Ministrul Muncii, Florin Manole, a anunțat că indemnizațiile acordate veteranilor și văduvelor de război vor fi majorate. Valoarea sprijinului va crește până la 490 de lei.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/majorarea-ajutorului-pentru-veteranii-de-razboi-va-creste-anuntul-facut-de-florin-manole-ministrul-muncii-21085474",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/11/8053039-mediafax_foto-alexandru_dobre-scaled-e1796795843845.jpg",
+    "data": "2026-12-09T06:03:31Z"
+  },
+  {
+    "titlu": "Ultimele informații despre incendiul din Sectorul 2 al Capitalei",
+    "rezumat": "Pagina prezintă noutăți, transmisiuni în direct și anchete legate de incendiul produs în Sectorul 2. Utilizatorii pot urmări evoluția evenimentelor și rapoartele oficiale în timp real.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/cautare/incendiu-sectorul-2",
+    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
+    "data": "2026-12-09T06:03:31Z"
+  },
+  {
     "titlu": "Drone rusești în spațiul aerian al Republicii Moldova",
     "rezumat": "Două drone au traversat spațiul aerian al Republicii Moldova. Una dintre acestea a dispărut de pe radar în raionul Edineț.",
     "sursa": "TV8",
@@ -4461,42 +4497,6 @@
     "regiune": "RO",
     "link": "https://www.go4it.ro/content/business/o-publicatie-din-statele-unite-ale-americii-da-in-judecata-spacexsi-ce-acuza-the-new-york-times-ca-a-facut-compania-lui-elon-musk-19291011",
     "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/The-New-York-Times.jpg",
-    "data": "2026-12-08T14:03:09Z"
-  },
-  {
-    "titlu": "Microscopul cu diamant care ar putea scana creierul uman",
-    "rezumat": "O companie dezvoltă un dispozitiv cu diamant cuantificator capabil să detecteze semnale electrice cerebrale cu o viteză remarcabilă. Această tehnologie ar putea revoluționa investigațiile neurologice.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2024/08/brain-brain.jpg?resize=1200,675",
-    "data": "2026-12-08T14:03:09Z"
-  },
-  {
-    "titlu": "Cele mai performante sisteme de inteligență artificială testate de experți",
-    "rezumat": "Un nou studiu analizează opt chatboturi gratuite bazate pe inteligență artificială pentru a stabili standardele anului 2026. Ghidul oferă o trecere în revistă a celor mai bune opțiuni disponibile pe piață.",
-    "sursa": "ZDNET",
-    "regiune": "INT",
-    "link": "https://www.zdnet.com/article/best-ai-chatbot",
-    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/gettyimages-2239372581_864305.jpg",
-    "data": "2026-12-08T14:03:09Z"
-  },
-  {
-    "titlu": "Unirea comunelor mici s-ar putea face fără referendum",
-    "rezumat": "Secretarul general al PSD, Claudiu Manda, a explicat că prima etapă a reorganizării teritoriale ar putea fi realizată prin hotărâri ale consiliilor locale. Mai mulți primari au susținut această variantă pentru simplificarea procesului.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/manda-despre-unirea-benevola-a-localitatilor-mici-s-ar-putea-sa-nu-avem-referendum-in-prima-etapa-1922405408472026121523039385",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23039385/1/manda.jpg?width=640",
-    "data": "2026-12-08T14:03:09Z"
-  },
-  {
-    "titlu": "AOC intră în cursa pentru Senatul american",
-    "rezumat": "Congreswoman-ul din New York și-a anunțat candidatura pentru un loc în Senat. Funcția va deveni vacantă în urma retragerii lui Chuck Schumer.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1805bca7f27-1796736444.jpg?resize=1920%2C1440",
     "data": "2026-12-08T14:03:09Z"
   }
 ]
