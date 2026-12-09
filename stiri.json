@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Atac cu proiectil Houthi asupra unui zgârie-nori din Riad",
+    "rezumat": "Un atac atribuit rebelilor Houthi din Yemen a lovit un zgârie-nori din capitala saudită, rănind cel puțin 13 persoane. Relevant este că insurgenții avertizaseră anterior asupra acestei acțiuni.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/articles/cr782q4gv2glo",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/a556/live/d5fd3260-f380-11f1-859b-9d56cd735798.jpg",
+    "data": "2026-12-09T04:43:27Z"
+  },
+  {
+    "titlu": "Proteste în Canada împotriva noii legi privind proiectele majore",
+    "rezumat": "Canada se confruntă cu manifestații generate de un proiect legislativ menit să accelereze investițiile majore. Premierul susține că legea este vitală pentru economia țării în fața tarifelor americane.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18b8d9b88a-1796782297.jpg?resize=1920%2C1440",
+    "data": "2026-12-09T04:43:27Z"
+  },
+  {
+    "titlu": "Rebusul zilnic de la Adevărul pune la încercare cititorii",
+    "rezumat": "Rubrica „Jocurile zilei” oferă publicului o nouă provocare pentru testarea vocabularului și a logicii. Exercițiul este conceput ca o metodă ideală de relaxare și antrenament mental.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/provocarea-zilei-pe-adevarul-poti-rezolva-rebusul-2577619.html",
+    "imagine": "https://cdn.adh.reperio.news/image-4/47ba7e9f-8d84-47b1-bbb3-ddebefd62329/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-09T04:43:27Z"
+  },
+  {
+    "titlu": "Trafigura acordă dividende masive după un profit istoric",
+    "rezumat": "Grupul elvețian va distribui dividende de 8 miliarde de dolari acționarilor săi. Câștigul record a fost generat de perturbările energetice globale provocate de conflictul cu Iranul.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/trafigura-distribuie-dividende-de-8-miliarde-de-dolari-dupa-profitul-record-generat-de-razboiul-cu-iranul-1922402809002026120623040178",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23040178/1/trafigura.jpg?width=640",
+    "data": "2026-12-09T04:43:27Z"
+  },
+  {
     "titlu": "Incendiu la două clădiri în Sectorul 2, localizat de pompieri",
     "rezumat": "Un incendiu a izbucnit miercuri dimineață la acoperișurile a două imobile alăturate din Sectorul 2 al Capitalei. Echipajele de pompieri au intervenit prompt și au reușit localizarea flăcărilor, nefiind înregistrate victime.",
     "sursa": "News.ro",
@@ -4461,42 +4497,6 @@
     "regiune": "INT",
     "link": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison",
     "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b177c2ad716f-1796701226.jpg?resize=1920%2C1440",
-    "data": "2026-12-08T13:23:56Z"
-  },
-  {
-    "titlu": "NATO estimează că 700.000 de soldați ruși au murit în Ucraina",
-    "rezumat": "Alianța Nord-Atlantică estimează că aproximativ 700.000 de soldați ruși și-au pierdut viața de la începutul invaziei pe scară largă în Ucraina. Secretarul general al NATO, Mark Rutte, a subliniat ritmul alarmant al pierderilor umane suferite de armata rusă.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/nato-estimeaza-ca-700000-de-soldati-rusi-au-murit-in-razboiul-din-ucraina-mark-ru",
-    "imagine": "https://www.datocms-assets.com/43475/1774531001-profimedia-mark-rutte.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-08T13:23:56Z"
-  },
-  {
-    "titlu": "Reconstrucția Siriei întâmpină dificultăți financiare la doi ani de la căderea lui Assad",
-    "rezumat": "La doi ani de la înlăturarea de la putere a lui Bashar al-Assad, reconstrucția Siriei este îngreunată de lipsa fondurilor publice. Guvernul președintelui Ahmed Shaara este nevoit să se bazeze în principal pe investiții private pentru refacerea țării.",
-    "sursa": "France 24",
-    "regiune": "INT",
-    "link": "https://www.france24.com/en/middle-east/20261208-two-years-after-assad-fall-syrians-face-rebuilding-challenges",
-    "imagine": "https://s.france24.com/media/display/4852f04e-f2d6-11f1-ab73-bb901a9e300d/w:1280/p:16x9/syria-rebuild.jpg",
-    "data": "2026-12-08T13:23:56Z"
-  },
-  {
-    "titlu": "Știri și actualități despre mediu, schimbări climatice și protejarea naturii",
-    "rezumat": "Secțiunea oferă informații actualizate privind mediul înconjurător, ecologia și fenomenele meteorologice extreme la nivel global. Sunt prezentate articole și analize despre combaterea poluării și conservarea naturii.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/sci-tech/natura-si-mediu",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
-    "data": "2026-12-08T13:23:56Z"
-  },
-  {
-    "titlu": "Veniturile din impozitarea chiriilor au depășit 117 milioane de lei în Republica Moldova",
-    "rezumat": "Încasările fiscale din închirierea locuințelor au crescut cu peste 36% în primele 11 luni ale anului, ajungând la 117,2 milioane de lei. Cu toate acestea, inspectorii fiscali au depistat peste o mie de proprietari care dădeau imobile în chirie fără a înregistra contractele.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/peste-117-milioane-de-lei-incasati-din-chirii-de-la-inceputul-anului-cati-proprietari-nu-aveau-contracte",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/chirii.jpg",
     "data": "2026-12-08T13:23:56Z"
   }
 ]
