@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Guvernul a dublat ajutorul de iarnă pentru facturile la energie",
+    "rezumat": "Executivul a aprobat dublarea sprijinului financiar pentru plata utilităților în sezonul rece. Măsura se adresează unui număr de peste 715.000 de gospodării din țară.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/social/guvernul-a-dublat-ajutorul-la-factura-de-energie-cine-beneficiaza",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2025/08/factura-energie.jpg",
+    "data": "2026-12-10T22:54:55Z"
+  },
+  {
+    "titlu": "Reguli esențiale de securitate cibernetică pentru protejarea datelor personale",
+    "rezumat": "Un expert în securitate digitală recomandă trei reguli de bază și două practici de evitat. Sfaturile vizează protejarea conturilor online, a banilor și a informațiilor confidențiale.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/cybersecurity-tips-protect-personal-data-online-2026-12",
+    "imagine": "https://i.insider.com/6b185ad3e826e23b6a9b6ff8?width=1200&format=jpeg",
+    "data": "2026-12-10T22:54:55Z"
+  },
+  {
+    "titlu": "Sudul Californiei va asigura reduceri masive ale consumului de apă",
+    "rezumat": "Noile restricții anunțate au rolul de a stabiliza rezervele de apă pentru următorii doi ani. Decizia vine în contextul planului privind fluviul Colorado și al disputelor legale din Nevada.",
+    "sursa": "Inside Climate News",
+    "regiune": "INT",
+    "link": "https://insideclimatenews.org/news/10122026/colorado-river-plan-southern-california-water-cuts",
+    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/ARV02570-2.jpg",
+    "data": "2026-12-10T22:54:55Z"
+  },
+  {
+    "titlu": "Provocările menținerii unei conexiuni stabile prin rețele celulare de mare altitudine",
+    "rezumat": "Asigurarea semnalului de telefonie din cer depinde în mod direct de performanța antenelor utilizate. Specialiștii analizează eficiența acestor tehnologii în menținerea unui link stabil.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/direct-to-device-satellite-airship",
+    "imagine": "https://spectrum.ieee.org/media-library/3d-rendering-of-a-tennis-court-sized-satellite-in-low-earth-orbit.jpg?id=68889554&width=1200&height=600&coordinates=0%2C486%2C0%2C54",
+    "data": "2026-12-10T22:54:55Z"
+  },
+  {
+    "titlu": "Macron afirmă că Franța este pregătită pentru negocieri privind Ucraina",
+    "rezumat": "Președintele Franței a declarat că Parisul dorește pacea, dar acuză Rusia că evită dialogul. Reacția vine după ce Vladimir Putin ceruse renunțarea la retorica anti-rusă.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/emmanuel-macron-spune-ca-franta-este-pregatita-pentru-reluarea-negocierilor-dar-regreta-ca-rusia-continua-sa-se-eschiveze-1922404411372026120023046863",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23046863/1/macron-casa-alba-ucraina-declaratii.jpg?width=640",
+    "data": "2026-12-10T22:54:55Z"
+  },
+  {
+    "titlu": "Programul matinal de știri difuzat pe platformele digitale",
+    "rezumat": "Jurnalul de știri este prezentat de Errol Barnett în fiecare zi din timpul săptămânii. Emisiunea poate fi urmărită gratuit online prin intermediul aplicației dedicate.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/cbs-news-mornings",
+    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/2025/01/07/134197a0-5bf0-4a79-927e-a83125e676c8/epg-cbs-morningnews.jpg",
+    "data": "2026-12-10T22:54:55Z"
+  },
+  {
+    "titlu": "Cele mai performante console portabile de jocuri ale momentului",
+    "rezumat": "Piața dispozitivelor de gaming portabile include de la sisteme puternice bazate pe PC până la aparate dedicate emulării. Aceste gadgeturi oferă mobilitate maximă pasionaților de jocuri video.",
+    "sursa": "Engadget",
+    "regiune": "INT",
+    "link": "https://www.engadget.com/gaming/best-handheld-gaming-system-140018863.html",
+    "imagine": "https://www.engadget.com/engadget/best-handheld-gaming-system-140018863/334895b0-fe02-11f0-9c5d-7d55a45299a4.jpg",
+    "data": "2026-12-10T22:54:55Z"
+  },
+  {
+    "titlu": "Tineri din Republica Moldova, trimiși la Moscova pentru cursuri electorale",
+    "rezumat": "Patru cetățeni moldoveni au fost implicați în programe de instruire politică și inginerie electorală. Inițiativa a fost coordonată de Fiodor Gagauz.",
+    "sursa": "RISE Moldova",
+    "regiune": "MD",
+    "link": "https://www.rise.md/articol/planul-lui-gagauz-instruire-electorala-la-moscova-pentru-tineri-din-moldova",
+    "imagine": "https://www.rise.md/wp-content/uploads/2026/11/Gagauz-cover-instruire-electorala_01.jpg",
+    "data": "2026-12-10T22:54:55Z"
+  },
+  {
     "titlu": "STB renunță la hârtie și introduce foaia de parcurs electronică",
     "rezumat": "Societatea de Transport București încheie o etapă istorică prin renunțarea la evidențele manuale pe hârtie. Compania trece oficial la utilizarea foii de parcurs în format electronic pentru cursele efectuate.",
     "sursa": "Go4it",
@@ -6225,78 +6297,6 @@
     "regiune": "RO",
     "link": "https://recorder.ro/ce-ne-enerveaza-68-cum-a-furat-olguta-craciunul",
     "imagine": "https://recorder.ro/wp-content/uploads/2026/12/Thumb_CNE68-1.jpg",
-    "data": "2026-12-10T14:22:38Z"
-  },
-  {
-    "titlu": "Testarea noilor ochelari inteligenți cu inteligență artificială de la Google",
-    "rezumat": "Noile gogle smart realizate în colaborare cu Warby Parker și Gentle Monster aduc îmbunătățiri prin integrarea asistentului Gemini. Competiția pe piața ochelarilor inteligenți rămâne totuși extrem de disputată.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268879_Android_XR_glasses_AKrales_0336.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-10T14:22:38Z"
-  },
-  {
-    "titlu": "UEFA schimbă formatul preliminariilor pentru Campionatul European U21",
-    "rezumat": "Comitetul Executiv al UEFA a aprobat un nou format pentru preliminariile EURO U21, care va fi aplicat începând cu ediția din 2029. Schimbarea va influența direct parcursul selecționatei Moldovei.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/uefa-izmenil-format-otbora-na-evro-u21-c",
-    "imagine": "https://moldfootball.com/upfiles/info_line/ca38f9dfcf9e21322b07132305add78755651648.png",
-    "data": "2026-12-10T14:22:38Z"
-  },
-  {
-    "titlu": "Aplicația RO Wallet va fi disponibilă gratuit din 2027",
-    "rezumat": "Ministerul Afacerilor Interne a anunțat lansarea aplicației RO Wallet pentru data de 14 ianuarie 2027. Aceasta va permite românilor să acceseze documentele oficiale în format digital direct de pe telefon.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/ro-wallet/portofel-digital-european-lansare-14-ianuarie-2027-2052822",
-    "imagine": "https://s2.ziareromania.ro/?mmid=0fae656b3ddf86f3a8",
-    "data": "2026-12-10T14:22:38Z"
-  },
-  {
-    "titlu": "Scădere abruptă a acțiunilor Birkenstock după estimări financiare slabe",
-    "rezumat": "Producătorul de încălțăminte anticipează o stagnare a vânzărilor pe piața din America. Cererea scăzută din Statele Unite a lăsat compania cu stocuri excedentare de saboți Boston.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/birkenstock-stock-tumbles-slower-revenue-growth-forecast-121026",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/birthkenstock-store.jpg",
-    "data": "2026-12-10T14:22:38Z"
-  },
-  {
-    "titlu": "Evoluția salariilor și a prețurilor în Republica Moldova",
-    "rezumat": "Deputatul Radu Marian susține că salariul mediu din Republica Moldova s-a dublat între 2021 și 2026. Acesta afirmă că majorările salariale au depășit rata inflației cumulate din aceeași perioadă.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/salarii-dublate-preturi-mai-mari-cu-80-aritmetica-bunastarii-prezentata-de-radu-marian",
-    "imagine": "https://bani.md/wp-content/uploads/2025/07/marian.jpg",
-    "data": "2026-12-10T14:22:38Z"
-  },
-  {
-    "titlu": "Autorizație de construire emisă pentru tronsonul Boița-Cornetu",
-    "rezumat": "Ministerul Transporturilor a eliberat autorizația pentru secțiunea Boița-Cornetu de pe Autostrada Sibiu-Pitești. Proiectul prevede construirea a șapte tuneluri rutiere de amploare.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/autostrada-sibiu-pitesti-autorizatie-construire-sectiunea-boita-cornetu-21087085",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/stefan-ovidiu-popa.jpg",
-    "data": "2026-12-10T14:22:38Z"
-  },
-  {
-    "titlu": "Noi restricții legislative pentru șoferii aflați la început de drum",
-    "rezumat": "Un proiect legislativ propune reguli mai stricte pentru șoferii începători în primii doi ani de la obținerea permisului. Aceștia vor trebui să țină cont de raportul dintre puterea motorului și masa mașinii.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/restrictii-pentru-soferii-incepatori-in-primii-doi-ani-de-permis-cum-vor-putea-afla-daca-au-dreptul-sa-conduca-masina-familiei-1924402010002026121623045884",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23045884/1/noi-reguli-pentru-incepatori.jpg?width=640",
-    "data": "2026-12-10T14:22:38Z"
-  },
-  {
-    "titlu": "Ginette Kolinka, supraviețuitoare a lagărului de la Auschwitz, a decedat",
-    "rezumat": "Deportată în 1944, Ginette Kolinka a supraviețuit Holocaustului și a vorbit deschis despre experiențele sale abia după zeci de ani. Ea a dedicat o mare parte din viață educării tinerelor generații despre crimele din trecut.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/10/auschwitz-birkenau-survivor-holocaust-remembrance-ginette-kolinka-dies",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/76/47/1200x675_cmsv2_91858a3f-4688-5a23-aa99-503d5e0761ae-10027647.jpg",
     "data": "2026-12-10T14:22:38Z"
   }
 ]
