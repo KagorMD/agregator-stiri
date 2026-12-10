@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Directorul Nvidia, explicații în fața congresmenilor americani",
+    "rezumat": "Șeful companiei Nvidia urmează să apară în fața unei comisii parlamentare pentru o sesiune cu ușile închise. Aleșii cer clarificări suplimentare referitoare la problemele recente de securitate.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/jensen-huang-apology-written-testimony-house-intelligence-121026",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/jensen-huang-trial-121026.jpg",
+    "data": "2026-12-10T19:32:58Z"
+  },
+  {
+    "titlu": "Finanțele propun ca primăriile să decidă majorarea taxelor în 2027",
+    "rezumat": "Ministerul Finanțelor a lansat în dezbatere publică un proiect care permite primăriilor să crească impozitele locale cu 7,3% în anul 2027. Măsura face parte dintr-un pachet destinat susținerii comunităților locale și asigurării predictibilității fiscale.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/proiect-al-ministerului-finantelor-lansat-in-dezbatere-primariile-pot-decide-daca-majoreaza-impozitele-cu-73-in-2027-23857893",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/07/ministerul-finantelor.jpg",
+    "data": "2026-12-10T19:32:58Z"
+  },
+  {
+    "titlu": "Experimente inedite pentru descoperirea materiei întunercate",
+    "rezumat": "Oamenii de știință dezvoltă metode inovatoare pentru a detecta masa lipsă a universului. Noile cercetări extind căutările în direcția particulelor de materie întunercată ultraleușoare.",
+    "sursa": "Quanta Magazine",
+    "regiune": "INT",
+    "link": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125",
+    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/11/UltralightDarkMatter-crCelsiusPictor-Social.jpg",
+    "data": "2026-12-10T19:32:58Z"
+  },
+  {
+    "titlu": "Nicușor Dan a confirmat detaliile despre nunta cu Mirabela Grădinaru",
+    "rezumat": "Președintele Nicușor Dan a anunțat că se va căsători cu partenera sa, Mirabela Grădinaru, atât civil, cât și religios. El nu a dorit însă să precizeze data exactă a evenimentului.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/si-civil-si-religios-nicusor-dan-dezvaluiri-2578164.html",
+    "imagine": "https://cdn.adh.reperio.news/image-3/377091a8-455b-47c7-8321-a0a6090ec0a0/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-10T19:32:58Z"
+  },
+  {
+    "titlu": "Dezbateri PressOne despre invitații la evenimentele oficiale",
+    "rezumat": "Noua serie de discuții video „E complicat” aduce în prim-plan întrebări esențiale pentru societatea civilă. Proiectul explorează argumente pro și contra pe diverse teme de interes public, fără ocolișuri.",
+    "sursa": "PressOne",
+    "regiune": "RO",
+    "link": "https://pressone.ro/video-pe-cine-ar-trebui-sa-invite-presedintele-la-evenimentele-oficiale-pro-si-contra",
+    "imagine": "https://img.pressone.ro/7-KsJTsM8VgOQCrSqKPBqitmReM=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F08150552%2FSite_Cover_Ana.png",
+    "data": "2026-12-10T19:32:58Z"
+  },
+  {
+    "titlu": "Testarea celor mai performante ceasuri pentru tensiunea arterială",
+    "rezumat": "Specialiștii au evaluat cele mai popularizate modele de smartwatch-uri medicale. Testele s-au bazat pe cercetări de specialitate și recomandări oficiale pentru a veni în ajutorul utilizatorilor.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/article/best-blood-pressure-watch",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc06429_4e2c2d.jpg",
+    "data": "2026-12-10T19:32:58Z"
+  },
+  {
+    "titlu": "Două fete ucise prin împușcare de mama unei colege în SUA",
+    "rezumat": "O femeie de 37 de ani din Ohio a fost arestată după ce a deschis focul în fața unei școli. În urma incidentului izbucnit la o stație de autobuz, două fete de 12 și 14 ani și-au pierdut viața.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/1dc6ecb7e1389bbd/doua-eleve-de-12-si-14-ani-impuscate-mortal-de-mama-unei-colege-in-sua-totul-ar-fi-inceput-de-la-un-conflict-mai-vechi-intre-fete.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
+    "imagine": "https://media.unimedia.info/unimedia/20261210211220/cc63585bb3d50434eaab270737d4196c88aef928604f66fa6a30c10199c8346d.png",
+    "data": "2026-12-10T19:32:58Z"
+  },
+  {
+    "titlu": "Google lansează noi modele AI pentru transcriere audio direct în aplicație",
+    "rezumat": "Gigantul tehnologic introduce două modele de inteligență artificială dedicate transcrierii audio. Acestea vor fi integrate nativ și disponibile pentru utilizare direct în aplicația Gemini.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+    "data": "2026-12-10T19:32:58Z"
+  },
+  {
+    "titlu": "O companie din România, inclusă în topul global TikTok pe 2026",
+    "rezumat": "Platforma TikTok a dat publicității selecția „High Growth 30” cu brandurile care au înregistrat performanțe remarcabile. Printre companiile menționate se numără și nume mari prezente pe piața din România.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/internet/o-companie-din-romania-pe-lista-celor-30-de-branduri-remarcate-de-tiktok-in-2026-19291157",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/ads.tiktok.com_.png",
+    "data": "2026-12-10T19:32:58Z"
+  },
+  {
+    "titlu": "Liderul sindical Igor Zubcu rămâne în arest preventiv",
+    "rezumat": "Președintele Confederației Naționale a Sindicatelor din Moldova, prins în flagrant luând mită, va rămâne în spatele gratiilor. Judecătoria Chișinău i-a prelungit mandatul de arest preventiv cu încă 30 de zile.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/b8a4a09090a59958/presedintele-cnsm-retinut-in-flagrant-cu-mita-ramane-in-arest-preventiv-pentru-inca-30-de-zile.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261210211228/0475e6fb-010b-48d4-b744-6c55dc73a85e.jpg",
+    "data": "2026-12-10T19:32:58Z"
+  },
+  {
+    "titlu": "Mark Zuckerberg și Priscilla Chan vor deveni părinți pentru a patra oară",
+    "rezumat": "Fondatorul Meta a anunțat pe rețelele de socializare că soția sa este însărcinată. Cei doi se pregătesc să întâmpine cel de-al patrulea copil al familiei.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/mark-zuckerberg-priscilla-chan-pregnancy-fourth-child-photo-2026-12",
+    "imagine": "https://i.insider.com/6b1af5cdb54e5809c74e0d43?width=1200&format=jpeg",
+    "data": "2026-12-10T19:32:58Z"
+  },
+  {
+    "titlu": "Panou prăbușit la Gala Oamenilor de Afaceri din Iași",
+    "rezumat": "Un panou de dimensiuni mari a căzut în timpul unui eveniment festiv organizat în județul Iași. Două persoane au suferit răni ușoare în urma incidentului nefericit.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/incident-la-gala-oamenilor-de-afaceri-din-iasi-un-panou-a-cazut-in-timpul-evenimentului-iar-doua-persoane-au-fost-ranite-usor-video-1922402110002026122123046667",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23046667/1/captura-de-ecran-2026-12-10-212407.png?width=640",
+    "data": "2026-12-10T19:32:58Z"
+  },
+  {
+    "titlu": "Efectele diferite ale alimentelor ultraprocesate asupra îmbătrânirii organismului",
+    "rezumat": "Cercetările arată că nu toate produsele ultraprocesate dăunează în mod egal sănătății. Unele categorii specifice de alimente au fost direct corelate cu accelerarea îmbătrânirii biologice.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/alimentele-ultraprocesate-si-imbatranirea-biologica-accelerata-21087454",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/shutterstock_2808671227-scaled.jpg",
+    "data": "2026-12-10T19:32:58Z"
+  },
+  {
+    "titlu": "Investiție pentru reabilitarea balcoanelor la un spital de copii din Chișinău",
+    "rezumat": "Primăria a alocat peste patru milioane de lei pentru repararea a 54 de balcoane la Spitalul Clinic Municipal de Copii nr. 1. În prezent, echipele execută lucrări complexe de consolidare și hidroizolație.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/peste-patru-milioane-de-lei-pentru-repararea-balcoanelor-de-la-spitalul-municipal-de-copii-nr-1",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796919369692-0ljk2jxn433.jpg",
+    "data": "2026-12-10T19:32:58Z"
+  },
+  {
+    "titlu": "Bătălia politică din Congresul SUA în jurul unei legi de supraveghere",
+    "rezumat": "Oficialii din serviciile de informații americane fac presiuni pentru reînnoirea controversatei Secțiuni 702. Parlamentarii solicită însă reforme profunde înainte de termenul limită de la finalul anului.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/10/how-an-expired-surveillance-law-became-a-defining-fight-in-us-congress",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ae870040b-1796925552.jpg?resize=1920%2C1440",
+    "data": "2026-12-10T19:32:58Z"
+  },
+  {
     "titlu": "Soluțiile bazate pe natură, esențiale pentru climă și biodiversitate",
     "rezumat": "Conferința dedicată soluțiilor bazate pe natură a analizat tehnici inovatoare care sunt integrate tot mai des în strategiile climatice globale.",
     "sursa": "Carbon Brief",
@@ -6163,140 +6298,5 @@
     "link": "https://moldfootball.com/ru/news/golkiper-dachii-buiucani-roman-dumenko-l",
     "imagine": "https://moldfootball.com/upfiles/info_line/ea7bfc82c7606c56601db295f281114235509187.webp",
     "data": "2026-12-10T11:23:37Z"
-  },
-  {
-    "titlu": "Kazahstanul mizează pe industrie și logistică pentru o nouă etapă de dezvoltare",
-    "rezumat": "Economia kazahă trece printr-o transformare majoră, orientându-se spre rute comerciale și producție industrială în detrimentul petrolului. Un nou raport subliniază oportunitățile aduse pentru investitori.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/10/beyond-oil-and-gas-kazakhstans-economic-model-at-turning-point-study-says",
-    "imagine": "https://images.euronews.com/articles/stories/10/00/44/59/1200x675_cmsv2_8d527a9e-3114-5e7b-b289-b67212ccf094-10004459.jpg",
-    "data": "2026-12-10T11:23:37Z"
-  },
-  {
-    "titlu": "Avertisment cibernetic privind vulnerabilități majore la serverele Microsoft",
-    "rezumat": "Administratorii de sisteme sunt atrageți atenția asupra unor erori critice de securitate care afectează serverele web IIS. Una dintre breșe este deja exploatată activ de hackeri pentru a prelua controlul de la distanță.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/alerta-de-securitate-cibernetica-ce-trebuie-sa-faca-administratorii-de-sisteme-si-echipele-it",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796900887776-w1yy0cz3goi.webp",
-    "data": "2026-12-10T11:23:37Z"
-  },
-  {
-    "titlu": "Ministerul Educației mută startul olimpiadelor școlare cu două luni mai devreme",
-    "rezumat": "Competițiile școlare din acest an au debutat neobișnuit de devreme, conform unui ordin ministerial recent. Schimbarea i-a luat prin surprindere pe elevi, care reclamă lipsa timpului suficient pentru pregătire.",
-    "sursa": "Diez.md",
-    "regiune": "MD",
-    "link": "https://diez.md/2026/12/09/de-ce-olimpiadele-din-acest-an-incep-cu-doua-luni-mai-devreme-explicatia-ministerului-educatiei",
-    "imagine": "https://diez.md/wp-content/uploads/2026/12/olimpiade-4.jpg",
-    "data": "2026-12-10T11:23:37Z"
-  },
-  {
-    "titlu": "Robert Pattinson comentează zvonurile privind preluarea rolului lui James Bond",
-    "rezumat": "Actorul Robert Pattinson a vorbit în premieră despre speculațiile care îl plasează în rolul noului James Bond, declarându-se surprins de atenția primită. De asemenea, acesta a negat că ar accepta toate rolurile majore oferite la Hollywood.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/10/robert-pattinson-on-james-bond-i-dont-quite-understand-whats-happening-to-me-this-year",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/86/65/1200x675_cmsv2_b7ade44f-2b3d-5ec9-b696-5aff40e9dc85-10028665.jpg",
-    "data": "2026-12-10T11:14:10Z"
-  },
-  {
-    "titlu": "Actorul român Florian Munteanu va juca în noul thriller de pe Disney+",
-    "rezumat": "Florian Munteanu face parte din distribuția filmului de acțiune „Painter”, o nouă producție cinematografică ce va avea premiera pe platforma Disney+. Proiectul marchează un nou rol important pentru actorul român pe plan internațional.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/muzica-si-filme/video-un-actor-roman-distribuit-in-painter-noul-thriller-de-actiune-de-pe-disney-cand-il-vom-putea-urmari-19291119",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/painter-disney.jpg",
-    "data": "2026-12-10T11:14:10Z"
-  },
-  {
-    "titlu": "CFR avertizează asupra pericolelor la traversarea neregulamentară a căii ferate",
-    "rezumat": "Compania Națională de Căi Ferate derulează campania de conștientizare „O clipă, o viață!” pentru a preveni accidentele feroviare. Inițiativa vine în contextul unor incidente grave în care participanții la trafic ignoră semnalele sonore și barierele coborâte.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/momentul-in-care-doi-copii-pe-o-trotineta-2578010.html",
-    "imagine": "https://cdn.adh.reperio.news/image-7/79416f43-1898-4389-918d-5cd9b8d1b142/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-10T11:14:10Z"
-  },
-  {
-    "titlu": "Vulnerabilitate critică de securitate identificată în produsele software Microsoft",
-    "rezumat": "Serviciul Tehnologia Informației și Securitate Cibernetică recomandă actualizarea urgentă a sistemelor informatice care folosesc software Microsoft. Breșa de securitate descoperită ar putea permite atacatorilor să preia controlul total asupra serverelor vizate.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/risc-major-pentru-serverele-microsoft-stisc-recomanda-actualizarea-urgenta-a-sistemelor",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/microsoft.png",
-    "data": "2026-12-10T11:14:10Z"
-  },
-  {
-    "titlu": "Politico lansează un buletin informativ dedicat sectorului de sănătate",
-    "rezumat": "Platforma Politico oferă un buletin informativ zilnic axat pe politicile și schimbările din domeniul sănătății. Proiectul își propune să le ofere cititorilor o imagine clară asupra deciziilor care influențează sistemul medical.",
-    "sursa": "Politico Europe",
-    "regiune": "INT",
-    "link": "https://www.politico.eu/politico-pro-gesundheit-newsletter-trial",
-    "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2025/10/21/Health-Care-FA.png",
-    "data": "2026-12-10T11:14:10Z"
-  },
-  {
-    "titlu": "Hackerii folosesc inteligența artificială pentru a ataca sistemele Windows",
-    "rezumat": "Infractorii cibernetici au dezvoltat metode noi prin care exploatează agenții de inteligență artificială pentru a fura date din sistemele Windows. Tehnologia creată pentru automatizare este acum folosită într-un mod tot mai complex pentru a facilita atacurile informatice.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/hackerii-au-gasit-o-noua-metoda-de-a-fura-datele-utilizatorilor-de-windows-transforma-agentii-de-inteligenta-artificiala-in-complici-ai-atacurilor-cibernetice",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/03/hacker-cropped-1.jpg",
-    "data": "2026-12-10T11:14:10Z"
-  },
-  {
-    "titlu": "ONU avertizează că războiul din Ucraina poate destabiliza din nou Libia",
-    "rezumat": "Emisarul ONU pentru Libia a atras atenția asupra riscului de reizbucnire a tensiunilor regionale în urma atacurilor recente cu drone asupra unor nave. Oficialul a precizat că se depun eforturi pentru menținerea echilibrului între guvernele rivale din Libia.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/10/russias-war-in-ukraine-may-spill-into-libya-again-un-envoy-tells-euronews",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/38/54/1200x675_cmsv2_9d3b4a83-54d6-5fbd-87ad-faf2e6c0c05a-10023854.jpg",
-    "data": "2026-12-10T11:14:10Z"
-  },
-  {
-    "titlu": "Vladimir Putin solicită dezmințiri oficiale de la liderii Franței și Marii Britanii",
-    "rezumat": "Președintele rus le-a cerut lui Emmanuel Macron și lui Andy Burnham să nege public existența unor discuții apărute în presa rusă. Zvonurile vizau presupuse planuri de blocare a peninsulei Crimeea și a regiunii Kaliningrad.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/putin-le-cere-lui-macron-si-burnham-sa-dezminta-personal-presupusa-conversatie-despre-crimeea-si-kaliningrad",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796901016160-jjk6pkmhwlk.jpg",
-    "data": "2026-12-10T11:14:10Z"
-  },
-  {
-    "titlu": "Vladimir Putin critică atitudinea Europei la conferința sa anuală de presă",
-    "rezumat": "Președintele rus a făcut referiri la istoria civilizațiilor și la Imperiul Roman în cadrul conferinței sale de presă. Liderul de la Kremlin a acuzat țările europene că privesc Rusia cu o atitudine de superioritate.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/putin-avertizeaza-europa-si-invoca-soarta-imperiului-roman-ne-considera-oameni-de-rangul-al-doilea-21086796",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/whatsapp-image-2026-12-10-at-12-42-09.jpeg",
-    "data": "2026-12-10T11:14:10Z"
-  },
-  {
-    "titlu": "Accident în lanț provocat de un șofer băut în Capitală",
-    "rezumat": "Un conducător auto aflat sub influența alcoolului a provocat un carambol joi dimineață într-o intersecție din București. În urma impactului, șapte autoturisme au fost avariate, iar un cadru de poliție a fost rănit.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/accident-in-lant-in-bucuresti-provocat-de-un-sofer-baut-a-lovit-sapte-masini-si-un-politist-care-ii-ceruse-sa-opreasca.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/10/091759/whatsapp_video_2026_12_10_at_111122_am-t300.webp?fm=jpg&q=80&fit=crop&crop=768%2C432%2C0%2C18&watermark=og&w=1280",
-    "data": "2026-12-10T11:14:10Z"
-  },
-  {
-    "titlu": "Refugiat ucrainean reținut în România pentru spionaj în favoarea Rusiei",
-    "rezumat": "Procurorii DIICOT au reținut un cetățean ucrainean refugiat în România, suspectat de implicare într-o rețea de sabotaj coordonată de Moscova. Bărbatul de 55 de ani este acuzat că a fotografiat obiective militare românești.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/eveniment/reteaua-de-sabotaj-coordonata-de-rusia-un-refugiat-ucrainean-retinut-dupa-ce-a-fotografiat-obiective-militare-romanesti",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2023/05/ofiter-diicot-scaled.jpg",
-    "data": "2026-12-10T11:14:10Z"
-  },
-  {
-    "titlu": "Ioana Lazăr părăsește Ministerul Educației după șapte ani de detașări",
-    "rezumat": "Secretarul general al Ministerului Educației își încheie activitatea în cadrul instituției unde a activat din 2019 prin detașări succesive. Potrivit surselor din domeniu, aceasta ar urma să ocupe o funcție similară la Ministerul Afacerilor Interne.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/surse-controversata-ioana-lazar-pleaca-din-ministerul-educatiei-unde-a-fost-de-11-ori-detasata-provizoriu-ca-secretar-general-in-ultimii-7-ani",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2025/01/ID289383_INQUAM_Photos_Octav_Ganea-scaled-e1736516181576.jpg",
-    "data": "2026-12-10T11:14:10Z"
   }
 ]
