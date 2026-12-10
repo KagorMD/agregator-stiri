@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Zeljko Kopic a revenit în România după experiența de la Dinamo",
+    "rezumat": "Fostul antrenor al echipei Dinamo, Zeljko Kopic, a revenit în România. Tehnicianul a dezvoltat o legătură puternică cu țara noastră pe parcursul celor doi ani în care a activat aici.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/europa-league/zeljko-kopic-s-a-intors-in-romania.html",
+    "imagine": "https://www.sport.ro/img/2026/09/18/183705/zeljko-kopic-3.jpg?fm=jpg&q=80&fit=crop&crop=2648%2C1492%2C0%2C55&w=1280",
+    "data": "2026-12-10T20:34:20Z"
+  },
+  {
+    "titlu": "Cele mai spectaculoase imagini din astronomie publicate în 2026",
+    "rezumat": "Revista New Scientist a selectat cele mai impresionante fotografii astronomice ale anului. Printre acestea se numără cadre spectaculoase cu o eclipsă solară, detalii de pe Soare și un apus al Pământului văzut din spatele Lunii.",
+    "sursa": "New Scientist",
+    "regiune": "INT",
+    "link": "https://www.newscientist.com/article/2601796-the-most-amazing-space-photos-of-2026",
+    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322655690.jpg",
+    "data": "2026-12-10T20:34:20Z"
+  },
+  {
+    "titlu": "Platforma Bluesky introduce opțiunea de salvare a postărilor ca imagini",
+    "rezumat": "Utilizatorii rețelei sociale Bluesky pot acum să salveze postările direct sub formă de imagini. Funcția adaugă automat un logo în partea superioară a imaginii, similar cu opțiunile disponibile pe X și Threads.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1053991/bluesky-now-lets-you-save-posts-as-images",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/991F124D-6D7E-4411-AE05-04AE95A59C9A.jpeg?quality=90&strip=all&crop=0,30.625633718936,100,38.748732562128",
+    "data": "2026-12-10T20:34:20Z"
+  },
+  {
+    "titlu": "Franța investește 100 de miliarde de euro în noi reactoare nucleare",
+    "rezumat": "Guvernul francez lansează cel mai mare program energetic din ultimele decenii, construind șase reactoare nucleare prin intermediul companiei EDF. Președintele Emmanuel Macron intenționează să extindă proiectul cu încă opt unități.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/cel-mai-mare-proiect-energetic-al-secolului-franta-investeste-100-de-mlrd-de-euro-in-6-reactoare-nucleare-macron-vrea-inca-8",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/reactoare-nucleare-franta.webp",
+    "data": "2026-12-10T20:34:20Z"
+  },
+  {
+    "titlu": "Ursula von der Leyen renunță la un nou mandat la Comisia Europeană",
+    "rezumat": "Actuala președintă a Comisiei Europene a confirmat că nu va candida pentru un al treilea mandat la conducerea executivului comunitar. Anunțul marchează o schimbare importantă pentru viitorul conducerii UE.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/ursula-von-der-leyen-nu-va-mai-candida-pentru-un-al-treilea-mandat-la-sefia-comis",
+    "imagine": "https://www.datocms-assets.com/43475/1789550108-ursula-von-der-leyen.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-10T20:34:20Z"
+  },
+  {
+    "titlu": "Ultima fabrică de clopoței din SUA produce jumătate de milion de piese anual",
+    "rezumat": "Bevin Bells este singurul producător de clopoței rămas în America. Compania realizează toate clopotele pentru Armata Salvării și peste 500.000 de clopoței pentru sănii în fiecare an.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/how-bevin-bells-makes-all-of-the-salvation-armys-bells-2026-12",
+    "imagine": "https://i.insider.com/6b1af8b4efeedefff8b7b785?width=1200&format=jpeg",
+    "data": "2026-12-10T20:34:20Z"
+  },
+  {
+    "titlu": "Instrumentele bazate pe inteligență artificială generează mai multă muncă pentru programatori",
+    "rezumat": "Sistemele de inteligență artificială identifică rapid vulnerabilități în codul sursă, însă remedierea acestora necesită în continuare intervenția specialiștilor umani. Acest lucru duce la suprasolicitarea puținilor dezvoltatori disponibili pentru verificări.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/ai-bug-reports-overwhelm-open-source-maintainers-111826",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-1252235123.jpg",
+    "data": "2026-12-10T20:34:20Z"
+  },
+  {
+    "titlu": "Aneta Gonța vorbește despre monitorizarea mass-media și provocările actuale",
+    "rezumat": "Președinta Consiliului Audiovizualului, Aneta Gonța, a discutat despre independența instituției și monitorizarea spațiului online. Printre subiecte s-au numărat și alegerile din Găgăuzia, alături de situația unor televiziuni închise.",
+    "sursa": "CU SENS",
+    "regiune": "MD",
+    "link": "https://cusens.md/ro/interviu-cu-sens/aneta-gonta-monitorizarea-audiovizualului-si-a-online-ului-alegeri-in-utag-inchiderea-unor-tv-uri",
+    "imagine": "https://cusens.md/wp-content/uploads/2026/12/cover-clean-3.png",
+    "data": "2026-12-10T20:34:20Z"
+  },
+  {
+    "titlu": "Creștere alarmantă a vânzărilor de reptile exotice ca animale de companie în Brazilia",
+    "rezumat": "Specialistul în mediu avertizează asupra unui potențial dezastru ecologic din cauza cererii ridicate pentru reptile exotice în Brazilia. Comerțul cu astfel de specii a înregistrat o ascensiune rapidă pe piața internă.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/sales-of-exotic-reptiles-as-pets-skyrocket-in-brazil-experts-warn-of-an-environmental-disaster",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09104454/gecko_iterat.png",
+    "data": "2026-12-10T20:34:20Z"
+  },
+  {
+    "titlu": "Județele Mehedinți și Dolj analizează o posibilă unificare administrativă",
+    "rezumat": "Secretarul general al PSD, Claudiu Manda, a declarat că județul Mehedinți își dorește o fuziune cu Doljul. O astfel de reformă administrativă ar putea fi implementată începând cu anul 2027.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/doua-judete-vor-sa-se-uneasca-reforma-ar-putea-incepe-in-2027-claudiu-manda-sa-vedem-cum-se-va-face-aceasta-asezare.html",
+    "imagine": "https://stirileprotv.ro/img/2018/01/30/220000/61937943.jpg?fm=jpg&q=80&fit=crop&crop=4928%2C2769%2C0%2C473&watermark=og&w=1280",
+    "data": "2026-12-10T20:34:20Z"
+  },
+  {
+    "titlu": "Arest preventiv pentru majoritatea suspecților din dosarul de la Apărare",
+    "rezumat": "Doisprezece dintre cei reținuți în cazul fraudelor de peste 60 de milioane de lei de la Ministerul Apărării au fost plasați în arest preventiv. O a treisprezecea persoană a fost plasată în arest la domiciliu pentru 30 de zile.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/cad0db4b1069c860/dosarul-achizitiilor-de-la-aparare-cele-12-persoane-retinute-au-fost-plasate-in-arest-preventiv-iar-una-la-domiciliu-pentru-30-de-zile.html?icid=widget:numbers:header-strip:fa-gavel_12_persoane",
+    "imagine": "https://media.unimedia.info/unimedia/20261210171232/018a385bb54fdf2b7f739d8db873d2a7fb4484ca97c0eb142536445770d1381a.png",
+    "data": "2026-12-10T20:34:20Z"
+  },
+  {
+    "titlu": "Platforma Polymarket dă în judecată statul Utah după interzicerea tranzacțiilor",
+    "rezumat": "Polymarket a acționat în instanță statul american Utah, invocând încălcarea libertății de exprimare. Măsura vine după ce platforma a fost obligată să își suspende activitatea în această regiune.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/polymarket-ad-1152x648-1796928514.jpg",
+    "data": "2026-12-10T20:34:20Z"
+  },
+  {
+    "titlu": "Parlamentul a aprobat majorări salariale pentru bugetari începând din 2027",
+    "rezumat": "Deputații au votat reforma salarială care va aduce creșteri medii de peste 15% pentru 172.000 de funcții bugetare. Guvernul va aloca aproximativ 3,2 miliarde de lei pentru aplicarea noilor grile de la 1 ianuarie 2027.",
+    "sursa": "Diez.md",
+    "regiune": "MD",
+    "link": "https://diez.md/2026/12/10/care-categorii-de-bugetari-vor-beneficia-de-cele-mai-mari-cresteri-salariale-din-2027-deputatii-au-aprobat-reforma-salariala",
+    "imagine": "https://diez.md/wp-content/uploads/2026/11/bani_optimized.jpg",
+    "data": "2026-12-10T20:34:20Z"
+  },
+  {
+    "titlu": "Șefa Comisiei Europene exclude o nouă candidatură pentru un mandat viitor",
+    "rezumat": "Ursula von der Leyen a anunțat oficial că nu intenționează să preia un al treilea mandat la conducerea Uniunii Europene. Informația a fost confirmată prin intermediul agențiilor internaționale de presă.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/ursula-von-der-leyen-a-anuntat-ca-nu-doreste-inca-un-mandat-la-conducerea-comisiei-europene_1003923.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/ursula-von-der-leyen-86543456.jpg",
+    "data": "2026-12-10T20:34:20Z"
+  },
+  {
+    "titlu": "Dominic Fritz critică viziunea politică a lui Nicușor Dan pentru România",
+    "rezumat": "Liderul USR, Dominic Fritz, a comentat declarațiile recente ale lui Nicușor Dan, apreciind că acestuia îi lipsește o viziune politică ambițioasă. Fritz a menționat că interviul nu a adus surprize majore privind poziția acestuia.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/dominic-fritz-lui-nicusor-dan-ii-lipseste-o-viziune-pozitiva-si-ambitioasa-pentru-romania-4074637",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEwJTJGMzEyMjE0N18zMTIy/MTQ3X25pY3Vzb3ItZGFuLWRvbWluaWMt/ZnJpdHotaW5xdWFtLWNvcm5lbC1wdXRh/bi5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1mMTE0OGY0ZWQyNWI2YTY5YWFmNTA3OTcwOGI2NWQ0MA==.thumb.jpg",
+    "data": "2026-12-10T20:34:20Z"
+  },
+  {
     "titlu": "Băncile au înăsprit creditele pentru firme, dar le-au relaxat pentru populație",
     "rezumat": "Băncile au continuat să impună condiții mai stricte companiilor în trimestrul al treilea din 2026. În schimb, populația a beneficiat de o relaxare a finanțărilor pentru creditele de consum și ipotecare.",
     "sursa": "Economica.net",
@@ -69,15 +204,6 @@
     "regiune": "INT",
     "link": "https://qz.com/cisa-decoys-ai-hackers-critical-infrastructure-traps-111826",
     "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2130313365.jpg",
-    "data": "2026-12-10T20:25:36Z"
-  },
-  {
-    "titlu": "Polymarket dă în judecată statul Utah din cauza interdicției privind pariurile",
-    "rezumat": "Platforma Polymarket a acționat în justiție statul Utah. Compania susține că interzicerea tranzacțiilor îi încalcă dreptul constituțional la liberă exprimare.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/polymarket-ad-1152x648-1796928514.jpg",
     "data": "2026-12-10T20:25:36Z"
   },
   {
@@ -6172,131 +6298,5 @@
     "link": "https://stiintasitehnica.com/un-serviciu-popular-de-stocare-in-cloud-a-trimis-din-greseala-numele-fisierelor-catre-linkedin",
     "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/GettyImages-2213358269-1024x648-1.jpg",
     "data": "2026-12-10T12:23:01Z"
-  },
-  {
-    "titlu": "Portalul Știrile ProTV prezintă noutăți și relatări în timp real",
-    "rezumat": "Platforma media oferă zilnic actualizări, transmisiuni în direct și anchete jurnalistice pe diverse teme de interes general. Utilizatorii pot urmări cele mai importante evenimente ale zilei.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/cautare/fetita-sibiu-burger",
-    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
-    "data": "2026-12-10T12:23:01Z"
-  },
-  {
-    "titlu": "Politico lansează un buletin informativ dedicat tehnologiei și inteligenței artificiale",
-    "rezumat": "Publicul interesat se poate abona la o analiză zilnică despre deciziile majore din politica digitală europeană. Newsletterul este trimis în fiecare dimineață.",
-    "sursa": "Politico Europe",
-    "regiune": "INT",
-    "link": "https://www.politico.eu/politico-pro-technologie-newsletter-trial",
-    "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2025/10/21/Technology-FA.png",
-    "data": "2026-12-10T12:23:01Z"
-  },
-  {
-    "titlu": "Investitorii își pun întrebări despre evaluările startup-urilor de AI",
-    "rezumat": "Există o incertitudine crescută privind capacitatea noilor companii din inteligența artificială de a justifica sumele uriașe vehiculate. Între timp, fondatorii de capital de risc își găsesc oportunități tot mai mari la New York.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/vc-insider-ai-startup-valuations-zombie-unicorns-2026-12",
-    "imagine": "https://i.insider.com/6b05fa20d6c5d341c9b4cec6?width=1200&format=jpeg",
-    "data": "2026-12-10T12:23:01Z"
-  },
-  {
-    "titlu": "Fotograful Stephen Voss documentează centrele de date din America",
-    "rezumat": "Un proiect fotografic de durată surprinde cele mai controversate infrastructuri tehnologice de pe teritoriul Statelor Unite. Imaginile scot în evidență impactul vizual și urbanistic al acestor obiective.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DATA-CENTER.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-10T12:23:01Z"
-  },
-  {
-    "titlu": "Liderul rus evită să indice o dată pentru pacea în Ucraina",
-    "rezumat": "În cadrul conferinței sale anuale, Vladimir Putin a promis continuarea ofensivei militare și a subliniat puterea nucleară a Rusiei. Oficialul a refuzat să ofere un calendar pentru încheierea conflictului.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/putin-refuza-sa-dea-o-data-a-sfarsitului-razboiului-din-ucraina-1922404810002026121223045277",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23045277/2/moscova-garda-nationala-patrula-9-dec-afp.jpg?width=640",
-    "data": "2026-12-10T12:23:01Z"
-  },
-  {
-    "titlu": "Pedepse definitive în cazul uciderii lui Mario Berinde",
-    "rezumat": "Instanța a pronunțat o condamnare definitivă în cazul crimei care a șocat opinia publică. Unul dintre minori va petrece 15 ani într-un centru de detenție.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/justitie/decizie-definitiva-in-cazul-crimei-care-a-socat-romania-ce-pedepse-au-primit-ucigasii-lui-mario-berinde-675133.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F10%2F675133%2Ffotojet-2026-12-10t135035-627-13becd5d.jpg",
-    "data": "2026-12-10T12:13:49Z"
-  },
-  {
-    "titlu": "Orașul polonez Płock donează două microbuze pentru Bălți",
-    "rezumat": "Municipiul Bălți va intra în posesia a două microbuze oferite ca donație de orașul Płock din Polonia, fiind scutite de taxele de import.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/balti-va-primi-doua-microbuze-donate-de-orasul-polonez-pock-fara-taxe-la-import",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b1a87841a74c_6b1a805e58b82_1500x0__1_.webp",
-    "data": "2026-12-10T12:13:49Z"
-  },
-  {
-    "titlu": "Serialul cult „Twin Peaks” va fi adaptat în joc video",
-    "rezumat": "Universul creat de David Lynch și Mark Frost va fi transpus într-o aventură video horror cu influențe retro. Fanii se vor putea reîntâlni cu agentul Cooper.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/jocuri/serialul-twin-peaks-devine-joc-video-agentul-cooper-se-intoarce-intr-o-aventura-horror-cu-aer-retro-19291130",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/twin-peaks-the-game.jpg",
-    "data": "2026-12-10T12:13:49Z"
-  },
-  {
-    "titlu": "Respinsă cererea de audiere a ministrei Muncii privind compensațiile",
-    "rezumat": "Parlamentul a respins inițiativa de a o chema pe ministra Muncii să dea explicații despre întârzierile compensațiilor. Propunerea a fost făcută de deputatul Nicolae Margarint.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/politica/nicolae-margarint-cere-explicatii-privind-intarzierile-la-acordarea-compensatiilor-pentru-energie",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/e4d8997d4d13612b79195ae26e83a6bc.jpg",
-    "data": "2026-12-10T12:13:49Z"
-  },
-  {
-    "titlu": "Propunere PSD pentru reprezentarea localităților unite în ordonanță",
-    "rezumat": "Claudiu Manda a anunțat o propunere venită de la primari privind fuziunea localităților. Aceasta prevede ca localitatea mai mică să aibă reprezentare prin doi viceprimari.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/claudiu-manda-dupa-intalnirea-primarii-judetul-mehedinti-s-venit-propunere-textul-final-ordonantei-unesc-doua-localitati-aiba-vedere-reprezentarea-cea-mica-fie-doi-viceprimari-1922400710402026121423045498",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23045498/1/screenshot-2026-12-10-133851.png?width=640",
-    "data": "2026-12-10T12:13:49Z"
-  },
-  {
-    "titlu": "Filmele generate de inteligența artificială testează limitele coerenței",
-    "rezumat": "Noile teste arată că modelele video avansate își pierd coerența pe parcursul unor producții de 90 de minute. Chiar și cele mai performante sisteme prezintă abateri majore în timp.",
-    "sursa": "IEEE Spectrum",
-    "regiune": "INT",
-    "link": "https://spectrum.ieee.org/ai-movie-seedance-sora-films",
-    "imagine": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-human-hand-placing-a-video-generation-prompt-onto-a-computer-screen-with-pixelated-ai-hands-swoopi.jpg?id=68878416&width=1200&height=600&coordinates=0%2C253%2C0%2C349",
-    "data": "2026-12-10T12:13:49Z"
-  },
-  {
-    "titlu": "Procurorii cer arestarea a 12 suspecți în dosarul de la Apărare",
-    "rezumat": "Anchetatorii solicită arestarea preventivă pentru 12 persoane vizate în fraudele de la Ministerul Apărării. Un al 13-lea suspect, care a colaborat cu autoritățile, este propus pentru arest la domiciliu.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/video-dosarul-fraudelor-la-ministerul-apararii-procurorii-cer-arestarea-a-12-suspecti-unul-a-recunoscut-faptele",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/mycollages-2026-12-10_14-08-54.jpg",
-    "data": "2026-12-10T12:13:49Z"
-  },
-  {
-    "titlu": "Resturi de dronă descoperite în raionul Edineț",
-    "rezumat": "Fragmente dintr-o dronă au fost găsite în această dimineață între localitățile Tîrnova și Trinca. Zona a fost izolată de poliție, iar echipele Speciale intervin la fața locului.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/fragmentele-unei-drone-descoperite-la-edinet-in-urma-unei-bubuituri-puternice",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796803924240-ploa6vksjnl.jpg",
-    "data": "2026-12-10T12:13:49Z"
-  },
-  {
-    "titlu": "Suspecții din dosarul Ministerului Apărării, aduși în fața instanței",
-    "rezumat": "Doisprezece dintre cei reținuți în dosarul de corupție de la Apărare au fost prezentați judecătorilor pentru stabilirea măsurilor preventive. Aceștia au fost întâmpinați cu strigăte de protest de cetățeni.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/a32d15eddc9d48b7/video-nu-va-este-rusine-ca-ati-furat-bani-12-retinuti-in-dosarul-coruptiei-de-la-ma-adusi-la-judecata-seful-zel-ar-fi-refuzat-sa-fie-escortat-se-simte-rau.html?icid=widget:numbers:header-strip:fa-gavel_12_persoane",
-    "imagine": "https://media.unimedia.info/unimedia/20261210101236/e592bdceba28b8c1a8b402085026406e51d36fe3df0a5ddb29ebfbc56c3d10fa.png",
-    "data": "2026-12-10T12:13:49Z"
   }
 ]
