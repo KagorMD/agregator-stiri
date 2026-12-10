@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Gadi Eisenkot, noul premier al Israelului după mandatul lui Netanyahu",
+    "rezumat": "Centristul Gadi Eisenkot a fost investit joi în funcția de prim-ministru al Israelului de către Knesset. Votul marchează încheierea erei politice a lui Benjamin Netanyahu, aflat la putere timp de 17 ani.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/update-gadi-eisenkot-a-fost-investit-prim-ministru-al-israelului-in-fruntea-unui-guvern-fragil-in-timp-ce-netayahu-se-confrunta-cu-un-viitor-incert-1922404310002026122223046865",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23046865/1/gadi-eisenkot-captura.jpg?width=640",
+    "data": "2026-12-10T21:54:58Z"
+  },
+  {
+    "titlu": "Elogii pentru Universitatea Craiova după evoluțiile din Europa",
+    "rezumat": "Formația olteană impresionează în acest sezon pe scena internațională. Specialiștii consideră că echipa nu mai are rivali reali în Superligă.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/conference-league/universitatea-craiova-nu-mai-are-competitoare-in-superliga-putem-vorbi-despre-ea-doar-la-superlativ.html",
+    "imagine": "https://www.sport.ro/img/2026/12/10/205705/kairat-almaty-universitatea-craiova-uefa-conference-league-10122026.jpg?fm=jpg&q=80&fit=crop&crop=6923%2C3892%2C0%2C131&w=1280",
+    "data": "2026-12-10T21:54:58Z"
+  },
+  {
+    "titlu": "Buletinul informativ POLITICO despre culisele puterii în Uniunea Europeană",
+    "rezumat": "O publicație săptămânală care analizează strategiile de campanie, activitățile de lobby și influența politică la nivelul Uniunii Europene. Materialul oferă o perspectivă detaliată asupra deciziilor luate la Bruxelles.",
+    "sursa": "Politico Europe",
+    "regiune": "INT",
+    "link": "https://www.politico.eu/newsletter/politico-eu-influence",
+    "imagine": "https://www.politico.eu/wp-content/uploads/2025/02/04/EU-Influence.png",
+    "data": "2026-12-10T21:54:58Z"
+  },
+  {
+    "titlu": "Vladimir Putin amenință Occidentul și întărește flancul vestic al Rusiei",
+    "rezumat": "Președintele rus a lansat un avertisment privind capabilitățile nucleare ale țării sale. Moscova intenționează să își consolideze prezența militară în regiunea Kaliningrad, pe fondul tensiunilor cu NATO.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/rusia/putin-avertisment-nuclear-pentru-occident-capabil-sa-distruga-un-potential-agresor-ce-planuri-are-rusia-la-granita-cu-nato-4074693",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAzJTJGMzEwMDI0MV8zMTAw/MjQxX3Byb2ZpbWVkaWEtMTE1NzAwNDAy/Ni5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1lNmYyMzA1N2YwM2RkYTlkOGYwMmU4MTM1YjBjYmI0MQ==.thumb.jpg",
+    "data": "2026-12-10T21:54:58Z"
+  },
+  {
+    "titlu": "Anul 2027 ar putea stabili un nou record negativ de temperatură",
+    "rezumat": "Noile date statistice arată că anul viitor va fi cel mai cald înregistrat vreodată în istorie. Analiștii avertizează asupra unei diferențe majore față de recordurile anterioare.",
+    "sursa": "Channel 4 News",
+    "regiune": "INT",
+    "link": "https://www.channel4.com/news/2027-set-to-be-worlds-hottest-year-on-record",
+    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/CLIMATE-WEBSITE.jpg",
+    "data": "2026-12-10T21:54:58Z"
+  },
+  {
+    "titlu": "Ursula von der Leyen renunță la un nou mandat la Comisia Europeană",
+    "rezumat": "Actuala președintă a Comisiei Europene a anunțat că nu va candida pentru o a treia funcție consecutivă în fruntea instituției. Decizia a fost făcută publică în cursul zilei de joi.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/externe/ursula-von-der-leyen-nu-va-candida-pentru-un-al-treilea-mandat-la-sefia-comisiei-europene-23857929",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/8170162-mediafax_foto-alexandru_nechez-scaled.jpg",
+    "data": "2026-12-10T21:54:58Z"
+  },
+  {
+    "titlu": "Proteste ale studenților papuani în Indonezia pentru un nou referendum",
+    "rezumat": "Tinerii din Papua au ieșit în stradă în mai multe orașe din Indonezia pentru a cere autodeterminarea. Tensiunile persistă în regiune de la preluarea controlului de către Jakarta în 1969.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/southeast-asia/papua-indonesia-protests-deaths-referendum-b3100352.html",
+    "imagine": "https://static.independent.co.uk/2026/12/10/12/2026-12-10T111951Z_604980647_RC2Z4PA5MPAV_RTRMADP_3_INDONESIA-CONFLICT-PAPUA.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-10T21:54:58Z"
+  },
+  {
+    "titlu": "Noi soluții pentru facilitarea achiziției de mașini electrice",
+    "rezumat": "Compania Splitvolt investește în tehnologii menite să simplifice tranziția către mobilitatea electrică. Aceste inițiative vin în întâmpinarea provocărilor moderne din sectorul auto.",
+    "sursa": "CleanTechnica",
+    "regiune": "INT",
+    "link": "https://cleantechnica.com/ev-fast-home-charging",
+    "imagine": "https://cleantechnica.com/wp-content/uploads/2023/11/SplitvoltLifestyle-1.Blkfinal-scaled.jpg",
+    "data": "2026-12-10T21:54:58Z"
+  },
+  {
+    "titlu": "O organizație musulmană din SUA cere o anchetă după amenințări cu bombă",
+    "rezumat": "Mai multe centre islamice din Statele Unite sunt în alertă maximă în urma unor amenințări primite simultan pe e-mail. Liderii comunității solicită o investigație federală urgentă.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1aeffa-1796927482.jpg?resize=1920%2C1440",
+    "data": "2026-12-10T21:54:58Z"
+  },
+  {
+    "titlu": "Inteligența artificială aduce progrese majore în fizica cuantică",
+    "rezumat": "O serie de descoperiri recente au revitalizat domeniul fizicii matematice și teoria Yang-Mills. Cercetătorii sunt nevoiți să își adapteze rapid metodele de lucru pentru a ține pasul cu noile evoluții.",
+    "sursa": "Quanta Magazine",
+    "regiune": "INT",
+    "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209",
+    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Social.jpg",
+    "data": "2026-12-10T21:54:58Z"
+  },
+  {
     "titlu": "Bărbat din Zalău reținut după ce a amenințat cadrele medicale",
     "rezumat": "Un bărbat de 42 de ani a fost reținut după ce a intrat înarmat cu un cuțit în Spitalul Județean din Zalău. Incidentul a avut loc pe fondul nemulțumirii legate de decesul mamei sale.",
     "sursa": "Ziare.com",
@@ -6208,95 +6298,5 @@
     "link": "https://news.mongabay.com/2026/12/costa-rican-wildlife-corridor-provides-safe-passage-for-tapirs",
     "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/07131408/8.-NickHawkins_01_Gaia.jpg",
     "data": "2026-12-10T13:43:08Z"
-  },
-  {
-    "titlu": "Avigdor Lieberman ar putea prelua din nou Ministerul Apărării în Israel",
-    "rezumat": "Premierul desemnat israelian Gadi Eisenkot intenționează să îl propună pe politicianul naționalist Avigdor Lieberman la conducerea Ministerului Apărării. Lieberman, originar din Chișinău, a deținut anterior portofolii importante în guvernul israelian.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/un-politician-de-origine-moldoveana-avigdor-lieberman-poate-redeveni-ministrul-apararii-in-israel-sub-premierul-eisenkot/33917046.html",
-    "imagine": "https://gdb.rferl.org/0716F7F9-B551-4F44-920D-C15B7D4AB2AD.jpg",
-    "data": "2026-12-10T13:43:08Z"
-  },
-  {
-    "titlu": "Municipiul Bălți primește două autobuze donate din Polonia",
-    "rezumat": "Orașul Bălți va intra în posesia a două autobuze oferite drept donație de municipalitatea din Płock. Parlamentul a aprobat importul acestora fără taxe, pentru a îmbunătăți transportul public local.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/social/doua-autobuze-din-polonia-ajung-la-balti-parlamentul-a-aprobat-importul-fara-taxe",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/1f39d06bb990041c5b883cf7e7cf28e1.jpg",
-    "data": "2026-12-10T13:43:08Z"
-  },
-  {
-    "titlu": "Utilizarea rețelelor sociale în rândul copiilor australieni după interdicție",
-    "rezumat": "Comisia pentru Siguranța Online din Australia raportează o scădere a numărului de conturi active deținute de minori pe platforme restricționate de vârstă. Măsurile recente au vizat protejarea copiilor în mediul digital.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/australia-kids-instagram-tiktok-social-media-ban-121026",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2307167924.jpg",
-    "data": "2026-12-10T13:43:08Z"
-  },
-  {
-    "titlu": "Huawei a lansat opt dispozitive noi pentru piața din Europa",
-    "rezumat": "Compania Huawei a prezentat la Istanbul o nouă gamă de produse destinate consumatorilor europeni. Printre noutăți se numără un telefon pliabil avansat și cel mai subțire ceas inteligent al brandului.",
-    "sursa": "Zona IT",
-    "regiune": "RO",
-    "link": "https://zonait.ro/huawei-pura-x-max-smartwatch-air",
-    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/Lansare-europeana-HUAWEI-Pura-X-Max-2.jpg",
-    "data": "2026-12-10T13:43:08Z"
-  },
-  {
-    "titlu": "O petiție locală contestă proiectul Parcului Național Munții Făgăraș",
-    "rezumat": "Comunitățile locale și proprietarii de terenuri au lansat o petiție împotriva înființării parcului național în Munții Făgăraș. Aceștia își exprimă dezacordul oficial față de restricțiile impuse de acest proiect ecologic.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/proiectul-yellowstone-de-romania-contestat-de-comunitatile-locale-petitie-impotriva-infiintarii-parcului-national-muntii-fagaras-4074075",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEwJTJGMzEyMTI2M18zMTIx/MjYzX3Byb2ZpbWVkaWEtMDMxMTM0NDI0/MC5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD0yZGQ2Yjg4OTkxNDFmNjFmZTA5NWViMmNiOTdhNTc0MQ==.thumb.jpg",
-    "data": "2026-12-10T13:43:08Z"
-  },
-  {
-    "titlu": "Un suspect reținut în Ucraina pentru amenințări la adresa elevilor moldoveni",
-    "rezumat": "Un bărbat bănuit că a creat un canal de Telegram pentru intimidarea școlilor din Republica Moldova a fost capturat în Ucraina. Poliția a identificat mai mulți minori implicați în gestionarea mesajelor de amenințare.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92356/amenintarile-la-adresa-elevilor-din-r-moldova-investigate-peste-hotare-un-suspect-a-fost-retinut",
-    "imagine": "https://storage.moldova1.md/images/7754ad0a-8321-449a-84aa-a007561b5c2d.jpg",
-    "data": "2026-12-10T13:43:08Z"
-  },
-  {
-    "titlu": "Noi detalii despre implicarea primarului Negoiță în șantierul tragic",
-    "rezumat": "Ancheta arată că primarul Robert Negoiță a fost direct implicat în planificarea lucrărilor ilegale de la Biblioteca Națională. Pe acel șantier și-au pierdut viața doi oameni, striviți în timpul intervențiilor.",
-    "sursa": "Recorder",
-    "regiune": "RO",
-    "link": "https://recorder.ro/primarul-pericol-public-negoita-a-desenat-cu-mana-lui-schita-lucrarilor-unde-doi-oameni-au-murit-ingropati-de-vii",
-    "imagine": "https://recorder.ro/wp-content/uploads/2026/11/robert-negoita.jpg",
-    "data": "2026-12-10T13:43:08Z"
-  },
-  {
-    "titlu": "Europa domină ambele extreme ale clasamentului mondial în turism",
-    "rezumat": "Un nou indice global privind reziliența turistică plasează destinațiile europene atât în fruntea clasamentului, cât și la coada acestuia. Șase țări europene se află în top 10, în timp ce altele patru sunt considerate cele mai puțin rezistente.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/10/europe-dominates-at-both-ends-of-new-global-tourism-resilience-ranking",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/85/65/1200x675_cmsv2_6f0cd5cc-a8e1-512b-a78a-0f9587c11c46-10028565.jpg",
-    "data": "2026-12-10T13:43:08Z"
-  },
-  {
-    "titlu": "Platforma dedicată viitorului muncii și impactului inteligenței artificiale",
-    "rezumat": "Proiectul analizează modul în care tehnologia, inteligența artificială și noile metode de recrutare transformă piața muncii. Inițiativa oferă soluții pentru creșterea bunăstării angajaților și succesul organizațional.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/sc/introducing-the-better-work-project-hub",
-    "imagine": "https://cdn.prod.website-files.com/68f82a2343ed7bfc9219a959/69446e623389185b8dd9e416_Indeed_Hub_2x1.png",
-    "data": "2026-12-10T13:43:08Z"
-  },
-  {
-    "titlu": "Golul dintr-un meci amical a devenit viral și a stabilit un record",
-    "rezumat": "Un gol marcat într-un meci amical din Liga 1 a devenit cel mai vizionat clip din istoria fotbalului moldovenesc. Deși a fost o partidă obișnuită, înregistrarea a adunat opt milioane de vizualizări.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/kak-gol-v-obychnom-sparringe-nabral-8-mi",
-    "imagine": "https://moldfootball.com/upfiles/info_line/e3de72b2f85bc7153d1778becc222adc62483166.jpg",
-    "data": "2026-12-10T13:33:00Z"
   }
 ]
