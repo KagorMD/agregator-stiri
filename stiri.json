@@ -1,20 +1,146 @@
 [
   {
+    "titlu": "Robert Pattinson comentează zvonurile privind preluarea rolului lui James Bond",
+    "rezumat": "Actorul Robert Pattinson a vorbit în premieră despre speculațiile care îl plasează în rolul noului James Bond, declarându-se surprins de atenția primită. De asemenea, acesta a negat că ar accepta toate rolurile majore oferite la Hollywood.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/10/robert-pattinson-on-james-bond-i-dont-quite-understand-whats-happening-to-me-this-year",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/86/65/1200x675_cmsv2_b7ade44f-2b3d-5ec9-b696-5aff40e9dc85-10028665.jpg",
+    "data": "2026-12-10T11:14:10Z"
+  },
+  {
+    "titlu": "Actorul român Florian Munteanu va juca în noul thriller de pe Disney+",
+    "rezumat": "Florian Munteanu face parte din distribuția filmului de acțiune „Painter”, o nouă producție cinematografică ce va avea premiera pe platforma Disney+. Proiectul marchează un nou rol important pentru actorul român pe plan internațional.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/muzica-si-filme/video-un-actor-roman-distribuit-in-painter-noul-thriller-de-actiune-de-pe-disney-cand-il-vom-putea-urmari-19291119",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/painter-disney.jpg",
+    "data": "2026-12-10T11:14:10Z"
+  },
+  {
+    "titlu": "CFR avertizează asupra pericolelor la traversarea neregulamentară a căii ferate",
+    "rezumat": "Compania Națională de Căi Ferate derulează campania de conștientizare „O clipă, o viață!” pentru a preveni accidentele feroviare. Inițiativa vine în contextul unor incidente grave în care participanții la trafic ignoră semnalele sonore și barierele coborâte.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/momentul-in-care-doi-copii-pe-o-trotineta-2578010.html",
+    "imagine": "https://cdn.adh.reperio.news/image-7/79416f43-1898-4389-918d-5cd9b8d1b142/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-10T11:14:10Z"
+  },
+  {
+    "titlu": "Vulnerabilitate critică de securitate identificată în produsele software Microsoft",
+    "rezumat": "Serviciul Tehnologia Informației și Securitate Cibernetică recomandă actualizarea urgentă a sistemelor informatice care folosesc software Microsoft. Breșa de securitate descoperită ar putea permite atacatorilor să preia controlul total asupra serverelor vizate.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/risc-major-pentru-serverele-microsoft-stisc-recomanda-actualizarea-urgenta-a-sistemelor",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/microsoft.png",
+    "data": "2026-12-10T11:14:10Z"
+  },
+  {
+    "titlu": "Politico lansează un buletin informativ dedicat sectorului de sănătate",
+    "rezumat": "Platforma Politico oferă un buletin informativ zilnic axat pe politicile și schimbările din domeniul sănătății. Proiectul își propune să le ofere cititorilor o imagine clară asupra deciziilor care influențează sistemul medical.",
+    "sursa": "Politico Europe",
+    "regiune": "INT",
+    "link": "https://www.politico.eu/politico-pro-gesundheit-newsletter-trial",
+    "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2025/10/21/Health-Care-FA.png",
+    "data": "2026-12-10T11:14:10Z"
+  },
+  {
+    "titlu": "Hackerii folosesc inteligența artificială pentru a ataca sistemele Windows",
+    "rezumat": "Infractorii cibernetici au dezvoltat metode noi prin care exploatează agenții de inteligență artificială pentru a fura date din sistemele Windows. Tehnologia creată pentru automatizare este acum folosită într-un mod tot mai complex pentru a facilita atacurile informatice.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/hackerii-au-gasit-o-noua-metoda-de-a-fura-datele-utilizatorilor-de-windows-transforma-agentii-de-inteligenta-artificiala-in-complici-ai-atacurilor-cibernetice",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/03/hacker-cropped-1.jpg",
+    "data": "2026-12-10T11:14:10Z"
+  },
+  {
+    "titlu": "ONU avertizează că războiul din Ucraina poate destabiliza din nou Libia",
+    "rezumat": "Emisarul ONU pentru Libia a atras atenția asupra riscului de reizbucnire a tensiunilor regionale în urma atacurilor recente cu drone asupra unor nave. Oficialul a precizat că se depun eforturi pentru menținerea echilibrului între guvernele rivale din Libia.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/10/russias-war-in-ukraine-may-spill-into-libya-again-un-envoy-tells-euronews",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/38/54/1200x675_cmsv2_9d3b4a83-54d6-5fbd-87ad-faf2e6c0c05a-10023854.jpg",
+    "data": "2026-12-10T11:14:10Z"
+  },
+  {
+    "titlu": "Vladimir Putin solicită dezmințiri oficiale de la liderii Franței și Marii Britanii",
+    "rezumat": "Președintele rus le-a cerut lui Emmanuel Macron și lui Andy Burnham să nege public existența unor discuții apărute în presa rusă. Zvonurile vizau presupuse planuri de blocare a peninsulei Crimeea și a regiunii Kaliningrad.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/putin-le-cere-lui-macron-si-burnham-sa-dezminta-personal-presupusa-conversatie-despre-crimeea-si-kaliningrad",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796901016160-jjk6pkmhwlk.jpg",
+    "data": "2026-12-10T11:14:10Z"
+  },
+  {
+    "titlu": "Vladimir Putin critică atitudinea Europei la conferința sa anuală de presă",
+    "rezumat": "Președintele rus a făcut referiri la istoria civilizațiilor și la Imperiul Roman în cadrul conferinței sale de presă. Liderul de la Kremlin a acuzat țările europene că privesc Rusia cu o atitudine de superioritate.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/putin-avertizeaza-europa-si-invoca-soarta-imperiului-roman-ne-considera-oameni-de-rangul-al-doilea-21086796",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/whatsapp-image-2026-12-10-at-12-42-09.jpeg",
+    "data": "2026-12-10T11:14:10Z"
+  },
+  {
+    "titlu": "Accident în lanț provocat de un șofer băut în Capitală",
+    "rezumat": "Un conducător auto aflat sub influența alcoolului a provocat un carambol joi dimineață într-o intersecție din București. În urma impactului, șapte autoturisme au fost avariate, iar un cadru de poliție a fost rănit.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/accident-in-lant-in-bucuresti-provocat-de-un-sofer-baut-a-lovit-sapte-masini-si-un-politist-care-ii-ceruse-sa-opreasca.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/10/091759/whatsapp_video_2026_12_10_at_111122_am-t300.webp?fm=jpg&q=80&fit=crop&crop=768%2C432%2C0%2C18&watermark=og&w=1280",
+    "data": "2026-12-10T11:14:10Z"
+  },
+  {
+    "titlu": "Refugiat ucrainean reținut în România pentru spionaj în favoarea Rusiei",
+    "rezumat": "Procurorii DIICOT au reținut un cetățean ucrainean refugiat în România, suspectat de implicare într-o rețea de sabotaj coordonată de Moscova. Bărbatul de 55 de ani este acuzat că a fotografiat obiective militare românești.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/reteaua-de-sabotaj-coordonata-de-rusia-un-refugiat-ucrainean-retinut-dupa-ce-a-fotografiat-obiective-militare-romanesti",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2023/05/ofiter-diicot-scaled.jpg",
+    "data": "2026-12-10T11:14:10Z"
+  },
+  {
+    "titlu": "Ioana Lazăr părăsește Ministerul Educației după șapte ani de detașări",
+    "rezumat": "Secretarul general al Ministerului Educației își încheie activitatea în cadrul instituției unde a activat din 2019 prin detașări succesive. Potrivit surselor din domeniu, aceasta ar urma să ocupe o funcție similară la Ministerul Afacerilor Interne.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/surse-controversata-ioana-lazar-pleaca-din-ministerul-educatiei-unde-a-fost-de-11-ori-detasata-provizoriu-ca-secretar-general-in-ultimii-7-ani",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2025/01/ID289383_INQUAM_Photos_Octav_Ganea-scaled-e1736516181576.jpg",
+    "data": "2026-12-10T11:14:10Z"
+  },
+  {
+    "titlu": "Marco Rubio îl critică pe Volodimir Zelenski privind ajutorul american",
+    "rezumat": "Senatorul american Marco Rubio l-a acuzat pe președintele ucrainean de lipsă de recunoștință față de sprijinul oferit de SUA. Reacția vine după ce liderul de la Kiev a declarat că Washingtonul nu își dorește o victorie clară a Ucrainei.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/marco-rubio-il-acuza-pe-volodimir-zelenski-ca-este-nerecunoscator-fata-de-sua-si",
+    "imagine": "https://www.datocms-assets.com/43475/1796898530-marco-rubio-si-volodimir-zelenski.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-10T11:14:10Z"
+  },
+  {
+    "titlu": "Un ucrainean refugiat în România a spionat obiective militare NATO",
+    "rezumat": "Procurorii DIICOT au reținut un cetățean ucrainean acuzat că a colaborat cu un cetățean rus pentru pregătirea unor acte de sabotaj. Suspectul a fotografiat tehnică militară românească și aliată și a transmis date confidențiale către rețeaua de spionaj.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/ucrainean/rusia-sabotaj-rus-diicot-2052760",
+    "imagine": "https://s2.ziareromania.ro/?mmid=e4c4f56b16750497ef",
+    "data": "2026-12-10T11:14:10Z"
+  },
+  {
+    "titlu": "Horoscopul zilei și principalele noutăți din actualitatea socială",
+    "rezumat": "Publicația prezintă horoscopul zilei alături de o sinteză a ultimelor știri din spațiul public. Sunt acoperite subiecte de interes din domeniile politic, economic, social și sportiv.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/horoscopul-zilei-10122026",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b1a75c9d1bb8_horoscop_9.webp",
+    "data": "2026-12-10T11:14:10Z"
+  },
+  {
     "titlu": "Avocații șefului ZEL Bălți susțin că reținerea clientului lor este o eroare",
     "rezumat": "Apărătorii fraților Marin și Vladimir Ciobanu afirmă că acuzațiile formulate de procurori în dosarul de corupție se bazează pe o eroare gravă a anchetatorilor. Potrivit avocaților, șeful ZEL Bălți nu este implicat în nicio faptă de natură penală.",
     "sursa": "Realitatea.md",
     "regiune": "MD",
     "link": "https://realitatea.md/scandalul-de-coruptie-de-la-aparare-avocatul-sefului-zel-rupe-tacerea-si-dezvaluie-ce-acuzatii-i-se-aduc-lui-ciobanu",
     "imagine": "https://realitatea.md/wp-content/uploads/2026/12/marin-ciobanu.jpg",
-    "data": "2026-12-10T11:04:30Z"
-  },
-  {
-    "titlu": "Claudiu Năsui a discutat despre economie și investiții cu ambasadoarea Franței",
-    "rezumat": "Claudiu Năsui a avut o întrevedere cu ambasadoarea Franței pentru a discuta despre dezvoltarea relațiilor economice și atragerea de noi investiții. Întâlnirea a vizat consolidarea parteneriatului bilateral și sprijinirea mediului de afaceri.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/claudiu-nasui-si-ambasadoarea-frantei-au-discutat-despre-economie-si-investitii",
-    "imagine": "https://www.ziarulnational.md/getimages/1024x514x2/large/6b1a6e199e285_IMG_6306.webp",
     "data": "2026-12-10T11:04:30Z"
   },
   {
@@ -6172,131 +6298,5 @@
     "link": "https://news.mongabay.com/short-article/2026/12/women-ranger-units-in-zimbabwe-south-africa-partner-to-share-experiences",
     "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09122938/6b12be2ff64e475df1adc407_6b11e3e3795f118e4d19616a_Dec4_hero_BlackMambas_16x9.jpeg",
     "data": "2026-12-09T16:03:25Z"
-  },
-  {
-    "titlu": "Discuții la Bruxelles despre sfârșitul războiului din Ucraina",
-    "rezumat": "Oficiali din Ucraina, SUA și state europene s-au reunit pentru a discuta perspectivele de pace. Reprezentanții Rusiei nu participă la aceste consultări.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/politic/ucraina-sua-si-europa-discuta-miercuri-despre-finalul-razboiului-rusii-lipsesc-de-la-intalnire-23857056",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/02/hepta_8670215-scaled.jpg",
-    "data": "2026-12-09T16:03:25Z"
-  },
-  {
-    "titlu": "Soluții pentru evacuarea molozului în timpul renovărilor",
-    "rezumat": "Renovarea unei locuințe vine la pachet cu o problemă logistică importantă: gestionarea deșeurilor din construcții. Serviciile specializate oferă alternative rapide pentru evacuarea molozului.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/5ca2e32316014848/toata-lumea-planifica-reparatia-dar-cine-se-gandeste-la-gunoiul-ramas-ce-solutii-ofera-hamal-md.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261208111248/fae09922-681d-43f4-8d2f-b6569c9ea320.png",
-    "data": "2026-12-09T16:03:25Z"
-  },
-  {
-    "titlu": "Uniunea Europeană propune eliminarea fermelor de păsări în cuști",
-    "rezumat": "Comisia Europeană a propus interzicerea treptată a creșterii păsărilor în cuști în termen de 12 ani. De asemenea, proiectul prevede oprirea uciderii sistematice a puilor masculi în cinci ani.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/09/eu-proposes-ban-on-caged-poultry-farming-but-gives-farmers-12-years-to-comply",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/54/12/1200x675_cmsv2_4263251d-b206-5925-b231-5e756e468295-10025412.jpg",
-    "data": "2026-12-09T16:03:25Z"
-  },
-  {
-    "titlu": "Olimpiadele școlare din Moldova încep cu două luni mai devreme",
-    "rezumat": "Ministerul Educației a devansat calendarul olimpiadelor pentru anul de studii curent. Elevii se plâng că decizia a fost luată brusc și le oferă prea puțin timp pentru pregătire.",
-    "sursa": "Diez.md",
-    "regiune": "MD",
-    "link": "https://diez.md/2026/12/09/de-ce-olimpiadele-din-acest-an-incep-cu-doua-luni-mai-devreme-explicatia-ministerului-educatiei",
-    "imagine": "https://diez.md/wp-content/uploads/2026/12/olimpiade-4.jpg",
-    "data": "2026-12-09T15:54:13Z"
-  },
-  {
-    "titlu": "Gazele din Neptun Deep, o resursă strategică pentru Republica Moldova",
-    "rezumat": "Zăcământul Neptun Deep din Marea Neagră, a cărui producție ar trebui să înceapă în 2027, este evaluat la 86 de miliarde de euro. Republica Moldova urmează să importe gaze din această sursă.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/miliardele-de-sub-marea-neagra-republica-moldova-a-intrat-in-ecuatia-energetica-a-romaniei",
-    "imagine": "https://bani.md/wp-content/uploads/2026/12/neptun__.jpg",
-    "data": "2026-12-09T15:54:13Z"
-  },
-  {
-    "titlu": "Anchetă la Sibiu după decesul unei fetițe care a mâncat la fast-food",
-    "rezumat": "Autoritățile din Sibiu investighează moartea unei fetițe de 3 ani, care a ajuns în stare critică la spital după ce a consumat produse de tip fast-food. DSP a prelevat probe din alimentele vândute de restaurant.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/eveniment/anchete-in-sibiu-unde-o-fetita-de-3-ani-a-murit-la-spital-dupa-ce-ar-fi-mancat-burgeri-la-un-fast-food-1922404709292026121723042704",
-    "imagine": "https://i0.1616.ro/media/2/2701/33631/23042704/1/spital-dreamstime.jpg?width=640",
-    "data": "2026-12-09T15:54:13Z"
-  },
-  {
-    "titlu": "Nouă persoane s-au înecat în India după răsturnarea unei ambarcațiuni",
-    "rezumat": "Un grup de nuntași a suferit un accident grav în statul Bihar, după ce barca în care se aflau s-a răsturnat. Echipele de salvare au reușit să scoată la mal șapte supraviețuitori.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/asia/india/bihar-drowning-wedding-guests-boat-capsize-rohtas-b3099442.html",
-    "imagine": "https://static.independent.co.uk/2026/12/09/10/2299570800..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-09T15:54:13Z"
-  },
-  {
-    "titlu": "Mastercard aduce programe de expertiză AI în Republica Moldova",
-    "rezumat": "Compania Mastercard lansează în Moldova un program educațional susținut de London Business School. Inițiativa vizează formarea liderilor în utilizarea inteligenței artificiale în sectorul financiar.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/8c8586d90bba1ae3/mastercard-aduce-pentru-prima-data-london-business-school-in-moldova-prin-programul-leading-ai-in-financial-services.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261208181256/49a5a822-e536-4f08-9a09-f0b087a7dd97.jpg",
-    "data": "2026-12-09T15:54:13Z"
-  },
-  {
-    "titlu": "14 calificări profesionale dispar din liceele tehnologice din 2027",
-    "rezumat": "Ministerul Educației a eliminat 14 specializări din oferta școlară, majoritatea din domeniul agricol. Școlile acuză o comunicare tardivă a deciziei, care afectează planurile de școlarizare deja stabilite.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/document-14-specializari-dispar-din-liceele-tehnologice-din-toamna-lui-2027-10-dintre-ele-din-liceele-agricole-printre-care-tehnician-in-agricultura-si-fermier-montan-scolile-sustin-ca-au-aflat-ta",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/Adresa-CNDIPT-25202026-pag-1-crop.jpg",
-    "data": "2026-12-09T15:54:13Z"
-  },
-  {
-    "titlu": "Ajutor financiar de peste 670.000 de lei pentru familiile din Chișinău",
-    "rezumat": "Aproape 100 de familii aflate în dificultate din Chișinău vor primi sprijin financiar din partea primăriei. Măsura vizează acoperirea necesităților de bază și menținerea integrității familiilor.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92283/peste-670-de-mii-de-lei-pentru-familiile-cu-copii-din-chisinau-aproape-100-de-familii-vor-beneficia-de-ajutor",
-    "imagine": "https://storage.moldova1.md/images/e42deb6a-9a10-4000-93c2-c4b91f53eab8.jpg",
-    "data": "2026-12-09T15:54:13Z"
-  },
-  {
-    "titlu": "Proiectul reactoarelor SMR de la Doicești ar putea fi amânat",
-    "rezumat": "Nuclearelectrica a renunțat la colaborarea cu NuScale pentru construcția reactoarelor modulare mici. Decizia ar putea genera întârzieri de cel puțin doi ani în implementarea proiectului.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/guvernul-reactoarele-smr-doicesti-nuclearelectrica-renunta-la-nuscale-21086125",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/smr-doicesti_foto-1-scaled-1.jpeg",
-    "data": "2026-12-09T15:54:13Z"
-  },
-  {
-    "titlu": "Universități din Marea Britanie, în pragul colapsului financiar",
-    "rezumat": "Cel puțin 15 universități britanice se confruntă cu probleme financiare grave. Peste 44.000 de studenți riscă să rămână fără diplome dacă instituțiile își vor înceta activitatea.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/criza-financiara-ameninta-universitatile-din-marea-britanie-zeci-de-mii-de-studenti-ar-putea-ramane-fara-diplome",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/universitati.png",
-    "data": "2026-12-09T15:54:13Z"
-  },
-  {
-    "titlu": "Handbal feminin: România se califică în grupa principală la Euro 2026",
-    "rezumat": "Naționala de handbal a României a obținut calificarea în grupa principală a Campionatului European după o victorie concludentă cu Elveția, scor 33-22.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/handbal/ce-asteapta-carmen-amariei-de-la-tricolore-in-grupa-principala-ehf-euro-2026-ar-fi-extraordinar.html",
-    "imagine": "https://www.sport.ro/img/2026/12/09/155044/csm-bucuresti-universitatea-cluj-liga-zimbrilor-27022026.jpg?fm=jpg&q=80&fit=crop&crop=3655%2C2057%2C0%2C86&w=1280",
-    "data": "2026-12-09T15:54:13Z"
-  },
-  {
-    "titlu": "Compania Megaspeed respinge acuzațiile într-un scandal legat de Nvidia",
-    "rezumat": "Megaspeed, cu sediul în Singapore, neagă orice legătură cu omul de afaceri chinez implicat în scandalul Nvidia. Compania a anunțat că își rezervă dreptul de a acționa în instanță pentru a-și proteja imaginea.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b195c077104-1796824071.jpg?resize=1920%2C1440",
-    "data": "2026-12-09T15:54:13Z"
   }
 ]
