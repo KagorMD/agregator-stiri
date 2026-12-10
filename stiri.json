@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Inflația anuală din Republica Moldova a urcat la 11,52%",
+    "rezumat": "Rata anuală a inflației în Republica Moldova a continuat să crească, atingând 11,52% în luna noiembrie. Cetățenii resimt scumpiri tot mai mari la alimente, servicii și transport.",
+    "sursa": "Știri.md",
+    "regiune": "MD",
+    "link": "https://stiri.md/article/economic/scumpirile-continua-in-republica-moldova-inflatia-anuala-a-ajuns-la-11-52",
+    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/f55e462d3a9a9a9cb8b49f3b725e5553.jpg",
+    "data": "2026-12-10T11:53:39Z"
+  },
+  {
+    "titlu": "Claudiu Năsui despre privatizarea companiilor de stat și reforme",
+    "rezumat": "Ministerul Dezvoltării Economice a analizat sute de companii de stat pentru potențiale privatizări. Ministrul Claudiu Năsui a subliniat că aprobarea listei finale rămâne o decizie strict politică.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/pe-agenda-cu-claudiu-nasui-despre-reforma-companiilor-de-stat-privatizari-si-austeritate/33916505.html",
+    "imagine": "https://gdb.rferl.org/D1E23DD2-9D23-4690-BA2F-8CFEF7E21F26.jpg",
+    "data": "2026-12-10T11:53:39Z"
+  },
+  {
+    "titlu": "Comisia Europeană pregătește reguli stricte pentru concedierile prin inteligență artificială",
+    "rezumat": "UE vrea să limiteze utilizarea inteligenței artificiale în procesul de concediere a angajaților. Oficialul european Roxana Mînzatu a subliniat că decizia finală trebuie să implice în mod obligatoriu un om.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/reguli-ia-concediere-angajati-21086765",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/08/mesaj-de-la-bruxelles-dupa-alerta-energetica-din-romania-ce-masuri-ar-putea-lua-comisia-europeana-1-scaled.jpg",
+    "data": "2026-12-10T11:53:39Z"
+  },
+  {
+    "titlu": "Acord european pentru testarea monedei euro digitale din 2027",
+    "rezumat": "Consiliul UE și Parlamentul European au ajuns la un acord privind crearea monedei euro digitale. Noua versiune a monedei unice ar putea fi testată începând cu anul 2027.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/acord-intre-consiliul-ue-si-parlamentul-european-euro-digital-ar-putea-fi-testat-din-2027",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/07/inflatie-zona-euro.jpg",
+    "data": "2026-12-10T11:53:39Z"
+  },
+  {
+    "titlu": "Un blogger rus de călătorii, întors din drum la Chișinău",
+    "rezumat": "Bloggerul rus Ilia Voskresenski a primit refuzul de intrare pe teritoriul Republicii Moldova. Acesta a fost trimis înapoi spre Sankt Petersburg, având tranzit prin Istanbul.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/social/blogger-din-rusia-refuzat-la-intrarea-in-moldova-pasaportul-nostru-este-deja-un-semnal-de-alarma-aici",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/120d2474a7e73cf9407fb0b1579190b4.jpg",
+    "data": "2026-12-10T11:53:39Z"
+  },
+  {
+    "titlu": "Criza din agricultură: Fermierii fără fonduri și riscuri bugetare",
+    "rezumat": "Deși au fost alocate miliarde pentru subvenții, statul nu a reușit să acopere integral datoriile față de agricultori. Deputații avertizează asupra unei gestionări defectuoase a fondurilor în sectorul agricol.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/bumerangul-crizei-agricole-fermierii-raman-fara-bani-iar-statul-risca-sa-ramana-fara-venituri",
+    "imagine": "https://bani.md/wp-content/uploads/2026/03/ivanov_.jpg",
+    "data": "2026-12-10T11:53:39Z"
+  },
+  {
+    "titlu": "Cinci state UE cer fonduri necheltuite pentru facturile la energie",
+    "rezumat": "Cehia, Ungaria, Polonia, Slovacia și Bulgaria argumentează că subvențiile naționale actuale dezavantajează piața unică. Țările solicită acces la fonduri neutilizate pentru a reduce prețul electricității.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/10/five-eu-countries-push-to-use-unspent-eu-funds-to-cut-industrial-electricity-bills",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/84/45/1200x675_cmsv2_cae85567-f493-5d29-b766-2cb90be2ce42-10028445.jpg",
+    "data": "2026-12-10T11:53:39Z"
+  },
+  {
+    "titlu": "ANRE a stabilit prețurile la carburanți pentru vineri",
+    "rezumat": "Șoferii din Republica Moldova vor plăti mai puțin pentru motorină, prețul acesteia coborând sub 30 de lei pe litru. În același timp, benzina va înregistra o nouă scumpire.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/652cc670e311380b/pretul-motorinei-coboara-sub-30-leilitrul-in-timp-ce-benzina-continua-sa-se-scumpeasca-cat-vor-scoate-soferii-din-buzunar-pentru-carburanti-maine.html?icid=widget:numbers:header-strip:fa-car_29_88___28_14_lei_l",
+    "imagine": "https://media.unimedia.info/unimedia/20261210111244/a655e87253729006208eab32f803c2ce6fbd9a69090b462f27c5c96e98adc3d5.jpg",
+    "data": "2026-12-10T11:53:39Z"
+  },
+  {
+    "titlu": "Incendiu la biserica aflată în construcție în Pipera",
+    "rezumat": "Un incendiu a izbucnit la lăcașul de cult construit de Gigi Becali în cartierul Pipera. Pompierii sosiți la fața locului au constatat că flăcările fuseseră deja stinse.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/incendiu-la-biserica-pe-care-gigi-becali-o-2577661.html",
+    "imagine": "https://cdn.adh.reperio.news/image-7/77059b3d-5794-4b32-883a-272c58eabf3d/index.gif?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-10T11:53:39Z"
+  },
+  {
+    "titlu": "Cele mai performante chatboturi bazate pe AI testate de experți",
+    "rezumat": "Un studiu recent analizează cele mai populare opt asistenți virtuali bazați pe inteligență artificială. Evaluarea oferă utilizatorilor un ghid complet pentru alegerea celui mai bun instrument.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/article/best-ai-chatbot",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/gettyimages-2239372581_864305.jpg",
+    "data": "2026-12-10T11:53:39Z"
+  },
+  {
+    "titlu": "Sonda NASA Mars Odyssey și-a încheiat misiunea de 25 de ani",
+    "rezumat": "Sonda Mars Odyssey și-a încheiat călătoria spațială după un sfert de secol de explorare a planetei Marte. Este sfârșitul uneia dintre cele mai longevive misiuni planetare.",
+    "sursa": "Știință & Tehnică",
+    "regiune": "RO",
+    "link": "https://stiintasitehnica.com/sonda-mars-odyssey-a-nasa-si-a-incheiat-calatoria-dupa-25-de-ani-de-explorare-a-planetei-marte",
+    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/mars-odyssey-orbiter-pia04816.jpg",
+    "data": "2026-12-10T11:53:39Z"
+  },
+  {
+    "titlu": "Drenarea terenurilor muntoase a accelerat semnificativ încălzirea globală",
+    "rezumat": "Un studiu recent arată că drenarea turbăriilor a contribuit masiv la schimbările climatice încă din 1800. Aceasta ar fi responsabilă pentru aproximativ 3% din încălzirea globală istorică.",
+    "sursa": "Inside Climate News",
+    "regiune": "INT",
+    "link": "https://insideclimatenews.org/news/10122026/peatland-drainage-global-warming",
+    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2226044106.jpg",
+    "data": "2026-12-10T11:53:39Z"
+  },
+  {
+    "titlu": "Consilierul prezidențial Valentin Naumescu despre puterea politică în România",
+    "rezumat": "Valentin Naumescu susține că adevărata putere de decizie aparține majorității parlamentare, nu președintelui. Oficialul subliniază importanța crucială a viitoarelor alegeri parlamentare.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/un-consilier-al-lui-nicusor-dan-explica-unde-se-afla-adevarata-putere-in-romania-presedintii-nu-guverneaza-in-europa-se-poate-si-mai-rau-23857569",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8027799-mediafax_foto-raul_stef-scaled.jpg",
+    "data": "2026-12-10T11:53:39Z"
+  },
+  {
+    "titlu": "Ghana ar putea obține venituri masive din reducerea defrișărilor",
+    "rezumat": "Statul african are potențialul de a încasa milioane de dolari prin programe certificate de reducere a emisiilor din defrișări. Această inițiativă sprijină atât conservarea mediului, cât și economia locală.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10051236/3840px-An_African_Elephant_at_the_Mole_National_Park_in_Northern_Ghana-scaled.jpg",
+    "data": "2026-12-10T11:53:39Z"
+  },
+  {
+    "titlu": "Vladimir Putin a răspuns la întrebările despre sfârșitul războiului",
+    "rezumat": "În cadrul tradiționalei conferințe de presă de sfârșit de an, liderul rus a abordat subiectul conflictului armat. Evenimentul a adunat aproape trei milioane de întrebări din partea cetățenilor.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/cand-se-va-incheia-razboiul-raspunsul-dat-de-putin-in-conferinta-unde-ar-fi-fost-trimise-aproape-trei-milioane-de-intrebari",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796903364218-9yhknwhgg1j.jpg",
+    "data": "2026-12-10T11:53:39Z"
+  },
+  {
     "titlu": "Declarații controverse despre șansele reale ale Moldovei la integrarea europeană",
     "rezumat": "Deputatul PSRM Igor Dodon susține că aderarea Moldovei la Uniunea Europeană este puțin probabilă. Acesta invocă necesitatea votului favorabil din partea parlamentelor statelor membre.",
     "sursa": "CU SENS",
@@ -87,15 +222,6 @@
     "regiune": "MD",
     "link": "https://diez.md/tot-ce-trebuie-sa-stii-despre-bac",
     "imagine": "https://diez.md/wp-content/uploads/2026/04/bac.jpg",
-    "data": "2026-12-10T11:43:38Z"
-  },
-  {
-    "titlu": "Nuclearelectrica întrerupe colaborarea cu americanii pentru reactoarele de la Doicești",
-    "rezumat": "Compania românească renunță la parteneriatul cu NuScale pentru proiectul mini-reactoarelor nucleare. În perioada următoare va fi căutat un nou partener pentru continuarea investiției.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/economie/nuclearelectrica-renunta-la-nuscale-si-cauta-un-alt-partener-pentru-mini-reactoarele-nucleare-de-la-doicesti",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2024/03/doicesti-centrala-nuscale-scaled.jpg",
     "data": "2026-12-10T11:43:38Z"
   },
   {
@@ -6172,131 +6298,5 @@
     "link": "https://realitatea.md/pana-informatica-globala-peste-100-de-zboruri-anulate-in-japonia-check-in-manual-in-hong-kong",
     "imagine": "https://realitatea.md/wp-content/uploads/2026/05/avioane-americane-bulgaria.jpeg",
     "data": "2026-12-09T16:43:48Z"
-  },
-  {
-    "titlu": "Gilead colaborează cu Chai Discovery pentru dezvoltarea medicamentelor cu AI",
-    "rezumat": "Compania Gilead utilizează tehnologia de inteligență artificială de la Chai Discovery pentru a proiecta noi molecule terapeutice. Testele de laborator au confirmat eficiența platformei în identificarea unor ținte farmaceutice precise.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/gilead-chai-discovery-ai-drug-design-partnership-120926",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2207830290.jpg",
-    "data": "2026-12-09T16:43:48Z"
-  },
-  {
-    "titlu": "Mastercard aduce cursurile London Business School în Moldova",
-    "rezumat": "Mastercard lansează în Moldova programul „Leading AI in Financial Services” în colaborare cu London Business School. Inițiativa urmărește formarea experților locali în utilizarea inteligenței artificiale în sectorul bancar.",
-    "sursa": "Mold-Street",
-    "regiune": "MD",
-    "link": "https://www.mold-street.com/noutate/mastercard-aduce-pentru-prima-data-london-business-school-in-moldova-prin-programul-leading-ai-in-financial-services",
-    "imagine": "https://www.mold-street.com/storage//mediu_gallery//1796783265.jpg",
-    "data": "2026-12-09T16:43:48Z"
-  },
-  {
-    "titlu": "Primarul Bacăului, cercetat de DNA pentru numiri ilegale la spital",
-    "rezumat": "Lucian-Daniel Stanciu-Viziteu este vizat într-un dosar de abuz în serviciu privind numirea unui manager fără studii corespunzătoare. DNA a efectuat percheziții în cadrul anchetei.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/dna-il-cerceteaza-pe-primarul-bacaului-pentru-numirea-ilegala-a-unui-manager-de-spital-23857096",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/7565298-mediafax_foto-alexandru_dobre-scaled.jpg",
-    "data": "2026-12-09T16:33:38Z"
-  },
-  {
-    "titlu": "Franța dezvoltă rachete cu rază lungă pe fondul incertitudinii americane",
-    "rezumat": "Parisul analizează posibilitatea unei colaborări cu Germania și Marea Britanie pentru un nou program de rachete. Demersul survine pe măsură ce încrederea în sprijinul militar al SUA scade.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/france-long-range-missile-us-deep-strike-russia-b3099756.html",
-    "imagine": "https://static.independent.co.uk/2026/12/09/16/12/GettyImages-2298702068.jpg?trim=338,0,802,1708&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-09T16:33:38Z"
-  },
-  {
-    "titlu": "Fuziunea Tesla-SpaceX, un scenariu considerat neviabil de analiști",
-    "rezumat": "Deși o fuziune între companiile lui Elon Musk este exclusă din motive practice, colaborarea dintre cele două entități va continua să se intensifice.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/10/spacex-starman-tesla.jpg?resize=1200,675",
-    "data": "2026-12-09T16:33:38Z"
-  },
-  {
-    "titlu": "Bruxelles-ul adoptă o poziție dură față de China",
-    "rezumat": "Comisia Europeană lansează un set de măsuri comerciale pentru a reduce dependența de China. Succesul acestora depinde însă de dorința statelor membre și a companiilor de a face schimbări structurale.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/09/europe-is-arming-itself-for-a-trade-fight-with-china-will-it-pull-the-trigger",
-    "imagine": "https://images.euronews.com/articles/stories/09/97/08/96/1200x675_cmsv2_04570115-acf0-58c9-b573-6e31d30b336d-9970896.jpg",
-    "data": "2026-12-09T16:33:38Z"
-  },
-  {
-    "titlu": "Prețuri record la apartamentele din Chișinău la final de 2026",
-    "rezumat": "Costul mediu al unui metru pătrat de locuință în Chișinău a urcat la 1.790 de euro. Cifra marchează un maxim istoric după o perioadă de stagnare a pieței imobiliare.",
-    "sursa": "Mold-Street",
-    "regiune": "MD",
-    "link": "https://www.mold-street.com/noutate/record-imobiliar-la-chisinau-1790-de-euro-pentru-un-metru-patrat-la-final-de-2026",
-    "imagine": "https://www.mold-street.com/storage//mediu_gallery//1796795211.jpg",
-    "data": "2026-12-09T16:33:38Z"
-  },
-  {
-    "titlu": "Bărbat reținut pentru furturi din bancomate în Capitală",
-    "rezumat": "Un suspect de 33 de ani este cercetat pentru că bloca fantele bancomatelor cu dispozitive improvizate. Acesta reușea astfel să sustragă banii utilizatorilor din Sectorul 2.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/metoda-prin-care-un-barbat-ar-fi-furat-aproape-2577845.html",
-    "imagine": "https://cdn.adh.reperio.news/image-3/38075988-5139-4bdc-a424-9d554355313e/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-09T16:33:38Z"
-  },
-  {
-    "titlu": "Gigi Becali pregătește remanierea lotului FCSB",
-    "rezumat": "Patronul FCSB caută soluții pentru a renunța la jucătorii care nu au convins. Obiectivul este evitarea unei noi ratări a calificării în play-off.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/diamantul-pe-care-l-are-fcsb-in-curte-daca-as-fi-la-craiova-sau-rapid-as-sta-pe-varfuri-sa-il-iau.html",
-    "imagine": "https://www.sport.ro/img/2026/10/30/191924/gigi-becali.jpg?fm=jpg&q=80&fit=crop&crop=5566%2C3137%2C0%2C106&w=1280",
-    "data": "2026-12-09T16:33:38Z"
-  },
-  {
-    "titlu": "Caz șocant în Orhei: tată beat pus să conducă mașina pe fiul de 12 ani",
-    "rezumat": "Un bărbat aflat sub influența alcoolului a fost surprins de poliție în timp ce își lăsa copilul de 12 ani la volan. Incidentul face parte dintr-o serie de contravenții grave înregistrate în raion.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/3a358a253d92491d/video-caz-revoltator-la-orhei-un-tata-si-a-pus-fiul-de-12-ani-sa-conduca-masina-pentru-ca-era-beat-barbatul-statea-pe-bancheta-din-spate-cand-i-a-oprit-politia.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
-    "imagine": "https://media.unimedia.info/unimedia/20261209171240/521b63a0d14ce76b850d621bdebc2727ff18e42dbbafc608cd92b8af65f31d39.png",
-    "data": "2026-12-09T16:33:38Z"
-  },
-  {
-    "titlu": "Statul, prejudiciat prin importul ilegal de mașini pentru persoane cu dizabilități",
-    "rezumat": "Curtea de Conturi a descoperit că peste 1.200 de vehicule scutite de taxe au fost utilizate ilegal de terți. Pierderile la bugetul R. Moldova se ridică la zeci de milioane de lei.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/masini-importate-fara-taxe-pentru-persoane-cu-dizabilitati-dar-conduse-de-altii-statul-a-pierdut-zeci-de-milioane-de-lei/33916528.html",
-    "imagine": "https://gdb.rferl.org/BFAA9CE5-86FA-4239-9BB8-2ADDA4C4A035.jpg",
-    "data": "2026-12-09T16:33:38Z"
-  },
-  {
-    "titlu": "Copil de 10 ani din Chișinău, găsit în siguranță de polițiști",
-    "rezumat": "Un minor care a plecat de acasă în zori a fost localizat și readus familiei. Poliția a intervenit prompt după sesizarea tatălui.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/incidente/la-chisinau-politistii-au-gasit-un-baiat-de-10-ani-si-l-au-inapoiat-parintilor",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/c91141cac7283ebb28cc841d1afe6473.jpg",
-    "data": "2026-12-09T16:33:38Z"
-  },
-  {
-    "titlu": "Parlamentul stabilește calendarul dezbaterilor pentru bugetul anului 2027",
-    "rezumat": "Biroul permanent a definit agenda legislativă pentru perioada 10-18 decembrie. Prioritatea principală o reprezintă examinarea proiectelor bugetare pentru anul 2027.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/biroul-permanent-a-stabilit-agenda-parlamentului-pentru-1018-decembrie-bugetele-pentru-2027-in-dezbatere",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b197c3bdc1ba_6b19752d35bb4_R3_23034.webp",
-    "data": "2026-12-09T16:33:38Z"
-  },
-  {
-    "titlu": "Aneta Gonța despre reglementarea audiovizualului și provocările actuale",
-    "rezumat": "Președinta Consiliului Audiovizualului discută despre independența instituției și monitorizarea mediului online. Interviul atinge subiecte sensibile precum închiderea unor posturi TV și alegerile din Găgăuzia.",
-    "sursa": "CU SENS",
-    "regiune": "MD",
-    "link": "https://cusens.md/ro/interviu-cu-sens/aneta-gonta-monitorizarea-audiovizualului-si-a-online-ului-alegeri-in-utag-inchiderea-unor-tv-uri",
-    "imagine": "https://cusens.md/wp-content/uploads/2026/12/cover-clean-3.png",
-    "data": "2026-12-09T16:33:38Z"
   }
 ]
