@@ -1,12 +1,138 @@
 [
   {
-    "titlu": "Google promite o reducere majoră a erorilor pentru Gemini",
-    "rezumat": "Noile îmbunătățiri aduse modelului promițători promit răspunsuri mai rapide și mai precise în cadrul platformei Gemini Notebook.",
-    "sursa": "Ars Technica",
+    "titlu": "Bursele americane au scăzut drastic pe fondul temerilor privind inflația",
+    "rezumat": "Indicii S&P 500 și Nasdaq au înregistrat scăderi semnificative după anularea unui proiect major de centre de date. Totodată, datele privind inflația anuală de 3,7% au pus presiune suplimentară pe investitori.",
+    "sursa": "Quartz",
     "regiune": "INT",
-    "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3.jpg",
-    "data": "2026-12-10T18:23:48Z"
+    "link": "https://qz.com/dow-drops-1324-points-ai-buildout-inflation-121026",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/dow-drops-121026.jpg",
+    "data": "2026-12-10T18:34:35Z"
+  },
+  {
+    "titlu": "Eșec la summitul climatic COP31 din Antalya",
+    "rezumat": "Negocierile climatice desfășurate în Antalya s-au încheiat fără adoptarea unui pact oficial. Participanții nu au reușit să cadă de acord asupra unor puncte esențiale privind angajamentele climatice.",
+    "sursa": "Carbon Brief",
+    "regiune": "INT",
+    "link": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya",
+    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/11/55667096371_1d66b488dd_k.jpg",
+    "data": "2026-12-10T18:34:35Z"
+  },
+  {
+    "titlu": "Ipoteza spațiului platonic și originea comportamentului complex",
+    "rezumat": "O teorie biologică inedită explorează modul în care comportamentul emergent apare la noile forme de viață și sisteme autonome. Cercetătorii încearcă să determine dacă acțiunile acestora au origini dincolo de lumea fizică.",
+    "sursa": "Quanta Magazine",
+    "regiune": "INT",
+    "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130",
+    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Social.webp",
+    "data": "2026-12-10T18:34:35Z"
+  },
+  {
+    "titlu": "Reacția EHF după înfrângerea României în fața Danemarcei",
+    "rezumat": "Echipa feminină de handbal a României a pierdut primul meci din Main Round împotriva Danemarcei. Federația Europeană de Handbal a punctat importanța unor momente cheie din timpul partidei.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/handbal/ce-a-scris-ehf-imediat-dupa-ce-s-a-incheiat-romania-danemarca-rol-esential-in-timpul-meciului.html",
+    "imagine": "https://www.sport.ro/img/2026/12/10/182109/imago1087007339h.jpg?fm=jpg&q=80&fit=crop&crop=3556%2C2001%2C0%2C0&w=1280",
+    "data": "2026-12-10T18:34:35Z"
+  },
+  {
+    "titlu": "Nicușor Dan îi critică pe Călin Georgescu și George Simion",
+    "rezumat": "Primarul Capitalei l-a catalogat pe Călin Georgescu drept un exemplu de naționalism nesănătos. Acesta a subliniat că nu vede diferențe notabile de viziune între Georgescu și George Simion.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/nicusor-dan-despre-calin-georgescu-este-un-exemplu-de-nationalism-nesanatos-ce-spune-despre-george-simion-23857853",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/09/hepta_9025979-scaled.jpg",
+    "data": "2026-12-10T18:34:35Z"
+  },
+  {
+    "titlu": "Sondaj Reuters: Americanii devin sceptici față de Nvidia și AI",
+    "rezumat": "Popularitatea lui Jensen Huang, CEO-ul Nvidia, a scăzut în rândul publicului american. Tot mai mulți respondenți își exprimă rezervele față de evoluția și impactul inteligenței artificiale.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/americanii-isi-pierd-increderea-in-seful-nvidia-si-devin-tot-mai-sceptici-fata-de-ai-ce-arata-un-sondaj-reuters",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/11/jensen-huang-nvidia-1.jpg",
+    "data": "2026-12-10T18:34:35Z"
+  },
+  {
+    "titlu": "Inflația în Republica Moldova a urcat la 11,5%",
+    "rezumat": "Rata inflației a accelerat în noiembrie, atingând cel mai ridicat nivel din ultimii trei ani. Moldova înregistrează acum una dintre cele mai mari rate de creștere a prețurilor din regiune, după Turcia.",
+    "sursa": "Mold-Street",
+    "regiune": "MD",
+    "link": "https://www.mold-street.com/noutate/rata-anuala-a-inflatiei-a-accelerat-si-ajunge-la-115-doar-turcia-intrece-moldova",
+    "imagine": "https://www.mold-street.com/storage/news_img/2016/01/14/news0_mediu.jpg",
+    "data": "2026-12-10T18:34:35Z"
+  },
+  {
+    "titlu": "Investiție majoră în Marea Britanie pentru controlul protestelor",
+    "rezumat": "Guvernul britanic alocă 120 de milioane de lire sterline pentru dotarea poliției cu echipamente noi destinate gestionării protestelor. Organizațiile pentru drepturile omului critică riscurile asociate acestor măsuri.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/marea-britanie-pregateste-un-arsenal-nou-pentru-politie-120-de-milioane-de-lire-pentru-controlul-protestelor",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/marea-britanie.jpg",
+    "data": "2026-12-10T18:34:35Z"
+  },
+  {
+    "titlu": "Președintele SUA emite noi directive privind siguranța publică",
+    "rezumat": "Ca răspuns la uciderea unui imigrant chinez, președintele american a semnat un ordin executiv care vizează combaterea infracțiunilor violente. Măsurile adoptate sunt considerate însă mai degrabă simbolice.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/10/trump-signs-new-us-crime-orders-after-fatal-beating-of-chinese-immigrant",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ae1be31e7-1796923838.jpg?resize=1920%2C1440",
+    "data": "2026-12-10T18:34:35Z"
+  },
+  {
+    "titlu": "Controversă la Academia Română privind premierea Danielei Gîfu",
+    "rezumat": "Academia Română a premiat-o pe Daniela Gîfu, în ciuda colaborării acesteia cu o publicație acuzată de mesaje antisemite și neolegionare. Instituția a analizat oportunitatea acordării distincției înainte de a lua decizia.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/academia-romana-a-premiat-o-pe-daniela-gifu-colaboratoarea-canalului-antisemit-si-neolegionar-certitudinea-dupa-ce-a-spus-ca-analizeaza-daca-ii-mai-da-premiul-publicatia-i-a-cerut-lui-putin-sa",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/ID299607-INQUAM-PHOTOS-OCTAV-GANEA-1.jpg",
+    "data": "2026-12-10T18:34:35Z"
+  },
+  {
+    "titlu": "Atenție la decorațiunile de Crăciun: riscuri de incendiu acasă",
+    "rezumat": "Utilizarea excesivă a instalațiilor luminoase în perioada sărbătorilor crește considerabil pericolul incendiilor casnice. Experții recomandă verificarea atentă a echipamentelor înainte de utilizare.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/pericolele-de-care-nu-ne-dam-seama-cand-decoram-de-craciun-greselile-care-pot-duce-la-incendii.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/10/171039/lumini-craciun.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-10T18:34:35Z"
+  },
+  {
+    "titlu": "Locuitorii din Amazon se implică activ în stingerea incendiilor",
+    "rezumat": "Comunitățile locale din Brazilia joacă un rol tot mai important în protejarea pădurii amazoniene împotriva incendiilor devastatoare. Eforturile acestora completează acțiunile oficiale de conservare a mediului.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/in-brazils-burning-amazon-residents-take-a-growing-role-in-fighting-fires",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10104647/IMG_6657-scaled.jpg",
+    "data": "2026-12-10T18:34:35Z"
+  },
+  {
+    "titlu": "Inés Fernández-Ordóñez, prima femeie la șefia Academiei Spaniole",
+    "rezumat": "Lingvista și profesoara universitară Inés Fernández-Ordóñez a fost aleasă în funcția de director al Academiei Regale Spaniole. Aceasta este un membru marcant al instituției încă din 2011.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/10/spanish-royal-academy-picks-first-female-director-ines-fernandez-ordonez",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/94/84/1200x675_cmsv2_8220e514-d1e1-5f0e-a765-75b89df5b1d0-10029484.jpg",
+    "data": "2026-12-10T18:34:35Z"
+  },
+  {
+    "titlu": "Nicușor Dan explică întârzierea raportului despre influența Rusiei",
+    "rezumat": "Primarul Bucureștiului a declarat că diversele variante de redactare și criza politică au amânat publicarea raportului despre influența rusă la alegerile din 2024. Documentul vizează riscurile asupra spațiului mediatic românesc.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/nicusor-dan-explica-de-ce-intarzie-raportul-despre-anularea-alegerilor-din-2024-n",
+    "imagine": "https://www.datocms-assets.com/43475/1778333280-profimedia-1093862198.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-10T18:34:35Z"
+  },
+  {
+    "titlu": "Investiție de 8 milioane de euro în restaurante de tip drive-thru",
+    "rezumat": "Platforma NestPlus și lanțul de restaurante FRY vor construi trei unități drive-thru în Reșița, Botoșani și Craiova. Proiectul urmărește extinderea rețelei locale de servire rapidă în orașele regionale.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/platforma-de-investitii-nestplus-si-lantul-de-restaurante-fast-food-autohton-fry-au-batut-palma-pentru-construirea-a-trei-unitati-drive-thru_1003881.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/04-fry-drive-thru-seara.jpg",
+    "data": "2026-12-10T18:34:35Z"
   },
   {
     "titlu": "Summitul UE pentru buget, amânat pentru începutul anului viitor",
@@ -6172,131 +6298,5 @@
     "link": "https://unimedia.info/ro/news/b5bd54dc8d86b8c2/schimbare-majora-pentru-moldovenii-cu-cetatenie-romana-din-ianuarie-2027-ce-se-intampla-cu-buletinul-si-permisul-de-conducere.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
     "imagine": "https://media.unimedia.info/unimedia/20261210111240/b966aa1c10f14884e762ea2d8acfbb4c75c2b32de524c6ed5cf0302b1e0bf243.png",
     "data": "2026-12-10T10:12:22Z"
-  },
-  {
-    "titlu": "Oameni de știință uciși în Rusia lucrau la o armă experimentală",
-    "rezumat": "Cei doi angajați ai Ministerului Apărării din Rusia uciși într-o explozie la o uzină nucleară au fost identificați drept Dmitry Gorkayev și Ilya Gain. Aceștia erau implicați într-un proiect militar secret încă din 2022.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/sarov-nuclear-explosion-russia-weapons-b3100223.html",
-    "imagine": "https://static.independent.co.uk/2026/12/04/9/57/rosatom.jpeg?trim=0,1,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-10T10:12:22Z"
-  },
-  {
-    "titlu": "Rusia, Arabia Saudită și Australia, cei mai mari exportatori istorici de CO2",
-    "rezumat": "Un studiu recent arată că Rusia, Arabia Saudită și Australia conduc în topul emisiilor istorice de dioxid de carbon exportate la nivel global. Analiza subliniază impactul major al acestor state asupra climei.",
-    "sursa": "Carbon Brief",
-    "regiune": "INT",
-    "link": "https://www.carbonbrief.org/revealed-russia-saudi-arabia-and-australia-are-largest-co2-exporters-of-all-time",
-    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/11/3G186P0.jpg",
-    "data": "2026-12-10T10:12:22Z"
-  },
-  {
-    "titlu": "Noutăți despre politica energetică și climatică din Germania și Europa",
-    "rezumat": "Platforma oferă analize detaliate și informații exclusive privind tranziția verde și deciziile politice din sectorul energetic european. Abonații au acces la strategii esențiale pentru înțelegerea pieței.",
-    "sursa": "Politico Europe",
-    "regiune": "INT",
-    "link": "https://www.politico.eu/politico-pro-energie-klima-am-morgen-newsletter-trial",
-    "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/05/12/Vertical-Cover-EK.png",
-    "data": "2026-12-10T10:12:22Z"
-  },
-  {
-    "titlu": "Scăderea producției Dacia a tras în jos piața auto națională",
-    "rezumat": "Producția de autoturisme din România a înregistrat un declin de aproape 13% în primele 11 luni. Uzina Dacia de la Mioveni a fabricat cu peste 50.000 de unități mai puțin comparativ cu anul anterior.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/scaderea-activitatii-la-dacia-duce-reculul-productiei-nationale-de-masini-la-13_1003648.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/uzina-Dacia-Automobile-Dacia-Mioveni-cAutoContext-1.jpg",
-    "data": "2026-12-10T10:12:22Z"
-  },
-  {
-    "titlu": "Locul în care Rockstar Games a ascuns cea mai rapidă motocicletă din GTA 6",
-    "rezumat": "Jucătorii pot descoperi o nouă motocicletă de performanță în lumea vastă din statul Leonida. Vehiculul rar poate fi găsit în timpul explorării și adăugat în colecție.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/am-gasit-cea-mai-rapida-motocicleta-din-gta-6-si-nu-trebuie-sa-o-cumperi-unde-a-ascuns-o-rockstar-games-si-cum-poti-sa-o-pastrezi-foto",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/cea-mai-rapida-motocicleta-gta-6.jpeg",
-    "data": "2026-12-10T10:12:22Z"
-  },
-  {
-    "titlu": "Viața a patru tineri din Orhei s-a schimbat într-o casă protejată",
-    "rezumat": "Patru tineri care au crescut într-un internat din Orhei își trăiesc visul de a avea un adevărat cămin într-o locuință protejată din Călărași. Aceștia sunt sprijiniți zilnic de asistenții sociali pentru a se integra în societate.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92334/campanie-moldova-1--cheia-spre-acasa--au-inceput-a-saruta-paturile-masa----inca-patru-vieti-schimbate-dupa-plecarea-din-internat",
-    "imagine": "https://storage.moldova1.md/images/bc591540-6406-40b1-b326-ba8a77c836a2.jpg",
-    "data": "2026-12-10T10:12:22Z"
-  },
-  {
-    "titlu": "Directorul general de la Nvidia a acceptat un salariu de un dolar",
-    "rezumat": "Jensen Huang a renunțat la o parte importantă din remunerație și acțiuni la recomandarea consiliului de administrație. Măsura vine în contextul revenirii sale la conducerea companiei americane de semiconductori.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/jensen-huang-nvidia-si-a-redus-salariul-la-1-dolar-si-a-renuntat-la-actiuni-in-valoare-de-189-de-milioane-de-dolari-1922405710572026120523044145",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23044145/1/jensen-huang-audieri-congres-ap1.jpg?width=640",
-    "data": "2026-12-10T10:12:22Z"
-  },
-  {
-    "titlu": "Ultimele știri despre protecția mediului și fenomene naturale globale",
-    "rezumat": "Platforma oferă o sinteză a celor mai importante evenimente legate de ecologie, poluare și dezastre naturale din întreaga lume. Utilizatorii pot afla informații actualizate despre starea planetei.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/sci-tech/natura-si-mediu",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
-    "data": "2026-12-10T10:12:22Z"
-  },
-  {
-    "titlu": "Vladimir Putin susține că ofensiva rusă din Ucraina avansează rapid",
-    "rezumat": "În cadrul unei conferințe de presă, liderul de la Kremlin a declarat că trupele ruse câștigă teren în Ucraina și că ocuparea regiunii Donețk este iminentă. Afirmațiile sunt însă contrazise de autoritățile de la Kiev și experții occidentali.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/externe/putin-conferinta-maraton-armata-rusa-isi-accelereaza-avansul-iar-ucrainenii-se-retrag-cucerirea-intregii-regiuni-donetk-doar-o-chestiune-de-timp-23857458",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8174653-mediafax_foto-dpa_hepta.jpg",
-    "data": "2026-12-10T10:12:22Z"
-  },
-  {
-    "titlu": "William Baeten a revenit pe teren după o pauză de trei luni",
-    "rezumat": "Fotbalistul belgian a semnat în vară cu FC Drita, campioana din Kosovo, după o perioadă mai puțin reușită în Albania. Acesta a revenit în acțiune la noua sa echipă.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/pictorul-lui-gigi-becali-a-revenit-pe-teren-dupa-3-luni-in-care-a-fost-dat-disparut-4650943",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI0JTJGMDgl/MkYzMCUyRjIwNjI5NjZfMjA2Mjk2Nl9G/Q1NCLUxBU0stTElOWi1QTEFZLU9GRi1V/RUZBLUVVUk9QQS1MRUFHVUUtMjlfMDhf/MjAyNC0xLTEuanBnJnc9MTIwMCZoPTYz/MCZ6Yz0xJmhhc2g9YzFlYTE0ZTVlOGUwOWMzYTI4ZTJjNzRhOTRmMWU2Y2M=.thumb.jpg",
-    "data": "2026-12-10T10:12:22Z"
-  },
-  {
-    "titlu": "Statele Unite blochează aderarea României și a altor două state la OCDE",
-    "rezumat": "Washingtonul se opune momentan intrării României, Bulgariei și Croației în Organizația pentru Cooperare și Dezvoltare Economică. Decizia este legată de un conflict comercial în desfășurare cu Uniunea Europeană.",
-    "sursa": "CursDeGuvernare",
-    "regiune": "RO",
-    "link": "https://cursdeguvernare.ro/sua-blocheaza-aderarea-romaniei-bulgariei-si-croatiei-la-ocde-din-cauza-disputei-comerciale-cu-ue.html",
-    "imagine": "https://cdn.cursdeguvernare.ro/wp-content/uploads/2026/12/romania-oecd.jpg",
-    "data": "2026-12-10T10:12:22Z"
-  },
-  {
-    "titlu": "Doi bărbați din Argeș, reținuți pentru furtul a 500 de litri de motorină",
-    "rezumat": "Poliția a reținut doi suspecți în vârstă de 22 și 48 de ani, acuzați că au golit rezervorul unui camion parcat în comuna Bradu. Unul dintre bărbați a comis furtul, în timp ce celălalt a ținut de șase.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/motorina/furt-500-litri-camion-2052732",
-    "imagine": "https://s2.ziareromania.ro/?mmid=1c6f356ade338d4cfb",
-    "data": "2026-12-10T10:12:22Z"
-  },
-  {
-    "titlu": "Nvidia lansează tehnologia Reflex 2 pentru plăcile video RTX",
-    "rezumat": "Nvidia a lansat mult așteptata tehnologie Reflex 2, menită să reducă latența pe toate plăcile grafice GeForce RTX. Noua funcție este disponibilă inițial doar în jocul The Finals.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25728971/STK083_NVIDIA_2_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-10T10:02:54Z"
-  },
-  {
-    "titlu": "Putin le cere liderilor din Franța și Marea Britanie dezmințiri",
-    "rezumat": "Liderul de la Kremlin le-a cerut oficial lui Emmanuel Macron și unui oficial britanic să dezmintă public o presupusă conversație despre Rusia. Cei din Vest au negat anterior existența unui astfel de dialog.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/extern/putin-le-cere-lui-macron-si-burnham-sa-dezminta-personal-conversatiacare-nu-a-avut-loc-675112.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F10%2F675112%2Fputin-le-cere-lui-macron-si-burnham-sa-dezminta-personal-0531fc29.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-10T10:02:54Z"
   }
 ]
