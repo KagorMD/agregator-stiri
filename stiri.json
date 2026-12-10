@@ -1,20 +1,146 @@
 [
   {
+    "titlu": "Parlamentul a votat proiectul privind confiscarea autonomă a bunurilor din infracțiuni",
+    "rezumat": "Proiectul de lege permite statului să confişte bunurile provenite din activități infracționale, chiar și în lipsa unei condamnări penale directe. Măsura a fost adoptată în prima lectură de către parlamentari.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/parlamentul-a-votat-in-prima-lectura-confiscarea-autonoma-a-bunurilor-provenite-din-infractiuni",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b1ab1af0d230_6b1aaa8c83244_55700586893_01f73d66fb_k.webp",
+    "data": "2026-12-10T17:02:21Z"
+  },
+  {
+    "titlu": "Microsoft modifică funcția de căutare din Windows în urma reclamațiilor utilizatorilor",
+    "rezumat": "Noul update pentru Windows 11 elimină interfața bazată pe WebView2 și panoul de previzualizare din bara de sarcini. Schimbarea vine ca răspuns la numeroasele plângeri ale utilizatorilor privind performanța căutării.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Windows_11_Search_update_blank.png",
+    "data": "2026-12-10T17:02:21Z"
+  },
+  {
+    "titlu": "China amenință cu măsuri de retorsiune după noile restricții americane pe cipuri AI",
+    "rezumat": "Ministerul Comerțului din Beijing s-a opus ferm amendamentelor din legea apărării a SUA privind controlul exporturilor de tehnologie. Autoritățile chineze au avertizat că vor reacționa dacă restricțiile asupra cipurilor de inteligență artificială vor fi menținute.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/china-retaliation-ndaa-ai-chip-export-curbs-121026",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/chip-stock.jpg",
+    "data": "2026-12-10T17:02:21Z"
+  },
+  {
+    "titlu": "Stadionul Tineretului din Brașov va fi demolat pentru o arenă de 30 de milioane de euro",
+    "rezumat": "Stadionul istoric din Brașov va fi demolat în lunile următoare. În locul acestuia va fi construită o arenă modernă cu o capacitate de 10.000 de locuri, investiția cifrându-se la 30 de milioane de euro.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/primarul-a-facut-anuntul-un-stadion-istoric-se-demoleaza-pentru-a-face-loc-unei-bijuterii-de-30-000-000-e-4653593",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDEl/MkYwNSUyRjI1MjA4OTNfMjUyMDg5M19X/aGF0c0FwcC1JbWFnZS0yMDI2LTAxLTA1/LWF0LTE1XzU4XzUyLTIuanBlZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTcwZTIy/YjM2MWQzMWFmOThlYjgyYjI1NGZhYTQ2OTVh.thumb.jpg",
+    "data": "2026-12-10T17:02:21Z"
+  },
+  {
+    "titlu": "Apple ar putea bloca aplicațiile pe iPhone dacă plățile ratelor sunt întârziate",
+    "rezumat": "Compania Apple introduce programul „Managed Financing”, prin care telefoanele cumpărate în rate pot intra într-un mod restricționat. Astfel, aplicațiile vor fi dezactivate automat dacă utilizatorii nu își achită la timp ratele lunare.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268735_iPhone_18_Pro_MAX_AKrales_0916.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-10T17:02:21Z"
+  },
+  {
+    "titlu": "Parlamentul israelian votează un nou guvern ce l-ar putea înlocui pe Benjamin Netanyahu",
+    "rezumat": "Parlamentul din Israel urmează să acorde un vot de încredere unui guvern condus de fostul șef al armatei, Gadi Eisenkot. Inițiativa vine după săptămâni de negocieri purtate ca urmare a pierderii majorității parlamentare de către coaliția lui Netanyahu.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/92/97/1200x675_cmsv2_c3ee2af1-2380-57ae-8e5e-4a4ba8221533-10029297.jpg",
+    "data": "2026-12-10T17:02:21Z"
+  },
+  {
+    "titlu": "Tentative de escrocherie de sute de mii de lei anchetate de polițiști",
+    "rezumat": "Poliția a reușit să prevină 54 de escrocherii în ultimele 24 de ore, însă investighează alte trei cazuri cu un prejudiciu total de 800.000 de lei. Printre victime se numără o tânără din Bălți, păcălită să transfere aproape 400.000 de lei.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/9c11628dfa884a6a/au-scapat-de-escroci-in-ultimul-moment-dar-altii-au-pierdut-averi-prejudiciu-de-aproape-800-000-de-lei-in-trei-cazuri-cum-a-fost-convinsa-o-tanara-sa-transfere-399-mii-de-lei.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
+    "imagine": "https://media.unimedia.info/unimedia/20261210181216/1fd36db790a04a988d1c2a0da479f89073294566cdebfca07a19d34021b7d758.png",
+    "data": "2026-12-10T17:02:21Z"
+  },
+  {
+    "titlu": "Platforma SEAP este temporar indisponibilă din cauza unor probleme tehnice",
+    "rezumat": "Autoritatea pentru Digitalizarea României a anunțat că accesul la platforma de achiziții publice este momentan sistat. Echipele de intervenție tehnică lucrează pentru remedierea defecțiunilor și reluarea funcționării în parametri normali.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/accesul-utilizatorilor-la-platforma-sistemului-electronic-de-achizitii-publice-temporar-indisponibil-1922405310002026121823046271",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23046271/1/904846096-1453292483659641-8613429664718280569-n.jpg?width=640",
+    "data": "2026-12-10T17:02:21Z"
+  },
+  {
+    "titlu": "Alegerile din SUA deschid calea pentru noi măsuri privind energia curată",
+    "rezumat": "Victoriile democraților în alegerile locale și statale din SUA oferă noilor lideri mandat pentru a responsabiliza marii poluatori și companiile de utilități. Măsurile vin pe fondul nemulțumirilor publice legate de consumul centrelor de date și creșterea prețurilor la energie.",
+    "sursa": "Yale Environment 360",
+    "regiune": "INT",
+    "link": "https://e360.yale.edu/features/2026-midterm-elections-states-environment",
+    "imagine": "https://yale-threesixty.transforms.svdcdn.com/production/GA-Gov-Win_Getty-HEADER.jpg?w=1200&q=60&auto=format&fit=max&dm=1794485015&s=2335fb6ba4ae5220b22c3a0afa66de0b",
+    "data": "2026-12-10T17:02:21Z"
+  },
+  {
+    "titlu": "Uniunea Europeană amână discuțiile privind bugetul și finanțarea pentru Ucraina",
+    "rezumat": "Uniunea Europeană a amânat negocierile referitoare la bugetul pe termen lung și ajutorul financiar destinat Ucrainei pentru 2027. Decizia a fost luată din cauza imposibilității Spaniei de a participa la negocierile stabilite inițial pentru summitul din decembrie.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/08/reuters_6a90383f-1787836479.jpg?resize=1920%2C1440",
+    "data": "2026-12-10T17:02:21Z"
+  },
+  {
+    "titlu": "Trei persoane din Orhei au fost decorate după ce au salvat doi copii de la înec",
+    "rezumat": "Inspectoratul General pentru Situații de Urgență a premiat un bărbat și doi salvamari pentru curaj. Aceștia și-au riscat viața pentru a interveni și a scoate la suprafață doi băieți prăbușiți sub gheața subțire a unui iaz.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92368/si-au-riscat-propria-viata-pentru-a-salva-doi-copii-trei-persoane-decorate-de-igsu",
+    "imagine": "https://storage.moldova1.md/images/65aa8dd9-75c6-49c5-a932-c18ad7fa6c63.jpg",
+    "data": "2026-12-10T17:02:21Z"
+  },
+  {
+    "titlu": "Mai mulți elevi din satul Scoreni sunt lipsiți de transport școlar gratuit",
+    "rezumat": "Un grup de 18 elevi din raionul Strășeni parcurg zilnic 13 kilometri până la liceu și așteaptă ore întregi în stații din cauza lipsei transportului gratuit. Elevii și părinții solicită sprijinul autorităților locale pentru rezolvarea acestei probleme.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/cbd52dc0251d0843/nevoiti-sa-astepte-cu-orele-in-statie-18-elevi-din-scoreni-nu-beneficiaza-de-transport-scolar-gratuit-ce-spun-autoratatile.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261210171228/594354e2-2c8d-4d05-a3ed-32fde2627ab7.png",
+    "data": "2026-12-10T17:02:21Z"
+  },
+  {
+    "titlu": "Confiscarea autonomă a bunurilor din criminalitatea organizată a trecut de prima lectură",
+    "rezumat": "Parlamentul a votat în prima lectură proiectul de lege privind confiscarea autonomă a bunurilor de proveniență infracțională. Noua reglementare le va permite autorităților să recupereze activele deținute ilegal, chiar și în absența altor forme clasice de confiscare.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/confiscarea-autonoma-a-bunurilor-provenite-din-criminalitatea-organizata-votata-in-prima-lectura",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796918835542-s8lnnqd1nw.png",
+    "data": "2026-12-10T17:02:21Z"
+  },
+  {
+    "titlu": "Construcția unui centru de date Nscale pentru Anthropic a fost oprită",
+    "rezumat": "Compania Nscale a sistat lucrările la centrul de date destinat firmei Anthropic, pe fondul măsurilor de austeritate adoptate de Nvidia. Proiectul este afectat de restrângerea bugetară și reevaluarea investițiilor în infrastructură tehnologică.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308533876.jpeg?resize=1200,800",
+    "data": "2026-12-10T17:02:21Z"
+  },
+  {
+    "titlu": "Misiunea Artemis pregătește revenirea astronauților pe suprafața Lunii",
+    "rezumat": "În cadrul programului Artemis, NASA a testat intens navele spațiale în vederea pregătirii noilor misiuni cu echipaj uman. Obiectivul principal rămâne trimiterea astronauților pe suprafața Lunii pentru prima dată după mai multe decenii.",
+    "sursa": "New Scientist",
+    "regiune": "INT",
+    "link": "https://www.newscientist.com/article/2598126-humans-ventured-further-than-ever-from-earth-in-2026",
+    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_292307245.jpg",
+    "data": "2026-12-10T17:02:21Z"
+  },
+  {
     "titlu": "Marea Britanie blochează vizele pentru cetățenii din Eritreea care refuză primirea deportaților",
     "rezumat": "Marea Britanie a suspendat acordarea vizelor de vizitator pentru cetățenii din Eritreea, după ce această țară a refuzat să își reprimească deportații. Ministrul britanic de Interne, Shabana Mahmood, a declarat că măsura este un avertisment și pentru alte state care refuză cooperarea în materie de repatriere.",
     "sursa": "Al Jazeera",
     "regiune": "INT",
     "link": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees",
     "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1ac58b02-1796916619.jpg?resize=1920%2C1440",
-    "data": "2026-12-10T16:53:15Z"
-  },
-  {
-    "titlu": "Cum își extind neo-legionarii rețeaua de adepți prin muzică și cluburi de luptă",
-    "rezumat": "O investigație arată modul în care mișcările de extremă dreaptă folosesc muzica rock naționalistă și black metalul neo-nazist pentru a atrage tineri în sălile de antrenament Radical Fight Club. Rețeaua își extinde influența din Transilvania până la Chișinău, promovând mesaje violente și neo-legionare.",
-    "sursa": "Context.ro",
-    "regiune": "RO",
-    "link": "https://context.ro/cum-racoleaza-prin-muzica-extremistii-neo-legionari-noi-adepti-pentru-radical-fight-club-din-transilvania-pana-la-chisinau-episodul-3-anturajul-radical-locul-unde-rock-ul-nationalist",
-    "imagine": "https://context.ro/wp-content/uploads/2026/11/website-covers-3.jpg",
     "data": "2026-12-10T16:53:15Z"
   },
   {
@@ -6172,131 +6298,5 @@
     "link": "https://start-up.ro/bcr-este-prima-banca-din-romania-care-suporta-plati-cu-samsung-pay",
     "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39519/image-39519-760x400-00-65.jpg?v=1796808027",
     "data": "2026-12-10T08:42:18Z"
-  },
-  {
-    "titlu": "Alexandru Golban: „De ce a trebuit să renunț la visul meu?”",
-    "rezumat": "Fostul atacant al naționalei Moldovei, Alexandru Golban, vorbește deschis într-un interviu despre provocările carierei sale. El povestește cum a depășit criticile dure și lipsa de tehnică prin multă muncă.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/aleksandr-golban-dazhe-kogda-ia-zabival",
-    "imagine": "https://moldfootball.com/upfiles/info_line/fca295df00bc385d85bc51b19c60770374714435.jpg",
-    "data": "2026-12-10T08:42:18Z"
-  },
-  {
-    "titlu": "Nvidia i-a redus simbolic salariul directorului general Jensen Huang",
-    "rezumat": "Compania Nvidia a scăzut remunerația anuală a directorului Jensen Huang la doar un dolar. Măsura are un caracter pur simbolic, având în vedere că averea acestuia este estimată la miliarde de dolari.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/nvidia-i-a-redus-salariu-lui-jensen-huang-de-la-15-milioane-de-dolari-la-un-dolar",
-    "imagine": "https://www.datocms-assets.com/43475/1794667809-ap-jensen-huang.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-10T08:42:18Z"
-  },
-  {
-    "titlu": "Programul complet și rezultatele meciurilor din SuperLiga 2026-2027",
-    "rezumat": "Suporterii pot urmări calendarul complet al meciurilor din sezonul 2026-2027 al SuperLigii. Platforma oferă actualizări în timp real privind rezultatele etapelor și modificările din clasament.",
-    "sursa": "Gazeta Sporturilor",
-    "regiune": "RO",
-    "link": "https://www.gsp.ro/rezultate-live/campionat/meciuri/18",
-    "imagine": "https://sportal365images.com/process/smp-images-production/sports-data-statscore-rsmg-v2/11082026/5f2254b3-fb47-42df-b234-9e0c094031aa.png?operations=fit(70:70)",
-    "data": "2026-12-10T08:42:18Z"
-  },
-  {
-    "titlu": "Fondatorul care a vândut Fig către Amazon obține 41 de milioane",
-    "rezumat": "Startup-ul condus de fondatorul Hercules a atras o finanțare importantă pentru a dezvolta aplicații personalizate prin inteligență artificială. Compania își propune să ajute firmele să înlocuiască software-ul tradițional.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/hercules-founders.jpg?resize=1200,800",
-    "data": "2026-12-10T08:42:18Z"
-  },
-  {
-    "titlu": "Declinul demografic al României continuă: spor negativ și populație în scădere",
-    "rezumat": "Populația României a scăzut ușor la începutul anului 2026, principala cauză fiind sporul natural negativ. Această criză demografică de durată pune o presiune tot mai mare pe sistemul de pensii și pe piața muncii.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/criza-populatie-romania-prabusire-demografica-de-34-de-ani-sporul-natural-a-ramas-negativ-si-in-octombrie-2026-cati-batrani-sunt-in-romania-presiune-pe-sistemul-de-pensii-si-pe-piata-muncii-da_1003585.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/populatie-romania-4354678.jpg",
-    "data": "2026-12-10T08:33:13Z"
-  },
-  {
-    "titlu": "Brazilia investește masiv într-un supercomputer de ultimă generație pentru inteligența artificială",
-    "rezumat": "Două noi proiecte majore au fost inițiate pentru a crește considerabil capacitatea de supercomputing a țării. Inițiativa vizează dezvoltarea tehnologiilor de inteligență artificială create pe plan intern.",
-    "sursa": "IEEE Spectrum",
-    "regiune": "INT",
-    "link": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
-    "imagine": "https://spectrum.ieee.org/media-library/president-lula-of-brazil-holding-up-a-miniature-model-of-a-supercomputer.jpg?id=68840224&width=1200&height=600&coordinates=0%2C296%2C0%2C731",
-    "data": "2026-12-10T08:33:13Z"
-  },
-  {
-    "titlu": "Gerul revine în România după cinci ierni blânde",
-    "rezumat": "Meteorologii avertizează că o masă de aer rece va aduce temperaturi scăzute în perioada următoare. Șefa ANM nu exclude episoade de ger sever cu valori sub minus 20 de grade Celsius în ianuarie și februarie.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/meteo/dupa-cinci-ierni-neobisnuit-de-calde-gerul-revine-2577959.html",
-    "imagine": "https://cdn.adh.reperio.news/image-8/8051ad07-4168-4e60-bdec-89a7be2da575/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-10T08:33:13Z"
-  },
-  {
-    "titlu": "Grindeanu: O parte din fondurile PNRR ar putea fi direcționate spre deficit",
-    "rezumat": "Sorin Grindeanu susține că România riscă să piardă o sumă importantă din cererile de plată 5 și 6 ale PNRR. O parte semnificativă din acești bani ar putea merge direct către acoperirea deficitului bugetar.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/politic/grindeanu-romania-va-primi-din-cererile-5-si-6-din-pnrr-doar-42-mld-restul-sumei-merge-direct-in-deficit-675092.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F10%2F675092%2Ffotojet-2026-12-10t093335-522-4ad9d51a.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-10T08:33:13Z"
-  },
-  {
-    "titlu": "Românii sunt împărțiți în privința exportului de gaze din Marea Neagră către Republica Moldova",
-    "rezumat": "Un nou barometru arată că peste jumătate dintre români susțin vânzarea de gaze către Chișinău începând din 2027. În același timp, peste 41% dintre cetățeni se opun acestei măsuri energetice.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/gazele-din-marea-neagra-impart-romania-peste-40-din-vecini-se-opun-vanzarii-catre-republica-moldova",
-    "imagine": "https://bani.md/wp-content/uploads/2025/11/gaz.jpg",
-    "data": "2026-12-10T08:33:13Z"
-  },
-  {
-    "titlu": "Uncip microscopic revoluționează optica prin generarea de culori multiple",
-    "rezumat": "Cercetătorii au dezvoltat un dispozitiv miniatural capabil să transforme lumina laser într-o gamă largă de culori noi. Această inovație depășește obstacole tehnice vechi și promite dispozitive fotonice mult mai puternice.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/new-chip-unlocks-color-conversion.webp",
-    "data": "2026-12-10T08:33:13Z"
-  },
-  {
-    "titlu": "Declarații controversate la Târgul Gaudeamus: Elogii aduse mișcării legionare",
-    "rezumat": "Europarlamentarul Diana Șoșoacă a făcut afirmații pro-legionare în cadrul unei lansări de carte de la Târgul Gaudeamus. Evenimentul a fost organizat sub egida postului public de radio.",
-    "sursa": "PressOne",
-    "regiune": "RO",
-    "link": "https://pressone.ro/lansare-de-carte-cu-elogii-aduse-extremistilor-la-gaudeamus-diana-sosoaca-ar-fi-bine-sa-fim-legionari",
-    "imagine": "https://img.pressone.ro/ZE3ZtkaJSi11PvcAQ8Bk5KEJwps=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F06190831%2FUntitled-Design-6.png",
-    "data": "2026-12-10T08:33:13Z"
-  },
-  {
-    "titlu": "O nouă etapă în cercetarea originii vieții pe Pământ",
-    "rezumat": "Studiul interdisciplinar privind apariția primelor forme de viață traversează o perioadă de transformare profundă. O serie specială de articole analizează cele mai recente teorii și descoperiri științifice din domeniu.",
-    "sursa": "Quanta Magazine",
-    "regiune": "INT",
-    "link": "https://www.quantamagazine.org/a-new-era-for-the-dawn-of-life-20261112",
-    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/11/OriginsOfLife-Ads-Social.jpg",
-    "data": "2026-12-10T08:33:13Z"
-  },
-  {
-    "titlu": "Cele mai apreciate jocuri video ale anului 2026 dominate de lansarea GTA VI",
-    "rezumat": "Industria de gaming a marcat un moment istoric prin mult așteptata lansare a titlului Grand Theft Auto VI de la Rockstar Games. Anul 2026 s-a remarcat însă printr-o gamă variată de producții de top pentru pasionații de jocuri.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/top-10-cele-mai-bune-jocuri-video-din-2026-gta-vi-domina-clasamentul-dar-anul-acesta-a-avut-mult-mai-multe-de-oferit-gamerilor",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Neon-Crime-Claws-and-Fog.png",
-    "data": "2026-12-10T08:33:13Z"
-  },
-  {
-    "titlu": "Clubul Zimbru Chișinău riscă desființarea după o decizie nefavorabilă la TAS",
-    "rezumat": "Gruparea sportivă a anunțat că trebuie să achite despăgubiri de peste un milion de euro în cazul fotbalistului Donny van Iperen. Această sancțiune pune sub semnul întrebării viitorul și existența clubului.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/zimbru-trebuie-sa-achite-peste-1-milion",
-    "imagine": "https://moldfootball.com/upfiles/info_line/c34b94bb35acde7ed0df9248338bc79d37797782.jpg",
-    "data": "2026-12-10T08:33:13Z"
   }
 ]
