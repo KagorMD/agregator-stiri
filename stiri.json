@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Reguli stricte stabilite de NASA pentru utilizarea mărcii",
+    "rezumat": "NASA a publicat ghiduri oficiale clare referitoare la folosirea mărcii, a produselor promoționale și a materialelor media. Aceste norme au rolul de a asigura o reprezentare corectă a agenției.",
+    "sursa": "NASA News",
+    "regiune": "INT",
+    "link": "https://www.nasa.gov/nasa-brand-center",
+    "imagine": "https://www.nasa.gov/wp-content/uploads/2023/07/lrc-2016-h1-p-meatball-092805.jpg",
+    "data": "2026-12-10T14:22:38Z"
+  },
+  {
+    "titlu": "Meciuri importante la Campionatul European de handbal feminin",
+    "rezumat": "Campionatul European de handbal feminin aduce confruntări interesante, precum Ungaria - Spania și Muntenegru - Norvegia. Competiția este transmisă în mod exclusiv pe platforma VOYO.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/handbal/ungaria-spania-si-muntenegru-norvegia-in-grupa-romaniei-de-la-ehf-euro-2026-live-pe-voyo.html",
+    "imagine": "https://www.sport.ro/img/2026/12/10/093114/apollonia-szmolek-imago1086911062h-9.jpg?fm=jpg&q=80&fit=crop&crop=6472%2C3641%2C0%2C674&w=1280",
+    "data": "2026-12-10T14:22:38Z"
+  },
+  {
+    "titlu": "Operațiune de căutare a unui tigru evadat în India",
+    "rezumat": "Autoritățile din sudul Indiei continuă căutările pentru un tigru în vârstă de 12 ani evadat dintr-o grădină zoologică. La misiune participă echipe dotate cu drone, utilaje speciale și elefanți dresați.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/10/camera-trap-captures-escaped-tiger-as-search-enters-sixth-day-in-india",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/89/33/1200x675_cmsv2_4185d0e4-21cd-5235-9c6c-5a9af8cbf0f5-10028933.jpg",
+    "data": "2026-12-10T14:22:38Z"
+  },
+  {
+    "titlu": "Marea Britanie suspendează acordarea vizelor pentru cetățenii din Eritreea",
+    "rezumat": "Guvernul britanic a impus o interdicție totală privind vizele pentru cetățenii eritreeni. Măsura a fost luată ca reacție la refuzul autorităților din Eritreea de a-și primi înapoi infractorii și solicitanții de azil respinși.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/articles/cw772ynrdl03o",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/30fe/live/86c32970-f489-11f1-82ed-d7a9ea026b70.png",
+    "data": "2026-12-10T14:22:38Z"
+  },
+  {
+    "titlu": "O nouă ediție satirică Recorder despre justiție și fapte fără acoperire",
+    "rezumat": "Cel mai recent episod al seriei semnate de Mihai Radu analizează cazurile în care faptele penale se prescriu. Prezentatorul ironizează situațiile absurde din sistemul juridic românesc.",
+    "sursa": "Recorder",
+    "regiune": "RO",
+    "link": "https://recorder.ro/ce-ne-enerveaza-68-cum-a-furat-olguta-craciunul",
+    "imagine": "https://recorder.ro/wp-content/uploads/2026/12/Thumb_CNE68-1.jpg",
+    "data": "2026-12-10T14:22:38Z"
+  },
+  {
+    "titlu": "Testarea noilor ochelari inteligenți cu inteligență artificială de la Google",
+    "rezumat": "Noile gogle smart realizate în colaborare cu Warby Parker și Gentle Monster aduc îmbunătățiri prin integrarea asistentului Gemini. Competiția pe piața ochelarilor inteligenți rămâne totuși extrem de disputată.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268879_Android_XR_glasses_AKrales_0336.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-10T14:22:38Z"
+  },
+  {
+    "titlu": "UEFA schimbă formatul preliminariilor pentru Campionatul European U21",
+    "rezumat": "Comitetul Executiv al UEFA a aprobat un nou format pentru preliminariile EURO U21, care va fi aplicat începând cu ediția din 2029. Schimbarea va influența direct parcursul selecționatei Moldovei.",
+    "sursa": "Moldfootball",
+    "regiune": "MD",
+    "link": "https://moldfootball.com/ru/news/uefa-izmenil-format-otbora-na-evro-u21-c",
+    "imagine": "https://moldfootball.com/upfiles/info_line/ca38f9dfcf9e21322b07132305add78755651648.png",
+    "data": "2026-12-10T14:22:38Z"
+  },
+  {
+    "titlu": "Aplicația RO Wallet va fi disponibilă gratuit din 2027",
+    "rezumat": "Ministerul Afacerilor Interne a anunțat lansarea aplicației RO Wallet pentru data de 14 ianuarie 2027. Aceasta va permite românilor să acceseze documentele oficiale în format digital direct de pe telefon.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/ro-wallet/portofel-digital-european-lansare-14-ianuarie-2027-2052822",
+    "imagine": "https://s2.ziareromania.ro/?mmid=0fae656b3ddf86f3a8",
+    "data": "2026-12-10T14:22:38Z"
+  },
+  {
+    "titlu": "Scădere abruptă a acțiunilor Birkenstock după estimări financiare slabe",
+    "rezumat": "Producătorul de încălțăminte anticipează o stagnare a vânzărilor pe piața din America. Cererea scăzută din Statele Unite a lăsat compania cu stocuri excedentare de saboți Boston.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/birkenstock-stock-tumbles-slower-revenue-growth-forecast-121026",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/birthkenstock-store.jpg",
+    "data": "2026-12-10T14:22:38Z"
+  },
+  {
+    "titlu": "Evoluția salariilor și a prețurilor în Republica Moldova",
+    "rezumat": "Deputatul Radu Marian susține că salariul mediu din Republica Moldova s-a dublat între 2021 și 2026. Acesta afirmă că majorările salariale au depășit rata inflației cumulate din aceeași perioadă.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/salarii-dublate-preturi-mai-mari-cu-80-aritmetica-bunastarii-prezentata-de-radu-marian",
+    "imagine": "https://bani.md/wp-content/uploads/2025/07/marian.jpg",
+    "data": "2026-12-10T14:22:38Z"
+  },
+  {
+    "titlu": "Autorizație de construire emisă pentru tronsonul Boița-Cornetu",
+    "rezumat": "Ministerul Transporturilor a eliberat autorizația pentru secțiunea Boița-Cornetu de pe Autostrada Sibiu-Pitești. Proiectul prevede construirea a șapte tuneluri rutiere de amploare.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/autostrada-sibiu-pitesti-autorizatie-construire-sectiunea-boita-cornetu-21087085",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/stefan-ovidiu-popa.jpg",
+    "data": "2026-12-10T14:22:38Z"
+  },
+  {
+    "titlu": "Noi restricții legislative pentru șoferii aflați la început de drum",
+    "rezumat": "Un proiect legislativ propune reguli mai stricte pentru șoferii începători în primii doi ani de la obținerea permisului. Aceștia vor trebui să țină cont de raportul dintre puterea motorului și masa mașinii.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/restrictii-pentru-soferii-incepatori-in-primii-doi-ani-de-permis-cum-vor-putea-afla-daca-au-dreptul-sa-conduca-masina-familiei-1924402010002026121623045884",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23045884/1/noi-reguli-pentru-incepatori.jpg?width=640",
+    "data": "2026-12-10T14:22:38Z"
+  },
+  {
+    "titlu": "Ginette Kolinka, supraviețuitoare a lagărului de la Auschwitz, a decedat",
+    "rezumat": "Deportată în 1944, Ginette Kolinka a supraviețuit Holocaustului și a vorbit deschis despre experiențele sale abia după zeci de ani. Ea a dedicat o mare parte din viață educării tinerelor generații despre crimele din trecut.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/10/auschwitz-birkenau-survivor-holocaust-remembrance-ginette-kolinka-dies",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/76/47/1200x675_cmsv2_91858a3f-4688-5a23-aa99-503d5e0761ae-10027647.jpg",
+    "data": "2026-12-10T14:22:38Z"
+  },
+  {
+    "titlu": "Trei minori implicați într-un canal de Telegram cu amenințări școlare",
+    "rezumat": "Poliția a identificat trei minori care administrau un canal de Telegram folosit pentru amenințări la adresa școlilor. Autoritățile au stabilit că aceștia au fost atrași involuntar în schemă, principalul suspect fiind localizat în Ucraina.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/09282e92b711ea4c/cine-se-afla-in-spatele-canalului-de-telegram-cu-amenintari-la-adresa-scolilor-si-elevilor-trei-minori-atrasi-involuntar-in-schema-noi-detalii-de-la-politie.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
+    "imagine": "https://media.unimedia.info/unimedia/20261210151232/f15d91d47775e67c0cfc8d662b0b2856668d2eec2db8b258e579fb46ae75db8b.jpg",
+    "data": "2026-12-10T14:22:38Z"
+  },
+  {
+    "titlu": "Ghana poate obține venituri importante din reducerea defrișărilor",
+    "rezumat": "Statul african are potențialul de a genera fonduri substanțiale prin intermediul reducerilor certificate ale defrișărilor. Anunțul vine din rapoarte recente privind conservarea mediului și științele ecologice.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10051236/3840px-An_African_Elephant_at_the_Mole_National_Park_in_Northern_Ghana-scaled.jpg",
+    "data": "2026-12-10T14:22:38Z"
+  },
+  {
     "titlu": "Jurnalul matinal CBS News disponibil pe platformele digitale",
     "rezumat": "Errol Barnett prezintă știrile dimineții la CBS News în fiecare zi lucrătoare. Emisiunea este transmisă gratuit pe toate platformele și în aplicația dedicată.",
     "sursa": "CBS News World",
@@ -33,15 +168,6 @@
     "regiune": "INT",
     "link": "https://spectrum.ieee.org/direct-to-device-satellite-airship",
     "imagine": "https://spectrum.ieee.org/media-library/3d-rendering-of-a-tennis-court-sized-satellite-in-low-earth-orbit.jpg?id=68889554&width=1200&height=600&coordinates=0%2C486%2C0%2C54",
-    "data": "2026-12-10T14:12:48Z"
-  },
-  {
-    "titlu": "Moldova și Franța își intensifică parteneriatul economic în energie și infrastructură",
-    "rezumat": "Republica Moldova și Franța analizează extinderea colaborării bilaterale în domenii-cheie precum energia, transporturile și agricultura. Discuțiile au vizat atragerea de noi investiții cu sprijinul Agenției Franceze de Dezvoltare.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/energie-transport-si-irigare-moldova-si-franta-discuta-extinderea-cooperarii-economice-si-atragerea-investitiilor",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/932700718_1476487777247961_2809085829482725773_n.jpg",
     "data": "2026-12-10T14:12:48Z"
   },
   {
@@ -99,30 +225,12 @@
     "data": "2026-12-10T14:12:48Z"
   },
   {
-    "titlu": "Ghana poate obține fonduri majore din reducerea defrișărilor",
-    "rezumat": "Statul african are oportunitatea de a câștiga sume importante prin atestarea oficială a scăderii nivelului de defrișare. Inițiativa face parte din eforturile globale de conservare a mediului înconjurător.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10051236/3840px-An_African_Elephant_at_the_Mole_National_Park_in_Northern_Ghana-scaled.jpg",
-    "data": "2026-12-10T14:12:48Z"
-  },
-  {
     "titlu": "Guvernul României oferă clarificări privind parcursul aderării la OCDE",
     "rezumat": "Executivul a anunțat finalizarea evaluărilor tehnice în majoritatea comitetelor Organizației pentru Cooperare și Dezvoltare Economică. Negocierile continuă pentru obținerea consensului în comitetul comercial.",
     "sursa": "Mediafax",
     "regiune": "RO",
     "link": "https://www.mediafax.ro/politic/guvernul-reactioneaza-dupa-informatiile-privind-blocarea-aderarii-romaniei-la-ocde-ce-spune-despre-negocierile-cu-sua-23857711",
     "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/7824686-mediafax_foto-alexandru_dobre-1-scaled.jpg",
-    "data": "2026-12-10T14:12:48Z"
-  },
-  {
-    "titlu": "Noile reglementări legislative privind autorizațiile de mediu și energie",
-    "rezumat": "Legea americană recentă privind locurile de muncă își propune reducerea birocrației administrative. Cu toate acestea, efectele pe termen lung asupra sectorului energetic și ecologic rămân de urmărit.",
-    "sursa": "Inside Climate News",
-    "regiune": "INT",
-    "link": "https://insideclimatenews.org/news/10122026/inside-clean-energy-bipartisan-american-affordability-and-jobs-act",
-    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2308123502.jpg",
     "data": "2026-12-10T14:12:48Z"
   },
   {
@@ -6189,114 +6297,6 @@
     "regiune": "RO",
     "link": "https://stiintasitehnica.com/telescopul-roman-al-nasa-isi-deschide-ochii-spre-minunile-nesfarsite-ale-galaxiei",
     "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg",
-    "data": "2026-12-09T19:03:02Z"
-  },
-  {
-    "titlu": "Liderii israelieni ar putea fi judecați pentru genocid în Gaza",
-    "rezumat": "Navi Pillay, care a condus o anchetă ONU privind conflictul din Gaza, susține că oficialii de rang înalt responsabili vor fi trași la răspundere. Aceasta se declară aproape sigură că liderii israelieni vor ajunge în fața instanței.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b198a23-1796835875.jpg?resize=1920%2C1440",
-    "data": "2026-12-09T19:03:02Z"
-  },
-  {
-    "titlu": "Analfabetismul funcțional, o provocare majoră pentru școala din Moldova",
-    "rezumat": "Deși rata de alfabetizare formală este aproape de 100% în Republica Moldova, testele internaționale arată probleme grave în rândul elevilor. Aproximativ jumătate dintre tineri se situează sub nivelul minim de competență la matematică.",
-    "sursa": "Diez.md",
-    "regiune": "MD",
-    "link": "https://diez.md/2026/11/16/cum-am-putea-reduce-analfabetismul-functional-printre-elevii-din-moldova-si-ce-ar-putea-schimba-profesorii-in-modul-in-care-se-preda-la-scoala",
-    "imagine": "https://diez.md/wp-content/uploads/2026/03/Clasa-scoala.jpg",
-    "data": "2026-12-09T19:03:02Z"
-  },
-  {
-    "titlu": "Cimitirele rămân spații verzi doar în documentele oficiale",
-    "rezumat": "Autoritățile mențin o contradicție legislativă prin care cimitirele sunt clasificate drept spații verzi doar pe hârtie. Această situație generează probleme de urbanism și afectează gestionarea mediului urban.",
-    "sursa": "Green Report",
-    "regiune": "RO",
-    "link": "https://green-report.ro/cimitirele-sunt-spatii-verzi-doar-pe-hartie-cum-perpetueaza-autoritatile-o-contradictie-legala",
-    "imagine": "https://green-report.ro/wp-content/uploads/2026/01/cimitero-kerepesi.jpg",
-    "data": "2026-12-09T19:03:02Z"
-  },
-  {
-    "titlu": "Primele imagini surprinse de telescopul Nancy Grace Roman",
-    "rezumat": "Telescopul spațial Nancy Grace Roman a publicat primele sale imagini științifice. Fotografiile oferă detalii uimitoare și în premieră atât despre universul apropiat, cât și despre cel îndepărtat.",
-    "sursa": "New Scientist",
-    "regiune": "INT",
-    "link": "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images",
-    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323445540.jpg",
-    "data": "2026-12-09T19:03:02Z"
-  },
-  {
-    "titlu": "Expunerea la substanțe chimice poate modifica comportamentul peștilor",
-    "rezumat": "Un studiu recent arată că factorii de mediu și poluarea chimică pot schimba trăsăturile de personalitate ale peștilor de acvariu. Cercetarea subliniază impactul nefast pe care poluanții îl au asupra faunei acvatice.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/short-article/2026/12/chemical-exposure-can-change-a-zebrafishs-personality-study-finds",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09184754/Zebrafish_26436913602.jpg",
-    "data": "2026-12-09T19:03:02Z"
-  },
-  {
-    "titlu": "Vicepreședintele Curții de Conturi și armata sa de consilieri",
-    "rezumat": "Ion Mocioalcă, numit la conducerea Curții de Conturi în 2023, are în subordine cel puțin zece consilieri în cabinetul său. Ancheta jurnalistică scoate în evidență structurile supradimensionate din cadrul instituției.",
-    "sursa": "Context.ro",
-    "regiune": "RO",
-    "link": "https://context.ro/gruparile-sinecuriste-de-la-curtea-de-conturi-ep-1-baronul-ion-mocioalca-si-cei-zece-consilieri-ai-sai",
-    "imagine": "https://context.ro/wp-content/uploads/2026/11/Untitled-1200-x-800-px-6.png",
-    "data": "2026-12-09T19:03:02Z"
-  },
-  {
-    "titlu": "CFR Cluj, sancționată dur de Federația Română de Fotbal",
-    "rezumat": "Gruparea din Gruia a primit o penalizare drastică din partea FRF, fiind depunctată cu 11 puncte. Decizia are un impact major asupra clasamentului din Superligă.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/ce-decizie-va-lua-cfr-cluj-proaspat-depunctata-de-frf-cu-11-puncte.html",
-    "imagine": "https://www.sport.ro/img/2025/10/01/113657/ioan-varga.jpg?fm=jpg&q=80&fit=crop&crop=1200%2C675%2C0%2C100&w=1280",
-    "data": "2026-12-09T19:03:02Z"
-  },
-  {
-    "titlu": "Dispozitivul care transformă telefonul într-o consolă portabilă",
-    "rezumat": "GXTrust a lansat un nou controller wireless compatibil cu dispozitivele iPhone și Android. Accesoriul permite fixarea telefonului între două mânere ergonomice pentru o experiență de gaming îmbunătățită.",
-    "sursa": "Zona IT",
-    "regiune": "RO",
-    "link": "https://zonait.ro/gxtrust-rovix-controller-telefon-smartphone",
-    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/gxtrust-rovix-main.jpg",
-    "data": "2026-12-09T19:03:02Z"
-  },
-  {
-    "titlu": "Radio Europa Liberă împlinește 75 de ani de la înființare",
-    "rezumat": "O expoziție de fotografii de arhivă marchează trei sferturi de secol de emisie neîntreruptă a postului de radio. Instituția a fost martora unor momente istorice majore, de la Războiul Rece până în prezent.",
-    "sursa": "Europa Liberă România",
-    "regiune": "RO",
-    "link": "https://romania.europalibera.org/a/rferl-radio-free-europe-75-years-history-photos/33463136.html",
-    "imagine": "https://gdb.rferl.org/fb74e0f1-6514-40be-190b-08ddb85f8d7b_cx0_cy13_cw0_w1200_h630.jpg",
-    "data": "2026-12-09T19:03:02Z"
-  },
-  {
-    "titlu": "România a primit avizul UE pentru fonduri de apărare",
-    "rezumat": "Comisia Europeană a aprobat prima cerere de plată pentru România în cadrul programului SAFE, în valoare de 1,2 miliarde de euro. Banii vor fi direcționați către proiecte de apărare și infrastructură strategică, inclusiv Autostrada Moldovei.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/romania-a-primit-din-partea-comisiei-europene-avizul-pentru-prima-cerere-de-plata-din-cadrul-safe-de-12-miliarde-de-euro_1003507.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/Nazare-1.jpg",
-    "data": "2026-12-09T19:03:02Z"
-  },
-  {
-    "titlu": "Egiptul investește masiv în extinderea porturilor maritime",
-    "rezumat": "Autoritățile din Cairo derulează proiecte majore de infrastructură pentru a atrage giganții globali ai transportului maritim. Obiectivul este valorificarea poziției strategice a țării între Asia, Africa și Europa.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/09/egypt-steps-up-port-expansion-with-international-investment-in-bid-to-become-a-regional-lo",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/67/53/1200x675_cmsv2_9d613d63-0765-595b-9655-73911e99686c-10026753.jpg",
-    "data": "2026-12-09T19:03:02Z"
-  },
-  {
-    "titlu": "Doi tineri moldoveni, reținuți în Albania în timpul unor proteste",
-    "rezumat": "Doi cetățeni din Republica Moldova au fost reținuți la Tirana în urma unor manifestații antiguvernamentale violente. În timpul protestelor, mai mulți polițiști au fost răniți, iar zeci de participanți sunt cercetați de autorități.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/video-doi-tineri-din-republica-moldova-retinuti-in-albania-in-urma-protestelor-antiguvernamentale",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/proteste.png",
     "data": "2026-12-09T19:03:02Z"
   }
 ]
