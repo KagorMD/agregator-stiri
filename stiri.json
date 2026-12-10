@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Angajat Google de 14 ani a demisionat în semn de protest",
+    "rezumat": "Jeff Klingner, care a lucrat în principal în echipa Google Translate, și-a dat demisia în solidaritate cu un coleg. El a acuzat gigantul tehnologic că ia parte la o cursă nebunească.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/google-resignation-jeff-klingner-ai-rsi-2026-12",
+    "imagine": "https://i.insider.com/6b1ada70b54e5809c74e0c5b?width=1200&format=jpeg",
+    "data": "2026-12-10T18:54:59Z"
+  },
+  {
+    "titlu": "Canada își va înființa propriul serviciu de spionaj extern",
+    "rezumat": "Premierul canadian a anunțat lansarea unei noi agenții de informații externe. Măsura are rolul de a îmbunătăți diplomația și comerțul, ajutând țara să își determine singură destinul.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ae33aa5cf-1796924218.jpg?resize=1920%2C1440",
+    "data": "2026-12-10T18:54:59Z"
+  },
+  {
+    "titlu": "Rezultate bune la evaluarea competențelor digitale pentru elevii moldoveni",
+    "rezumat": "Aproape nouă din zece elevi de clasa a XII-a și peste jumătate dintre cei de clasa a IX-a au obținut calificativul avansat. Testarea a fost organizată de Ministerul Educației de la Chișinău.",
+    "sursa": "Diez.md",
+    "regiune": "MD",
+    "link": "https://diez.md/2026/12/10/cat-de-bine-prietenesc-elevii-moldoveni-cu-tehnologia-au-fost-publicate-rezultatele-evaluarii-competentelor-digitale",
+    "imagine": "https://diez.md/wp-content/uploads/2026/12/590853470_1163825592598644_4649854432435886088_n-e1796894576997.jpg",
+    "data": "2026-12-10T18:54:59Z"
+  },
+  {
+    "titlu": "Nicușor Dan: Prezența trupelor americane depinde exclusiv de Washington",
+    "rezumat": "Președintele României a declarat că autoritățile de la București au făcut toate demersurile necesare pentru menținerea trupelor SUA. Totuși, decizia finală aparține în totalitate administrației americane.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/decizia-este-strict-la-administratia-americana-2578166.html",
+    "imagine": "https://cdn.adh.reperio.news/image-b/bc8d89d4-a2ed-4db9-bacd-4eee35262c55/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-10T18:54:59Z"
+  },
+  {
+    "titlu": "Inflația din Statele Unite s-a menținut la un nivel ridicat",
+    "rezumat": "Indicele prețurilor de consum din SUA a rămăs ridicat în noiembrie, deși prețul benzinei a scăzut. Situația continuă să pună presiune pe consumatori și pe politica Rezervei Federale.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/inflatia-din-sua-a-ramas-ridicata-in-luna-noiembrie-desi-benzina-s-a-ieftinit_1003886.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/04/exxon-benzinarie-45676859403.jpg",
+    "data": "2026-12-10T18:54:59Z"
+  },
+  {
+    "titlu": "Universitatea Craiova s-a calificat în primăvara europeană din Conference League",
+    "rezumat": "Gruparea din Bănie s-a impus cu 3-0 pe terenul celor de la Kairat Almatî. În urma acestui succes categoric obținut în Kazahstan, oltenii și-au asigurat prezența în faza următoare a competiției.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/sport/universitatea-craiova-a-castigat-categoric-in-kazahstan-in-conference-league-si-s-a-calificat-in-primavara-europeana-23857814",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8169223-mediafax_foto-remus_badea-scaled.jpg",
+    "data": "2026-12-10T18:54:59Z"
+  },
+  {
+    "titlu": "Guvernul recunoaște nemulțumirea cetățenilor legată de facturile mari",
+    "rezumat": "Autoritățile de la Chișinău înțeleg îngrijorarea oamenilor privind costurile ridicate la energie pentru luna noiembrie. La începutul săptămânii viitoare vor fi anunțate familiile care vor beneficia de compensații.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/8a6d3286d44a3889/buzu-despre-facturile-pentru-noiembrie-impartasim-anxietatea-cetatenilor-cand-vor-afla-oamenii-daca-primesc-compensatii.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261210201236/434c62f1-a6da-4b2c-b8ba-13e66d26b739.png",
+    "data": "2026-12-10T18:54:59Z"
+  },
+  {
+    "titlu": "NATO și fonduri de investiții sprijină un startup bulgar",
+    "rezumat": "Compania RXTX, specializată în tehnologii de avertizare timpurie, a atras finanțare în valoare de 3,2 milioane de euro. Runda pre-seed a fost condusă de Fondul de Inovare al NATO și NovaCapital.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/nato-impreuna-cu-novacapital-si-underline-ventures-din-romania-investesc-intr-un-startup-bulgar-de-avertizare-timpurie",
+    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39528/image-39528-760x400-00-65.jpg?v=1796896783",
+    "data": "2026-12-10T18:54:59Z"
+  },
+  {
+    "titlu": "Agricultorii Kichwa luptă împotriva pesticidelor în pădurea Amazoniană",
+    "rezumat": "Comunitățile locale din Ecuador se mobilizează pentru a reduce impactul negativ al produselor agrochimice asupra mediului. Demersul face parte dintr-o serie de inițiative ample de conservare a ecosistemului.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/kichwa-farmers-agrochemicals-ecuadorian-amazon",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10135412/01-La-chakra-kichwa-Casimiro-Shiguango-foto-Alexis-Serrano-Carmona.jpg",
+    "data": "2026-12-10T18:54:59Z"
+  },
+  {
+    "titlu": "Reportaje speciale și anchete sociale realizate de jurnaliștii Digi24",
+    "rezumat": "Platforma reunește campaniile de presă și materialele jurnalistice dedicate unor subiecte de interes public. Telespectatorii pot urmări anchete aprofundate pe teme actuale și sociale.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/special/campanii-digi24",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
+    "data": "2026-12-10T18:54:59Z"
+  },
+  {
+    "titlu": "PressOne lansează o nouă metodă simplă de finanțare prin SMS",
+    "rezumat": "Cititorii pot susține investigațiile jurnalistice printr-un simplu mesaj text. Donația lunară de 4 euro se poate face rapid, fără a fi nevoie de carduri sau formulare complexe.",
+    "sursa": "PressOne",
+    "regiune": "RO",
+    "link": "https://pressone.ro/de-azi-poti-finanta-o-ancheta-pressone-cu-un-sms-trimite-aflu-la-8864",
+    "imagine": "https://img.pressone.ro/EN7RkbsjoRNzewiOYWNS8TNllEg=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F07%2F08133732%2FSustine-PressOne-2.jpg",
+    "data": "2026-12-10T18:54:59Z"
+  },
+  {
+    "titlu": "Reacția handbalistei Lorena Ostase după eșecul cu Danemarca",
+    "rezumat": "România a suferit o înfrângere severă în partida disputată împotriva reprezentativei daneze. Sportiva a analizat motivele pentru care echipa națională a pierdut controlul jocului în repriza a doua.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/handbal/lorena-ostase-sincera-dupa-ce-romania-a-fost-macelarita-de-danemarca-cred-ca-asta-s-a-intamplat-in-repriza-a-doua.html",
+    "imagine": "https://www.sport.ro/img/2026/12/10/184307/vlcsnap-2026-12-10-20h31m22s928.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
+    "data": "2026-12-10T18:54:59Z"
+  },
+  {
+    "titlu": "Președintele României anunță numirea unui nou ambasador în SUA",
+    "rezumat": "Nicușor Dan a precizat că un nou diplomat va prelua conducerea misiunii din Statele Unite la începutul lunii ianuarie. Totodată, el a reiterat că menținerea trupelor aliate depinde strict de Washington.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/nicusor-dan-inceput-ianuarie-numire-ambasador-sua-trupele-americane-romania-decizia-strict-administratia-americana-cred-facut-toate-lucrurile-puteam-le-facem-1922405110272026122023046593",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23046593/1/nicusor-dan-ganditor-presidency.jpg?width=640",
+    "data": "2026-12-10T18:54:59Z"
+  },
+  {
+    "titlu": "Un templu roman dedicat zeului Marte, descoperit în Germania",
+    "rezumat": "O furtună puternică a scos la iveală ruinele unei așezări antice vechi de două milenii ascunse într-o pădure. Descoperirea arheologică include un lăcaș de cult închinat zeului roman al războiului.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/un-templu-roman-dedicat-zeului-marte-descoperit-intr-o-padure-din-germania-21087413",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/profimedia-1156585795.jpg",
+    "data": "2026-12-10T18:54:59Z"
+  },
+  {
+    "titlu": "Liderul sindical Igor Zubcu rămâne în arest preventiv",
+    "rezumat": "Președintele Confederației Naționale a Sindicatelor din Moldova va petrece încă 30 de zile după gratii. Decizia a fost luată de magistrații de la Judecătoria Chișinău, la solicitarea procurorilor anticorupție.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92384/arestul-preventiv-al-presedintelui-cnsm-igor-zubcu-prelungit-la-solicitarea-procurorilor",
+    "imagine": "https://storage.moldova1.md/images/3fd67058-9192-4b71-8319-69db730d8faf.jpg",
+    "data": "2026-12-10T18:54:59Z"
+  },
+  {
     "titlu": "Patru tineri din Orhei și-au găsit liniștea într-o casă protejată din Călărași",
     "rezumat": "După ani petrecuți într-un internat, patru tineri locuiesc de 15 ani într-o locuință protejată din Călărași. Aceștia sunt sprijiniți zilnic de o asistentă socială pentru a se integra și a duce o viață independentă.",
     "sursa": "Moldova 1 (TRM)",
@@ -114,15 +249,6 @@
     "regiune": "INT",
     "link": "https://www.politico.eu/politico-pro-energie-klima-am-morgen-newsletter-trial",
     "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/05/12/Vertical-Cover-EK.png",
-    "data": "2026-12-10T18:43:38Z"
-  },
-  {
-    "titlu": "Sistemul medical din România trece la documente digitale din 2027",
-    "rezumat": "Autoritățile introduc bilete de trimitere și documente medicale în format digital începând de anul viitor. Măsura are ca scop reducerea birocrației și creșterea securității datelor pacienților.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/sanatate/schimbari-in-sistemul-medical-din-romania-de-la-1-2578162.html",
-    "imagine": "https://cdn.adh.reperio.news/image-6/689a20a4-dd6e-4bc7-9875-6a1a3fa15ab0/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
     "data": "2026-12-10T18:43:38Z"
   },
   {
@@ -6172,131 +6298,5 @@
     "link": "https://www.politico.eu/section/financial-services-uk",
     "imagine": "https://www.politico.eu/wp-content/themes/politico/assets/images/politico-billboard.png",
     "data": "2026-12-10T10:43:27Z"
-  },
-  {
-    "titlu": "Maia Sandu: Drepturile omului sunt scutul demnității și al libertății",
-    "rezumat": "Președinta Republicii Moldova, Maia Sandu, a transmis un mesaj ferm despre importanța drepturilor omului ca pilon al libertății. Aceasta a subliniat că respectarea demnității fiecărui cetățean este esențială într-o societate democratică.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/maia-sandu-drepturile-omului-sunt-scutul-care-apara-demnitatea-si-libertatea",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x1084x2/large/6b1a796d7be53_wikimedia.webp",
-    "data": "2026-12-10T10:43:27Z"
-  },
-  {
-    "titlu": "Refugiat ucrainean, reținut de DIICOT pentru spionaj în favoarea Rusiei",
-    "rezumat": "Un cetățean ucrainean de 55 de ani, refugiat în România, a fost reținut de procurorii DIICOT sub acuzația de spionaj. Acesta este suspectat că a adunat informații despre obiectivele militare și deplasările trupelor românești și aliate la comanda unui cetățean rus.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/un-refugiat-ucrainean-ar-fi-fotografiat-tehnica-2578003.html",
-    "imagine": "https://cdn.adh.reperio.news/image-3/35e713c5-92c6-450e-a6dc-2d7fd0f5acf2/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-10T10:33:28Z"
-  },
-  {
-    "titlu": "Dominic Fritz critică PSD după cedarea șefiei Comisiei de Apărare către AUR",
-    "rezumat": "Liderul USR, Dominic Fritz, acuză PSD de un troc politic inacceptabil în Parlament. Reacția vine după ce conducerea Comisiei de Apărare din Senat i-a fost atribuita unui reprezentant al partidului AUR.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/dominic-fritz-acuza-psd-de-un-troc-politic-cu-aur-voi-ne-dati-banii-noi-va-dam-armata-21086767",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/09/fritz.jpg",
-    "data": "2026-12-10T10:33:28Z"
-  },
-  {
-    "titlu": "Interviuri online cu lideri de opinie și decidenți politici pe Digi24",
-    "rezumat": "Digi24 derulează o serie de interviuri exclusive în mediul online cu personalități marcante din viața publică. Printre invitați se numără miniștri, parlamentari, primari și lideri ai societății civile.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/interviurile-digi24-ro",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
-    "data": "2026-12-10T10:33:28Z"
-  },
-  {
-    "titlu": "Peste 170.000 de bugetari din Republica Moldova riscă să sărăcească",
-    "rezumat": "Fostul premier Ion Chicu avertizează că peste 170.000 de angajați din sectorul public ar putea primi majorări salariale sub rata inflației în 2027. Deputatul critică guvernarea PAS pentru că a respins amendamentele menite să crească lefurile profesorilor, salvatorilor și pompierilor.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/chicu-avertizeaza-170-000-de-bugetari-risca-sa-saraceasca-in-pofida-majorarilor-salariale",
-    "imagine": "https://bani.md/wp-content/uploads/2026/04/leu_.jpg",
-    "data": "2026-12-10T10:33:28Z"
-  },
-  {
-    "titlu": "Telescopul spațial Gaia a creat o hartă detaliată a Căii Lactee",
-    "rezumat": "Agenția Spațială Europeană a publicat prima parte a datelor colectate de telescopul Gaia pe parcursul a 11 ani. Informațiile oferă detalii inedite despre miliarde de stele, găuri negre și exoplanete din galaxia noastră și dincolo de ea.",
-    "sursa": "New Scientist",
-    "regiune": "INT",
-    "link": "https://www.newscientist.com/article/2601819-the-gaia-space-telescope-has-made-an-extraordinary-map-of-our-galaxy",
-    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322677052.jpg",
-    "data": "2026-12-10T10:33:28Z"
-  },
-  {
-    "titlu": "Guvernul dublează valoarea voucherelor pentru energie în primele trei luni",
-    "rezumat": "Valoarea voucherelor pentru energie electrică va crește de la 50 la 100 de lei pe lună în perioada ianuarie-martie. Premierul a anunțat totodată că depozitele naționale de gaze naturale sunt aproape pline, asigurând necesarul pentru iarnă.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/luca-niculescu-depozitele-gaze-naturale-aproape-pline-productia-energie-electrica-cotele-necesare-consumului-vom-aproba-dublarea-valorii-voucherelor-energie-electrica-50-100-lei-ianuarie-februarie-1922400510002026121223045164",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23045164/1/luca-niculescu1.jpg?width=640",
-    "data": "2026-12-10T10:33:28Z"
-  },
-  {
-    "titlu": "Uniunea Europeană pregătește lansarea monedei euro digitale până în 2029",
-    "rezumat": "UE a convenit asupra creării unei versiuni digitale a monedei euro, estimată să fie disponibilă din 2029. Proiectul își propune să reducă dependența statelor europene de platformele americane de plată, precum Visa și Mastercard.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/europenii-vor-avea-la-indemana-probabil-din-2029-un-nou-mijloc-de-plata-eliberat-de-visa-si-mastercard-euro-digital/33916884.html",
-    "imagine": "https://gdb.rferl.org/e8c65d69-c005-4964-bb2f-c26f0002b64a_cx0_cy10_cw0_w1200_h630.jpg",
-    "data": "2026-12-10T10:33:28Z"
-  },
-  {
-    "titlu": "Ultimele noutăți și analize din tehnologie și afaceri transmise de BBC",
-    "rezumat": "Secțiunea dedicată tehnologiei în afaceri oferă știri de ultimă oră și actualizări în timp real. Materialele explorează impactul noilor tehnologii asupra lumii comerciale globale.",
-    "sursa": "BBC News",
-    "regiune": "INT",
-    "link": "https://www.bbc.com/business/technology-of-business",
-    "imagine": "https://ichef.bbci.co.uk/images/ic/raw/p0pk35zn.jpg",
-    "data": "2026-12-10T10:33:28Z"
-  },
-  {
-    "titlu": "Palmeiras s-a calificat în semifinalele Cupei Intercontinentale la fotbal",
-    "rezumat": "Echipa braziliană Palmeiras a învins formația mexicană Club Deportivo Toluca cu scorul de 2-1 într-un meci disputat în Qatar. În urma acestei victorii, clubul din São Paulo obține biletul pentru semifinalele competiției.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92329/palmeiras-s-a-calificat-in-semifinalele-cupei-intercontinentale",
-    "imagine": "https://storage.moldova1.md/images/5f21ee0a-39fc-441b-b196-e7fed3064ad5.jpg",
-    "data": "2026-12-10T10:33:28Z"
-  },
-  {
-    "titlu": "Portugalia anchetează vânzarea datelor personale a 11 milioane de oameni",
-    "rezumat": "Autoritățile portugheze au lansat o investigație după ce datele a 11 milioane de persoane au fost scoase la vânzare pe un forum cibernetic. Oferta a fost publicată anonim de un utilizator necunoscut.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/10/portugal-investigates-claim-hacker-has-put-data-on-11-million-people-up-for-sale",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/83/07/1200x675_cmsv2_4ed91f18-142a-5091-bdd4-ce37b37c34a8-10028307.jpg",
-    "data": "2026-12-10T10:33:28Z"
-  },
-  {
-    "titlu": "Salariul directorului general al Nvidia a fost redus la un dolar",
-    "rezumat": "Compania Nvidia a anunțat că salariul directorului său executiv, Jensen Huang, va fi de doar un dolar până la finalul anului fiscal. Decizia a fost comunicată oficial printr-o notificare financiară transmisă autorităților de reglementare.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800",
-    "data": "2026-12-10T10:33:28Z"
-  },
-  {
-    "titlu": "SUA au sancționat persoane și firme din Moldova legate de flota rusă",
-    "rezumat": "Statele Unite au impus sancțiuni împotriva a două cetățene moldovence și trei companii locale. Măsurile vin în urma unei anchete care a dezvăluit implicarea acestora în administrarea flotei clandestine a Rusiei.",
-    "sursa": "RISE Moldova",
-    "regiune": "MD",
-    "link": "https://www.rise.md/flota-rusa-din-moldova-sanctionata-de-sua-dupa-dezvaluirile-rise",
-    "imagine": "https://www.rise.md/wp-content/uploads/2026/12/tanker-Bella-1-marinera-new-york-times.jpg",
-    "data": "2026-12-10T10:33:28Z"
-  },
-  {
-    "titlu": "ANRE a publicat noile prețuri maxime pentru carburanți",
-    "rezumat": "Agenția Națională pentru Reglementare în Energetică a stabilit prețurile de referință pentru produsele petroliere valabile mâine. Motorina scade sub pragul de 30 de lei, în timp ce benzina continuă să se scumpească.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/economic/pretul-motorinei-scade-sub-30-de-lei-benzina-continua-sa-se-scumpeasca",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/fdaae5f5ed0db422010b3d4e2260795c.jpg",
-    "data": "2026-12-10T10:24:03Z"
   }
 ]
