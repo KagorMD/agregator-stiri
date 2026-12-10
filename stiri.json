@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Microsoft modernizează funcția de căutare din Windows 11",
+    "rezumat": "Microsoft a eliminat componentele lente din bara de căutare a sistemului Windows 11. Această schimbare promite o experiență de utilizare mai rapidă și mai eficientă.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Windows_11_Search_update_blank.png",
+    "data": "2026-12-10T08:03:12Z"
+  },
+  {
+    "titlu": "Grupare internațională de traficanți de droguri, destructurată de autorități",
+    "rezumat": "O rețea specializată în droguri sintetice care opera în Moldova, România și Georgia a fost anihilată. Trei persoane au fost reținute în Polonia, unde funcționa un laborator clandestin.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/grupare-internationala-de-trafic-de-droguri-destructurata-cu-sprijinul-politiei-r-moldova",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796888672828-y9c6wtx98m.jpg",
+    "data": "2026-12-10T08:03:12Z"
+  },
+  {
+    "titlu": "De ce un seism poate declanșa alte cutremure la distanțe mari",
+    "rezumat": "Cercetătorii sugerează că undele seismice pot crește presiunea fluidelor din falii, slăbindu-le treptat. Acest fenomen explică de ce un cutremur mare poate provoca activitate seismică la mii de kilometri distanță.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/remotely-triggered-earthquakes.webp",
+    "data": "2026-12-10T08:03:12Z"
+  },
+  {
+    "titlu": "Avertismentul Băncii Naționale privind noile tentative de fraudă online",
+    "rezumat": "Banca Națională a Moldovei avertizează cetățenii despre escroci care se dau drept angajați ai instituției. Infractorii folosesc documente false și materiale video trucate pentru a obține acces la conturile bancare.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/atentie-la-fraudele-in-numele-bnm-cum-incearca-escrocii-sa-pacaleasca-oamenii",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/02/cover-bnm.jpg",
+    "data": "2026-12-10T08:03:12Z"
+  },
+  {
+    "titlu": "Doi tineri moldoveni, reținuți în urma protestelor violente din Albania",
+    "rezumat": "Doi cetățeni din Republica Moldova au fost reținuți la Tirana după manifestațiile antiguvernamentale. În timpul protestelor, mai mulți polițiști au fost răniți, unul dintre ei aflându-se în stare gravă.",
+    "sursa": "Știri.md",
+    "regiune": "MD",
+    "link": "https://stiri.md/article/social/doi-tineri-din-moldova-retinuti-in-albania-in-urma-unor-proteste-antiguvernamentale",
+    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/590f58a3f698e9bb6d5762473531a9f1.jpg",
+    "data": "2026-12-10T08:03:12Z"
+  },
+  {
+    "titlu": "Proiectul PSD care propune îngreunarea accesului la informațiile publice",
+    "rezumat": "Un nou proiect de lege ar putea face accesul la informațiile de interes public mult mai dificil. Inițiativa prevede introducerea unor taxe de răspuns și noi motive de refuz pentru autorități.",
+    "sursa": "Context.ro",
+    "regiune": "RO",
+    "link": "https://context.ro/cum-vrea-psd-sa-ingreuneze-accesul-la-informatii-publice-taxa-pe-raspuns-si-noi-motive-de-refuz-argumentele-initiatorilor",
+    "imagine": "https://context.ro/wp-content/uploads/2026/11/ctx-cover-delia-2.png",
+    "data": "2026-12-10T08:03:12Z"
+  },
+  {
+    "titlu": "Bucureștiul găzduiește un nou duel spectaculos în Europa League",
+    "rezumat": "Capitala României este din nou gazda unui meci din cupele europene, partida dintre Hapoel Beer Sheva și Juventus stârnind interesul iubitorilor de fotbal.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/europa-league/ajuns-in-romania-luciano-spalletti-a-rabufnit-cand-a-vazut-ce-a-gasit-parca-m-am-intors-la-amatori.html",
+    "imagine": "https://www.sport.ro/img/2026/12/10/074946/luciano-spalletti.png?fm=jpg&q=80&fit=crop&crop=1743%2C980%2C31%2C0&w=1280",
+    "data": "2026-12-10T08:03:12Z"
+  },
+  {
+    "titlu": "Președintele Turciei l-a felicitat pe Alexandr Stoianoglo pentru victorie",
+    "rezumat": "Recep Tayyip Erdoğan a purtat o discuție telefonică cu Alexandr Stoianoglo. Liderul de la Ankara l-a felicitat cu ocazia alegerii sale în funcția de bașcan al Găgăuziei.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/politica/erdogan-l-a-felicitat-pe-stoianoglo-pentru-alegerea-sa-in-functia-de-bascan",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/58b76df43929c9fd83692c040c68a49c.jpg",
+    "data": "2026-12-10T08:03:12Z"
+  },
+  {
+    "titlu": "Investiție de 600.000 de euro într-un startup românesc de inteligență artificială",
+    "rezumat": "Fondul Early Game Ventures a finanțat startup-ul AskWhiz cu 600.000 de euro. Compania dezvoltă un asistent bazat pe inteligență artificială destinat tehnicienilor.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/early-game-ventures-investeste-600-000-de-euro-in-askwhiz-startup-ul-romanesc-care-dezvolta-un-asistent-ai-pentru-tehnicieni",
+    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39518/image-39518-760x400-00-65.jpg?v=1796806900",
+    "data": "2026-12-10T08:03:12Z"
+  },
+  {
+    "titlu": "Tensiuni geopolitice și acuzații la adresa Europei privind negocierile de pace",
+    "rezumat": "Moscova acuză Europa că blochează negocierile de pace, în timp ce oficialii ucraineni critică ezitările aliaților occidentali. Totodată, sprijinul militar cu sisteme Patriot rămâne blocat.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/10/a-direct-line-from-the-kremlin-but-putins-numbers-dont-add-up",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/72/20/1200x675_cmsv2_da40dd16-45ac-5777-b3ef-077ea1862ef4-10027220.jpg",
+    "data": "2026-12-10T08:03:12Z"
+  },
+  {
+    "titlu": "Incendiu puternic într-un complex de locuințe sociale din Satu Mare",
+    "rezumat": "Un incendiu de proporții a afectat 17 locuințe sociale dintr-un complex din Carei. Autoritățile au anunțat că 130 de persoane s-au autoevacuat în siguranță.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/incendiu-intr-un-complex-de-locuinte-sociale-din-judetul-satu-mare-130-de-persoane-s-au-autoevacuat-21086654",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/whatsapp-image-2026-12-10-at-06-39-46.jpg",
+    "data": "2026-12-10T08:03:12Z"
+  },
+  {
+    "titlu": "Avertisment privind riscurile atacurilor hibride rusești asupra piețelor financiare",
+    "rezumat": "Liderii internaționali avertizează că Rusia ar putea viza marile centre financiare globale. Marea Britanie este considerată o țintă vulnerabilă în fața unor eventuale atacuri hibride.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/uk/home-news/russia-ukraine-zelensky-putin-hybrid-warfare-uk-markets-b3099338.html",
+    "imagine": "https://static.independent.co.uk/2026/12/07/16/01M98F7PWZBKGQ62XM2E7NRVHG.jpg?width=1200&height=800&crop=1200:800",
+    "data": "2026-12-10T08:03:12Z"
+  },
+  {
+    "titlu": "O nouă specie de scorpion, descoperită în zonele vulcanice din Chile",
+    "rezumat": "Oamenii de știință au identificat o specie necunoscută de scorpion în regiunile muntoase și vulcanice din Chile. Descoperirea subliniază importanța conservării ecosistemelor unice din această zonă.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/short-article/2026/12/in-chiles-volcanic-highlands-a-tiny-scorpion-emerges-as-a-new-species",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10055508/Brachistosternus-ascotan.jpg",
+    "data": "2026-12-10T08:03:12Z"
+  },
+  {
+    "titlu": "Fost director la X lansează un startup pentru securitatea digitală",
+    "rezumat": "Un nou proiect antreprenorial își propune să ajute companiile să deosebească traficul legitim de cel fraudulos. Inițiativa vine pe fondul integrării tot mai mari a agenților autonomi în mediul online.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1244628178.jpg?resize=800,1200",
+    "data": "2026-12-10T08:03:12Z"
+  },
+  {
+    "titlu": "Controverse legate de investițiile lui Donald Trump în acțiuni Nvidia",
+    "rezumat": "Declarațiile lui Donald Trump privind conducerea companiei Nvidia au stârnit dezbateri aprinse. Criticii spun că acestea se înscriu într-un tipar mai vechi de promovare a intereselor financiare personale.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK466_ELECTION_2024_CVirginia_F.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-10T08:03:12Z"
+  },
+  {
     "titlu": "Schimbări la vârful companiei de investiții Apollo",
     "rezumat": "Scott Kleinman a devenit vicepreședinte la Apollo, iar John Zito a fost numit co-director pentru managementul activelor. Măsura vine în contextul unor estimări de cheltuieli de 1,38 miliarde de dolari și a unor obiective financiare ambițioase.",
     "sursa": "Quartz",
@@ -6163,140 +6298,5 @@
     "link": "https://playtech.ro/2026/poate-tehnologia-sa-identifice-comportamentele-de-joc-riscante-rolul-ai-in-protectia-utilizatorilor",
     "imagine": "https://playtech.ro/wp-content/uploads/2026/12/img-1-scaled.jpg",
     "data": "2026-12-09T13:03:21Z"
-  },
-  {
-    "titlu": "Propunere în România: Vârsta minimă de 15 ani pentru rețelele sociale",
-    "rezumat": "Ministrul Digitalizării susține că accesul minorilor la platformele sociale ar trebui reglementat strict. Măsura ar urma să țină cont de vârstă, comportament și implicarea părinților.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/bogdan-dumitru-ministrul-digitalizarii-15-ani-ar-putea-fi-varsta-minima-pentru-ac",
-    "imagine": "https://www.datocms-assets.com/43475/1792515492-bogdan-dumitru-ministrul-delegat-pentru-digitalizare-si-inteligenta-artificiala.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-09T13:03:21Z"
-  },
-  {
-    "titlu": "Cercetătorii au creat un microcip revoluționar bazat pe lumină",
-    "rezumat": "O nouă tehnologie reușește să transforme lumina laser într-altă culoare folosind inele microscopice. Această inovație deschide calea către dispozitive cuantice mult mai puternice.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/new-chip-unlocks-color-conversion.webp",
-    "data": "2026-12-09T13:03:21Z"
-  },
-  {
-    "titlu": "Trafigura raportează un profit net record și dividende uriașe",
-    "rezumat": "Compania elvețiană de tranzacționare a obținut rezultate financiare istorice pe fondul crizelor globale din energie. Majoritatea dividendelor vor fi distribuite angajaților acționari.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/09/how-commodities-trader-trafigura-made-a-record-profit-and-declared-8bn-in-dividends",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/66/76/1200x675_cmsv2_89fceb5b-9d53-510d-ae8f-af223d24b16e-10026676.jpg",
-    "data": "2026-12-09T13:03:21Z"
-  },
-  {
-    "titlu": "Christian Eriksen și-a anunțat retragerea oficială din fotbal",
-    "rezumat": "Cunoscutul fotbalist a pus punct carierei sale sportive. Decizia vine ca o hotărâre personală, nefiind impusă de recomandările medicale.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/s-a-incheiat-o-era-christian-eriksen-retragere-oficiala-din-fotbal-nu-a-fost-decizia-medicilor.html",
-    "imagine": "https://www.sport.ro/img/2026/06/08/070252/christian-eriksen-5.jpg?fm=jpg&q=80&fit=crop&crop=3545%2C1994%2C0%2C74&w=1280",
-    "data": "2026-12-09T13:03:21Z"
-  },
-  {
-    "titlu": "Capitala Republicii Moldova, sub alertă de poluare atmosferică",
-    "rezumat": "Autoritățile au emis Cod Galben de calitate a aerului în urma unui incendiu masiv. Flăcările au mistuit un depozit situat pe strada Studenților din Chișinău.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/social/cod-galben-de-poluare-a-aerului-atmosferic-dupa-incendiul-din-capitala",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/0ef4bd32f0f6e4c97434b5ecf79b01b6.jpg",
-    "data": "2026-12-09T13:03:21Z"
-  },
-  {
-    "titlu": "Dificultăți cu repartitoarele de căldură în blocurile vechi",
-    "rezumat": "Locatarii din imobilele comuniste se plâng de facturi mari la încălzire în ciuda măsurilor de economisire. Sistemul de repartizare generează disfuncționalități și costuri inechitabile.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/orasul-unde-locuitorii-platesc-si-caldura-2577758.html",
-    "imagine": "https://cdn.adh.reperio.news/image-a/adbb7d65-e14c-4ec1-b77a-d847a4b7075b/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-09T13:03:21Z"
-  },
-  {
-    "titlu": "Zeci de familii din Chișinău, lăsate fără căldură de o lună",
-    "rezumat": "Un bloc de locuințe din sectorul Buiucani este deconectat de la agentul termic din cauza unei avarii interioare. Reparațiile sunt blocate deoarece proprietarul apartamentului afectat refuză accesul echipei tehnice.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/video-zeci-de-familii-din-capitala-stau-in-frig-de-o-luna-care-este-motivul",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/mycollages-2026-12-09_12-23-22.jpg",
-    "data": "2026-12-09T13:03:21Z"
-  },
-  {
-    "titlu": "Lenovo pregătește un laptop inovator cu ecran rotativ",
-    "rezumat": "Imagini recent scurate indică faptul că modelul conceptual ThinkBook 14 VertiFlex de la Lenovo ar putea ajunge în curând pe piață. Dispozitivul dispune de un ecran de 14 inch care se poate roti pentru a oferi o orientare verticală.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1052700/lenovos-rotating-laptop-concept-might-become-reality",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Lenovo-ThinkBook-14-Vertiflex-with-its-screen-rotated-into-portrait-mode-front-and-rear.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-    "data": "2026-12-09T12:53:23Z"
-  },
-  {
-    "titlu": "Uniunea Europeană monitorizează atent dosarele de corupție din Apărare",
-    "rezumat": "Evoluția dosarelor de corupție de la Ministerul Apărării va juca un rol important în viitoarele evaluări ale Republicii Moldova de către Uniunea Europeană. Deciziile instanțelor vor fi decisive pentru parcursul european al țării.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/09/ue-cu-ochii-pe-dosarele-de-coruptie-de-la-aparare-verdictele-vor-conta-in-evaluarea-republicii-moldova/314118",
-    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F09%2F025c56df-1c83-40ca-9dfe-5187a48b3aae_Emilia35.webp&width=1200&height=630",
-    "data": "2026-12-09T12:53:23Z"
-  },
-  {
-    "titlu": "Parisul va renunța treptat la indicatoarele rutiere clasice",
-    "rezumat": "Autoritățile pariziene au decis să elimine aproximativ 1.800 de indicatoare direcționale în următorii cinci ani. Măsura face parte dintr-un amplu proiect de reorganizare a spațiului urban.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/adio-indicatoare-o-mare-capitala-europeana-pregateste-o-schimbare-majora-in-trafic",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/indicatoare-rutiere-paris.jpg",
-    "data": "2026-12-09T12:53:23Z"
-  },
-  {
-    "titlu": "Consumul frecvent de gustări sărate, asociat cu riscuri intestinale",
-    "rezumat": "Adolescenții care consumă des produse sărate pot prezenta un risc mai mare de a dezvolta boli inflamatorii intestinale la vârsta adultă. În schimb, dietele bogate în fructe și pește reduc considerabil acest risc.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261208005144.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/asian-woman-eating-potato-chips.webp",
-    "data": "2026-12-09T12:53:23Z"
-  },
-  {
-    "titlu": "Guvernul majorează ajutorul pentru încălzire în sezonul rece",
-    "rezumat": "Executivul urmează să aprobe dublarea ajutorului financiar acordat populației pentru energie în perioada iernii. Valoarea sprijinului va crește de la 50 la 100 de lei pentru beneficiari.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/economic/guvernul-va-adopta-dublarea-ajutorului-la-energie-pe-perioada-iernii-de-la-50-la-100-lei-cine-beneficiaza-675003.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F9%2F675003%2Fscreenshot-2026-12-09-144839-cc14e775.png&w=1200&h=630&c=1",
-    "data": "2026-12-09T12:53:23Z"
-  },
-  {
-    "titlu": "Șase destinații europene ideale pentru vacanța de Crăciun",
-    "rezumat": "Descoperă șase orașe spectaculoase din Europa, renumite pentru târgurile tradiționale și atmosfera de sărbătoare. Aceste destinații oferă experiențe de neuitat pentru călătorii în perioada Crăciunului.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/6-destinatii-europene-de-poveste-de-craciun-21085769",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/shutterstock_1249070626-scaled.jpg",
-    "data": "2026-12-09T12:53:23Z"
-  },
-  {
-    "titlu": "Performanță notabilă pentru micii fotbaliști români la Madrid",
-    "rezumat": "Echipa U12 de la ACS Mediaș 2022, antrenată de Eric de Oliveira, s-a clasat pe locul al treilea la ESEI Madrid Elite Cup. Tinerii jucători au obținut rezultate remarcabile în fața unor academii de renume.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/surpriza-la-madrid-juniorii-lui-eric-de-oliveira-pe-podium-alaturi-de-barcelona-si-atletico-4650957",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwOSUyRjMxMTk2NjRfMzExOTY2NF9X/aGF0c0FwcC1JbWFnZS0yMDI2LTEyLTA5/LWF0LTE0XzI1XzE3LTEuanBlZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTc4NjMz/MDgyOTYzZjg4MTU5ZTc4NDczZDc2Y2E3M2E0.thumb.jpg",
-    "data": "2026-12-09T12:53:23Z"
-  },
-  {
-    "titlu": "Incendiu violent la un complex acvatic din apropierea Parisului",
-    "rezumat": "Un foc puternic a izbucnit miercuri dimineață la centrul acvatic Camille-Muffat din localitatea Rosny-sous-Bois. Pompierii au intervenit de urgență pentru a lichida flăcările care au cuprins întreaga clădire.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/09/footage-shows-flames-engulfing-aquatic-centre-near-paris",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/69/31/1200x675_cmsv2_66aa3b1a-bb0a-51c7-95e5-689617e8d599-10026931.jpg",
-    "data": "2026-12-09T12:53:23Z"
   }
 ]
