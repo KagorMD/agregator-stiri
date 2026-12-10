@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Google promite o reducere majoră a erorilor pentru Gemini",
+    "rezumat": "Noile îmbunătățiri aduse modelului promițători promit răspunsuri mai rapide și mai precise în cadrul platformei Gemini Notebook.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3.jpg",
+    "data": "2026-12-10T18:23:48Z"
+  },
+  {
+    "titlu": "Summitul UE pentru buget, amânat pentru începutul anului viitor",
+    "rezumat": "Reuniunea liderilor europeni privind bugetul pe termen lung a fost reprogramată pentru ianuarie. Decizia a venit după ce premierul interimar al Spaniei a anunțat că nu poate negocia un acord în acest moment.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/summitul-pentru-bugetul-ue-a-fost-amanat-discutiile-programate-initial-pentru-17-decembrie-vor-avea-loc-anul-viitor",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796926372938-65a4jnjwdba.webp",
+    "data": "2026-12-10T18:23:48Z"
+  },
+  {
+    "titlu": "Stadiul lucrărilor la Magistrala 6 de metrou avansează vizibil",
+    "rezumat": "Metrorex anunță că structura de rezistență pentru secțiunea sudică a magistralei spre Otopeni a depășit 80%. Între timp, lucrările pe tronsonul nordic se apropie de 40%.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/metroul-de-otopeni-37_1003841.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/metrou-m6-nov1.png",
+    "data": "2026-12-10T18:23:48Z"
+  },
+  {
+    "titlu": "Donald Trump a discutat cu președintele Chinei despre un omor în New York",
+    "rezumat": "Liderul de la Casa Albă a purtat discuții cu Xi Jinping despre uciderea unui imigrant chinez în metroul american. Cazul a stârnit un val puternic de indignare publică și reacții la Beijing.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/trump-spune-ca-a-discutat-cu-xi-despre-uciderea-bucatarului-imigrant-chinez-un-caz-care-a-starnit-proteste-inclusiv-din-partea-beijingului-1922401710502026122023046404",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23046404/1/trump-xi.jpg?width=640",
+    "data": "2026-12-10T18:23:48Z"
+  },
+  {
+    "titlu": "Rochia de răzbunare a Prințesei Diana s-a vândut pe o sumă record",
+    "rezumat": "Vestimentatea celebră a fost achiziționatată cu 5,8 milioane de dolari la o licitație. Evenimentul a scos în evidență și alte obiecte rare care au adus sume fabuloase de-a lungul timpului.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/most-expensive-celebrity-memorabilia-sold-auction-2026-12",
+    "imagine": "https://i.insider.com/6b1aa464b54e5809c74e0adc?width=1200&format=jpeg",
+    "data": "2026-12-10T18:23:48Z"
+  },
+  {
+    "titlu": "Condamnarea profesoarei din Baia Mare, anulată de Curtea de Apel Cluj",
+    "rezumat": "Instanța a decis rejudecarea de la zero a cazului în care cadrul didactic le ceruse elevilor să aducă popcorn. Decizia vine după ce judecătorii anteriori au renunțat nejustificat la audierea mai multor martori cheie.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/curtea-de-apel-cluj-a-desfiintat-condamnarea-profesoarei-de-chimie-din-baia-mare-care-i-a-cerut-clasei-sa-aduca-popcorn-la-spectacolul-ascultarii-unui-elev-de-13-ani-care-s-a-sinuci",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2024/04/dreamstime_m_44411246-e1741269244518.jpg",
+    "data": "2026-12-10T18:23:48Z"
+  },
+  {
+    "titlu": "Cum au profitat influencerii extremiști de pe urma unei infracțiuni inexistente",
+    "rezumat": "Protestele izbucnite în Marea Britanie la începutul anului au fost alimentate de informații false despre o infracțiune care nu a avut loc niciodată.",
+    "sursa": "Channel 4 News",
+    "regiune": "INT",
+    "link": "https://www.channel4.com/news/epsom-protests-how-right-wing-influencers-profited-from-a-crime-that-never-happened",
+    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/epsom-web-1.jpg",
+    "data": "2026-12-10T18:23:48Z"
+  },
+  {
+    "titlu": "Un centru de date din SUA reduce consumul de AI pentru a proteja rețeaua electrică",
+    "rezumat": "Facilitatea administrată de Nvidia și Emerald AI își diminuează activitatea atunci când sistemul energetic se confruntă cu suprasolicitări.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+    "imagine": "https://spectrum.ieee.org/media-library/two-large-industrial-buildings-with-flat-roofs-and-a-row-of-diesel-generators-running-the-length-of-one-of-the-buildings.jpg?id=68830549&width=1200&height=600&coordinates=0%2C168%2C0%2C169",
+    "data": "2026-12-10T18:23:48Z"
+  },
+  {
+    "titlu": "Poliția scoțiană investighează zeci de cazuri de agresiuni sexuale comise cu ajutorul drogurilor",
+    "rezumat": "Mai mulți suspecți au fost puși sub acuzare în cadrul unei anchete ample privind abuzuri organizate. Autoritățile avertizează că amploarea reală a fenomenului ar putea fi mult mai mare.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/10/scottish-police-uncover-18-cases-drug-facilitated-sexual-assault",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/94/54/1200x675_cmsv2_2d56524b-33f7-5122-a2d5-4cf2c03341ca-10029454.jpg",
+    "data": "2026-12-10T18:23:48Z"
+  },
+  {
+    "titlu": "Cercetătorii pun sub semnul întrebării coliziunea dintre Calea Lactee și Andromeda",
+    "rezumat": "Deși se credea că cele două galaxii se vor ciocni peste 10 miliarde de ani, noile calcule arată că acest eveniment este acum mult mai incert.",
+    "sursa": "New Scientist",
+    "regiune": "INT",
+    "link": "https://www.newscientist.com/article/2603862-the-milky-way-might-not-collide-with-the-andromeda-galaxy-after-all",
+    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323734847.jpg",
+    "data": "2026-12-10T18:23:48Z"
+  },
+  {
+    "titlu": "Noi anchete și reportaje în premieră la „România, te iubesc!”",
+    "rezumat": "Echipa emisiunii de la Pro TV continuă să aducă în fața publicului investigații de impact și dezvăluiri despre realitățile din țară.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/romania-te-iubesc",
+    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
+    "data": "2026-12-10T18:23:48Z"
+  },
+  {
+    "titlu": "Declarație controversată a președintelui Nicușor Dan despre nuntă și raportul alegerilor",
+    "rezumat": "Șeful statului a făcut o paralelă neașteptată între viața personală și un subiect de maxim interes public, generând reacții aprinse.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/nicusor-dan-nunta-mirabela-raport-anulare-alegeri-21087299",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/nicusor-mirabela-vot-anulat.jpeg",
+    "data": "2026-12-10T18:23:48Z"
+  },
+  {
+    "titlu": "Apel public împotriva valului de ură îndreptat spre cercetătoarea Adina Marincea",
+    "rezumat": "Redacția Context.ro cere instituțiilor statului să investigheze urgent amenințările și atacurile lansate la adresa activității sale de documentare a extremismului.",
+    "sursa": "Context.ro",
+    "regiune": "RO",
+    "link": "https://context.ro/val-de-instigari-la-viol-si-ura-impotriva-cercetatoarei-adina-marincea-care-documenteaza-factiunile-extremiste-din-romania-context-ro-denunta-public-atacurile",
+    "imagine": "https://context.ro/wp-content/uploads/2026/12/ctx-cover-delia-2.jpg",
+    "data": "2026-12-10T18:23:48Z"
+  },
+  {
+    "titlu": "Motivele pentru care președintele Nicușor Dan îl menține în funcție pe Lucian Pahonțu",
+    "rezumat": "Președintele României a explicat decizia de a-l păstra la conducerea SPP pe șeful care se află laic la cârma instituției de două decenii.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/de-ce-il-mentine-presedintele-nicusor-dan-in-2578163.html",
+    "imagine": "https://cdn.adh.reperio.news/image-3/3ed9b099-fda6-4e46-b537-33a1d7ac1d19/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-10T18:23:48Z"
+  },
+  {
+    "titlu": "Nicușor Dan clarifică motivele întârzierii raportului privind anularea alegerilor",
+    "rezumat": "Președintele țării a explicat că documentul a intrat în lucru la începutul anului 2026, dar activitatea a fost blocată temporar din cauza crizei politice.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/stirile-zilei/nicusor-dan-explica-de-ce-a-intarziat-raportul-privind-anularea-alegerilor-in-ianuarie-2026-ne-am-apucat-de-treaba-si-ne-am-oprit-pe-timpul-crizei-politice-23857861",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8176249-mediafax_foto-alexandru_dobre-scaled.jpg",
+    "data": "2026-12-10T18:23:48Z"
+  },
+  {
     "titlu": "Ghid complet pentru un stil de viață sănătos și nutriție",
     "rezumat": "Platforma oferă sfaturi utile pentru sănătate, rețete echilibrate și recomandări legate de sport și nutriție. De asemenea, sunt incluse materiale despre prevenirea bolilor și menținerea unei stări bune de bine.",
     "sursa": "Digi24",
@@ -60,15 +195,6 @@
     "regiune": "MD",
     "link": "https://www.ziarulnational.md/summitul-ue-privind-bugetul-pe-termen-lung-amanat-pentru-ianuarie-2027",
     "imagine": "https://www.ziarulnational.md/getimages/1200x783x2/large/6b1add41be46f_antonio-costa-x.webp",
-    "data": "2026-12-10T18:13:46Z"
-  },
-  {
-    "titlu": "Google îmbunătățește modelul Gemini Notebook cu mai puține erori",
-    "rezumat": "Ultima actualizare a modelului Google promite o reducere considerabilă a halucinațiilor de date. Utilizatorii vor beneficia de răspunsuri mult mai rapide și mai precise în cadrul aplicației.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3.jpg",
     "data": "2026-12-10T18:13:46Z"
   },
   {
@@ -6172,131 +6298,5 @@
     "link": "https://observatornews.ro/extern/putin-le-cere-lui-macron-si-burnham-sa-dezminta-personal-conversatiacare-nu-a-avut-loc-675112.html",
     "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F10%2F675112%2Fputin-le-cere-lui-macron-si-burnham-sa-dezminta-personal-0531fc29.jpg&w=1200&h=630&c=1",
     "data": "2026-12-10T10:02:54Z"
-  },
-  {
-    "titlu": "Robert Pattinson vorbește despre zvonurile privind rolul lui James Bond",
-    "rezumat": "Actorul britanic a comentat speculațiile potrivit cărora ar putea fi următorul agent 007. Declarațiile au fost făcute în cadrul premierei filmului Dune: Part Three.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/muzica-si-filme/robert-pattinson-despre-rolul-lui-james-bond-este-peste-limita-imaginatiei-mele-19291116",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/11/Robert-Pattinson-James-Bond.jpg",
-    "data": "2026-12-10T10:02:54Z"
-  },
-  {
-    "titlu": "Un exemplar de șarpe din 1965 s-a dovedit a fi o specie nouă",
-    "rezumat": "Un specimen misterios de șarpe păstrat din 1965 a fost identificat drept o specie complet nouă. Descoperirea a fost posibilă datorită observațiilor atente ale unui student și analizelor ADN.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/student-holding-thamnophis-citlaltepetl-snake-specimen.webp",
-    "data": "2026-12-10T10:02:54Z"
-  },
-  {
-    "titlu": "Polițist rănit în Capitală de un șofer aflat sub influența alcoolului",
-    "rezumat": "Un polițist rutier din București a fost rănit după ce un șofer băut a refuzat să oprească la control. Autoturismul a acroșat șapte mașini înainte de a fi oprit.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/politist-ranit/sofer-baut-oprit-stop-accident-lant-2052736",
-    "imagine": "https://s2.ziareromania.ro/?mmid=296ac56b3c1a847abf",
-    "data": "2026-12-10T10:02:54Z"
-  },
-  {
-    "titlu": "Bulgaria și Danemarca blochează noul pachet de sancțiuni UE împotriva Rusiei",
-    "rezumat": "Cele două state membre se opun ultimelor măsuri propuse la nivel european. Bulgaria contestă restricțiile pentru sportivii ruși, în timp ce Danemarca cere reguli mai dure pentru vizele turiștilor.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/10/bulgaria-and-denmark-hold-up-new-eu-sanctions-package-against-russia",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/70/14/1200x675_cmsv2_94f4f5bb-27f8-5ae5-aa3d-d69ee0b32e7b-10027014.jpg",
-    "data": "2026-12-10T10:02:54Z"
-  },
-  {
-    "titlu": "Christian Eriksen și-a anunțat retragerea definitivă din fotbal",
-    "rezumat": "Mijlocașul danez a decis să își încheie cariera sportivă. Decizia vine după problemele medicale cardiace cu care s-a confruntat în ultimii ani pe terenul de joc.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/s-a-terminat-christian-eriksen-si-a-anuntat-retragerea-din-fotbal-4651191",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwOSUyRjMxMTk4NDFfMzExOTg0MV9j/aHJpc3RpYW4tZXJpa3Nlbi5qcGcmdz0x/MjAwJmg9NjMwJnpjPTEmaGFzaD1mNDgz/MTM2NTQzYzIyMjA1N2YwNWRmODhkYjI1NjQ1Nw==.thumb.jpg",
-    "data": "2026-12-10T10:02:54Z"
-  },
-  {
-    "titlu": "Startup-ul Astrocade atrage milioane de dolari pentru jocuri generate de AI",
-    "rezumat": "Platforma care permite crearea de jocuri video prin descrieri textuale a ajuns la 15 milioane de utilizatori lunar. Compania trebuie însă să facă față concurenței venite din partea giganților precum Google și Roblox.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-12.34.57-AM.png?resize=1200,903",
-    "data": "2026-12-10T10:02:54Z"
-  },
-  {
-    "titlu": "Inflația anuală din Republica Moldova a urcat la 11,5%",
-    "rezumat": "Rata inflației a accelerat în luna noiembrie, atingând cel mai înalt nivel din vara anului 2023. Datele oficiale arată că doar Turcia înregistrează o creștere mai mare în regiune.",
-    "sursa": "Mold-Street",
-    "regiune": "MD",
-    "link": "https://www.mold-street.com/noutate/rata-anuala-a-inflatiei-a-accelerat-si-ajunge-la-115-doar-turcia-intrece-moldova",
-    "imagine": "https://www.mold-street.com/storage/news_img/2016/01/14/news0_mediu.jpg",
-    "data": "2026-12-10T10:02:54Z"
-  },
-  {
-    "titlu": "Reacții internaționale variate după rezultatele summitului climatic COP31",
-    "rezumat": "Publicațiile din întreaga lume au analizat rezultatele obținute la conferința climatică COP31. Opiniile sunt împărțite în privința responsabilității pentru blocajele întâmpinate la reuniune.",
-    "sursa": "Carbon Brief",
-    "regiune": "INT",
-    "link": "https://www.carbonbrief.org/media-reaction-who-is-to-blame-for-cop31-failure",
-    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/11/media-reax-china.jpg",
-    "data": "2026-12-10T10:02:54Z"
-  },
-  {
-    "titlu": "Expert: Republica Moldova ar fi plătit cu 100 de milioane de dolari în plus pe gaze",
-    "rezumat": "Economiștii estimează că achizițiile de gaze naturale din anul 2025 ar fi putut fi mult mai ieftine. Țara ar fi putut realiza economii substanțiale la prețul mediu regional.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/economic/ionita-moldova-a-platit-in-plus-pentru-gaz-circa-100-de-milioane-de-dolari-numai-in-2025",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/143fd56b938b93b4005fdd181fcb3613.jpg",
-    "data": "2026-12-10T10:02:54Z"
-  },
-  {
-    "titlu": "Temperaturile globale au depășit pragul de 2 grade Celsius pentru prima dată",
-    "rezumat": "Oamenii de știință trag un semnal de alarmă după înregistrarea celei mai calde luni noiembrie din istorie. Specialiștii consideră acest prag drept un avertisment grav privind evoluția climei.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26306811291496-1796896351.jpg?resize=1920%2C1440",
-    "data": "2026-12-10T10:02:54Z"
-  },
-  {
-    "titlu": "Evoluție mixtă a valutelor în Republica Moldova afișată de BNM",
-    "rezumat": "Banca Națională a Moldovei a publicat cursul valutar oficial pentru ziua în curs. Moneda unică europeană este în creștere, în timp ce dolarul american înregistrează o scădere.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/ef0adbc6225c8810/euro-creste-in-timp-ce-dolarul-scade-cursul-valutar-afisat-de-bnm-pentru-astazi.html?icid=widget:numbers:header-strip:fa-exchange_20_1504___18_5359_lei",
-    "imagine": "https://media.unimedia.info/unimedia/2023072500074/5b591a23394da2581c58ffc9c80d26c23fe2f792a298c7dc7b95ae2deb870900.jpg",
-    "data": "2026-12-10T10:02:54Z"
-  },
-  {
-    "titlu": "Eșec la summitul climatic COP31 din Antalya",
-    "rezumat": "Negocierile climatice COP31 din Antalya, Turcia, s-au încheiat fără un acord pe marginea unui pact important. Discuțiile s-au blocat din cauza lipsei unor referințe clare privind măsurile asumate.",
-    "sursa": "Carbon Brief",
-    "regiune": "INT",
-    "link": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya",
-    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/11/55667096371_1d66b488dd_k.jpg",
-    "data": "2026-12-10T09:53:15Z"
-  },
-  {
-    "titlu": "Răzvan Burleanu respinge propunerea lui Gică Hagi pentru Superligă",
-    "rezumat": "Președintele FRF, Răzvan Burleanu, nu este de acord cu revenirea Superligii la un format cu 18 echipe, idee susținută de Gică Hagi. Federația va discuta însă această propunere cu cluburile la începutul anului 2027.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/burleanu-nu-e-de-acord-cu-hagi-si-propune-un-alt-format-in-superliga-intalnire-cu-cluburile-la-inceputul-lui-2027.html",
-    "imagine": "https://www.sport.ro/img/2026/12/10/094517/burleanu-hagi.jpg?fm=jpg&q=80&fit=crop&crop=7296%2C4105%2C0%2C684&w=1280",
-    "data": "2026-12-10T09:53:15Z"
-  },
-  {
-    "titlu": "Mesajul emoționant al soției unui pompier după incendiul din Chișinău",
-    "rezumat": "Soția unui pompier care a intervenit la incendiul de la Poșta Veche a publicat un mesaj despre sacrificiile salvatorilor. Aceasta a subliniat riscurile uriașe la care se expun aceștia în comparație cu remunerația primită.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/9b1a0393f63778c2/ei-merita-mai-mult-decat-aplauze-mesajul-sotiei-unui-pompier-care-a-luptat-cu-flacarile-la-posta-veche-isi-lasa-familiile-pentru-a-salva-vieti-dar-primesc-10000-de-lei.html?icid=widget:numbers:header-strip:fa-ambulance_10_000_lei",
-    "imagine": "https://media.unimedia.info/unimedia/20261210081220/8d7a9b6dcf641fa8c6f9127fda52e11728a440a54b11c0fbc3e8a8968970fa8d.png",
-    "data": "2026-12-10T09:53:15Z"
   }
 ]
