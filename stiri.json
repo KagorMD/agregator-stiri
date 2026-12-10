@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Ministrul britanic John Healey cere sancțiuni ferme pentru Rusia în vizita din India",
+    "rezumat": "Aflat într-o vizită oficială de trei zile în India, ministrul britanic John Healey a cerut impunerea celor mai severe sancțiuni internaționale împotriva Rusiei. Oficialul va discuta cu oficiali guvernamentali și investitori despre consolidarea relațiilor comerciale.",
+    "sursa": "Channel 4 News",
+    "regiune": "INT",
+    "link": "https://www.channel4.com/news/chancellor-healey-in-india-to-push-for-better-trade",
+    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/healey1.jpeg",
+    "data": "2026-12-10T16:22:46Z"
+  },
+  {
+    "titlu": "Provocările ingerinței ruse: Centrele de date sub atacurile dronelor ucrainene",
+    "rezumat": "Protejarea serverelor prin mutarea lor în subteran și adaptarea infrastructurii existente ridică probleme tehnice majore. Specialiștii analizează vulnerabilitățile centrelor de date în fața atacurilor aeriene.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+    "imagine": "https://spectrum.ieee.org/media-library/illustration-of-a-large-data-center-facility.jpg?id=68823283&width=1200&height=600&coordinates=0%2C46%2C0%2C554",
+    "data": "2026-12-10T16:22:46Z"
+  },
+  {
+    "titlu": "Curtea Supremă din Spania menține achitarea lui Dani Alves în cazul de agresiune sexuală",
+    "rezumat": "Instanța supremă a confirmat decizia prin care fostul fotbalist a fost achitat. Dani Alves petrecuse anterior 14 luni în detenție preventivă, fiind condamnat inițial în februarie 2024 pentru un incident petrecut la sfârșitul anului 2022.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/dani-alves-supreme-court-spain-madrid-catalonia-b3099600.html",
+    "imagine": "https://static.independent.co.uk/2026/12/09/14/2105324178..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-10T16:22:46Z"
+  },
+  {
+    "titlu": "Clinici private din România vând diagnosticări controversate pentru Alzheimer și ADHD",
+    "rezumat": "Mai multe centre medicale din România promovează așa-numitele „hărți ale cerebrale” promițând depistarea precoce a unor boli grave precum Alzheimer sau tratarea ADHD-ului. Specialiștii avertizează însă că aceste metode nu au o bază științifică solidă.",
+    "sursa": "Snoop",
+    "regiune": "RO",
+    "link": "https://snoop.ro/clinici-din-romania-vand-harti-ale-creierului-cu-care-promit-sa-depisteze-alzheimerul-si-sa-trateze-adhd-ul",
+    "imagine": "https://snoop.ro/wp-content/uploads/2026/12/brainmapping-dariana-snoop-scaled.avif",
+    "data": "2026-12-10T16:22:46Z"
+  },
+  {
+    "titlu": "Sistemul natural de reparare a ADN-ului stă la baza editării genetice moderne",
+    "rezumat": "Mecanismele biologice prin care celulele își repară mii de leziuni zilnice sunt esențiale pentru dezvoltarea tehnologiilor de editare genetică. Structura ADN-ului, deși stabilă, necesită unelte moleculare complexe pentru a fi modificată în siguranță.",
+    "sursa": "Quanta Magazine",
+    "regiune": "INT",
+    "link": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123",
+    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/11/DNA-Repair-cr-Ada-Zejun-Shen-Social.jpg",
+    "data": "2026-12-10T16:22:46Z"
+  },
+  {
+    "titlu": "Lilian Carp sesizează Parchetul în cazul documentului fals despre trenul Chișinău-Kiev",
+    "rezumat": "Deputatul Lilian Carp a depus o sesizare la Procuratura Generală privind un fals lansat în spațiul public de politicianul Vasile Costiuc. Ac Acesta acuza în mod nereal că trenul de pasageri ar fi fost folosit pentru transport de armament.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/lilian-carp-a-sesizat-procuratura-generala-in-cazul-falsului-lansat-de-vasile-costiuc-privind-trenul-chisinau-kiev",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796818112949-nphnc4izsy.png",
+    "data": "2026-12-10T16:22:46Z"
+  },
+  {
+    "titlu": "Franța acordă Republicii Moldova 75 de milioane de euro pentru reforme",
+    "rezumat": "Agenția Franceză de Dezvoltare va finanța proiecte legate de tranziția energetică și protecția mediului în Republica Moldova. Fondurile vin în sprijinul reformelor structurale asumate de autoritățile de la Chișinău.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/afd-va-acorda-republicii-moldova-75-de-milioane-de-euro-pentru-reforme-energetice-si-de-mediu",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x848x2/large/6b1ab1a261aff_6b1aa38591801_55700632739_7349b43d09_k.webp",
+    "data": "2026-12-10T16:22:46Z"
+  },
+  {
+    "titlu": "Malaezia propune un lichid de răcire din ulei de palmier pentru centrele de date",
+    "rezumat": "Un nou produs derivat din uleiul de palmier ar putea reduce semnificativ consumul de apă în centrele de date. Inovația promite să îmbunătățească eficiența ecologică a infrastructurii IT majore.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/malaysia-touts-palm-oil-derived-coolant-that-could-help-data-centers-cut-water-use",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10091958/MPOB_4testing_immersive_cooling_with_computer_components.jpeg",
+    "data": "2026-12-10T16:22:46Z"
+  },
+  {
+    "titlu": "Șoferiță amendată la Chișinău după ce i s-a făcut rău la volan",
+    "rezumat": "O femeie care a oprit de urgență pe marginea drumului pentru a evita un accident, din cauza problemelor de sănătate, s-a trezit sancționată contravențional. Cazul a stârnit dezbateri privind empatia și aplicarea rigidă a regulilor de circulație.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/social/la-chisinau-unei-femei-i-s-a-facut-rau-la-volan-in-loc-de-ajutor-a-primit-o-amenda",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/ba5573187d16a700e8a0a6d530c7597a.jpg",
+    "data": "2026-12-10T16:22:46Z"
+  },
+  {
+    "titlu": "Cum reușește o cunoscută cântăreață ucraineană să creeze muzică în plin război",
+    "rezumat": "Artista Zlata Ognevich își documentează viața cotidiană din Kiev, continuând să compună și să susțină moralul soldaților. În ciuda bombardamentelor constante, ea își menține proiectele muzicale internaționale.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/10/we-create-perform-and-live-between-air-raids-a-week-in-the-life-of-ukrainian-singer-zlata-",
+    "imagine": "https://images.euronews.com/articles/stories/10/01/52/79/1200x675_cmsv2_0c6a999e-1976-5ed5-8180-1b19ac6cf670-10015279.jpg",
+    "data": "2026-12-10T16:22:46Z"
+  },
+  {
+    "titlu": "O companie de software AI atinge o evaluare de 1,35 miliarde de dolari",
+    "rezumat": "Startup-ul Conduct a înregistrat o creștere masivă a valorii de piață în mai puțin de șase ani. Investitorii mizează pe instrumente avansate de inteligență artificială dedicate modernizării codului sursă pentru companii.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?resize=1200,800",
+    "data": "2026-12-10T16:22:46Z"
+  },
+  {
+    "titlu": "Astronomii au descoperit prima planetă care pare să dispară din vizor",
+    "rezumat": "Cercetătorii au identificat un corp ceresc masiv și fierbinte a cărui orbită este modificată gravitațional de o planetă vecină. Acest fenomen va face ca planeta să devină invizibilă pentru observațiile directe timp de decenii.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/hot-jupiter-disappearing-planet.webp",
+    "data": "2026-12-10T16:22:46Z"
+  },
+  {
+    "titlu": "Institutul Oncologic din Republica Moldova ar putea introduce ghizi pentru pacienți",
+    "rezumat": "Programul Național de Control al Cancerului prevede introducerea funcției de „navigator oncologic” începând cu 2027. Acești specialiști vor avea rolul de a îndruma bolnavii prin hățișul sistemului medical.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/din-2027-institutul-oncologic-ar-putea-avea-navigatori-care-sa-ghideze-pacientii-prin-sistemul-medical/33917111.html",
+    "imagine": "https://gdb.rferl.org/46D8B672-8714-43BF-B55D-CA641A7D5F64.jpg",
+    "data": "2026-12-10T16:22:46Z"
+  },
+  {
+    "titlu": "Președintele României s-a întâlnit cu ambasadorii Turciei și Japoniei la final de mandat",
+    "rezumat": "Șeful statului i-a primit la Palatul Cotroceni pe diplomații Özgür Kıvanç Altan și Takashi Katae. Întâlnirea a marcat încheierea misiunilor oficiale ale celor doi ambsadori în România.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/nicusor-dan-s-a-intalnit-cu-ambasadorii-turciei-si-japoniei-la-finalul-mandatelor-acestora-in-romania-23857770",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/nicusor-dan-ambasador-japonia.jpg",
+    "data": "2026-12-10T16:22:46Z"
+  },
+  {
+    "titlu": "ONU publică un raport esențial privind utilizarea terenurilor și criza climatică",
+    "rezumat": "Cea de-a treia ediție a raportului global privind terenurile subliniază prioritățile legate de climă, agricultură și biodiversitate. Specialiștii au sintetizat cinci concluzii majore pentru viitorul planetei.",
+    "sursa": "Carbon Brief",
+    "regiune": "INT",
+    "link": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
+    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/12/3FYFDNB.webp",
+    "data": "2026-12-10T16:22:46Z"
+  },
+  {
     "titlu": "Scenariul pesimist al Finanțelor pentru datoria publică s-a produs deja: Deprecierea din acest an a leului umflă datoria cu aproape 40 mld. lei, circa 2% din PIB - Liniile strategice de administrare a datoriei",
     "rezumat": "Scenariul negativ de risc valutar din strategia datoriei publice, care urcă datoria cu 40 mld. lei, s-a împlinit aproape complet în 2026.",
     "sursa": "CursDeGuvernare",
@@ -6163,140 +6298,5 @@
     "link": "https://www.gandul.ro/actualitate/incendiu-intr-un-complex-de-locuinte-sociale-din-judetul-satu-mare-130-de-persoane-s-au-autoevacuat-21086654",
     "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/whatsapp-image-2026-12-10-at-06-39-46.jpg",
     "data": "2026-12-10T08:03:12Z"
-  },
-  {
-    "titlu": "Avertisment privind riscurile atacurilor hibride rusești asupra piețelor financiare",
-    "rezumat": "Liderii internaționali avertizează că Rusia ar putea viza marile centre financiare globale. Marea Britanie este considerată o țintă vulnerabilă în fața unor eventuale atacuri hibride.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/uk/home-news/russia-ukraine-zelensky-putin-hybrid-warfare-uk-markets-b3099338.html",
-    "imagine": "https://static.independent.co.uk/2026/12/07/16/01M98F7PWZBKGQ62XM2E7NRVHG.jpg?width=1200&height=800&crop=1200:800",
-    "data": "2026-12-10T08:03:12Z"
-  },
-  {
-    "titlu": "O nouă specie de scorpion, descoperită în zonele vulcanice din Chile",
-    "rezumat": "Oamenii de știință au identificat o specie necunoscută de scorpion în regiunile muntoase și vulcanice din Chile. Descoperirea subliniază importanța conservării ecosistemelor unice din această zonă.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/short-article/2026/12/in-chiles-volcanic-highlands-a-tiny-scorpion-emerges-as-a-new-species",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10055508/Brachistosternus-ascotan.jpg",
-    "data": "2026-12-10T08:03:12Z"
-  },
-  {
-    "titlu": "Fost director la X lansează un startup pentru securitatea digitală",
-    "rezumat": "Un nou proiect antreprenorial își propune să ajute companiile să deosebească traficul legitim de cel fraudulos. Inițiativa vine pe fondul integrării tot mai mari a agenților autonomi în mediul online.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1244628178.jpg?resize=800,1200",
-    "data": "2026-12-10T08:03:12Z"
-  },
-  {
-    "titlu": "Schimbări la vârful companiei de investiții Apollo",
-    "rezumat": "Scott Kleinman a devenit vicepreședinte la Apollo, iar John Zito a fost numit co-director pentru managementul activelor. Măsura vine în contextul unor estimări de cheltuieli de 1,38 miliarde de dolari și a unor obiective financiare ambițioase.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/apollo-john-zito-asset-management-ceo-succession-120926",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/John-Zito-Apollo-Global-Management-120926.jpg",
-    "data": "2026-12-10T07:54:27Z"
-  },
-  {
-    "titlu": "Ilan Șor, desemnat „Omul Anului 2026” în corupție de OCCRP",
-    "rezumat": "Rețeaua internațională de jurnaliști de investigație OCCRP l-a desemnat pe Ilan Șor drept Omul Anului 2026 în domeniul crimei organizate și corupției. Anunțul a fost făcut de Ziua Internațională Anticorupție.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/ed74b622074719cb/ilan-sor-desemnat-omul-anului-2026-in-crima-organizata-si-coruptie-ce-a-stat-la-baza-deciziei-retelei-internationale-occrp.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261209221256/a52cbd3a-cf45-4a74-a170-c5914a5c3722.jpg",
-    "data": "2026-12-10T07:54:27Z"
-  },
-  {
-    "titlu": "Extremiștii recrutează tineri prin muzică pentru cluburile de luptă",
-    "rezumat": "Grupările neo-legionare folosesc mesaje violente transmise prin genuri muzicale precum rockul naționalist și black metalul neo-nazist pentru a atrage noi adepți în sălile de antrenament afiliate Radical Fight Club.",
-    "sursa": "Context.ro",
-    "regiune": "RO",
-    "link": "https://context.ro/cum-racoleaza-prin-muzica-extremistii-neo-legionari-noi-adepti-pentru-radical-fight-club-din-transilvania-pana-la-chisinau-episodul-3-anturajul-radical-locul-unde-rock-ul-nationalist",
-    "imagine": "https://context.ro/wp-content/uploads/2026/11/website-covers-3.jpg",
-    "data": "2026-12-10T07:54:27Z"
-  },
-  {
-    "titlu": "Incendiu la un uscător de cereale din județul Brăila",
-    "rezumat": "Un uscător de cereale din localitatea Baldovinești a luat foc joi dimineață, în interior aflându-se aproximativ 20 de tone de cereale. Autoritățile au confirmat că nu există victime.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/eveniment/incendiu-la-un-uscator-de-cereale-din-baldovinesti-judetul-braila-in-interior-sunt-aproximativ-20-de-tone-de-cereale-nu-sunt-victime-1922403910162026120923044724",
-    "imagine": "https://i0.1616.ro/media/2/2701/33631/23044724/1/incendiu-buzau.jpg?width=640",
-    "data": "2026-12-10T07:54:27Z"
-  },
-  {
-    "titlu": "Reformele sociale propuse de Burnham ar putea fi insuficiente",
-    "rezumat": "Prim-ministrul a organizat o reuniune cu liderii partidelor politice pe tema asistenței sociale. Discuțiile au avut loc înaintea raportului preliminar care va fi prezentat de baronesa Casey săptămâna viitoare.",
-    "sursa": "Channel 4 News",
-    "regiune": "INT",
-    "link": "https://www.channel4.com/news/burnham-social-care-reforms-will-not-fix-system-interim-review-expected-to-say",
-    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/vicmacthumb-1.png",
-    "data": "2026-12-10T07:54:27Z"
-  },
-  {
-    "titlu": "Platformele de șomaj din SUA, nefuncționale în urma unui atac cibernetic",
-    "rezumat": "Mai multe site-uri web guvernamentale dedicate indemnizațiilor de șomaj au căzut miercuri seară. Oficialii investighează cauzele incidentului cibernetic.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/unemployment-systems-cyberattack-states-offline-2026-12",
-    "imagine": "https://i.insider.com/6b1a1d11b54e5809c74e09c3?width=1200&format=jpeg",
-    "data": "2026-12-10T07:54:27Z"
-  },
-  {
-    "titlu": "Patru medalii pentru elevii moldoveni la Olimpiada de Științe",
-    "rezumat": "Lotul național de juniori al Republicii Moldova a obținut patru medalii de bronz la a 23-a ediție a Olimpiadei Internaționale de Științe. Competiția s-a desfășurat la Sofia, cu participarea elevilor din mai multe țări.",
-    "sursa": "Diez.md",
-    "regiune": "MD",
-    "link": "https://diez.md/2026/12/10/elevii-din-republica-moldova-au-obtinut-patru-medalii-la-olimpiada-internationala-de-stiinte-pentru-juniori",
-    "imagine": "https://diez.md/wp-content/uploads/2026/12/ijso2026_mda_team-official.jpeg",
-    "data": "2026-12-10T07:54:27Z"
-  },
-  {
-    "titlu": "Întrevederea dintre Volodimir Zelenski și Emmanuel Macron a fost amânată",
-    "rezumat": "Întâlnirea planificată la Paris între președintele ucrainean Volodimir Zelenski și omologul său francez Emmanuel Macron a fost amânată pentru o dată ulterioară.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/intalnirea-lui-zelenski-cu-macron-la-paris-a-fost-amanata",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b19d20b8e01e_macron-si-zelenski-x.webp",
-    "data": "2026-12-10T07:54:27Z"
-  },
-  {
-    "titlu": "Val de frig și ninsori în România în acest weekend",
-    "rezumat": "Meteorologii anunță o răcire accentuată a vremii și ninsori în diverse regiuni din țară. O informare meteo vizează ninsori și depuneri de polei la nivel național.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/meteo/vremea-se-raceste-din-nou-in-weekend-meteorologii-anunta-in-ce-zone-sunt-asteptate-ninsori-4073291",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMiUyRjE4JTJGMjU5NjQ0OF8yNTk2/NDQ4X0lOU1RBTlRfWkFQQURBX0JVQ1VS/RVNUSV8wMF9JTlFVQU1fUGhvdG9zX09j/dGF2X0dhbmVhLmpwZyZ3PTEyMDAmaD02/MzAmemM9MSZoYXNoPTRkYzYwYTM1MWUwODkyMmJiYjJkNjg0MmQ0YzVmNzY5.thumb.jpg",
-    "data": "2026-12-10T07:54:27Z"
-  },
-  {
-    "titlu": "Zelenski, plasat de POLITICO în fruntea liderilor europeni pentru 2027",
-    "rezumat": "Președintele Ucrainei ocupă primul loc în clasamentul celor mai influente personalități pentru viitorul Europei în 2027, realizat de publicația POLITICO. Vladimir Putin se află pe poziția a șasea.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/externe/zelenski-desemnat-de-politico-cea-mai-influenta-personalitate-pentru-viitorul-europei-in-2027-putin-ocupa-locul-sase-23857275",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8168711-hepta_mediafax_foto-dpa_hepta.jpg",
-    "data": "2026-12-10T07:54:27Z"
-  },
-  {
-    "titlu": "Moldovenii păstrează în locuințe aproximativ 120 de miliarde de lei",
-    "rezumat": "Expertul economic Veaceslav Ioniță semnalează că sumele mari de bani deținute în numerar de populație nu generează venituri. El recomandă orientarea spre investiții imobiliare sau instrumente financiare sigure.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/economic/moldovenii-tin-in-case-circa-120-de-miliarde-de-lei-care-nu-le-aduc-venituri",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/61a5b9d6e3339b8a99e9eefc1c83e932.jpg",
-    "data": "2026-12-10T07:54:27Z"
-  },
-  {
-    "titlu": "Dezbateri privind invitații la evenimentele oficiale ale președinției",
-    "rezumat": "Cea mai recentă serie de dezbateri video realizată de PressOne analizează argumentele pro și contra privind persoanele care ar trebui invitate de președinte la evenimentele oficiale.",
-    "sursa": "PressOne",
-    "regiune": "RO",
-    "link": "https://pressone.ro/video-pe-cine-ar-trebui-sa-invite-presedintele-la-evenimentele-oficiale-pro-si-contra",
-    "imagine": "https://img.pressone.ro/7-KsJTsM8VgOQCrSqKPBqitmReM=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F08150552%2FSite_Cover_Ana.png",
-    "data": "2026-12-10T07:54:27Z"
   }
 ]
