@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Inteligența artificială ajută la rezolvarea unei probleme milenare din fizica cuantică",
+    "rezumat": "Două descoperiri majore au revitalizat un domeniu stagnant al fizicii matematice cu ajutorul inteligenței artificiale. Cercetătorii sunt nevoiți să își adapteze rapid metodele de lucru pentru a ține pasul cu noile evoluții.",
+    "sursa": "Quanta Magazine",
+    "regiune": "INT",
+    "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209",
+    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Social.jpg",
+    "data": "2026-12-10T13:24:03Z"
+  },
+  {
+    "titlu": "Moldova a ratificat acordul de cooperare tehnico-militară cu Ucraina",
+    "rezumat": "Parlamentul de la Chișinău a ratificat acordul ce permite consolidarea cooperării în domeniul apărării dintre Republica Moldova și Ucraina. Documentul vizează modernizarea tehnicii militare și instruirea specialiștilor, fără a permite însă dislocarea de trupe străine.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92354/parlamentul-a-ratificat-acordul-de-cooperare-tehnico-militara-cu-ucraina-documentul-nu-permite-dislocarea-trupelor-straine",
+    "imagine": "https://storage.moldova1.md/images/c28e10ab-1f77-4c47-9864-a8fdba6bff19.jpg",
+    "data": "2026-12-10T13:24:03Z"
+  },
+  {
+    "titlu": "Înființarea Parcului Național Făgăraș generează dezbateri în comunitățile locale",
+    "rezumat": "Proiectul Parcului Național Făgăraș aduce în prim-plan opinii contradictorii privind dezvoltarea zonei. În timp ce susținătorii promit prosperitate economică și protecția mediului, comunitățile locale își exprimă temeri legate de posibilele restricții impuse.",
+    "sursa": "Green Report",
+    "regiune": "RO",
+    "link": "https://green-report.ro/parcul-national-fagaras-intre-promisiunea-prosperitatii-si-temerile-comunitatilor-locale",
+    "imagine": "https://green-report.ro/wp-content/uploads/2026/07/Dezbatere-Fagaras-Fest-ok.jpg",
+    "data": "2026-12-10T13:24:03Z"
+  },
+  {
+    "titlu": "Proteste ale studenților papuași în Indonezia pentru organizarea unui nou referendum",
+    "rezumat": "Studenții din Papua au ieșit în stradă în mai multe orașe din Indonezia, solicitând dreptul la autodeterminare. Tensiunile din această regiune bogată în resurse dar săracă persistă încă de la preluarea controlului de către Jakarta în 1969.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/southeast-asia/papua-indonesia-protests-deaths-referendum-b3100352.html",
+    "imagine": "https://static.independent.co.uk/2026/12/10/12/2026-12-10T111951Z_604980647_RC2Z4PA5MPAV_RTRMADP_3_INDONESIA-CONFLICT-PAPUA.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-10T13:24:03Z"
+  },
+  {
+    "titlu": "Bărbat reținut după ce a amenințat cadrele medicale din Zalău",
+    "rezumat": "Un bărbat de 42 de ani a fost reținut la Zalău după ce a amenințat personalul Spitalului Județean cu un cuțit. Incidentul a avut loc la scurt timp după decesul mamei sale internate, bărbatul pătrunzând neautorizat în salon.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/amenintare-cutit/medici-sju-zalau-barbat-retinut-mama-moarta-2052802",
+    "imagine": "https://s1.ziareromania.ro/?mmid=2af9356b409403999f",
+    "data": "2026-12-10T13:24:03Z"
+  },
+  {
+    "titlu": "Președintele Indoneziei anunță reforme economice majore și atragerea investitorilor privați",
+    "rezumat": "Președintele Prabowo a prezentat un plan ambițios de restructurare economică în cadrul unui forum desfășurat în Bali. Strategia include reducerea sectorului de stat, privatizarea unor active și deschiderea infrastructurii către investițiile private.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/10/1000-friends-are-too-few-in-bali-prabowo-pitches-a-new-indonesia-to-the-world",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/85/19/1200x675_cmsv2_1145d8a0-34c2-5703-889f-7e00c9170d8e-10028519.jpg",
+    "data": "2026-12-10T13:24:03Z"
+  },
+  {
+    "titlu": "Calitatea aerului s-a îmbunătățit în Chișinău după incendiul din Poșta Veche",
+    "rezumat": "Autoritățile au ridicat Codul Galben de poluare în sectorul Poșta Veche din Chișinău, trecând la Cod Verde. Concentrația de substanțe nocive din aer a scăzut semnificativ, deși pompierii încă lucrează la lichidarea completă a incendiului.",
+    "sursa": "Știri.md",
+    "regiune": "MD",
+    "link": "https://stiri.md/article/social/aer-mai-putin-poluat-in-chisinau-dupa-incendiul-de-la-posta-veche-codul-galben-ridicat",
+    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/a905ede57b3565b07c34db29310f5605.jpg",
+    "data": "2026-12-10T13:24:03Z"
+  },
+  {
+    "titlu": "Nuclearelectrica renunță la NuScale pentru proiectul mini-reactoarelor de la Doicești",
+    "rezumat": "Compania Nuclearelectrica a decis să oprească colaborarea cu producătorul american NuScale. Decizia vizează proiectul reactoarelor modulare mici (SMR) din localitatea Doicești, urmând să fie căutat un alt partener tehnologic.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/economie/nuclearelectrica-renunta-la-nuscale-si-cauta-un-alt-partener-pentru-mini-reactoarele-nucleare-de-la-doicesti",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2024/03/doicesti-centrala-nuscale-scaled.jpg",
+    "data": "2026-12-10T13:24:03Z"
+  },
+  {
+    "titlu": "Inteligența artificială redefinește topul celor mai populare limbaje de programare",
+    "rezumat": "Limbajul Python își menține poziția de lider în domeniu, însă extinderea instrumentelor de inteligență artificială schimbă modul în care se programează. Noile tehnologii influențează direct modul în care dezvoltatorii aleg și utilizează limbajele de codare.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/top-programming-languages",
+    "imagine": "https://spectrum.ieee.org/media-library/image.jpg?id=61631330&width=1200&height=600&coordinates=0%2C236%2C0%2C384",
+    "data": "2026-12-10T13:24:03Z"
+  },
+  {
+    "titlu": "Comuna Feldioara ar putea prelucra minerale rare aduse din Groenlanda",
+    "rezumat": "O companie americană intenționează să aducă în comuna Feldioara din județul Brașov zăcăminte rare extrase din Groenlanda. Proiectul strategic vizează introducerea localității pe harta internațională a prelucrării mineralelor critice până în 2027.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/o-comuna-din-romania-ar-putea-deveni-destinatia-2578040.html",
+    "imagine": "https://cdn.adh.reperio.news/image-5/56459afb-b76d-4d58-979f-698ebde3c2b1/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0%252C0.916%252C1",
+    "data": "2026-12-10T13:24:03Z"
+  },
+  {
+    "titlu": "Trei liceeni din Chișinău au fost reținuți după amenințări cu bombă",
+    "rezumat": "Poliția din Chișinău a reținut trei elevi de liceu bănuiți că ar fi trimis mesaje de amenințare la adresa mai multor școli. Oamenii legii efectuează cercetări pentru a stabili toate circumstanțele acestor acțiuni.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/incidente/trei-liceeni-suspectati-de-expedierea-unor-amenintari-catre-scoli-retinuti-in-capitala",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/b4c9603810339c782b082cca55c27f2b.jpg",
+    "data": "2026-12-10T13:24:03Z"
+  },
+  {
+    "titlu": "Investiție americană de peste 68 de milioane de lei în Portul Constanța",
+    "rezumat": "Portul Constanța va fi dotat cu patru sisteme maritime autonome de tip Triton în cadrul unei investiții de anvergură. Proiectul include și posibilitatea construirii unei fabrici de roboți maritimi în România, care va crea până la 250 de locuri de muncă.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/economic/americanii-vor-sa-produca-roboti-maritimi-in-romania-investitie-de-peste-68-de-milioane-de-lei-in-portul-constanta-23857568",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/7091821-mediafax_foto-alexandru_raita-scaled.jpg",
+    "data": "2026-12-10T13:24:03Z"
+  },
+  {
+    "titlu": "Naționala Moldovei și-a aflat adversarele din preliminariile pentru EURO 2028",
+    "rezumat": "La Belfast a avut loc tragerea la sorți pentru turneul de calificare la Campionatul European din 2028. Selecționata Republicii Moldova a fost repartizată în Grupa L, urmând să întâlnească adversarii stabiliți din urnele valorice.",
+    "sursa": "Moldfootball",
+    "regiune": "MD",
+    "link": "https://moldfootball.com/ru/news/opredelilisi-korziny-pered-zherebievkoi",
+    "imagine": "https://moldfootball.com/upfiles/info_line/0bc0b0b6cdd621cd2d9764d7ab7e619e68932344.jpg",
+    "data": "2026-12-10T13:24:03Z"
+  },
+  {
+    "titlu": "Ghana ar putea obține venituri din reducerea despăduririlor",
+    "rezumat": "Ghana este eligibilă pentru obținerea unor recompense financiare semnificative în schimbul combaterii defrișărilor necontrolate. Veniturile provin din programe internaționale ce sprijină conservarea pădurilor și reducerea emisiilor de carbon.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10051236/3840px-An_African_Elephant_at_the_Mole_National_Park_in_Northern_Ghana-scaled.jpg",
+    "data": "2026-12-10T13:24:03Z"
+  },
+  {
+    "titlu": "Producătorii de jucării renunță la inteligența artificială din motive de siguranță",
+    "rezumat": "Temerile privind protecția datelor și siguranța copiilor determină marii producători de jucării să evite integrarea inteligenței artificiale. De exemplu, compania Mattel a confirmat că nu mai dezvoltă astfel de produse în prezent.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/inteligenta-artificiala/jucariile-cu-inteligenta-artificiala-nu-mai-reprezinta-o-prioritate-pe-fondul-temerilor-privind-siguranta-copiilor-19291143",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2017/06/16425268/2-barbie.jpg",
+    "data": "2026-12-10T13:24:03Z"
+  },
+  {
     "titlu": "Noi detalii despre supervulcanul Toba și riscul erupțiilor viitoare",
     "rezumat": "Acum aproximativ 74.000 de ani, supervulcanul Toba din Sumatra a provocat cea mai mare erupție din ultimii 2,6 milioane de ani. Cercetătorii analizează impactul acestui eveniment pentru a înțelege riscurile unor viitoare erupții majore.",
     "sursa": "Știință & Tehnică",
@@ -45,15 +180,6 @@
     "data": "2026-12-10T13:13:22Z"
   },
   {
-    "titlu": "Președintele Indoneziei propune o reformă economică majoră la Bali",
-    "rezumat": "Președintele Prabowo a anunțat planuri ambițioase de reducere a sectorului de stat și deschidere a infrastructurii pentru investitorii privți. Inițiativa face parte dintr-o reformă amplă a economiei indoneziene coordonată prin noul fond național Danantara.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/10/1000-friends-are-too-few-in-bali-prabowo-pitches-a-new-indonesia-to-the-world",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/85/19/1200x675_cmsv2_1145d8a0-34c2-5703-889f-7e00c9170d8e-10028519.jpg",
-    "data": "2026-12-10T13:13:22Z"
-  },
-  {
     "titlu": "Trei liceeni din Chișinău, rețeați pentru mesaje de amenințare la școli",
     "rezumat": "Oamenii legii au reținut trei elevi de liceu din capitala Republicii Moldova. Aceștia sunt bănuiți că au trimis mesaje de amenințare vizând mai multe instituții de învățământ din oraș.",
     "sursa": "Point.md",
@@ -78,15 +204,6 @@
     "regiune": "RO",
     "link": "https://context.ro/afacerile-familiei-presedintelui-comisiei-care-acrediteaza-furnizorii-de-cursuri-pentru-fizioterapeuti-sotia-vinde-cursuri-el-avizeaza-fizioterapeutul-care-a-criticat-public-situatia-a-fost-su",
     "imagine": "https://context.ro/wp-content/uploads/2026/12/cover.png",
-    "data": "2026-12-10T13:13:22Z"
-  },
-  {
-    "titlu": "Nuclearelectrica renunță la parteneriatul cu NuScale pentru reactoarele de la Doicești",
-    "rezumat": "Compania românească a decis să întrerupă colaborarea cu firma americană NuScale privind dezvoltarea reactoarelor modulare mici. Nuclearelectrica va căuta acum un nou partener pentru continuarea proiectului de la Doicești.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/economie/nuclearelectrica-renunta-la-nuscale-si-cauta-un-alt-partener-pentru-mini-reactoarele-nucleare-de-la-doicesti",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2024/03/doicesti-centrala-nuscale-scaled.jpg",
     "data": "2026-12-10T13:13:22Z"
   },
   {
@@ -123,15 +240,6 @@
     "regiune": "MD",
     "link": "https://www.ziarulnational.md/parlamentul-a-adoptat-reforma-salariala-majorari-medii-de-157-din-2027",
     "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b1a95916d329_6b1a8e6f135b3_55700439191_1aa479acee_k.webp",
-    "data": "2026-12-10T13:13:22Z"
-  },
-  {
-    "titlu": "Ghana ar putea obține fonduri substanțiale din reducerea defrișărilor",
-    "rezumat": "Publicația urmărește inițiativele de mediu și conservare, evidențiind cum statele pot genera venituri importante prin scăderea verificată a ratei de defrișare a pădurilor.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10051236/3840px-An_African_Elephant_at_the_Mole_National_Park_in_Northern_Ghana-scaled.jpg",
     "data": "2026-12-10T13:13:22Z"
   },
   {
@@ -6190,113 +6298,5 @@
     "link": "https://zonait.ro/joaca-gta-vi-pe-televizor-samsung",
     "imagine": "https://zonait.ro/wp-content/uploads/2026/12/GTAVI_SamsungXbox_TVInventory_SponsoredRow_768x432_Deliv-1-664x374-1.jpg",
     "data": "2026-12-09T18:13:03Z"
-  },
-  {
-    "titlu": "Buletin informativ săptămânal despre activitatea de lobby în Uniunea Europeană",
-    "rezumat": "Platforma Politico Europe oferă o analiză săptămânală dedicată campaniilor, activităților de lobby și influenței politice la nivelul Uniunii Europene. Publicația urmărește tendințele și deciziile relevante din culisele Bruxelles-ului.",
-    "sursa": "Politico Europe",
-    "regiune": "INT",
-    "link": "https://www.politico.eu/newsletter/politico-eu-influence",
-    "imagine": "https://www.politico.eu/wp-content/uploads/2025/02/04/EU-Influence.png",
-    "data": "2026-12-09T18:13:03Z"
-  },
-  {
-    "titlu": "Nicolae Botgros a părăsit conducerea orchestrei „Lăutarii” după aproape 50 de ani",
-    "rezumat": "Dirijorul Nicolae Botgros a renunțat la funcția de director artistic al Orchestrei „Lăutarii”. Conducerea ansamblului a fost preluată de fiul său, violonistul Corneliu Botgros.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/social/nicolae-botgros-a-plecat-de-la-lautarii-dupa-aproape-jumatate-de-secol-la-conducerea-orchestrei",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/9be6bbc7708ac78b53062dc6202b6bbc.jpg",
-    "data": "2026-12-09T18:03:35Z"
-  },
-  {
-    "titlu": "Fragmente de dronă, descoperite în nordul Republicii Moldova",
-    "rezumat": "Bucăți dintr-o dronă au fost găsite în raionul Edineț, după ce două aparate de zbor au trecut ilegal granița pe fondul atacurilor rusești din Ucraina. Nu au fost înregistrate victime în urma acestui incident.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/fragmente-de-drona-descoperite-in-nordul-r-moldova-dupa-un-nou-atac-rusesc-asupra-ucrainei/33916239.html",
-    "imagine": "https://gdb.rferl.org/cd4498f2-5f5c-4425-2e17-08df3ee80755_w1200_h630.jpg",
-    "data": "2026-12-09T18:03:35Z"
-  },
-  {
-    "titlu": "Noi soluții pentru extinderea pieței mașinilor electrice",
-    "rezumat": "Compania Splitvolt investește în tehnologii inovatoare pentru a simplifica utilizarea și adoptarea automobilelor electrice. Inițiativa vine ca răspuns la provocările actuale din domeniul mobilității verzi.",
-    "sursa": "CleanTechnica",
-    "regiune": "INT",
-    "link": "https://cleantechnica.com/ev-fast-home-charging",
-    "imagine": "https://cleantechnica.com/wp-content/uploads/2023/11/SplitvoltLifestyle-1.Blkfinal-scaled.jpg",
-    "data": "2026-12-09T18:03:35Z"
-  },
-  {
-    "titlu": "Proiectul care redefinește viitorul locurilor de muncă",
-    "rezumat": "O analiză detaliată arată cum inteligența artificială și recrutarea bazată pe competențe transformă piața muncii. Inițiativa urmărește îmbunătățirea stării de bine a angajaților și succesul organizațional.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/sc/introducing-the-better-work-project-hub",
-    "imagine": "https://cdn.prod.website-files.com/68f82a2343ed7bfc9219a959/69446e623389185b8dd9e416_Indeed_Hub_2x1.png",
-    "data": "2026-12-09T18:03:35Z"
-  },
-  {
-    "titlu": "Adolescent de 13 ani, acuzat de crimă în metroul din New York",
-    "rezumat": "Un minor în vârstă de 13 ani a fost pus sub acuzare pentru omor de gradul doi de către o instanță de familie. Cazul a stârnit o serie de controverse și reacții în rândul comunității locale.",
-    "sursa": "CBS News World",
-    "regiune": "INT",
-    "link": "https://www.cbsnews.com/news/neighbor-13-year-old-charged-nyc-subway-attack-wasnt-loved-enough",
-    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/07/558a8146-a34c-44fc-a893-dc20e0f0c05c/thumbnail/1200x630/9e6535df0cba0bfb29137973e83a65f2/cbsn-fusion-charges-could-change-in-jie-cai-liang-case-as-nyc-demands-justice-for-jacky-thumbnail.jpg",
-    "data": "2026-12-09T18:03:35Z"
-  },
-  {
-    "titlu": "Conducătorii din fotbalul românesc critică o propunere venită de la națională",
-    "rezumat": "Mihai Stoica și Victor Angelescu au respins categoric o idee lansată în spațiul public de selecționerul României. Cei doisprezece oficiali au căzut de acord asupra caracterului nerealist al propunerii.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/mm-stoica-si-victor-angelescu-s-au-pus-de-acord-dupa-propunerea-lui-gica-hagi-cea-mai-mare-tampenie.html",
-    "imagine": "https://www.sport.ro/img/2026/12/09/173730/photo-collagepng-7.png?fm=jpg&q=80&fit=crop&crop=1920%2C1080%2C0%2C0&w=1280",
-    "data": "2026-12-09T18:03:35Z"
-  },
-  {
-    "titlu": "Parlamentul votează joi bugetul de stat pentru anul 2027",
-    "rezumat": "Deputații se reunesc în ședință plenară pentru a dezbate și vota legea bugetului de stat în a doua lectură. Pe ordinea de zi figurează și bugetul asigurărilor sociale.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/deputatii-se-intrunesc-joi-in-sedinta-bugetul-de-stat-pentru-2027-urmeaza-sa-fie-votat-in-lectura-a-doua",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/10/parlament.jpg",
-    "data": "2026-12-09T18:03:35Z"
-  },
-  {
-    "titlu": "Google lansează asistenți virtuali autonomi pentru companii",
-    "rezumat": "Gigantul tehnologic a extins disponibilitatea globală a inteligenței artificiale Gemini și a introdus asistenții „minis”. Noile unelte sunt concepute să colaboreze direct cu echipele de angajați.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/google-lanseaza-asistentii-virtuali-minis-intensificand-competitia-pe-piata-agentilor-ai-1922405309492026121923043104",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23043104/1/google-hq-2.png?width=640",
-    "data": "2026-12-09T18:03:35Z"
-  },
-  {
-    "titlu": "Atacant de 25 de milioane de euro în curtea celor de la Rosenborg",
-    "rezumat": "Tânărul fotbalist Amin Chiakha atrage atenția cluburilor de top după un sezon excelent în care a marcat 21 de goluri. La doar 20 de ani, acesta este aproape de transferul carierei.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/la-20-de-ani-a-dat-21-de-goluri-in-acest-sezon-si-e-in-fata-transferului-carierei-25-000-000-e-4651429",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwOSUyRjMxMTk5ODhfMzExOTk4OF9w/cm9maW1lZGlhLTExNTA4NTU1MDMuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/MTcyYTU3ODVmYmUyYjY5OTNlOTY0ZjFiNTUxZDE5Yjk=.thumb.jpg",
-    "data": "2026-12-09T18:03:35Z"
-  },
-  {
-    "titlu": "Legislația americană deschide noi perspective pentru energia eoliană",
-    "rezumat": "Sectorul energiei eoliene din Statele Unite traversează o perioadă de transformare datorită noilor reglementări legislative. Dezbaterile vizează atât parcurile eoliene terestre, cât și cele maritime.",
-    "sursa": "Știință & Tehnică",
-    "regiune": "RO",
-    "link": "https://stiintasitehnica.com/vantul-schimbarii-cum-legislatia-americana-deschide-noi-orizonturi-pentru-energia-eoliana",
-    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/GettyImages-2204378076-1152x648-1.jpg",
-    "data": "2026-12-09T18:03:35Z"
-  },
-  {
-    "titlu": "Doi morți, inclusiv un copil, într-un atac cu dronă în Gaza",
-    "rezumat": "Autoritățile locale avertizează că taberele de refugiați au devenit zone calamitate din cauza inundațiilor. Peste 120.000 de corturi au fost distruse sau afectate grav de intemperii.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b19765c-1796830812.jpg?resize=1920%2C1440",
-    "data": "2026-12-09T18:03:35Z"
   }
 ]
