@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Refugiat ucrainean reținut de DIICOT într-un dosar de sabotaj rus",
+    "rezumat": "Un cetățean ucrainean cu statut de refugiat a fost reținut sub acuzația de tentativă de sabotaj. Ac Acesta ar fi fotografiat obiective militare românești la comanda Rusiei.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/reteaua-de-sabotaj-coordonata-de-rusia-un-refugiat-ucrainean-retinut-dupa-ce-a-fotografiat-obiective-militare-romanesti",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2023/05/ofiter-diicot-scaled.jpg",
+    "data": "2026-12-10T19:54:28Z"
+  },
+  {
+    "titlu": "Dominic Fritz critică discursul public al președintelui Nicușor Dan",
+    "rezumat": "Primarul Timișoarei, Dominic Fritz, l-a criticat pe președintele Nicușor Dan. El susține că declarațiile acestuia din urmă duc lipsă de o fibră morală mai pronunțată.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/dominic-fritz-il-critica-pe-presedintele-nicusor-2578178.html",
+    "imagine": "https://cdn.adh.reperio.news/image-7/71ab18e6-28a0-4e13-961b-a50f84ce313a/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-10T19:54:28Z"
+  },
+  {
+    "titlu": "Cele mai performante inele inteligente testate de experți în 2026",
+    "rezumat": "Specialiștii au testat mai multe inele inteligente de top, inclusiv noul Oura Ring 5. Gadgeturile sunt recomandate pentru monitorizarea avansată a sănătății și a activității fizice.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/article/best-smart-ring",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/img-0793_fc71ce.jpg",
+    "data": "2026-12-10T19:54:28Z"
+  },
+  {
+    "titlu": "Amazon va lansa în 2027 noi dispozitive portabile bazate pe inteligență artificială",
+    "rezumat": "Reprezentanții Amazon au anunțat pregătirea unor gadgeturi mobile cu inteligență artificială pentru anul 2027. Printre acestea s-ar putea număra ochelari inteligenți și alte formate inovatoare.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583.jpg",
+    "data": "2026-12-10T19:54:28Z"
+  },
+  {
+    "titlu": "Schimb de replici amuzant în Parlamentul Republicii Moldova între Grosu și Tarlev",
+    "rezumat": "O discuție din Parlamentul de la Chișinău a stârnit hohote de râs printre deputați. Incidentul a avut loc pe marginea unui proiect privind eliminarea vizelor cu Mongolia.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/958b853081f0e80e/stop-cadru-un-prieten-al-poporului-mongol-schimbul-de-replici-dintre-grosu-si-tarlev-care-a-starnit-hohote-de-ras-in-parlament.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
+    "imagine": "https://media.unimedia.info/unimedia/20261210211248/7121c55103823473f7dfaca1308c4fac80b8dd297ac23461df8cbfd5237d5892.jpg",
+    "data": "2026-12-10T19:54:28Z"
+  },
+  {
+    "titlu": "Laura Vicol îi cere scuze Ioanei Dogioiu după declarațiile despre indemnizațiile mamelor",
+    "rezumat": "Laura Vicol o critică dur pe Ioana Dogioiu din cauza poziției acesteia privind indemnizația pentru creșterea copilului. Fostului purtător de cuvânt i se solicită scuze publice adresate mamelor.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/laura-vicol-replica-ioana-dogioiu-indemnizatia-pentru-cresterea-copilului-21087424",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/laura-vicol-si-ioana-dogioiu-jpg.jpeg",
+    "data": "2026-12-10T19:54:28Z"
+  },
+  {
+    "titlu": "Samsung lansează Odyssey G6, primul monitor de gaming cu rată de 1.100 Hz",
+    "rezumat": "Samsung a prezentat primul monitor de gaming din lume capabil să atingă o frecvență de 1.100 Hz. Această performanță extremă este însă disponibilă exclusiv la rezoluție HD.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/monitoare/samsung-lanseaza-primul-monitor-de-gaming-de-1-100-hz-din-lume-exista-insa-un-compromis-19291168",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/Samsung-Odyssey-G6.3.jpg",
+    "data": "2026-12-10T19:54:28Z"
+  },
+  {
+    "titlu": "Program nou de sprijin și sănătate mintală pentru elevii de liceu",
+    "rezumat": "Inițiativa KIT aduce în școli un sistem de educație bazat pe sprijinul reciproc între adolescenți. Proiectul urmărește îmbunătățirea sănătății mintale prin implicarea directă a tinerilor.",
+    "sursa": "PressOne",
+    "regiune": "RO",
+    "link": "https://pressone.ro/de-la-colegul-de-scoala-la-adultul-de-incredere-cum-functioneaza-sprijinul-intre-adolescenti",
+    "imagine": "https://img.pressone.ro/3SOI-cFI4V-Z9TBjYPqSnaxLl_g=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F08150125%2Ffc21bf0f-7168-45ee-b097-27b004c6d03b.jpg",
+    "data": "2026-12-10T19:54:28Z"
+  },
+  {
+    "titlu": "Cristian Jardan explică motivele plecării sale de la Ministerul Culturii",
+    "rezumat": "Fostul ministru Cristian Jardan a vorbit despre circumstanțele în care a părăsit conducerea Ministerului Culturii. Acesta a menționat că decizia a aparținut premierului Vasile Tofan.",
+    "sursa": "Știri.md",
+    "regiune": "MD",
+    "link": "https://stiri.md/article/social/cristian-jardan-dezvaluie-de-ce-nu-a-ramas-ministru-al-culturii-in-guvernul-tofan",
+    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/cb197ba4b576cb3bc1b6879d082acabd.jpg",
+    "data": "2026-12-10T19:54:28Z"
+  },
+  {
+    "titlu": "Tânăr de 22 de ani salvat din Munții Piatra Craiului după o încercare riscantă de schi",
+    "rezumat": "Un tânăr neechipat corespunzător a cerut ajutorul salvamontiștilor în masivul Piatra Craiului. Salvatorii au avertizat că zăpada actuală nu permite practicarea în siguranță a schiului.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/tanar-22-ani-scapat-nevatamat-dupa-aventura-incredibila-piatra-craiului-avea-schiuri-alpin-clapari-partie-salvamontistii-avertizeaza-clipa-fata-nici-pune-problema-schiatului-piatra-craiului-1922404510182026122123046725",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23046725/1/938739187-1625809499574088-9012303971676547345-n.jpg?width=640",
+    "data": "2026-12-10T19:54:28Z"
+  },
+  {
+    "titlu": "Problemele privind ștergerea împrumuturilor pentru studenți au fost soluționate",
+    "rezumat": "Un oficial american a confirmat că erorile legate de programul de iertare a împrumuturilor pentru serviciul public au fost remediate. Cererile depuse vor fi procesate în curând.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/pslf-student-loan-forgiveness-applications-back-on-borrowers-debt-relief-2026-12",
+    "imagine": "https://i.insider.com/6b1ae52cb54e5809c74e0ca1?width=1200&format=jpeg",
+    "data": "2026-12-10T19:54:28Z"
+  },
+  {
+    "titlu": "Copii din România și Republica Moldova s-au reunit la Ungheni pentru sărbători",
+    "rezumat": "Aproximativ 300 de copii de pe ambele maluri ale Prutului au participat la forumul transfrontalier „Moș Crăciun fără hotare”. Evenimentul a inclus ateliere creative și activități artistice.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92387/-mos-craciun-fara-hotare--300-de-copii-din-republica-moldova-si-romania-au-sarbatorit-impreuna-la-ungheni",
+    "imagine": "https://storage.moldova1.md/images/c6cbeb76-0f99-4832-8112-ee2e730043f7.jpg",
+    "data": "2026-12-10T19:54:28Z"
+  },
+  {
+    "titlu": "Compania NuScale susține continuarea proiectului nuclear de la Doicești",
+    "rezumat": "După ce partea română a întrerupt colaborarea pentru reactoarele modulare, NuScale dă vina pe cerințele Bucureștiului. Compania americană își menține însă intenția de a dezvolta proiectul.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/americanii-de-la-nuscale-contraataca-in-chestiunea-reactoarelor-mici-de-la-doicesti-proiectul-nu-ar-fi-avansat-din-cauza-solicitarilor-partii-romane-vrea-sa-il-continue_1003907.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/05/centrala-nucleara-reactoare-smr-nuscale-power-6543254.webp",
+    "data": "2026-12-10T19:54:28Z"
+  },
+  {
+    "titlu": "Expoziția internațională Tourism & Travel Expo revine la Moldexpo în februarie",
+    "rezumat": "Centrul Moldexpo va găzdui între 5 și 7 februarie 2027 o nouă ediție a târgului turistic. La eveniment vor participa expozanți din șase țări Europene și din Republica Moldova.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/tourism-travel-expo-la-cea-de-a-30-a-editie-cu-participanti-din-r-moldova-si-din-sase-tari-din-europa",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796919430360-q15smh6ysz.jpg",
+    "data": "2026-12-10T19:54:28Z"
+  },
+  {
+    "titlu": "Premiu loto de peste 1,65 milioane de lei, câștigat în județul Hunedoara",
+    "rezumat": "Un bilet jucat în Hunedoara a adus premiul de categoria I la tragerea Loto 5/40. Valoarea câștigului se ridică la peste 1,65 milioane de lei.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/loto-649/premiu-de-peste-1-65-milioane-de-lei-la-loto-5-40-ce-alte-premii-au-fost-obtinute-la-tragerile-de-joi-10-decembrie.html",
+    "imagine": "https://stirileprotv.ro/img/2025/11/12/220000/62590892.jpg?fm=jpg&q=80&fit=crop&crop=4000%2C2250%2C0%2C656&watermark=og&w=1280",
+    "data": "2026-12-10T19:54:28Z"
+  },
+  {
     "titlu": "Povestea lui Răzvan: adolescentul de 15 ani care locuiește singur pentru a merge la liceu",
     "rezumat": "La doar 15 ani, Răzvan este elev în clasa a IX-a și locuiește singur în chirie, în Râmnicu Vâlcea, de luni până vineri. În fiecare weekend el se întoarce acasă la părinți, reușind să se descurce singur cu gătitul, cumpărăturile și școala.",
     "sursa": "PressOne",
@@ -6163,140 +6298,5 @@
     "link": "https://www.jurnal.md/ro/news/6f5a15be67e9f879/reforma-salariala-in-sectorul-bugetar-votata-in-lectura-a-doua-lefurile-vor-creste-cu-circa-16-la-suta-in-sectorul-public.html",
     "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261210131228/db95ab35-b5e9-4967-aecf-98b745684c02.jpg",
     "data": "2026-12-10T11:43:38Z"
-  },
-  {
-    "titlu": "Un nou proiect media aduce în prim-plan teme sociale esențiale",
-    "rezumat": "Proiectul „Istorii despre ceea ce contează” abordează subiecte de interes public major, precum schimbările climatice și educația digitală. Inițiativa își propune să ofere o perspectivă aprofundată asupra problemelor actuale.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/32531322.html",
-    "imagine": "https://gdb.rferl.org/01000000-0aff-0242-4a51-08db9362e0d4_w1200_h630.jpg",
-    "data": "2026-12-10T11:43:38Z"
-  },
-  {
-    "titlu": "Ghid complet pentru absolvenții care susțin examenul de bacalaureat",
-    "rezumat": "Organizatorii au stabilit detaliile organizatorice pentru probele de bacalaureat. Toate examenele vor începe la ora 9:00, iar elevii trebuie să respecte regulile impuse în centrele de evaluare.",
-    "sursa": "Diez.md",
-    "regiune": "MD",
-    "link": "https://diez.md/tot-ce-trebuie-sa-stii-despre-bac",
-    "imagine": "https://diez.md/wp-content/uploads/2026/04/bac.jpg",
-    "data": "2026-12-10T11:43:38Z"
-  },
-  {
-    "titlu": "Un cetățean ucrainean a fost reținut în dosarul de sabotaj coordonat de Rusia",
-    "rezumat": "Un refugiat ucrainean în vârstă de 55 de ani a fost reținut de DIICOT pentru implicare într-o rețea de spionaj. Acesta ar fi fotografiat obiective militare românești alături de un alt suspect.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/ucrainean-statut-refugiat-romania-retinut-dosarul-tentativei-sabotaj-coordonate-rusia-dejucate-autoritati-ar-fotografiat-alaturi-rusul-arestat-dosar-obiective-militare-punand-pericol-securitatea-1922403710422026121223045266",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23045266/1/diicot.jpg?width=640",
-    "data": "2026-12-10T11:43:38Z"
-  },
-  {
-    "titlu": "Proiectul privind portofelele digitale de identitate a trecut de a doua lectură",
-    "rezumat": "Cetățenii și companiile vor putea folosi în curând portofele digitale de identitate. Inițiativa legislativă a avansat oficial în procesul parlamentar.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/portofele-digitale-de-identitate-pentru-cetateni-si-companii-proiectul-a-trecut-de-lectura-a-doua",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b1a8776c4d3d_6b1a805d9d6bb_55699463547_87fe61bd07_k.webp",
-    "data": "2026-12-10T11:43:38Z"
-  },
-  {
-    "titlu": "Ministerul Finanțelor își propune stabilizarea datoriei publice până în 2030",
-    "rezumat": "Ministrul Finanțelor a prezentat datele privind creșterea datoriei publice în ultimii ani. Obiectivul autorităților este menținerea sub control a acestui indicator în următorul deceniu.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/economic/alexandru-nazare-datoria-publica-s-a-triplat-in-sase-ani-si-a-ajuns-la-aproape-59-din-pib-obiectivul-este-stabilizarea-pana-in-2030-23857550",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/8117019-mediafax_foto-alexandru_nechez-scaled.jpg",
-    "data": "2026-12-10T11:43:38Z"
-  },
-  {
-    "titlu": "Celebrul și mult-discutatul „Cumințenia Pământului” poate fi admirat la București",
-    "rezumat": "Opera sculptată de Constantin Brâncuși în 1907 este expusă în cadrul unei expoziții temporare. Publicul o poate vizita zilnic la Art Safari New Museum din Piața Amzei.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/de-la-momaie-la-capodopera-cumintenia-2578014.html",
-    "imagine": "https://cdn.adh.reperio.news/image-a/a54f0ddc-eaf4-464c-891d-be06d1994591/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0%252C1%252C0.869",
-    "data": "2026-12-10T11:43:38Z"
-  },
-  {
-    "titlu": "BNM: Prioritatea datoriei publice trebuie să fie reziliența la crize",
-    "rezumat": "Banca Națională a Moldovei subliniază necesitatea trecerii de la urmărirea costului minim la un control riguros al riscurilor pe termen lung în gestionarea datoriei publice. Măsura este esențială într-un context economic marcat de șocuri externe repetate.",
-    "sursa": "Mold-Street",
-    "regiune": "MD",
-    "link": "https://www.mold-street.com/noutate/bnm-avertizeaza-asupra-riscurilor-datoriei-publice-autoritatile-trebuie-sa-prioritizeze-rezilienta-la-crize-nu-doar-costul-imediat",
-    "imagine": "https://www.mold-street.com/storage/news_img/2025/02/06/news0_mediu.jpg",
-    "data": "2026-12-10T11:33:36Z"
-  },
-  {
-    "titlu": "Grupare specializată în trafic de droguri sintetice, destructurată cu sprijinul Europol",
-    "rezumat": "O rețea infracțională implicată în traficul de substanțe interzise a fost anihilată recent. Autoritățile au beneficiat de sprijinul agenției Europol în cadrul acestei operațiuni.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/grupare-de-trafic-de-droguri-sintetice-destructurata-cu-sprijinul-europol",
-    "imagine": "https://www.ziarulnational.md/getimages/960x930x2/large/6b1a7e07a236a_photo_5249335924716413618_y.webp",
-    "data": "2026-12-10T11:33:36Z"
-  },
-  {
-    "titlu": "Acord politic în UE pentru introducerea euro digital",
-    "rezumat": "Parlamentul European și Consiliul UE au ajuns la un acord privind regulile de emitere a euro digital. Noua monedă va permite plăți și transferuri chiar și fără conexiune la internet, comercianții fiind obligați să accepte și numerarul fizic.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/ue-a-ajuns-la-un-acord-pentru-euro-digital-platile-vor-fi-posibile-si-fara-internet",
-    "imagine": "https://bani.md/wp-content/uploads/2026/02/Digitaler-Euro-2.webp",
-    "data": "2026-12-10T11:33:36Z"
-  },
-  {
-    "titlu": "Parlamentul de la Chișinău a ratificat acordul militar cu Ucraina",
-    "rezumat": "Republica Moldova și Ucraina își vor intensifica cooperarea în domeniul tehnico-militar. Înțelegerea prevede modernizarea armamentului, transfer de tehnologie și consolidarea apărării cibernetice și a spațiului aerian.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/parlamentul-a-ratificat-acordul-privind-cooperarea-tehnico-militara-dintre-r-moldova-si-ucraina",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796902071357-ye2t9pf2il.jpg",
-    "data": "2026-12-10T11:33:36Z"
-  },
-  {
-    "titlu": "Răspunsul evaziv al lui Putin privind finalul războiului din Ucraina",
-    "rezumat": "Liderul de la Kremlin a evitat să ofere un termen orar sau o dată concretă privind încheierea conflictului armat. În cadrul conferinței sale anuale, acesta a catalogat situația drept una inevitabilă.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/extern/reactia-lui-putin-intrebat-cand-se-termina-razboiul-din-ucraina-este-inevitabil-675132.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F10%2F675132%2Freactia-lui-putin-intrebat-cand-se-termina-razboiul-din-fe74e068.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-10T11:33:36Z"
-  },
-  {
-    "titlu": "Topul celor mai apreciate romane și filme românești din istorie",
-    "rezumat": "Criticii literari, de film și profesioniștii din industrie au stabilit clasamentul celor mai valoroase creații cinematografice și literare autohtone. Pe primele poziții figurează producții emblematice precum „Moromeții” și „Reconstituirea”.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/topul-celor-mai-bune-romane-si-filme-romanesti-din-toate-timpurile-morometii-si-r",
-    "imagine": "https://www.datocms-assets.com/43475/1796899619-933632809_2346299626131883_7697657937771558378_n-edited.jpeg?auto=format&fit=max&w=1200",
-    "data": "2026-12-10T11:33:36Z"
-  },
-  {
-    "titlu": "Fostul general Mircea Chelaru conduce Comisia de Apărare din Senat",
-    "rezumat": "Noul președinte al Comisiei de Apărare din Senat a fost votat de reprezentanții PSD și AUR. Fostul general a fost trecut în rezervă în 2001 în urma unei controverse legate de participarea la o comemorare a mareșalului Ion Antonescu.",
-    "sursa": "PressOne",
-    "regiune": "RO",
-    "link": "https://pressone.ro/generalul-pe-care-psd-il-considera-in-2001-un-risc-pentru-aderarea-la-nato-conduce-acum-cu-voturile-psd-si-aur-comisia-de-aparare-din-senat",
-    "imagine": "https://img.pressone.ro/KCNBmhdYEd_g0RddjlgJr_oVXqQ=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F10130553%2FID217548-INQUAM-PHOTOS-GEORGE-CALIN.jpg",
-    "data": "2026-12-10T11:33:36Z"
-  },
-  {
-    "titlu": "Prima reacție a clubului Oțelul Galați după sancțiunea primită în Superligă",
-    "rezumat": "Mai multe cluburi din Superligă, printre care și Oțelul Galați, au fost sancționate recent cu depunctări. Conducerea clubului analizează situația, urmând să depună apel împotriva deciziei.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/otelul-galati-prima-reactie-dupa-depunctare-cand-este-asteptata-decizia-definitiva.html",
-    "imagine": "https://www.sport.ro/img/2026/12/10/111454/dinamo-bucuresti-otelul-galati-superliga-superbet-7122026-2.jpg?fm=jpg&q=80&fit=crop&crop=6053%2C3405%2C0%2C0&w=1280",
-    "data": "2026-12-10T11:33:36Z"
-  },
-  {
-    "titlu": "Google îmbunătățește interfața aplicației Gemini pentru Android",
-    "rezumat": "Aplicația Gemini primește actualizări de design menite să faciliteze navigarea utilizatorilor. Butonul pentru conversații a fost mutat într-o zonă mai accesibilă, iar funcția Live are o nouă pictogramă.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/google-schimba-aplicatia-gemini-butonul-pentru-conversatii-ajunge-intr-un-loc-mai-accesibil-iar-live-primeste-o-pictograma-noua",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/07/Google-Gemini.jpg",
-    "data": "2026-12-10T11:33:36Z"
   }
 ]
