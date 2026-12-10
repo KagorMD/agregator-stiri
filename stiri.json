@@ -1,12 +1,138 @@
 [
   {
-    "titlu": "Marco Rubio susține poziția lui Donald Trump privind Ucraina",
-    "rezumat": "Șeful diplomației americane susține declarațiile președintelui Donald Trump referitoare la reducerea ajutorului pentru Ucraina și suplimentarea trupelor. Poziția vine în contextul în care SUA se apropie de o posibilă blocare a activității guvernamentale.",
+    "titlu": "Anul 2027 va deveni probabil cel mai cald din istorie",
+    "rezumat": "Potrivit agenției meteorologice britanice, anul 2027 va depăși recordurile de temperatură din 2024. Media globală va fi cu aproximativ 1,7 °C peste nivelul preindustrial.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/cultura-media/clima-anul-2027-va-fi-foarte-probabil-cel-mai-cald-an-de-pe-planeta-potrivit-serviciului-meteorologic-britanic-1922404710002026120523044124",
+    "imagine": "https://i0.1616.ro/media/2/2701/33658/23044124/1/un-environment-tw.png?width=640",
+    "data": "2026-12-10T06:26:02Z"
+  },
+  {
+    "titlu": "Procurorii cer arest preventiv pentru 12 suspecți în dosarul Apărării",
+    "rezumat": "Procurorii anticorupție solicită arestarea preventivă pentru 12 dintre cele 13 persoane reținute în dosarul de corupție de la Ministerul Apărării. Pentru cel de-al treisprezecelea suspect, anchetatorii cer arest la domiciliu.",
+    "sursa": "Știri.md",
+    "regiune": "MD",
+    "link": "https://stiri.md/article/social/dosarul-de-coruptie-de-la-aparare-procurorii-cer-arest-pentru-cei-13-retinuti",
+    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/8e92469612d92e4fb003716c14fa4929.jpg",
+    "data": "2026-12-10T06:26:02Z"
+  },
+  {
+    "titlu": "Finlanda va testa mini-centrale nucleare pentru încălzirea orașului Helsinki",
+    "rezumat": "Autoritățile din Helsinki analizează amplasarea unor sisteme de încălzire și cogenerare nucleară în zone urbane. Proiectul urmărește asigurarea termică a capitalei în sezoanele reci.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/finland-small-modular-nuclear-reactors",
+    "imagine": "https://spectrum.ieee.org/media-library/pulled-back-view-of-a-coal-power-plant-facility-during-winter.jpg?id=68858723&width=1200&height=600&coordinates=0%2C511%2C0%2C739",
+    "data": "2026-12-10T06:26:02Z"
+  },
+  {
+    "titlu": "Campania „Cadoul din cutia de pantofi” aduce bucurie copiilor nevoiași",
+    "rezumat": "A fost lansată a XII-a ediție a campaniei umanitare organizate de Asociația „Ajută un Om”. Elevii și voluntarii pregătesc cadouri în cutii de pantofi pentru a sprijini copiii din familii vulnerabile.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/5ab9ac0a4d05f8a9/bucuria-poate-incapea-intr-o-cutie-de-pantofi-moldovenii-indemnati-sa-pregateasca-daruri-pentru-copiii-nevoiasi-video.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261209231248/b75b8daa-2687-4236-80fd-77b2fce7778f.png",
+    "data": "2026-12-10T06:26:02Z"
+  },
+  {
+    "titlu": "Investigație: Utilaje JCB au ajuns în Rusia în ciuda sancțiunilor internaționale",
+    "rezumat": "O investigație de presă arată cum excavatoare britanice marca JCB au ajuns în Rusia prin rute comerciale secrete. Echipamentele au sprijinit economia rusă, sfidând embargoul impus după invazia din Ucraina.",
+    "sursa": "Channel 4 News",
+    "regiune": "INT",
+    "link": "https://www.channel4.com/news/no-10-serious-questions-for-jcb-as-diggers-reach-russia-despite-sanctions",
+    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/jcb-web-2.jpg",
+    "data": "2026-12-10T06:26:02Z"
+  },
+  {
+    "titlu": "Andrew Tate, pus sub acuzare pentru noi infracțiuni în Marea Britanie",
+    "rezumat": "Andrew Tate se confruntă cu 46 de acuzații penale în Regatul Unit, după ce a fost inculpat pentru relații sexuale cu o minoră. Faptele vizate ar fi avut loc în anul 2012.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/andrew-tate-ajunge-la-46-de-acuzatii-penale-in-2577919.html",
+    "imagine": "https://cdn.adh.reperio.news/image-8/80673a89-2000-40f2-bec6-d3e7173eb7d6/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0%252C1%252C0.889",
+    "data": "2026-12-10T06:26:02Z"
+  },
+  {
+    "titlu": "Broadcom raportează rezultate financiare excelente susținute de cererea pentru cipuri AI",
+    "rezumat": "Compania Broadcom a înregistrat venituri trimestriale record, impulsionate de triplarea vânzărilor de cipuri pentru inteligență artificială. Gigantul tehnologic anticipează creșteri majore și pentru perioada următoare.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/broadcom-ai-chip-revenue-tripled-earnings-outlook-120926",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/Broadcomheadquarters.jpg",
+    "data": "2026-12-10T06:26:02Z"
+  },
+  {
+    "titlu": "Criza termică din București: Mii de blocuri și spitale au rămas fără căldură",
+    "rezumat": "Unul din trei blocuri din Capitală nu beneficiază de agent termic și apă caldă. Situația critică survine în plină perioadă de răcire accentuată a vremii.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/bucurestiul-adus-in-evul-mediu-de-autoritati-scolile-spitalele-si-mii-de-blocuri-nau-caldura-sau-apa-calda-675049.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/09/NJiEFQa9Tj8_3O.jpg",
+    "data": "2026-12-10T06:26:02Z"
+  },
+  {
+    "titlu": "Parcursul profesional al unei românce stabilite în Danemarca",
+    "rezumat": "Plecată în 2012 pentru a urma un master în Danemarca, o româncă a reușit să preia conducerea unor echipe globale în domeniul programării. Aceasta își împărtășește experiența curajului de a o lua de la zero în diaspora.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/angela-timofte-din-iasi-in-danemarca-de-la-programare-la-conducerea-echipelor-globale-si-curajul-de-a-o-lua-de-la-zero-romani-din-lume",
+    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39525/image-39525-760x400-00-65.jpg?v=1796818547",
+    "data": "2026-12-10T06:26:02Z"
+  },
+  {
+    "titlu": "Sonda spațială Mars Odyssey a rămăs fără combustibil după 25 de ani",
+    "rezumat": "Misiunea istoricului orbiter NASA Mars Odyssey a ajuns la final, după un sfert de secol de activitate pe orbita Planetei Roșii. Sonda a epuizat resursele de carburant care îi asigurau operarea.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/mars-odyssey-orbiter-pia04816.jpg",
+    "data": "2026-12-10T06:26:02Z"
+  },
+  {
+    "titlu": "Intensificarea raidurilor aeriene în Yemen pe fondul luptelor cu rebelii Houthi",
+    "rezumat": "Forțele guvernamentale au raportat peste o sută de atacuri aeriene lansate în ultimele 24 de ani asupra pozițiilor Houthi din Sanaa. Confruntările dintre Arabia Saudită și rebeli s-au amplificat semnificativ.",
     "sursa": "Al Jazeera",
     "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b199c912093-1796840593.jpg?resize=1920%2C1440",
-    "data": "2026-12-09T19:13:58Z"
+    "link": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1a03bf8c87-1796867007.jpg?resize=1920%2C1440",
+    "data": "2026-12-10T06:26:02Z"
+  },
+  {
+    "titlu": "Administrația americană modifică normele de acreditare pentru facultățile de drept",
+    "rezumat": "Departamentul Educației din SUA a decis ca Asociația Baroului American să nu mai aibă dreptul de a acredita școlile de drept. Măsura face parte din strategia Casei Albe de reformare a sistemului universitar.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/trump-administration-strips-american-bar-associations-oversight-power-2026-12",
+    "imagine": "https://i.insider.com/6b1a11b5b54e5809c74e09b0?width=1200&format=jpeg",
+    "data": "2026-12-10T06:26:02Z"
+  },
+  {
+    "titlu": "Imagini memorabile: Evenimentele majore care au marcat Europa în 2026",
+    "rezumat": "O retrospectivă foto publicată de AP surprinde cele mai dramatice momente din Europa anului 2026. Printre acestea se numără incendiile devastatoare de vegetație, valurile de căldură extremă și protestele ample din marile orașe.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/europe-france-croatia-spain-morocco-b3100092.html",
+    "imagine": "https://static.independent.co.uk/2026/12/10/05/YE_Europe_Top_2_26_Photo_Gallery__4796.jpg?width=1200&height=800&crop=1200:800",
+    "data": "2026-12-10T06:26:02Z"
+  },
+  {
+    "titlu": "Rezerva Federală a SUA majorează dobânda-cheie în pofida presiunilor politice",
+    "rezumat": "Oficialii Fed au decis o nouă creștere a ratelor dobânzilor, ignorând solicitările venite de la Casa Albă privind ieftinirea împrumuturilor. Este a doua majorare de acest fel operată de banca centrală în anul curent.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026",
+    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/10/28/cece5b55-98b1-4d05-97fd-aef3fe508a23/thumbnail/1200x630/37cc6eb2dd8fe71ac372025531d9fc28/gettyimages-1223805382.jpg",
+    "data": "2026-12-10T06:26:02Z"
+  },
+  {
+    "titlu": "Personalități publice devin casieri voluntari pentru familiile vulnerabile",
+    "rezumat": "A fost lansată cea de-a șasea ediție a campaniei caritabile „Să fii Moș Crăciun e Simplu!”. Mai multe vedete s-au alăturat maratonului pentru a sprijini copiii din mediul rural prin donații strânse la casele de marcat.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/peste-20-de-personalitati-publice-devin-casieri-pentru-o-zi-in-cadrul-campaniei-sa-fii-mos-craciun-e-simplu",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/kaufland-campanie-scaled.jpeg",
+    "data": "2026-12-10T06:26:02Z"
   },
   {
     "titlu": "Colind emoționant de sărbători la Jurnal TV",
@@ -90,15 +216,6 @@
     "data": "2026-12-09T19:13:58Z"
   },
   {
-    "titlu": "Schimbări la vârful conducerii companiei Apollo",
-    "rezumat": "Compania Apollo l-a promovat pe John Zito în funcția de co-director general pentru administrarea activelor. În același timp, Scott Kleinman a devenit vicepreședinte.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/apollo-john-zito-asset-management-ceo-succession-120926",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/John-Zito-Apollo-Global-Management-120926.jpg",
-    "data": "2026-12-09T19:13:58Z"
-  },
-  {
     "titlu": "Europa Liberă România, printre cele mai citate instituții media",
     "rezumat": "Publicația Europa Liberă România se menține constant în topul celor mai citate surse de presă din țară. Clasamentul a fost întocmit pe baza monitorizărilor realizate de mediaTRUST.",
     "sursa": "Europa Liberă România",
@@ -123,15 +240,6 @@
     "regiune": "RO",
     "link": "https://stirileprotv.ro/stiri/actualitate/doua-centre-de-comanda-moderne-vor-coordona-apararea-aeriana-a-romaniei-cat-costa-si-cand-vor-fi-livrate.html",
     "imagine": "https://stirileprotv.ro/img/2026/12/09/182154/armata-romana.jpg?fm=jpg&q=80&fit=crop&crop=887%2C499%2C109%2C0&watermark=og&w=1280",
-    "data": "2026-12-09T19:13:58Z"
-  },
-  {
-    "titlu": "Proiecte românești inovatoare prezentate în cadrul Idea Playground",
-    "rezumat": "Platforma prezintă inițiative digitale locale care oferă soluții practice, precum combaterea risipei alimentare. De asemenea, sunt promovate ghiduri pentru situații de urgență și programe culturale.",
-    "sursa": "Start-up.ro",
-    "regiune": "RO",
-    "link": "https://start-up.ro/idea-playground-mancare-salvata-de-la-risipa-programul-teatrelor-si-un-ghid-pentru-situatii-de-urgenta",
-    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39510/image-39510-760x400-00-65.jpg?v=1796736891",
     "data": "2026-12-09T19:13:58Z"
   },
   {
@@ -6190,113 +6298,5 @@
     "link": "https://www.gandul.ro/actualitate/pink-si-sotul-ei-carey-hart-divorteaza-21085736",
     "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/profimedia-1078569524.jpg",
     "data": "2026-12-09T11:22:53Z"
-  },
-  {
-    "titlu": "Cele mai performante tablete cu ecran E Ink",
-    "rezumat": "O selecție a celor mai bune dispozitive bazate pe cerneală electronică disponibile pe piață. Aceste tablete sunt ideale pentru pasionații de lectură și scris.",
-    "sursa": "Engadget",
-    "regiune": "INT",
-    "link": "https://www.engadget.com/mobile/tablets/best-e-ink-tablet-130037939.html",
-    "imagine": "https://www.engadget.com/engadget/best-e-ink-tablet-130037939/1ccb20d0-d75d-11f0-aeff-61a83ba6683c.jpg",
-    "data": "2026-12-09T11:22:53Z"
-  },
-  {
-    "titlu": "Ghid simplificat pentru instalarea panourilor solare acasă",
-    "rezumat": "Materialul explică pașii esențiali pentru succesul montării sistemelor fotovoltaice rezidențiale. Sunt evidențiate și beneficiile combinării acestora cu pompe de căldură sau mașini electrice.",
-    "sursa": "CleanTechnica",
-    "regiune": "INT",
-    "link": "https://cleantechnica.com/home-solar-and-electrification",
-    "imagine": "https://cleantechnica.com/wp-content/uploads/2023/11/Electrum-BS-card-1-1-800x450-1.jpg",
-    "data": "2026-12-09T11:22:53Z"
-  },
-  {
-    "titlu": "Cele mai căutate subiecte de pe Google în România",
-    "rezumat": "Google a dat publicității topul căutărilor efectuate de români de-a lungul anului. Clasamentul reflectă principalele interese, evenimente și personalități care au marcat perioada recentă.",
-    "sursa": "Zona IT",
-    "regiune": "RO",
-    "link": "https://zonait.ro/cautarile-romanilor-pe-google-2026",
-    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/Cautarile-romanilor-pe-Google-in-2026.png",
-    "data": "2026-12-09T11:22:53Z"
-  },
-  {
-    "titlu": "Emmanuel Macron propune consultări privind datele alegerilor prezidențiale",
-    "rezumat": "Președintele Franței a cerut deschiderea unor discuții oficiale referitoare la posibila modificare a calendarului electoral pentru alegerile din 2027.",
-    "sursa": "France 24",
-    "regiune": "INT",
-    "link": "https://www.france24.com/en/france/20261209-macron-asks-for-consultations-regarding-french-presidential-election-dates",
-    "imagine": "https://s.france24.com/media/display/dfde6024-f3bc-11f1-9554-39135063a4e7/w:1280/p:16x9/2026-12-08T163241Z-1474159279-RC2S3PAGCOM4-RTRMADP-3-FRANCE-POLITICS.jpg",
-    "data": "2026-12-09T11:22:53Z"
-  },
-  {
-    "titlu": "Incendiu de proporții în Chișinău stins după ore de intervenție",
-    "rezumat": "Peste 100 de angajați ai Ministerului Afacerilor Interne au fost mobilizați pentru a lichida flăcările. Incendiul a fost localizat cu succes după mai bine de trei ore de eforturi.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/5ed2a3dad22b09f1/update-peste-100-de-angajati-ai-mai-mobilizati-la-incendiul-din-chisinau-focul-a-fost-localizat-dupa-mai-bine-de-trei-ore.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261209121220/cd83c386-7341-45a2-8d65-560ce2b6d289.jpg",
-    "data": "2026-12-09T11:22:53Z"
-  },
-  {
-    "titlu": "Atac cibernetic major asupra sistemului de plăți din SUA",
-    "rezumat": "Departamentul de Stat al SUA a fost ținta unei breșe informatice semnificative. Mai multe misiuni diplomatice americane au fost nevoite temporar să efectueze tranzacții exclusiv în numerar.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/securitate-informatica/hackerii-au-spart-sistemul-de-plati-al-departamentului-de-stat-al-sua-ambasadele-americane-fortate-sa-plateasca-in-numerar-19291047",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2020/07/hacker.jpg",
-    "data": "2026-12-09T11:22:53Z"
-  },
-  {
-    "titlu": "Târgu Neamț: Bărbat căzut de la etaj încercând să scape de tâlhari",
-    "rezumat": "Un bărbat de 30 de ani a ajuns în stare gravă la spital după ce a căzut de la fereastra unui hotel. Doi tineri bănuiți de tâlhărie au fost reținuți pentru 24 de ore.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/scene-dramatice-intr-un-hotel-din-targu-neamt-un-2577718.html",
-    "imagine": "https://cdn.adh.reperio.news/image-7/79644693-4cdb-424e-9b15-848e32182fa9/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-09T11:13:07Z"
-  },
-  {
-    "titlu": "Clinici românești vând „hărți ale creierului” cu diagnostice îndoielnice",
-    "rezumat": "Mai multe centre private din România promit depistarea timpurie a Alzheimerului și tratarea ADHD-ului prin metode de cartografiere cerebrală a căror eficiență este pusă sub semnul întrebării.",
-    "sursa": "Snoop",
-    "regiune": "RO",
-    "link": "https://snoop.ro/clinici-din-romania-vand-harti-ale-creierului-cu-care-promit-sa-depisteze-alzheimerul-si-sa-trateze-adhd-ul",
-    "imagine": "https://snoop.ro/wp-content/uploads/2026/12/brainmapping-dariana-snoop-scaled.avif",
-    "data": "2026-12-09T11:13:07Z"
-  },
-  {
-    "titlu": "Cum au evoluat averile membrilor CSP după evaluarea Pre-Vetting",
-    "rezumat": "Membrii Consiliului Superior al Procurorilor înregistrează schimbări patrimoniale vizibile, incluzând achiziții imobiliare, venituri mai mari și noi credite bancare după trecerea filtrelor de integritate.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/09/cum-s-au-schimbat-averile-membrilor-csp-dupa-pre-vetting-achizitii-imobiliare-venituri-mai-mari-si-credite/314117",
-    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F09%2F0c7e5ed6-daa5-43ff-9496-542cee78c107_cspaveri.webp&width=1200&height=630",
-    "data": "2026-12-09T11:13:07Z"
-  },
-  {
-    "titlu": "Noi prețuri la carburanți: Se ieftinește motorina, se scumpește benzina",
-    "rezumat": "Agenția Națională pentru Reglementare în Energetică a stabilit noile tarife valabile de mâine. Benzina va costa peste 28 de lei, în timp ce motorina va înregistra o ușoară scădere.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/7a3510c3838948b4/motorina-continua-sa-se-ieftineasca-in-timp-ce-benzina-sare-de-28-de-lei-per-litru-cat-vor-costa-carburantii-maine.html?icid=widget:numbers:header-strip:fa-car_28_05___30_08_lei_l",
-    "imagine": "https://media.unimedia.info/unimedia/20261209111240/aedc402d308531f1cb871fa1d77e7df5e1063180df94dab03179891001877210.png",
-    "data": "2026-12-09T11:13:07Z"
-  },
-  {
-    "titlu": "Tehnologia românească care transformă interviurile audio în text scris",
-    "rezumat": "Cofondatorul unui startup local vorbește despre soluțiile bazate pe inteligență artificială menite să simplifice munca jurnaliștilor și să elimine frustrarea transcrierilor manuale.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/nimeni-nu-s-a-facut-jurnalist-ca-sa-tasteze-andrei-stirb-cofondatorul-transcrie-ai-despre-tehnologia-romaneasca-ce-transforma-conversatiile-in-text-si-limitele-inteligentei-artifi",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/AI-Transcription-Editorial-Portrait.jpg",
-    "data": "2026-12-09T11:13:07Z"
-  },
-  {
-    "titlu": "Chamath Palihapitiya: Universitățile au nevoie de putere de calcul pentru cercetare",
-    "rezumat": "Investitorul în capital de risc susține că mediul academic trebuie să ofere resurse IT avansate pentru a atrage cercetători doctoranzi în era descoperirilor aduse de inteligența artificială.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/chamath-palihapitiya-university-research-funding-compute-ai-labs-2026-12",
-    "imagine": "https://i.insider.com/6b18981905ebedb9d388a25c?width=1200&format=jpeg",
-    "data": "2026-12-09T11:13:07Z"
   }
 ]
