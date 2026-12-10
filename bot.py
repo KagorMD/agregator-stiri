@@ -87,7 +87,7 @@ SURSE_PAGINI = [
 
 # --- INTERNAȚIONALE ---
     # General & Politică internațională
-    {"nume": "BBC News", "url": "https://www.bbc.com/news", "regiune": "INT"},
+    {"nume": "BBC News", "url": "https://www.bbc.com/", "regiune": "INT"},
     {"nume": "The Guardian World", "url": "https://www.theguardian.com/world", "regiune": "INT"},
     {"nume": "Euronews", "url": "https://www.euronews.com/news", "regiune": "INT"},
     {"nume": "DW World", "url": "https://www.dw.com/en/top-stories/s-9097", "regiune": "INT"},      
