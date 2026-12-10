@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Nicușor Dan vizează un nou mandat prezidențial la Cotroceni",
+    "rezumat": "Președintele României și-a exprimat intenția de a candida pentru un al doilea mandat. El a menționat că datele sociologice indică un spațiu favorabil pentru formarea unui nou partid politic în perspectivă.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/stirile-zilei/nicusor-dan-isi-doreste-al-doilea-mandat-la-cotroceni-ce-spune-despre-formarea-unui-partid-prezidential-23857879",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8174601-mediafax_foto-mihai_pop_gmn-1-scaled.jpg",
+    "data": "2026-12-10T19:13:18Z"
+  },
+  {
+    "titlu": "Polymarket dă în judecată statul Utah pentru interzicerea pariurilor",
+    "rezumat": "Platforma Polymarket a acționat în justiție statul american Utah, invocând încălcarea dreptului la liberă exprimare. Acțiunea vine după ce compania a fost obligată să își suspende activitatea în regiune.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/polymarket-ad-1152x648-1796928514.jpg",
+    "data": "2026-12-10T19:13:18Z"
+  },
+  {
+    "titlu": "Samsung lansează un smartphone militar indisponibil publicului larg",
+    "rezumat": "Producătorul coreean a introdus pe piața europeană modelul Galaxy S26 Defence Edition, destinat exclusiv domeniului militar. Dispozitivul are la bază versiunea comercială S26 Enterprise Edition.",
+    "sursa": "Zona IT",
+    "regiune": "RO",
+    "link": "https://zonait.ro/samsung-galaxy-s26-defence-edition",
+    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/Galaxy-S26-Defence-Edition-image-1-scaled.webp",
+    "data": "2026-12-10T19:13:18Z"
+  },
+  {
+    "titlu": "Ministrul Digitalizării compară strategia de IA cu un roman de Cehov",
+    "rezumat": "Bogdan Dumitru a admis că strategia României în domeniul inteligenței artificiale este extrem de stufoasă și nu a reușit să o citească integral. Oficialul a recunoscut că implementarea a început fără o planificare strictă.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/ministrul-digitalizarii-avem-strategie-domeniul-inteligentei-artificiale-foarte-foarte-mare-ii-spun-roman-cehov-reusit-citesc-cap-coada-inceput-executia-insa-modul-cel-structurat-planificat-1922400610392026122123046617",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23046617/1/screenshot-2026-10-19-165354.png?width=640",
+    "data": "2026-12-10T19:13:18Z"
+  },
+  {
+    "titlu": "Inés Fernández-Ordóñez, prima femeie la conducerea Academiei Spaniole",
+    "rezumat": "Născută la Madrid în 1961, filoloaga a fost alesă în fruntea instituției fondate în 1713. Aceasta este profesor universitar și membră a consiliului director al academiei.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/10/rae-elects-ines-fernandez-ordonez-as-first-female-director-since-its-founding-in-1713",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/94/84/1200x675_cmsv2_8220e514-d1e1-5f0e-a765-75b89df5b1d0-10029484.jpg",
+    "data": "2026-12-10T19:13:18Z"
+  },
+  {
+    "titlu": "Ed Miliband a răspuns întrebărilor publicului la summitul COP31",
+    "rezumat": "Ministrul britanic de externe a participat la conferința din Antalya, Turcia. Acesta a discutat cu reprezentanții presei și a răspuns la nelămuririle cititorilor privind politicile climatice.",
+    "sursa": "Carbon Brief",
+    "regiune": "INT",
+    "link": "https://www.carbonbrief.org/cop31-how-ed-miliband-answered-carbon-brief-readers-questions",
+    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/11/784A1268.00_01_29_08.Still002-copy.jpg",
+    "data": "2026-12-10T19:13:18Z"
+  },
+  {
+    "titlu": "Igor Grosu cere anchetă privind un fals despre transportul de armament",
+    "rezumat": "Președintele Parlamentului de la Chișinău a solicitat autorităților investigarea rapidă a zvonurilor false legate de un tren de pasageri. Informațiile false sugerau că ruta Chișinău-Kiev ar fi fost folosită pentru transport militar.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/politica/grosu-cere-investigarea-raspandirii-unui-fals-privind-transportarea-armelor-cu-trenul",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/8319acb47e383bb5cc90d6292691e66c.jpg",
+    "data": "2026-12-10T19:13:18Z"
+  },
+  {
+    "titlu": "Explozie tragică la un centru nuclear din Rusia",
+    "rezumat": "Incidentul petrecut la facilitatea din Sarov s-a soldat cu moartea a șase angajați. Printre victime se numără și doi cercetători implicați în programe militare.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/explozia-de-la-centrul-nuclear-din-sarov-a-ucis-sase-angajati-inclusiv-doi-cercetatori-implicati-in-proiecte-militare",
+    "imagine": "https://www.ziarulnational.md/getimages/640x360x2/large/6b1aeb5225925_centru-nuclear-sarov.webp",
+    "data": "2026-12-10T19:13:18Z"
+  },
+  {
+    "titlu": "Stare de dezastru în Maldive din cauza ciclonului Kaani",
+    "rezumat": "Președintele arhipelagului a decretat stare de urgență pe fondul apropierii furtunii puternice. Autoritățile au mobilizat echipe de intervenție pentru a proteja populația și mediul.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/short-article/2026/12/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10185558/AP26344474434515.jpg",
+    "data": "2026-12-10T19:13:18Z"
+  },
+  {
+    "titlu": "Noi drepturi pentru angajații cu statut special din MAI",
+    "rezumat": "Polițiștii și cadrele MAI vor putea desfășura activități didactice, științifice și de creație în afara orelor de program. Măsura le permite implicarea și în proiecte de dezvoltare profesională.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/mai-multe-activitati-permise-in-afara-serviciului-pentru-functionarii-cu-statut-special-din-cadrul-mai",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796919290279-opm32a4giqo.jpg",
+    "data": "2026-12-10T19:13:18Z"
+  },
+  {
+    "titlu": "Inflația din Republica Moldova a urcat la 11,5% în noiembrie",
+    "rezumat": "Prețurile de consum și-au continuat creșterea accelerată spre sfârșitul anului. Datele oficiale arată o presiune tot mai mare asupra bugetelor gospodăriilor față de lunile precedente.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/f8725fa10759098f/presiune-tot-mai-mare-pe-bugetele-familiilor-inflatia-a-urcat-la-11-52-in-luna-noiembrie.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
+    "imagine": "https://media.unimedia.info/unimedia/20261210101228/1fb7a538164b9d7a022d683ebfc1e6fc7f8d65d90b039c3a0713315b57273ae8.jpg",
+    "data": "2026-12-10T19:13:18Z"
+  },
+  {
+    "titlu": "Campanie dedicată sănătății de sărbători în farmaciile din Moldova",
+    "rezumat": "O rețea locală de farmacii a lansat o inițiativă menită să sprijine pacienții cu tratamente de lungă durată. Proiectul pune accent pe importanța îngrijirii medicale în perioada sărbătorilor.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/b899ecad8d6b6888/de-sarbatori-cel-mai-valoros-dar-ramane-sanatatea-celor-dragi-farmacia-familiei-a-lansat-proiectul-bonus-pentru-sanatate.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261210111224/492deca3-c92a-4a2a-afc0-561fbc268985.png",
+    "data": "2026-12-10T19:13:18Z"
+  },
+  {
+    "titlu": "Noi detalii din ancheta accidentului mortal de la Trebujeni",
+    "rezumat": "Autoritățile au făcut publice rezultatele analizelor efectuate în cazul șoferului implicat în tragedia rutieră. Conducătorul auto se află în prezent în stare de arest preventiv.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/10/exclusiv-accidentul-mortal-de-la-trebujeni-ce-arata-analizele-soferului-aflat-in-arest/314235",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F10%2F287e392f-9ff2-4c31-b8e5-99410d33dad9_sabrina-2026-12-10T191203.188.webp&width=1200&height=630",
+    "data": "2026-12-10T19:13:18Z"
+  },
+  {
+    "titlu": "Universitatea Craiova pierde un jucător important după meciul european",
+    "rezumat": "Gruparea din Bănie se va confrunta cu absența unui fotbalist de bază în următoarea etapă din Conference League. Pierderea survine în contextul parcursului din competiția continentală.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/conference-league/out-de-la-universitatea-craiova-pierdere-grea-dupa-3-0-cu-kairat-almaty.html",
+    "imagine": "https://www.sport.ro/img/2026/12/10/165911/kairat-almaty-universitatea-craiova-uefa-conference-league-10122026-4.jpg?fm=jpg&q=80&fit=crop&crop=3454%2C1943%2C0%2C243&w=1280",
+    "data": "2026-12-10T19:13:18Z"
+  },
+  {
+    "titlu": "Tragedie în Cipru: un copil a căzut de la etaj",
+    "rezumat": "Un tribunal din Pafos l-a amendat pe tatăl unui băiețel de doi ani după un incident fatal la un hotel. Părintele a recunoscut că a lăsat fereastra deschisă din neglijență.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/uk/home-news/jaxon-foster-jason-hotel-fall-cyprus-b3100629.html",
+    "imagine": "https://static.independent.co.uk/2026/10/16/15/c334022eb8e576b79f22fe0965cd0983Y29udGVudHNlYXJjaGFwaSwxNzkyMjQ2MjUy-2.86201922.jpg?width=1200&height=800&crop=1200:800",
+    "data": "2026-12-10T19:13:18Z"
+  },
+  {
     "titlu": "Jucătorii evidențiați de Ilie Dumitrescu după meciul european",
     "rezumat": "Ilie Dumitrescu a lăudat evoluția a trei fotbaliști de la Universitatea Craiova, apreciind nivelul foarte bun arătat pe teren.",
     "sursa": "Sport.ro",
@@ -6163,140 +6298,5 @@
     "link": "https://adevarul.ro/stiri-interne/societate/moartea-actritei-gabriela-butuc-regizorul-radu-2577634.html",
     "imagine": "https://cdn.adh.reperio.news/image-a/a918aab6-ef96-4c5a-a17a-68f49474e17f/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0.101%252C1%252C0.548",
     "data": "2026-12-10T11:04:30Z"
-  },
-  {
-    "titlu": "Noi tensiuni în războiul din Ucraina după amenințările nucleare ale Rusiei",
-    "rezumat": "Vladimir Putin a lansat noi amenințări privind utilizarea unor bombe nucleare de mare putere în contextul conflictului din Ucraina. În paralel, pe scena diplomatică internațională continuă disputele legate de sprijinul oferit Kievului.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-cia-uk-b3097731.html",
-    "imagine": "https://static.independent.co.uk/2026/12/10/09/2026-12-10T094308Z_209689794_RC2X4PARCX9N_RTRMADP_3_RUSSIA-PUTIN.JPG?trim=0,240,0,240&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-10T11:04:30Z"
-  },
-  {
-    "titlu": "China a depășit pragul de 10 milioane de vehicule exportate într-un an",
-    "rezumat": "Exporturile auto ale Chinei au înregistrat o creștere puternică, depășind pentru prima dată pragul de 10 milioane de vehicule într-un singur an. Anunțul a fost făcut de un grup din industrie, confirmând ascensiunea rapidă a Chinei pe piața globală.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/10/china-annual-vehicle-exports-top-10-million-for-first-time",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/84/73/1200x675_cmsv2_5a40c70f-d63d-5241-8f6c-d1f3921cd904-10028473.jpg",
-    "data": "2026-12-10T11:04:30Z"
-  },
-  {
-    "titlu": "Inflația notelor maxime în școli, criticată de un profesor universitar",
-    "rezumat": "Anca Nedelcu, profesor la Universitatea din București, atrage atenția asupra fenomenului de acordare excesivă a notelor de 10. Aceasta avertizează că o astfel de indulgență cosmetizează deficiențele elevilor și afectează calitatea evaluării educaționale.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/inflatia-notelor-mari-profesoara-anca-nedelcu-e-posibil-sa-fim-intr-o-criza-a-indulgentei-avem-note-umflate-ca-prin-minune-toti-copiii-dintr-o-clasa-sau-dintr-o-cohorta-au-numai-10-nu-mai-ajungem",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/Anca-Nedelcu.jpg",
-    "data": "2026-12-10T11:04:30Z"
-  },
-  {
-    "titlu": "Primarul din Ștefan Vodă acuză Guvernul de interese electorale în reforma teritorială",
-    "rezumat": "Edilul orașului Ștefan Vodă, Vladislav Cociu, critică modul în care autoritățile centrale implementează reforma administrativ-teritorială. El susține că noua hartă a fost desenată în funcție de interesele partidului de guvernare, ignorând dorințele cetățenilor.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/social/primarul-de-stefan-voda-acuza-guvernul-ca-reforma-teritoriala-are-miza-electorala",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/c6575ed359e5c6af94b9546a062cc5f7.jpg",
-    "data": "2026-12-10T10:53:33Z"
-  },
-  {
-    "titlu": "„Cumințenia Pământului” a lui Brâncuși, expusă public la București pentru zece zile",
-    "rezumat": "Celebrează sculptură a lui Constantin Brâncuși, considerată criticabilă în presa de la 1910, poate fi admirată la Art Safari New Museum din Piața Amzei. Opera este unică prin formă și a marcat o etapă esențială în estetica artistului.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/cultura-media/cuminteania-pamantului-considerata-la-1910-o-momaie-este-expusa-publicului-la-bucuresti-istoric-opera-este-importanta-prin-unicitate-si-prin-forma-ea-a-schimbat-estetica-lui-brancusi-1922404110002026121223045256",
-    "imagine": "https://i0.1616.ro/media/2/2701/33658/23045256/1/cumintenia-pamantului.jpg?width=640",
-    "data": "2026-12-10T10:53:33Z"
-  },
-  {
-    "titlu": "Un medicament experimental inversează semnele îmbătrânirii pielii și accelerează vindecarea",
-    "rezumat": "Cercetătorii au descoperit că substanța ABT-263 poate elimina celulele deteriorate care se acumulează odată cu vârsta. Aplicat pe pielea șoarecilor bătrâni, tratamentul a accelerat semnificativ vindecarea rănilor prin activarea mecanismelor naturale de reparare.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/anti-aging-beauty-skincare-face.webp",
-    "data": "2026-12-10T10:53:33Z"
-  },
-  {
-    "titlu": "Programul London Business School dedicat inteligenței artificiale, organizat în premieră în Moldova",
-    "rezumat": "Evenimentul „Leading AI in Financial Services” s-a desfășurat cu sprijinul companiei Mastercard. Inițiativa își propune să ajute actorii din piață să folosească noile tehnologii pentru a aduce beneficii reale consumatorilor și mediului de afaceri.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/d5fbdc1041526b9f/v-moldove-vpervye-proshla-programma-london-business-school-leading-ai-in-financial-services-pri-podderzhke-mastercard.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261208181256/0db5f484-dbb3-4bb8-8386-edec3cf507f1.jpg",
-    "data": "2026-12-10T10:53:33Z"
-  },
-  {
-    "titlu": "Agroland extinde rețeaua națională cu o nouă unitate Mega în județul Iași",
-    "rezumat": "Grupul antreprenorial a investit 260.000 de euro în deschiderea celui de-al 12-lea magazin MEGA din acest an, situat în comuna Tomești. Unitatea face parte din strategia companiei de dezvoltare pe segmentele de retail și agribusiness.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/au-deschis-un-magazin-pe-luna-anul-acesta-agroland-a-investit-260-000-de-euro-intr-o-noua-unitate-mega-din-judetul-iasi_1003657.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Agroland_MEGA_Tomesti-1.jpg",
-    "data": "2026-12-10T10:53:33Z"
-  },
-  {
-    "titlu": "Acord politic la Bruxelles pentru adoptarea euro digital",
-    "rezumat": "Parlamentul European și Consiliul Uniunii Europene au ajuns la o înțelegere privind cadrul legislativ necesar. Această decizie reprezintă un pas decisiv spre introducerea monedei unice europene în format digital.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/fintech/acord-politic-la-bruxelles-pas-decisiv-catre-introducerea-euro-digital-19291151",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2020/07/euro-50_pdp-1.jpg",
-    "data": "2026-12-10T10:53:33Z"
-  },
-  {
-    "titlu": "Raportul privind inflația în SUA pentru luna noiembrie va fi publicat astăzi",
-    "rezumat": "Biroul de Statistică a Muncii urmează să dea publicității datele oficiale privind indicele prețurilor de consum. Economiștii anticipează o rată a inflației de 3,7%, similară cu nivelul înregistrat în septembrie.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/cpi-inflation-november-consumer-price-index-2026-12",
-    "imagine": "https://i.insider.com/6b19c603b54e5809c74e087b?width=1200&format=jpeg",
-    "data": "2026-12-10T10:53:33Z"
-  },
-  {
-    "titlu": "Șofer prins la volan băut și fără permis în apropiere de Ciorescu",
-    "rezumat": "Un bărbat în vârstă de 38 de ani, care avea dreptul de a conduce suspendat după o abatere anterioară, a fost oprit de polițiști pe traseul M-1. Oamenii legii i-au confiscat autoturismul în urma noilor neregulis comise în trafic.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/baf4860e2fc60b90/cu-permisul-suspendat-dupa-ce-a-condus-beat-un-barbat-a-fost-prins-de-politisti-la-volanul-unui-nissan-la-ciorescu-a-ramas-si-fara-masina.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
-    "imagine": "https://media.unimedia.info/unimedia/20261210121220/4fed1477-1885-4346-881e-b3857c5f0fc1.png",
-    "data": "2026-12-10T10:53:33Z"
-  },
-  {
-    "titlu": "Prețurile carburanților: Motorina scade sub 30 de lei, în timp ce benzina se scumpește",
-    "rezumat": "ANRE a stabilit noile plafoane de preț valabile la stațiile de alimentare din Republica Moldova. Benzina 95 va costa 28,14 lei pe litru, în timp ce motorina standard va fi comercializată cu cel mult 29,88 lei.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/motorina-revine-sub-30-de-lei-litrul-soferii-care-alimenteaza-masinile-cu-benzina-vor-plati-mai-mult",
-    "imagine": "https://bani.md/wp-content/uploads/2022/07/pret-carburanti-29-iulie-benzina-motorina.jpg",
-    "data": "2026-12-10T10:53:33Z"
-  },
-  {
-    "titlu": "Un ministru britanic susține că investițiile soției sale într-o firmă cu contracte NHS au fost declarate corect",
-    "rezumat": "Secretarul pentru Sănătate, Yvette Cooper, a confirmat că acțiunile deținute de soțul unui membru al cabinetului au fost raportate conform procedurilor legale. Oficialul a subliniat că toate regulile de transparență au fost respectate.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/uk/politics/helle-thorning-schmidt-palo-alto-stephen-kinnock-b3100207.html",
-    "imagine": "https://static.independent.co.uk/2026/12/10/09/01M9FGSX2NCKRFHN7YA3714R87.jpg?trim=141,0,1861,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-10T10:53:33Z"
-  },
-  {
-    "titlu": "Primăria Capitalei a finalizat consolidarea unei clădiri istorice cu risc seismic ridicat",
-    "rezumat": "Imobilul de pe strada Bărăției nr. 50 a fost reabilitat complet și va găzdui un centru dedicat educației seismice. În prezent, municipalitatea lucrează la alte 14 clădiri cu bulină roșie din București.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/cladiri-risc-seismic/primaria-bucuresti-consolidare-doua-secole-2052729",
-    "imagine": "https://s1.ziareromania.ro/?mmid=8b72256b407789b26e",
-    "data": "2026-12-10T10:53:33Z"
-  },
-  {
-    "titlu": "Statele membre UE convin asupra accelerării mobilității militare în Europa",
-    "rezumat": "Decizia vine pe fondul îngrijorărilor tot mai mari legate de amenințările venite din partea Rusiei la adresa continentului. Măsura are rolul de a asigura o reacție defensivă mult mai rapidă.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1a706f-1796894831.jpg?resize=1920%2C1440",
-    "data": "2026-12-10T10:53:33Z"
   }
 ]
