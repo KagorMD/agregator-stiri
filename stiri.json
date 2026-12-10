@@ -1,5 +1,122 @@
 [
   {
+    "titlu": "Marco Rubio îl critică dur pe Volodimir Zelenski",
+    "rezumat": "Senatorul american Marco Rubio a avut o replică dură la adresa liderului de la Kiev. Zelenski declarase anterior că SUA nu își doresc o victorie a Ucrainei pentru a evita înfrângerea Rusiei.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/putin-trump-rubio-russia-ukraine-b3100382.html",
+    "imagine": "https://static.independent.co.uk/2026/12/10/12/download.-4.?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-10T21:35:47Z"
+  },
+  {
+    "titlu": "Anchetă penală după amenințările teroriste din școlile chișinăuiene",
+    "rezumat": "Patru persoane, dintre care trei minori, sunt cercetate penal după ce au distribuit mesaje amenințătoare pe Telegram. Vizate au fost instituțiile de învățământ și elevii din capitala Republicii Moldova.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/patru-persoane-cercetate-penal-dupa-amenintarile-cu-atacuri-teroriste-in-scolile-din-chisinau",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796908141819-cxcu7ut3mmv.jpg",
+    "data": "2026-12-10T21:35:47Z"
+  },
+  {
+    "titlu": "Evoluția conflictului din Orientul Mijlociu dintre SUA, Israel și Iran",
+    "rezumat": "Cele mai recente știri, analize video și actualizări privind conflictul militar și diplomatic cu Iranul. Platforma oferă o privire de ansamblu asupra situației din regiune.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/us-iran-tensions",
+    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/03/05/7cd4c6d9-72c6-4312-8272-9fd50e1b4d3e/thumbnail/1200x630/69e37c73b1aec0e500b885ccea837373/gettyimages-2264013096.jpg",
+    "data": "2026-12-10T21:35:47Z"
+  },
+  {
+    "titlu": "Conflict de interese în acreditarea cursurilor pentru fizioterapeuți",
+    "rezumat": "Șeful comisiei de acreditare din România este implicat într-o afacere de familie care vinde chiar cursurile obligatorii avizate. Un fizioterapeut care a contestat public această situație a fost suspendat.",
+    "sursa": "Context.ro",
+    "regiune": "RO",
+    "link": "https://context.ro/afacerile-familiei-presedintelui-comisiei-care-acrediteaza-furnizorii-de-cursuri-pentru-fizioterapeuti-sotia-vinde-cursuri-el-avizeaza-fizioterapeutul-care-a-criticat-public-situatia-a-fost-su",
+    "imagine": "https://context.ro/wp-content/uploads/2026/12/cover.png",
+    "data": "2026-12-10T21:35:47Z"
+  },
+  {
+    "titlu": "Gigantul DeepSeek vizează o evaluare record de 250 de miliarde",
+    "rezumat": "Compania chineză de inteligență artificială pregătește o ofertă publică inițială. Aceasta intenționează să depună documentele necesare pentru listarea la bursă până în luna februarie.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/colosul-chinez-deepseek-tinteste-o-evaluare-de-250-de-miliarde-de-dolari-pentru-ipo-surse-reuters_1003914.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/07/DeepSeek-2.jpg",
+    "data": "2026-12-10T21:35:47Z"
+  },
+  {
+    "titlu": "Un afacerist moldovean dat în urmărire internațională vizează companii strategice",
+    "rezumat": "Un cetățean din Republica Moldova, căutat prin Interpol de 14 ani, încearcă să preia controlul asupra unor companii strategice din România. Acesta a fost surprins recent în preajma ambasadorului rus.",
+    "sursa": "RISE Moldova",
+    "regiune": "MD",
+    "link": "https://www.rise.md/articol/fugarul-moldovean-de-langa-ambasadorul-rus",
+    "imagine": "https://www.rise.md/wp-content/uploads/2026/11/tripadus_rise_zezvaz_16x9_2.jpg",
+    "data": "2026-12-10T21:35:47Z"
+  },
+  {
+    "titlu": "Gadi Eisenkot poate unifica societatea israeliană, susține un consilier",
+    "rezumat": "Lianne Pollak-David, membră a partidului Yashar și fost consilier al premierului Benjamin Netanyahu, a subliniat capacitatea politică a lui Gadi Eisenkot. Aceasta consideră că liderul poate aduce coeziune națională.",
+    "sursa": "Channel 4 News",
+    "regiune": "INT",
+    "link": "https://www.channel4.com/news/eisenkot-is-able-to-unify-the-nation-says-israeli-policy-adviser",
+    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/UI7yWyz9_image.png",
+    "data": "2026-12-10T21:35:47Z"
+  },
+  {
+    "titlu": "Nvidia își va păstra proprietatea asupra sistemelor cloud pentru a preveni traficul ilicit",
+    "rezumat": "Directorul general Jensen Huang a anunțat că Nvidia va deține controlul direct asupra supercomputerelor livrate furnizorilor cloud. Măsura vine ca o barieră împotriva contrabandei cu cipuri avansate.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+    "data": "2026-12-10T21:35:47Z"
+  },
+  {
+    "titlu": "Acord istoric pentru gestionarea tonului roșu în Oceanul Pacific",
+    "rezumat": "Summitul pe teme de pescuit din Pacific s-a soldat cu adoptarea unui pact considerat de referință. Înțelegerea vizează conservarea și managementul durabil al populațiilor de ton roșu.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/landmark-agreement-on-managing-bluefin-tuna-adopted-at-pacific-fisheries-summit",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10161843/BANNER-a.-%C2%A9-Tom-Mills-original-e1796919580252.jpg",
+    "data": "2026-12-10T21:35:47Z"
+  },
+  {
+    "titlu": "Dinamo București, remiză spectaculoasă cu GOG în Liga Campionilor",
+    "rezumat": "Campioana României la handbal masculin a terminat la egalitate partida de pe teren propriu, scor 30-30. Meciul a contat pentru etapa a patra din grupa principală II a competiției.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/handbal-masculin-dinamo-bucuresti-remiza-cu-gog-in-grupa-principala-ii-a-ligii-campionilor-1922402110552026122323046864",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23046864/1/din-por-dedu.jpg?width=640",
+    "data": "2026-12-10T21:35:47Z"
+  },
+  {
+    "titlu": "Actualizări economice și știri de ultimă oră de la Bursa",
+    "rezumat": "Platforma oferă informații verificate și relatări riguroase din domeniul financiar și de afaceri. Sunt acoperite în timp real subiecte de interes general, de la politică la tehnologie.",
+    "sursa": "Bursa.ro",
+    "regiune": "RO",
+    "link": "https://www.bursa.ro/ziar-prima-pagina/2026",
+    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
+    "data": "2026-12-10T21:35:47Z"
+  },
+  {
+    "titlu": "Structuri bizare descoperite la marginea Sistemului Solar",
+    "rezumat": "Satelitul IMAP al NASA a identificat formațiuni stranii la granița sistemului nostru solar după doar șase luni de cartografiere. Descoperirea reprezintă o premieră absolută pentru comunitatea științifică.",
+    "sursa": "New Scientist",
+    "regiune": "INT",
+    "link": "https://www.newscientist.com/article/2603644-astronomers-have-found-something-weird-at-the-edge-of-our-solar-system",
+    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323641677.jpg",
+    "data": "2026-12-10T21:35:47Z"
+  },
+  {
+    "titlu": "Noi reglementări pentru confiscarea averilor ilegale aprobate în Parlament",
+    "rezumat": "Deputații au votat extinderea mecanismelor juridice de recuperare a bunurilor dobândite prin infracțiuni. Noua legislație oferă instrumente suplimentare autorităților pentru combaterea criminalității.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/social/parlamentul-a-aprobat-noi-reguli-privind-confiscarea-bunurilor-obtinute-pe-cale-infractionala",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/1e6162c68d2f7c720b31a6a737752d1f.jpg",
+    "data": "2026-12-10T21:35:47Z"
+  },
+  {
     "titlu": "Strategia gigantului retail care controlează Mega Image și Profi",
     "rezumat": "Grupul Ahold Delhaize a reunit operațiunile Mega Image, Profi și Shop&Go sub o singură entitate în România. Brandul Shop&Go va funcționa independent, beneficiind de propria echipă de conducere și o strategie dedicată.",
     "sursa": "Economica.net",
@@ -6181,122 +6298,5 @@
     "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209",
     "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Social.jpg",
     "data": "2026-12-10T13:24:03Z"
-  },
-  {
-    "titlu": "Moldova a ratificat acordul de cooperare tehnico-militară cu Ucraina",
-    "rezumat": "Parlamentul de la Chișinău a ratificat acordul ce permite consolidarea cooperării în domeniul apărării dintre Republica Moldova și Ucraina. Documentul vizează modernizarea tehnicii militare și instruirea specialiștilor, fără a permite însă dislocarea de trupe străine.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92354/parlamentul-a-ratificat-acordul-de-cooperare-tehnico-militara-cu-ucraina-documentul-nu-permite-dislocarea-trupelor-straine",
-    "imagine": "https://storage.moldova1.md/images/c28e10ab-1f77-4c47-9864-a8fdba6bff19.jpg",
-    "data": "2026-12-10T13:24:03Z"
-  },
-  {
-    "titlu": "Înființarea Parcului Național Făgăraș generează dezbateri în comunitățile locale",
-    "rezumat": "Proiectul Parcului Național Făgăraș aduce în prim-plan opinii contradictorii privind dezvoltarea zonei. În timp ce susținătorii promit prosperitate economică și protecția mediului, comunitățile locale își exprimă temeri legate de posibilele restricții impuse.",
-    "sursa": "Green Report",
-    "regiune": "RO",
-    "link": "https://green-report.ro/parcul-national-fagaras-intre-promisiunea-prosperitatii-si-temerile-comunitatilor-locale",
-    "imagine": "https://green-report.ro/wp-content/uploads/2026/07/Dezbatere-Fagaras-Fest-ok.jpg",
-    "data": "2026-12-10T13:24:03Z"
-  },
-  {
-    "titlu": "Proteste ale studenților papuași în Indonezia pentru organizarea unui nou referendum",
-    "rezumat": "Studenții din Papua au ieșit în stradă în mai multe orașe din Indonezia, solicitând dreptul la autodeterminare. Tensiunile din această regiune bogată în resurse dar săracă persistă încă de la preluarea controlului de către Jakarta în 1969.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/asia/southeast-asia/papua-indonesia-protests-deaths-referendum-b3100352.html",
-    "imagine": "https://static.independent.co.uk/2026/12/10/12/2026-12-10T111951Z_604980647_RC2Z4PA5MPAV_RTRMADP_3_INDONESIA-CONFLICT-PAPUA.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-10T13:24:03Z"
-  },
-  {
-    "titlu": "Bărbat reținut după ce a amenințat cadrele medicale din Zalău",
-    "rezumat": "Un bărbat de 42 de ani a fost reținut la Zalău după ce a amenințat personalul Spitalului Județean cu un cuțit. Incidentul a avut loc la scurt timp după decesul mamei sale internate, bărbatul pătrunzând neautorizat în salon.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/amenintare-cutit/medici-sju-zalau-barbat-retinut-mama-moarta-2052802",
-    "imagine": "https://s1.ziareromania.ro/?mmid=2af9356b409403999f",
-    "data": "2026-12-10T13:24:03Z"
-  },
-  {
-    "titlu": "Calitatea aerului s-a îmbunătățit în Chișinău după incendiul din Poșta Veche",
-    "rezumat": "Autoritățile au ridicat Codul Galben de poluare în sectorul Poșta Veche din Chișinău, trecând la Cod Verde. Concentrația de substanțe nocive din aer a scăzut semnificativ, deși pompierii încă lucrează la lichidarea completă a incendiului.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/social/aer-mai-putin-poluat-in-chisinau-dupa-incendiul-de-la-posta-veche-codul-galben-ridicat",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/a905ede57b3565b07c34db29310f5605.jpg",
-    "data": "2026-12-10T13:24:03Z"
-  },
-  {
-    "titlu": "Nuclearelectrica renunță la NuScale pentru proiectul mini-reactoarelor de la Doicești",
-    "rezumat": "Compania Nuclearelectrica a decis să oprească colaborarea cu producătorul american NuScale. Decizia vizează proiectul reactoarelor modulare mici (SMR) din localitatea Doicești, urmând să fie căutat un alt partener tehnologic.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/economie/nuclearelectrica-renunta-la-nuscale-si-cauta-un-alt-partener-pentru-mini-reactoarele-nucleare-de-la-doicesti",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2024/03/doicesti-centrala-nuscale-scaled.jpg",
-    "data": "2026-12-10T13:24:03Z"
-  },
-  {
-    "titlu": "Inteligența artificială redefinește topul celor mai populare limbaje de programare",
-    "rezumat": "Limbajul Python își menține poziția de lider în domeniu, însă extinderea instrumentelor de inteligență artificială schimbă modul în care se programează. Noile tehnologii influențează direct modul în care dezvoltatorii aleg și utilizează limbajele de codare.",
-    "sursa": "IEEE Spectrum",
-    "regiune": "INT",
-    "link": "https://spectrum.ieee.org/top-programming-languages",
-    "imagine": "https://spectrum.ieee.org/media-library/image.jpg?id=61631330&width=1200&height=600&coordinates=0%2C236%2C0%2C384",
-    "data": "2026-12-10T13:24:03Z"
-  },
-  {
-    "titlu": "Comuna Feldioara ar putea prelucra minerale rare aduse din Groenlanda",
-    "rezumat": "O companie americană intenționează să aducă în comuna Feldioara din județul Brașov zăcăminte rare extrase din Groenlanda. Proiectul strategic vizează introducerea localității pe harta internațională a prelucrării mineralelor critice până în 2027.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/o-comuna-din-romania-ar-putea-deveni-destinatia-2578040.html",
-    "imagine": "https://cdn.adh.reperio.news/image-5/56459afb-b76d-4d58-979f-698ebde3c2b1/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0%252C0.916%252C1",
-    "data": "2026-12-10T13:24:03Z"
-  },
-  {
-    "titlu": "Trei liceeni din Chișinău au fost reținuți după amenințări cu bombă",
-    "rezumat": "Poliția din Chișinău a reținut trei elevi de liceu bănuiți că ar fi trimis mesaje de amenințare la adresa mai multor școli. Oamenii legii efectuează cercetări pentru a stabili toate circumstanțele acestor acțiuni.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/incidente/trei-liceeni-suspectati-de-expedierea-unor-amenintari-catre-scoli-retinuti-in-capitala",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/b4c9603810339c782b082cca55c27f2b.jpg",
-    "data": "2026-12-10T13:24:03Z"
-  },
-  {
-    "titlu": "Investiție americană de peste 68 de milioane de lei în Portul Constanța",
-    "rezumat": "Portul Constanța va fi dotat cu patru sisteme maritime autonome de tip Triton în cadrul unei investiții de anvergură. Proiectul include și posibilitatea construirii unei fabrici de roboți maritimi în România, care va crea până la 250 de locuri de muncă.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/economic/americanii-vor-sa-produca-roboti-maritimi-in-romania-investitie-de-peste-68-de-milioane-de-lei-in-portul-constanta-23857568",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/7091821-mediafax_foto-alexandru_raita-scaled.jpg",
-    "data": "2026-12-10T13:24:03Z"
-  },
-  {
-    "titlu": "Naționala Moldovei și-a aflat adversarele din preliminariile pentru EURO 2028",
-    "rezumat": "La Belfast a avut loc tragerea la sorți pentru turneul de calificare la Campionatul European din 2028. Selecționata Republicii Moldova a fost repartizată în Grupa L, urmând să întâlnească adversarii stabiliți din urnele valorice.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/opredelilisi-korziny-pered-zherebievkoi",
-    "imagine": "https://moldfootball.com/upfiles/info_line/0bc0b0b6cdd621cd2d9764d7ab7e619e68932344.jpg",
-    "data": "2026-12-10T13:24:03Z"
-  },
-  {
-    "titlu": "Producătorii de jucării renunță la inteligența artificială din motive de siguranță",
-    "rezumat": "Temerile privind protecția datelor și siguranța copiilor determină marii producători de jucării să evite integrarea inteligenței artificiale. De exemplu, compania Mattel a confirmat că nu mai dezvoltă astfel de produse în prezent.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/inteligenta-artificiala/jucariile-cu-inteligenta-artificiala-nu-mai-reprezinta-o-prioritate-pe-fondul-temerilor-privind-siguranta-copiilor-19291143",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2017/06/16425268/2-barbie.jpg",
-    "data": "2026-12-10T13:24:03Z"
-  },
-  {
-    "titlu": "Noi detalii despre supervulcanul Toba și riscul erupțiilor viitoare",
-    "rezumat": "Acum aproximativ 74.000 de ani, supervulcanul Toba din Sumatra a provocat cea mai mare erupție din ultimii 2,6 milioane de ani. Cercetătorii analizează impactul acestui eveniment pentru a înțelege riscurile unor viitoare erupții majore.",
-    "sursa": "Știință & Tehnică",
-    "regiune": "RO",
-    "link": "https://stiintasitehnica.com/supervulcanul-toba-ce-ne-spun-noile-descoperiri-despre-riscul-unor-mari-eruptii-viitoare",
-    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/GettyImages-1149741066-1152x648-1.jpg",
-    "data": "2026-12-10T13:13:22Z"
   }
 ]
