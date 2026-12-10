@@ -1,12 +1,138 @@
 [
   {
-    "titlu": "Reguli stricte stabilite de NASA pentru utilizarea mărcii",
-    "rezumat": "NASA a publicat ghiduri oficiale clare referitoare la folosirea mărcii, a produselor promoționale și a materialelor media. Aceste norme au rolul de a asigura o reprezentare corectă a agenției.",
-    "sursa": "NASA News",
+    "titlu": "Consiliul Concurenței analizează preluarea Șantierului Naval Mangalia",
+    "rezumat": "Autoritatea de concurență analizează tranzacțiile prin care companiile Rheinmetall și MSC vor prelua activele Șantierului Naval Mangalia. Noua structură a acționariatului ar putea aduce investiții importante în șantierul naval.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/consiliul-concurentei-rheinmetall-msc-preluare-santierul-naval-mangalia-21087074",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/11/rheinmetall-jpg.jpeg",
+    "data": "2026-12-10T14:33:27Z"
+  },
+  {
+    "titlu": "Primele imagini spectaculoase publicate de telescopul Nancy Grace Roman",
+    "rezumat": "Telescopul spațial Nancy Grace Roman a dat publicității primele sale imagini științifice. Acestea dezvăluie detalii uimitoare despre universul apropiat și cel îndepărtat.",
+    "sursa": "New Scientist",
     "regiune": "INT",
-    "link": "https://www.nasa.gov/nasa-brand-center",
-    "imagine": "https://www.nasa.gov/wp-content/uploads/2023/07/lrc-2016-h1-p-meatball-092805.jpg",
-    "data": "2026-12-10T14:22:38Z"
+    "link": "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images",
+    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323445540.jpg",
+    "data": "2026-12-10T14:33:27Z"
+  },
+  {
+    "titlu": "Investigație privind activitatea Yandex Moldova și securitatea datelor",
+    "rezumat": "Consiliul pentru Examinarea Investițiilor de Importanță pentru Securitatea Statului a inițiat o evaluare a companiei Yandex Moldova. Oficialii verifică modul în care sunt gestionate și unde ajung datele utilizatorilor.",
+    "sursa": "RISE Moldova",
+    "regiune": "MD",
+    "link": "https://www.rise.md/articol/cine-controleaza-yandex-moldova-si-unde-ajung-datele-clientilor",
+    "imagine": "https://www.rise.md/wp-content/uploads/2026/10/Yandex-cover_01.jpg",
+    "data": "2026-12-10T14:33:27Z"
+  },
+  {
+    "titlu": "De ce se schimbă dioptriile frecvent și când trebuie consultat medicul",
+    "rezumat": "Modificarea frecventă a dioptriilor sau vederea neclară cu ochelari noi ridică semne de întrebare pentru mulți pacienți. Specialiștii recomandă investigarea atentă a formei corneei atunci când apar astfel de discrepanțe.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/sanatate/dioptriile-se-schimba-tot-mai-des-cand-merita-2578083.html",
+    "imagine": "https://cdn.adh.reperio.news/image-a/ac356d88-01a7-4d06-98fd-638818f0269e/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-10T14:33:27Z"
+  },
+  {
+    "titlu": "SUA blochează aderarea României la OCDE din cauza disputelor comerciale",
+    "rezumat": "Statele Unite se opun aderării României, Bulgariei și Croației la Organizația pentru Cooperare și Dezvoltare Economică. Decizia este motivată de dezacordurile comerciale dintre Washington și Uniunea Europeană.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/sua-blocheaza-romania-bulgaria-si-croatia-sa-adere-la-ocde-din-cauza-disputelor-comerciale-cu-ue-ce-spune-guvernul-romaniei-digi24_1003764.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/03/ocde-oecd-457568.jpg",
+    "data": "2026-12-10T14:33:27Z"
+  },
+  {
+    "titlu": "Radu Marian explică menținerea TVA de 20% pentru băuturi în HoReCa",
+    "rezumat": "Deputatul PAS Radu Marian susține că aplicarea cotei de TVA de 20% pentru băuturile nealcoolice elimină discrepanțele fiscale din sector. Măsura clarifică politicile anterioare și previne crearea artificială de creanțe față de stat.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/radu-marian-justifica-tva-de-20-la-cafea-ceai-si-sucuri-in-horeca-se-creau-artificial-creante-fata-de-stat",
+    "imagine": "https://bani.md/wp-content/uploads/2026/10/marian.jpg",
+    "data": "2026-12-10T14:33:27Z"
+  },
+  {
+    "titlu": "Windows 11 introduce o funcție populară preluată de la computerele Mac",
+    "rezumat": "Microsoft pregătește o nouă funcționalitate vizuală pentru sistemul de operare Windows 11. Aceasta este deja utilizată de ani buni de posesorii de dispozitive Mac.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/windows-11-pregateste-o-functie-pe-care-utilizatorii-de-mac-o-au-de-ani-buni-ce-se-ntampla-cu-imaginea-de-fundal",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/07/Laptop-cu-Microsoft-Windows-11.jpg",
+    "data": "2026-12-10T14:33:27Z"
+  },
+  {
+    "titlu": "Ce ne pot învăța ipotezele absurde despre creierele Boltzmann",
+    "rezumat": "Mecanica statistică sugerează că am putea fi simple creiere izolate la marginea universului. Analiza acestei teorii extreme oferă însă un reper util în cercetarea fizicii teoretice.",
+    "sursa": "Quanta Magazine",
+    "regiune": "INT",
+    "link": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207",
+    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Social.jpg",
+    "data": "2026-12-10T14:33:27Z"
+  },
+  {
+    "titlu": "Incendiul uriaș de pe stradela Studenților a fost lichidat complet",
+    "rezumat": "Un incendiu puternic izbucnit la un depozit din Chișinău a fost stins după aproape 30 de ore de intervenție. Echipele IGSU au reușit să lichideze ultimele focare după o muncă intensă.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/igsu-incendiul-de-proportii-de-pe-stradela-studentilor-lichidat-dupa-circa-30-de-ore-de-interventie",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796912673174-wwfhdeauuhf.jpg",
+    "data": "2026-12-10T14:33:27Z"
+  },
+  {
+    "titlu": "Jurnalul de știri al postului CBS News aduce analize și interviuri",
+    "rezumat": "Programul informativ difuzat în fiecare seară de la ora 18:00 oferă o privire de ansamblu asupra principalelor evenimente. Jurnaliștii aduc în discuție interviuri în exclusivitate și contexte relevante pentru public.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/the-daily-report",
+    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/2024/12/04/0a0c822a-8597-467d-820c-71792b80e23a/thedailyreport-keyart.jpg",
+    "data": "2026-12-10T14:33:27Z"
+  },
+  {
+    "titlu": "Mașinile moderne poluează mai puțin, dar ascund riscuri toxice noi",
+    "rezumat": "Cercetătorii au descoperit că reducerea emisiilor generale la mașinile noi vine la pachet cu o pondere mai mare de substanțe chimice toxice. Unele vehicule hibride testate au generat riscuri pentru sănătate mai mari decât cele clasice.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/red-sports-car-exhaust-pipe.webp",
+    "data": "2026-12-10T14:33:27Z"
+  },
+  {
+    "titlu": "Combaterea infracțiunilor legate de importul ilegal de deșeuri",
+    "rezumat": "Autoritățile și specialiștii trag un semnal de alarmă privind fenomenul importului ilegal de deșeuri. Combaterea acestor fapte este esențială pentru protejarea mediului înconjurător și respectarea legislației.",
+    "sursa": "Green Report",
+    "regiune": "RO",
+    "link": "https://green-report.ro/infractiunile-de-import-ilegal-de-deseuri",
+    "imagine": "https://green-report.ro/wp-content/uploads/2025/11/Av.-otilia-Ghenici-2-scaled.jpg",
+    "data": "2026-12-10T14:33:27Z"
+  },
+  {
+    "titlu": "Topul averilor și conturilor bancare ale parlamentarilor români",
+    "rezumat": "O nouă investigație publicată de presă scoate la iveală topul parlamentarilor cu cele mai mari sume în conturi. Printre aceștia se numără foști magistrați deveniți milionari și politicieni cu afaceri imobiliare.",
+    "sursa": "Context.ro",
+    "regiune": "RO",
+    "link": "https://context.ro/info-sud-est-si-context-ro-publica-lista-parlamentarilor-care-detin-cei-mai-multi-bani-in-conturi-afla-in-material-cine-este-magistratul-devenit-milionar-doar-din-functii-publice-cine-l-a-imprumut",
+    "imagine": "https://context.ro/wp-content/uploads/2026/12/parlamentari-covers-1.png",
+    "data": "2026-12-10T14:33:27Z"
+  },
+  {
+    "titlu": "FlyOne transferă o parte din avioane în registrul aeronautic românesc",
+    "rezumat": "Cea mai mare companie aeriană din Republica Moldova intenționează să mute aproape jumătate din flotă în subordinea Autorității Aeronautice Civile Române. Decizia vizează o parte din aeronavele înmatriculate în prezent la Chișinău.",
+    "sursa": "Mold-Street",
+    "regiune": "MD",
+    "link": "https://www.mold-street.com/noutate/de-ce-flyone-cea-mai-mare-companie-aeriana-din-moldova-transfera-o-parte-din-aeronavele-sale-in-registrul-romanesc",
+    "imagine": "https://www.mold-street.com/storage/news_img/2018/08/16/news1_mediu.jpg",
+    "data": "2026-12-10T14:33:27Z"
+  },
+  {
+    "titlu": "Temerile UE privind posibile blocaje ale Muntenegrului la aderare",
+    "rezumat": "Franța, Germania și Olanda propun ca viitorul tratat de aderare a Muntenegrului să limiteze dreptul de veto. Măsura are rolul de a preveni repetarea unor blocaje similare celor provocate de premierul Viktor Orban.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/10/orban-is-gone-but-montenegro-could-still-pay-the-price-for-his-veto-tactics",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/91/55/1200x675_cmsv2_d31d16a6-ca65-586f-9d17-5bb6c0b08dd6-10029155.jpg",
+    "data": "2026-12-10T14:33:27Z"
   },
   {
     "titlu": "Meciuri importante la Campionatul European de handbal feminin",
@@ -123,15 +249,6 @@
     "regiune": "MD",
     "link": "https://unimedia.info/ro/news/09282e92b711ea4c/cine-se-afla-in-spatele-canalului-de-telegram-cu-amenintari-la-adresa-scolilor-si-elevilor-trei-minori-atrasi-involuntar-in-schema-noi-detalii-de-la-politie.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
     "imagine": "https://media.unimedia.info/unimedia/20261210151232/f15d91d47775e67c0cfc8d662b0b2856668d2eec2db8b258e579fb46ae75db8b.jpg",
-    "data": "2026-12-10T14:22:38Z"
-  },
-  {
-    "titlu": "Ghana poate obține venituri importante din reducerea defrișărilor",
-    "rezumat": "Statul african are potențialul de a genera fonduri substanțiale prin intermediul reducerilor certificate ale defrișărilor. Anunțul vine din rapoarte recente privind conservarea mediului și științele ecologice.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10051236/3840px-An_African_Elephant_at_the_Mole_National_Park_in_Northern_Ghana-scaled.jpg",
     "data": "2026-12-10T14:22:38Z"
   },
   {
@@ -6181,122 +6298,5 @@
     "link": "https://realitatea.md/peste-20-de-personalitati-publice-devin-casieri-pentru-o-zi-in-cadrul-campaniei-sa-fii-mos-craciun-e-simplu",
     "imagine": "https://realitatea.md/wp-content/uploads/2026/12/kaufland-campanie-scaled.jpeg",
     "data": "2026-12-10T06:26:02Z"
-  },
-  {
-    "titlu": "Colind emoționant de sărbători la Jurnal TV",
-    "rezumat": "Prezentatorii postului Jurnal TV au lansat tradiționalul colind de sărbători, interpretat în premieră alături de părinții lor. Filmările au avut loc în satul Negureni, într-o atmosferă autentică.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/ba8f442e4f479baa/video-colind-ca-odinioara-la-jurnal-tv-prezentatorii-au-cantat-alaturi-de-parinti-la-casa-lui-emilian-cretu.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261209151244/b21696bd-7b46-4097-a866-e999a0f2a776.png",
-    "data": "2026-12-09T19:13:58Z"
-  },
-  {
-    "titlu": "Provocările încărcării rapide pentru mașinile electrice",
-    "rezumat": "Adoptarea pe scară largă a vehiculelor electrice impune dezvoltarea stațiilor de încărcare rapidă de nivel 3. Cu toate acestea, tranziția verde se confruntă cu importante obstacole tehnice și energetice.",
-    "sursa": "CleanTechnica",
-    "regiune": "INT",
-    "link": "https://cleantechnica.com/battery-powered-ev-charging",
-    "imagine": "https://cleantechnica.com/wp-content/uploads/2023/11/jule_main.png",
-    "data": "2026-12-09T19:13:58Z"
-  },
-  {
-    "titlu": "Controverse privind măsurile pentru creșterea natalității în România",
-    "rezumat": "Ioana Dogioiu a criticat drept propagandă populistă măsurile vizând natalitatea, susținând în același timp decizia deputaților PNL de a respinge eliminarea CASS de 10% pentru mame.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/ioana-dogioiu-propaganda-populista-natalitate-romania-21086318",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/04/https___www-gandul-ro__wp-content_uploads_2025_11_ioana-dogioiu.webp",
-    "data": "2026-12-09T19:13:58Z"
-  },
-  {
-    "titlu": "Moscova acuză România de implicare în politica Republicii Moldova",
-    "rezumat": "Ministerul rus de Externe susține într-un raport că România urmărește absorbția Republicii Moldova. De asemenea, Moscova acuză serviciile secrete românești că influențează viața politică de la Chișinău.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/rusia-acuza-romania-ca-urmareste-absorbtia-r-moldova-si-ca-si-exercita-influenta-prin-serviciile-secrete-si-mitropolia-basarabiei",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796841064783-7v7lr6b7avr.jpg",
-    "data": "2026-12-09T19:13:58Z"
-  },
-  {
-    "titlu": "Marco Rubio îl critică pe Volodimir Zelenski pentru lipsa de recunoștință",
-    "rezumat": "Secretarul de stat american l-a apostrofat pe președintele ucrainean după ce acesta a pus la îndoială sprijinul real al SUA pentru o victorie a Ucrainei. Oficialul american a subliniat că Ucraina ar trebui să arate mai multă recunoștință.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/sua/rubio-il-acuza-pe-zelenski-de-ingratitudine-dupa-comentariile-acestuia-despre-sua-oficialul-vrea-doar-declaratii-de-recunostinta-4072895",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA5JTJGMzEyMDA3M18zMTIw/MDczX21hcmNvLXJ1YmlvLXByb2ZpbWVk/aWEuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9M2NkNmU5NThhZTA3YzFhMGZiZTA0NTI0NTFhZmIyNTQ=.thumb.jpg",
-    "data": "2026-12-09T19:13:58Z"
-  },
-  {
-    "titlu": "Moscova lansează acuzații la adresa României și a Maiei Sandu",
-    "rezumat": "Rusia susține că România încearcă să absoarbă Republica Moldova și o critică dur pe președinta Maia Sandu pentru instaurarea unui presupus regim totalitar.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/moscova-acuza-romania-ca-urmareste-absorbtia-republicii-moldova-si-o-acuza-pe-maia-sandu-de-instaurarea-unui-regim-totalitar",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x699x2/large/6b1999e97dd2a_mae-rus-tw.webp",
-    "data": "2026-12-09T19:13:58Z"
-  },
-  {
-    "titlu": "Despre platforma de tehnologie și media The Verge",
-    "rezumat": "Fondată în 2011, publicația oferă publicului știri de ultimă oră, recenzii și investigații din domeniul tehnologiei. Conținutul este disponibil pe site, în format video și prin podcasturi.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/version-history-podcast",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/iPad_Site.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-09T19:13:58Z"
-  },
-  {
-    "titlu": "Șofer din Gorj reținut după ce a accidentat mortal un pieton",
-    "rezumat": "Un bărbat din județul Gorj a fost arestat preventiv după ce a lovit mortal un pieton și a sunat la 112 pretinzând că l-a găsit căzut. Ulterior, acesta a mers să-și spele mașina pentru a ascunde urmele accidentului.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/eveniment/gorj-mandat-arestare-preventiva-barbat-accidentat-mortal-pieton-apoi-anuntat-112-l-gasit-inconstient-sosea-soferul-mers-spalat-masina-negand-permanenta-autorul-accidentului-1922400709002026122123043265",
-    "imagine": "https://i0.1616.ro/media/2/2701/33631/23043265/1/id134863-inquam-photos-virgil-simonescu.jpg?width=640",
-    "data": "2026-12-09T19:13:58Z"
-  },
-  {
-    "titlu": "Noi evoluții în dosarul fraudei bancare din Republica Moldova",
-    "rezumat": "Corneliu Ghimpu, fostul prim-vicepreședinte al Victoriabank, a fost pus sub acuzare în dosarul legat de frauda bancară din Republica Moldova.",
-    "sursa": "RISE Moldova",
-    "regiune": "MD",
-    "link": "https://www.rise.md/articol/din-complice-in-coautor-rolul-lui-corneliu-ghimpu-in-frauda-bancara",
-    "imagine": "https://www.rise.md/wp-content/uploads/2026/10/Ghimpu_VB_01.jpg",
-    "data": "2026-12-09T19:13:58Z"
-  },
-  {
-    "titlu": "Europa Liberă România, printre cele mai citate instituții media",
-    "rezumat": "Publicația Europa Liberă România se menține constant în topul celor mai citate surse de presă din țară. Clasamentul a fost întocmit pe baza monitorizărilor realizate de mediaTRUST.",
-    "sursa": "Europa Liberă România",
-    "regiune": "RO",
-    "link": "https://romania.europalibera.org/a/stire-citari-presa-romaniaeuropa-libera/33710612.html",
-    "imagine": "https://gdb.rferl.org/2097323f-6c7c-4c70-3795-08de3be37656_tv_w1200_h630.jpg",
-    "data": "2026-12-09T19:13:58Z"
-  },
-  {
-    "titlu": "Anunț privind sistarea apei potabile în mai multe zone din Chișinău",
-    "rezumat": "Locuitorii din anumite zone ale capitalei vor rămâne fără apă din cauza unor lucrări programate la rețeaua publică. Întreruperile vor dura până vineri dimineață pe unele străzi.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/8aa4b5db41a4295d/zi-cu-robinetele-inchise-pentru-unii-chisinauieni-lista-adreselor-unde-vor-avea-loc-deconectari-de-apa-maine.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
-    "imagine": "https://media.unimedia.info/unimedia/20261209201224/d98ccf99ada0e9675099caf5435d01e58a9c57d1764b02755ddab07dc78276f7.png",
-    "data": "2026-12-09T19:13:58Z"
-  },
-  {
-    "titlu": "România va achiziționa centre moderne de comandă pentru apărarea aeriană",
-    "rezumat": "Armata română va fi dotată cu două noi centre de comandă menite să optimizeze apărarea aeriană. Acestea vor facilita o cooperare mai strânsă cu structurile aliate din NATO.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/doua-centre-de-comanda-moderne-vor-coordona-apararea-aeriana-a-romaniei-cat-costa-si-cand-vor-fi-livrate.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/09/182154/armata-romana.jpg?fm=jpg&q=80&fit=crop&crop=887%2C499%2C109%2C0&watermark=og&w=1280",
-    "data": "2026-12-09T19:13:58Z"
-  },
-  {
-    "titlu": "Telescopul NASA dezvăluie imagini spectaculoase cu galaxii îndepărtate",
-    "rezumat": "Noul telescop spațial al NASA oferă o perspectivă fără precedent asupra universului. Instrumentul a surprins imagini detaliate care dezvăluie miliarde de galaxii și structuri cosmice complexe.",
-    "sursa": "Știință & Tehnică",
-    "regiune": "RO",
-    "link": "https://stiintasitehnica.com/telescopul-roman-al-nasa-isi-deschide-ochii-spre-minunile-nesfarsite-ale-galaxiei",
-    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg",
-    "data": "2026-12-09T19:03:02Z"
   }
 ]
