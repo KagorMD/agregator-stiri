@@ -1,20 +1,38 @@
 [
   {
+    "titlu": "Brazilia emite obligațiuni în yuani pentru a întări relațiile cu China",
+    "rezumat": "Brazilia a devenit prima țară din America Latină care emite obligațiuni în moneda chineză, cunoscute sub numele de „panda bonds”. Această mișcare consolidează cooperarea economică dintre cele două state și este văzută ca o alternativă la dominanța dolarului american.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1b191993-1796938009.jpg?resize=1920%2C1440",
+    "data": "2026-12-10T23:34:51Z"
+  },
+  {
+    "titlu": "Sudul Californiei va asigura grosul reducerilor de apă pentrufluviul Colorado",
+    "rezumat": "Autoritățile din California de Sud au anunțat reduceri masive ale consumului de apă pentru a stabiliza rezervele din bazinul fluviului Colorado în următorii doi ani. Decizia vine pe fondul măsurilor federale de gestionare a resurselor și al litigiilor din Nevada.",
+    "sursa": "Inside Climate News",
+    "regiune": "INT",
+    "link": "https://insideclimatenews.org/news/10122026/colorado-river-plan-southern-california-water-cuts",
+    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/ARV02570-2.jpg",
+    "data": "2026-12-10T23:34:51Z"
+  },
+  {
+    "titlu": "FlyOne transferă jumătate din avioane în registrul aeronautic românesc",
+    "rezumat": "Cea mai mare companie aeriană din Republica Moldova, FlyOne, intenționează să mute aproape jumătate din flota sa înmatriculată local sub autoritatea Autorității Aeronautice Civile Române. Această mutare strategică vizează optimizarea operațiunilor companiei.",
+    "sursa": "Mold-Street",
+    "regiune": "MD",
+    "link": "https://www.mold-street.com/noutate/de-ce-flyone-cea-mai-mare-companie-aeriana-din-moldova-transfera-o-parte-din-aeronavele-sale-in-registrul-romanesc",
+    "imagine": "https://www.mold-street.com/storage/news_img/2018/08/16/news1_mediu.jpg",
+    "data": "2026-12-10T23:34:51Z"
+  },
+  {
     "titlu": "Rocket Money va plăti 27,5 milioane de dolari în urma acuzațiilor FTC",
     "rezumat": "Aplicația care ajută utilizatorii să renunțe la abonamente nedorite a fost investigată de autorități. Aceasta le cerea clienților să parcurgă până la 15 ecrane pentru a anula propriul serviciu.",
     "sursa": "TechCrunch",
     "regiune": "INT",
     "link": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims",
     "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200,923",
-    "data": "2026-12-10T23:25:55Z"
-  },
-  {
-    "titlu": "Sudul Californiei va asigura majoritatea reducerilor de apă pentru fluviul Colorado",
-    "rezumat": "Măsurile anunțate miercuri vor contribui la stabilizarea rezervei de apă pentru următorii doi ani. În paralel, guvernul federal a cerut respingerea parțială a unui proces intentat în Nevada privind gestionarea fluviului.",
-    "sursa": "Inside Climate News",
-    "regiune": "INT",
-    "link": "https://insideclimatenews.org/news/10122026/colorado-river-plan-southern-california-water-cuts",
-    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/ARV02570-2.jpg",
     "data": "2026-12-10T23:25:55Z"
   },
   {
@@ -6279,24 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.cbsnews.com/the-daily-report",
     "imagine": "https://assets1.cbsnewsstatic.com/hub/i/2024/12/04/0a0c822a-8597-467d-820c-71792b80e23a/thedailyreport-keyart.jpg",
-    "data": "2026-12-10T14:33:27Z"
-  },
-  {
-    "titlu": "Combaterea infracțiunilor legate de importul ilegal de deșeuri",
-    "rezumat": "Autoritățile și specialiștii trag un semnal de alarmă privind fenomenul importului ilegal de deșeuri. Combaterea acestor fapte este esențială pentru protejarea mediului înconjurător și respectarea legislației.",
-    "sursa": "Green Report",
-    "regiune": "RO",
-    "link": "https://green-report.ro/infractiunile-de-import-ilegal-de-deseuri",
-    "imagine": "https://green-report.ro/wp-content/uploads/2025/11/Av.-otilia-Ghenici-2-scaled.jpg",
-    "data": "2026-12-10T14:33:27Z"
-  },
-  {
-    "titlu": "Topul averilor și conturilor bancare ale parlamentarilor români",
-    "rezumat": "O nouă investigație publicată de presă scoate la iveală topul parlamentarilor cu cele mai mari sume în conturi. Printre aceștia se numără foști magistrați deveniți milionari și politicieni cu afaceri imobiliare.",
-    "sursa": "Context.ro",
-    "regiune": "RO",
-    "link": "https://context.ro/info-sud-est-si-context-ro-publica-lista-parlamentarilor-care-detin-cei-mai-multi-bani-in-conturi-afla-in-material-cine-este-magistratul-devenit-milionar-doar-din-functii-publice-cine-l-a-imprumut",
-    "imagine": "https://context.ro/wp-content/uploads/2026/12/parlamentari-covers-1.png",
     "data": "2026-12-10T14:33:27Z"
   }
 ]
