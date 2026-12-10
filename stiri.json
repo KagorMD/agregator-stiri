@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Uniunea Europeană pregătește lansarea euro digital până în 2029",
+    "rezumat": "UE a ajuns la un acord privind introducerea euro digital până în 2029. Această monedă va funcționa ca o alternativă modernă la sistemele clasice precum Visa și Mastercard.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/ue-ajunge-la-un-acord-pentru-lansarea-euro-digital-in-2029-ca-alternativa-la-visa-si-mastercard",
+    "imagine": "https://www.ziarulnational.md/getimages/860x451x2/large/6b1a890a093ba_euro-digital-afp.webp",
+    "data": "2026-12-10T12:43:06Z"
+  },
+  {
+    "titlu": "Opoziția din Belarus avertizează că Minskul ajută Rusia în război",
+    "rezumat": "Lidera opoziției din Belarus, Sviatlana Țihanouskaya, susține că regimul de la Minsk își extinde infrastructura militară pentru a sprijini efortul de război al Rusiei. Ea a cerut Europei să mențină presiunea asupra regimului lui Aleksandr Lukașenko.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/10/belarus-regime-is-earning-money-from-the-blood-of-ukrainians-tsikhanouskaya-says",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/80/68/1200x675_cmsv2_604db711-567e-5090-9c2b-9d8ab56dd6b3-10028068.jpg",
+    "data": "2026-12-10T12:43:06Z"
+  },
+  {
+    "titlu": "Cursul valutar BNR: Euro continuă să urce",
+    "rezumat": "Banca Națională a României a publicat noul curs de referință pentru principalele valute. Moneda unică europeană își continuă tendința de creștere pe piața internă.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/curs-valutar-bnr-10-decembrie-euro-continua-sa-creasca-ce-se-intampla-cu-dolarul-american-21086895",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2025/07/curs-valutar-11-iulie-2025-moneda-euro-a-crescut-a-cincea-zi-la-rand-la-ce-valoare-a-ajuns-gramul-de-aur-scaled.jpg",
+    "data": "2026-12-10T12:43:06Z"
+  },
+  {
+    "titlu": "Ce au comandat moldovenii în 2026: sushi-burgeri și produse coreene",
+    "rezumat": "Datele Glovo arată o creștere spectaculoasă a comenzilor pentru sushi-burgeri și produse cosmetice asiatice în Republica Moldova. De asemenea, vinerea după-amiaza a devenit momentul preferat pentru plasarea comenzilor.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/glovo-radar-2026-sushi-burgeri-zeama-produse-skincare-si-flori-un-an-in-moldova-vazut-prin-produsele-comandate",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/glovo.jpg",
+    "data": "2026-12-10T12:43:06Z"
+  },
+  {
+    "titlu": "Provocările industriei auto din România în era mașinilor software",
+    "rezumat": "Tranziția către vehiculele definite prin software pune sub semnul întrebării avantajul tradițional al costurilor de producție din România. Specialiștii analizează impactul asupra uzinelor locale și oportunitățile pentru furnizori.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/industria-auto-romaneasca-in-era-vehiculului-software-defined-mai-este-suficient-avantajul-costului-de-productie",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Industria_auto_romaneasca_si_vehiculul_software_defined.jpg",
+    "data": "2026-12-10T12:43:06Z"
+  },
+  {
+    "titlu": "Polivalența lui Andrei Coubiș impresionează în fotbalul englez",
+    "rezumat": "Fotbalistul român Andrei Coubiș demonstrează o versatilitate deosebită la echipa engleză Lincoln. În doar câteva luni, acesta a fost utilizat pe trei poziții diferite pe teren.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/stranieri/ce-surpriza-pe-ce-pozitie-a-ajuns-sa-fie-folosit-andrei-coubis-si-verdictul-imediat-al-englezilor.html",
+    "imagine": "https://www.sport.ro/img/2026/12/10/123354/andrei-coubis-10.jpg?fm=jpg&q=80&fit=crop&crop=2699%2C1519%2C0%2C225&w=1280",
+    "data": "2026-12-10T12:43:06Z"
+  },
+  {
+    "titlu": "România, pe ultimul loc în Uniunea Europeană la reciclare",
+    "rezumat": "Doar o mică parte din materialele utilizate în UE provin din surse reciclate, media europeană fiind în ușoară scădere. România se situează însă pe ultima poziție în acest clasament comunitar.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/ue/romania-este-pe-ultimul-loc-in-ue-la-utilizarea-materialelor-reciclate-4073943",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA3dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjEl/MkYwOCUyRjA5JTJGMTM2Nzc4N18xMzY3/Nzg3X0dldHR5SW1hZ2VzLTg0MzI0OTcz/Mi5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD03YzU5N2FlODc4MTU0YjE0MmY1OWUwY2FlMWMzYzNlYg==.thumb.jpg",
+    "data": "2026-12-10T12:43:06Z"
+  },
+  {
+    "titlu": "Leul românesc s-a depreciat în fața euro, dar a crescut față de dolar",
+    "rezumat": "Moneda unică europeană a înregistrat o ușoară creștere în raport cu leul românesc. În același timp, moneda națională a câștigat teren în fața dolarului american și a francului elvețian.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/curs-valutar-bnr-leul-s-a-depreciat-in-raport-cu-euro-dar-a-castigat-teren-fa-a-de-dolarul-american.html",
+    "imagine": "https://stirileprotv.ro/img/2026/11/17/151444/oameni-pe-strada-in-bucuresti.jpg?fm=jpg&q=80&fit=crop&crop=1800%2C1013%2C0%2C188&watermark=og&w=1280",
+    "data": "2026-12-10T12:43:06Z"
+  },
+  {
+    "titlu": "Elevii din Scoreni au rămas fără transport școlar gratuit",
+    "rezumat": "În urma reorganizării liceului din localitate, elevii din satul Scoreni sunt nevoiți să parcurgă zilnic circa 13 kilometri până la școala din Strășeni. Aceștia se confruntă acum cu dificultăți majore privind transportul gratuit.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/social/dupa-reorganizarea-liceului-din-scoreni-elevii-au-ramas-fara-transport-gratuit",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/af2e8b5879759de9281d531608a42266.jpg",
+    "data": "2026-12-10T12:43:06Z"
+  },
+  {
+    "titlu": "Nestlé investighează un atac cibernetic și o cerere uriașă de răscumpărare",
+    "rezumat": "Gigantul alimentar elvețian a anunțat că datele angajaților și ale clienților ar putea fi compromise. Un grup de hakeri cere o răscumpărare de 80 de milioane de dolari în criptomonede pentru a evita publicarea fișierelor.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/10/nestle-probes-data-breach-as-hackers-demand-80m-ransom-in-crypto",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/87/20/1200x675_cmsv2_710057a3-ce4c-58f2-9596-1ec88b2f06d5-10028720.jpg",
+    "data": "2026-12-10T12:43:06Z"
+  },
+  {
+    "titlu": "Rețea internațională de droguri sintetice destructurată cu sprijinul Europol",
+    "rezumat": "O grupare infracțională implicată în traficul de droguri pe ruta Polonia - R. Moldova - România - Georgia a fost anihilată. Operațiunea a durat aproape un an și s-a desfășurat cu sprijinul direct al Europol.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92349/trafic-de-droguri-sintetice-pe-ruta-polonia--r-moldova--romania--georgia-gruparea-destructurata-dupa-un-an-de-investigatii-cu-sprijinul-europol",
+    "imagine": "https://storage.moldova1.md/images/4ca753fa-4a92-4455-997a-4a3cdb5b0c4d.jpg",
+    "data": "2026-12-10T12:43:06Z"
+  },
+  {
+    "titlu": "Experiența zborului transatlantic cu noul Airbus al companiei Iberia",
+    "rezumat": "Un pasager care a zburat cu modelul Airbus A321XLR peste Atlantic laudă conexiunea internet Starlink oferită la bord. Cu toate acestea, el avertizează că spațiul restrâns de pe aeronavă vine cu anumite dezavantaje.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/flew-on-airbus-a321xlr-long-haul-and-wouldnt-again-review-2026-11",
+    "imagine": "https://i.insider.com/6b05b13e73f126f9eccb9fa8?width=1200&format=jpeg",
+    "data": "2026-12-10T12:43:06Z"
+  },
+  {
+    "titlu": "Nuclearelectrica renunță la parteneriatul cu NuScale pentru reactoarele de la Doicești",
+    "rezumat": "Compania românească Nuclearelectrica a decis să sisteze colaborarea cu americanii de la NuScale pentru proiectul mini-reactoarelor nucleare. Autoritățile caută în prezent un nou partener pentru continuarea investiției.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/economie/nuclearelectrica-renunta-la-nuscale-si-cauta-un-alt-partener-pentru-mini-reactoarele-nucleare-de-la-doicesti",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2024/03/doicesti-centrala-nuscale-scaled.jpg",
+    "data": "2026-12-10T12:43:06Z"
+  },
+  {
+    "titlu": "Debut reușit pentru Andrei Coubiș ca mijlocaș defensiv în liga secundă engleză",
+    "rezumat": "Echipa Lincoln s-a impus cu scorul de 2-0 în fața celor de la Stoke, avându-l pe Andrei Coubiș titular. Jucătorul român în vârstă de 23 de ani a evoluat în premieră pe postul de mijlocaș defensiv.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/pentru-prima-data-premiera-pentru-andrei-coubis-dupa-transferul-de-3-000-000e-4652935",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxMCUyRjMxMjA4MzFfMzEyMDgzMV9w/cm9maW1lZGlhLTExNTg5NDM0ODAuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/YTFhZmMzYzcxZjQzMTA4MjA4ZjA2NmZlNjFiM2ZhODE=.thumb.jpg",
+    "data": "2026-12-10T12:43:06Z"
+  },
+  {
+    "titlu": "Evoluțiile politice din Europa conturează noua agendă a Bruxelles-ului",
+    "rezumat": "Deciziile politice și strategice luate la nivel european continuă să modeleze prioritățile de pe agenda instituțiilor comunitare. Analizele recente evidențiază direcțiile majore urmărite de liderii de la Bruxelles.",
+    "sursa": "Politico Europe",
+    "regiune": "INT",
+    "link": "https://www.politico.eu/newsletter/brussels-playbook-capitals",
+    "imagine": "https://www.politico.eu/wp-content/uploads/2026/10/19/Brussels-Playbook-Capitals-scaled.png",
+    "data": "2026-12-10T12:43:06Z"
+  },
+  {
     "titlu": "Cele mai bune telefoane Android testate pentru 2026",
     "rezumat": "Testarea celor mai recente modele Android de pe piață, de la Samsung Galaxy Z Fold 8 până la seria Google Pixel 11. Află cum se compară aceste dispozitive în funcție de performanțe.",
     "sursa": "ZDNET",
@@ -6163,140 +6298,5 @@
     "link": "https://insideclimatenews.org/ways-to-give",
     "imagine": "https://widgets.guidestar.org/gximage2?o=7858034&l=v4",
     "data": "2026-12-09T17:32:36Z"
-  },
-  {
-    "titlu": "Rapoarte și ghiduri despre mobilitatea electrică și vehicule verzi",
-    "rezumat": "Platforma publică analizeze detaliate despre biciclete electrice, stații de încărcare și accesorii pentru vehicule. Sunt vizate în special inovațiile din domeniul transportului ecologic.",
-    "sursa": "CleanTechnica",
-    "regiune": "INT",
-    "link": "https://cleantechnica.com/cleantechnica-reports-guides",
-    "imagine": "https://cleantechnica.com/wp-content/uploads/2025/04/thenewlogisticsthumbnail.png",
-    "data": "2026-12-09T17:32:36Z"
-  },
-  {
-    "titlu": "Conflict de interese în acreditarea cursurilor pentru fizioterapeuți",
-    "rezumat": "Președintele comisiei care avizează cursurile obligatorii pentru fizioterapeuți este acuzat de afaceri în domeniu alături de soția sa. Un specialist care a criticat public această situație a fost suspendat.",
-    "sursa": "Context.ro",
-    "regiune": "RO",
-    "link": "https://context.ro/afacerile-familiei-presedintelui-comisiei-care-acrediteaza-furnizorii-de-cursuri-pentru-fizioterapeuti-sotia-vinde-cursuri-el-avizeaza-fizioterapeutul-care-a-criticat-public-situatia-a-fost-su",
-    "imagine": "https://context.ro/wp-content/uploads/2026/12/cover.png",
-    "data": "2026-12-09T17:32:36Z"
-  },
-  {
-    "titlu": "Cod portocaliu de viscol și ninsori în mai multe zone",
-    "rezumat": "Meteorologii au emis avertizări de vreme severă, incluzând intensificări puternice ale vântului și ninsori viscolite. Vremea rea va afecta mai multe regiuni ale țării până vineri.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/meteo/alerta-de-viscol-si-polei-in-mai-multe-regiuni-ale-tarii-cod-portocaliu-si-ninsori-pana-vineri",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2023/11/blizzard-15850_1280.jpg",
-    "data": "2026-12-09T17:32:36Z"
-  },
-  {
-    "titlu": "Olimpici la matematică și părinți cer modificarea regulamentului pentru 2027",
-    "rezumat": "Aproape o sută de elevi și părinți solicită Ministerului Educației să elimine probabilitatea ca Olimpiada din 2027 să se țină online. De asemenea, sunt cerute clarificări privind contestațiile și notarea.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/aproximativ-100-de-elevi-olimpici-si-parinti-cer-ministerului-educatiei-sa-modifice-regulamentului-care-permite-organizarea-online-a-olimpiadei-nationale-de-matematica-2027-solicitari-si-in-ceea-ce",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2025/07/dreamstime_m_157340579-e1767882868139.jpg",
-    "data": "2026-12-09T17:32:36Z"
-  },
-  {
-    "titlu": "Cele mai bune și mai rele cabine de rezervat pe un vas de croazieră",
-    "rezumat": "Un pasionat de croaziere explică ce tipuri de camere ar trebui evitate pe o navă. Sunt recomandate cu precădere cabinele poziționate în centrul vasului pentru un confort sporit.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/best-cruise-rooms-to-book-worst-cabins-avoid-frequent-cruiser-2026-12",
-    "imagine": "https://i.insider.com/6b0dc7fe73f126f9eccbbd30?width=1200&format=jpeg",
-    "data": "2026-12-09T17:32:36Z"
-  },
-  {
-    "titlu": "JPMorgan dezvoltă un laborator de inteligență artificială pentru tranzacții",
-    "rezumat": "Banca americană lansează un nou centru de cercetare dedicat modelelor financiare predictive. Proiectul este coordonat de un profesor universitar și urmărește optimizarea gestionării riscurilor.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/jpmorgan-ai-lab-foundation-models-trading-120926",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2304438118.jpg",
-    "data": "2026-12-09T17:32:36Z"
-  },
-  {
-    "titlu": "Autoritățile caută responsabilii pentru atacul cibernetic asupra datelor cetățenilor",
-    "rezumat": "Ministrul Dezvoltării Economice a declarat că autoritățile încă nu au identificat autorii atacului cibernetic în masă. Incidentul a vizat datele a circa 450.000 de cetățeni din Republica Moldova.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/cine-se-afla-in-spatele-atacului-cibernetic-care-a-furat-datele-moldovenilor-raspunsul-ministrului-economiei",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/08/atac-cibernetic-franta.jpg",
-    "data": "2026-12-09T17:24:07Z"
-  },
-  {
-    "titlu": "Microsoft aduce noi jocuri clasice de Xbox pe PC",
-    "rezumat": "Microsoft extinde compatibilitatea pentru mai multe titluri clasice de Xbox pe PC și adaugă sisteme de realizări (achievements). Compania continuă să își îmbunătățească biblioteca de jocuri retro.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/news/1052965/xbox-back-compat-games-pc",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/xboxpc.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-    "data": "2026-12-09T17:24:07Z"
-  },
-  {
-    "titlu": "Concerte live și sesiuni muzicale intime la sediul NPR",
-    "rezumat": "Platforma prezintă înregistrări audio și video cu artiști cunoscuți, realizate într-un format restrâns și acustic. Seria de concerte este găzduită direct în studiourile redacției.",
-    "sursa": "NPR World",
-    "regiune": "INT",
-    "link": "https://www.npr.org/series/tiny-desk-concerts",
-    "imagine": "https://media.npr.org/assets/img/2022/05/17/anderson-paak-cameron-robert_wide-32fd4ecbeed13f772abb2758f1b238d2ef3316d2.jpeg?s=1400&c=85&f=webp",
-    "data": "2026-12-09T17:24:07Z"
-  },
-  {
-    "titlu": "Furtuni violente în capitala Paraguayului: cel puțin opt morți",
-    "rezumat": "Fenomenele meteo extreme au lovit capitala statului Paraguay, provocând pagube materiale semnificative și întreruperi masive de curent. Cel puțin opt persoane și-au pierdut viața în urma furtunilor.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/short-article/2026/12/storms-tear-through-paraguays-capital-killing-at-least-8-and-cutting-power-to-most-of-the-city",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09171239/AP26343512396818-scaled.jpg",
-    "data": "2026-12-09T17:24:07Z"
-  },
-  {
-    "titlu": "Sindicatele cer convocarea CSAT de urgență din cauza riscului energetic",
-    "rezumat": "Blocul Național Sindical avertizează asupra unei posibile crize energetice majore în sezonul rece. Organizația solicită intervenția rapidă a Consiliului Suprem de Apărare a Țării, deși ministerul de resort infirmat scenariul.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/risc-de-blackout-in-romania-bns-solicita-2577851.html",
-    "imagine": "https://cdn.adh.reperio.news/image-4/42be6887-f08b-425a-8a6c-22890162104c/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-09T17:24:07Z"
-  },
-  {
-    "titlu": "Probleme cu agentul termic livrat de CET Sud în Capitală",
-    "rezumat": "Termoenergetica acuză că CET Sud furnizează apă caldă și căldură la temperaturi mai scăzute decât anul trecut. Reprezentanții Elcen invocă probleme majore în procesul de producție.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/social/termoenergetica-acuza-ca-cet-sud-livreaza-agent-termic-cu-10-grade-mai-scazut-decat-in-2025-elcen-sunt-doua-gauri-negre-de-productie-4072769",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
-    "data": "2026-12-09T17:24:07Z"
-  },
-  {
-    "titlu": "Moldoveni reținuți în Albania după violențe la un protest",
-    "rezumat": "Doi cetățeni moldoveni au fost reținuți la Tirana fiind acuzați de agresiuni asupra forțelor de ordine. În timpul protestului violent, mai mulți polițiști au fost răniți.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92295/doi-cetateni-moldoveni-arestati-in-albania-dupa-ce-ar-fi-atacat-politistii-la-un-protest-violent-mae-ambasada-a-cerut-informatii-autoritatilor-alba",
-    "imagine": "https://storage.moldova1.md/images/55ba0f35-f12b-44c3-87da-de54b2eb08d3.jpg",
-    "data": "2026-12-09T17:24:07Z"
-  },
-  {
-    "titlu": "Un om de afaceri moldoveni căutat de Interpol vizează companii strategice",
-    "rezumat": "Un afacerist căutat internațional de 14 ani își extinde interesele economice în România. Acesta a fost surprins în apropierea unor cercuri diplomatice ruse.",
-    "sursa": "RISE Moldova",
-    "regiune": "MD",
-    "link": "https://www.rise.md/articol/fugarul-moldovean-de-langa-ambasadorul-rus",
-    "imagine": "https://www.rise.md/wp-content/uploads/2026/11/tripadus_rise_zezvaz_16x9_2.jpg",
-    "data": "2026-12-09T17:24:07Z"
-  },
-  {
-    "titlu": "Demisia ministrului Apărării în urma unor percheziții masive",
-    "rezumat": "Ministrul Anatolie Nosatîi a demisionat în contextul unei anchete de amploare conduse de procurorii anticorupție. Operațiunea a inclus peste o sută de percheziții și mai multe rețineri într-un dosar de achiziții trucate.",
-    "sursa": "Mold-Street",
-    "regiune": "MD",
-    "link": "https://www.mold-street.com/noutate/descinderi-la-ministerul-apararii-108-perchezitii-prejudicii-de-peste-60-de-milioane-de-lei-si-demisia-ministrului-anatolie-nosatii",
-    "imagine": "https://www.mold-street.com/storage//mediu_gallery//1796727482.jpg",
-    "data": "2026-12-09T17:24:07Z"
   }
 ]
