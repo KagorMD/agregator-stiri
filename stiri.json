@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Sărbătoare la Tel Aviv după demiterea lui Benjamin Netanyahu",
+    "rezumat": "Sute de israelieni au ieșit pe străzile din Tel Aviv pentru a sărbători plecarea de la putere a premierului Benjamin Netanyahu. Protestatarii au dansat și au deschis șampanie, manifestându-și bucuria prin muzică și îmbrățișări.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/putem-respira-o-petrecere-la-tel-aviv-sarbatoreste-caderea-lui-netanyahu-1922403311522026120523047247",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23047247/1/screenshot-2026-12-11-053547.png?width=640",
+    "data": "2026-12-11T03:55:56Z"
+  },
+  {
+    "titlu": "Cip fotonic revoluționar care generează trei culori dintr-un singur laser",
+    "rezumat": "Cercetătorii au creat un dispozitiv microscopic capabil să transforme lumina unui singur laser în culorile roșu, verde și albastru. Această inovație vine să rezolve o problemă de durată din domeniul fizicii cuantic-fotomice.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/un-cip-minuscul-poate-produce-lumina-rosie-verde-si-albastra-pornind-de-la-un-singur-laser-descoperirea-rezolva-o-problema-veche-din-fizica",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/cip-culoare.jpg",
+    "data": "2026-12-11T03:55:56Z"
+  },
+  {
+    "titlu": "Centru de salvare din Indonezia deschide o nouă facilitate pentru loris lenți",
+    "rezumat": "Organizațiile de mediu solicită revizuirea statutului de conservare pentru o specie de primate considerată dispărută. Un nou centru din Indonezia își propune să protejeze aceste animale vulnerabile.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10104339/Kukang-bangka.jpg",
+    "data": "2026-12-11T03:55:56Z"
+  },
+  {
+    "titlu": "Noi legi în Parlament după tragedia cutremurătoare de la Măgdăcești",
+    "rezumat": "Deputații au aprobat în prima lectură proiecte legislative inspirate de uciderea unei femei de către soțul ei lăsat fără monitorizare adecvată. Reprezentanții sistemului avertizează însă că anumite cerințe legale noi sunt greu de aplicat tehnic.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/de-la-lucram-pana-la-17-00-la-imposibil-din-punct-de-vedere-tehnic-ce-schimba-si-ce-nu-legile-scrise-dupa-crima-de-la-magdacesti/33917129.html",
+    "imagine": "https://gdb.rferl.org/E776FC34-2E08-48E6-AE13-09A21D5E849C.jpg",
+    "data": "2026-12-11T03:55:56Z"
+  },
+  {
     "titlu": "Marea Britanie investește în drone autonome pentru elicopterele Apache",
     "rezumat": "Guvernul britanic a atribuit un contract de 27 de milioane de lire sterline companiei Anduril UK. Fondurile vor fi utilizate pentru dezvoltarea de drone autonome care vor însoți elicopterele de atac Apache.",
     "sursa": "News.ro",
@@ -6261,42 +6297,6 @@
     "regiune": "MD",
     "link": "https://moldova1.md/p/92364/incendiul-de-la-posta-veche-a-fost-lichidat-dupa-30-de-ore-de-interventie-continua-calitatea-aerului-afectata-pe-o-raza-de-pana-la-trei-kilometri",
     "imagine": "https://storage.moldova1.md/images/8b7d57f3-c2e1-4553-b142-188d5f6427e3.jpg",
-    "data": "2026-12-10T15:12:55Z"
-  },
-  {
-    "titlu": "Bilanțul investigațiilor publicate de Europa Liberă România în șapte ani",
-    "rezumat": "Publicația a analizat timp de șapte ani modul în care sunt cheltuite fondurile publice și cum acționează instituțiile statului. Materialele adunate documentează numeroase cazuri de eșec administrativ și gestionare defectuoasă.",
-    "sursa": "Europa Liberă România",
-    "regiune": "RO",
-    "link": "https://romania.europalibera.org/a/restul-e-arhiva-52-341-de-motive-sa-cititi-ce-ramane-dupa-europa-libera-romania/33713552.html",
-    "imagine": "https://gdb.rferl.org/beebbf3d-9a2e-493d-441a-08de3c92853e_w1200_h630.jpg",
-    "data": "2026-12-10T15:12:55Z"
-  },
-  {
-    "titlu": "Finlanda va testa boilere nucleare pentru încălzirea orașului Helsinki",
-    "rezumat": "Capitala Finlandei analizează amplasarea unor sisteme nucleare de mică putere destinate termoficării urbane. Proiectul urmărește asigurarea unei surse curate și eficiente pentru iernile geroase.",
-    "sursa": "IEEE Spectrum",
-    "regiune": "INT",
-    "link": "https://spectrum.ieee.org/finland-small-modular-nuclear-reactors",
-    "imagine": "https://spectrum.ieee.org/media-library/pulled-back-view-of-a-coal-power-plant-facility-during-winter.jpg?id=68858723&width=1200&height=600&coordinates=0%2C511%2C0%2C739",
-    "data": "2026-12-10T15:12:55Z"
-  },
-  {
-    "titlu": "Marea Britanie avertizează asupra creșterii amenințărilor cibernetice și a inteligenței artificiale",
-    "rezumat": "Guvernul britanic a prezentat un nou plan național de acțiune pentru combaterea atacurilor cibernetice venite din partea unor state ostile și a infractorilor. Oficialii subliniază necesitatea unei vigilențe sporite în fața riscurilor tehnologice actuale.",
-    "sursa": "Channel 4 News",
-    "regiune": "INT",
-    "link": "https://www.channel4.com/news/uk-faces-a-reckoning-on-cybersecurity-and-ai-warns-government",
-    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/cyber-web-1.jpg",
-    "data": "2026-12-10T15:12:55Z"
-  },
-  {
-    "titlu": "Guvernul a suplimentat bugetele SPP și SIE din fondul de rezervă",
-    "rezumat": "Executivul a aprobat suplimentarea fondurilor pentru Serviciul de Protecție și Pază și pentru Serviciul de Informații Externe. Banii sunt destinați derulării unor contracte strategice și respectării obligațiilor instituționale.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/guvernul-a-suplimentat-bugetul-spp-pe-anul-2026-cu-5-7-milioane-lei-si-bugetul-sie-cu-14-9-milioane-lei-din-fondul-de-rezerva-1922400310002026121723046028",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23046028/1/pahontu.jpg?width=640",
     "data": "2026-12-10T15:12:55Z"
   }
 ]
