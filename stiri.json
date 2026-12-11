@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Peter Magyar: Serviciile secrete ungare nu confirmă ingerințe ruse în alegeri",
+    "rezumat": "Liderul opoziției maghiare, Peter Magyar, a declarat că raportul serviciului intern de informații nu a identificat dovezi privind implicarea Rusiei în campania electorală. Informația a fost oferită în cadrul unui interviu recent.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/peter-magyar-raportul-serviciilor-secrete-din-ungaria-nu-indica-o-interventie-a-rusiei-in-alegeri",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/04/Peter-Magyar-scaled.jpg",
+    "data": "2026-12-11T18:12:36Z"
+  },
+  {
+    "titlu": "Candidatura lui Dacian Cioloș la șefia Francofoniei a costat 170.000 de euro",
+    "rezumat": "Statul român a cheltuit aproape 170.000 de euro pentru campania diplomatică a lui Dacian Cioloș la șefia OIF. Alegerile pentru această funcție au fost amânate pentru anul 2027.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/ciolos/francofonie-cheltuieli-2053107",
+    "imagine": "https://s2.ziareromania.ro/?mmid=9a83356b3a750e2aa6",
+    "data": "2026-12-11T18:12:36Z"
+  },
+  {
+    "titlu": "Ioan Ovidiu Sabău ar putea părăsi banca tehnică a echipei Farul Constanța",
+    "rezumat": "Antrenorul Ioan Ovidiu Sabău ia în calcul plecarea de la Farul Constanța, la doar câteva luni de la numire. Speculațiile privind despărțirea au apărut după o scurtă perioadă petrecută la conducerea echipei.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/cutremur-la-constanta-ioan-ovidiu-sabau-se-gandeste-sa-plece-de-la-farul.html",
+    "imagine": "https://www.sport.ro/img/2026/11/18/160454/fcsb-farul-constanta-superliga-superbet-3082026.jpg?fm=jpg&q=80&fit=crop&crop=4051%2C2279%2C0%2C95&w=1280",
+    "data": "2026-12-11T18:12:36Z"
+  },
+  {
+    "titlu": "Producătorii de alcool cer Guvernului înghețarea accizelor pentru anul 2027",
+    "rezumat": "Asociația Spirits România a solicitat Executivului să nu majoreze accizele la băuturi spirtoase anul viitor. Aceștia avertizează că o taxare mai mare nu va aduce venituri suplimentare la bugetul de stat.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/patronatul-producatorilor-si-comerciantilor-de-bauturi-spirtoase-cere-guvernului-sa-nu-creasca-accizele-in-2027-si-avertizeaza-ca-taxarea-mai-ridicata-nu-va-aduce-mai-multi-bani-la-buget_1004278.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/07/whiskey-8457578494.jpg",
+    "data": "2026-12-11T18:12:36Z"
+  },
+  {
+    "titlu": "Acțiunile Nvidia au pierdut câștigurile recente după entuziasmul din noiembrie",
+    "rezumat": "După o creștere spectaculoasă înregistrată la finalul lunii noiembrie, acțiunile Nvidia au scăzut semnificativ. Valoarea titlurilor a pierdut practic toate câștigurile acumulate în ultimele săptămâni.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448",
+    "data": "2026-12-11T18:12:36Z"
+  },
+  {
+    "titlu": "Defecțiuni în sistemele de imigrație au compromis datele a 830.000 de persoane",
+    "rezumat": "O vulnerabilitate informatică a dus la expunerea pașapoartelor a sute de mii de cetățeni. Incidentul a vizat sisteme sensibile de gestiune a datelor privind imigrația.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/vulnerabilitati-in-sistemele-de-imigratie-au-expus-pasapoartele-a-830000-de-persoane",
+    "imagine": "https://www.ziarulnational.md/getimages/1024x576x2/large/6b1c2ff24a567_83573150-f57e-11f1-9aeb-93c1e64a38f2.webp",
+    "data": "2026-12-11T18:12:36Z"
+  },
+  {
+    "titlu": "Donald Trump anunță un armistițiu în Ucraina convenit cu Vladimir Putin",
+    "rezumat": "Președintele SUA, Donald Trump, a anunțat o înțelegere cu Vladimir Putin pentru un armistițiu temporar în Ucraina. Acesta ar urma să fie aplicat în perioadele sărbătorilor de iarnă.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/sua/trump-a-vorbit-din-nou-cu-putin-la-telefon-presedintele-sua-a-anuntat-ca-moscova-a-acceptat-un-armistitiu-in-ucraina-de-sarbatori-4076097",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwNyUyRjA0JTJGMjI5ODMyNF8yMjk4/MzI0X056Z3dKbWc5TkRRd0ptaGhjMmc5/WW1WbFlqWTJNalU1TmpZNU1HUXdOelV5/TlRaa1pXVTBZekF6T1RkaE0yVV90aHVt/Yl8uanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9NTViMGMzN2I3YThmNDU5MDYyY2M4YTlhOGEzZjljZDM=.thumb.jpg",
+    "data": "2026-12-11T18:12:36Z"
+  },
+  {
+    "titlu": "Justiția suspendă ordinul Ministerului Agriculturii privind comercializarea cărnii de porc",
+    "rezumat": "Comercianții au obținut în instanță suspendarea normelor care impuneau termene stricte pentru tranșarea și distribuția cărnii. Reprezentanții industriei critică lipsa fundamentării tehnice a noilor reglementări.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/reactia-comerciantilor-dupa-ce-instanta-a-suspendat-ordinul-privind-carnea-de-porc-nu-avea-la-baza-date-concrete.html",
+    "imagine": "https://stirileprotv.ro/img/2022/07/14/210000/62272315.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C562%2C0%2C62&watermark=og&w=1280",
+    "data": "2026-12-11T18:12:36Z"
+  },
+  {
+    "titlu": "Microsoft lansează noi imagini de fundal pentru Windows 11",
+    "rezumat": "Compania Microsoft a introdus noi opțiuni pentru fundalul desktopului în Windows 11. Designul acestora este inspirat de estetica originală a elementului grafic „Bloom”.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/windows11prowallpaper.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+    "data": "2026-12-11T18:12:36Z"
+  },
+  {
+    "titlu": "Cofondatorul Anthropic donează acțiuni pentru milioane de copii",
+    "rezumat": "Tom Brown, cofondator al Anthropic, a anunțat un transfer de acțiuni destinat copiilor prin intermediul unor conturi asociate președintelui Trump. Acesta susține că inițiativa le oferă tinerilor o miză financiară în viitorul Americii.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/anthropic-trump-accounts-tom-brown-donation-ai-2026-12",
+    "imagine": "https://i.insider.com/6b1c32e4b54e5809c74e1170?width=1200&format=jpeg",
+    "data": "2026-12-11T18:12:36Z"
+  },
+  {
     "titlu": "Analize de laborator pentru șapte sortimente populare de vin",
     "rezumat": "Un studiu recent realizat pe mai multe sortimente de vin vine cu rezultate avizate. Consumatorii află astfel ce conțin efectiv băuturile pe care le pun pe masă de sărbători.",
     "sursa": "Observator News",
@@ -33,15 +123,6 @@
     "regiune": "MD",
     "link": "https://unimedia.info/ro/news/0365308a67060b04/cadere-de-11-locuri-pentru-nationala-moldovei-de-futsal-in-ierarhia-mondiala-pe-ce-pozitie-se-afla-echipa-in-clasamentul-fifa.html",
     "imagine": "https://media.unimedia.info/unimedia/20261211191252/b134bc30-9d81-42ba-8029-43a6a1cf891f.png",
-    "data": "2026-12-11T18:02:35Z"
-  },
-  {
-    "titlu": "Gol dintr-un meci amical, viral pe internet în Moldova",
-    "rezumat": "O reușită marcată în timpul unui meci de verificare matinal a adunat milioane de vizualizări. Este un record absolut pentru platformele de promovare a fotbalului moldovenesc.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/kak-gol-v-obychnom-sparringe-nabral-8-mi",
-    "imagine": "https://moldfootball.com/upfiles/info_line/e3de72b2f85bc7153d1778becc222adc62483166.jpg",
     "data": "2026-12-11T18:02:35Z"
   },
   {
@@ -6216,87 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
     "imagine": "https://www.sciencedaily.com/images/1920/vitamin-b12-chemical-formula.webp",
-    "data": "2026-12-11T09:32:37Z"
-  },
-  {
-    "titlu": "Cercetarea fuziunii reci extinde limitele fizicii moderne",
-    "rezumat": "Programele de cercetare bazate pe atomi exotici continuă să se dezvolte. Deși nu vor rezolva criza energetică actuală, aceste studii testează noi frontiere ale fizicii.",
-    "sursa": "Quanta Magazine",
-    "regiune": "INT",
-    "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102",
-    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/10/Qualia-Muon-Fussion-cr.Oleg-Borodin-Social.jpg",
-    "data": "2026-12-11T09:32:37Z"
-  },
-  {
-    "titlu": "Multe temeri legate de inteligența artificială au fost dezvăluite de utilizatori",
-    "rezumat": "Un sondaj realizat de Anthropic în rândul a jumătate de milion de utilizatori arată îngrijorări profunde legate de dependența excesivă de tehnologie. Răspunsurile colectate scot la iveală povești tulburătoare.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/people-confessed-their-fears-of-overreliance-on-ai-to-anthropic-2026-12",
-    "imagine": "https://i.insider.com/6b1b3b7aefeedefff8b7b8e5?width=1200&format=jpeg",
-    "data": "2026-12-11T09:32:37Z"
-  },
-  {
-    "titlu": "Teren de trei hectare din Giulești, scos la vânzare",
-    "rezumat": "Un teren extins din zona Giulești a fost pus în vânzare pentru cel puțin 12,5 milioane de euro. Decizia a fost aprobată de acționarii companiei controlate de Swiss Capital.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/teren-urias-de-peste-3-hectare-scos-la-vanzare-in-bucuresti-unul-dintre-cei-mai-mari-brokeri-de-pe-bursa-cere-cel-putin-125-milioane-de-euro-in-giulesti_1004037.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/teren-vanzare.jpg",
-    "data": "2026-12-11T09:32:37Z"
-  },
-  {
-    "titlu": "Inflația în creștere reduce puterea de cumpărare a familiilor",
-    "rezumat": "Un expert economic avertizează că rata inflației a urcat la 11,5% în noiembrie. Cheltuielile unei familii obișnuite au crescut semnificativ față de anul trecut.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/economic/expert-o-familie-care-cheltuia-in-urma-cu-un-an-15-000-de-lei-are-acum-nevoie-de-16-700-lei",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/ab418edbc5f6bb6c074cdec50cc63ba2.jpg",
-    "data": "2026-12-11T09:32:37Z"
-  },
-  {
-    "titlu": "Pericolul poleiului pe poduri și pasaje în sezonul rece",
-    "rezumat": "Administrația Națională a Drumurilor avertizează că podurile și pasajele formează polei mult mai rapid din cauza răcirii accentuate. Șoferii sunt sfătuiți să circule cu prudență și să evite manevrele bruște.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/45ada891b56cb84d/video-atentie-soferi-poleiul-se-formeaza-mai-repede-pe-poduri-si-pasaje-recomandarile-drumarilor-pentru-a-evita-derapajele.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261211111212/2c528b526998128b138c0fca5e66345aa9b1a196d04118678e310c330da6cb50.png",
-    "data": "2026-12-11T09:32:37Z"
-  },
-  {
-    "titlu": "Panou prăbușit la Gala Oamenilor de Afaceri din Iași",
-    "rezumat": "Președintele Camerei de Comerț și Industrie Iași a fost rănit după ce un ecran digital a căzut peste invitați. Incidentul a avut loc în timpul unui eveniment de business.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/eveniment/un-panou-urias-a-cazut-peste-invitatii-galei-oamenilor-de-afaceri-din-iasi-seful-camerei-de-comert-a-ajuns-la-spital-video",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2021/10/ID176742_INQUAM_Photos_Octav_Ganea-scaled.jpg",
-    "data": "2026-12-11T09:32:37Z"
-  },
-  {
-    "titlu": "Sancțiuni impuse de SUA pentru filierele Rusiei din Republica Moldova",
-    "rezumat": "Două cetățene moldovence și trei companii locale au fost sancționate de Statele Unite. Acestea sunt acuzate de implicare în gestionarea flotei petroliere din umbră a Rusiei.",
-    "sursa": "RISE Moldova",
-    "regiune": "MD",
-    "link": "https://www.rise.md/flota-rusa-din-moldova-sanctionata-de-sua-dupa-dezvaluirile-rise",
-    "imagine": "https://www.rise.md/wp-content/uploads/2026/12/tanker-Bella-1-marinera-new-york-times.jpg",
-    "data": "2026-12-11T09:32:37Z"
-  },
-  {
-    "titlu": "Evoluția salariului mediu net și noutăți economice",
-    "rezumat": "Platforma oferă o sinteză a celor mai importante știri financiare și analize economice zilnice. Sunt urmărite îndeaproape tendințele privind nivelul salarial din România.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/cautare/salariu-mediu-net",
-    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
-    "data": "2026-12-11T09:32:37Z"
-  },
-  {
-    "titlu": "Scandal în Qatar în jurul fotbalistului Florinel Coman",
-    "rezumat": "Clubul Al-Gharafa este implicat într-o dispută majoră privind un presupus accident rutier. Situația îi afectează grav imaginea sportivului român.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/scandal-urias-a-fost-acuzat-ca-a-provocat-un-accident-si-a-parasit-locul-faptei-imi-afecteaza-grav-imaginea.html",
-    "imagine": "https://www.sport.ro/img/2026/12/11/092610/joselu-coman.jpg?fm=jpg&q=80&fit=crop&crop=698%2C394%2C0%2C13&w=1280",
     "data": "2026-12-11T09:32:37Z"
   }
 ]
