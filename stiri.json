@@ -1,5 +1,131 @@
 [
   {
+    "titlu": "Spirulina modificată ar putea înlocui carența de vitamina B12",
+    "rezumat": "Cercetătorii au transformat spirulina într-o sursă sustenabilă de vitamina B12 prin controlul luminii. Această inovație poate reduce deficitul nutrițional global și dependența de produsele animale.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/vitamin-b12-chemical-formula.webp",
+    "data": "2026-12-11T09:32:37Z"
+  },
+  {
+    "titlu": "Cercetarea fuziunii reci extinde limitele fizicii moderne",
+    "rezumat": "Programele de cercetare bazate pe atomi exotici continuă să se dezvolte. Deși nu vor rezolva criza energetică actuală, aceste studii testează noi frontiere ale fizicii.",
+    "sursa": "Quanta Magazine",
+    "regiune": "INT",
+    "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102",
+    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/10/Qualia-Muon-Fussion-cr.Oleg-Borodin-Social.jpg",
+    "data": "2026-12-11T09:32:37Z"
+  },
+  {
+    "titlu": "Multe temeri legate de inteligența artificială au fost dezvăluite de utilizatori",
+    "rezumat": "Un sondaj realizat de Anthropic în rândul a jumătate de milion de utilizatori arată îngrijorări profunde legate de dependența excesivă de tehnologie. Răspunsurile colectate scot la iveală povești tulburătoare.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/people-confessed-their-fears-of-overreliance-on-ai-to-anthropic-2026-12",
+    "imagine": "https://i.insider.com/6b1b3b7aefeedefff8b7b8e5?width=1200&format=jpeg",
+    "data": "2026-12-11T09:32:37Z"
+  },
+  {
+    "titlu": "Teren de trei hectare din Giulești, scos la vânzare",
+    "rezumat": "Un teren extins din zona Giulești a fost pus în vânzare pentru cel puțin 12,5 milioane de euro. Decizia a fost aprobată de acționarii companiei controlate de Swiss Capital.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/teren-urias-de-peste-3-hectare-scos-la-vanzare-in-bucuresti-unul-dintre-cei-mai-mari-brokeri-de-pe-bursa-cere-cel-putin-125-milioane-de-euro-in-giulesti_1004037.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/teren-vanzare.jpg",
+    "data": "2026-12-11T09:32:37Z"
+  },
+  {
+    "titlu": "Inflația în creștere reduce puterea de cumpărare a familiilor",
+    "rezumat": "Un expert economic avertizează că rata inflației a urcat la 11,5% în noiembrie. Cheltuielile unei familii obișnuite au crescut semnificativ față de anul trecut.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/economic/expert-o-familie-care-cheltuia-in-urma-cu-un-an-15-000-de-lei-are-acum-nevoie-de-16-700-lei",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/ab418edbc5f6bb6c074cdec50cc63ba2.jpg",
+    "data": "2026-12-11T09:32:37Z"
+  },
+  {
+    "titlu": "Pericolul poleiului pe poduri și pasaje în sezonul rece",
+    "rezumat": "Administrația Națională a Drumurilor avertizează că podurile și pasajele formează polei mult mai rapid din cauza răcirii accentuate. Șoferii sunt sfătuiți să circule cu prudență și să evite manevrele bruște.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/45ada891b56cb84d/video-atentie-soferi-poleiul-se-formeaza-mai-repede-pe-poduri-si-pasaje-recomandarile-drumarilor-pentru-a-evita-derapajele.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261211111212/2c528b526998128b138c0fca5e66345aa9b1a196d04118678e310c330da6cb50.png",
+    "data": "2026-12-11T09:32:37Z"
+  },
+  {
+    "titlu": "Panou prăbușit la Gala Oamenilor de Afaceri din Iași",
+    "rezumat": "Președintele Camerei de Comerț și Industrie Iași a fost rănit după ce un ecran digital a căzut peste invitați. Incidentul a avut loc în timpul unui eveniment de business.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/un-panou-urias-a-cazut-peste-invitatii-galei-oamenilor-de-afaceri-din-iasi-seful-camerei-de-comert-a-ajuns-la-spital-video",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2021/10/ID176742_INQUAM_Photos_Octav_Ganea-scaled.jpg",
+    "data": "2026-12-11T09:32:37Z"
+  },
+  {
+    "titlu": "Sancțiuni impuse de SUA pentru filierele Rusiei din Republica Moldova",
+    "rezumat": "Două cetățene moldovence și trei companii locale au fost sancționate de Statele Unite. Acestea sunt acuzate de implicare în gestionarea flotei petroliere din umbră a Rusiei.",
+    "sursa": "RISE Moldova",
+    "regiune": "MD",
+    "link": "https://www.rise.md/flota-rusa-din-moldova-sanctionata-de-sua-dupa-dezvaluirile-rise",
+    "imagine": "https://www.rise.md/wp-content/uploads/2026/12/tanker-Bella-1-marinera-new-york-times.jpg",
+    "data": "2026-12-11T09:32:37Z"
+  },
+  {
+    "titlu": "Evoluția salariului mediu net și noutăți economice",
+    "rezumat": "Platforma oferă o sinteză a celor mai importante știri financiare și analize economice zilnice. Sunt urmărite îndeaproape tendințele privind nivelul salarial din România.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/cautare/salariu-mediu-net",
+    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
+    "data": "2026-12-11T09:32:37Z"
+  },
+  {
+    "titlu": "Scandal în Qatar în jurul fotbalistului Florinel Coman",
+    "rezumat": "Clubul Al-Gharafa este implicat într-o dispută majoră privind un presupus accident rutier. Situația îi afectează grav imaginea sportivului român.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-extern/scandal-urias-a-fost-acuzat-ca-a-provocat-un-accident-si-a-parasit-locul-faptei-imi-afecteaza-grav-imaginea.html",
+    "imagine": "https://www.sport.ro/img/2026/12/11/092610/joselu-coman.jpg?fm=jpg&q=80&fit=crop&crop=698%2C394%2C0%2C13&w=1280",
+    "data": "2026-12-11T09:32:37Z"
+  },
+  {
+    "titlu": "Cei mai mari exportatori istorici de emisii de dioxid de carbon",
+    "rezumat": "Un studiu recent arată că Rusia, Arabia Saudită și Australia sunt lideri istorici în exportul de emisii de CO2. Analiza subliniază impactul pe termen lung al acestor economii asupra climei.",
+    "sursa": "Carbon Brief",
+    "regiune": "INT",
+    "link": "https://www.carbonbrief.org/revealed-russia-saudi-arabia-and-australia-are-largest-co2-exporters-of-all-time",
+    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/11/3G186P0.jpg",
+    "data": "2026-12-11T09:32:37Z"
+  },
+  {
+    "titlu": "Vieți schimbate pentru tinerii proveniți din centrele de plasament",
+    "rezumat": "Patru tineri crescuți la internatul din Orhei își găsesc în sfârșit liniștea într-o locuință protejată din Călărași. Aceștia sunt sprijiniți zilnic de asistenții sociali în tranziția spre o viață independentă.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92334/campanie-moldova-1--cheia-spre-acasa--au-inceput-a-saruta-paturile-masa----inca-patru-vieti-schimbate-dupa-plecarea-din-internat",
+    "imagine": "https://storage.moldova1.md/images/bc591540-6406-40b1-b326-ba8a77c836a2.jpg",
+    "data": "2026-12-11T09:32:37Z"
+  },
+  {
+    "titlu": "Echipamente moderne dăruite salvatorilor moldoveni de Polonia",
+    "rezumat": "IGSU a primit un lot de tehnică specializată în valoare de peste 1,23 milioane de lei. Donația face parte dintr-un proiect de cooperare bilaterală moldo-poloneză.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/foto-ajutor-din-polonia-pentru-salvatorii-moldoveni-igsu-a-primit-echipamente-moderne",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/echipamente.jpg",
+    "data": "2026-12-11T09:32:37Z"
+  },
+  {
+    "titlu": "Investiție NATO într-un startup bulgar de avertizare timpurie",
+    "rezumat": "Compania RXTX a obținut fonduri de 3,2 milioane de euro printr-o rundă condusă de NATO Innovation Fund. La finanțare au participat și fonduri de investiții din Italia și România.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/nato-impreuna-cu-novacapital-si-underline-ventures-din-romania-investesc-intr-un-startup-bulgar-de-avertizare-timpurie",
+    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39528/image-39528-760x400-00-65.jpg?v=1796896783",
+    "data": "2026-12-11T09:32:37Z"
+  },
+  {
     "titlu": "Accident spectaculos în Timișoara: un șofer a distrus un hidrant",
     "rezumat": "Un șofer a lovit un hidrant din Timișoara, provocând o țâșnire a apei de aproximativ patru metri înălțime. Incidentul a creat o „fântână arteziană” chiar în mijlocul străzii.",
     "sursa": "Gândul",
@@ -6172,131 +6298,5 @@
     "link": "https://www.carbonbrief.org/cop31-how-ed-miliband-answered-carbon-brief-readers-questions",
     "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/11/784A1268.00_01_29_08.Still002-copy.jpg",
     "data": "2026-12-10T19:13:18Z"
-  },
-  {
-    "titlu": "Igor Grosu cere anchetă privind un fals despre transportul de armament",
-    "rezumat": "Președintele Parlamentului de la Chișinău a solicitat autorităților investigarea rapidă a zvonurilor false legate de un tren de pasageri. Informațiile false sugerau că ruta Chișinău-Kiev ar fi fost folosită pentru transport militar.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/politica/grosu-cere-investigarea-raspandirii-unui-fals-privind-transportarea-armelor-cu-trenul",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/8319acb47e383bb5cc90d6292691e66c.jpg",
-    "data": "2026-12-10T19:13:18Z"
-  },
-  {
-    "titlu": "Explozie tragică la un centru nuclear din Rusia",
-    "rezumat": "Incidentul petrecut la facilitatea din Sarov s-a soldat cu moartea a șase angajați. Printre victime se numără și doi cercetători implicați în programe militare.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/explozia-de-la-centrul-nuclear-din-sarov-a-ucis-sase-angajati-inclusiv-doi-cercetatori-implicati-in-proiecte-militare",
-    "imagine": "https://www.ziarulnational.md/getimages/640x360x2/large/6b1aeb5225925_centru-nuclear-sarov.webp",
-    "data": "2026-12-10T19:13:18Z"
-  },
-  {
-    "titlu": "Stare de dezastru în Maldive din cauza ciclonului Kaani",
-    "rezumat": "Președintele arhipelagului a decretat stare de urgență pe fondul apropierii furtunii puternice. Autoritățile au mobilizat echipe de intervenție pentru a proteja populația și mediul.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/short-article/2026/12/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10185558/AP26344474434515.jpg",
-    "data": "2026-12-10T19:13:18Z"
-  },
-  {
-    "titlu": "Noi drepturi pentru angajații cu statut special din MAI",
-    "rezumat": "Polițiștii și cadrele MAI vor putea desfășura activități didactice, științifice și de creație în afara orelor de program. Măsura le permite implicarea și în proiecte de dezvoltare profesională.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/mai-multe-activitati-permise-in-afara-serviciului-pentru-functionarii-cu-statut-special-din-cadrul-mai",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796919290279-opm32a4giqo.jpg",
-    "data": "2026-12-10T19:13:18Z"
-  },
-  {
-    "titlu": "Inflația din Republica Moldova a urcat la 11,5% în noiembrie",
-    "rezumat": "Prețurile de consum și-au continuat creșterea accelerată spre sfârșitul anului. Datele oficiale arată o presiune tot mai mare asupra bugetelor gospodăriilor față de lunile precedente.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/f8725fa10759098f/presiune-tot-mai-mare-pe-bugetele-familiilor-inflatia-a-urcat-la-11-52-in-luna-noiembrie.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
-    "imagine": "https://media.unimedia.info/unimedia/20261210101228/1fb7a538164b9d7a022d683ebfc1e6fc7f8d65d90b039c3a0713315b57273ae8.jpg",
-    "data": "2026-12-10T19:13:18Z"
-  },
-  {
-    "titlu": "Campanie dedicată sănătății de sărbători în farmaciile din Moldova",
-    "rezumat": "O rețea locală de farmacii a lansat o inițiativă menită să sprijine pacienții cu tratamente de lungă durată. Proiectul pune accent pe importanța îngrijirii medicale în perioada sărbătorilor.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/b899ecad8d6b6888/de-sarbatori-cel-mai-valoros-dar-ramane-sanatatea-celor-dragi-farmacia-familiei-a-lansat-proiectul-bonus-pentru-sanatate.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261210111224/492deca3-c92a-4a2a-afc0-561fbc268985.png",
-    "data": "2026-12-10T19:13:18Z"
-  },
-  {
-    "titlu": "Noi detalii din ancheta accidentului mortal de la Trebujeni",
-    "rezumat": "Autoritățile au făcut publice rezultatele analizelor efectuate în cazul șoferului implicat în tragedia rutieră. Conducătorul auto se află în prezent în stare de arest preventiv.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/10/exclusiv-accidentul-mortal-de-la-trebujeni-ce-arata-analizele-soferului-aflat-in-arest/314235",
-    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F10%2F287e392f-9ff2-4c31-b8e5-99410d33dad9_sabrina-2026-12-10T191203.188.webp&width=1200&height=630",
-    "data": "2026-12-10T19:13:18Z"
-  },
-  {
-    "titlu": "Universitatea Craiova pierde un jucător important după meciul european",
-    "rezumat": "Gruparea din Bănie se va confrunta cu absența unui fotbalist de bază în următoarea etapă din Conference League. Pierderea survine în contextul parcursului din competiția continentală.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/conference-league/out-de-la-universitatea-craiova-pierdere-grea-dupa-3-0-cu-kairat-almaty.html",
-    "imagine": "https://www.sport.ro/img/2026/12/10/165911/kairat-almaty-universitatea-craiova-uefa-conference-league-10122026-4.jpg?fm=jpg&q=80&fit=crop&crop=3454%2C1943%2C0%2C243&w=1280",
-    "data": "2026-12-10T19:13:18Z"
-  },
-  {
-    "titlu": "Tragedie în Cipru: un copil a căzut de la etaj",
-    "rezumat": "Un tribunal din Pafos l-a amendat pe tatăl unui băiețel de doi ani după un incident fatal la un hotel. Părintele a recunoscut că a lăsat fereastra deschisă din neglijență.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/uk/home-news/jaxon-foster-jason-hotel-fall-cyprus-b3100629.html",
-    "imagine": "https://static.independent.co.uk/2026/10/16/15/c334022eb8e576b79f22fe0965cd0983Y29udGVudHNlYXJjaGFwaSwxNzkyMjQ2MjUy-2.86201922.jpg?width=1200&height=800&crop=1200:800",
-    "data": "2026-12-10T19:13:18Z"
-  },
-  {
-    "titlu": "Jucătorii evidențiați de Ilie Dumitrescu după meciul european",
-    "rezumat": "Ilie Dumitrescu a lăudat evoluția a trei fotbaliști de la Universitatea Craiova, apreciind nivelul foarte bun arătat pe teren.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/conference-league/remarcatii-lui-ilie-dumitrescu-din-kairat-almaty-universitatea-craiova-nivel-foarte-bun.html",
-    "imagine": "https://www.sport.ro/img/2025/03/20/061916/ilie-dumitrescu.jpg?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
-    "data": "2026-12-10T19:03:47Z"
-  },
-  {
-    "titlu": "Fabrică de drone maritime în premieră la Constanța",
-    "rezumat": "O companie americană va construi prima fabrică de drone maritime fără pilot din România. Patru ambarcațiuni autonome vor fi folosite deja pentru supravegherea Portului Constanța.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/americanii-vor-produce-drone-maritime-in-romania-e-prima-fabrica-in-europa-aici-este-epicentrul.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/10/170145/vlcsnap-2026-12-10-19h01m14s396.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-10T19:03:47Z"
-  },
-  {
-    "titlu": "Ion Chicu renunță la compensații după majorarea salariilor",
-    "rezumat": "Deputatul Ion Chicu a cerut Secretariatului Parlamentului să oprească plata compensațiilor și a indemnizației de transport pentru deputați. Decizia vine în urma noilor modificări ale sistemului de salarizare bugetară.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/chicu-protesteaza-dupa-ce-salariile-deputatilor-au-fost-majorate-renunta-la-unele-compensatii",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/mycollages-2026-12-10_15-42-01.jpg",
-    "data": "2026-12-10T19:03:47Z"
-  },
-  {
-    "titlu": "Ultimele noutăți și analize din lumea afacerilor tehnologice",
-    "rezumat": "BBC oferă o selecție actualizată cu știri, relatări în timp real și conținut dedicat tehnologiei aplicate în business.",
-    "sursa": "BBC News",
-    "regiune": "INT",
-    "link": "https://www.bbc.com/business/technology-of-business",
-    "imagine": "https://ichef.bbci.co.uk/images/ic/raw/p0pk35zn.jpg",
-    "data": "2026-12-10T19:03:47Z"
-  },
-  {
-    "titlu": "Nicușor Dan vorbește despre mandatele primite de la cetățeni",
-    "rezumat": "Președintele Nicușor Dan a declarat că cetățenii i-au oferit un mandat de reformă și unul de stabilitate. El a subliniat că în campanie nu a promis un conflict cu PSD, ci colaborare cu forțele pro-occidentale.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/nicusor-dan-exista-doua-mandate-pe-care-cetatenii-mi-le-au-dat-de-reforma-si-de-stabilitate-nu-am-promis-in-campanie-ca-ma-voi-lupta-cu-psd_1003898.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/07/nicusor-dan-647.jpg",
-    "data": "2026-12-10T19:03:47Z"
   }
 ]
