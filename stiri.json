@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Ministerul Agriculturii reacționează după suspendarea ordinului privind carnea de porc",
+    "rezumat": "Conducerea Ministerului Agriculturii face precizări oficiale în urma deciziei Curții de Apel București. Instanța a dispus suspendarea ordinului referitor la valabilitatea cărnii proaspete de porc.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/ministerul-agriculturii-cauta-solutii-dupa-suspendarea-regulilor-privind-valabilitatea-carnii-proaspete-de-porc.html",
+    "imagine": "https://stirileprotv.ro/img/2026/11/17/163519/carne-de-porc.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C561%2C0%2C63&watermark=og&w=1280",
+    "data": "2026-12-11T16:42:17Z"
+  },
+  {
+    "titlu": "Răzvan Sava este pregătit să plece de la Universitatea Craiova",
+    "rezumat": "Presa din Italia anunță că portarul ar fi gata să se despartă de clubul oltean. Acesta revenise în fotbalul românesc vara trecută.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/italienii-au-facut-anuntul-despre-transferul-lui-razvan-sava-e-gata-sa-plece-de-la-craiova.html",
+    "imagine": "https://www.sport.ro/img/2026/12/11/162818/imago1084700023h.jpg?fm=jpg&q=80&fit=crop&crop=3907%2C2200%2C0%2C0&w=1280",
+    "data": "2026-12-11T16:42:17Z"
+  },
+  {
+    "titlu": "Zeci de morți în Ucraina în urma unor atacuri brutale",
+    "rezumat": "Cel puțin 25 de persoane au fost ucise în atacuri recente asupra unor autobuze. Între timp, Vladimir Putin amenință cu o extindere globală a conflictului.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-storm-shadow-missiles-b3098496.html",
+    "imagine": "https://static.independent.co.uk/2026/12/11/15/2026-12-11T151047Z_2046390376_RC2Q5PAKFXNP_RTRMADP_3_UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA-BUS.JPG?trim=31,0,182,160&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-11T16:42:17Z"
+  },
+  {
+    "titlu": "Maia Sandu a acceptat demisia ministrului Apărării, Anatolie Nosatîi",
+    "rezumat": "Președinta Republicii Moldova a semnat decretul privind plecarea din funcție a ministrului. Decizia vine pe fondul unui scandal de corupție la Apărare.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/546fd78e37c5d806/ultima-ora-maia-sandu-a-semnat-decretul-privind-demisia-lui-nosatii-pe-fondul-scandalului-de-coruptie-de-la-aparare.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261211181224/a81397f4402e8a007f5c37693ad96bb7da19260f9db19e99032ef161d88f2a2a.png",
+    "data": "2026-12-11T16:42:17Z"
+  },
+  {
+    "titlu": "Pașapoartele unor celebrități, accesate în urma unor breșe de securitate",
+    "rezumat": "Un cercetător în securitate cibernetică a reușit să acceseze documentele unor figuri importante. Printre acestea se numără Sam Altman și Bill Gates.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305717997.jpg?quality=90&strip=all&crop=0%2C11.238002761744%2C100%2C77.523994476513&w=1200",
+    "data": "2026-12-11T16:42:17Z"
+  },
+  {
+    "titlu": "Angajați blocați fără acces la conturile de pensii",
+    "rezumat": "Mai mulți utilizatori nu își pot accesa fondurile de la Principal Financial Group. Situația a fost generată de o activitate considerată suspectă.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/principal-financial-locked-out-cyber-suspicious-activity-2026-12",
+    "imagine": "https://i.insider.com/6b1c1979efeedefff8b7bad7?width=1200&format=jpeg",
+    "data": "2026-12-11T16:42:17Z"
+  },
+  {
+    "titlu": "Decretul privind demisia ministrului Apărării a fost semnat oficial",
+    "rezumat": "Președinta Maia Sandu a oficializat plecarea din funcție a lui Anatolie Nosatîi. Documentul a fost publicat vineri seară pe pagina Președinției.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/maia-sandu-a-semnat-decretul-de-demisie-a-ministrului-apararii",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797006687838-9ama2u8xim6.jpeg",
+    "data": "2026-12-11T16:42:17Z"
+  },
+  {
+    "titlu": "Start-up-ul inspirat de SpaceX a obținut o finanțare uriașă",
+    "rezumat": "Compania Karman Industries a atras 320 de milioane de dolari. Fondurile vor fi utilizate pentru dezvoltarea unor sisteme de răcire a centrelor de date.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675",
+    "data": "2026-12-11T16:42:17Z"
+  },
+  {
+    "titlu": "Ministrul Agriculturii promite o nouă reglementare fără ambiguități",
+    "rezumat": "Florin Barbu a anunțat că autoritățile vor îmbunătăți cadrul legal actual. Măsura vine după ce instanța a suspendat ordinul comun privind carnea de porc.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/economic/prima-reactie-a-minisitrului-agriculturii-dupa-suspendarea-ordinului-comun-privind-carnea-de-porc-florin-barbu-vom-veni-cu-o-reglementare-clara-care-sa-nu-mai-lase-loc-de-interpretari-23858306",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2025/07/florin-ionut-barbu.jpg",
+    "data": "2026-12-11T16:42:17Z"
+  },
+  {
+    "titlu": "Tortură și abuzuri sexuale asupra unui tânăr în Penitenciarul Rahova",
+    "rezumat": "Un adolescent de 18 ani aflat la prima detenție a fost supus unor tratamente Inumane timp de opt ore. Agresiunile au fost comise de trei colegi de celulă.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/violenta-din-penitenciarele-romanesti-un-tanar-de-2578395.html",
+    "imagine": "https://cdn.adh.reperio.news/image-e/e11d417c-0965-4a6b-b130-54f4280ee935/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-11T16:42:17Z"
+  },
+  {
+    "titlu": "Termen prelungit pentru autoritățele locale în proiectele prin PNRR",
+    "rezumat": "Guvernul a adoptat o ordonanță care oferă primăriilor încă șase luni la dispoziție. Investițiile finanțate prin PNRR pot fi finalizate până la 30 iunie 2027.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/dan-carbunaru-autoritatile-locale-au-inca-sase-luni-la-dispozitie-pentru-a-incheia-proiectele-realizate-prin-pnrr_1004257.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Dan-Carbunaru.jpg",
+    "data": "2026-12-11T16:42:17Z"
+  },
+  {
+    "titlu": "Noi sancțiuni drastice pentru șoferii care nu achită parcarea",
+    "rezumat": "Conducătorii auto riscă amenzi de până la 2.500 de lei pentru neplata taxei de parcare. În cazuri repetate, autoritățile vor putea bloca roțile sau ridica mașinile.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92456/amenzi-de-pana-la-2-500-de-lei-pentru-neachitarea-taxei-de-parcare-autoritatile-vor-putea-bloca-rotile-si-evacua-automobilele",
+    "imagine": "https://storage.moldova1.md/images/dab6af17-b85a-4fea-89e4-7706462c2b14.jpg",
+    "data": "2026-12-11T16:42:17Z"
+  },
+  {
     "titlu": "Discuții privind amplasarea de radare pe flancul estic al NATO",
     "rezumat": "Germania poartă discuții oficiale cu România și Polonia pentru instalarea unor sisteme radar pe flancul estic al alianței. Inițiativa vizează consolidarea securității regionale în contextul actual.",
     "sursa": "Ziarul Național",
@@ -6190,113 +6298,5 @@
     "link": "https://www.euronews.com/2026/12/11/nvidia-chief-pledges-new-safeguards-to-prevent-ai-chips-reaching-china",
     "imagine": "https://images.euronews.com/articles/stories/10/03/00/49/1200x675_cmsv2_06f1dcbe-e331-59d9-bc7e-4c3376a5b465-10030049.jpg",
     "data": "2026-12-11T08:22:08Z"
-  },
-  {
-    "titlu": "Momentul optim de stimulare electrică poate îmbunătăți tratamentele cerebrale",
-    "rezumat": "Cercetătorii au descoperit că activitatea naturală a creierului oferă indicii cruciale privind răspunsul la impulsurile electrice. Sincronizarea stimulării cu anumite tipuri de unde cerebrale crește eficiența medicală.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/brain-pulse-signal.webp",
-    "data": "2026-12-11T08:22:08Z"
-  },
-  {
-    "titlu": "Agricultorii cer rambursarea integrală a accizei la motorină din 2027",
-    "rezumat": "Reprezentanții sectorului agroalimentar solicită Guvernului un mecanism stabil de returnare a taxelor pentru combustibil. Propunerea include un plafon anual de 400.000 de lei per beneficiar.",
-    "sursa": "Mold-Street",
-    "regiune": "MD",
-    "link": "https://www.mold-street.com/noutate/agricultorii-cer-rambursarea-integrala-a-accizei-la-motorina-din-2027-cu-plafon-de-400000-de-lei-pe-an",
-    "imagine": "https://www.mold-street.com/storage/news_img/2023/08/18/news2_mediu.jpg",
-    "data": "2026-12-11T08:22:08Z"
-  },
-  {
-    "titlu": "Noi puncte de trecere vor fi deschise în Cipru",
-    "rezumat": "Secretarul general al ONU, Antonio Guterres, a anunțat un acord pentru deschiderea unor noi puncte de trecere în insula divizată Cipru. Decizia a fost luată la New York, în urma unei întâlniri cu liderii celor două entități.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/noi-puncte-de-trecere-intre-cele-doua-parti-ale-insulei-divizate-cipru_1003991.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/cipru-turcia-granita-4365.jpeg",
-    "data": "2026-12-11T08:12:09Z"
-  },
-  {
-    "titlu": "Ce beneficii le oferă companiile românești angajaților de Crăciun",
-    "rezumat": "Șapte din zece angajatori din România acordă beneficii de sărbători, cele mai populare fiind tichetele și cardurile cadou. Primele în bani ocupă un loc secund în preferințele companiilor pentru cadourile de Crăciun.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/social/ce-beneficii-ofera-companiile-de-craciun-si-ce-bugete-aloca-primele-in-bani-nu-sunt-pe-primul-loc-4074953",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMiUyRjIxJTJGMjUwNjQ2N18yNTA2/NDY3X0dldHR5SW1hZ2VzLTEzMzk0NzU0/MjQuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9MGE1YTU3YjIxYjg0YzhjNGNkZTkwZjE0NjZiNWUxMDg=.thumb.jpg",
-    "data": "2026-12-11T08:12:09Z"
-  },
-  {
-    "titlu": "Bilanțul deceselor provocate de virusul Nipah a crescut în India",
-    "rezumat": "Numărul deceselor cauzate de virusul Nipah a ajuns la cinci, în timp ce autoritățile încearcă să oprească focarul. Statul Telangana a devenit a treia regiune indiană care raportează infecții umane în ultimii ani.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/asia/india/nipah-virus-death-toll-india-telangana-latest-b3100231.html",
-    "imagine": "https://static.independent.co.uk/2026/12/08/07/1668667856..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-11T08:12:09Z"
-  },
-  {
-    "titlu": "Noi probleme pentru CFR Cluj după depunctare",
-    "rezumat": "CFR Cluj a căzut pe locul 14 în Superligă în urma unei penalizări cu puncte. Formația din Gruia se confruntă în continuare cu dificultăți majore în campionat.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/lovitura-dupa-lovitura-pentru-cfr-cluj-vestea-primita-de-la-fifa-dupa-depunctare.html",
-    "imagine": "https://www.sport.ro/img/2026/12/11/075155/sumudica.jpg?fm=jpg&q=80&fit=crop&crop=2560%2C1440%2C0%2C0&w=1280",
-    "data": "2026-12-11T08:12:09Z"
-  },
-  {
-    "titlu": "Programul complet și rezultatele meciurilor din Liga 2",
-    "rezumat": "Consultați programul meciurilor din sezonul 2026/2027 al Ligii a II-a de fotbal. Platforma oferă actualizări în timp real privind rezultatele etapelor și modificările din clasament.",
-    "sursa": "Gazeta Sporturilor",
-    "regiune": "RO",
-    "link": "https://www.gsp.ro/rezultate-live/campionat/meciuri/369",
-    "imagine": "https://sportal365images.com/process/smp-images-production/assets/12082022/4ef82c41-1b7c-43da-b6cb-368508bc8e91.png",
-    "data": "2026-12-11T08:12:09Z"
-  },
-  {
-    "titlu": "Șoferul implicat în accidentul mortal de la Orhei era curat",
-    "rezumat": "Conducătorul auto responsabil de accidentul rutier tragic din raionul Orhei nu consumase alcool sau substanțe interzise înainte de eveniment. Testele efectuate au confirmat absența acestor substanțe în organismul șoferului.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/incidente/accidentul-mortal-de-la-trebujeni-soferul-nu-consumase-alcool-si-droguri",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/4bb4b49ebdf208fc1050bfcb1837dd7f.jpg",
-    "data": "2026-12-11T08:12:09Z"
-  },
-  {
-    "titlu": "Ultima zi de înscrieri pentru Eurovision 2027 în Republica Moldova",
-    "rezumat": "Artiștii din Republica Moldova mai au la dispoziție doar câteva ore pentru a se înscrie în Selecția Națională Eurovision 2027. Dosarele pot fi depuse până astăzi, la ora 17:00.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92408/republica-moldova-isi-cauta-reprezentantul-la-eurovision-2027-ultima-zi-de-inscriere-in-selectia-nationala",
-    "imagine": "https://storage.moldova1.md/images/2da0f9b3-8e2e-4520-a4af-309ca6a54399.jpg",
-    "data": "2026-12-11T08:12:09Z"
-  },
-  {
-    "titlu": "Aproape 200.000 de țigarete confiscate în nordul țării",
-    "rezumat": "Ofițerii vamali au confiscat peste 192.000 de țigarete comercializate ilegal în mai multe localități din nordul Republicii Moldova. Produsele fără acte de proveniență au fost descoperite în urma unor controale la opt unități comerciale.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/0737c53420101bc6/comert-ilegal-cu-produse-din-tutun-in-localitatile-din-nord-peste-192-000-de-tigarete-ridicate-de-ofiterii-vamali.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261211091244/c3a6acae-c3a0-4d89-8be9-3e012d4c87a6.jpg",
-    "data": "2026-12-11T08:12:09Z"
-  },
-  {
-    "titlu": "Atacurile rusești din Ucraina s-au soldat cu cel puțin patru morți",
-    "rezumat": "Forțele ruse au lansat șaisprezece rachete balistice asupra orașelor Kiev și Dnipro în cursul serii de joi. Președintele Volodimir Zelenski a condamnat aceste atacuri care au provocat victime nevinovate.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/11/russian-strikes-across-ukraine-kill-at-least-four-people",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/99/29/1200x675_cmsv2_70e7b767-210c-5c2e-9260-37ba2ad377eb-10029929.jpg",
-    "data": "2026-12-11T08:12:09Z"
-  },
-  {
-    "titlu": "Accident rutier major în centrul Chișinăului",
-    "rezumat": "Un eveniment rutier s-a produs la intersecția bulevardului Ștefan cel Mare cu strada Mihai Viteazul. În urma impactului, circulația troleibuzelor și a transportului public din zonă a fost grav afectată.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/c0368af9fd9dd9e2/accident-rutier-pe-bulevardul-stefan-cel-mare-si-sfant-circulatia-troleibuzelor-data-peste-cap.html",
-    "imagine": "https://media.unimedia.info/unimedia/20230724230716/128b300997ba51e5b07e64210a16910aa46d41011dbfdb39552c996f24799358.jpg",
-    "data": "2026-12-11T08:12:09Z"
   }
 ]
