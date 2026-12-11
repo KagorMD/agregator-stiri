@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Cod galben și portocaliu de viscol și ninsori în toată țara",
+    "rezumat": "Administrația Națională de Meteorologie a emis avertizări de vreme severă. Sunt așteptate ninsori abundente, polei și rafale de vânt de până la 120 km/h.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/vremea/cod-galben-si-portocaliu-de-viscol-polei-si-ninsori-in-romania-anm-anunta-rafale-de-pana-la-120-kmh-675215.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F11%2F675215%2Fshutterstock-2500703985-2ac85d05.jpg&w=1200&h=630&c=1",
+    "data": "2026-12-11T07:02:41Z"
+  },
+  {
+    "titlu": "Evenimente istorice marcante petrecute la data de 11 decembrie",
+    "rezumat": "Ziua de 11 decembrie amintește de momente importante, precum judecarea lui Ludovic al XVI-lea, Unirea Principatelor Române și primul semnal radio transatlantic.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/323e377f6a0ce9e6/astazi-in-istorie-geneva-respinge-atacul-surpriza-care-i-a-intrat-in-legenda.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261210221256/729cb8ec86a4a43c0ea79d1ebabe2405eb5b55b26176c6e3bb8d2adbb0abc1d3.jpg",
+    "data": "2026-12-11T07:02:41Z"
+  },
+  {
+    "titlu": "NASA publică primele imagini surprinse de telescopul Nancy Grace Roman",
+    "rezumat": "Noile imagini demonstrează capacitatea telescopului spațial de a cerceta rapid universul în înaltă rezoluție. Acestea oferă perspective inedite asupra corpurilor cerești.",
+    "sursa": "NASA News",
+    "regiune": "INT",
+    "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
+    "imagine": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg",
+    "data": "2026-12-11T07:02:41Z"
+  },
+  {
+    "titlu": "Avertismente privind noi descoperiri secrete în domeniul inteligenței artificiale",
+    "rezumat": "Specialistul în criptografie avertizează asupra unor riscuri potențiale legate de progresele recente în inteligența artificială. NSA a sugerat existența unor amenințări, deși detalii concrete nu au fost încă făcute publice.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/rsa-cryptography-ai-nsa",
+    "imagine": "https://spectrum.ieee.org/media-library/conceptual-collage-of-quantum-tokens-circuitry-patterns-and-math-symbols-with-a-dial-combination-lock-in-the-center.jpg?id=68858674&width=1200&height=600&coordinates=0%2C377%2C0%2C424",
+    "data": "2026-12-11T07:02:41Z"
+  },
+  {
+    "titlu": "Răsturnare de situație în cazul adolescentului ucis la Milano",
+    "rezumat": "Un tânăr de 21 de ani s-a predat autorităților italiene și a mărturisit că el l-a ucis pe fostul fotbalist cu origini românești Riccardo Argint.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/mapamond/rasturnare-de-situatie-in-cazul-uciderii-romanului-din-italia-care-a-jucat-la-ac-milan-marturisirea-facuta-de-un-alt-tanar-4074881",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA5JTJGMzExOTc3N18zMTE5/Nzc3X3JpY2NhcmRvLWFyZ2ludC5qcGcm/dz0xMjAwJmg9NjMwJnpjPTEmaGFzaD05/MjNmYTE2N2Q3MWQ2N2RlNjM5NjdiMDllMmI4ZjcxMA==.thumb.jpg",
+    "data": "2026-12-11T07:02:41Z"
+  },
+  {
+    "titlu": "Testare neanunțată pentru 25.000 de elevi organizată de o firmă privată",
+    "rezumat": "Zeci de mii de elevi din mai multe clase sunt testați în cadrul unui studiu de alfabetizare finanțat de UNICEF. Ministerul Educației nu a oferit detalii publice despre această acțiune.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/exclusiv-25-000-de-elevi-testati-azi-de-o-firma-privata-cu-codurile-lor-din-baza-de-date-a-ministerului-educatiei-nici-ministerul-nici-unicef-care-finanteaza-studiul-nu-au-anuntat-testarea-si-nu",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2020/09/tablete-scoli-elevi-pixabay-e1604322355318.jpg",
+    "data": "2026-12-11T07:02:41Z"
+  },
+  {
+    "titlu": "Cheltuielile neprevăzute pun în dificultate mulți cetățeni români",
+    "rezumat": "Datele Eurostat arată că aproape 4 din 10 români fac față cu greu unor cheltuieli neprevăzute. Situația este și mai gravă pentru persoanele aflate sub pragul sărăciei.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/cheltuielile-neprevazute-un-test-greu-pentru-2578210.html",
+    "imagine": "https://cdn.adh.reperio.news/image-f/f97164bd-c86b-43d4-817c-c2c6b1bec94c/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-11T07:02:41Z"
+  },
+  {
+    "titlu": "Trafic oprit pentru camioane la vama Giurgiulești-Galați",
+    "rezumat": "Serviciul Vamal anunță că ieșirea autocamioanelor spre România este temporar blocată. De vină sunt unele probleme tehnice apărute la sistemul informațional din țara vecină.",
+    "sursa": "Știri.md",
+    "regiune": "MD",
+    "link": "https://stiri.md/article/social/camioanele-nu-pot-traversa-temporar-frontiera-prin-giurgiulesti-galati",
+    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/45c517e91c29c5a3ee3c86f49ddc99f5.jpg",
+    "data": "2026-12-11T07:02:41Z"
+  },
+  {
+    "titlu": "Ursula von der Leyen renunță la un nou mandat la Comisia Europeană",
+    "rezumat": "Actuala șefă a Comisiei Europene a confirmat că nu va candida pentru un al treilea mandat. Ea dorește să se retragă din funcție pentru a petrece mai mult timp cu familia.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92403/ursula-von-der-leyen-confirma-ca-nu-va-mai-candida-pentru-sefia-comisiei-europene",
+    "imagine": "https://storage.moldova1.md/images/0c337ec4-7645-4468-8b55-5f7df0eb10f7.jpg",
+    "data": "2026-12-11T07:02:41Z"
+  },
+  {
+    "titlu": "Val masiv de rachete balistice lansat de Rusia asupra Ucrainei",
+    "rezumat": "Forțele ruse au atacat Ucraina cu 16 rachete balistice într-un interval scurt, provocând pagube majore. Bombardamentele au afectat grav alimentarea cu apă și electricitate din mai multe regiuni.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/externe/rusia-a-lansat-16-rachete-balistice-asupra-ucrainei-in-mai-putin-de-o-ora-atacuri-devastatoare-dupa-ce-putin-a-promis-ca-va-continua-razboiul-23858017",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/atacuri-rachete-balistice-ucraina-01.jpg",
+    "data": "2026-12-11T07:02:41Z"
+  },
+  {
+    "titlu": "Gadi Eisenkot devine noul prim-ministru al Israelului",
+    "rezumat": "Noul guvern condus de Gadi Eisenkot a primit votul de învestitură în parlament. Această numire pune capăt lungii perioade în care Benjamin Netanyahu s-a aflat la conducerea executivului.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/benjamin-netanyahu-inlaturat-de-la-putere-gadi-eisenkot-este-noul-premier-al-israelului",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796971952879-cyz55i849e.webp",
+    "data": "2026-12-11T07:02:41Z"
+  },
+  {
+    "titlu": "Comisia de securitate știa de neregulile de la Ministerul Apărării",
+    "rezumat": "Deputata PAS Stela Macari susține că membrii Comisiei de securitate cunoșteau contestațiile privind licitațiile. Informațiile erau cunoscute înainte să izbucnească scandalul public de corupție.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/deputata-pas-comisia-parlamentara-de-securitate-stia-despre-problemele-de-la-aparare-inainte-de-izbucnirea-scandalului",
+    "imagine": "https://realitatea.md/wp-content/uploads/2023/04/Stela-Macari.png",
+    "data": "2026-12-11T07:02:41Z"
+  },
+  {
     "titlu": "Întreruperi programate de energie electrică în mai multe localități",
     "rezumat": "Mii de consumatori din Republica Moldova vor rămâne astăzi fără curent electric. Deconectările vin ca urmare a unor lucrări programate de întreținere și modernizare a rețelelor.",
     "sursa": "Realitatea.md",
@@ -6189,114 +6297,6 @@
     "regiune": "INT",
     "link": "https://qz.com/china-retaliation-ndaa-ai-chip-export-curbs-121026",
     "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/chip-stock.jpg",
-    "data": "2026-12-10T17:02:21Z"
-  },
-  {
-    "titlu": "Stadionul Tineretului din Brașov va fi demolat pentru o arenă de 30 de milioane de euro",
-    "rezumat": "Stadionul istoric din Brașov va fi demolat în lunile următoare. În locul acestuia va fi construită o arenă modernă cu o capacitate de 10.000 de locuri, investiția cifrându-se la 30 de milioane de euro.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/primarul-a-facut-anuntul-un-stadion-istoric-se-demoleaza-pentru-a-face-loc-unei-bijuterii-de-30-000-000-e-4653593",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDEl/MkYwNSUyRjI1MjA4OTNfMjUyMDg5M19X/aGF0c0FwcC1JbWFnZS0yMDI2LTAxLTA1/LWF0LTE1XzU4XzUyLTIuanBlZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTcwZTIy/YjM2MWQzMWFmOThlYjgyYjI1NGZhYTQ2OTVh.thumb.jpg",
-    "data": "2026-12-10T17:02:21Z"
-  },
-  {
-    "titlu": "Apple ar putea bloca aplicațiile pe iPhone dacă plățile ratelor sunt întârziate",
-    "rezumat": "Compania Apple introduce programul „Managed Financing”, prin care telefoanele cumpărate în rate pot intra într-un mod restricționat. Astfel, aplicațiile vor fi dezactivate automat dacă utilizatorii nu își achită la timp ratele lunare.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268735_iPhone_18_Pro_MAX_AKrales_0916.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-10T17:02:21Z"
-  },
-  {
-    "titlu": "Parlamentul israelian votează un nou guvern ce l-ar putea înlocui pe Benjamin Netanyahu",
-    "rezumat": "Parlamentul din Israel urmează să acorde un vot de încredere unui guvern condus de fostul șef al armatei, Gadi Eisenkot. Inițiativa vine după săptămâni de negocieri purtate ca urmare a pierderii majorității parlamentare de către coaliția lui Netanyahu.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/92/97/1200x675_cmsv2_c3ee2af1-2380-57ae-8e5e-4a4ba8221533-10029297.jpg",
-    "data": "2026-12-10T17:02:21Z"
-  },
-  {
-    "titlu": "Tentative de escrocherie de sute de mii de lei anchetate de polițiști",
-    "rezumat": "Poliția a reușit să prevină 54 de escrocherii în ultimele 24 de ore, însă investighează alte trei cazuri cu un prejudiciu total de 800.000 de lei. Printre victime se numără o tânără din Bălți, păcălită să transfere aproape 400.000 de lei.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/9c11628dfa884a6a/au-scapat-de-escroci-in-ultimul-moment-dar-altii-au-pierdut-averi-prejudiciu-de-aproape-800-000-de-lei-in-trei-cazuri-cum-a-fost-convinsa-o-tanara-sa-transfere-399-mii-de-lei.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
-    "imagine": "https://media.unimedia.info/unimedia/20261210181216/1fd36db790a04a988d1c2a0da479f89073294566cdebfca07a19d34021b7d758.png",
-    "data": "2026-12-10T17:02:21Z"
-  },
-  {
-    "titlu": "Platforma SEAP este temporar indisponibilă din cauza unor probleme tehnice",
-    "rezumat": "Autoritatea pentru Digitalizarea României a anunțat că accesul la platforma de achiziții publice este momentan sistat. Echipele de intervenție tehnică lucrează pentru remedierea defecțiunilor și reluarea funcționării în parametri normali.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/accesul-utilizatorilor-la-platforma-sistemului-electronic-de-achizitii-publice-temporar-indisponibil-1922405310002026121823046271",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23046271/1/904846096-1453292483659641-8613429664718280569-n.jpg?width=640",
-    "data": "2026-12-10T17:02:21Z"
-  },
-  {
-    "titlu": "Alegerile din SUA deschid calea pentru noi măsuri privind energia curată",
-    "rezumat": "Victoriile democraților în alegerile locale și statale din SUA oferă noilor lideri mandat pentru a responsabiliza marii poluatori și companiile de utilități. Măsurile vin pe fondul nemulțumirilor publice legate de consumul centrelor de date și creșterea prețurilor la energie.",
-    "sursa": "Yale Environment 360",
-    "regiune": "INT",
-    "link": "https://e360.yale.edu/features/2026-midterm-elections-states-environment",
-    "imagine": "https://yale-threesixty.transforms.svdcdn.com/production/GA-Gov-Win_Getty-HEADER.jpg?w=1200&q=60&auto=format&fit=max&dm=1794485015&s=2335fb6ba4ae5220b22c3a0afa66de0b",
-    "data": "2026-12-10T17:02:21Z"
-  },
-  {
-    "titlu": "Uniunea Europeană amână discuțiile privind bugetul și finanțarea pentru Ucraina",
-    "rezumat": "Uniunea Europeană a amânat negocierile referitoare la bugetul pe termen lung și ajutorul financiar destinat Ucrainei pentru 2027. Decizia a fost luată din cauza imposibilității Spaniei de a participa la negocierile stabilite inițial pentru summitul din decembrie.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/08/reuters_6a90383f-1787836479.jpg?resize=1920%2C1440",
-    "data": "2026-12-10T17:02:21Z"
-  },
-  {
-    "titlu": "Trei persoane din Orhei au fost decorate după ce au salvat doi copii de la înec",
-    "rezumat": "Inspectoratul General pentru Situații de Urgență a premiat un bărbat și doi salvamari pentru curaj. Aceștia și-au riscat viața pentru a interveni și a scoate la suprafață doi băieți prăbușiți sub gheața subțire a unui iaz.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92368/si-au-riscat-propria-viata-pentru-a-salva-doi-copii-trei-persoane-decorate-de-igsu",
-    "imagine": "https://storage.moldova1.md/images/65aa8dd9-75c6-49c5-a932-c18ad7fa6c63.jpg",
-    "data": "2026-12-10T17:02:21Z"
-  },
-  {
-    "titlu": "Mai mulți elevi din satul Scoreni sunt lipsiți de transport școlar gratuit",
-    "rezumat": "Un grup de 18 elevi din raionul Strășeni parcurg zilnic 13 kilometri până la liceu și așteaptă ore întregi în stații din cauza lipsei transportului gratuit. Elevii și părinții solicită sprijinul autorităților locale pentru rezolvarea acestei probleme.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/cbd52dc0251d0843/nevoiti-sa-astepte-cu-orele-in-statie-18-elevi-din-scoreni-nu-beneficiaza-de-transport-scolar-gratuit-ce-spun-autoratatile.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261210171228/594354e2-2c8d-4d05-a3ed-32fde2627ab7.png",
-    "data": "2026-12-10T17:02:21Z"
-  },
-  {
-    "titlu": "Confiscarea autonomă a bunurilor din criminalitatea organizată a trecut de prima lectură",
-    "rezumat": "Parlamentul a votat în prima lectură proiectul de lege privind confiscarea autonomă a bunurilor de proveniență infracțională. Noua reglementare le va permite autorităților să recupereze activele deținute ilegal, chiar și în absența altor forme clasice de confiscare.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/confiscarea-autonoma-a-bunurilor-provenite-din-criminalitatea-organizata-votata-in-prima-lectura",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796918835542-s8lnnqd1nw.png",
-    "data": "2026-12-10T17:02:21Z"
-  },
-  {
-    "titlu": "Construcția unui centru de date Nscale pentru Anthropic a fost oprită",
-    "rezumat": "Compania Nscale a sistat lucrările la centrul de date destinat firmei Anthropic, pe fondul măsurilor de austeritate adoptate de Nvidia. Proiectul este afectat de restrângerea bugetară și reevaluarea investițiilor în infrastructură tehnologică.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308533876.jpeg?resize=1200,800",
-    "data": "2026-12-10T17:02:21Z"
-  },
-  {
-    "titlu": "Misiunea Artemis pregătește revenirea astronauților pe suprafața Lunii",
-    "rezumat": "În cadrul programului Artemis, NASA a testat intens navele spațiale în vederea pregătirii noilor misiuni cu echipaj uman. Obiectivul principal rămâne trimiterea astronauților pe suprafața Lunii pentru prima dată după mai multe decenii.",
-    "sursa": "New Scientist",
-    "regiune": "INT",
-    "link": "https://www.newscientist.com/article/2598126-humans-ventured-further-than-ever-from-earth-in-2026",
-    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_292307245.jpg",
     "data": "2026-12-10T17:02:21Z"
   }
 ]
