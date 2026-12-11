@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Startup american pregătit să extragă pământuri rare din deșeuri electronice",
+    "rezumat": "Compania Alta anunță că este pregătită să extindă un proces ecologic de recuperare a metalelor rare. Aceste elemente sunt esențiale pentru fabricarea magneților utilizați în gadgeturi și echipamente militare.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Startup-Promising-Cleaner-Rare-Earths-Business-Alta-Tech2026-1.webp",
+    "data": "2026-12-11T04:55:07Z"
+  },
+  {
+    "titlu": "Actualizări de ultimă oră privind combaterea corupției în România",
+    "rezumat": "Platforma Bursa.ro oferă informații verificate și actualizări în timp real din domeniul economic, financiar și politic. Jurnaliștii prezintă relatări riguroase despre cele mai recente evenimente din sectorul public și privat.",
+    "sursa": "Bursa.ro",
+    "regiune": "RO",
+    "link": "https://www.bursa.ro/strategia-nationala-anticoruptie",
+    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
+    "data": "2026-12-11T04:55:07Z"
+  },
+  {
+    "titlu": "Kievul, vizat de rachete în timp ce Putin amenință cu extinderea războiului",
+    "rezumat": "Capitala Ucrainei a fost lovită de rachete rusești, în contextul în care liderul de la Kremlin avertizează asupra unei extinderi globale a conflictului. Situația de pe front rămâne extrem de tensionată, cu atacuri repetate asupra zonelor civile.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-military-news-b3100840.html",
+    "imagine": "https://static.independent.co.uk/2026/12/11/04/2026-12-10T164717Z_1895645307_RC2Y4PA93LH2_RTRMADP_3_RUSSIA-PUTIN.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-11T04:55:07Z"
+  },
+  {
     "titlu": "Provocarea de logică a zilei: Rezolvă Sudoku de vineri",
     "rezumat": "Ia o pauză de la agitația zilnică și încearcă grila Sudoku de dificultate medie. Testează-ți abilitățile de logică și vezi dacă reușești să completezi corect toate cifrele lipsă.",
     "sursa": "Adevărul",
@@ -6270,33 +6297,6 @@
     "regiune": "MD",
     "link": "https://deschide.md/pretul-motorinei-standard-scade-sub-30-de-lei-litrul",
     "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796914250590-yx4mocuu09.jpg",
-    "data": "2026-12-10T15:22:24Z"
-  },
-  {
-    "titlu": "Radio Europa Liberă marchează 75 de ani de la prima emisie",
-    "rezumat": "Postul Radio Europa Liberă aniversează 75 de ani de la lansare, ocazie cu care prezintă o colecție de fotografii istorice. De la începuturile din Războiul Rece până la acoperirea războiului din Ucraina, arhiva redă activitatea postului dedicat presei libere.",
-    "sursa": "Europa Liberă România",
-    "regiune": "RO",
-    "link": "https://romania.europalibera.org/a/rferl-radio-free-europe-75-years-history-photos/33463136.html",
-    "imagine": "https://gdb.rferl.org/fb74e0f1-6514-40be-190b-08ddb85f8d7b_cx0_cy13_cw0_w1200_h630.jpg",
-    "data": "2026-12-10T15:22:24Z"
-  },
-  {
-    "titlu": "Atacurile aeriene s-au intensificat masiv asupra orașului Sanaa",
-    "rezumat": "Confruntările dintre forțele guvernamentale susținute de Arabia Saudită și rebelii houthi s-au acutizat în Yemen. Forțele armate au raportat 133 de lovituri aeriene efectuate asupra capitalei Sanaa într-un interval de 24 de ore.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1a03bf8c87-1796867007.jpg?resize=1920%2C1440",
-    "data": "2026-12-10T15:22:24Z"
-  },
-  {
-    "titlu": "ChatGPT a ajutat la salvarea unui bărbat detectând un AVC",
-    "rezumat": "Inteligența artificială continuă să surprindă prin aplicațiile sale din domeniul sănătății. În timpul unei conversații banale, ChatGPT a identificat simptomele unui accident vascular cerebral la un bărbat de 60 de ani, permițând acordarea rapidă a ajutorului medical.",
-    "sursa": "Știință & Tehnică",
-    "regiune": "RO",
-    "link": "https://stiintasitehnica.com/cum-a-salvat-chatgpt-viata-unui-barbat-detectand-un-accident-vascular-in-timpul-unei-discutii-banale",
-    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/4c941d10-f48c-11f1-8195-9b194497d3ab.jpg",
     "data": "2026-12-10T15:22:24Z"
   }
 ]
