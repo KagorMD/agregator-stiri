@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "O aplicație de cumpărături bazată pe AI, ținta criticilor dure",
+    "rezumat": "O nouă aplicație de shopping susținută de investitori de top este aspru criticată de utilizatori, fiind catalogată drept „dezgustătoare” și „periculoasă”. Susținătorii proiectului continuă să apere tehnologia în ciuda reacțiilor negative.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/ai-shopping-app-perfect-sparks-online-hate-tech-investors-defend-2026-12",
+    "imagine": "https://i.insider.com/6b1b1623cc2b68f64e732759?width=1200&format=jpeg",
+    "data": "2026-12-11T02:25:02Z"
+  },
+  {
+    "titlu": "Chișinăul se confruntă cu o scădere drastică a sporului natural",
+    "rezumat": "Datele oficiale arată o deteriorare accentuată a situației demografice în municipiul Chișinău. În primele nouă luni ale anului 2026, sporul natural a scăzut cu 61% față de anul precedent.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/chisinaul-la-un-pas-de-declin-demografic-tot-mai-putine-nasteri-si-tot-mai-multe-decese",
+    "imagine": "https://bani.md/wp-content/uploads/2024/05/Copii-1.jpg",
+    "data": "2026-12-11T02:25:02Z"
+  },
+  {
+    "titlu": "Nvidia propune măsuri pentru a bloca exportul de cipuri în China",
+    "rezumat": "CEO-ul Nvidia, Jensen Huang, a prezentat în Congresul SUA noi mecanisme de control pentru a preveni transferul tehnologiei de cipuri către China. Propunerea a fost întâmpinată cu rezerve de către legiuitorii americani.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261210__E27969E__v1__MidRes__UsPoliticsCongressNvidiaHuang-1796949918_7e1fee-1796950027.jpg?resize=1200%2C630&quality=80",
+    "data": "2026-12-11T02:25:02Z"
+  },
+  {
+    "titlu": "Congresul american a respins proiectul de apărare pentru 2027",
+    "rezumat": "Proiectul de lege privind apărarea pe anul 2027, care includea prevederi specifice pentru România, nu a întrunit voturile necesare în Congresul SUA. Documentul viza direcții strategice importante pentru securitatea regională.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/congresul-sua-a-respins-proiectul-de-aparare-pentru-2027-care-mentiona-explicit-romania",
+    "imagine": "https://www.ziarulnational.md/getimages/860x537x2/large/6b1b4dc00aed3_us-congress-tw2.webp",
+    "data": "2026-12-11T02:25:02Z"
+  },
+  {
     "titlu": "Cumpărătorul faimoasei rochii a Prințesei Diana a fost dezvăluit",
     "rezumat": "Noul proprietar al celebrei „rochii a răzbunării” purtate de Prințesa Diana în 1994 intenționează să o expună anul viitor, într-o expoziție la Paris.",
     "sursa": "BBC News",
@@ -6261,42 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.channel4.com/news/no-10-serious-questions-for-jcb-as-diggers-reach-russia-despite-sanctions",
     "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/jcb-web-2.jpg",
-    "data": "2026-12-10T15:04:07Z"
-  },
-  {
-    "titlu": "Mașinile moderne și hibride pot emite niveluri ridicate de substanțe toxice",
-    "rezumat": "Cercetătorii au descoperit că, deși noile tehnologii reduc emisiile generale ale mașinilor, gazele de eșapament pot conține o proporție mai mare de chimicale periculoase. În anumite condiții, unele vehicule hibride pot genera mai mulți poluanți toxici decât modelele clasice.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/red-sports-car-exhaust-pipe.webp",
-    "data": "2026-12-10T15:04:07Z"
-  },
-  {
-    "titlu": "Donald Trump susține că Kevin Warsh refuză o funcție la Fed",
-    "rezumat": "Fostul președinte american Donald Trump a declarat că nu a mai discutat cu președintele băncii centrale după recenta decizie de majorare a dobânzilor. Declarația vine în contextul în care Kevin Warsh ezită să preia o poziție în consiliul de administrație al Fed.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/trump-warsh-fed-board-rate-hike-disappointed-121026",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2277690305.jpg",
-    "data": "2026-12-10T15:04:07Z"
-  },
-  {
-    "titlu": "Nvidia avertizează asupra problemelor financiare și a restricțiilor comerciale",
-    "rezumat": "Compania Nvidia a inclus o serie de avertismente în cel mai recent raport financiar depus la autorități. Printre provocările menționate se numără scăderea vânzărilor pe piața din China, respectarea regulilor privind exportul și dificultățile din sectorul cloud.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
-    "data": "2026-12-10T15:04:07Z"
-  },
-  {
-    "titlu": "Pompierii au lichidat complet incendiul de la depozitul din Chișinău",
-    "rezumat": "Inspectoratul General pentru Situații de Urgență a anunțat stingerea definitivă a incendiului izbucnit la depozitul de pe stradela Studenților din Chișinău. Intervenția salvatorilor a durat 30 de ore neîntrerupte.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/0c66320f06f83885/dupa-30-de-ore-de-interventie-continua-incendiul-de-la-depozitul-din-chisinau-a-fost-lichidat-precizarile-igsu.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261210161240/c4e12bbb-ecfb-47a8-bc58-cd32447df9f6.jpg",
     "data": "2026-12-10T15:04:07Z"
   }
 ]
