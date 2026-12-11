@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Rusia a lansat un atac masiv cu 16 rachete balistice asupra Ucrainei",
+    "rezumat": "Forțele ruse au tras 16 rachete balistice spre Kiev și Dnipro în mai puțin de o oră, provocând pagube majore infrastructurii civile. Atacul vine la scurt timp după ce Vladimir Putin a anunțat continuarea războiului, determinându-l pe Volodimir Zelenski să ceară o reacție fermă la nivel internațional.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/16-rachete-balistice-in-mai-putin-de-o-ora-rusia-bombardeaza-ucraina-dupa-ce-putin-a-promis-ca-va-continua-razboiul-1922401011522026120523047224",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23047224/1/dimer-afp.jpg?width=640",
+    "data": "2026-12-11T03:25:43Z"
+  },
+  {
+    "titlu": "Liderii lumii salută victoria lui Gadi Eisenkot în Israel",
+    "rezumat": "Victoria electorală a lui Gadi Eisenkot, care marchează sfârșitul epocii Benjamin Netanyahu, a primit aprecieri din partea mai multor lideri internaționali. Printre cei care au transmis mesaje de felicitare se numără Donald Trump, Emmanuel Macron și Volodimir Zelenski.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/externe/cum-au-reactionat-liderii-lumii-dupa-victoria-lui-gadi-eisenkot-23857968",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/8166748-hepta_mediafax_foto-dpa_hepta-scaled.jpg",
+    "data": "2026-12-11T03:25:43Z"
+  },
+  {
     "titlu": "Bursele americane au scăzut puternic din cauza temerilor legate de AI",
     "rezumat": "Acțiunile de pe Wall Street au înregistrat pierderi masive joi, pe fondul îngrijorărilor privind costurile infrastructurii de inteligență artificială. De asemenea, perspectiva unor noi majorări ale dobânzilor din cauza inflației a accentuat declinul pieței.",
     "sursa": "News.ro",
@@ -6279,24 +6297,6 @@
     "regiune": "MD",
     "link": "https://point.md/ro/noutati/incidente/un-suspect-din-dosarul-privind-amenintarile-la-adresa-scolilor-din-moldova-retinut-in-ucraina",
     "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/41ffdc0fc730f16786b6e1061c45a19c.jpg",
-    "data": "2026-12-10T15:12:55Z"
-  },
-  {
-    "titlu": "Actualizări economice și financiare de ultimă oră",
-    "rezumat": "Platforma ofera știri și analize actualizate în timp real din domeniul economic, financiar și politic. Jurnaliștii transmit informații verificate direct de la sursă.",
-    "sursa": "Bursa.ro",
-    "regiune": "RO",
-    "link": "https://www.bursa.ro/ziar/2026-12-10",
-    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
-    "data": "2026-12-10T15:12:55Z"
-  },
-  {
-    "titlu": "Piloți români de elicopter premiati internațional pentru misiuni de salvare",
-    "rezumat": "Șapte aviatori din cadrul Inspectoratului General de Aviație au fost distinși pentru intervenții dificile la bordul aeronavelor Black Hawk. Piloții au efectuat misiuni complexe de salvare, inclusiv deasupra Mării Negre.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/sapte-piloti-romani-de-black-hawk-au-primit-o-2578106.html",
-    "imagine": "https://cdn.adh.reperio.news/image-c/ce88f5d2-928d-4b69-a8de-d6c06f1a5ef0/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0%252C1%252C0.636",
     "data": "2026-12-10T15:12:55Z"
   }
 ]
