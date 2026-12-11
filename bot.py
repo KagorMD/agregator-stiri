@@ -131,8 +131,10 @@ SURSE_PAGINI = [
 ]
 
 FISIER_STIRI = "stiri.json"
+FISIER_ISTORIC = "istoric_linkuri.json"
 FISIER_HTML = "index.html"
 MAX_STIRI = 700
+MAX_ISTORIC_LINKURI = 5000
 MAX_STIRI_SSR = 24
 MAX_STIRI_PER_RULARE = 15
 MAX_SURSE_VERIFICATE = len(SURSE_PAGINI)
@@ -203,6 +205,21 @@ def incarca_stiri_existente():
             except json.JSONDecodeError:
                 return []
     return []
+
+def incarca_istoric_linkuri():
+    if os.path.exists(FISIER_ISTORIC):
+        with open(FISIER_ISTORIC, "r", encoding="utf-8") as f:
+            try:
+                date = json.load(f)
+                if isinstance(date, list):
+                    return [str(u) for u in date if u]
+            except json.JSONDecodeError:
+                return []
+    return []
+
+def salveaza_istoric_linkuri(lista_linkuri):
+    with open(FISIER_ISTORIC, "w", encoding="utf-8") as f:
+        json.dump(lista_linkuri[:MAX_ISTORIC_LINKURI], f, ensure_ascii=False, indent=2)
 
 def este_eroare_temporara_sau_model(mesaj_eroare):
     text = mesaj_eroare.lower()
@@ -544,61 +561,83 @@ def actualizeaza_sitemap(data_iso):
         f.write(continut_xml)
     print("    [OK] Actualizat sitemap.xml.")
 
+
 def ruleaza_bot():
     stiri_existente = incarca_stiri_existente()
-    linkuri_existente = {s.get("link", "") for s in stiri_existente if s.get("link")}
-    canditate_noi = []
+    istoric_lista = incarca_istoric_linkuri()
+    linkuri_existente = set(istoric_lista)
+    for s in stiri_existente:
+        if s.get("link"):
+            linkuri_existente.add(s["link"].split("?")[0].rstrip("/"))
 
-    surse_amestecate = list(SURSE_PAGINI)
-    random.shuffle(surse_amestecate)
+    # Verificăm când a apărut ultima dată fiecare sursă în stiri.json
+    ultima_aparitie = {}
+    for idx, stire in enumerate(stiri_existente):
+        s_nume = stire.get("sursa")
+        if s_nume and s_nume not in ultima_aparitie:
+            ultima_aparitie[s_nume] = idx
+
+    canditate_noi = []
+    linkuri_noi_istoric = []
     surse_verificate = 0
 
-    for sursa in surse_amestecate:
-        if len(canditate_noi) >= MAX_STIRI_PER_RULARE:
-            print(f"Am găsit {len(canditate_noi)} știri noi (limita per rulare: {MAX_STIRI_PER_RULARE}).")
-            break
+    # Câte 5 știri din fiecare categorie (5 RO + 5 MD + 5 INT = 15)
+    TINTA_PER_REGIUNE = {"RO": 5, "MD": 5, "INT": 5}
 
-        if surse_verificate >= MAX_SURSE_VERIFICATE:
-            print(f"Am atins limita de {MAX_SURSE_VERIFICATE} surse verificate în această rulare; continui la următoarea.")
-            break
+    for regiune_cod, limita_reg in TINTA_PER_REGIUNE.items():
+        surse_reg = [s for s in SURSE_PAGINI if s.get("regiune") == regiune_cod]
+        random.shuffle(surse_reg)
+        # Prioritizăm sursele care nu au mai avut știri de mult timp
+        surse_reg.sort(key=lambda s: ultima_aparitie.get(s["nume"], 999999), reverse=True)
 
-        surse_verificate += 1
-        print(f"[{surse_verificate}/{MAX_SURSE_VERIFICATE}] Verific pagina: {sursa['nume']}...")
-
-        html_pagina = descarca_html(sursa["url"])
-        if not html_pagina:
-            print(f"  -> Nu am putut citi pagina {sursa['nume']}")
-            continue
-
-        linkuri_art = extrage_linkuri_din_pagina(html_pagina, sursa["url"], limita=8)
-
-        for link in linkuri_art:
-            if len(canditate_noi) >= MAX_STIRI_PER_RULARE:
+        gasite_reg = 0
+        for sursa in surse_reg:
+            if gasite_reg >= limita_reg:
                 break
-            if not link or link in linkuri_existente:
+
+            surse_verificate += 1
+            print(f"[{regiune_cod} {gasite_reg+1}/{limita_reg}] Verific pagina: {sursa['nume']}...")
+
+            html_pagina = descarca_html(sursa["url"])
+            if not html_pagina:
+                print(f"  -> Nu am putut citi pagina {sursa['nume']}")
                 continue
 
-            titlu, descriere_curata, imagine = extrage_detalii_articol(link)
-            if not titlu or not imagine:
-                linkuri_existente.add(link)
-                continue
+            linkuri_art = extrage_linkuri_din_pagina(html_pagina, sursa["url"], limita=8)
 
-            if este_reclama(titlu, descriere_curata, link):
-                print(f"  -> Sar peste reclamă: {titlu[:55]}...")
-                linkuri_existente.add(link)
-                continue
+            for link in linkuri_art:
+                link_curat = link.split("?")[0].rstrip("/")
+                if not link_curat or link_curat in linkuri_existente:
+                    continue
 
-            print(f"  -> Adaug în lot: {titlu[:55]}...")
-            canditate_noi.append({
-                "titlu_initial": titlu,
-                "descriere": descriere_curata,
-                "sursa": sursa["nume"],
-                "regiune": sursa.get("regiune", "RO"),
-                "link": link,
-                "imagine": imagine,
-            })
-            linkuri_existente.add(link)
-            break
+                titlu, descriere_curata, imagine = extrage_detalii_articol(link)
+                if not titlu or not imagine:
+                    linkuri_existente.add(link_curat)
+                    linkuri_noi_istoric.append(link_curat)
+                    continue
+
+                if este_reclama(titlu, descriere_curata, link_curat):
+                    print(f"  -> Sar peste reclamă: {titlu[:55]}...")
+                    linkuri_existente.add(link_curat)
+                    linkuri_noi_istoric.append(link_curat)
+                    continue
+
+                print(f"  -> Adaug în lot ({regiune_cod}): {titlu[:55]}...")
+                canditate_noi.append({
+                    "titlu_initial": titlu,
+                    "descriere": descriere_curata,
+                    "sursa": sursa["nume"],
+                    "regiune": regiune_cod,
+                    "link": link_curat,
+                    "imagine": imagine,
+                })
+                linkuri_existente.add(link_curat)
+                linkuri_noi_istoric.append(link_curat)
+                gasite_reg += 1
+                break
+
+    # Amestecăm cele 15 știri noi ca să apară intercalate pe site (nu grupate pe regiuni)
+    random.shuffle(canditate_noi)
 
     acum_utc = datetime.now(timezone.utc)
     data_iso_utc = acum_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -627,6 +666,9 @@ def ruleaza_bot():
         print(f"Salvat {FISIER_STIRI}: {len(stiri_noi)} știri noi (surse verificate: {surse_verificate}), {len(toate_stirile)} total.")
     else:
         print(f"Nicio știre nouă găsită după {surse_verificate} surse verificate.")
+
+    if linkuri_noi_istoric:
+        salveaza_istoric_linkuri(linkuri_noi_istoric + istoric_lista)
 
     injecteaza_in_index_html(toate_stirile, data_curenta)
 
