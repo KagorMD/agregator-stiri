@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Hugo Lloris, legendarul portar francez, se retrage din activitate",
+    "rezumat": "Hugo Lloris, deținătorul recordului de selecții pentru naționala Franței și campion mondial în 2018, și-a anunțat retragerea la 39 de ani. Portarul a evoluat în ultimii trei ani pentru Los Angeles FC.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/campion-mondial-in-2018-cu-franta-hugo-lloris-si-a-anuntat-retragerea-1922400111132026122123049025",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23049025/2/lloris-x.jpg?width=640",
+    "data": "2026-12-11T19:12:24Z"
+  },
+  {
+    "titlu": "Noi dosare despre obiecte zburătoare neidentificate fac obiectul unei investigații",
+    "rezumat": "Au fost făcute publice noi documente despre fenomene aeriene neidentificate. Un raport recent detaliază mărturiile unor persoane care au observat un eveniment neobișnuit și au discutat imediat despre acesta.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/news/ufo-files-9th-release-pentagon",
+    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/11/9adfb2e5-4283-4df1-91ef-37c1cea059aa/thumbnail/1200x630/24973b802a4ed6ce8ab8d3b500530a23/screenshot-2026-12-11-at-10-53-25-am.png",
+    "data": "2026-12-11T19:12:24Z"
+  },
+  {
+    "titlu": "Curtea americană respinge suspendarea regulii privind deținerea posturilor TV",
+    "rezumat": "Justiția din SUA a refuzat blocarea deciziei FCC care elimină plafonul pentru deținerea posturilor de televiziune. Instanța a considerat că nu există un prejudiciu iminent, deși legalitatea măsurii rămâne în analiză.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/brendan-carr-fcc-crest-1152x648-1771622570.jpg",
+    "data": "2026-12-11T19:12:24Z"
+  },
+  {
+    "titlu": "Condamnare la închisoare pentru violarea unei minore contactate pe Snapchat",
+    "rezumat": "Un bărbat a primit o pedeapsă cu executare după ce a violat o adolescentă pe care a cunoscut-o prin intermediul rețelei de socializare Snapchat.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/barbat-condamnat-la-inchisoare-pentru-violarea-unei-adolescente-cunoscute-pe-snapchat",
+    "imagine": "https://www.ziarulnational.md/getimages/1024x576x2/large/6b1c2fdd1f34b_e50935b0-f579-11f1-bfbb-f7af3aca34ba.webp",
+    "data": "2026-12-11T19:12:24Z"
+  },
+  {
+    "titlu": "Ministrul Mediului, Gheorghe Hajder, despre scandalul din Apărare",
+    "rezumat": "Gheorghe Hajder a condamnat actele de corupție de la Ministerul Apărării, subliniind că acestea afectează imaginea Republicii Moldova. Oficialul susține că expunerea publică a acestor cazuri demonstrează toleranța zero a statului față de corupție.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/hajder-despre-scandalul-de-la-ministerul-apararii-guvernarea-nu-te-apara-daca-ai-gresit-trebuie-sa-fii-inchis",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/08/Ghoerghe-Hajder.jpg",
+    "data": "2026-12-11T19:12:24Z"
+  },
+  {
+    "titlu": "Schimbare politică în Israel: Gadi Eisenkot îl înlocuiește pe Netanyahu",
+    "rezumat": "După 17 ani la putere, Benjamin Netanyahu va fi succedat de fostul șef al armatei, Gadi Eisenkot. Noul premier promite reforme pentru unificarea societății și investigarea eșecurilor de securitate legate de atacurile Hamas.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/cc798ffbddffb88b/netanyahu-se-desprinde-greu-de-putere-isi-cheama-sustinatorii-la-proteste-ne-vom-bate-si-vom-invinge.html",
+    "imagine": "https://media.unimedia.info/unimedia/2026121121128/112997ec746e07bdf42a44748e82e9f8938ee3f2916f7d9412523acbbfe3017b.png",
+    "data": "2026-12-11T19:12:24Z"
+  },
+  {
+    "titlu": "Rusia se confruntă cu o criză severă a combustibilului",
+    "rezumat": "Atacurile ucrainene au redus capacitatea de rafinare a Rusiei la cel mai scăzut nivel de după era sovietică. Această situație a dus la o penurie generalizată de benzină în stațiile de alimentare din țară.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/capacitatea-de-rafinare-a-rusiei-a-coborat-la-cel-mai-redus-nivel-de-la-destramarea-urss-incoace-din-cauza-atacurilor-ucrainene-in-mai-mult-de-jumatate-din-benzinarii-nu-exista-benzina_1004295.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/07/rafinarii-rusia.jpg",
+    "data": "2026-12-11T19:12:24Z"
+  },
+  {
+    "titlu": "Moldova implementează un sistem național de monitorizare a pieței alimentare",
+    "rezumat": "Autoritățile din Moldova vor lansa un sistem pentru monitorizarea prețurilor, a stocurilor din depozite și a activităților de export. Măsura urmărește controlul mai eficient al pieței produselor agricole.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/economic/in-moldova-vor-controla-piata-produselor-alimentare-preturile-stocurile-din-depozite-si-exportul",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/e3ac7d69ebfae3fa5cc706d40addddb1.jpg",
+    "data": "2026-12-11T19:12:24Z"
+  },
+  {
+    "titlu": "Cofondatorul Anthropic oferă acțiuni copiilor din SUA",
+    "rezumat": "Tom Brown, unul dintre fondatorii Anthropic, a anunțat că toți copiii născuți în SUA între 2022 și 2026 vor primi o cotă parte din compania de inteligență artificială.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-10.12.10-AM.png?w=842",
+    "data": "2026-12-11T19:12:24Z"
+  },
+  {
+    "titlu": "Educația juridică din Moldova, modernizată prin tehnologie și standarde europene",
+    "rezumat": "Specialiștii în drept vor fi instruiți conform noilor standarde europene și tehnologice. Institutul Național al Justiției a lansat discuții pentru crearea Cartei Albe a educației juridice.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/integrarea-europeana-si-inteligenta-artificiala-prioritati-pe-agenda-educatiei-juridice",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797015221259-n88rf87pojb.jpg",
+    "data": "2026-12-11T19:12:24Z"
+  },
+  {
+    "titlu": "Cole Palmer și Morgan Rogers, refuzați la un hotel din Londra",
+    "rezumat": "Fotbaliștii Cole Palmer și Morgan Rogers au fost refuzați la cazare după ce au încercat să intre în hotel însoțiți de un grup numeros de 12 femei.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/anglia/reactia-lui-xabi-alonso-dupa-ce-palmer-si-morgan-rogers-au-vrut-sa-intre-cu-12-femei-in-hotel-dar-au-fost-refuzati-la-intrare.html",
+    "imagine": "https://www.sport.ro/img/2026/08/24/080614/xabi-alonso-premier-league-chelsea-foto-imago.jpg?fm=jpg&q=80&fit=crop&crop=6000%2C3375%2C0%2C125&w=1280",
+    "data": "2026-12-11T19:12:24Z"
+  },
+  {
     "titlu": "Noi detalii despre platforma digitală destinată pacienților",
     "rezumat": "Alexandru Rogobete a prezentat noi funcționalități ale aplicației „e-Sănătatea mea”. Ac Acesta a explicat și stadiul actual al dezvoltării acestei platforme digitale.",
     "sursa": "Gândul",
@@ -6199,104 +6298,5 @@
     "link": "https://moldova1.md/p/92422/concediul-anual-de-la-28-la-22-de-zile-si-indemnizatii-mai-mari-cu-10-11--ce-se-va-intampla-cu-zilele-acumulate-pana-in-2028",
     "imagine": "https://storage.moldova1.md/images/c600a782-43a4-4d5a-8ced-6d0c360c5d7c.jpg",
     "data": "2026-12-11T10:22:26Z"
-  },
-  {
-    "titlu": "De ce își abandonează unele mame din lumea animală puii?",
-    "rezumat": "În timp ce macacii japonezi sunt cunoscuți drept părinți extrem de devotați, specialiștii analizează comportamentele excepționale din natură. Studiile recente încearcă să explice motivele din spatele unor astfel de gesturi.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/asia/japan/punch-monkey-mother-abandoned-why-b3100974.html",
-    "imagine": "https://static.independent.co.uk/2026/12/11/09/2266656914..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-11T10:22:26Z"
-  },
-  {
-    "titlu": "Tarifele pentru cursele interraionale scad ușor după ieftinirea motorinei",
-    "rezumat": "Operatorii de transport pot practica un tarif maxim de 1,08 lei pe kilometru pentru cursele regulate interraionale. Noul plafon provizoriu este cu un ban mai mic față de săptămâna precedentă, în urma ieftinirii carburanților.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/pretul-biletelor-pentru-cursele-intre-raioane-scade-cu-un-ban-pe-kilometru-dupa-ce-motorina-s-a-ieftinit",
-    "imagine": "https://bani.md/wp-content/uploads/2026/09/transport.jpg",
-    "data": "2026-12-11T10:12:25Z"
-  },
-  {
-    "titlu": "Alexandru Stoianoglo a depus jurământul ca bașcan al Găgăuziei",
-    "rezumat": "Stoianoglo preia conducerea autonomiei găgăuze. Ceremonia de învestire a inclus depunerea jurământului în limba română, găgăuză și rusă.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/politica/stoianoglo-a-preluat-functia-de-bascan-al-gagauziei",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/fe2de23eb06864cebd9ac1fbdc35e898.jpg",
-    "data": "2026-12-11T10:12:25Z"
-  },
-  {
-    "titlu": "Prețul motorinei a ajuns la cel mai redus nivel din ultimele cinci luni",
-    "rezumat": "Carburanții înregistrează o nouă ieftinire considerabilă pe piață. Noile prețuri la motorină vor fi valabile pe parcursul întregului sfârșit de săptămână.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/11/motorina-coboara-la-cel-mai-mic-pret-din-ultimele-5-luni-cat-vor-costa-carburantii-pe-12-13-si-14-decembrie-2026/314264",
-    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F09%2F11%2Fc65a3a4d-ebd3-45cb-9356-2b1a0cba1c6d_carburanibenzinmotorin3.webp&width=1200&height=630",
-    "data": "2026-12-11T10:12:25Z"
-  },
-  {
-    "titlu": "Ultimele noutăți privind politica financiară și reglementările din Marea Britanie",
-    "rezumat": "Platforma oferă analize și știri de ultimă oră la intersecția dintre politica financiară britanică și măsurile de reglementare în vigoare.",
-    "sursa": "Politico Europe",
-    "regiune": "INT",
-    "link": "https://www.politico.eu/section/financial-services-uk",
-    "imagine": "https://www.politico.eu/wp-content/themes/politico/assets/images/politico-billboard.png",
-    "data": "2026-12-11T10:12:25Z"
-  },
-  {
-    "titlu": "BT Capital Partners și-a dublat numărul de clienți în 2026",
-    "rezumat": "Liderul pieței de intermediere din România a ajuns la 100.000 de investitori la Bursa de Valori București. Activele administrate de instituție au depășit pragul de 8,2 miliarde de euro.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/bt-capital-partners-si-a-dublat-numarul-de-clienti-in-2026-si-a-ajuns-la-100-000-de-investitori-cu-active-administrate-de-82-miliarde-de-euro_1004068.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Daniela-Secara_BT-Capital-Partners.jpg",
-    "data": "2026-12-11T10:12:25Z"
-  },
-  {
-    "titlu": "O femeie din Ungheni a pierdut 15.000 de euro după o escrocherie",
-    "rezumat": "O tânără de 24 de ani a fost reținută de autorități fiind suspectată că face parte dintr-o grupare infracțională. Aceasta ar fi înșelat o locuitoare din Ungheni prin intermediul unor falși angajați.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/video-o-femeie-din-ungheni-lasata-fara-15-mii-de-euro-dupa-ce-a-fost-inselata-de-falsi-angajati-ai-orange-si-sis",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796983471060-367k48zvavk.jpg",
-    "data": "2026-12-11T10:12:25Z"
-  },
-  {
-    "titlu": "Misiune dificilă pentru Ianis Hagi și Alanyaspor în campionatul Turciei",
-    "rezumat": "Fotbalistul român este considerat principalul pericol pentru adversari în partida de sâmbătă cu Samsunspor. Hagi încearcă să scoată echipa din criză după ce a marcat în ultimele două meciuri.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/stranieri/misiune-dificila-pentru-ianis-hagi-in-turcia-cum-incearca-romanul-sa-scoata-alanyaspor-din-criza.html",
-    "imagine": "https://www.sport.ro/img/2026/11/23/104844/ianis-hagi-alanyaspor-6.jpg?fm=jpg&q=80&fit=crop&crop=7344%2C4131%2C0%2C0&w=1280",
-    "data": "2026-12-11T10:12:25Z"
-  },
-  {
-    "titlu": "Testarea celor mai performante ceasuri inteligente pentru măsurarea tensiunii arteriale",
-    "rezumat": "Specialiștii au evaluat cele mai popularizate ceasuri de pe piață care măsoară tensiunea arterială. Analiza s-a bazat pe cercetări medicale și ghidurile actuale pentru a veni în sprijinul consumatorilor.",
-    "sursa": "ZDNET",
-    "regiune": "INT",
-    "link": "https://www.zdnet.com/article/best-blood-pressure-watch",
-    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc06429_4e2c2d.jpg",
-    "data": "2026-12-11T10:12:25Z"
-  },
-  {
-    "titlu": "Cine ar trebui invitat la evenimentele prezidențiale oficiale?",
-    "rezumat": "Noua serie de dezbateri video „E complicat” analizează argumentele pro și contra privind lista de invitați la evenimentele oficiale ale președintelui. Discuția urmărește clarificarea unor aspecte de interes pentru societatea civilă.",
-    "sursa": "PressOne",
-    "regiune": "RO",
-    "link": "https://pressone.ro/video-pe-cine-ar-trebui-sa-invite-presedintele-la-evenimentele-oficiale-pro-si-contra",
-    "imagine": "https://img.pressone.ro/7-KsJTsM8VgOQCrSqKPBqitmReM=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F08150552%2FSite_Cover_Ana.png",
-    "data": "2026-12-11T10:12:25Z"
-  },
-  {
-    "titlu": "Cristian Bușoi a fost numit oficial în funcția de ministru al Energiei",
-    "rezumat": "Președintele Nicușor Dan a semnat decretul de numire a lui Cristian-Silviu Bușoi la conducerea Ministerului Energiei. Decizia vine în contextul în care PNL a decis să nu participe la guvernare, noul ministru declarând că va acționa ca independent.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/update-cristian-busoi-numit-ministru-energiei-presedintele-semnat-decretul-bolojan-instiintat-joi-legatura-demisia-busoi-pnl-consideram-e-reprezentant-psd-guvern-busoi-actiona-independent-reactia-1922403111002026121023047576",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23047576/1/busoi-cristian.jpg?width=640",
-    "data": "2026-12-11T10:12:25Z"
   }
 ]
