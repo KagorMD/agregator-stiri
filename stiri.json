@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "OpenAI vrea să se listeze la bursă la începutul lui 2027",
+    "rezumat": "Creatorul ChatGPT le transmite experților din piața financiară că intenționează să se listeze la bursă în prima jumătate a anului 2027. Planurile companiei vin pe fondul interesului crescut pentru tehnologia sa.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
+    "imagine": "https://i.insider.com/6b1c64a4efeedefff8b7bd7e?width=1200&format=jpeg",
+    "data": "2026-12-11T22:22:07Z"
+  },
+  {
+    "titlu": "Robotul casnic care face ordine după copii și strânge jucăriile",
+    "rezumat": "Compania Matic dezvoltă un robot inovator conceput special pentru a aduna obiectele lăsate prin casă, cum ar fi jucăriile sau încălțămintea. Dispozitivul își propună să vină în sprijinul părinților ocupați.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/robotul-care-promite-sa-stranga-dupa-copii-si-sa-faca-ordine-prin-casa-primele-imagini-cu-noul-ajutor-de-care-multi-parinti-ar-avea-nevoie",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/droid-still.jpg",
+    "data": "2026-12-11T22:22:07Z"
+  },
+  {
+    "titlu": "Datele a jumătate de milion de pasageri Ryanair, compromise",
+    "rezumat": "Informațiile personale aparținând unui număr de aproximativ 500.000 de clienți ai companiei aeriene Ryanair au fost afectate de o breșă de securitate informatică.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/datele-personale-a-circa-500000-de-pasageri-ryanair-compromise-intro-bresa-de-securitate",
+    "imagine": "https://www.ziarulnational.md/getimages/860x571x2/large/6b1c66f7dc9ce_ryanair-afp.webp",
+    "data": "2026-12-11T22:22:07Z"
+  },
+  {
     "titlu": "Maia Sandu cere integritate și competență înjustiție",
     "rezumat": "Președintele Republicii Moldova subliniază că integritatea și competența sunt esențiale pentru o justiție în care cetățenii să aibă încredere. Declarația a fost făcută în contextul actualizărilor privind evenimentele politice și sociale din țară.",
     "sursa": "Ziarul Național",
@@ -6270,33 +6297,6 @@
     "regiune": "MD",
     "link": "https://point.md/ro/noutati/politica/alexandr-stoianoglo-a-preluat-functia-de-bascan-al-gagauziei",
     "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/fe2de23eb06864cebd9ac1fbdc35e898.jpg",
-    "data": "2026-12-11T11:52:17Z"
-  },
-  {
-    "titlu": "Noua linie electrică din Germania aduce beneficii majore",
-    "rezumat": "Proiectul energetic transfrontalier folosește o tehnologie inovatoare pentru a transmite două tipuri de curent pe aceleași piloni. Această premieră mondială va reduce semnificativ costurile de transport ale energiei.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/11/why-germanys-new-power-line-matters-for-its-neighbours",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/65/65/1200x675_cmsv2_81c77a7d-f205-53ad-92ca-8cb4383bc43d-10026565.jpg",
-    "data": "2026-12-11T11:52:17Z"
-  },
-  {
-    "titlu": "Detalii noi înancheta privind cazul medical de la Medpark",
-    "rezumat": "Investigația jurnalistică scoate la iveală circumstanțele în care a fost administrată îngrijirea medicală în cazul pacientei Diana Berari, internată în 2012.",
-    "sursa": "RISE Moldova",
-    "regiune": "MD",
-    "link": "https://www.rise.md/articol/cazul-berari-cum-a-fost-investigata-administratia-spitalului",
-    "imagine": "https://www.rise.md/wp-content/uploads/2026/11/IMG_8570.jpg",
-    "data": "2026-12-11T11:52:17Z"
-  },
-  {
-    "titlu": "MAE rus acuză Bucureștiul de alimentarea rusofobiei",
-    "rezumat": "Un raport recent al ministerului rus de externe susține că autoritățile române au amplificat artificial acuzațiile privind agresiunile hibride. Documentul leagă aceste tendințe de contextul campaniilor electorale recente.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/raport-mae-rus-accentuarea-tendintelor-rusofobe-alimentata-semnificativ-establishmentul-romanesc-campaniile-electorale-perioada-2024-2025-amplificat-mod-artificial-acuzatiile-nefondate-privind-1922405111002026121223047967",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23047967/1/490808220-8571790229590606-7981061376885529881-n.jpg?width=640",
     "data": "2026-12-11T11:52:17Z"
   }
 ]
