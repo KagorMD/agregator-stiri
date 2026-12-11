@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Impactul inteligenței artificiale și al noilor competențe asupra locurilor de muncă",
+    "rezumat": "Platforma explorează modul în care inteligența artificială și recrutarea bazată pe competențe transformă mediul profesional. Inițiativa analizează strategii pentru îmbunătățirea stării de bine la locul de muncă și succesul organizațional.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/sc/introducing-the-better-work-project-hub",
+    "imagine": "https://cdn.prod.website-files.com/68f82a2343ed7bfc9219a959/69446e623389185b8dd9e416_Indeed_Hub_2x1.png",
+    "data": "2026-12-11T12:42:25Z"
+  },
+  {
+    "titlu": "Anul 2027 ar putea deveni cel mai călduros din istoria măsurătorilor",
+    "rezumat": "Noi date statistice indică faptul că anul viitor ar putea înregistra temperaturi record, depășind semnificativ mediile anterioare. Specialiștii avertizează asupra accelerării schimbărilor climatice globale.",
+    "sursa": "Channel 4 News",
+    "regiune": "INT",
+    "link": "https://www.channel4.com/news/2027-set-to-be-worlds-hottest-year-on-record",
+    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/CLIMATE-WEBSITE.jpg",
+    "data": "2026-12-11T12:42:25Z"
+  },
+  {
+    "titlu": "Investiție de șase milioane de lei pentru reabilitarea rezervorului de apă al Chișinăului",
+    "rezumat": "Ministerul Mediului alocă peste șase milioane de lei pentru modernizarea infrastructurii de rezervă a apei. Măsura are rolul de a asigura alimentarea capitalei în cazul scăderii drastice a nivelului râului Nistru.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/video-sase-milioane-de-lei-pentru-reabilitarea-rezervorului-de-apa-al-capitaleihajder-apucati-va-de-treaba",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/apa.jpg",
+    "data": "2026-12-11T12:42:25Z"
+  },
+  {
+    "titlu": "Alexandr Stoianoglo vrea să finalizeze conducerea Găgăuziei până la sfârșitul anului",
+    "rezumat": "Noul bașcan al Găgăuziei intenționează să convoace ședința de constituire a Adunării Populare pentru a stabili noua conducere. De asemenea, acesta urmează să prezinte componența Comitetului Executiv la Comrat.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/alexandr-stoianoglo-intentioneaza-sa-formeze-organele-de-conducere-ale-gagauziei-pana-la-sfarsitul-anului",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796992827568-7y6oiog6bc8.jpg",
+    "data": "2026-12-11T12:42:25Z"
+  },
+  {
+    "titlu": "Curtea de Apel București a suspendat ordinul privind vânzarea cărnii de porc",
+    "rezumat": "Instanța a decis suspendarea ordinului care limita la opt zile comercializarea cărnii de porc. Hotărârea nu este definitivă, însă este executorie imediat.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/economic/ordinul-care-limiteaza-la-8-zile-vanzarea-carnii-de-porc-suspendat-de-curtea-de-apel-675273.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F11%2F675273%2Fcarne-porc-2-bd038f26.jpg&w=1200&h=630&c=1",
+    "data": "2026-12-11T12:42:25Z"
+  },
+  {
+    "titlu": "Nvidia reduce salariul directorului general și avertizează asupra unor posibile riscuri",
+    "rezumat": "Compania tehnologică a anunțat măsuri financiare neobișnuite, inclusiv ajustarea remunerației conducerii. Totodată, reprezentanții au emis avertismente privind posibile amenzi viitoare.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/nvidia-ii-reduce-salariul-lui-jensen-huang-la-1-dolar-si-avertizeaza-asupra-unor-posibile-amenzi",
+    "imagine": "https://www.ziarulnational.md/getimages/1024x576x2/large/6b1bdb85ce3a6_d064dfd0-f432-11f1-a177-cdd300155b36.webp",
+    "data": "2026-12-11T12:42:25Z"
+  },
+  {
+    "titlu": "Parlamentul de la Chișinău cere un nou ministru al Apărării în cel mai scurt timp",
+    "rezumat": "Președintele Parlamentului, Igor Grosu, subliniază necesitatea găsirii urgente a unui succesor după demisia lui Anatolie Nosatîi. Discuțiile oficiale privind viitorul ministru vor avea loc în perioada următoare.",
+    "sursa": "Știri.md",
+    "regiune": "MD",
+    "link": "https://stiri.md/article/politica/igor-grosu-candidatul-pentru-functia-de-ministru-al-apararii-trebuie-identificat-imediat",
+    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/ddc50f4d0c389d1835cebad7b20f284c.jpg",
+    "data": "2026-12-11T12:42:25Z"
+  },
+  {
+    "titlu": "Belgienii își taie singuri brazi de Crăciun pentru a sprijini biodiversitatea",
+    "rezumat": "Sute de persoane au vizitat o rezervație naturală din Belgia pentru a-și tăia propriul brad de Crăciun. Acțiunea face parte dintr-un program ecologic menit să protejeze habitatele naturale locale.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/11/can-christmas-trees-help-protect-nature-belgian-initiative-turns-festive-tradition-green",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/72/62/1200x675_cmsv2_1b05f298-cc28-5c53-afb8-9cd5d3266f44-10027262.jpg",
+    "data": "2026-12-11T12:42:25Z"
+  },
+  {
+    "titlu": "FC Zimbru riscă să dispară după o decizie nefavorabilă a Tribunalului de Arbitraj Sportiv",
+    "rezumat": "Clubul de fotbal Zimbru a anunțat că trebuie să achite despăgubiri de peste un milion de euro în cazul jucătorului Donny van Iperen. Din cauza acestei sume, viitorul echipei este pus sub semnul întrebării.",
+    "sursa": "Moldfootball",
+    "regiune": "MD",
+    "link": "https://moldfootball.com/ru/news/zimbru-trebuie-sa-achite-peste-1-milion",
+    "imagine": "https://moldfootball.com/upfiles/info_line/c34b94bb35acde7ed0df9248338bc79d37797782.jpg",
+    "data": "2026-12-11T12:42:25Z"
+  },
+  {
+    "titlu": "Suspendarea ordinului ministerial privind termenul de vânzare a cărnii de porc",
+    "rezumat": "Curtea de Apel a blocat prevederea care obliga magazinele să comercializeze carnea de porc refrigerată în maximum opt zile de la sacrificare. Decizia oferă o gură de oxigen comercianților, deși procesul continuă în instanță.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/curtea-de-apel-bucuresti-suspenda-ordinul-ministrului-agriculturii-privind-carnea-de-porc-decizia-nu-este-definitiva.html",
+    "imagine": "https://stirileprotv.ro/img/2022/07/14/210000/62272315.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C562%2C0%2C62&watermark=og&w=1280",
+    "data": "2026-12-11T12:42:25Z"
+  },
+  {
+    "titlu": "Decizia Curții de Apel București privind comerțul cu carne de porc poate fi contestată",
+    "rezumat": "Hotărârea de suspendare a ordinului semnat de ministrul Agriculturii nu este definitivă. Părțile interesate au termen de cinci zile pentru a depune recurs.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/curtea-de-apel-bucuresti-suspenda-ordinul-lui-florin-barbu-privind-carnea-de-porc",
+    "imagine": "https://www.datocms-assets.com/43475/1698084729-produse-din-carne.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-11T12:42:25Z"
+  },
+  {
+    "titlu": "Avertisment feroviar: Trenurile ar putea fi blocate în perioada Crăciunului",
+    "rezumat": "Sindicaliștii din transporturi avertizează că circulația trenurilor este pusă în pericol din cauza lipsei de finanțare. Aceștia cer intervenția de urgență a Guvernului pentru a preveni blocajul feroviar de sărbători.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/trenurile-risca-sa-nu-mai-circule-de-craciun-sindicalistii-din-transporturi-avertizeaza-ca-guvernul-trebuie-sa-asigure-finantarea-21087981",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/06/cfr-calatori-avertisment-pentru-pasageri-trenurile-pot-intarzia-din-cauza-temperaturilor-extreme-ce-li-se-recomanda-2-scaled.jpg",
+    "data": "2026-12-11T12:42:25Z"
+  },
+  {
+    "titlu": "Nicușor Dan l-a felicitat pe noul prim-ministru al Israelului, Gadi Eisenkot",
+    "rezumat": "Președintele României i-a transmis un mesaj omologului israelian cu ocazia preluării noilor atribuții de la Tel Aviv. Cei doi oficiali mizează pe consolidarea relațiilor bilaterale tradiționale.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/nicusor-dan-il-felicita-pe-gadi-eisenkot-noul-premier-al-israelului-astept-cu-interes-sa-consolidam-si-mai-mult-prietenia-4075555",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjExJTJGMzEyMjk1NF8zMTIy/OTU0X1lYTm9QVEV4TldZeU1UVmpaREJs/WlRobFpqSXlaR0UxTldZeVlqVXpPV001/T1dVel90aHVtYl8uanBnJnc9MTIwMCZo/PTYzMCZ6Yz0xJmhhc2g9YmZjYmUwNWYyYTg4MTc4ZTdhMzJhNTRkZjkzOWEwMTU=.thumb.jpg",
+    "data": "2026-12-11T12:42:25Z"
+  },
+  {
+    "titlu": "Operatorul rețelei electrice din Texas respinge numeroase proiecte pentru centre de date AI",
+    "rezumat": "ERCOT a descalificat optsprezece proiecte majore pentru centre de date dedicate inteligenței artificiale. Măsura a fost luată în cadrul evaluării pentru mari consumatori de energie electrică.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/texas-grid-disqualifies-18-ai-data-center-projects-121126",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/signs-against-data-centers-are-seen-during-a-protest.jpg",
+    "data": "2026-12-11T12:42:25Z"
+  },
+  {
+    "titlu": "O galaxie fără stele ar putea elucida misterul materiei întunecate",
+    "rezumat": "Astronomii analizează posibilitatea existenței unor galaxii lipsite de stele. Această cercetare neobișnuită ar putea oferi indicii cruciale despre natura invizibilă a universului.",
+    "sursa": "New Scientist",
+    "regiune": "INT",
+    "link": "https://www.newscientist.com/article/2602760-a-galaxy-with-no-stars-could-tell-us-what-dark-matter-is",
+    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323029561.jpg",
+    "data": "2026-12-11T12:42:25Z"
+  },
+  {
     "titlu": "Apartament de lux în Chișinău, scos la vânzare pentru peste un milion de euro",
     "rezumat": "Piața imobiliară din Chișinău a depășit un nou prag. Un apartament spațios din centrul capitalei este vândut cu 1,05 milioane de euro.",
     "sursa": "Bani.md",
@@ -6163,140 +6298,5 @@
     "link": "https://www.mediafax.ro/politic/luca-niculescu-mesaj-de-felicitari-pentru-noul-premier-israelian-astept-cu-nerabdare-sa-colaboram-23857928",
     "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/luca-niculescu-si-noul-premier-israelian-colaj.jpg",
     "data": "2026-12-10T22:46:19Z"
-  },
-  {
-    "titlu": "Riscurile majore ale vânzării terenurilor publice din SUA",
-    "rezumat": "Departamentul de Interne al Statelor Unite ia în calcul vânzarea unor terenuri publice către autoritățile locale. Foști oficiali avertizează că această decizie ar putea crește riscul de dezvoltare imobiliară și ar slăbi protecția mediului.",
-    "sursa": "Yale Environment 360",
-    "regiune": "INT",
-    "link": "https://e360.yale.edu/features/public-lands-sale-interior-department",
-    "imagine": "https://yale-threesixty.transforms.svdcdn.com/production/Kaiparowits-Plateau_Getty-HEADER.jpg?w=1200&q=60&auto=format&fit=max&dm=1796287776&s=cbbe81e49a28d319a72ffd209a12db40",
-    "data": "2026-12-10T22:46:19Z"
-  },
-  {
-    "titlu": "Cartografierea civică dezvăluie eșecul interzicerii ardperii gazelor în Ecuador",
-    "rezumat": "Proiectele de cartografiere realizate de cetățeni scot la iveală nerespectarea reglementărilor privind arderea gazelor în Ecuador. Inițiativa aduce în atenție probleme legate de conservarea mediului și știința ecologică.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/2026/12/citizen-mapping-shows-failure-to-enforce-gas-flaring-ban-in-ecuador",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10222541/310-scaled.jpg",
-    "data": "2026-12-10T22:46:19Z"
-  },
-  {
-    "titlu": "SpaceX va scoate de pe orbită o mie de sateliți Starlink",
-    "rezumat": "Compania SpaceX intenționează să elimine aproximativ 9% din constelația actuală de sateliți Starlink. Aceasta va efectua manevre controlate pentru prăbușirea intenționată a acestora în atmosferă.",
-    "sursa": "Zona IT",
-    "regiune": "RO",
-    "link": "https://zonait.ro/spacex-va-prabusi-1000-sateliti-starlink",
-    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/SpaceX-starlink-satellite-Internet.jpg",
-    "data": "2026-12-10T22:46:19Z"
-  },
-  {
-    "titlu": "Inteligența artificială relansează platforma X a lui Elon Musk",
-    "rezumat": "Interacțiunea pe rețeaua X este în creștere accentuată. Competiția pentru talente în domeniul inteligenței artificiale explică parțial de ce zvonurile privind dispariția platformei au fost premature.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/elon-musk-x-comeback-ai-industry-embraces-it-2026-12",
-    "imagine": "https://i.insider.com/6b1af61ab54e5809c74e0d4a?width=1200&format=jpeg",
-    "data": "2026-12-10T22:35:38Z"
-  },
-  {
-    "titlu": "Suspectul atacului din metroul din New York avea antecedente penale",
-    "rezumat": "Documentele oficiale arată că suspectul a fost arestat anterior pentru agresiuni, arme și spargeri. O treime dintre minorii arestați pentru infracțiuni grave în New York ajung să fie rehapuiți într-un an.",
-    "sursa": "CBS News World",
-    "regiune": "INT",
-    "link": "https://www.cbsnews.com/news/jacky-liang-subway-suspect-prior-arrests",
-    "imagine": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/10/551899a0-d89f-44ce-97a1-2f65bc469e58/thumbnail/1200x630/32f7303c764ebbaf4c95ed5bc96cb1a9/jacky-liang-nyc-subway-inset.jpg",
-    "data": "2026-12-10T22:35:38Z"
-  },
-  {
-    "titlu": "Impactul major al inteligenței artificiale în tehnologia actuală",
-    "rezumat": "Inteligența artificială transformă profund industria tehnologică, dincolo de simplul efect de modă. Companii gigant precum Google, Microsoft și Apple își intensifică propriile proiecte în acest sector.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/ai-artificial-intelligence",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0%2C15.095986038394%2C100%2C69.808027923211&w=1200",
-    "data": "2026-12-10T22:35:38Z"
-  },
-  {
-    "titlu": "Primarul Londrei îi dă replica lui Donald Trump",
-    "rezumat": "Primarul Londrei a ripostat la acuzațiile și acuzele de rasism lansate de fostul președinte american. Reacția vine pe fondul unui conflict de lungă durată între liderul american și conducerea capitalei britanice.",
-    "sursa": "Channel 4 News",
-    "regiune": "INT",
-    "link": "https://www.channel4.com/news/londons-mayor-fires-back-at-trumps-racism-and-myths",
-    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/KHAN-THUMB.jpg",
-    "data": "2026-12-10T22:35:38Z"
-  },
-  {
-    "titlu": "Victorie categorică pentru Bayer Leverkusen în Liga Europa",
-    "rezumat": "Echipa germană Bayer Leverkusen a învins-o pe Beşiktaş Istanbul cu scorul de 4-0. Partida s-a disputat pe teren propriu, în cadrul etapei a șasea a competiției.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/liga-europa-bayer-leverkusen-s-a-impus-cu-4-0-in-fata-lui-besiktas-1922401011092026120023047003",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23047003/1/europa-league.jpg?width=640",
-    "data": "2026-12-10T22:35:38Z"
-  },
-  {
-    "titlu": "Guvernul vrea prelungirea taxării inverse pentru TVA",
-    "rezumat": "Mecanismul de taxare inversă va fi menținut până la sfârșitul anului 2030 pentru operațiunile expuse riscului de fraudă fiscală. Măsura a fost anunțată oficial de Ministerul Finanțelor.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/finante/guvernul-vrea-ca-taxarea-inversa-in-domeniul-tva-sa-fie-prelungita-inca-patru-ani-4074741",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMSUyRjE3JTJGMjQ0NTI3Nl8yNDQ1/Mjc2X3RheGUtZ2V0dHktMTUzNngxMzUy/LTIuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9YmQ1ZWM1ZDE4Y2E2OGVkZmEzNTAzOWU0YzA2YmNlY2I=.thumb.jpg",
-    "data": "2026-12-10T22:35:38Z"
-  },
-  {
-    "titlu": "Reacții dure după scandalul de corupție de la Ministerul Apărării",
-    "rezumat": "Fostul ministru Anatol Șalaru și deputata Stela Macari au criticat dur neregulile și licitațiile trucate descoperite recent. Aceștia au subliniat că deturnarea fondurilor destinate apărării reprezintă un pericol major pentru cetățeni.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92399/scandalul-de-coruptie-de-la-ministerul-apararii--s-a-furat-si-din-bani-si-din-timp--ce-spun-fostii-oficiali-si-expertii-despre-licitatiile-trucate-",
-    "imagine": "https://storage.moldova1.md/images/12426497-9af7-4c70-988f-14c8661fbc87.jpg",
-    "data": "2026-12-10T22:35:38Z"
-  },
-  {
-    "titlu": "Noi nereguli în cercetarea legată de „sindromul Havana”",
-    "rezumat": "Directorul NIH, Jay Bhattacharya, a declarat că studiile anterioare au fost manipulate și lipsite de etică. O nouă investigație independentă urmează să fie declanșată în afara instituției.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2018/03/GettyImages-855580870.jpg",
-    "data": "2026-12-10T22:35:38Z"
-  },
-  {
-    "titlu": "Noi perspective pentru dezvoltarea energiei eoliene în Statele Unite",
-    "rezumat": "Legislația recentă din Statele Unite aduce schimbări majore și deschide noi oportunități pentru dezvoltarea proiectelor de energie eoliană, atât onshore, cât și offshore.",
-    "sursa": "Știință & Tehnică",
-    "regiune": "RO",
-    "link": "https://stiintasitehnica.com/vantul-schimbarii-cum-legislatia-americana-deschide-noi-orizonturi-pentru-energia-eoliana",
-    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/GettyImages-2204378076-1152x648-1.jpg",
-    "data": "2026-12-10T22:25:12Z"
-  },
-  {
-    "titlu": "Salarii majorate pentru bugetari începând cu 1 ianuarie 2027",
-    "rezumat": "Parlamentul a votat reforma salarială care prevede creșteri salariale pentru sectorul bugetar. Majorările vor intra în vigoare la 1 ianuarie 2027 și vizează peste 172.000 de angajați.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/salarii-mai-mari-in-sectorul-bugetar-de-la-1-ianuarie-cat-vor-creste-in-fiecare-domeniu",
-    "imagine": "https://bani.md/wp-content/uploads/2026/02/bani-lei.jpg",
-    "data": "2026-12-10T22:25:12Z"
-  },
-  {
-    "titlu": "Platforma BI Job Scout ajută utilizatorii să găsească locul de muncă ideal",
-    "rezumat": "Serviciul BI Job Scout este conceput pentru a sprijini candidații în căutarea și identificarea carierei potrivite pe piața muncii.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/bi-job-scout?utm_source=menu",
-    "imagine": "https://www.businessinsider.com/public/assets/bi-job-scout/og-image.png",
-    "data": "2026-12-10T22:25:12Z"
-  },
-  {
-    "titlu": "Ministerul Finanțelor vrea prelungirea taxării inverse la TVA până în 2030",
-    "rezumat": "Mecanismul taxării inverse pentru TVA va fi menținut încă patru ani, până la sfârșitul anului 2030. Măsura se aplică operațiunilor comerciale care prezintă riscuri ridicate de fraudă fiscală.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/economie/bani-afaceri/guvernul-vrea-ca-taxarea-inversa-in-domeniul-tva-sa-fie-prelungita-inca-patru-ani-4074741",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMSUyRjE3JTJGMjQ0NTI3Nl8yNDQ1/Mjc2X3RheGUtZ2V0dHktMTUzNngxMzUy/LTIuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9YmQ1ZWM1ZDE4Y2E2OGVkZmEzNTAzOWU0YzA2YmNlY2I=.thumb.jpg",
-    "data": "2026-12-10T22:25:12Z"
   }
 ]
