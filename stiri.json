@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Cod galben de ninsori și viscol în România",
+    "rezumat": "Meteorologii au emis avertizări de vreme severă valabile până duminică seara. Sunt așteptate ninsori, viscol, polei și precipitații mixte în mai multe regiuni.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/meteo/romania-sub-avertizari-de-vreme-rea-unde-sunt-2578290.html",
+    "imagine": "https://cdn.adh.reperio.news/image-0/0ff514a5-2488-4f67-a6e8-170757a649b9/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-11T11:52:17Z"
+  },
+  {
+    "titlu": "Obiective îndrăznețe setate de Laurențiu Reghecampf la FCSB",
+    "rezumat": "Tehnicianul a vorbit deschis despre ambițiile sale majore alături de echipă în acest sezon. Acesta își propune câștigarea atât a Cupei, cât și a campionatului.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/reghecampf-a-zis-o-direct-1-2-3-4-cupa-si-campionatul.html",
+    "imagine": "https://www.sport.ro/img/2026/10/16/053626/reghecampf-2.jpg?fm=jpg&q=80&fit=crop&crop=6011%2C3382%2C0%2C141&w=1280",
+    "data": "2026-12-11T11:52:17Z"
+  },
+  {
+    "titlu": "Google dezvăluie date noi despre traficul din căutările AI",
+    "rezumat": "Gigantul tehnologic oferă mai multe detalii despre modul în care noile funcții de căutare influențează vizibilitatea site-urilor. Schimbările aduc atât câștigători, cât și pierzători în mediul online.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/google-search-click-data-ctr-ai-overviews-mode-gemini-2026-12",
+    "imagine": "https://i.insider.com/6b1bcc3cb54e5809c74e0f90?width=1200&format=jpeg",
+    "data": "2026-12-11T11:52:17Z"
+  },
+  {
+    "titlu": "Japonia vrea să construiască peroane feroviare cu imprimante 3D",
+    "rezumat": "O companie feroviară japoneză testează o nouă tehnologie pentru modernizarea gărilor. Noile platforme ar putea fi instalate rapid, chiar și în cursul unei singure nopți.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/japonia-vrea-sa-construiasca-peroane-de-cale-ferata-cu-imprimante-3d-platformele-ar-putea-fi-montate-intr-o-singura-noapte",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Japonia-vrea-sa-construiasca-peroane-de-cale-ferata-cu-imprimante-3D.jpg",
+    "data": "2026-12-11T11:52:17Z"
+  },
+  {
+    "titlu": "Noi facilități pentru fermierii mici din Republica Moldova",
+    "rezumat": "Parlamentul a votat un proiect de lege care simplifică birocrația pentru micii agricultori. Cei care dețin suprafețe reduse de teren vor avea parte de mai puține controale și reguli flexibile.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92430/noi-reguli-de-subventionare-in-agricultura-facilitati-pentru-fermele-mici-si-plati-directe-la-hectar",
+    "imagine": "https://storage.moldova1.md/images/ca8772fc-be3a-4b2f-843f-144d113f40df.jpg",
+    "data": "2026-12-11T11:52:17Z"
+  },
+  {
+    "titlu": "Bărbat reținut după ce a amenințat medicii la spitalul din Zalău",
+    "rezumat": "Un individ a intrat înarmat cu un cuțit în Secția de Chirurgie Generală a spitalului, după ce a aflat de moartea mamei sale. Agresorul a fost rapid imobilizat și reținut de oamenii legii.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/zalau/incident-grav-spital-barbat-amenintare-medici-cutit-2052903",
+    "imagine": "https://s2.ziareromania.ro/?mmid=a162d56b2ff20fd6f4",
+    "data": "2026-12-11T11:52:17Z"
+  },
+  {
+    "titlu": "Alexandr Stoianoglo a preluat oficial mandatul în Găgăuzia",
+    "rezumat": "Alexandr Stoianoglo a devenit oficial noul bașcan al regiunii autonome Găgăuzia. Ceremonia de învestire a inclus depunerea jurământului în limbile română, găgăuză și rusă.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/politica/alexandr-stoianoglo-a-preluat-functia-de-bascan-al-gagauziei",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/fe2de23eb06864cebd9ac1fbdc35e898.jpg",
+    "data": "2026-12-11T11:52:17Z"
+  },
+  {
+    "titlu": "Noua linie electrică din Germania aduce beneficii majore",
+    "rezumat": "Proiectul energetic transfrontalier folosește o tehnologie inovatoare pentru a transmite două tipuri de curent pe aceleași piloni. Această premieră mondială va reduce semnificativ costurile de transport ale energiei.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/11/why-germanys-new-power-line-matters-for-its-neighbours",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/65/65/1200x675_cmsv2_81c77a7d-f205-53ad-92ca-8cb4383bc43d-10026565.jpg",
+    "data": "2026-12-11T11:52:17Z"
+  },
+  {
+    "titlu": "Detalii noi înancheta privind cazul medical de la Medpark",
+    "rezumat": "Investigația jurnalistică scoate la iveală circumstanțele în care a fost administrată îngrijirea medicală în cazul pacientei Diana Berari, internată în 2012.",
+    "sursa": "RISE Moldova",
+    "regiune": "MD",
+    "link": "https://www.rise.md/articol/cazul-berari-cum-a-fost-investigata-administratia-spitalului",
+    "imagine": "https://www.rise.md/wp-content/uploads/2026/11/IMG_8570.jpg",
+    "data": "2026-12-11T11:52:17Z"
+  },
+  {
+    "titlu": "MAE rus acuză Bucureștiul de alimentarea rusofobiei",
+    "rezumat": "Un raport recent al ministerului rus de externe susține că autoritățile române au amplificat artificial acuzațiile privind agresiunile hibride. Documentul leagă aceste tendințe de contextul campaniilor electorale recente.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/raport-mae-rus-accentuarea-tendintelor-rusofobe-alimentata-semnificativ-establishmentul-romanesc-campaniile-electorale-perioada-2024-2025-amplificat-mod-artificial-acuzatiile-nefondate-privind-1922405111002026121223047967",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23047967/1/490808220-8571790229590606-7981061376885529881-n.jpg?width=640",
+    "data": "2026-12-11T11:52:17Z"
+  },
+  {
+    "titlu": "Modalități de susținere financiară pentru Inside Climate News",
+    "rezumat": "Publicația independentă pune la dispoziția cititorilor diverse opțiuni pentru donații online și sprijinirea redacției. Susținătorii pot contribui prin transferuri bancare sau fonduri dedicate.",
+    "sursa": "Inside Climate News",
+    "regiune": "INT",
+    "link": "https://insideclimatenews.org/ways-to-give",
+    "imagine": "https://widgets.guidestar.org/gximage2?o=7858034&l=v4",
+    "data": "2026-12-11T11:52:17Z"
+  },
+  {
+    "titlu": "Explozie violentă a unei mașini în centrul Kievului",
+    "rezumat": "Un incident grav a avut loc pe o stradă din capitala Ucrainei, soldându-se cu cel puțin patru morți. Autoritățile locale investighează cauzele care au dus la detonarea autoturismului.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/video-o-masina-a-explodat-in-centrul-kievului-cel-putin-patru-persoane-au-murit",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796989561898-jevjdm946kf.jpg",
+    "data": "2026-12-11T11:52:17Z"
+  },
+  {
+    "titlu": "Ghiduri și analize tehnologice oferite de CleanTechnica",
+    "rezumat": "Platforma publică rapoarte detaliate despre mobilitatea electrică și infrastructura de încărcare. Conținutul include informații utile despre biciclete electrice și accesorii auto.",
+    "sursa": "CleanTechnica",
+    "regiune": "INT",
+    "link": "https://cleantechnica.com/cleantechnica-reports-guides",
+    "imagine": "https://cleantechnica.com/wp-content/uploads/2025/04/thenewlogisticsthumbnail.png",
+    "data": "2026-12-11T11:52:17Z"
+  },
+  {
+    "titlu": "Reguli noi privind protecția consumatorilor vulnerabili la energie",
+    "rezumat": "Parlamentul a aprobat în primă lectură un proiect care limitează deconectarea familiilor cu compensații în sezonul rece. Măsura se aplică în funcție de respectarea anumitor condiții de plată a datoriilor.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/117560de135998ef/ce-datorii-la-facturi-pot-avea-familiile-care-primesc-compensatii-fara-sa-fie-deconectate-de-la-servicii-iarna-parlamentul-a-votat-proiectul-in-prima-lectura.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261211131244/f8d457eac700a4bd998e3027360f7f5d0094aae2af160463777c4840743f3bc3.png",
+    "data": "2026-12-11T11:52:17Z"
+  },
+  {
+    "titlu": "Schimbări politice majore la conducerea Israelului",
+    "rezumat": "Gadi Eisenkot este aproape de preluarea funcției de prim-ministru după formarea unei noi coaliții. Noua alianță politică din Knesset ar putea pune capăt guvernării lui Benjamin Netanyahu.",
+    "sursa": "Channel 4 News",
+    "regiune": "INT",
+    "link": "https://www.channel4.com/news/will-a-new-government-in-israel-turn-a-corner-or-destabilise-the-country",
+    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/ISRAEL-KERMANI-vtr_frame_1489.jpeg",
+    "data": "2026-12-11T11:52:17Z"
+  },
+  {
     "titlu": "Decizii politice și strategice majore pe agenda europeană de la Bruxelles",
     "rezumat": "Analiză detaliată asupra mișcărilor politice și a politicilor europene care vor contura viitorul agendei comunitare la Bruxelles.",
     "sursa": "Politico Europe",
@@ -96,15 +231,6 @@
     "regiune": "MD",
     "link": "https://diez.md/tot-ce-trebuie-sa-stii-despre-admiterea-2026",
     "imagine": "https://diez.md/wp-content/uploads/2026/07/admitere.jpg",
-    "data": "2026-12-11T11:42:15Z"
-  },
-  {
-    "titlu": "Economia Marii Britanii a stagnat din cauza scăderii vânzărilor auto",
-    "rezumat": "Economia britanică nu a înregistrat nicio creștere în octombrie, pe fondul reducerii vânzărilor de mașini. Datele vin cu puțin timp înaintea noii decizii a Băncii Angliei privind dobânzile.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/11/uk-economy-fails-to-grow-as-car-sales-fall-back-and-bank-of-england-weighs-another-rate-hi",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/02/63/1200x675_cmsv2_aab9a3e2-ce42-5a52-a721-160ba56fe018-10030263.jpg",
     "data": "2026-12-11T11:42:15Z"
   },
   {
@@ -6172,131 +6298,5 @@
     "link": "https://www.bursa.ro/ziar-prima-pagina/2026",
     "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
     "data": "2026-12-10T21:35:47Z"
-  },
-  {
-    "titlu": "Structuri bizare descoperite la marginea Sistemului Solar",
-    "rezumat": "Satelitul IMAP al NASA a identificat formațiuni stranii la granița sistemului nostru solar după doar șase luni de cartografiere. Descoperirea reprezintă o premieră absolută pentru comunitatea științifică.",
-    "sursa": "New Scientist",
-    "regiune": "INT",
-    "link": "https://www.newscientist.com/article/2603644-astronomers-have-found-something-weird-at-the-edge-of-our-solar-system",
-    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323641677.jpg",
-    "data": "2026-12-10T21:35:47Z"
-  },
-  {
-    "titlu": "Noi reglementări pentru confiscarea averilor ilegale aprobate în Parlament",
-    "rezumat": "Deputații au votat extinderea mecanismelor juridice de recuperare a bunurilor dobândite prin infracțiuni. Noua legislație oferă instrumente suplimentare autorităților pentru combaterea criminalității.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/social/parlamentul-a-aprobat-noi-reguli-privind-confiscarea-bunurilor-obtinute-pe-cale-infractionala",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/1e6162c68d2f7c720b31a6a737752d1f.jpg",
-    "data": "2026-12-10T21:35:47Z"
-  },
-  {
-    "titlu": "Strategia gigantului retail care controlează Mega Image și Profi",
-    "rezumat": "Grupul Ahold Delhaize a reunit operațiunile Mega Image, Profi și Shop&Go sub o singură entitate în România. Brandul Shop&Go va funcționa independent, beneficiind de propria echipă de conducere și o strategie dedicată.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/cum-functioneaza-gigantul-cu-peste-2-700-de-magazine-in-romania-ce-spune-xavier-piesvaux-ceo-ul-ahold-delhaize-romania-despre-mega-image-profi-si-shopgomega-image_1003563.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/mega-si-profi.jpg",
-    "data": "2026-12-10T21:25:38Z"
-  },
-  {
-    "titlu": "Probleme majore pentru FC Zimbru după decizia TAS",
-    "rezumat": "Clubul Zimbru riscă să dispară după ce Tribunalul de Arbitraj Sportiv a dispus plata unor despăgubiri de peste un milion de euro în cazul fotbalistului Donni van Iperen.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/zimbru-trebuie-sa-achite-peste-1-milion",
-    "imagine": "https://moldfootball.com/upfiles/info_line/c34b94bb35acde7ed0df9248338bc79d37797782.jpg",
-    "data": "2026-12-10T21:25:38Z"
-  },
-  {
-    "titlu": "Universitatea Craiova s-a calificat în primăvara europeană",
-    "rezumat": "Gruparea din Bănie și-a asigurat prezența în play-off-ul optimilor Conference League. Aceasta după o victorie categorică, scor 3-0, pe terenul celor de la Kairat Almaty.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/conference-league/ce-a-facut-fc-copenhaga-inainte-de-duelul-cu-universitatea-craiova-din-conference-league.html",
-    "imagine": "https://www.sport.ro/img/2026/12/10/210248/imago1087016619h.jpg?fm=jpg&q=80&fit=crop&crop=5056%2C2844%2C0%2C211&w=1280",
-    "data": "2026-12-10T21:25:38Z"
-  },
-  {
-    "titlu": "Ursula von der Leyen exclude un al treilea mandat la Comisia Europeană",
-    "rezumat": "Ursula von der Leyen a confirmat că nu va candida pentru un nou mandat în fruntea Comisiei Europene. Ea a preluat conducerea instituției în 2019 și a început al doilea mandat de cinci ani în 2024.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/10/von-der-leyen-says-she-will-not-seek-re-election-as-european-commission-president",
-    "imagine": "https://images.euronews.com/articles/stories/10/00/25/39/1200x675_cmsv2_b6a51226-14f9-541e-8c88-4828b53c21fd-10002539.jpg",
-    "data": "2026-12-10T21:25:38Z"
-  },
-  {
-    "titlu": "Mesaj de felicitare pentru noul premier israelian din partea oficialilor",
-    "rezumat": "Premierul a transmis un mesaj de felicitare pe rețelele sociale adresat noului prim-ministru al Israelului, Gadi Eisenkot. Anunțul a fost făcut public joi seară.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/mapamond/luca-niculescu-i-a-transmis-un-mesaj-de-felicitare-noului-premier-israelian-gadi-eisenkot-4074697",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjEyJTJGMzAwNzE1MV8zMDA3/MTUxX0lEMTk1NDkzLUlOUVVBTS1QSE9U/T1MtR0VPUkdFLUNBTElOLmpwZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTBlMTE5/YzMwYTBlZjI1ZWQ4N2M3NTRiZTVlNDc4YTY4.thumb.jpg",
-    "data": "2026-12-10T21:25:38Z"
-  },
-  {
-    "titlu": "Ambasada Rusiei neagă acuzațiile legate de Marea Britanie printr-o postare neobișnuită",
-    "rezumat": "Reprezentanța diplomatică a Rusiei a respins afirmațiile formulate referitoare la poziția Moscovei față de Regatul Unit. Reacțiile online au readus în discuție incidentul otrăvirilor cu Novichok de la Salisbury.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/russia-meme-zelensky-ukraine-b3099790.html",
-    "imagine": "https://static.independent.co.uk/2026/12/09/17/2026-12-09T113728Z_1556580390_RC2B4PA18PRN_RTRMADP_3_RUSSIA-PUTIN-AWARDS.JPG?trim=0,11,0,11&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-10T21:25:38Z"
-  },
-  {
-    "titlu": "Ascensiunea lui Alexandria Ocasio-Cortez spre Senatul SUA",
-    "rezumat": "La opt ani după ce lucra ca chelneriță, politicianul american își lansează candidatura pentru un loc în Senat. Aceasta reprezintă un parcurs neconvențional în politica națională.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/aoc-alexandria-ocasio-cortez-career-timeline-photos",
-    "imagine": "https://i.insider.com/6b1a4c0cefeedefff8b7b3e2?width=1200&format=jpeg",
-    "data": "2026-12-10T21:25:38Z"
-  },
-  {
-    "titlu": "Acord în UE pentru implementarea monedei euro digitale",
-    "rezumat": "Oficialii europeni au ajuns la o înțelegere privind moneda euro digitală pentru a diminua dependența de sistemele de plată americane. Măsura vizează limitarea dominației unor giganți precum Visa, Mastercard sau Apple Pay.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/acord-istoric-in-ue-pentru-moneda-euro-digitala-cum-vrea-europa-sa-reduca-depende",
-    "imagine": "https://www.datocms-assets.com/43475/1796902374-simbolul-monedei-euro.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-10T21:25:38Z"
-  },
-  {
-    "titlu": "Concerte live și sesiuni intime la sediul NPR",
-    "rezumat": "Platforma oferă înregistrări audio cu spectacole live restrânse. Acestea sunt realizate direct în studiourile centrale ale instituției.",
-    "sursa": "NPR World",
-    "regiune": "INT",
-    "link": "https://www.npr.org/series/tiny-desk-concerts",
-    "imagine": "https://media.npr.org/assets/img/2022/05/17/anderson-paak-cameron-robert_wide-32fd4ecbeed13f772abb2758f1b238d2ef3316d2.jpeg?s=1400&c=85&f=webp",
-    "data": "2026-12-10T21:25:38Z"
-  },
-  {
-    "titlu": "Prognoza meteo pentru perioada 11–17 decembrie în Republica Moldova",
-    "rezumat": "Meteorologii anunță o săptămână cu temperaturi scăzute pe timpul nopții. În schimb, pe parcursul zilei vremea va fi mai blândă.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/prognoza-meteo-pentru-1117-decembrie-nopti-reci-si-zile-mai-blande",
-    "imagine": "https://www.ziarulnational.md/getimages/1050x700x2/large/6b1b0719a132b_43_s.webp",
-    "data": "2026-12-10T21:25:38Z"
-  },
-  {
-    "titlu": "Igor Zubcu rămâne în arest preventiv pentru încă 30 de zile",
-    "rezumat": "Președintele Confederației Naționale a Sindicatelor din Moldova va continua să fie plasat în detenție preventivă. Decizia a fost pronunțată de magistrații Judecătoriei Chișinău, la solicitarea procurorilor anticorupție.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/arestul-preventiv-al-presedintelui-cnsm-prelungit-cu-inca-30-de-zile",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/igor-zubcu.jpg",
-    "data": "2026-12-10T21:25:38Z"
-  },
-  {
-    "titlu": "Guvernul român salută numirea noului premier al Israelului",
-    "rezumat": "Premierul a transmis un mesaj oficial de felicitare noului șef al executivului israelian, Gadi Eisenkot. Anunțul a fost făcut prin intermediul rețelelor de socializare.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/luca-niculescu-mesaj-de-felicitare-pentru-noul-premier-al-israelului-1922400410002026122323046906",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23046906/1/luca-niculescu1.jpg?width=640",
-    "data": "2026-12-10T21:25:38Z"
   }
 ]
