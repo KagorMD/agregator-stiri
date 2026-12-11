@@ -1,20 +1,101 @@
 [
   {
+    "titlu": "Posibilă descoperire a primelor exoluni din spațiul cosmic",
+    "rezumat": "Cercetătorii ar fi identificat primele exoluni, însă natura sistemului stelar în care se află planeta gazdă rămâne incertă. Existența acestor corpuri cerești nu a fost încă pe deplin confirmată.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image.jpeg",
+    "data": "2026-12-11T16:12:20Z"
+  },
+  {
+    "titlu": "Schimbări politice în Indonezia: Amran Sulaiman devine vicepreședinte",
+    "rezumat": "Ministrul Agriculturii, Amran Sulaiman, îl înlocuiește pe Gibran în funcția de vicepreședinte. Măsura vine în contextul unei anchete privind un presupus complot împotriva administrației președintelui Prabowo.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1bff74841f-1796996980.jpg?resize=1920%2C1440",
+    "data": "2026-12-11T16:12:20Z"
+  },
+  {
+    "titlu": "Parlamentul Republicii Moldova aliniază politicile agricole la normele europene",
+    "rezumat": "Legislativul de la Chișinău a votat pentru armonizarea legislației naționale din sectorul agricol cu standardele Uniunii Europene. Inițiativa face parte din procesul de integrare europeană a țării.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/parlamentul-aproba-armonizarea-gestionarii-politicii-agricole-cu-normele-ue",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b1c137ea7f3d_55701214917_f4a4ccf9da_o.webp",
+    "data": "2026-12-11T16:12:20Z"
+  },
+  {
+    "titlu": "Energocom răspunde nemulțumirilor privind facturile mari la gaze",
+    "rezumat": "Compania Energocom precizează că nu are atribuții în stabilirea consumului indicat în facturile consumatorilor. Reacția vine după valul de critici stârnit de creșterea sumelor de plată.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/facturile-la-gaze-au-provocat-nemultumiri-energocom-vine-cu-explicatii",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/energocom.jpg",
+    "data": "2026-12-11T16:12:20Z"
+  },
+  {
+    "titlu": "Poliția a confiscat sute de colete cu articole pirotehnice ilegale",
+    "rezumat": "Polițiștii au declanșat operațiunea „Petarda” și au interceptat peste 600 de colete cu artificii comandate online. Percheziții simultane au avut loc în mai multe județe și în București.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/operatiunea-petarda-politistii-au-oprit-de-la-livrare-peste-600-de-colete-cu-petarde-si-artificii-comandate-online.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/11/155312/politia-17.png?fm=jpg&q=80&fit=crop&crop=1569%2C882%2C55%2C0&watermark=og&w=1280",
+    "data": "2026-12-11T16:12:20Z"
+  },
+  {
+    "titlu": "Tensiuni în coaliție: Sorin Grindeanu îl critică dur pe Ilie Bolojan",
+    "rezumat": "Președintele PSD, Sorin Grindeanu, l-a acuzat pe Ilie Bolojan de lașitate, după ce acesta a contestat numirea lui Cristian Bușoi la Ministerul Energiei. Schimbul de replici a avut loc în mediul online.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/stirile-zilei/sorin-grindeanu-ii-raspunde-lui-bolojan-pe-tema-numirii-de-la-ministerul-energiei-lasitate-si-fuga-de-responsabilitate-23858409",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8175222-mediafax_foto-emanuel_titus_iliesi-1-scaled.jpg",
+    "data": "2026-12-11T16:12:20Z"
+  },
+  {
+    "titlu": "Un nou parc industrial de mari dimensiuni va fi construit în România",
+    "rezumat": "Un proiect industrial întins pe 180 de hectare urmează să fie dezvoltat lângă un mare oraș din România. Acesta va deveni cel mai vast parc industrial realizat de o autoritate publică din țară.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/gigantul-industrial-care-va-aparea-langa-un-mare-2578403.html",
+    "imagine": "https://cdn.adh.reperio.news/image-0/0c78b485-732e-45fd-915d-aeac4315b39d/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-11T16:12:20Z"
+  },
+  {
+    "titlu": "Alexandru Golban: „Chiar dacă eram criticat, am luptat pentru visul meu”",
+    "rezumat": "Fostul atacant al naționalei Moldovei, Alexandru Golban, a oferit un interviu sincer despre provocările carierei sale. Jucătorul a vorbit despre perseverența necesară pentru a depăși criticile primite.",
+    "sursa": "Moldfootball",
+    "regiune": "MD",
+    "link": "https://moldfootball.com/ru/news/aleksandr-golban-dazhe-kogda-ia-zabival",
+    "imagine": "https://moldfootball.com/upfiles/info_line/fca295df00bc385d85bc51b19c60770374714435.jpg",
+    "data": "2026-12-11T16:12:20Z"
+  },
+  {
+    "titlu": "SUA ar fi propus liderilor cubanezi exilul pentru a evita o invazie",
+    "rezumat": "Potrivit New York Times, Washingtonul a exercitat presiuni asupra regimului de la Havana pentru a se exila în Turcia. Oferta ar fi fost însoțită de amenințarea unei intervenții militare similare celei din Venezuela.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/washingtonul-le-a-cerut-liderilor-comunisti-cubanezi-sa-se-exileze-in-turcia-sub-amenintarea-unei-invazii-surse-nyt_1004259.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Raul-Castro.jpg",
+    "data": "2026-12-11T16:12:20Z"
+  },
+  {
+    "titlu": "Masacru în Zaporojie: 25 de morți în urma unui atac rusesc",
+    "rezumat": "Un autobuz a fost lovit de forțele ruse în timpul unui atac masiv cu rachete și drone asupra Ucrainei. Președintele Zelenski a condamnat ferm actul, numindu-l un gest de sălbăticie.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/25-de-oameni-ucisi-dupa-ce-rusii-au-bombardat-un-autobuz-in-zaporojie-zelenski-ab",
+    "imagine": "https://www.datocms-assets.com/43475/1797002281-autobuz-bombardat.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-11T16:12:20Z"
+  },
+  {
     "titlu": "Tăieri ilegale de pădure la Orhei: Patru bărbați sunt cercetați penal",
     "rezumat": "Polițiștii din Orhei au identificat patru bărbați suspectați că au tăiat și sustras ilegal zeci de arbori din apropierea localității Hîjdieni. Pagubele aduse fondului forestier depășesc suma de 200.000 de lei.",
     "sursa": "UNIMEDIA",
     "regiune": "MD",
     "link": "https://unimedia.info/ro/news/767067518e77bb2d/foto-au-pus-la-pamant-zeci-de-arbori-pentru-lemne-patru-barbati-prinsi-de-politistii-din-orhei-dupa-ce-ar-fi-taiat-ilegal-salcami-si-pini-de-peste-216-000-de-lei.html",
     "imagine": "https://media.unimedia.info/unimedia/20261211171232/cc010c17473b186dde38173fe1ddf59acc13ec89232eb581c18f0d842251b070.png",
-    "data": "2026-12-11T16:02:07Z"
-  },
-  {
-    "titlu": "Republica Moldova își asumă reducerea emisiilor poluante cu peste un sfert",
-    "rezumat": "Parlamentul de la Chișinău a aprobat noi angajamente internaționale pentru reducerea emisiilor generate de industrie, transport și sectorul energetic. Autoritățile vor întări monitorizarea calității aerului, iar agenții economici vor fi obligați să investească în tehnologii ecologice.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92451/mai-putine-emisii-poluante-parlamentul-aproba-noi-angajamente-internationale",
-    "imagine": "https://storage.moldova1.md/images/8bf1dc3d-ebed-4028-a18e-19251c9d43a5.jpg",
     "data": "2026-12-11T16:02:07Z"
   },
   {
@@ -6216,87 +6297,6 @@
     "regiune": "MD",
     "link": "https://realitatea.md/gheorghe-hajder-invitat-la-realitatea-te-priveste-cu-valentina-ursu",
     "imagine": "https://realitatea.md/wp-content/uploads/2026/12/realitatea-te-priveste-cover.png",
-    "data": "2026-12-11T07:42:11Z"
-  },
-  {
-    "titlu": "Tensiunile politice din Spania blochează negocierile privind bugetul UE",
-    "rezumat": "Disputele politice de la Madrid au compromis discuțiile pe marginea bugetului Uniunii Europene. Între timp, Muntenegru întâmpină dificultăți în privința drepturilor de vot pe drumul aderării.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/11/caught-up-in-the-spanish-paella-madrids-politics-wreck-eu-budget-talks",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/91/59/1200x675_cmsv2_a3090065-651f-59d6-abb8-19d3a9926593-10029159.jpg",
-    "data": "2026-12-11T07:42:11Z"
-  },
-  {
-    "titlu": "Focuri de armă și urmărire în Vâlcea după un furt auto",
-    "rezumat": "Polițiștii din Vâlcea au tras cu arma pentru a prinde doi bărbați din Sălaj care au furat o mașină din Golești. Suspecții au refuzat să oprească la semnale și au provocat un accident rutier.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/evenimente/politistii-din-valcea-au-tras-focuri-de-arma-pentru-a-prinde-doi-barbati-care-au-furat-o-masina-si-au-facut-accident-cu-ea-4074943",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNCUyRjI5JTJGMjcwMzQwN18yNzAz/NDA3X3BvbGl0aXN0LmpwZyZ3PTEyMDAm/aD02MzAmemM9MSZoYXNoPWNhYjdiOTY3ZThiNWYyZWVkZWRjMDMxZTU3ZjM4Y2Ew.thumb.jpg",
-    "data": "2026-12-11T07:42:11Z"
-  },
-  {
-    "titlu": "Rapperul rus Morgenshtern s-a căsătorit pentru a doua oară, în Israel",
-    "rezumat": "Artistul în vârstă de 28 de ani s-a căsătorit cu Gabriela Nirel Marcus, fiica unui rabin. Nunta a respectat tradițiile evreiești, cu reguli stricte și invitați separați pe sexe.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/1adbdddaab8a5b19/foto-video-morgenshtern-s-a-insurat-pentru-a-doua-oara-nunta-cu-reguli-stricte-in-israel-femeile-si-barbatii-au-petrecut-separat-iar-socrul-rapperului-a-oficiat-ceremonia.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261211091232/0f26446643dc5f9b2def8bf659476bc3891457c9f5b7498cfe20bdaf07edab29.png",
-    "data": "2026-12-11T07:42:11Z"
-  },
-  {
-    "titlu": "Anthropic avertizează asupra riscurilor crescute în cercetarea AI",
-    "rezumat": "Compania Anthropic și-a revizuit evaluarea privind pericolele legate de cercetarea automatizată în inteligența artificială. Reprezentanții acesteia admit că riscurile nu mai pot fi considerate scăzute.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/inteligenta-artificiala/anthropic-reevalueaza-riscurile-cercetarii-automatizate-in-ai-nu-mai-putem-afirma-cu-incredere-ca-riscul-este-scazut-19291174",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/03/Anthropic-Claude.jpeg",
-    "data": "2026-12-11T07:42:11Z"
-  },
-  {
-    "titlu": "Ioan Aurel Pop apără dezbaterea privind denumirea localității Balvanyos",
-    "rezumat": "Fostul președinte al Academiei Române susține că exprimarea unei opinii despre denumirea localității nu este condamnabilă. Reacția vine după ce s-a clarificat că nu a existat o poziție oficială a instituției pe această temă.",
-    "sursa": "PressOne",
-    "regiune": "RO",
-    "link": "https://pressone.ro/balvanyos-sau-balvanis-raspunsul-fostului-presedinte-al-academiei-romane-ioan-aurel-pop-nu-poate-un-cetatean-exprima-o-opinie",
-    "imagine": "https://img.pressone.ro/XqwA-zUg2J7rGW4mSPVCa88egTs=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F09120137%2FID119479-INQUAM-PHOTOS-SABIN-CIRSTOVEANU.jpg",
-    "data": "2026-12-11T07:42:11Z"
-  },
-  {
-    "titlu": "Universitatea Craiova s-a calificat în primăvara europeană în Conference League",
-    "rezumat": "Gruparea din Bănie și-a asigurat prezența în fazele eliminatorii ale competiției europene. Aceasta a obținut calificarea după o victorie categorică, scor 3-0, în fața formației Kairat Almaty.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/conference-league/mesaj-clar-de-la-craiova-dupa-3-0-cu-kairat-nu-putem-spune-ca-suntem-in-primavara-europeana.html",
-    "imagine": "https://www.sport.ro/img/2026/12/11/073000/kairat-almaty-universitatea-craiova-uefa-conference-league-10122026.jpg?fm=jpg&q=80&fit=crop&crop=3454%2C1943%2C0%2C243&w=1280",
-    "data": "2026-12-11T07:42:11Z"
-  },
-  {
-    "titlu": "Noi atacuri rusești cu rachete și drone au lovit Kievul și alte orașe",
-    "rezumat": "Bombardamentele nocturne din Ucraina s-au soldat cu șase morți și numeroase pagube materiale. O infrastructură rutieră importantă din capitală a fost lovită într-o nouă încercare de a afecta transportul.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/rusia-loveste-din-nou-un-pod-la-kiev-intr-unul-din-atacurile-nocturne-soldate-cu-morti-raniti-si-distrugeri/33917652.html",
-    "imagine": "https://gdb.rferl.org/D9FD4BBA-E3EC-4E4D-963C-511BD27DFF36.jpg",
-    "data": "2026-12-11T07:42:11Z"
-  },
-  {
-    "titlu": "Trafic de camioane suspendat temporar la punctele de trecere cu România",
-    "rezumat": "Trecerea camioanelor spre România prin vama Giurgiulești–Galați a fost oprită temporar din cauza unor probleme informatice pe partea română. Formalitățile pe sensul de intrare în Republica Moldova se desfășoară normal.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/traficul-camioanelor-spre-romania-suspendat-temporar-la-giurgiulesti-galati",
-    "imagine": "https://bani.md/wp-content/uploads/2026/08/camioane.jpg",
-    "data": "2026-12-11T07:42:11Z"
-  },
-  {
-    "titlu": "Șeful Fatih Birol avertizează asupra dependenței de importurile de combustibili fosili",
-    "rezumat": "Directorul executiv al AIE compară căutarea unor noi surse de combustibili fosili cu sindromul Stockholm. El recomandă statelor să se orienteze către energie proprie și electrificare.",
-    "sursa": "Carbon Brief",
-    "regiune": "INT",
-    "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
-    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/12/54565210351_50759cd95c_o-1.jpg",
     "data": "2026-12-11T07:42:11Z"
   }
 ]
