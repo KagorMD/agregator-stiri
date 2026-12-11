@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Oportunitățile României prin noul pachet european de suveranitate tehnologică",
+    "rezumat": "Noua inițiativă a Uniunii Europene vizează consolidarea autonomiei în domenii cheie precum inteligența artificială, cloud computing și producția de semiconductori. Analiza explică modul în care companiile românești pot profita de aceste fonduri și direcții strategice.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/pachetul-european-pentru-suveranitate-tehnologica-ce-oportunitati-reale-poate-aduce-romaniei",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Pachetul_european_pentru_suveranitate_tehnologica.jpg",
+    "data": "2026-12-11T04:05:37Z"
+  },
+  {
+    "titlu": "Finlanda va testa boilere nucleare pentru încălzirea orașului Helsinki",
+    "rezumat": "Capitala Finlandei analizează amplasarea unor sisteme de încălzire și cogenerare pe bază de energie nucleară în zone urbane. Proiectul urmărește asigurarea termică pe parcursul iernilor geroase prin tehnologii inovatoare și cu emisii reduse.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/finland-small-modular-nuclear-reactors",
+    "imagine": "https://spectrum.ieee.org/media-library/pulled-back-view-of-a-coal-power-plant-facility-during-winter.jpg?id=68858723&width=1200&height=600&coordinates=0%2C511%2C0%2C739",
+    "data": "2026-12-11T04:05:37Z"
+  },
+  {
+    "titlu": "Bilanțul Europa Liberă România după șapte ani de investigații",
+    "rezumat": "Publicația marchează un bilanț de peste 52.000 de materiale dedicate modului în care sunt cheltuite fondurile publice. Anchetele au urmărit performanța instituțiilor statului și cazurile în care acestea au eșuat în fața cetățenilor.",
+    "sursa": "Europa Liberă România",
+    "regiune": "RO",
+    "link": "https://romania.europalibera.org/a/restul-e-arhiva-52-341-de-motive-sa-cititi-ce-ramane-dupa-europa-libera-romania/33713552.html",
+    "imagine": "https://gdb.rferl.org/beebbf3d-9a2e-493d-441a-08de3c92853e_w1200_h630.jpg",
+    "data": "2026-12-11T04:05:37Z"
+  },
+  {
     "titlu": "Sărbătoare la Tel Aviv după demiterea lui Benjamin Netanyahu",
     "rezumat": "Sute de israelieni au ieșit pe străzile din Tel Aviv pentru a sărbători plecarea de la putere a premierului Benjamin Netanyahu. Protestatarii au dansat și au deschis șampanie, manifestându-și bucuria prin muzică și îmbrățișări.",
     "sursa": "News.ro",
@@ -6271,32 +6298,5 @@
     "link": "https://spotmedia.ro/stiri/eveniment/axios-a-aflat-cine-era-in-misteriosul-avion-al-guvernului-sua-care-a-aterizat-la-moscova",
     "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/Kash-Patel.jpg",
     "data": "2026-12-10T15:22:24Z"
-  },
-  {
-    "titlu": "Uniunea Europeană pregătește lansarea euro digital până în 2029",
-    "rezumat": "UE a aprobat un acord pentru crearea monedei euro digitale, un proiect menit să reducă dependența de sistemele de plată americane. Noua monedă electronică ar putea fi lansată pe piață în anul 2029.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/europa-s-a-razvratit-impotriva-gigantilor-americani-ai-platilor-si-a-anuntat-euro-digital-din-2029",
-    "imagine": "https://bani.md/wp-content/uploads/2026/01/euro-1.jpg",
-    "data": "2026-12-10T15:12:55Z"
-  },
-  {
-    "titlu": "Maldive se pregătește pentru primul ciclon din istoria recentă",
-    "rezumat": "Ciclonul Kaani se îndreaptă spre arhipelagul Maldive, determinând autoritățile să suspende sporturile nautice și să închidă școlile. Meteorologii avertizează că este prima furtună de acest fel care lovește direct insulele din 1878.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/ed23f6b7eb89c81f/ai-planificata-o-vacanta-in-maldive-sau-te-afli-deja-acolo-insulele-se-pregatesc-pentru-primul-ciclon-istoric-din-ultimii-aproape-150-de-ani-scolile-au-fost-inchise.html?utm_source=Site%20Widgets&utm_medium=Last%20News%20Widget&utm_campaign=Last%20News%20Widget",
-    "imagine": "https://media.unimedia.info/unimedia/20261210161244/f115358c8fd07f8497e7208779a9d5382ea5ba51ed7b006651e886d67bcba007.png",
-    "data": "2026-12-10T15:12:55Z"
-  },
-  {
-    "titlu": "Incendiul din cartierul Poșta Veche a fost stins după 30 de ore",
-    "rezumat": "Flăcările de la depozitul din Chișinău au fost lichidate complet după o intervenție continuă de o zi și jumătate. Autoritățile au mobilizat zeci de echipaje, iar calitatea aerului a fost afectată pe o rază de trei kilometri.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92364/incendiul-de-la-posta-veche-a-fost-lichidat-dupa-30-de-ore-de-interventie-continua-calitatea-aerului-afectata-pe-o-raza-de-pana-la-trei-kilometri",
-    "imagine": "https://storage.moldova1.md/images/8b7d57f3-c2e1-4553-b142-188d5f6427e3.jpg",
-    "data": "2026-12-10T15:12:55Z"
   }
 ]
