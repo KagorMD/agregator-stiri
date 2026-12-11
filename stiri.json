@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Stoianoglo a fost învestit în funcția de bașcan la Comrat",
+    "rezumat": "Alexandr Stoianoglo a fost învestit oficial în funcția de bașcan al Găgăuziei în cadrul unei ceremonii organizate la Comrat. La eveniment au participat ambasadorii Uniunii Europene, ai Rusiei și ai Turciei, alături de alți oficiali.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/video-ambasadorii-ue-si-rusiei-prezenti-la-comrat-la-investirea-lui-alexandr-stoianoglo-in-functia-de-bascan",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/11-1.jpg",
+    "data": "2026-12-11T12:02:12Z"
+  },
+  {
+    "titlu": "Maimuțica devenit virală după ce a adoptat un pluș a murit la un an",
+    "rezumat": "Maimuța Punch, care a impresionat internetul după ce s-a atașat profund de o jucărie de pluș în urma abandonului matern, a murit la vârsta de doar un an.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/japan/punch-the-monkey-dead-zoo-b3100940.html",
+    "imagine": "https://static.independent.co.uk/2026/05/18/08/2266656722..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-11T12:02:12Z"
+  },
+  {
+    "titlu": "Vârstnicii din Japonia își găsesc alinare în compania roboților",
+    "rezumat": "Confruntați cu o populație în curs rapid de îmbătrânire, unii vârstnici din Japonia apelează la o metodă inedită de socializare. Aceștia încep să trateze roboții de companie ca pe propriii copii.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/curiozitati/in-japonia-varstnicii-isi-trateaza-robotii-ca-pe-niste-copii-19291182",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/01/A-sleek-robotic-hand.jpg",
+    "data": "2026-12-11T12:02:12Z"
+  },
+  {
+    "titlu": "Amendă uriașă pentru toaletarea defectuoasă a copacilor din Capitală",
+    "rezumat": "Primăria Capitalei a sancționat cu 130.000 de lei firma responsabilă pentru tăierea necorespunzătoare a celor 26 de arbori de pe Bulevardul Regina Elisabeta.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/firma-care-a-ciopartit-26-de-copaci-de-pe-bulevardul-regina-elisabeta-din-capitala-amendata-cu-130-000-de-lei.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/11/111839/936505202-1172079291962164-5769942301708999084-n.jpg?fm=jpg&q=80&fit=crop&crop=2048%2C1152%2C0%2C48&watermark=og&w=1280",
+    "data": "2026-12-11T12:02:12Z"
+  },
+  {
+    "titlu": "Cele mai performante telefoane Android lansate pe piață",
+    "rezumat": "Au fost testate cele mai noi modele de smartphone-uri Android, de la dispozitive pliabile precum Samsung Galaxy Z Fold 8, până la seria Google Pixel 11. Analiza evidențiază punctele forte ale fiecărui model în parte.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/article/best-android-phone",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc00095_96f630.jpg",
+    "data": "2026-12-11T12:02:12Z"
+  },
+  {
+    "titlu": "Campanie dedicată sănătății celor dragi lansată de sărbători",
+    "rezumat": "Cu ocazia Sărbătorilor de Iarnă, Farmacia Familiei a pus pe oricare „Bonus pentru sănătate”, un proiect care subliniază importanța îngrijirii medicale pentru cei apropiați. Inițiativa vine în sprijinul persoanelor care urmează scheme de tratament pe termen lung.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/b899ecad8d6b6888/de-sarbatori-cel-mai-valoros-dar-ramane-sanatatea-celor-dragi-farmacia-familiei-a-lansat-proiectul-bonus-pentru-sanatate.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261210111224/492deca3-c92a-4a2a-afc0-561fbc268985.png",
+    "data": "2026-12-11T12:02:12Z"
+  },
+  {
+    "titlu": "Anomalii misterioase descoperite la marginea sistemului solar",
+    "rezumat": "Satelitul IMAP al NASA a identificat structuri stranii și difuze la periferia sistemului solar, la doar șase luni de la începerea misiunii de cartografiere. Este pentru prima dată când astronomii observă asemenea fenomene în acea zonă.",
+    "sursa": "New Scientist",
+    "regiune": "INT",
+    "link": "https://www.newscientist.com/article/2603644-astronomers-have-found-something-weird-at-the-edge-of-our-solar-system",
+    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323641677.jpg",
+    "data": "2026-12-11T12:02:12Z"
+  },
+  {
+    "titlu": "Vulnerabilitate critică în Windows exploatată masiv de hackeri",
+    "rezumat": "Mii de organizații din întreaga lume au fost vizate de atacuri cibernetice care folosesc exploit-uri NemesIIS. O mulțime de victime ar putea fi însă în necunoștință de cauză privind compromiterea sistemelor.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
+    "data": "2026-12-11T12:02:12Z"
+  },
+  {
+    "titlu": "Ministerul Sănătății suplimentează locurile la examenul de rezidențiat",
+    "rezumat": "Ministrul Sănătății, Alexandru Rogobete, a anunțat adăugarea a 823 de locuri noi pentru rezidențiat, axate în principal pe medicina de familie și de urgență. Totodată, transferurile vor fi permise încă din primul an de studiu.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/823-de-locuri-noi-la-rezidentiat-anunta-ministrul-sanatatii-transferurile-permise-din-primul-an-21087921",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/whatsapp-image-2026-12-11-at-12-09-03-1-e1796986254787.jpeg",
+    "data": "2026-12-11T12:02:12Z"
+  },
+  {
+    "titlu": "Situația alarmantă a abandonului universitar și a subfinanțării",
+    "rezumat": "Rectorul Politehnicii din București, Mihnea Costoiu, a vorbit despre decalajul major dintre România și media europeană în privința absolvenților de studii superioare. În 2025, doar puțin peste 23% dintre tinerii români dețineau o diplomă universitară.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/rectorul-politehnicii-bucuresti-mihnea-costoiu-despre-abandonul-universitar-si-su",
+    "imagine": "https://www.datocms-assets.com/43475/1795706524-costoiu.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-11T12:02:12Z"
+  },
+  {
+    "titlu": "Proiectul privind calcularea concediului în zile lucrătoare, votat în primul tur",
+    "rezumat": "Un nou proiect legislativ care prevede ca perioada de concediu anual să fie calculată exclusiv în zile lucrătoare a trecut de prima lectură în parlament.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/concediul-anual-va-fi-calculat-in-zile-lucratoare-proiectul-a-trecut-de-prima-lectura",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b1bcae6d671a_6b1bc3ce46a93_1500x0__1_.webp",
+    "data": "2026-12-11T12:02:12Z"
+  },
+  {
+    "titlu": "Concerte live și intime în cadrul seriei Tiny Desk",
+    "rezumat": "Platforma NPR Music găzduiește sesiuni muzicale live de o deosebită intimitate, înregistrate chiar la sediul central al instituției.",
+    "sursa": "NPR World",
+    "regiune": "INT",
+    "link": "https://www.npr.org/series/tiny-desk-concerts",
+    "imagine": "https://media.npr.org/assets/img/2022/05/17/anderson-paak-cameron-robert_wide-32fd4ecbeed13f772abb2758f1b238d2ef3316d2.jpeg?s=1400&c=85&f=webp",
+    "data": "2026-12-11T12:02:12Z"
+  },
+  {
+    "titlu": "Măsuri de protecție împotriva deconectărilor pentru beneficiarii de compensații",
+    "rezumat": "Gospodăriile vulnerabile care primesc ajutoare la energie vor fi ferite de deconectări în sezonul rece, dacă achită cel puțin jumătate din factura curentă și se încadrează în limitele stabilite. Proiectul a primit votul în primă lectură în parlament.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/gospodariile-care-primesc-compensatii-la-energie-vor-fi-protejate-de-deconectari-iarna-in-anumite-conditii",
+    "imagine": "https://bani.md/wp-content/uploads/2022/10/compensatii.png",
+    "data": "2026-12-11T12:02:12Z"
+  },
+  {
+    "titlu": "Calvarul navetei zilnice: opt kilometri parcurși în aproape o oră",
+    "rezumat": "Un tânăr de 20 de ani din raionul Orhei pierde zilnic timp prețios în traficul aglomerat spre Capitală. Ambuteiajele cronice îi afectează programul și îi epuizează resursele financiare și energetice.",
+    "sursa": "Știri.md",
+    "regiune": "MD",
+    "link": "https://stiri.md/article/social/opt-kilometri-in-52-de-minute-calvarul-unui-tanar-care-face-naveta-la-chisinau",
+    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/d779b158845e21240b4b04e95cd5ef44.jpg",
+    "data": "2026-12-11T12:02:12Z"
+  },
+  {
+    "titlu": "Premierul israelian va locui temporar într-un hotel din Ierusalim",
+    "rezumat": "După depunerea jurământului, noul prim-ministru al Israelului, Gadi Eisenkot, va sta provizoriu într-un hotel din Ierusalim. Măsura este necesară din cauza lucrărilor de renovare în curs la reședința oficială de pe strada Balfour.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/gadi-eisenkot-va-locui-intr-un-hotel-din-ierusalim-pe-durata-lucrarilor-de-renovare-a-resedintei-prim-ministrului-surse-4075439",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjExJTJGMzEyMjg1Ml8zMTIy/ODUyX0hvdGVsdWwtS2luZy1EYXZpZC1k/aW4tSWVydXNhbGltXy1Gb3RvLVByb2Zp/bWVkaWEuanBnJnc9MTIwMCZoPTYzMCZ6/Yz0xJmhhc2g9ODVkNzA3OTRlZWIxYWJkM2YwNDI5NWJkYmY3OGQ5ODk=.thumb.jpg",
+    "data": "2026-12-11T12:02:12Z"
+  },
+  {
     "titlu": "Cod galben de ninsori și viscol în România",
     "rezumat": "Meteorologii au emis avertizări de vreme severă valabile până duminică seara. Sunt așteptate ninsori, viscol, polei și precipitații mixte în mai multe regiuni.",
     "sursa": "Adevărul",
@@ -6163,140 +6298,5 @@
     "link": "https://www.sport.ro/conference-league/mihai-rotaru-a-facut-anuntul-dupa-3-0-la-almaty-va-pleca-mergem-pe-acest-principiu.html",
     "imagine": "https://www.sport.ro/img/2023/12/29/193753/arbitrul-din-liga-1-taxat-de-mihai-rotaru-cand-o-arbitreaza-el-pe-fcsb-se-stie-deja-rezultatul.jpg?fm=jpg&q=80&fit=crop&crop=1234%2C695%2C0%2C24&w=1280",
     "data": "2026-12-10T21:46:49Z"
-  },
-  {
-    "titlu": "Banca Națională a Moldovei avertizează populația împotriva escrocheriilor",
-    "rezumat": "Reprezentanții BNM au emis un avertisment cu privire la persoanele care sună sau trimit mesaje în numele instituției. Cetățenii sunt sfătuiți să fie vigilenți pentru a-și proteja economiile.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/social/banca-nationala-avertizeaza-asupra-escrocilor-care-se-dau-drept-reprezentanti-ai-institutiei",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/5dc104eef4e80446073e1d65b96a49dd.jpg",
-    "data": "2026-12-10T21:46:49Z"
-  },
-  {
-    "titlu": "Dezbatere aprinsă în comunitățile locale privind Parcul Național Făgăraș",
-    "rezumat": "Proiectul de creare a Parcului Național Făgăraș aduce în discuție atât oportunități de dezvoltare economică, cât și temeri din partea localnicilor. Inițiativa continuă să genereze controverse în rândul comunității.",
-    "sursa": "Green Report",
-    "regiune": "RO",
-    "link": "https://green-report.ro/parcul-national-fagaras-intre-promisiunea-prosperitatii-si-temerile-comunitatilor-locale",
-    "imagine": "https://green-report.ro/wp-content/uploads/2026/07/Dezbatere-Fagaras-Fest-ok.jpg",
-    "data": "2026-12-10T21:46:49Z"
-  },
-  {
-    "titlu": "Liderul USR avertizează asupra riscurilor unui buget bazat pe optimisme fiscale",
-    "rezumat": "Dominic Fritz susține că bugetul pentru anul viitor trebuie dezbătut transparent în Parlament. El se teme că autoritățile vor miza nerealist pe digitalizare și combaterea evaziunii pentru a acoperi deficitul.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/presedintele-usr-avem-asteptarea-fie-buget-serios-onest-tema-mea-vor-umfla-veniturile-vor-preface-digitalizare-combaterea-evaziunii-cresterea-economica-vom-avea-paradis-bugetar-1922400010002026122323046885",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23046885/1/bani-multi.jpg?width=640",
-    "data": "2026-12-10T21:46:49Z"
-  },
-  {
-    "titlu": "Campanie de strângere de fonduri pentru un turist lovit de autobuz în India",
-    "rezumat": "Un turist rănit grav într-un accident rutier în India a primit sprijin financiar masiv prin intermediul unei strângeri de fonduri online. Bani strânși vor fi folosiți pentru evacuarea sa medicală în siguranță.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/asia/india/medical-evacuation-australian-trent-harding-bus-hit-india-b3099492.html",
-    "imagine": "https://static.independent.co.uk/2026/12/09/11/38/trent-3.jpg?trim=483,4,160,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-10T21:46:49Z"
-  },
-  {
-    "titlu": "Marco Rubio îl critică dur pe Volodimir Zelenski",
-    "rezumat": "Senatorul american Marco Rubio a avut o replică dură la adresa liderului de la Kiev. Zelenski declarase anterior că SUA nu își doresc o victorie a Ucrainei pentru a evita înfrângerea Rusiei.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/putin-trump-rubio-russia-ukraine-b3100382.html",
-    "imagine": "https://static.independent.co.uk/2026/12/10/12/download.-4.?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-10T21:35:47Z"
-  },
-  {
-    "titlu": "Anchetă penală după amenințările teroriste din școlile chișinăuiene",
-    "rezumat": "Patru persoane, dintre care trei minori, sunt cercetate penal după ce au distribuit mesaje amenințătoare pe Telegram. Vizate au fost instituțiile de învățământ și elevii din capitala Republicii Moldova.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/patru-persoane-cercetate-penal-dupa-amenintarile-cu-atacuri-teroriste-in-scolile-din-chisinau",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796908141819-cxcu7ut3mmv.jpg",
-    "data": "2026-12-10T21:35:47Z"
-  },
-  {
-    "titlu": "Evoluția conflictului din Orientul Mijlociu dintre SUA, Israel și Iran",
-    "rezumat": "Cele mai recente știri, analize video și actualizări privind conflictul militar și diplomatic cu Iranul. Platforma oferă o privire de ansamblu asupra situației din regiune.",
-    "sursa": "CBS News World",
-    "regiune": "INT",
-    "link": "https://www.cbsnews.com/us-iran-tensions",
-    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/03/05/7cd4c6d9-72c6-4312-8272-9fd50e1b4d3e/thumbnail/1200x630/69e37c73b1aec0e500b885ccea837373/gettyimages-2264013096.jpg",
-    "data": "2026-12-10T21:35:47Z"
-  },
-  {
-    "titlu": "Conflict de interese în acreditarea cursurilor pentru fizioterapeuți",
-    "rezumat": "Șeful comisiei de acreditare din România este implicat într-o afacere de familie care vinde chiar cursurile obligatorii avizate. Un fizioterapeut care a contestat public această situație a fost suspendat.",
-    "sursa": "Context.ro",
-    "regiune": "RO",
-    "link": "https://context.ro/afacerile-familiei-presedintelui-comisiei-care-acrediteaza-furnizorii-de-cursuri-pentru-fizioterapeuti-sotia-vinde-cursuri-el-avizeaza-fizioterapeutul-care-a-criticat-public-situatia-a-fost-su",
-    "imagine": "https://context.ro/wp-content/uploads/2026/12/cover.png",
-    "data": "2026-12-10T21:35:47Z"
-  },
-  {
-    "titlu": "Gigantul DeepSeek vizează o evaluare record de 250 de miliarde",
-    "rezumat": "Compania chineză de inteligență artificială pregătește o ofertă publică inițială. Aceasta intenționează să depună documentele necesare pentru listarea la bursă până în luna februarie.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/colosul-chinez-deepseek-tinteste-o-evaluare-de-250-de-miliarde-de-dolari-pentru-ipo-surse-reuters_1003914.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/07/DeepSeek-2.jpg",
-    "data": "2026-12-10T21:35:47Z"
-  },
-  {
-    "titlu": "Un afacerist moldovean dat în urmărire internațională vizează companii strategice",
-    "rezumat": "Un cetățean din Republica Moldova, căutat prin Interpol de 14 ani, încearcă să preia controlul asupra unor companii strategice din România. Acesta a fost surprins recent în preajma ambasadorului rus.",
-    "sursa": "RISE Moldova",
-    "regiune": "MD",
-    "link": "https://www.rise.md/articol/fugarul-moldovean-de-langa-ambasadorul-rus",
-    "imagine": "https://www.rise.md/wp-content/uploads/2026/11/tripadus_rise_zezvaz_16x9_2.jpg",
-    "data": "2026-12-10T21:35:47Z"
-  },
-  {
-    "titlu": "Gadi Eisenkot poate unifica societatea israeliană, susține un consilier",
-    "rezumat": "Lianne Pollak-David, membră a partidului Yashar și fost consilier al premierului Benjamin Netanyahu, a subliniat capacitatea politică a lui Gadi Eisenkot. Aceasta consideră că liderul poate aduce coeziune națională.",
-    "sursa": "Channel 4 News",
-    "regiune": "INT",
-    "link": "https://www.channel4.com/news/eisenkot-is-able-to-unify-the-nation-says-israeli-policy-adviser",
-    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/UI7yWyz9_image.png",
-    "data": "2026-12-10T21:35:47Z"
-  },
-  {
-    "titlu": "Nvidia își va păstra proprietatea asupra sistemelor cloud pentru a preveni traficul ilicit",
-    "rezumat": "Directorul general Jensen Huang a anunțat că Nvidia va deține controlul direct asupra supercomputerelor livrate furnizorilor cloud. Măsura vine ca o barieră împotriva contrabandei cu cipuri avansate.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
-    "data": "2026-12-10T21:35:47Z"
-  },
-  {
-    "titlu": "Acord istoric pentru gestionarea tonului roșu în Oceanul Pacific",
-    "rezumat": "Summitul pe teme de pescuit din Pacific s-a soldat cu adoptarea unui pact considerat de referință. Înțelegerea vizează conservarea și managementul durabil al populațiilor de ton roșu.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/2026/12/landmark-agreement-on-managing-bluefin-tuna-adopted-at-pacific-fisheries-summit",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10161843/BANNER-a.-%C2%A9-Tom-Mills-original-e1796919580252.jpg",
-    "data": "2026-12-10T21:35:47Z"
-  },
-  {
-    "titlu": "Dinamo București, remiză spectaculoasă cu GOG în Liga Campionilor",
-    "rezumat": "Campioana României la handbal masculin a terminat la egalitate partida de pe teren propriu, scor 30-30. Meciul a contat pentru etapa a patra din grupa principală II a competiției.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/handbal-masculin-dinamo-bucuresti-remiza-cu-gog-in-grupa-principala-ii-a-ligii-campionilor-1922402110552026122323046864",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23046864/1/din-por-dedu.jpg?width=640",
-    "data": "2026-12-10T21:35:47Z"
-  },
-  {
-    "titlu": "Actualizări economice și știri de ultimă oră de la Bursa",
-    "rezumat": "Platforma oferă informații verificate și relatări riguroase din domeniul financiar și de afaceri. Sunt acoperite în timp real subiecte de interes general, de la politică la tehnologie.",
-    "sursa": "Bursa.ro",
-    "regiune": "RO",
-    "link": "https://www.bursa.ro/ziar-prima-pagina/2026",
-    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
-    "data": "2026-12-10T21:35:47Z"
   }
 ]
