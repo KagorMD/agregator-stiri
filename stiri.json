@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Morgan Stanley: Războiul comercial SUA-China s-ar putea reaprinde din cauza inteligenței artificiale",
+    "rezumat": "Competiția tot mai aprigă dintre SUA și China în domeniul inteligenței artificiale riscă să declanșeze o nouă etapă a războiului comercial. Motivele principale țin de prioritizarea securității naționale de către ambele puteri, avertizează analiștii de la Morgan Stanley.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/trade-war-us-china-ai-race-trump-tariffs-2026-12",
+    "imagine": "https://i.insider.com/6b1c4de6efeedefff8b7bc9e?width=1200&format=jpeg",
+    "data": "2026-12-11T21:12:23Z"
+  },
+  {
+    "titlu": "Cele mai noi informații și actualizări despre piața cărnii de porc",
+    "rezumat": "Platforma oferă știri de ultimă oră, analize și reportaje zilnice despre evoluțiile din sectorul cărnii de porc. Utilizatorii au acces la transmisiuni în direct și investigații relevante pe această temă.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/cautare/carnea-de-porc",
+    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
+    "data": "2026-12-11T21:12:23Z"
+  },
+  {
+    "titlu": "Volodimir Zelenski se declară favorabil unui armistițiu pe perioada sărbătorilor",
+    "rezumat": "Președintele ucrainean Volodimir Zelenski a anunțat, într-un interviu pentru Sky News, că susține instituirea unui armistițiu cu Rusia de Crăciun și de Anul Nou.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/zelenski-declara-ca-este-de-acord-cu-un-armistitiu-de-sarbatori-1922400511592026122323049325",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23049325/1/zelenski-2-sky.jpg?width=640",
+    "data": "2026-12-11T21:12:23Z"
+  },
+  {
+    "titlu": "Datele a jumătate de milion de pasageri Ryanair, compromise de hackeri",
+    "rezumat": "O breșă de securitate la un furnizor extern de plăți a afectat aproximativ 500.000 de clienți Ryanair, printre care și cetățeni români. Compania recomandă prudență pasagerilor care au rezervări active.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/datele-a-500000-de-pasageri-ryanair-printre-care-2578451.html",
+    "imagine": "https://cdn.adh.reperio.news/image-d/d6087b46-ade3-42c6-8080-4bd372f84344/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-11T21:12:23Z"
+  },
+  {
+    "titlu": "Cristiano Ronaldo ar putea deveni acționar la clubul Al Nassr",
+    "rezumat": "Atacantul portughez în vârstă de 41 de ani ia în calcul preluarea unui pachet de acțiuni la Al Nassr. El evoluează pentru echipa din Arabia Saudită încă din ianuarie 2023.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-extern/cristiano-ronaldo-gata-sa-devina-actionar-la-al-nassr.html",
+    "imagine": "https://www.sport.ro/img/2026/10/29/204044/cristiano-ronaldo-33.jpg?fm=jpg&q=80&fit=crop&crop=5707%2C3210%2C0%2C119&w=1280",
+    "data": "2026-12-11T21:12:23Z"
+  },
+  {
+    "titlu": "Obezitatea dublează riscul de demență, arată un nou studiu",
+    "rezumat": "Cercetări recente efectuate pe aproape 19.000 de persoane din Marea Britanie și China arată că obezitatea crește semnificativ riscul de demență. Totuși, persoanele ușor supraponderale nu prezintă același nivel de risc.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/sanatate/obezitatea-asociata-cu-un-risc-aproape-dublu-de-dementa-surpriza-mare-care-apare-la-persoanele-usor-supraponderale-4076227",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjExJTJGMzEyMzQzM18zMTIz/NDMzX3Byb2ZpbWVkaWEtMDE1MjUyMzM3/OS0xLmpwZyZ3PTEyMDAmaD02MzAmemM9/MSZoYXNoPWJiN2M4YjIzMWNkZGU0ODc1YTE1NGJiYTljNDMzOTU2.thumb.jpg",
+    "data": "2026-12-11T21:12:23Z"
+  },
+  {
+    "titlu": "Prognoză și actualități meteo pentru regiunea Moldovei",
+    "rezumat": "Portalul oferă informații actualizate privind vremea capricioasă de iarnă din Moldova pentru perioada 12-18 decembrie. Utilizatorii pot consulta și știri politice, economice, sociale sau din sport.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/vreme-de-iarna-schimbatoare-in-moldova-1218-decembrie",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b1c589a2f2a3_ComfyUIu983.webp",
+    "data": "2026-12-11T21:12:23Z"
+  },
+  {
+    "titlu": "Kievul acceptă propunerea lui Donald Trump privind armistițiul de iarnă",
+    "rezumat": "Președintele Volodimir Zelenski a confirmat că Ucraina susține inițiativa lui Donald Trump pentru un armistițiu de sărbători. Planul prevede încetarea focului în trei intervale distincte: Crăciun, Anul Nou și Bobotează.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/liderul-de-la-kiev-sustine-armistitiul-de-craciun-si-anul-nou-propus-de-trump",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/zelenski.jpg",
+    "data": "2026-12-11T21:12:23Z"
+  },
+  {
     "titlu": "Zelenski și Trump au discutat telefonic despre un nou schimb de prizonieri",
     "rezumat": "Președintele Ucrainei a purtat o convorbire telefonică de peste 50 de minute cu Donald Trump. Cei doi au convenit asupra celui mai amplu schimb de prizonieri de la începutul conflictului.",
     "sursa": "Euronews România",
@@ -6225,78 +6297,6 @@
     "regiune": "RO",
     "link": "https://ziare.com/imobiliare/profil-socio-economic-locuitori-cartier-pipera-the-district-report-2029492",
     "imagine": "https://s1.ziareromania.ro/?mmid=ce8b056b262f0774b5",
-    "data": "2026-12-11T11:22:02Z"
-  },
-  {
-    "titlu": "Sprijin și protecție pentru victimele violenței domestice",
-    "rezumat": "Femeile care trec prin situații de abuz în familie pot beneficia de adăpost temporar și asistență juridică gratuită. O linie telefonică specializată, disponibilă non-stop, oferă consiliere confidențială celor care au nevoie de ajutor.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92428/adapost-protectie-si-avocat-gratuit-ce-drepturi-au-victimele-violentei-in-familie",
-    "imagine": "https://storage.moldova1.md/images/6dce15bf-7d24-4751-ab5a-d0b72d900b95.jpg",
-    "data": "2026-12-11T11:22:02Z"
-  },
-  {
-    "titlu": "Europa își propune să devină lider global în tehnologia cuantică",
-    "rezumat": "Calculatoarele cuantice pot accelera descoperirile în medicină și industrie. Experții susțin că Europa are o bază solidă pentru a-și menține poziția fruntașă la nivel mondial în acest sector.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/11/europe-has-a-quantum-advantage-now-it-needs-to-turn-it-into-global-leadership",
-    "imagine": "https://images.euronews.com/articles/stories/10/01/78/26/1200x675_cmsv2_61d34b72-3537-59ad-ada7-b7052011fb7c-10017826.jpg",
-    "data": "2026-12-11T11:22:02Z"
-  },
-  {
-    "titlu": "Probleme de lot pentru FCSB înaintea partidei cu Sepsi",
-    "rezumat": "Antrenorul Laurențiu Reghecampf se confruntă cu numeroase absențe în lotul echipei. Tehnicianul a oferit detalii despre jucătorii indisponibili și situația medicală a acestora.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/fcsb-lista-mare-de-absente-reghecampf-out-3-4-luni-anunt-despre-denis-dragus.html",
-    "imagine": "https://www.sport.ro/img/2026/11/09/065931/reghecampf.jpg?fm=jpg&q=80&fit=crop&crop=5510%2C3093%2C0%2C0&w=1280",
-    "data": "2026-12-11T11:22:02Z"
-  },
-  {
-    "titlu": "Mobilizare masivă pe șantierul Autostrăzii Sibiu-Pitești",
-    "rezumat": "Aproape 900 de muncitori lucrează în alertă pe secțiunea a doua a viitoarei autostrăzi. Constructorii turci sunt prezenți non-stop pe teren cu peste 200 de utilaje, stadiul lucrărilor depășind 18%.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/autostrada-a1-sibiu-pitesti-101_1004113.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/a1-noaptea.png",
-    "data": "2026-12-11T11:22:02Z"
-  },
-  {
-    "titlu": "O femeie din Ungheni a pierdut 15.000 de euro după o înșelătorie",
-    "rezumat": "Victima a fost convinsă de necunoscuți să își vândă apartamentul și să le predea banii. Poliția a reușit reținerea unei tinere de 24 de ani suspectate de complicitate la fraudă.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/c92233e686c8084c/femeie-din-ungheni-convinsa-de-escroci-sa-si-vanda-apartamentul-si-sa-le-transmita-15-000-de-euro-o-tanara-retinuta.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026121112124/afc1b9c1-bf9d-42ae-a0bd-03ef1344d6ae.png",
-    "data": "2026-12-11T11:22:02Z"
-  },
-  {
-    "titlu": "Aproape 800 de kilograme de pește fără acte, confiscate la Ocnița",
-    "rezumat": "Poliția de frontieră a oprit în trafic un autovehicul condus de un cetățean moldovean. În urma controlului, autoritățile au descoperit în mașină peste 700 de kilograme de pește viu transportat ilegal.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/video-728-kilograme-de-peste-viu-descoperite-fara-acte-intr-un-autovehicul-cine-era-la-volan",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/peste-viu.jpg",
-    "data": "2026-12-11T11:22:02Z"
-  },
-  {
-    "titlu": "Provocările creării de conținuț video prin inteligență artificială",
-    "rezumat": "Modelele actuale de generare video întâmpină dificultăți în menținerea coerenței pe durate lungi. Chiar și cele mai performante sisteme își pierd acuratețea după o oră și jumătate de redare.",
-    "sursa": "IEEE Spectrum",
-    "regiune": "INT",
-    "link": "https://spectrum.ieee.org/ai-movie-seedance-sora-films",
-    "imagine": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-human-hand-placing-a-video-generation-prompt-onto-a-computer-screen-with-pixelated-ai-hands-swoopi.jpg?id=68878416&width=1200&height=600&coordinates=0%2C253%2C0%2C349",
-    "data": "2026-12-11T11:22:02Z"
-  },
-  {
-    "titlu": "ANRE anunță evoluția prețurilor la carburanți pentru mijlocul lunii",
-    "rezumat": "Agenția Națională pentru Reglementare în Energetică a stabilit noile tarife pentru motorină și benzină. Motorina înregistrează o ieftinire, în timp ce prețul benzinei continuă să urce.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/economic/motorina-in-moldova-se-va-ieftini-pana-la-nivelul-din-iulie-iar-benzina-continua-sa-se-scumpeasca",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/0e6491648e0c777ee8660c30707ee873.jpg",
     "data": "2026-12-11T11:22:02Z"
   }
 ]
