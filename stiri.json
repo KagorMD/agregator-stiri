@@ -1,20 +1,101 @@
 [
   {
+    "titlu": "Rolul clientului în companie explicat de ING România",
+    "rezumat": "Un reprezentant ING România subliniază că înțelegerea clienților nu necesită neapărat un departament dedicat, ci mai degrabă curiozitate și timp din partea antreprenorului.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/catalina-petrea-head-of-customer-experience-ing-romania-cum-aduci-vocea-clientului-in-interiorul-companiei",
+    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/4/39407/image-39407-760x400-00-65.jpg?v=1795442718",
+    "data": "2026-12-11T05:26:04Z"
+  },
+  {
+    "titlu": "Jurnal de criză: Actualizări economice și financiare în timp real",
+    "rezumat": "Platforma oferă informații verificate și actualizate constant din domenii precum economia, finanțele, politica, tehnologia și afacerile.",
+    "sursa": "Bursa.ro",
+    "regiune": "RO",
+    "link": "https://www.bursa.ro/jurnal-de-criza",
+    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
+    "data": "2026-12-11T05:26:04Z"
+  },
+  {
+    "titlu": "Experții contrazic harta prezentată lui Putin privind avansul rus",
+    "rezumat": "Bloggerii militari din Rusia și Ucraina au pus sub semnul întrebării autenticitatea unei hărți care exagera succesele militare rusești pe front.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/russia-putin-ukraine-war-map-zaporizhzhia-gerasimov-b3100849.html",
+    "imagine": "https://static.independent.co.uk/2026/12/10/08/2308420515..?trim=0,66,0,66&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-11T05:26:04Z"
+  },
+  {
+    "titlu": "Accesorii originale și unice pentru mașinile electrice Tesla",
+    "rezumat": "Platforma Tesloid oferă o gamă variată de accesorii gândite special pentru îmbunătățirea experienței de utilizare a vehiculelor Tesla.",
+    "sursa": "CleanTechnica",
+    "regiune": "INT",
+    "link": "https://cleantechnica.com/best-tesla-accessories",
+    "imagine": "https://cleantechnica.com/wp-content/uploads/2023/08/Tesla_Model_3_wheel_covers_sport-18.jpg",
+    "data": "2026-12-11T05:26:04Z"
+  },
+  {
+    "titlu": "Fost diplomat american: Răspunsul NATO la atacurile ruse este slab",
+    "rezumat": "Un fost ambasador SUA în Ucraina critică reacția lentă a Alianței Nord-Atlantice în fața acțiunilor hibride ale Rusiei împotriva statelor occidentale.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/ue/fost-ambasador-american-raspunsul-nato-la-atacurile-hibride-ale-rusiei-e-slab-singura-actiune-a-aliantei-care-a-infuriat-moscova-4074703",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEwJTJGMzEyMjE5N18zMTIy/MTk3X3Byb2ZpbWVkaWEtMDk3NDEwNDU5/NC5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1kYTk3OWQ1NzYxOTQ2MmM1MGI5YzMyMzlhYjhhODdjMQ==.thumb.jpg",
+    "data": "2026-12-11T05:26:04Z"
+  },
+  {
+    "titlu": "Gadi Eisenkot este noul premier al Israelului",
+    "rezumat": "Fostul general a preluat conducerea guvernului israelian promițând o ruptură de era Benjamin Netanyahu, generând reacții optimiste internaționale.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/un-nou-premier-in-israel-ce-spun-iranul-palestinienii-sua-ue-si-alte-tari_1003931.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/04/israel-546688909.jpg",
+    "data": "2026-12-11T05:26:04Z"
+  },
+  {
+    "titlu": "Situația echipei lui Edi Iordănescu după remiza din Championship",
+    "rezumat": "Watford, echipă antrenată de Edi Iordănescu, a remizat 3-3 cu Birmingham după ce a revenit de la 0-2 și a condus temporar pe tabelă.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/watford-a-luat-decizia-dupa-ce-edi-iordanescu-nu-a-castigat-in-primele-3-meciuri-pe-banca-echipei-4653149",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwMSUyRjMwOTQ2MzZfMzA5NDYzNl9D/YXB0dXJhLWRlLWVjcmFuLTIwMjYtMTIt/MDEtMTI1OTExLnBuZyZ3PTEyMDAmaD02/MzAmemM9MSZoYXNoPWFkMDcxYTRjYTJjMWI3Y2FlMTI1ZGQ1NDJkZDZiNmIy.thumb.jpg",
+    "data": "2026-12-11T05:26:04Z"
+  },
+  {
+    "titlu": "Proces la Curtea de Apel privind valabilitatea cărnii de porc",
+    "rezumat": "Instanța analizează cererea Asociației Române a Cărnii de suspendare a ordinului ministerial care limitează valabilitatea cărnii de porc la opt zile.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/disputa-inainte-de-craciun-privind-carnea-de-porc-comerciantii-contesta-ordinul-care-limiteaza-valabilitatea-la-8-zile.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/09/171810/19senat_carne_porc-t3208.webp?fm=jpg&q=80&fit=crop&crop=768%2C432%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-11T05:26:04Z"
+  },
+  {
+    "titlu": "Prognoza meteo: Ninsori de Crăciun și ger de Revelion în Capitală",
+    "rezumat": "Meteorologii Accuweather prognozează ninsori în București de Crăciun și temperaturi scăzute de până la -7 grade Celsius în noaptea dintre ani.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/ninge-de-craciun-in-bucuresti-21087579",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/1-main-9.jpg",
+    "data": "2026-12-11T05:26:04Z"
+  },
+  {
+    "titlu": "Soluții pentru combaterea analfabetismului funcțional în școli",
+    "rezumat": "Deși rata oficială de alfabetizare este ridicată, testele internaționale arată că mulți elevi din Republica Moldova au performanțe scăzute la matematică.",
+    "sursa": "Diez.md",
+    "regiune": "MD",
+    "link": "https://diez.md/2026/11/16/cum-am-putea-reduce-analfabetismul-functional-printre-elevii-din-moldova-si-ce-ar-putea-schimba-profesorii-in-modul-in-care-se-preda-la-scoala",
+    "imagine": "https://diez.md/wp-content/uploads/2026/03/Clasa-scoala.jpg",
+    "data": "2026-12-11T05:26:04Z"
+  },
+  {
     "titlu": "Curtea de Apel judecă suspendarea ordinului privind carnea de porc",
     "rezumat": "Curtea de Apel București analizează vineri cererile depuse de Asociația Română a Cărnii și Abatorul Periș. Acestea cer suspendarea ordinului ministrului Agriculturii privind comercializarea cărnii de porc.",
     "sursa": "News.ro",
     "regiune": "RO",
     "link": "https://www.news.ro/economic/curtea-apel-bucuresti-judeca-vineri-cererile-suspendare-ordinului-privind-carnea-porc-ar-urma-intre-vigoare-19-decembrie-instanta-conexat-dosarele-deschise-asociatia-romana-carnii-abatorul-peris-1922400011002026120723046764",
     "imagine": "https://i0.1616.ro/media/2/2701/33613/23046764/1/carne-abator.jpg?width=640",
-    "data": "2026-12-11T05:15:19Z"
-  },
-  {
-    "titlu": "Soluții pentru reducerea analfabetismului funcțional în școlile din Republica Moldova",
-    "rezumat": "Deși rata generală de alfabetizare este ridicată, rezultatele recente indică probleme majore în rândul elevilor. Experții caută metode prin care profesorii să îmbunătățească predarea și înțelegerea textelor.",
-    "sursa": "Diez.md",
-    "regiune": "MD",
-    "link": "https://diez.md/2026/11/16/cum-am-putea-reduce-analfabetismul-functional-printre-elevii-din-moldova-si-ce-ar-putea-schimba-profesorii-in-modul-in-care-se-preda-la-scoala",
-    "imagine": "https://diez.md/wp-content/uploads/2026/03/Clasa-scoala.jpg",
     "data": "2026-12-11T05:15:19Z"
   },
   {
@@ -6217,86 +6298,5 @@
     "link": "https://www.bursa.ro/omul-sminteste-locul",
     "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
     "data": "2026-12-10T15:44:09Z"
-  },
-  {
-    "titlu": "Dario Amodei, șeful Anthropic, desemnat personalitatea anului 2026 de revista Time",
-    "rezumat": "Directorul companiei de inteligență artificială a fost premiat pentru deciziile sale vizionare din domeniul tehnologic. Revista Time l-a numit un adevărat profet al erei AI.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/dario-amodei-directorul-anthropic-ales-personalitatea-anului-2026-de-revista-time",
-    "imagine": "https://www.datocms-assets.com/43475/1796913893-ap-amodei.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-10T15:44:09Z"
-  },
-  {
-    "titlu": "Cele mai performante tablete cu ecran E Ink pentru citit și scris",
-    "rezumat": "O selecție a celor mai bune dispozitive electronice dedicate lecturii digitale și notițelor de mână. Topul evidențiază gadgeturile ideale pentru pasionații de carte.",
-    "sursa": "Engadget",
-    "regiune": "INT",
-    "link": "https://www.engadget.com/mobile/tablets/best-e-ink-tablet-130037939.html",
-    "imagine": "https://www.engadget.com/engadget/best-e-ink-tablet-130037939/1ccb20d0-d75d-11f0-aeff-61a83ba6683c.jpg",
-    "data": "2026-12-10T15:44:09Z"
-  },
-  {
-    "titlu": "Dispute în Parlament privind majorarea TVA la vin, cafea și ceai în HoReCa",
-    "rezumat": "Începând cu 1 ianuarie 2027, băuturile servite în restaurante și hoteluri ar putea fi taxate cu o cotă standard de TVA de 20%. Măsura a generat dezbateri aprinse în rândul parlamentarilor.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92365/tva-de-20-pentru-vinul-cafeaua-si-ceaiul-servit-in-restaurante-si-cafenele-motiv-de-disputa-in-parlament--chisinaul-nu-este-toata-r-moldova-",
-    "imagine": "https://storage.moldova1.md/images/2aaea409-f898-4106-99cc-410925304936.jpg",
-    "data": "2026-12-10T15:44:09Z"
-  },
-  {
-    "titlu": "Moment stânjenitor pentru Vladimir Putin în cadrul conferinței sale anuale",
-    "rezumat": "Liderul de la Kremlin a uitat versurile imnului național în timpul sesiunii de întrebări și răspunsuri. Conferința s-a încheiat brusc imediat după acest incident.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/video-putin-a-vrut-sa-citeze-din-imn-dar-a-uitat-versurile-conferinta-maraton-s-a-incheiat-imediat-dupa-momentul-stanjenitor",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796916297521-sa2q7e6zbdg.jpg",
-    "data": "2026-12-10T15:44:09Z"
-  },
-  {
-    "titlu": "Metode practice pentru a evita risipa alimentară în perioada sărbătorilor",
-    "rezumat": "Experții în alimentație oferă sfaturi utile pentru gestionarea corectă a preparatelor culinare gătite în exces. Scopul este ca mâncarea să nu ajungă la gunoi, ci să fie valorificată eficient.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/cum-putem-reduce-risipa-alimentara-in-perioada-sarbatorilor-21087139",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/shutterstock_1917781301-scaled.jpg",
-    "data": "2026-12-10T15:44:09Z"
-  },
-  {
-    "titlu": "Europa Liberă se menține în topul celor mai citate publicații românești",
-    "rezumat": "Europa Liberă România figurează constant în clasamentul celor mai citate instituții de presă din țară. Rezultatele provin dintr-o analiză realizată de compania de monitorizare mediaTRUST.",
-    "sursa": "Europa Liberă România",
-    "regiune": "RO",
-    "link": "https://romania.europalibera.org/a/stire-citari-presa-romaniaeuropa-libera/33710612.html",
-    "imagine": "https://gdb.rferl.org/2097323f-6c7c-4c70-3795-08de3be37656_tv_w1200_h630.jpg",
-    "data": "2026-12-10T15:32:49Z"
-  },
-  {
-    "titlu": "Nscale sistează lucrările la un mare centru de date",
-    "rezumat": "Compania Nscale a anunțat că oprește temporar construcția campusului său de centre de date din cauza problemelor de finanțare. Proiectul era evaluat la aproape 70 de miliarde de dolari.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/nscale-pauses-anthropic-project-elon-musk-neocloud-financing-warning-2026-12",
-    "imagine": "https://i.insider.com/6b1ab126cc2b68f64e732471?width=1200&format=jpeg",
-    "data": "2026-12-10T15:32:49Z"
-  },
-  {
-    "titlu": "Amazon pregătește noi dispozitive portabile dotate cu inteligență artificială",
-    "rezumat": "Amazon intenționează să lanseze din 2027 mai multe dispozitive mobile integrate cu asistentul Alexa. Oficialii companiei au confirmat că explorează diverse formate, inclusiv ochelari inteligenți.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/amazon-mobile-ai-devices-alexa-agent-2027-121026",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/amazon-alexa.jpg",
-    "data": "2026-12-10T15:32:49Z"
-  },
-  {
-    "titlu": "Guvernul ar putea lăsa la latitudinea primăriilor indexarea taxelor locale",
-    "rezumat": "Executivul discută adoptarea unei ordonanțe de urgență privind taxele și impozitele locale. Măsura ar urma să ofere autorităților locale dreptul de a decide dacă vor indexa sau nu dările cu rata inflației.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/dan-carbunaru-guvernul-ar-putea-adopta-maine-ordonanta-privind-indexarea-taxelor-locale_1003809.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Dan-Carbunaru.jpg",
-    "data": "2026-12-10T15:32:49Z"
   }
 ]
