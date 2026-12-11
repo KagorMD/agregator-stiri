@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Piața de credit frânează investițiile în inteligența artificială",
+    "rezumat": "Costurile de creditare au crescut, iar prețurile obligațiunilor legate de centrele de date au scăzut. Această incertitudine s-a extins și pe piața bursieră, generând noi scăderi.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/debt-market-distress-data-centers-ai-stocks-2026-12",
+    "imagine": "https://i.insider.com/6b1c3142efeedefff8b7bba3?width=1200&format=jpeg",
+    "data": "2026-12-11T18:42:30Z"
+  },
+  {
+    "titlu": "Suspect de terorism reținut în Germania pentru un plan la Köln",
+    "rezumat": "Poliția germană a arestat un bărbat de 38 de ani, bănuit că ar fi pregătit un atentat cu mașina la un târg de Crăciun din Köln. Suspectul are presupuse legături cu organizații teroriste.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/ue/alerta-terorista-in-germania-un-barbat-suspectat-ca-pregatea-un-atentat-cu-masina-la-un-targ-de-craciun-din-koln-a-fost-retinut-4076125",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjExJTJGMzEyMzM0MV8zMTIz/MzQxX3Byb2ZpbWVkaWEtMDk2MzM5NzM1/Ny5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD02MTAzZjA1Y2Y3YTZiMGU3MGY0MjMyMGM0OTc3MmFkNA==.thumb.jpg",
+    "data": "2026-12-11T18:42:30Z"
+  },
+  {
+    "titlu": "Femeie din Taraclia, lăsată fără 230.000 de lei prin înșelăciune",
+    "rezumat": "O femeie de 49 de ani a căzut victimă unor escroci telefonic în raionul Taraclia. Aceasta a fost convinsă să contracteze mai multe credite bancare, pierzând sume importante de bani.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/a-contractat-credite-la-indicatiile-escrocilor-si-a-ramas-fara-230-000-de-lei-o-femeie-inselata-la-telefon",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/11/escrocherie-femeie-apel.jpg",
+    "data": "2026-12-11T18:42:30Z"
+  },
+  {
+    "titlu": "Xabi Alonso a abordat un incident recent cu doi jucători",
+    "rezumat": "Antrenorul a purtat discuții cu mijlocașii Cole Palmer și Morgan Rogers după un incident petrecut la un hotel din Londra. Tehnicianul a refuzat însă să ofere detalii suplimentare înainte de meciul din Premier League.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/xabi-alonso-a-discutat-cu-palmer-si-rogers-in-legatura-cu-un-incident-de-la-hotel-1922403211592026122023048945",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23048945/1/bayer04de-alonso.jpg?width=640",
+    "data": "2026-12-11T18:42:30Z"
+  },
+  {
+    "titlu": "Reacția lui Marius Șumudică după incidentele de pe Cluj Arena",
+    "rezumat": "Marius Șumudică a avut o reacție nervoasă în timpul meciului dintre U Cluj și CFR Cluj, disputat pe Cluj Arena, după ce a fost contestat de suporteri.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/injurat-la-scena-deschisa-pe-cluj-arena-marius-sumudica-nu-s-a-putut-abtine.html",
+    "imagine": "https://www.sport.ro/img/2026/12/11/183012/vlcsnap-2026-12-11-20h21m56s083.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
+    "data": "2026-12-11T18:42:30Z"
+  },
+  {
+    "titlu": "Guvernul lasă la latitudinea primăriilor indexarea taxelor locale",
+    "rezumat": "Executivul a decis să transfere autorităților locale puterea de a aplica sau nu indexarea impozitelor cu rata inflației de 7,3%. Măsura vizează taxele pentru clădiri, terenuri și mijloace de transport.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/guvernul-a-dat-inapoi-in-privinta-cresterii-taxelor-locale-executivul-muta-la-autoritatile-locale-decizia-de-a-indexa-cu-rata-inflatiei-aceste-impozite_1004291.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/Luca-Niculescu-FB.jpg",
+    "data": "2026-12-11T18:42:30Z"
+  },
+  {
+    "titlu": "Ochelarii AR de la Snap sunt extrem de dificil de reparat",
+    "rezumat": "O analiză realizată de iFixit arată că ochelarii inteligenți Snap Specs sunt foarte greu de dezasamblat. Înlocuirea componentelor individuale reprezintă o provocare majoră pentru tehnicieni.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ifixitsnap.jpg?quality=90&strip=all&crop=0%2C10.690807047537%2C100%2C78.618385904927&w=1200",
+    "data": "2026-12-11T18:42:30Z"
+  },
+  {
+    "titlu": "Drone rusești ghidate de inteligență artificială au lovit Kievul",
+    "rezumat": "Specialiștii avertizează asupra erorilor de țintire, după ce drone rusești echipate cu sisteme de recunoaștere a imaginii au lovit obiective din Kiev când sistemele clasice de navigație au fost bruiate.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/russian-ai-drones-targets-ukraine-b3101246.html",
+    "imagine": "https://static.independent.co.uk/2026/12/11/15/2284669730..?width=1200&height=800&crop=1200:800",
+    "data": "2026-12-11T18:42:30Z"
+  },
+  {
+    "titlu": "Transfermarkt a actualizat cotele jucătorilor din Superliga Moldovei",
+    "rezumat": "Portalul Transfermarkt a publicat noile valori de piață pentru fotbaliștii din campionatul Moldovei. Atacantul Asprilya rămâne cel mai valoros jucător din competiție.",
+    "sursa": "Moldfootball",
+    "regiune": "MD",
+    "link": "https://moldfootball.com/ru/news/aspriliia-samyi-dorogoi-igrok-superligi",
+    "imagine": "https://moldfootball.com/upfiles/info_line/f7bc81c14c8736ea7ac918e2b4b905dd89140479.webp",
+    "data": "2026-12-11T18:42:30Z"
+  },
+  {
+    "titlu": "myQ își modifică termenii după ce a cerut drepturi pe imagini",
+    "rezumat": "Compania și-a revizuit condițiile de utilizare în urma criticilor primite. Versiunea anterioară obliga utilizatorii să permită folosirea înregistrărilor video pentru antrenarea sistemelor de inteligență artificială.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/smart-cam-outdoor.png",
+    "data": "2026-12-11T18:42:30Z"
+  },
+  {
     "titlu": "Frații Tate cer amânarea procesului din Marea Britanie",
     "rezumat": "Andrew și Tristan Tate au solicitat Înaltei Curți din Marea Britanie amânarea procedurilor în care sunt acuzați de viol. Avocații lor invocă existența dosarului penal deschis în România.",
     "sursa": "Digi24",
@@ -42,15 +132,6 @@
     "regiune": "RO",
     "link": "https://ziare.com/accident-mortal-rojiste/carambol-trei-masini-dolj-dn55-barbat-mort-2053114",
     "imagine": "https://s1.ziareromania.ro/?mmid=a45cc56b40f98d8eb0",
-    "data": "2026-12-11T18:32:19Z"
-  },
-  {
-    "titlu": "Rețeaua Senic a deschis primul magazin în Botoșani",
-    "rezumat": "Retailerul românesc Senic Gross & Market a inaugurat o nouă unitate în județul Botoșani, aceasta fiind a 15-a din rețea. Primii clienți au fost întâmpinați cu promoții și degustări.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/lantul-romanesc-de-magazine-alimentare-senic-a-deschis-prima-sa-unitate-din-judetul-botosani_1004288.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Senic.jpg",
     "data": "2026-12-11T18:32:19Z"
   },
   {
@@ -6217,86 +6298,5 @@
     "link": "https://realitatea.md/prima-discutie-dintre-trump-si-noul-premier-israelian-ce-mesaj-au-transmis-cei-doi",
     "imagine": "https://realitatea.md/wp-content/uploads/2026/12/trump-gaid.jpg",
     "data": "2026-12-11T10:02:10Z"
-  },
-  {
-    "titlu": "Parlamentul din Chișinău a adoptat noua lege a salarizării",
-    "rezumat": "Legea salarizării a fost votată în lectură finală de Parlamentul Republicii Moldova cu sprijinul majorității PAS. Amendamentele opoziției au fost respinse, decizia stârnind critici din partea mai multor politicieni.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/be5926e5582beb50/ultima-ora-legea-salarizarii-votata-de-pas-in-lectura-a-ii-a-toate-amendamentele-opozitiei-respinse-chicu-nu-am-vazut-rationament-in-avizul-guvernului.html",
-    "imagine": "https://media.unimedia.info/unimedia/20230724200748/7419b69a9ef37c3ef94f60f3323a24a1a2de06bebbc7948eee97164633f260d1.jpg",
-    "data": "2026-12-11T10:02:10Z"
-  },
-  {
-    "titlu": "Avertisment privind vulnerabilitățile informatice grav exploatate de hackeri",
-    "rezumat": "Analistul de securitate cibernetică Eaton Zveare a explicat într-un interviu acordat BBC modul în care a descoperit și exploatat breșe de securitate. Specialistul avertizează că impactul acestor vulnerabilități este deosebit de grav și real.",
-    "sursa": "BBC News",
-    "regiune": "INT",
-    "link": "https://www.bbc.com/news/videos/cw1mdy122vk3o",
-    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/933f/live/2057d1c0-f549-11f1-9603-853cf5de6bc0.jpg",
-    "data": "2026-12-11T10:02:10Z"
-  },
-  {
-    "titlu": "Informații și actualități privind protecția mediului și poluarea globală",
-    "rezumat": "Secțiunea oferă noutăți din domeniul ecologiei, fenomenelor meteorologice extreme și protecției mediului înconjurător. Materialele urmăresc să informeze publicul cu privire la combaterea poluării și conservarea naturii.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/sci-tech/natura-si-mediu",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
-    "data": "2026-12-11T10:02:10Z"
-  },
-  {
-    "titlu": "Corupția rămâne o piedică majoră pentru investitorii din Republica Moldova",
-    "rezumat": "Deși Republica Moldova devine mai atractivă pentru investitorii străini, corupția și lipsa de predictibilitate juridică frânează deciziile de afaceri. Ambasadorul Danemarcei a subliniat necesitatea continuării reformelor pentru atragerea capitalului extern.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92421/coruptia-si-lipsa-de-predictibilitate-obstacole-pentru-investitorii-straini-ambasadorul-danemarcei-la-moldova-1--nu-investesti-daca-te-temi-de-cor",
-    "imagine": "https://storage.moldova1.md/images/746cb90b-0e6a-46ca-9bad-af5662b1b90c.jpg",
-    "data": "2026-12-11T10:02:10Z"
-  },
-  {
-    "titlu": "Insectele acvatice inspiră crearea unei noi generații de roboți subacvatici",
-    "rezumat": "Cercetătorii au proiectat un robot subacvatic inovator bazat pe biomecanica celor mai rapide insecte înotătoare. Descoperirile oferă soluții inginerești avansate inspirate direct din mecanismele naturii.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/cele-mai-rapide-insecte-inotatoare-de-pe-pamant-au-inspirat-un-nou-robot-subacvatic-secretul-pe-care-inginerii-l-au-descoperit-studiind-niste-gandaci-minusculi",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Un-gandac-de-apa-adult-din-familia-Gyrinidae-inotand-alaturi-de-puii-sai.-Foto-A_W-via-Getty-Images.jpg",
-    "data": "2026-12-11T10:02:10Z"
-  },
-  {
-    "titlu": "Dan Nistor se desparte de Universitatea Cluj la 38 de ani",
-    "rezumat": "Fotbalistul Dan Nistor se pregătește să joace ultimul său meci pe teren propriu pentru Universitatea Cluj. Mijlocașul în vârstă de 38 de ani își va încheia astfel aventura alături de echipa clujeană.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/u-cluj-a-anuntat-plecarea-lui-dan-nistor-cu-cine-semneaza-dinozaurul-la-38-de-ani.html",
-    "imagine": "https://www.sport.ro/img/2026/12/11/091139/dan-nistor-2.jpg?fm=jpg&q=80&fit=crop&crop=6427%2C3615%2C0%2C670&w=1280",
-    "data": "2026-12-11T09:52:38Z"
-  },
-  {
-    "titlu": "O studentă din Moldova a obținut Bursa Republicii pentru performanțe tehnologice",
-    "rezumat": "Oxana Rostovțev, studentă în anul IV la Universitatea de Stat din Moldova, a fost distinsă cu Bursa Republicii. Premiul i-a fost acordat datorită rezultatelor academice deosebite și pasiunii sale pentru robotică și programare.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/social/pasiunea-pentru-robotica-si-programare-i-a-adus-unei-studente-bursa-republicii",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/da3d06f62d823bcd5527eb3cd4e8cbd4.jpg",
-    "data": "2026-12-11T09:52:38Z"
-  },
-  {
-    "titlu": "Deputatul Petru Burduja avertizează asupra riscului de stagflație în Republica Moldova",
-    "rezumat": "Republica Moldova s-ar putea confrunta cu o perioadă de stagnare economică dublată de o inflație ridicată. Deputatul Petru Burduja susține că măsurile fiscale recente și politica monetară actuală nu combat cauzele reale ale scumpirilor.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/moldova-in-pragul-unei-capcane-economice-burduja-avertizeaza-asupra-riscului-de-stagflatie",
-    "imagine": "https://bani.md/wp-content/uploads/2026/12/Site-cover-Burduja.jpg",
-    "data": "2026-12-11T09:52:38Z"
-  },
-  {
-    "titlu": "Ministerul Economiei a selectat companiile de stat propuse pentru privatizare",
-    "rezumat": "Ministerul Dezvoltării Economice a identificat întreprinderile de stat din Republica Moldova care urmează să fie supuse privatizării. Decizia finală privind aprobarea listei rămâne însă una de natură politică.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/economic/ministerul-economiei-a-selectat-intreprinderile-de-stat-pentru-privatizare-ulterioara",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/1bb307296b87f495090c60be2a472b2e.jpg",
-    "data": "2026-12-11T09:52:38Z"
   }
 ]
