@@ -1,5 +1,14 @@
 [
   {
+    "titlu": "Rusia susține că discuția Trump-Putin a fost inițiată de Moscova",
+    "rezumat": "Consilierul Kremlinului, Iuri Ușakov, a declarat că convorbirea de 45 de minute dintre Donald Trump și Vladimir Putin a avut loc la inițiativa Rusiei. Cei doi lideri au convenit asupra unui armistițiu de sărbători în Ucraina, în timp ce Putin a amenințat cu o reacție fermă în cazul unor atacuri asupra Kaliningradului.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/convorbirea-telefonica-dintre-trump-putin-avut-loc-initiativa-noastra-sustine-rusia-putin-ameninta-reactie-ferma-cazul-atacurile-ucrainene-asupra-kaliningradului-vor-intensifica-1922402012442026120023049364",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23049364/1/iuri-usakov-kremlin.jpg?width=640",
+    "data": "2026-12-11T22:42:22Z"
+  },
+  {
     "titlu": "Discord renunță la Electron în favoarea unei aplicații bazate pe Rust",
     "rezumat": "Noua versiune Discord promet timp de încărcare mai rapid și un consum redus de memorie. Aplicația este construită pe baza limbajului de programare Rust.",
     "sursa": "Ars Technica",
@@ -6288,15 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.sport.ro/liga-1/reghecampf-a-zis-o-direct-1-2-3-4-cupa-si-campionatul.html",
     "imagine": "https://www.sport.ro/img/2026/10/16/053626/reghecampf-2.jpg?fm=jpg&q=80&fit=crop&crop=6011%2C3382%2C0%2C141&w=1280",
-    "data": "2026-12-11T11:52:17Z"
-  },
-  {
-    "titlu": "Google dezvăluie date noi despre traficul din căutările AI",
-    "rezumat": "Gigantul tehnologic oferă mai multe detalii despre modul în care noile funcții de căutare influențează vizibilitatea site-urilor. Schimbările aduc atât câștigători, cât și pierzători în mediul online.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/google-search-click-data-ctr-ai-overviews-mode-gemini-2026-12",
-    "imagine": "https://i.insider.com/6b1bcc3cb54e5809c74e0f90?width=1200&format=jpeg",
     "data": "2026-12-11T11:52:17Z"
   }
 ]
