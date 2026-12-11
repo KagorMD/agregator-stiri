@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Jurnal de știri de seară la CBS News",
+    "rezumat": "Jurnalul de știri oferă relatări și interviuri originale, analizând principalele subiecte și evenimente ale zilei.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/the-daily-report",
+    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/2024/12/04/0a0c822a-8597-467d-820c-71792b80e23a/thedailyreport-keyart.jpg",
+    "data": "2026-12-11T14:22:08Z"
+  },
+  {
+    "titlu": "Good Good închide clubul exclusivist pentru membri",
+    "rezumat": "Grupul de golf de pe YouTube a renunțat la clubul său cu abonament anual, în urma controverselor legate de o reclamă Callaway.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/good-good-shut-down-golf-gaming-club-callaway-ad-fallout-2026-12",
+    "imagine": "https://i.insider.com/6b1b6518cc2b68f64e732862?width=1200&format=jpeg",
+    "data": "2026-12-11T14:22:08Z"
+  },
+  {
+    "titlu": "Maia Sandu cere continuarea modernizării trupelor de carabinieri",
+    "rezumat": "Șefa statului a subliniat importanța carabinierilor în asigurarea securității Republicii Moldova, la aniversarea a 35 de ani de la formarea trupei.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/35-de-ani-de-la-formarea-trupelor-de-carabinieri-maia-sandu-modernizarea-trebuie-sa-continue",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796998458918-rx1xhdq3nq.jpg",
+    "data": "2026-12-11T14:22:08Z"
+  },
+  {
+    "titlu": "Dario Amodei, șeful Anthropic, desemnat Persoana Anului de revista Time",
+    "rezumat": "Directorul general al companiei de inteligență artificială a primit această distincție din partea celebrei publicații americane.",
+    "sursa": "Mold-Street",
+    "regiune": "MD",
+    "link": "https://www.mold-street.com/noutate/dario-amodei-seful-anthropic-desemnat-persoana-anului-de-revista-time",
+    "imagine": "https://www.mold-street.com/storage/mediu_gallery//1796998379.jpg",
+    "data": "2026-12-11T14:22:08Z"
+  },
+  {
+    "titlu": "Bărbat înarmat cu un cuțit, oprit în spitalul din Zalău",
+    "rezumat": "Momente de panică la spitalul din Zalău, unde un bărbat a amenințat cadrele medicale încercând să-și resusciteze mama decedată.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/un-barbat-a-intrat-inarmat-in-spital-ca-sasi-resusciteze-mama-moarta-cu-defibrilatorul-de-acasa-in-zalau-675260.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/11/5NRjRmOydcc_3O.jpg",
+    "data": "2026-12-11T14:22:08Z"
+  },
+  {
+    "titlu": "Replică dură a PSD după raportul Comisiei de la Veneția",
+    "rezumat": "Social-democrații resping concluziile Comisiei privind mandatul lui Dominic Fritz și acuză PNL și USR că pun în pericol fondurile europene.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/psd/replica-taioasa-dupa-raport-comisia-venetia-2053058",
+    "imagine": "https://s2.ziareromania.ro/?mmid=88c1256b40e6832526",
+    "data": "2026-12-11T14:22:08Z"
+  },
+  {
+    "titlu": "Repartiție suplimentară pentru peste 800 de locuri la Rezidențiat",
+    "rezumat": "Ministerul Sănătății a anunțat că pe 21 decembrie va avea loc repartizarea pentru cele 832 de locuri suplimentare la medicina de familie și de urgență.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/rezidentiat-2026-repartitia-suplimentara-are-loc-pe-21-decembrie-iar-cele-832-de-locuri-in-plus-sunt-pentru-specializarile-medicina-de-urgenta-si-medicina-de-familie-distributia-locurilor-noi-pe-c",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2023/11/medic_tanara_medicina_rezidentiat-e1701028794565.jpg",
+    "data": "2026-12-11T14:22:08Z"
+  },
+  {
+    "titlu": "Cele mai căutate accesorii pentru mașinile Tesla",
+    "rezumat": "O trecere în revistă a celor mai interesante și originale accesorii disponibile pe piață pentru vehiculele electrice Tesla.",
+    "sursa": "CleanTechnica",
+    "regiune": "INT",
+    "link": "https://cleantechnica.com/best-tesla-accessories",
+    "imagine": "https://cleantechnica.com/wp-content/uploads/2023/08/Tesla_Model_3_wheel_covers_sport-18.jpg",
+    "data": "2026-12-11T14:22:08Z"
+  },
+  {
+    "titlu": "Provocarea analfabetismului funcțional în școlile din Republica Moldova",
+    "rezumat": "Deși rata alfabetizării este ridicată, testele internaționale arată că mulți elevi moldoveni se află sub nivelul de competență la matematică.",
+    "sursa": "Diez.md",
+    "regiune": "MD",
+    "link": "https://diez.md/2026/11/16/cum-am-putea-reduce-analfabetismul-functional-printre-elevii-din-moldova-si-ce-ar-putea-schimba-profesorii-in-modul-in-care-se-preda-la-scoala",
+    "imagine": "https://diez.md/wp-content/uploads/2026/03/Clasa-scoala.jpg",
+    "data": "2026-12-11T14:22:08Z"
+  },
+  {
+    "titlu": "Creștere record a producției agricole și a exporturilor în Moldova",
+    "rezumat": "Sectorul agricol a înregistrat o valoare record în primele trei trimestre, balanța comercială reintrând pe excedent.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92445/productie-record-si-exporturi-peste-nivelul-maxim-anterior-sectorul-in-care-balanta-comerciala-revine-pe-excedent",
+    "imagine": "https://storage.moldova1.md/images/f85fa5a3-3f69-4cc1-9b00-9d3c0d5fe374.jpg",
+    "data": "2026-12-11T14:22:08Z"
+  },
+  {
+    "titlu": "Uniunea Europeană va taxa pentru prima dată țigările electronice",
+    "rezumat": "Noile produse cu nicotină vor fi supuse unor accize minime la nivel comunitar începând din anul 2032, conform unui acord recent.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/11/eu-countries-agree-to-tax-vapes-and-heated-tobacco-for-the-first-time-but-critics-say-the-",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/08/63/1200x675_cmsv2_4e31908e-2e12-5f3a-ba35-a720ed915c33-10030863.jpg",
+    "data": "2026-12-11T14:22:08Z"
+  },
+  {
+    "titlu": "Guvernul recunoaște eșecul PNRR din cauza lipsei de transparență",
+    "rezumat": "Un răspuns oficial al executivului arată că România a pierdut miliarde de euro din cauza modului haotic în care a fost conceput planul.",
+    "sursa": "Context.ro",
+    "regiune": "RO",
+    "link": "https://context.ro/lista-rusinii-europene-ii-un-minister-spune-oficial-ca-pnrr-a-esuat-pentru-ca-a-fost-gandit-sa-fie-netransparent-haotic-si-fara-logica",
+    "imagine": "https://context.ro/wp-content/uploads/2026/11/cover-pnrr.jpg",
+    "data": "2026-12-11T14:22:08Z"
+  },
+  {
+    "titlu": "Amenzi usturătoare pentru șoferii care încalcă regulile în parcări",
+    "rezumat": "Parlamentul a aprobat în primă lectură un proiect care sancționează ocuparea abuzivă a locurilor de parcare și depășirea timpului permis.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/e43baccfd952c8a6/reguli-mai-stricte-in-parcarile-publice-soferii-care-nu-le-respecta-risca-amenzi-de-pana-la-2-500-de-lei.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026121116124/8abd7d4a-d0df-457f-ab4c-752b47a5b07d.jpg",
+    "data": "2026-12-11T14:22:08Z"
+  },
+  {
+    "titlu": "Topul tabletelor cu ecran E Ink pentru citit și scris",
+    "rezumat": "O selecție a celor mai performante dispozitive cu cerneală electronică ideale pentru pasionații de lectură.",
+    "sursa": "Engadget",
+    "regiune": "INT",
+    "link": "https://www.engadget.com/mobile/tablets/best-e-ink-tablet-130037939.html",
+    "imagine": "https://www.engadget.com/engadget/best-e-ink-tablet-130037939/1ccb20d0-d75d-11f0-aeff-61a83ba6683c.jpg",
+    "data": "2026-12-11T14:22:08Z"
+  },
+  {
+    "titlu": "UDMR amenință cu moțiunea de cenzură în cazul comasării localităților",
+    "rezumat": "Kelemen Hunor avertizează că formațiunea sa ar putea susține o moțiune dacă Guvernul va comasa localități fără organizarea unui referendum.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/kelemen-hunor-motiune-cenzura-comasare-localitati-fara-referendum-21088122",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/05/8128903-mediafax_foto-alexandru_nechez-scaled.jpg",
+    "data": "2026-12-11T14:22:08Z"
+  },
+  {
     "titlu": "Elveția propune prețuri mai mari pentru medicamente noi",
     "rezumat": "Un grup de lucru recomandă creșterea prețurilor pentru medicamentele noi pentru a sprijini industria farmaceutică. De asemenea, raportul propune un fond de compensare pentru a proteja sistemul public de sănătate de costuri suplimentare.",
     "sursa": "Quartz",
@@ -69,15 +204,6 @@
     "regiune": "MD",
     "link": "https://www.ziarulnational.md/xi-jinping-va-vizita-sua-in-perioada-1316-decembrie-si-va-participa-la-summitul-g20-de-la-miami",
     "imagine": "https://www.ziarulnational.md/getimages/860x570x2/large/6b1bf67d8ed01_trump-xi-tw.webp",
-    "data": "2026-12-11T14:12:05Z"
-  },
-  {
-    "titlu": "Semnal de alarmă tras de o profesoară privind nivelul elevilor de clasa a IX-a",
-    "rezumat": "Fostul secretar de stat Maria Manea și profesor de limba română a exprimat îngrijorare pe rețelele de socializare. Aceasta a remarcat că elevii din noua promoție întâmpină dificultăți majore în a scrie corect și a formula fraze inteligibile.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/profesoara-maria-manea-am-anul-acesta-o-clasa-a-ix-a-in-incadrare-copiii-acestia-nu-stiu-sa-scrie-in-limba-romana-nu-pot-sa-formuleze-fraze-inteligibile-texte-lizibile-pur-si-simplu-m-am",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2025/04/Maria-Manea.jpg",
     "data": "2026-12-11T14:12:05Z"
   },
   {
@@ -6172,131 +6298,5 @@
     "link": "https://www.mold-street.com/noutate/investitiile-au-nevoie-de-predictibilitate-si-de-un-mediu-economic-competitiv-ce-asteapta-investitorii-de-la-republica-moldova",
     "imagine": "https://www.mold-street.com/storage//mediu_gallery//1796886357.jpg",
     "data": "2026-12-11T05:54:33Z"
-  },
-  {
-    "titlu": "Prețul motorinei a scăzut sub 10 lei pe litru",
-    "rezumat": "Șoferii au parte de ieftiniri la carburanți, prețul motorinei standard coborând sub pragul de 10 lei pe litru. Aceasta este prima scădere de acest fel înregistrată după mijlocul lunii august.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/motorina-a-coborat-sub-10-lei-pe-litru-pentru-prima-data-in-patru-luni-cat-economisesc-soferii-la-un-plin.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/11/054442/captura-de-ecran-2026-12-11-074342.png?fm=jpg&q=80&fit=crop&crop=1805%2C1016%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-11T05:54:33Z"
-  },
-  {
-    "titlu": "Amintiri din fotbalul anilor '90 cu fostul jucător Ruslan Sclelea",
-    "rezumat": "Fostul fotbalist Ruslan Sclelea își amintește de perioada sa la Zimbru și Agro din anii '90. Acesta povestește despre condițiile de atunci, când primele de meci includeau masă asigurată în cantonament, iar salariile erau plătite uneori în produse alcoolice.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/ruslan-skrelia-o-zimbru-agro-i-pereezde",
-    "imagine": "https://moldfootball.com/upfiles/info_line/c18c0f6e5af3e61a355e6b8f5e11d38121821782.jpg",
-    "data": "2026-12-11T05:54:33Z"
-  },
-  {
-    "titlu": "Noi taxe și impozite locale propuse pentru proprietari din 2027",
-    "rezumat": "Ministerul Finanțelor a publicat proiectul privind taxele și impozitele locale valabile din anul 2027. Măsurile vizează proprietarii de case, terenuri și autovehicule din România.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/noi-reguli-pentru-romanii-care-au-case-terenuri-si-masini-ce-impozite-vor-creste-de-la-1-ianuarie-2027-21087590",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/11/harta-impozitelor-locale-pentru-2027-orasele-in-care-romanii-ar-putea-plati-mai-mult-pentru-cine-ar-urma-sa-scada-taxele-scaled.jpg",
-    "data": "2026-12-11T05:54:33Z"
-  },
-  {
-    "titlu": "Gadi Eisenkot a devenit noul prim-ministru al Israelului",
-    "rezumat": "Liderul centrist Gadi Eisenkot a fost învestit în funcție de parlamentul israelian, preluând conducerea unui guvern fragil. Acest vot marchează finalul mandatului de lungă durată al lui Benjamin Netanyahu.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/update-gadi-eisenkot-a-fost-investit-prim-ministru-al-israelului-in-fruntea-unui-guvern-fragil-in-timp-ce-netanyahu-se-confrunta-cu-un-viitor-incert-1922404310002026122223046865",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23046865/1/gadi-eisenkot-captura.jpg?width=640",
-    "data": "2026-12-11T05:54:33Z"
-  },
-  {
-    "titlu": "Biletele de tren se scumpesc odată cu noul Mers al Trenurilor",
-    "rezumat": "Călătorii cu trenul vor plăti cu 6,6% mai mult pentru bilete începând din 13 decembrie. Scumpirile coincid cu intrarea în vigoare a noului Mers al Trenurilor 2026-2027, înainte de sărbătorile de iarnă.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/mersul-trenurilor-2026-2027/calatorii-calea-ferata-scumpesc-inainte-sarbatori-2052836",
-    "imagine": "https://s1.ziareromania.ro/?mmid=2d0ef56b409c803da7",
-    "data": "2026-12-11T05:54:33Z"
-  },
-  {
-    "titlu": "Primăriile mici din Republica Moldova, obligate să se amalgameze",
-    "rezumat": "Localitățile cu mai puțin de 3.000 de locuitori vor fi obligate să intre în procesul de amalgamare. Secretarul general al Guvernului, Alexei Buzu, a precizat că nicio primărie nu va mai putea funcționa sub acest prag demografic.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/pragul-de-3-mii-de-locuitori-obligatoriu-si-dupa-reforma-apl-ce-se-intampla-cu-primariile-care-nu-il-intrunesc",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796967261646-mp7dh5x8idm.jpg",
-    "data": "2026-12-11T05:45:35Z"
-  },
-  {
-    "titlu": "Reflecții despre libertate și reziliență în vremuri dificile",
-    "rezumat": "Un apel la reflecție asupra valorii fundamentale a libertății, inspirat din citate celebre și învățături de luat aminte. Textul subliniază importanța acestui concept în momentele de criză.",
-    "sursa": "Europa Liberă România",
-    "regiune": "RO",
-    "link": "https://romania.europalibera.org/a/vom-muri-si-vom-fi-liberi-sau-dictionar-politic-10-cuvinte-invatate-in-vremuri-bune-de-tinut-minte-in-vremuri-grele/33713525.html",
-    "imagine": "https://gdb.rferl.org/41f05258-3c90-4bab-a97a-6b1521eb9def_cx10_cy5_cw88_w1200_h630.jpg",
-    "data": "2026-12-11T05:45:35Z"
-  },
-  {
-    "titlu": "A murit Don McLean, celebrul artist american",
-    "rezumat": "Cântărețul și compozitorul american Don McLean, cunoscut pentru hituri precum „American Pie” și „Vincent”, s-a stins din viață la vârsta de 81 de ani.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/monden/a-murit-don-mclean-autorul-american-pie-avea-81-de-ani",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/Don-McLean-scaled.jpg",
-    "data": "2026-12-11T05:45:35Z"
-  },
-  {
-    "titlu": "Impactul negativ al războiului din Ucraina asupra Deltei Dunării",
-    "rezumat": "România resimte efectele economice și ecologice ale conflictului armat din țara vecină. Articolul analizează problemele de mediu cu care se confruntă Delta Dunării.",
-    "sursa": "Green Report",
-    "regiune": "RO",
-    "link": "https://green-report.ro/65-metri-care-sufoca-delta-dunarii-cum-plateste-romania-pretul-razboiului-din-ucraina",
-    "imagine": "https://green-report.ro/wp-content/uploads/2015/06/DSC2776b.jpg",
-    "data": "2026-12-11T05:45:35Z"
-  },
-  {
-    "titlu": "Nvidia ar putea repune în vânzare placa video GeForce RTX 3070 Ti",
-    "rezumat": "Producătorul american ia în calcul relansarea acestui model pentru a acoperi cererea de acceleratoare grafice de gaming. Placa nu este considerată suficient de atractivă pentru centrele de date dedicate inteligenței artificiale.",
-    "sursa": "Zona IT",
-    "regiune": "RO",
-    "link": "https://zonait.ro/geforce-rtx-3070-ti-relansat",
-    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/GeForce-RTX-3070-Ti.webp",
-    "data": "2026-12-11T05:45:35Z"
-  },
-  {
-    "titlu": "Întârzieri majore în proiectul podului Isaccea-Orlivka",
-    "rezumat": "La trei ani de la semnarea memorandumului româno-ucrainean, partea română nu a înregistrat nicio implicare oficială. CNAIR susține că nu există documente care să ateste necesitatea demarării procedurilor pentru construcția podului.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/trei-ani-semnarea-memorandumului-include-construirea-podului-isaccea-orlivka-zero-implicare-partea-romana-cnair-exista-niciun-document-oficial-reiasa-necesitatea-demararii-procedurilor-spune-1922403011002026120723044951",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23044951/1/whatsapp-image-2026-12-10-at-12-25-31.jpg?width=640",
-    "data": "2026-12-11T05:45:35Z"
-  },
-  {
-    "titlu": "Noi atacuri aeriene asupra podurilor din Kiev",
-    "rezumat": "Capitala Ucrainei a fost lovită din nou în cea de-a 1.751-a zi de război. Atacurile au afectat infrastructura rutieră, lăsând orașul divizat de-a lungul râului Nipru.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/razboi-in-ucraina-ziua-1-751-noi-lovituri-asupra-podurilor-din-kiev-capitala-ucraineana-rupta-de-a-lungul-niprului-21087574",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/5-1.png",
-    "data": "2026-12-11T05:45:35Z"
-  },
-  {
-    "titlu": "Panică la Iași: un panou LED s-a prăbușit peste scenă",
-    "rezumat": "Două persoane au fost rănite după ce un panou masiv s-a prăbușit în timpul Galei Mediului de Afaceri Ieșean. Incidentul a avut loc la un hotel din centrul orașului.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/panica-la-gala-mediului-de-afaceri-iesean-un-panou-led-s-a-prabusit-peste-scena-si-a-ranit-doua-persoane.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/11/054018/screenshot-2026-12-11-073920.png?fm=jpg&q=80&fit=crop&crop=1589%2C893%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-11T05:45:35Z"
-  },
-  {
-    "titlu": "Actualizări zilnice din economie și afaceri pe Bursa.ro",
-    "rezumat": "Platforma ofertează știri de ultimă oră și analize riguroase din domeniul financiar, politic și economic. Utilizatorii au acces la informații verificate în timp real.",
-    "sursa": "Bursa.ro",
-    "regiune": "RO",
-    "link": "https://www.bursa.ro/omul-sminteste-locul",
-    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
-    "data": "2026-12-11T05:45:35Z"
   }
 ]
