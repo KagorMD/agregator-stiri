@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Sistemul de garanție-returnare din Moldova, amânat până în mai 2027",
+    "rezumat": "Parlamentul a votat în primă lectură amânarea operaționalizării Sistemului de depozit pentru ambalaje. Noul termen de implementare a devenit 25 mai 2027, consumatorii urmând să recupereze 2 lei per recipient.",
+    "sursa": "Mold-Street",
+    "regiune": "MD",
+    "link": "https://www.mold-street.com/noutate/lansarea-sistemului-de-depozit-pentru-ambalaje-amanata-cu-patru-luni-consumatorii-vor-recupera-2-lei-per-recipient-abia-din-mai-2027",
+    "imagine": "https://www.mold-street.com/storage/news_img/2017/06/06/news2_mediu.jpg",
+    "data": "2026-12-11T11:12:22Z"
+  },
+  {
+    "titlu": "Ștefăniță Costin, numit secretar de stat la Ministerul Sănătății",
+    "rezumat": "Ștefan Costin a fost numit vineri în funcția de secretar de stat la Ministerul Sănătății. Anunțul a fost făcut în contextul noilor numiri din cadrul instituției.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/stefan-costin-noul-secretar-de-stat-in-ministerul-sanatatii-ce-spune-ministrul-sanatatii-21087937",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/932969561_1559534756232965_2534748976731685423_n-e1796986974180.jpg",
+    "data": "2026-12-11T11:12:22Z"
+  },
+  {
+    "titlu": "Salariile bugetarilor cresc cu 15% din 2027 în Republica Moldova",
+    "rezumat": "Deputații au aprobat în lectura a doua reforma salarială din sectorul bugetar. Peste 172.000 de funcții vor beneficia de majorări salariale medii de 15,7% începând cu 1 ianuarie 2027.",
+    "sursa": "Diez.md",
+    "regiune": "MD",
+    "link": "https://diez.md/2026/12/10/care-categorii-de-bugetari-vor-beneficia-de-cele-mai-mari-cresteri-salariale-din-2027-deputatii-au-aprobat-reforma-salariala",
+    "imagine": "https://diez.md/wp-content/uploads/2026/11/bani_optimized.jpg",
+    "data": "2026-12-11T11:12:22Z"
+  },
+  {
+    "titlu": "Matematicienii avertizează că inteligența artificială schimbă radical mediul academic",
+    "rezumat": "Studenții la matematică care au intrat la programele de masterat și doctorat într-o lume tradițională ies acum într-un mediu dominat puternic de inteligența artificială. Experții avertizează asupra dificultăților întâmpinate de noile generații.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/ai-math-grad-students-terence-tao-university-careers-2026-12",
+    "imagine": "https://i.insider.com/6b1abffccc2b68f64e7324ce?width=1200&format=jpeg",
+    "data": "2026-12-11T11:12:22Z"
+  },
+  {
+    "titlu": "Nicușor Dan a câștigat definitiv procesul cu AEP privind campania",
+    "rezumat": "Președintele a obținut o victorie definitivă în instanță împotriva Autorității Electorale Permanente. Instituția este obligată să i înapoieze peste 930.000 de lei reprezentând cheltuieli electorale.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/nicusor-dan-a-castigat-definitiv-procesul-cu-aep-presedintele-va-primi-inapoi-pes",
+    "imagine": "https://www.datocms-assets.com/43475/1780672842-nicusor-dan.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-11T11:12:22Z"
+  },
+  {
+    "titlu": "Creștere alarmantă a comerțului cu reptile exotice în Brazilia",
+    "rezumat": "Vânzările de reptile exotice ca animale de companie au explodat în Brazilia. Specialiștii trag un semnal de alarmă privind riscul unui dezastru ecologic major.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/sales-of-exotic-reptiles-as-pets-skyrocket-in-brazil-experts-warn-of-an-environmental-disaster",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/09104454/gecko_iterat.png",
+    "data": "2026-12-11T11:12:22Z"
+  },
+  {
+    "titlu": "O universitate australiană a creat un font indescifrabil pentru inteligența artificială",
+    "rezumat": "O instituție de învățământ superior din Australia a lansat un set de caractere lizibil pentru oameni, dar imposibil de citit de către roboții AI. Scopul este protejarea textelor împotriva colectării automatizate.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/o-universitate-din-australia-a-creat-sans-ai-un-font-care-nu-ar-putea-fi-citit-de-inteligenta-artificiala",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/sans-ai.jpg",
+    "data": "2026-12-11T11:12:22Z"
+  },
+  {
+    "titlu": "Paradoxul agriculturii moldovenești: exporturi mari, dar fără valoare adăugată",
+    "rezumat": "Agricultura din Republica Moldova a atins un vârf istoric al producției și al exporturilor agroalimentare. Cu toate acestea, economia suferă de un paradox structural prin exportul de materie primă în locul produselor finite.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/paradoxul-agriculturii-moldovenesti-exporturi-de-doua-miliarde-de-euro-dar-vindem-seminte-in-loc-de-ulei",
+    "imagine": "https://bani.md/wp-content/uploads/2022/08/porumb-scaled.jpg",
+    "data": "2026-12-11T11:12:22Z"
+  },
+  {
+    "titlu": "Garanțiile pentru ambalaje în Moldova devin funcționale în mai 2027",
+    "rezumat": "Platformele de știri din Republica Moldova reflectă detaliile privind noul termen de lansare a sistemului de reciclare. Proiectul prevede recuperarea banilor pe ambalaje începând de la jumătatea primăverii din 2027.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/sistemul-de-depozit-pentru-ambalaje-va-fi-lansat-pana-la-25-mai-2027",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b1bcadc34b3d_6b1bc3cdceee3_R3_23790.webp",
+    "data": "2026-12-11T11:12:22Z"
+  },
+  {
+    "titlu": "A murit Punch, puiul de maimuță devenit viral cu jucăria sa",
+    "rezumat": "Un pui de maimuță care a impresionat internetul după ce a fost abandonat de mamă și a devenit inseparable de o jucărie de pluș a murit la o grădină zoologică din Japonia. Vestea a fost confirmată oficial de îngrijitori.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/news/punch-the-monkey-dies-in-japan-zoo",
+    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/11/83ae9b82-a381-4824-8a5f-7b067999f9b1/thumbnail/1200x630/ad3e279df9314001e29cf89a883da1a7/gettyimages-2267198926.jpg",
+    "data": "2026-12-11T11:12:22Z"
+  },
+  {
+    "titlu": "Sonda Mars Odyssey a NASA și-a încheiat misiunea istorică pe Marte",
+    "rezumat": "După 25 de ani de explorare continuă a planetei roșii, sonda spațială Mars Odyssey și-a încheiat călătoria. Aceasta a reprezentat una dintre cele mai longeviv și de succes misiuni ale agenției spațiale americane.",
+    "sursa": "Știință & Tehnică",
+    "regiune": "RO",
+    "link": "https://stiintasitehnica.com/sonda-mars-odyssey-a-nasa-si-a-incheiat-calatoria-dupa-25-de-ani-de-explorare-a-planetei-marte",
+    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/mars-odyssey-orbiter-pia04816.jpg",
+    "data": "2026-12-11T11:12:22Z"
+  },
+  {
+    "titlu": "Qualcomm pregătește Firewheel AI, noul coprocesor pentru telefoanele Xiaomi",
+    "rezumat": "Gigantul tehnologic Qualcomm dezvoltă primul coprocesor dedicat inteligenței artificiale pentru smartphone-uri. Compania Xiaomi va integra în premieră această tehnologie pe dispozitivele sale.",
+    "sursa": "Zona IT",
+    "regiune": "RO",
+    "link": "https://zonait.ro/qualcomm-cpn3050-firewheel-coprocesor-ai-xiaomi",
+    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/cpn3050_hero.png",
+    "data": "2026-12-11T11:12:22Z"
+  },
+  {
+    "titlu": "Bilanțul aviației globale în 2026: cele mai aglomerate rute și zboruri",
+    "rezumat": "Companiile aeriene la nivel global au înregistrat cifre record în 2026, cu milioane de locuri puse în vânzare în zilele de vârf. În același timp, mai mulți operatori majori și-au încetat activitatea.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/11/worlds-longest-flight-and-the-busiest-routes-air-travel-in-2026-in-numbers",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/05/67/1200x675_cmsv2_08e22ce5-9aec-5f98-80db-da3c4c0906fa-10030567.jpg",
+    "data": "2026-12-11T11:12:22Z"
+  },
+  {
+    "titlu": "Parlamentul a votat noile reguli pentru calculul concediului anual",
+    "rezumat": "Deputații au aprobat în prima lectură un proiect de lege care modifică modul de acordare a zilelor de odihnă. Concediul va fi calculat în zile lucrătoare, asigurând un minimum de 22 de zile libere pentru bugetari și alte categorii.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/4b4d997fab628b5f/noile-reguli-de-calculare-a-concediului-anual-votate-in-prima-lectura-cate-zile-vor-primi-bugetarii-persoanele-cu-dizabilitati-si-parintii-cu-copii-minori.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261211101256/5c38a93f36e27c3338e3fbc5ad637df1edb17d87f49c2b8de1b00640897bf0a1.png",
+    "data": "2026-12-11T11:12:22Z"
+  },
+  {
+    "titlu": "Cele mai spectaculoase imagini din spațiu surprinse în anul 2026",
+    "rezumat": "Fotografiile astronomice ale anului includ cadre spectaculoase cu apusul Pământului în spatele Lunii, eclipse solare impresionante și prim-planuri detaliate ale Soarelui. Acestea reprezintă cele mai importante realizări vizuale în domeniul științelor spațiale.",
+    "sursa": "New Scientist",
+    "regiune": "INT",
+    "link": "https://www.newscientist.com/article/2601796-the-most-amazing-space-photos-of-2026",
+    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322655690.jpg",
+    "data": "2026-12-11T11:12:22Z"
+  },
+  {
     "titlu": "VIDEO // Contrabandă cu peste 700 de kilograme de pește viu, contracarată de polițiștii de frontieră la Ocnița",
     "rezumat": "Un bărbat de 42 de ani este cercetat penal de oamenii legii pentru contrabandă cu peste 700 de kilograme de pește viu. Cazul a fost documentat în localitatea Ocnița.",
     "sursa": "Deschide.md",
@@ -6163,140 +6298,5 @@
     "link": "https://stiri.md/article/politica/in-cautarea-unui-nou-ministru-al-apararii-grosu-asteapta-propunerile-lui-tofan",
     "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/886982aa023991ae7b7a43328ec41cf7.jpg",
     "data": "2026-12-10T20:55:14Z"
-  },
-  {
-    "titlu": "Elena Lasconi comentează anularea alegerilor prezidențiale din 2024",
-    "rezumat": "Fosta candidată la alegerile prezidențiale susține că Rusia nu a fost principalul factor responsabil pentru anularea scrutinului. Declarația sa a stârnit numeroase reacții în arena politică.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/elena-lasconi-anularea-alegerilor-prezidentiale-psd-pnl-iohannis-21087499",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2025/05/8033752-mediafax_foto-andreea_alexandru-scaled-e1756665781264.jpg",
-    "data": "2026-12-10T20:55:14Z"
-  },
-  {
-    "titlu": "Situația în grupa României la Campionatul European de Handbal",
-    "rezumat": "A luat sfârșit prima rundă din faza principală a competiției EHF EURO 2026 pentru grupa României. Meciul dintre Muntenegru și Norvegia a stabilit configurația actuală a clasamentului.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/handbal/clasamentul-din-grupa-romaniei-dupa-muntenegru-norvegia-ultimul-meci-al-zilei-din-faza-principala-a-ehf-euro-2026.html",
-    "imagine": "https://www.sport.ro/img/2026/12/10/204838/imago1087013764h.jpg?fm=jpg&q=80&fit=crop&crop=8640%2C4863%2C0%2C0&w=1280",
-    "data": "2026-12-10T20:55:14Z"
-  },
-  {
-    "titlu": "Ambasadoarea UE susține campania de donare de carte de la Președinție",
-    "rezumat": "Delegația Uniunii Europene în Republica Moldova a contribuit cu noi volume la campania „Biblioteca de sub bradul de Crăciun”. Donația include opere ale unor autori locali, traduceri din literatura europeană și cărți despre comunitatea europeană.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/ambasadoarea-ue-s-a-alaturat-campaniei-biblioteca-de-sub-bradul-de-craciun",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/biblioteca-de-sub-brad-iwona-piorka.jpg",
-    "data": "2026-12-10T20:55:14Z"
-  },
-  {
-    "titlu": "Regretele unui fost fotbalist moldovean: ratarea transferului în Bundesliga",
-    "rezumat": "Fostul atacant al naționalei Moldovei, Alexandru Golban, a acordat un interviu în care vorbește despre momentele de răscruce ale carierei sale. Acesta mărturisește că a crezut până la 28 de ani că va ajunge în Bundesliga.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/aleksandr-golban-do-28-let-esce-veril-ch",
-    "imagine": "https://moldfootball.com/upfiles/info_line/93bf160a16e6d3cfd0e2f871572195df73433806.jpg",
-    "data": "2026-12-10T20:44:01Z"
-  },
-  {
-    "titlu": "Țigări de contrabandă descoperite în podeaua unei mașini spre România",
-    "rezumat": "Polițiștii de frontieră au depistat peste 60.000 de țigări ascunse într-un compartiment special din podeaua unui autoturism. Marfa, în valoare de peste 140.000 de lei, era transportată spre România.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/peste-60-000-de-tigari-ascunse-in-podeaua-dubla-a-unei-masini-care-mergea-spre-romania",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/contrabanda-tigari.jpg",
-    "data": "2026-12-10T20:44:01Z"
-  },
-  {
-    "titlu": "Inflația din Republica Moldova a urcat la 11,5% în noiembrie",
-    "rezumat": "Rata anuală a inflației și-a continuat tendința de creștere, ajungând la 11,5% în luna noiembrie. Prețurile medii de consum s-au majorat vizibil față de aceeași perioadă a anului trecut.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/f8725fa10759098f/presiune-tot-mai-mare-pe-bugetele-familiilor-inflatia-a-urcat-la-1152percent-in-luna-noiembrie.html?icid=widget:numbers:header-strip:fa-money_11_52pct_pct",
-    "imagine": "https://media.unimedia.info/unimedia/20261210101228/1fb7a538164b9d7a022d683ebfc1e6fc7f8d65d90b039c3a0713315b57273ae8.jpg",
-    "data": "2026-12-10T20:44:01Z"
-  },
-  {
-    "titlu": "Zelenski avertizează asupra unei ierni dificile și critică poziția lui Trump",
-    "rezumat": "Liderul ucrainean s-a arătat nemulțumit de acțiunile lui Donald Trump în contextul conflictului cu Rusia. Totodată, acesta a tras un semnal de alarmă privind riscurile unei ierni extrem de grele.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/zelensky-ukraine-winter-trump-b3099577.html",
-    "imagine": "https://static.independent.co.uk/2026/10/10/19/2296068791..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-10T20:44:01Z"
-  },
-  {
-    "titlu": "Cele mai bune telefoane Samsung pe care le poți cumpăra",
-    "rezumat": "Gama de smartphone-uri Samsung oferă opțiuni pentru toate buzunarele, de la modele accesibile până la dispozitive pliabile de top. Testele recente arată care sunt cele mai potrivite telefoane în funcție de nevoile utilizatorilor.",
-    "sursa": "ZDNET",
-    "regiune": "INT",
-    "link": "https://www.zdnet.com/article/best-samsung-phone",
-    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/b0ef447c-382c-462d-a250-763624931a93-1-201-a_a2987f.jpg",
-    "data": "2026-12-10T20:44:01Z"
-  },
-  {
-    "titlu": "Buletin informativ Politico despre tehnologie și inteligență artificială",
-    "rezumat": "Platforma propune o analiză zilnică dedicată politicilor digitale și evoluțiilor din sectorul tehnologic. Abonații pot afla în fiecare dimineață noutăți esențiale despre viitorul digital.",
-    "sursa": "Politico Europe",
-    "regiune": "INT",
-    "link": "https://www.politico.eu/politico-pro-technologie-newsletter-trial",
-    "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2025/10/21/Technology-FA.png",
-    "data": "2026-12-10T20:44:01Z"
-  },
-  {
-    "titlu": "Vladimir Putin evită să speculeze privind data încheierii războiului",
-    "rezumat": "Președintele rus a refuzat să ofere un termen pentru finalizarea conflictului din Ucraina în cadrul conferinței sale de presă. De asemenea, el a subliniat capacitatea arsenalului nuclear al Rusiei pe fondul tensiunilor cu Occidentul.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/putin-refuza-sa-dea-o-data-a-sfarsitului-razboiului-din-ucraina-1922404810002026121223045277",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23045277/2/moscova-garda-nationala-patrula-9-dec-afp.jpg?width=640",
-    "data": "2026-12-10T20:44:01Z"
-  },
-  {
-    "titlu": "Apartament cu două camere vândut cu doar 5.900 de euro în România",
-    "rezumat": "O locuință de 45 de metri pătrați a fost scoasă la vânzare la un preț extrem de redus, comparabil cu cel al unei mașini second-hand. Proprietatea se află într-o zonă pitorească a țării.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/apartamentul-care-costa-cat-o-masina-second-hand-2578179.html",
-    "imagine": "https://cdn.adh.reperio.news/image-3/396c739a-0d1e-4008-a11f-5d1722657d14/index.webp?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-10T20:44:01Z"
-  },
-  {
-    "titlu": "Dominic Fritz solicită un buget transparent și respinge asumarea răspunderii",
-    "rezumat": "Liderul USR cere ca legea bugetului să fie dezbătută prin procedură parlamentară normală și nu prin asumarea răspunderii Guvernului. Formațiunea nu exclude sprijinirea unei moțiuni de cenzură dacă va fi cazul.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/stirile-zilei/dominic-fritz-cere-un-buget-serios-si-onest-si-respinge-asumarea-raspunderii-de-catre-guvern-ce-spune-despre-o-posibila-motiune-de-cenzura-23857915",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8169021-mediafax_foto-emanuel_titus_iliesi-1-scaled.jpg",
-    "data": "2026-12-10T20:44:01Z"
-  },
-  {
-    "titlu": "Despăgubiri de milioane de ani în urma incendiului din Poiana Brașov",
-    "rezumat": "Compania de asigurări va achita aproximativ 7 milioane de lei pentru pagubele produse la cele opt apartamente afectate. Incidentul a avut loc la Hotelul Alpin din stațiune.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/ce-suma-achita-firma-de-asigurari-in-urma-incendiului-de-la-hotelul-alpin-din-poiana-brasov-21087475",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/11/incendiul-devastator-de-la-hotelul-alpin-din-poiana-brasov-a-fost-stins-abia-dupa-36-de-ore.jpg",
-    "data": "2026-12-10T20:44:01Z"
-  },
-  {
-    "titlu": "Reacții dure după izbucnirea scandalului de corupție de la Ministerul Apărării",
-    "rezumat": "Focul corupției din armată a fost catalogat de foști oficiali și parlamentari drept o infracțiune gravă împotriva cetățenilor. Aceștia au criticat dur licitațiile trucate și întârzierile înregistrate.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92399/scandalul-de-coruptie-de-la-ministerul-apararii--s-au-furat-si-din-bani-si-din-timp--ce-spun-fostii-oficiali-si-expertii-despre-licitatiile-trucate",
-    "imagine": "https://storage.moldova1.md/images/6f412c27-ff6c-49d0-b1f6-00378c596ace.jpg",
-    "data": "2026-12-10T20:44:01Z"
-  },
-  {
-    "titlu": "Filmele generate de AI pun la încercare consistența modelelor video",
-    "rezumat": "Chiar și cele mai performante modele video actuale întâmpină dificultăți de menținere a coerenței pe parcursul unor durate mai mari. Testele arată limitele tehnologiei în producțiile extinse.",
-    "sursa": "IEEE Spectrum",
-    "regiune": "INT",
-    "link": "https://spectrum.ieee.org/ai-movie-seedance-sora-films",
-    "imagine": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-human-hand-placing-a-video-generation-prompt-onto-a-computer-screen-with-pixelated-ai-hands-swoopi.jpg?id=68878416&width=1200&height=600&coordinates=0%2C253%2C0%2C349",
-    "data": "2026-12-10T20:44:01Z"
   }
 ]
