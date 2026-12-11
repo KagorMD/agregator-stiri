@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Un Congresman american îl critică dur pe Narendra Modi",
+    "rezumat": "Reprezentantul Jim McGovern susține că Washingtonul trebuie să ia atitudine față de abuzurile democratice din India. Declarația vine pe fondul acuzațiilor privind eliminarea a peste 130 de milioane de alegători de pe listele electorale.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/india/india-voter-deletion-gyanesh-kumar-us-b3100105.html",
+    "imagine": "https://static.independent.co.uk/2026/10/14/06/2299459296..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-11T01:05:52Z"
+  },
+  {
+    "titlu": "România, vulnerabilă în fața unei noi epidemii de rujeolă",
+    "rezumat": "În timp ce mortalitatea cauzată de rujeolă a ajuns la un minim global, România rămâne în urmă cu imunizarea. Doar 66% dintre copiii din țară au primit prima doză a vaccinului ROR.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/sanatate/in-plin-secol-xxi-romania-risca-o-noua-epidemie-2576987.html",
+    "imagine": "https://cdn.adh.reperio.news/image-8/83dab5be-d096-42dc-bdf5-f266f6e15c8b/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-11T01:05:52Z"
+  },
+  {
+    "titlu": "Comunități indigene din Filipine se opun unui parc solar",
+    "rezumat": "Mai multe sate indigene resping un nou proiect de energie solară în zonă. Situația este semnalată de rapoarte recente din domeniul conservării mediului.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/indigenous-villages-turn-against-solar-plant-project-in-the-philippines-report-finds",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11001331/JET03283-scaled.jpeg",
+    "data": "2026-12-11T01:05:52Z"
+  },
+  {
     "titlu": "De la programator în Iași la lider de echipe în Danemarca",
     "rezumat": "Angela Timofte a părăsit România în 2012 pentru a urma studii de masterat în Danemarca. Acolo și-a construit o carieră de succes în managementul echipelor globale, luând totul de la zero.",
     "sursa": "Start-up.ro",
@@ -6270,33 +6297,6 @@
     "regiune": "MD",
     "link": "https://www.rise.md/articol/din-complice-in-coautor-rolul-lui-corneliu-ghimpu-in-frauda-bancara",
     "imagine": "https://www.rise.md/wp-content/uploads/2026/10/Ghimpu_VB_01.jpg",
-    "data": "2026-12-10T14:52:27Z"
-  },
-  {
-    "titlu": "Preferințele culinare și de cumpărături ale moldovenilor în 2026",
-    "rezumat": "Datele platformei Glovo arată că moldovenii au comandat frecvent preparate asiatice, mâncare tradițională și produse de îngrijire personală. Anul trecut a adus schimbări notabile în obiceiurile de consum.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/324750b51349a826/glovo-radar-2026-sushi-burgeri-zeama-produse-skincare-si-flori-un-an-in-moldova-vazut-prin-produsele-comandate.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261210151244/65d2fa6b-7a6e-4c65-a4d7-0ef4df5f8c41.jpg",
-    "data": "2026-12-10T14:52:27Z"
-  },
-  {
-    "titlu": "Trei judecători, dați afară din magistratură de CSM",
-    "rezumat": "Consiliul Superior al Magistraturii a dispus excluderea a trei judecători din sistem. Unul dintre magistrați s-a remarcat printr-un dosar în care a amânat pronunțarea de 218 ori.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/csm-trei-judecatori-exclusi-din-magistratura-218-amanari-intr-un-dosar-21087109",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/images.jpeg",
-    "data": "2026-12-10T14:52:27Z"
-  },
-  {
-    "titlu": "Noi tronsoane din Autostrada Transilvania ar putea fi deschise traficului",
-    "rezumat": "CNAIR anunță că circulația pe două secțiuni din Autostrada Transilvania s-ar putea deschide săptămâna viitoare. Totul depinde de finalizarea cu succes a recepției ultimelor lucrări efectuate.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/cnair-circulatia-pe-autostrada-transilvania-se-deschide-saptamana-viitoare-pe-doua-portiuni-de-drum-daca-va-fi-admisa-receptia-la-ultimele-lucrari-1922404510322026121623045985",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23045985/1/316136763-3845234635702814-3958007049421059448-n.jpg?width=640",
     "data": "2026-12-10T14:52:27Z"
   }
 ]
