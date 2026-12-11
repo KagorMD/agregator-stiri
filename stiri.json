@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Discord renunță la Electron în favoarea unei aplicații bazate pe Rust",
+    "rezumat": "Noua versiune Discord promet timp de încărcare mai rapid și un consum redus de memorie. Aplicația este construită pe baza limbajului de programare Rust.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png",
+    "data": "2026-12-11T22:32:40Z"
+  },
+  {
+    "titlu": "Permise controversate pentru deversarea apelor reziduale petroliere în Texas",
+    "rezumat": "Autoritățile au publicat trei proiecte de permise care ar permite companiilor să deverseze milioane de galoane de apă tratată pe zi în bazinul râului Pecos. Decizia stârnește îngrijorări privind impactul asupra mediului.",
+    "sursa": "Inside Climate News",
+    "regiune": "INT",
+    "link": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits",
+    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1242669574.jpg",
+    "data": "2026-12-11T22:32:40Z"
+  },
+  {
+    "titlu": "Maryland, stare de urgență din cauza atacurilor cibernetice bazate pe AI",
+    "rezumat": "Departamentul Muncii a anunțat că atacurile cibernetice îndreptate împotriva sistemelor de șomaj din stat fac obiectul unei anchete penale deschise.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12",
+    "imagine": "https://i.insider.com/6b1c6dfccc2b68f64e732cfa?width=1200&format=jpeg",
+    "data": "2026-12-11T22:32:40Z"
+  },
+  {
+    "titlu": "Donald Trump anunță că Putin a acceptat armistiții de iarnă în Ucraina",
+    "rezumat": "Președintele SUA a declarat că Vladimir Putin a acceptat două încetări temporare ale focului de sărbători și un schimb masiv de prizonieri. Anunțul vine în timp ce Moscova a continuat atacurile sângeroase pe teritoriul ucrainean.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/update-donald-trump-afirma-vladimir-putin-acceptat-doua-armistitii-sarbatorile-sfarsit-an-presedintele-sua-anunta-schimb-cateva-mii-prizonieri-intre-rusia-ucraina-reactia-zelenski-spune-kremlinul-1922401511002026122023048923",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23048923/1/trump-zambitor.jpg?width=640",
+    "data": "2026-12-11T22:32:40Z"
+  },
+  {
     "titlu": "OpenAI vrea să se listeze la bursă la începutul lui 2027",
     "rezumat": "Creatorul ChatGPT le transmite experților din piața financiară că intenționează să se listeze la bursă în prima jumătate a anului 2027. Planurile companiei vin pe fondul interesului crescut pentru tehnologia sa.",
     "sursa": "Business Insider",
@@ -6261,42 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.businessinsider.com/google-search-click-data-ctr-ai-overviews-mode-gemini-2026-12",
     "imagine": "https://i.insider.com/6b1bcc3cb54e5809c74e0f90?width=1200&format=jpeg",
-    "data": "2026-12-11T11:52:17Z"
-  },
-  {
-    "titlu": "Japonia vrea să construiască peroane feroviare cu imprimante 3D",
-    "rezumat": "O companie feroviară japoneză testează o nouă tehnologie pentru modernizarea gărilor. Noile platforme ar putea fi instalate rapid, chiar și în cursul unei singure nopți.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/japonia-vrea-sa-construiasca-peroane-de-cale-ferata-cu-imprimante-3d-platformele-ar-putea-fi-montate-intr-o-singura-noapte",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Japonia-vrea-sa-construiasca-peroane-de-cale-ferata-cu-imprimante-3D.jpg",
-    "data": "2026-12-11T11:52:17Z"
-  },
-  {
-    "titlu": "Noi facilități pentru fermierii mici din Republica Moldova",
-    "rezumat": "Parlamentul a votat un proiect de lege care simplifică birocrația pentru micii agricultori. Cei care dețin suprafețe reduse de teren vor avea parte de mai puține controale și reguli flexibile.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92430/noi-reguli-de-subventionare-in-agricultura-facilitati-pentru-fermele-mici-si-plati-directe-la-hectar",
-    "imagine": "https://storage.moldova1.md/images/ca8772fc-be3a-4b2f-843f-144d113f40df.jpg",
-    "data": "2026-12-11T11:52:17Z"
-  },
-  {
-    "titlu": "Bărbat reținut după ce a amenințat medicii la spitalul din Zalău",
-    "rezumat": "Un individ a intrat înarmat cu un cuțit în Secția de Chirurgie Generală a spitalului, după ce a aflat de moartea mamei sale. Agresorul a fost rapid imobilizat și reținut de oamenii legii.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/zalau/incident-grav-spital-barbat-amenintare-medici-cutit-2052903",
-    "imagine": "https://s2.ziareromania.ro/?mmid=a162d56b2ff20fd6f4",
-    "data": "2026-12-11T11:52:17Z"
-  },
-  {
-    "titlu": "Alexandr Stoianoglo a preluat oficial mandatul în Găgăuzia",
-    "rezumat": "Alexandr Stoianoglo a devenit oficial noul bașcan al regiunii autonome Găgăuzia. Ceremonia de învestire a inclus depunerea jurământului în limbile română, găgăuză și rusă.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/politica/alexandr-stoianoglo-a-preluat-functia-de-bascan-al-gagauziei",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/fe2de23eb06864cebd9ac1fbdc35e898.jpg",
     "data": "2026-12-11T11:52:17Z"
   }
 ]
