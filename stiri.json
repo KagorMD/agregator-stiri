@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "De ce cimitirele rămân spații verzi doar în acte",
+    "rezumat": "Autoritățile mențin o contradicție legislativă veche privind statutul real al cimitirelor. Deși sunt considerate spații verzi pe hârtie, regimul lor actual ridică semne de întrebare.",
+    "sursa": "Green Report",
+    "regiune": "RO",
+    "link": "https://green-report.ro/cimitirele-sunt-spatii-verzi-doar-pe-hartie-cum-perpetueaza-autoritatile-o-contradictie-legala",
+    "imagine": "https://green-report.ro/wp-content/uploads/2026/01/cimitero-kerepesi.jpg",
+    "data": "2026-12-11T00:46:13Z"
+  },
+  {
+    "titlu": "Stocarea energiei, soluția pentru provocările stațiilor de Încărcare rapidă",
+    "rezumat": "Creșterea numărului de mașini electrice impune extinderea infrastructurii de încărcare rapidă. Stațiile de mare putere se confruntă însă cu probleme majore care pot fi depășite prin sisteme de stocare a energiei.",
+    "sursa": "CleanTechnica",
+    "regiune": "INT",
+    "link": "https://cleantechnica.com/battery-powered-ev-charging",
+    "imagine": "https://cleantechnica.com/wp-content/uploads/2023/11/jule_main.png",
+    "data": "2026-12-11T00:46:13Z"
+  },
+  {
+    "titlu": "Noua lege privind autorizațiile aduce schimbări majore pentru mediu",
+    "rezumat": "Legea americană pentru accesibilitate și locuri de muncă își propune să simplifice birocrația. Măsurile ar putea avea însă un impact profund și imprevizibil asupra sectorului energetic și al mediului.",
+    "sursa": "Inside Climate News",
+    "regiune": "INT",
+    "link": "https://insideclimatenews.org/news/10122026/inside-clean-energy-bipartisan-american-affordability-and-jobs-act",
+    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2308123502.jpg",
+    "data": "2026-12-11T00:46:13Z"
+  },
+  {
+    "titlu": "Performanță istorică pentru taekwondoul moldovenesc la Jocurile Olimpice de Tineret",
+    "rezumat": "La doar 16 ani, Dmitrii Balagula a adus Republicii Moldova prima medalie olimpică de bronz la taekwondo. Sportivul vorbește despre sacrificiile și emoțiile trăite la competiția din Dakar, unde a concurat chiar de ziua lui.",
+    "sursa": "Diez.md",
+    "regiune": "MD",
+    "link": "https://diez.md/2026/12/10/am-castigat-bronzul-chiar-de-ziua-mea-dmitrii-balagula-despre-experienta-la-jocurile-olimpice-de-tineret-de-la-dakar",
+    "imagine": "https://diez.md/wp-content/uploads/2026/12/925923282_1450128747327094_140116673272700797_n-1-e1796912946668.jpg",
+    "data": "2026-12-11T00:46:13Z"
+  },
+  {
     "titlu": "Roman Dumenko de la Dacia Buiucani, cel mai bun fotbalist",
     "rezumat": "Portarul în vârstă de 22 de ani a fost desemnat cel mai bun jucător al primei faze a campionatului. El a obținut o medie remarcabilă pe platforma de analize SofaScore.",
     "sursa": "Moldfootball",
@@ -6261,42 +6297,6 @@
     "regiune": "RO",
     "link": "https://playtech.ro/2026/o-noua-planeta-pitica-descoperita-dincolo-de-neptun-cu-ajutorul-inteligentei-artificiale-chatbotul-claude-a-identificat-corpul-ceresc-in-doar-cinci-ore",
     "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Laptop-Chatroom-Overlooking-a-Cosmic-Planet.png",
-    "data": "2026-12-10T14:52:27Z"
-  },
-  {
-    "titlu": "Reacția Guvernului român la acuzațiile formulate de Rusia",
-    "rezumat": "Executivul de la București a respins acuzațiile Moscovei privind o presupusă intenție de a absorbi Republica Moldova. Oficialii români au subliniat că relația bilaterală se bazează pe sprijin european, istorie și cultură comună.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/politic/reactia-guvernului-dupa-ce-rusia-a-acuzat-romania-ca-vrea-sa-absoarba-republica-moldova-23857716",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/10/carbunaru.jpg",
-    "data": "2026-12-10T14:52:27Z"
-  },
-  {
-    "titlu": "De la programare în Iași la carieră internațională în Danemarca",
-    "rezumat": "Angela Timofte a părăsit România în 2012 pentru a urma un master în Danemarca. Aceasta a reușit să se adapteze cu succes și să ajungă la conducerea unor echipe tehnice globale.",
-    "sursa": "Start-up.ro",
-    "regiune": "RO",
-    "link": "https://start-up.ro/angela-timofte-din-iasi-in-danemarca-de-la-programare-la-conducerea-echipelor-globale-si-curajul-de-a-o-lua-de-la-zero-romani-din-lume",
-    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39525/image-39525-760x400-00-65.jpg?v=1796818547",
-    "data": "2026-12-10T14:52:27Z"
-  },
-  {
-    "titlu": "Despre platforma de tehnologie și media The Verge",
-    "rezumat": "Fondată în 2011, publicația analizează impactul tehnologiei asupra vieții cotidiene. Site-ul oferă publicului știri de ultimă oră, recenzii și investigații ample în format text, video și podcast.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/version-history-podcast",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/iPad_Site.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-10T14:52:27Z"
-  },
-  {
-    "titlu": "Congresman american îl critică dur pe premierul Narendra Modi",
-    "rezumat": "Jim McGovern susține că Washingtonul trebuie să ia atitudine față de presupusele derapaje democratice din India. Declarația vine după rapoarte privind eliminarea a peste 130 de milioane de nume de pe listele electorale.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/asia/india/india-voter-deletion-gyanesh-kumar-us-b3100105.html",
-    "imagine": "https://static.independent.co.uk/2026/10/14/06/2299459296..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
     "data": "2026-12-10T14:52:27Z"
   }
 ]
