@@ -1,12 +1,66 @@
 [
   {
-    "titlu": "Sudul Californiei va asigura 90% din reducerile de apă pentru fluviul Colorado",
-    "rezumat": "Măsurile anunțate miercuri au rolul de a stabiliza rezervele de apă pentru o perioadă de doi ani. În același timp, guvernul federal a cerut respingerea parțială a unui proces intentat în Nevada privind gestionarea fluviului.",
+    "titlu": "Autoritățile verifică activitatea companiei Yandex Moldova și securitatea datelor",
+    "rezumat": "Guvernul de la Chișinău a inițiat o investigație privind controlul exercitat asupra companiei Yandex Moldova. Consiliul de securitate analizează destinația datelor colectate de la clienți.",
+    "sursa": "RISE Moldova",
+    "regiune": "MD",
+    "link": "https://www.rise.md/articol/cine-controleaza-yandex-moldova-si-unde-ajung-datele-clientilor",
+    "imagine": "https://www.rise.md/wp-content/uploads/2026/10/Yandex-cover_01.jpg",
+    "data": "2026-12-11T00:16:01Z"
+  },
+  {
+    "titlu": "General american tras la răspundere în Senat pentru un atac în Kuweit",
+    "rezumat": "Un oficial militar de rang înalt a fost chestionat dur de senatorii americani în legătură cu un atac mortal din Kuweit. Liderul comisiei i-a cerut insistent răspunsuri directe.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/news/top-general-grilled-by-senators-about-deadly-kuwait-attack-early-in-iran-war",
+    "imagine": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/10/b28849f4-6136-4d8b-9b03-b918e835c1c6/thumbnail/1200x630g2/570cff901e5297e9851d8532412cdab8/gettyimages-2308577276.jpg",
+    "data": "2026-12-11T00:16:01Z"
+  },
+  {
+    "titlu": "Gadi Eisenkot preia conducerea în Israel, viitorul lui Netanyahu este incert",
+    "rezumat": "Scena politică din Israel trece prin schimbări majore după ce Gadi Eisenkot a preluat conducerea. Această mutare aduce semne de întrebare privind viitorul politic al premierului Benjamin Netanyahu.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/gadi-eisenkot-preia-conducerea-israelului-iar-viitorul-lui-netanyahu-devine-incert",
+    "imagine": "https://www.ziarulnational.md/getimages/822x427x2/large/6b1b31af4f1a3_gadi-eisenkot-captura.webp",
+    "data": "2026-12-11T00:16:01Z"
+  },
+  {
+    "titlu": "Congresul SUA a respins un proiect-cadru privind apărarea",
+    "rezumat": "Parlamentarii americani au respins o lege strategică de apărare care includea referiri directe la România. Această decizie reprezintă un obstacol pentru liderii republicani și administrația Trump.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/un-text-cadru-privind-apararea-sua-a-fost-respins-in-congresul-american-romania-era-mentionata-explicit-in-proiectul-legii-americane-a-apararii-pentru-2027-1922403411002026120123047044",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23047044/1/us-congress-tw2.png?width=640",
+    "data": "2026-12-11T00:16:01Z"
+  },
+  {
+    "titlu": "Emisiile de carbon ale Chinei au scăzut datorită energiei curate",
+    "rezumat": "Pentru prima dată, producția de energie verde a redus emisiile de dioxid de carbon din China. Această evoluție a avut loc în pofida creșterii rapide a cererii de electricitate.",
+    "sursa": "Carbon Brief",
+    "regiune": "INT",
+    "link": "https://www.carbonbrief.org/analysis-clean-energy-just-put-chinas-co2-emissions-into-reverse-for-first-time",
+    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2025/05/3AN9G2G.webp",
+    "data": "2026-12-11T00:16:01Z"
+  },
+  {
+    "titlu": "UEFA a schimbat formatul preliminariilor pentru EURO U21",
+    "rezumat": "Comitetul Executiv al UEFA a aprobat un nou sistem de calificare pentru Campionatul European de tineret. Noile reguli se vor aplica începând cu preliminariile pentru turneul din 2029.",
+    "sursa": "Moldfootball",
+    "regiune": "MD",
+    "link": "https://moldfootball.com/ru/news/uefa-izmenil-format-otbora-na-evro-u21-c",
+    "imagine": "https://moldfootball.com/upfiles/info_line/ca38f9dfcf9e21322b07132305add78755651648.png",
+    "data": "2026-12-11T00:16:01Z"
+  },
+  {
+    "titlu": "Sudul Californiei va reduce masiv consumul de apă din Colorado",
+    "rezumat": "Autoritățile din California vor implementa reduceri drastice ale consumului de apă pentru a stabiliza rezervele regionale. Măsurile vin în sprijinul planului ecologic pentru bazinul fluviului Colorado.",
     "sursa": "Inside Climate News",
     "regiune": "INT",
     "link": "https://insideclimatenews.org/news/10122026/colorado-river-plan-southern-california-water-cuts",
     "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/ARV02570-2.jpg",
-    "data": "2026-12-11T00:05:09Z"
+    "data": "2026-12-11T00:16:01Z"
   },
   {
     "titlu": "Guvernatorul Băncii Naționale a Ucrainei a demisionat în urma unor neînțelegeri cu Zelenski",
@@ -6244,59 +6298,5 @@
     "link": "https://stirileprotv.ro/stiri/actualitate/cum-va-functiona-portofelul-digital-al-romanilor-documentele-care-vor-puea-fi-pastrate-pe-telefon.html",
     "imagine": "https://stirileprotv.ro/img/2025/09/28/210000/62578729.jpg?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
     "data": "2026-12-10T14:43:20Z"
-  },
-  {
-    "titlu": "Paul de România încearcă să blocheze extrădarea din Franța",
-    "rezumat": "Avocații lui Paul de România au contestat expertiza medicală din Franța care permitea extrădarea sa pentru executarea pedepsei din dosarul Fermei Regale Băneasa. Apărarea invocă riscuri grave de sănătate, în timp ce parchetul francez acuză presiuni asupra medicului expert.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/paul-de-romania/cerere-amanare-extradare-franta-sanatate-2052825",
-    "imagine": "https://s1.ziareromania.ro/?mmid=8056b56aecfc0a8713",
-    "data": "2026-12-10T14:43:20Z"
-  },
-  {
-    "titlu": "Vicepreședintele Curții de Conturi are cel puțin zece consilieri la cabinet",
-    "rezumat": "O investigație jurnalistică dezvăluie că Ion Mocioalcă, vicepreședintele Curții de Conturi numit în 2023 la propunerea PSD, are cel puțin zece consilieri în cabinetul său personal. Cazul aduce în discuție problema sinecurilor din instituțiile publice de control.",
-    "sursa": "Context.ro",
-    "regiune": "RO",
-    "link": "https://context.ro/gruparile-sinecuriste-de-la-curtea-de-conturi-ep-1-baronul-ion-mocioalca-si-cei-zece-consilieri-ai-sai",
-    "imagine": "https://context.ro/wp-content/uploads/2026/11/Untitled-1200-x-800-px-6.png",
-    "data": "2026-12-10T14:43:20Z"
-  },
-  {
-    "titlu": "Nicușor Dan scade în sondaje: Cota de încredere a ajuns la 17%",
-    "rezumat": "Un nou barometru sociologic arată o scădere importantă a cotei de încredere a primarului general Nicușor Dan. Analiștii politici explică declinul prin turbulențele recente din viața politică și prin erodarea imaginii publice a liderilor din administrație.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/interviurile-lui-marius-pancu/de-ce-e-ajuns-nicusor-dan-la-17-cota-de-incredere-analist-incaseaza-ca-ilie-bolojan-si-psd-675098.html",
-    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/10/Mypier47piO_3O.jpg",
-    "data": "2026-12-10T14:43:20Z"
-  },
-  {
-    "titlu": "Impactul noii legi americane privind autorizarea proiectelor energetice",
-    "rezumat": "Noua legislație din Statele Unite își propune să reducă birocrația în aprobarea proiectelor majore de infrastructură. Schimbările stârnește dezbateri aprinse, având potențiale consecințe de lungă durată atât pentru sectorul energetic, cât și pentru protecția mediului.",
-    "sursa": "Inside Climate News",
-    "regiune": "INT",
-    "link": "https://insideclimatenews.org/news/10122026/inside-clean-energy-bipartisan-american-affordability-and-jobs-act",
-    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2308123502.jpg",
-    "data": "2026-12-10T14:43:20Z"
-  },
-  {
-    "titlu": "Consiliul Concurenței analizează preluarea Șantierului Naval Mangalia",
-    "rezumat": "Autoritatea de concurență analizează tranzacțiile prin care companiile Rheinmetall și MSC vor prelua activele Șantierului Naval Mangalia. Noua structură a acționariatului ar putea aduce investiții importante în șantierul naval.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/consiliul-concurentei-rheinmetall-msc-preluare-santierul-naval-mangalia-21087074",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/11/rheinmetall-jpg.jpeg",
-    "data": "2026-12-10T14:33:27Z"
-  },
-  {
-    "titlu": "Primele imagini spectaculoase publicate de telescopul Nancy Grace Roman",
-    "rezumat": "Telescopul spațial Nancy Grace Roman a dat publicității primele sale imagini științifice. Acestea dezvăluie detalii uimitoare despre universul apropiat și cel îndepărtat.",
-    "sursa": "New Scientist",
-    "regiune": "INT",
-    "link": "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images",
-    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323445540.jpg",
-    "data": "2026-12-10T14:33:27Z"
   }
 ]
