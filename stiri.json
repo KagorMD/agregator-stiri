@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Noi detalii despre platforma digitală destinată pacienților",
+    "rezumat": "Alexandru Rogobete a prezentat noi funcționalități ale aplicației „e-Sănătatea mea”. Ac Acesta a explicat și stadiul actual al dezvoltării acestei platforme digitale.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/rogobete-anunta-noi-detalii-despre-prima-platforma-digitala-pentru-pacienti-21088419",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/11/rogobete-e1794995157331-1.jpeg",
+    "data": "2026-12-11T19:02:51Z"
+  },
+  {
+    "titlu": "Mihai Stoica a numit cel mai în formă jucător de la FCSB",
+    "rezumat": "Oficialul roș-albaștrilor l-a lăudat pe cel mai bun fotbalist al echipei, care ocupă în prezent locul șase în clasament, cu 28 de puncte.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/mm-stoica-a-numit-cel-mai-bun-jucator-de-la-fcsb-de-departe-e-o-distractie-sa-joace-impotriva-oricui.html",
+    "imagine": "https://www.sport.ro/img/2026/02/16/071747/mihai-stoica-3.jpg?fm=jpg&q=80&fit=crop&crop=2560%2C1440%2C0%2C0&w=1280",
+    "data": "2026-12-11T19:02:51Z"
+  },
+  {
+    "titlu": "Semne de întrebare în cazul accidentului mortal de la Trebujeni",
+    "rezumat": "Rezultatele analizelor medicale efectuate în cazul șoferului implicat în tragedia de la Trebujeni ridică suspiciuni. Avocatul familiei victimelor cere clarificări suplimentare.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/11/accidentul-mortal-de-la-trebujeni-rezultatele-analizelor-soferului-ridica-semne-de-intrebare-pentru-avocatul-familiei/314322",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F11%2Fa06f230f-d1e7-4367-ad26-d85d23f72ef2_sabrina-2026-12-11T204452.235.webp&width=1200&height=630",
+    "data": "2026-12-11T19:02:51Z"
+  },
+  {
+    "titlu": "Dacian Cioloș a publicat raportul campaniei pentru Francofonie",
+    "rezumat": "Dacian Cioloș a prezentat raportul financiar și obiectivele atinse în cursa pentru secretariatul general al Francofoniei. Campania a costat aproape 900.000 de lei din fonduri publice, iar România va relua demersurile în 2027.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/dacian-ciolos-publicat-raportul-campanie-obtinerea-functiei-secretar-general-francofoniei-patru-rezultate-strategice-898-313-lei-fonduri-publice-alocate-obiectivul-obtine-postul-agenda-2027-1922405011002026122023049027",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23049027/1/ciolos.jpg?width=640",
+    "data": "2026-12-11T19:02:51Z"
+  },
+  {
+    "titlu": "Donald Trump anunță un armistițiu în Ucraina de sărbători",
+    "rezumat": "Președintele american a declarat că a purtat o discuție productivă cu Vladimir Putin. Liderul de la Kremlin ar fi acceptat o încetare a focului în Ucraina la sfârșitul lunii decembrie și începutul lunii ianuarie.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/trump-anunta-ca-putin-a-acceptat-un-armistitiu-in-ucraina-de-sarbatori",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797015653970-p528059j2mn.jpeg",
+    "data": "2026-12-11T19:02:51Z"
+  },
+  {
+    "titlu": "Incidență de securitate la Principal Financial și blocarea conturilor",
+    "rezumat": "Compania Principal Financial s-a confruntat cu un incident de securitate care a lăsat clienții fără acces la fondurile de pensii 401(k). Acțiunile firmei au căzut cu 9% pe fondul acestor probleme tehnice.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/principal-financial-401k-lockout-security-incident-121126",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2211868757.jpg",
+    "data": "2026-12-11T19:02:51Z"
+  },
+  {
+    "titlu": "Bilanțul șefului CNIR la finalul mandatului de aproape trei ani",
+    "rezumat": "Gabriel Budescu a anunțat încheierea mandatului său la conducerea Companiei Naționale de Investiții Rutiere. Plecarea sa survine pe fondul discuțiilor privind posibila comasare a CNIR cu CNAIR.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/directorul-general-al-cnir-isi-prezinta-bilantul-la-plecarea-din-functie-dupa-doi-ani-si-zece-luni_1004277.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/03/budescu-autostrazi-carburanti1.png",
+    "data": "2026-12-11T19:02:51Z"
+  },
+  {
     "titlu": "Armistițiu convenit de Trump și Putin pentru perioada sărbătorilor",
     "rezumat": "Președintele american Donald Trump a anunțat că Vladimir Putin a acceptat un armistițiu temporar în Ucraina. Înțelegerea acoperă perioadele 31 decembrie - 2 ianuarie și 6 - 8 ianuarie.",
     "sursa": "Moldova 1 (TRM)",
@@ -6235,68 +6298,5 @@
     "link": "https://www.news.ro/politic-intern/update-cristian-busoi-numit-ministru-energiei-presedintele-semnat-decretul-bolojan-instiintat-joi-legatura-demisia-busoi-pnl-consideram-e-reprezentant-psd-guvern-busoi-actiona-independent-reactia-1922403111002026121023047576",
     "imagine": "https://i0.1616.ro/media/2/2701/33605/23047576/1/busoi-cristian.jpg?width=640",
     "data": "2026-12-11T10:12:25Z"
-  },
-  {
-    "titlu": "Vadim Krasnoselski renunță la șefia regiunii transnistrene",
-    "rezumat": "Liderul separatist de la Tiraspol își încheie mandatul după un deceniu la conducerea administrației locale. În timp ce susținătorii îi laudă realizările, apărătorii drepturilor omului amintesc de abuzurile din perioada în care s-a aflat la putere.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/politica/krasnoselski-pleaca-de-la-conducerea-transnistriei-dar-isi-pastreaza-privilegiile",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/aaaa12e9126f9377b3faa31ca969110c.jpg",
-    "data": "2026-12-11T10:12:25Z"
-  },
-  {
-    "titlu": "Cum pot modelele de avertizare timpurie să prevină epidemiile declanșate de fenomenele climatice",
-    "rezumat": "Datele din satelit pot ajuta statele vulnerabile să evite crize sanitare majore cauzate de încălzirea globală. Cercetătorii susțin că modelele predictive funcționează eficient doar în regiunile cu infrastructură adecvată de date.",
-    "sursa": "Inside Climate News",
-    "regiune": "INT",
-    "link": "https://insideclimatenews.org/news/11122026/el-nino-disease-outbreaks",
-    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/P4260332.jpg",
-    "data": "2026-12-11T10:12:25Z"
-  },
-  {
-    "titlu": "Germania poartă discuții cu România pentru amplasarea unor radare antibalistice",
-    "rezumat": "Autoritățile germane negociază staționarea unor sisteme radar cu rază lungă de acțiune pe teritoriul României și al Poloniei. Aceste echipamente avansate pot detecta rachete de la distanțe de până la 2.000 de kilometri.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/germania-discuta-cu-romania-instalarea-de-radare-anti-balistice-pe-teritoriul-nostru-detecteaza-rachete-de-la-2-000-km.html",
-    "imagine": "https://stirileprotv.ro/img/2025/10/21/210000/62584808.jpg?fm=jpg&q=80&fit=crop&crop=4000%2C2255%2C0%2C641&watermark=og&w=1280",
-    "data": "2026-12-11T10:12:25Z"
-  },
-  {
-    "titlu": "Marine Le Pen declară că a renunțat să mai studieze limba engleză",
-    "rezumat": "Lidera formațiunii de extremă dreaptă din Franța a decis să nu mai învețe limba engleză. Ea nu este singurul candidat prezidențial european care evită utilizarea acestei limbi.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/marine-le-pen-english-language-abandoned-b3100971.html",
-    "imagine": "https://static.independent.co.uk/2026/12/11/09/2308127661..?trim=171,0,171,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-11T10:12:25Z"
-  },
-  {
-    "titlu": "Platforma online a companiei Allstate a căzut din nou",
-    "rezumat": "Problemele tehnice persistă la compania Allstate, al cărei site oficial a devenit din nou nefuncțional. Agenții companiei semnalează că și sistemele software interne sunt în continuare afectate.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
-    "data": "2026-12-11T10:12:25Z"
-  },
-  {
-    "titlu": "Atac masiv cu rachete balistice lansat de Rusia asupra Ucrainei",
-    "rezumat": "Rusia a lansat 16 rachete balistice asupra Kievului și orașului Dnipro în mai puțin de o oră, avariind grav infrastructura civilă. Atacurile au dus la întreruperea serviciilor esențiale, determinându-l pe președintele Volodimir Zelenski să solicite intensificarea presiunii internaționale asupra Moscovei.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/af53ebafb819c860/rusia-a-lansat-16-rachete-balistice-in-mai-putin-de-o-ora-dupa-ce-putin-a-promis-ca-va-continua-razboiul.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026121111128/37a30524-3dec-4ddd-a52c-ade85999ec11.jpg",
-    "data": "2026-12-11T10:02:10Z"
-  },
-  {
-    "titlu": "Cristian Bușoi a fost nominalizat pentru funcția de ministru al Energiei",
-    "rezumat": "Premierul a anunțat oficial nominalizarea lui Cristian Bușoi în funcția de ministru al Energiei. Noul membru al Guvernului va trebui să gestioneze urgent măsurile prioritare din sectorul energetic.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/luca-niculescu-ii-multumeste-lui-cristian-busoi-ca-a-acceptat-sa-fie-ministru-al-energiei-ce-masuri-urgente-ar-trebui-sa-gestioneze-noul-membru-al-guvernului-21087853",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/11/luca-niculescu-mediafax-foto-2-e1796729509347.jpeg",
-    "data": "2026-12-11T10:02:10Z"
   }
 ]
