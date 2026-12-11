@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Despre platforma The Verge și evoluția sa în media",
+    "rezumat": "Lansată în 2011, publicația The Verge oferă publicului știri din tehnologie, recenzii și investigații. Conținutul este disponibil pe site, în format video și în podcasturi.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/verge-product-updates",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Verge-Homepage-Announcement-Post-1x1-1.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-11T06:23:13Z"
+  },
+  {
+    "titlu": "A murit cantautorul Don McLean, interpretul piesei „American Pie”",
+    "rezumat": "Artistul a încetat din viață în urma unui stop cardiac provocat de o afecțiune cardiacă. Anunțul tragic a fost făcut prin intermediul rețelelor de socializare.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/a-murit-legendarul-cantaret-si-compozitor-don-mclean-americanul-este-cunoscut-pen",
+    "imagine": "https://www.datocms-assets.com/43475/1796968964-don-mclean.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-11T06:23:13Z"
+  },
+  {
+    "titlu": "Amenzi aspre la Oradea pentru necurățarea zăpezii de pe trotuare",
+    "rezumat": "Locuitorii și administratorii de firme din Oradea riscă amenzi de până la 2.500 de lei dacă nu deszăpezesc trotuarele din fața imobilelor. Poliția Locală a emis deja avertismente după primele ninsori consistente.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/amenzi-de-pana-la-2-500-de-lei-pentru-proprietarii-de-case-si-administratorii-firmelor-din-oradea-risca-a-daca-nu-curata-zapada-de-pe-trotuare-21087602",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/2026_12_10_deszapezire_in_oradea.jpg",
+    "data": "2026-12-11T06:23:13Z"
+  },
+  {
+    "titlu": "Institutul Oncologic ar putea introduce funcția de navigator medical",
+    "rezumat": "Noua măsură, inclusă în Programul Național de Control al Cancerului, ar urma să fie implementată din 2027. Specialiștii vor avea rolul de a îndruma pacienții prin sistemul medical.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/din-2027-institutul-oncologic-ar-putea-avea-navigatori-care-sa-ghideze-pacientii-prin-sistemul-medical/33917111.html",
+    "imagine": "https://gdb.rferl.org/46D8B672-8714-43BF-B55D-CA641A7D5F64.jpg",
+    "data": "2026-12-11T06:23:13Z"
+  },
+  {
+    "titlu": "Carlsberg preia distribuția exclusivă a berii Guinness pe nouă piețe",
+    "rezumat": "Producătorul danez a semnat un acord pe cinci ani cu grupul britanic Diageo. Înțelegerea vizează comercializarea exclusivă a berii Guinness în nouă țări europene.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/carlsberg-va-distribui-exclusiv-berea-guinness-pe-noua-piete-europene-1922404511002026120723046615",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23046615/1/carlsberg.jpg?width=640",
+    "data": "2026-12-11T06:23:13Z"
+  },
+  {
+    "titlu": "Cine este Dario Amodei, desemnat Personalitatea Anului 2026",
+    "rezumat": "Platforma oferă știri de ultimă oră din Republica Moldova, acoperind evenimente politice, economice, sociale și sportive. Utilizatorii au acces la actualizări zilnice direct în mediul online.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/cine-este-dario-amodei-desemnat-personalitatea-anului-2026",
+    "imagine": "https://www.ziarulnational.md/getimages/1024x576x2/large/6b1b8720d69e2_e87a72a0-f500-11f1-9150-619ae925e2e7.webp",
+    "data": "2026-12-11T06:23:13Z"
+  },
+  {
+    "titlu": "Meta își extinde agentul AI Muse pentru integrarea cu Adobe și HubSpot",
+    "rezumat": "Gigantul tehnologic își îndreaptă atenția spre agenții de inteligență artificială capabili să execute sarcini complexe. Noua mișcare schimbă modul în care companiile își administrează afacerile.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/meta-isi-extinde-agentul-ai-muse-si-il-conecteaza-la-adobe-hubspot-si-alte-platforme-cum-vrea-compania-sa-schimbe-modul-in-care-sunt-administrate-afacerile",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/10/meta-muse-si-openai-dots.jpg",
+    "data": "2026-12-11T06:23:13Z"
+  },
+  {
+    "titlu": "Guvernatorul Băncii Naționale a Ucrainei a demisionat din funcție",
+    "rezumat": "Andrii Pișnîi a renunțat la conducerea băncii centrale pe fondul unor neînțelegeri cu președintele Volodimir Zelenski. Anunțul a fost confirmat joi, potrivit agenției AFP.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/ucraina-guvernatorul-bancii-centrale-a-demisionat_1003944.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/ucraina-banca-centrala-546.webp",
+    "data": "2026-12-11T06:23:13Z"
+  },
+  {
+    "titlu": "Proiectul podului peste Dunăre dintre România și Ucraina, tergiversat",
+    "rezumat": "Deși un memorandum a fost semnat la Kiev în 2023 pentru ruta Isaccea-Orlivka, lucrările sunt blocate. Partea ucraineană realizează studii, în timp ce autoritățile române întâmpină lipsuri documentare.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/podul-peste-dunare-dintre-romania-si-ucraina-blocat-de-trei-ani-ucrainenii-fac-studii-autoritatile-romane-nu-au-documente.html",
+    "imagine": "https://stirileprotv.ro/img/2023/10/17/210000/62395203.jpg?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-11T06:23:13Z"
+  },
+  {
+    "titlu": "Startup fondat de foști militari vrea să stingă incendiile cu tehnologie avansată",
+    "rezumat": "Compania Prime Minute a strâns fonduri de 24,5 milioane de dolari pentru a combate incendiile de vegetație. Aceasta folosește containere ghidate cu apă și spumă lansate de la înălțime.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Prime-Minute.png?w=1184",
+    "data": "2026-12-11T06:23:13Z"
+  },
+  {
+    "titlu": "Cum funcționează campaniile de înșelăciune medicală pe rețelele sociale",
+    "rezumat": "Fraudatorii utilizează reclame false care promit tratamente miraculoase pentru diverse boli. Sistemul Bitdefender Scam Radar semnalează frecvența acestor capcane online.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/cum-functioneaza-inselatoriile-medicale-de-pe-internet-si-cum-sa-te-feresti-de-ele",
+    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39531/image-39531-760x400-00-65.jpg?v=1796969109",
+    "data": "2026-12-11T06:23:13Z"
+  },
+  {
+    "titlu": "Reacția lui Luciano Spalletti după meciul disputat în Giulești",
+    "rezumat": "Juventus s-a impus categoric în fața formației Hapoel Beer Sheva cu scorul de 5-1. Partida din Europa League a stârnit însă discuții din cauza stării gazonului.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/europa-league/spalletti-n-a-trecut-peste-cum-a-numit-gazonul-din-giulesti-dupa-ce-a-vorbit-de-amatori.html",
+    "imagine": "https://www.sport.ro/img/2026/12/11/061318/luciano-spalletti.jpg?fm=jpg&q=80&fit=crop&crop=3727%2C2098%2C0%2C74&w=1280",
+    "data": "2026-12-11T06:23:13Z"
+  },
+  {
+    "titlu": "Concluziile raportului ONU privind terenurile globale și clima",
+    "rezumat": "Publicația Carbon Brief analizează cel de-al treilea raport global al ONU privind utilizarea terenurilor. Documentul subliniază aspecte esențiale pentru climă, agricultură și mediul înconjurător.",
+    "sursa": "Carbon Brief",
+    "regiune": "INT",
+    "link": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
+    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/12/3FYFDNB.webp",
+    "data": "2026-12-11T06:23:13Z"
+  },
+  {
+    "titlu": "Astronomii au descoperit prima planetă care pare să dispară",
+    "rezumat": "O lume uriașă și fierbinte își modifică orbita sub influența gravitațională a unei alte planete. Fenomenul va ascunde corpul ceresc de observații timp de decenii, oferind indicii despre formarea sistemelor planetare.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/hot-jupiter-disappearing-planet.webp",
+    "data": "2026-12-11T06:23:13Z"
+  },
+  {
+    "titlu": "A murit Roger Cohn, fondatorul publicației Yale Environment 360",
+    "rezumat": "Jurnalistul care a condus revista timp de aproape două decenii s-a stins după o scurtă suferință. Colegii și prietenii îi omagiază moștenirea lăsată în jurnalismul de mediu.",
+    "sursa": "Yale Environment 360",
+    "regiune": "INT",
+    "link": "https://e360.yale.edu/features/remembering-roger-cohn",
+    "imagine": "https://yale-threesixty.transforms.svdcdn.com/production/Roger-Cohn_Gabe-Cohn.jpg?w=1200&q=60&auto=format&fit=max&dm=1796209284&s=ecd3539da969e0f44ae31609b57ffd01",
+    "data": "2026-12-11T06:23:13Z"
+  },
+  {
     "titlu": "Tendințe în turismul de aventură pentru anul 2027",
     "rezumat": "Conservarea faunei locale și explorarea destinațiilor mai puțin cunoscute din Europa vor defini vacanțele de aventură în 2027. Specialiștii anticipează o cerere crescută pentru experiențe autentice și călătorii sustenabile.",
     "sursa": "Euronews Business",
@@ -96,15 +231,6 @@
     "regiune": "RO",
     "link": "https://start-up.ro/primul-an-in-afaceri-cum-arata-calendarul-fiscal-al-antreprenorilor",
     "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39503/image-39503-760x400-00-65.jpg?v=1796716567",
-    "data": "2026-12-11T06:14:00Z"
-  },
-  {
-    "titlu": "Carlsberg preia distribuția berii Guinness pe nouă piețe europene",
-    "rezumat": "Grupul danez Carlsberg a încheiat un parteneriat strategic pe cinci ani cu compania Diageo. În baza acestui acord, berarul danez va asigura distribuția exclusivă a berii Guinness în nouă țări din Europa.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/carlsberg-va-distribui-exclusiv-berea-guinness-pe-noua-piete-europene-1922404511002026120723046615",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23046615/1/carlsberg.jpg?width=640",
     "data": "2026-12-11T06:14:00Z"
   },
   {
@@ -6172,131 +6298,5 @@
     "link": "https://moldova1.md/p/92366/circa-30-000-de-moldoveni-vor-putea-beneficia-de-pensii-in-irlanda-parlamentul-a-ratificat-acordul",
     "imagine": "https://storage.moldova1.md/images/b80dd2b7-b113-4073-ac9f-a259e1eddad1.jpg",
     "data": "2026-12-10T16:32:35Z"
-  },
-  {
-    "titlu": "OFICIAL Modele de cerere și actele necesare pentru adaptarea conditiilor de examen la Evaluare Națională și Bacalaureat 2027, pentru elevii cu deficiențe de vedere, auz și tulburări de neurodezvoltare",
-    "rezumat": "Elevii cu deficiențe de vedere, auz sau tulburări de neurodezvoltare pot solicita adaptarea condițiilor de examen la Evaluare Națională și Bacalaureat în anul școlar 2026-2027, conform procedurii a…",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/oficial-modele-de-cerere-si-actele-necesare-pentru-adaptarea-conditiilor-de-examen-la-evaluare-nationala-si-bacalaureat-2027-pentru-elevii-cu-deficiente-de-vedere-auz-si-tulburari-de-neurodezvoltare",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/cerere-adaptare-evaluare-nationala-2027-ces-.jpg",
-    "data": "2026-12-10T16:32:35Z"
-  },
-  {
-    "titlu": "R. Moldova - Igor Grosu spune că verificările au arătat că fostul ministru Anatolie Nosatîi nu a avut nicio implicare în schemele de fraudare de la Ministerul Apărării",
-    "rezumat": "Preşedintele Parlamentului de la Chişinău şi liderul PAS, Igor Grosu, a declarat că „verificările suplimentare” au arătat că fostul ministru al apărării Anatolie Nosatîi, care şi-a dat demisia marţi, nu a avut nicio impl...",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/r-moldova-igor-grosu-spune-ca-verificarile-au-aratat-ca-fostul-ministru-anatolie-nosatii-nu-a-avut-nicio-implicare-in-schemele-de-fraudare-de-la-ministerul-apararii-1922400710002026121823046144",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23046144/1/anatolie-nosatii-nm.jpg?width=640",
-    "data": "2026-12-10T16:32:35Z"
-  },
-  {
-    "titlu": "Burnham social care reforms will ‘not fix system’ interim review expected to say",
-    "rezumat": "The prime minister has been hosting a meeting on social care with leaders from the other political parties, ahead of next week's interim review by Baroness Casey.",
-    "sursa": "Channel 4 News",
-    "regiune": "INT",
-    "link": "https://www.channel4.com/news/burnham-social-care-reforms-will-not-fix-system-interim-review-expected-to-say",
-    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/vicmacthumb-1.png",
-    "data": "2026-12-10T16:32:35Z"
-  },
-  {
-    "titlu": "Ruble pentru altar - Rise Moldova",
-    "rezumat": "Documente interne rusești arată cum eparhii, biserici și organizații din Republica Moldova au solicitat și au beneficiat de […]",
-    "sursa": "RISE Moldova",
-    "regiune": "MD",
-    "link": "https://www.rise.md/articol/ruble-pentru-altar",
-    "imagine": "https://www.rise.md/wp-content/uploads/2026/09/Biserici_cover_03.jpg",
-    "data": "2026-12-10T16:32:35Z"
-  },
-  {
-    "titlu": "Reuters // Explozia de săptămâna trecută de la centrul nuclear rus a ucis cercetători implicaţi într-un proiect militar experimental",
-    "rezumat": "Doi oameni de ştiinţă de renume, care lucraseră la sisteme experimentale pentru Ministerul rus al Apărării încă din 2022, se află printre angajaţii care şi-au pierdut viaţa într-o explozie survenită săptămâna trecută la ...",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/reuters-explozia-de-saptamana-trecuta-de-la-centrul-nuclear-rus-a-ucis-cercetatori-implicati-intr-un-proiect-militar-experimental",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1796919846220-cr756mo516.jpg",
-    "data": "2026-12-10T16:32:35Z"
-  },
-  {
-    "titlu": "Mi-au găsit în creier simptome pe care le inventasem. Clinici din România vând „hărți ale creierului” cu care promit să depisteze Alzheimerul și să trateze ADHD-ul - Snoop",
-    "rezumat": "Mai multe clinici private din România vând promisiunea că ar diagnostica din timp boli precum Alzheimer, Parkinson și demență cu ajutorul unor „hărți ale creierului” (brain mapping - n.r.) și că ar trata ADHD, anxietatea...",
-    "sursa": "Snoop",
-    "regiune": "RO",
-    "link": "https://snoop.ro/clinici-din-romania-vand-harti-ale-creierului-cu-care-promit-sa-depisteze-alzheimerul-si-sa-trateze-adhd-ul",
-    "imagine": "https://snoop.ro/wp-content/uploads/2026/12/brainmapping-dariana-snoop-scaled.avif",
-    "data": "2026-12-10T16:32:35Z"
-  },
-  {
-    "titlu": "Primarul Mihai Chirica, nemulţumit de preţul ridicat al apei potabile la Iaşi: „Situaţia este mai mult decât revoltătoare”",
-    "rezumat": "Primarul municipiului Iaşi, Mihai Chirica, a criticat, joi, faptul că preţul apei în oraş este printre cele mai ridicate din ţară, el calificând situaţia drept „gravă” şi „revoltătoare”.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/primarul-mihai-chirica-nemultumit-de-pretul-ridicat-al-apei-potabile-la-iasi-situatia-este-mai-mult-decat-revoltatoare-4074341",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEwJTJGMzEyMTcxN18zMTIx/NzE3X3JvYmluZXQtY2hpdXZldGEtZ2V0/dHlpbWFnZXMuanBnJnc9MTIwMCZoPTYz/MCZ6Yz0xJmhhc2g9YjY3NjI1NGE2MjEzOTgzNjAwZWNmOTEzZjVlNzRjNmY=.thumb.jpg",
-    "data": "2026-12-10T16:32:35Z"
-  },
-  {
-    "titlu": "OUTSIDER POLITIC #19. Elena Lasconi: „PSD a cerut șefia SRI ca să mă susțină în turul doi”",
-    "rezumat": "S-au făcut doi ani de la cel mai rușinos moment din istoria recentă a României. Reconstituim cele 10 zile de haos din 2024 alături de Elena Lasconi.",
-    "sursa": "Recorder",
-    "regiune": "RO",
-    "link": "https://recorder.ro/outsider-politic-19-elena-lasconi-psd-a-cerut-sefia-sri-ca-sa-ma-sustina-in-turul-doi",
-    "imagine": "https://recorder.ro/wp-content/uploads/2026/12/outsider-politic-elena-lasconi.jpg",
-    "data": "2026-12-10T16:32:35Z"
-  },
-  {
-    "titlu": "Hunt for killer tiger intensifies in India as the big cat dodges traps",
-    "rezumat": "An escaped tiger blamed for killing two people remained out of reach as hundreds of wildlife rescuers and trackers scrambled to capture the animal.",
-    "sursa": "CBS News World",
-    "regiune": "INT",
-    "link": "https://www.cbsnews.com/news/escaped-tiger-hunt-intensifies-india",
-    "imagine": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/08/11c006f9-3d9f-443e-92fb-fd7a5da03710/thumbnail/1200x630g8/5dca30e7f2332fde38a469ca150146cb/tiger-screenshot-2026-12-08-062634.png",
-    "data": "2026-12-10T16:32:35Z"
-  },
-  {
-    "titlu": "Fitch Ratings pune la îndoială capacitatea Guvernului Moldovei de a respecta angajamentele cu FMI privind deficitul bugetar",
-    "rezumat": "Agenția Fitch Ratings estimează că ținta deficitului bugetar al Republicii Moldova de 4,7% din PIB pentru anul 2027 este realizabilă, dar atrage atenția că majorarea cheltuielilor curente – inclusiv prin reforma salarial...",
-    "sursa": "Mold-Street",
-    "regiune": "MD",
-    "link": "https://www.mold-street.com/noutate/fitch-ratings-pune-la-indoiala-capacitatea-guvernului-moldovei-de-a-respecta-angajamentele-cu-fmi-privind-deficitul-bugetar",
-    "imagine": "https://www.mold-street.com/storage/news_img/2023/06/22/news0_mediu.jpg",
-    "data": "2026-12-10T16:32:35Z"
-  },
-  {
-    "titlu": "Ministrul britanic John Healey cere sancțiuni ferme pentru Rusia în vizita din India",
-    "rezumat": "Aflat într-o vizită oficială de trei zile în India, ministrul britanic John Healey a cerut impunerea celor mai severe sancțiuni internaționale împotriva Rusiei. Oficialul va discuta cu oficiali guvernamentali și investitori despre consolidarea relațiilor comerciale.",
-    "sursa": "Channel 4 News",
-    "regiune": "INT",
-    "link": "https://www.channel4.com/news/chancellor-healey-in-india-to-push-for-better-trade",
-    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/healey1.jpeg",
-    "data": "2026-12-10T16:22:46Z"
-  },
-  {
-    "titlu": "Provocările ingerinței ruse: Centrele de date sub atacurile dronelor ucrainene",
-    "rezumat": "Protejarea serverelor prin mutarea lor în subteran și adaptarea infrastructurii existente ridică probleme tehnice majore. Specialiștii analizează vulnerabilitățile centrelor de date în fața atacurilor aeriene.",
-    "sursa": "IEEE Spectrum",
-    "regiune": "INT",
-    "link": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
-    "imagine": "https://spectrum.ieee.org/media-library/illustration-of-a-large-data-center-facility.jpg?id=68823283&width=1200&height=600&coordinates=0%2C46%2C0%2C554",
-    "data": "2026-12-10T16:22:46Z"
-  },
-  {
-    "titlu": "Curtea Supremă din Spania menține achitarea lui Dani Alves în cazul de agresiune sexuală",
-    "rezumat": "Instanța supremă a confirmat decizia prin care fostul fotbalist a fost achitat. Dani Alves petrecuse anterior 14 luni în detenție preventivă, fiind condamnat inițial în februarie 2024 pentru un incident petrecut la sfârșitul anului 2022.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/dani-alves-supreme-court-spain-madrid-catalonia-b3099600.html",
-    "imagine": "https://static.independent.co.uk/2026/12/09/14/2105324178..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-10T16:22:46Z"
-  },
-  {
-    "titlu": "Sistemul natural de reparare a ADN-ului stă la baza editării genetice moderne",
-    "rezumat": "Mecanismele biologice prin care celulele își repară mii de leziuni zilnice sunt esențiale pentru dezvoltarea tehnologiilor de editare genetică. Structura ADN-ului, deși stabilă, necesită unelte moleculare complexe pentru a fi modificată în siguranță.",
-    "sursa": "Quanta Magazine",
-    "regiune": "INT",
-    "link": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123",
-    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/11/DNA-Repair-cr-Ada-Zejun-Shen-Social.jpg",
-    "data": "2026-12-10T16:22:46Z"
   }
 ]
