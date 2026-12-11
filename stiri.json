@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Paul de România cere în instanță amânarea extrădării din Franța",
+    "rezumat": "Avocații lui Paul de România au contestat în instanță expertiza medicală care permite extrădarea sa. Parchetul francez acuză apărarea că a exercitat presiuni asupra medicului specialist.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/paul-de-romania/cerere-amanare-extradare-franta-sanatate-2052825",
+    "imagine": "https://s1.ziareromania.ro/?mmid=8056b56aecfc0a8713",
+    "data": "2026-12-11T00:25:34Z"
+  },
+  {
+    "titlu": "Hamas anunță continuarea luptelor după instalarea noului guvern israelian",
+    "rezumat": "Mișcarea islamistă Hamas a declarat că poporul palestinian își va continua rezistența. Reacția vine la scurt timp după învestirea noului executiv de la Tel Aviv.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/hamas-transmite-dupa-investirea-noului-guvern-israelian-ca-rezistenta-va-continua-1922401611132026120223047143",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23047143/1/hamas-tw.jpg?width=640",
+    "data": "2026-12-11T00:25:34Z"
+  },
+  {
+    "titlu": "Telescopul spațial Nancy Grace Roman a publicat primele imagini spectaculoase",
+    "rezumat": "Noile imagini surprinse de telescopul Nancy Grace Roman dezvăluie universul apropiat și îndepărtat cu un nivel de detaliu fără precedent. Acestea marchează un moment important pentru cercetarea astronomică.",
+    "sursa": "New Scientist",
+    "regiune": "INT",
+    "link": "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images",
+    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323445540.jpg",
+    "data": "2026-12-11T00:25:34Z"
+  },
+  {
+    "titlu": "Sudul Californiei va reduce drastic consumul de apă din fluviul Colorado",
+    "rezumat": "Autoritățile din California au anunțat reduceri majore pentru a stabiliza rezervele de apă în următorii doi ani. Decizia vine pe fondul disputelor juridice legate de gestionarea resurselor.",
+    "sursa": "Inside Climate News",
+    "regiune": "INT",
+    "link": "https://insideclimatenews.org/news/10122026/colorado-river-plan-southern-california-water-cuts",
+    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/ARV02570-2.jpg",
+    "data": "2026-12-11T00:25:34Z"
+  },
+  {
+    "titlu": "O investigație scoate la iveală rețeaua de consilieri de la Curtea de Conturi",
+    "rezumat": "Vicepreședintele Curții de Conturi, Ion Mocioalcă, este susținut de cel puțin zece consilieri în cadrul cabinetului său. Acesta a fost numit în funcție în anul 2023 la propunerea PSD.",
+    "sursa": "Context.ro",
+    "regiune": "RO",
+    "link": "https://context.ro/gruparile-sinecuriste-de-la-curtea-de-conturi-ep-1-baronul-ion-mocioalca-si-cei-zece-consilieri-ai-sai",
+    "imagine": "https://context.ro/wp-content/uploads/2026/11/Untitled-1200-x-800-px-6.png",
+    "data": "2026-12-11T00:25:34Z"
+  },
+  {
+    "titlu": "Emmanuel Macron susține că Franța vrea negocieri, dar Rusia evită dialogul",
+    "rezumat": "Președintele Franței afirmă că Parisul este deschis reluării tratativelor diplomatice. În același timp, partea rusă continuă să se eschiveze de la discuții.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/macron-spune-ca-franta-este-pregatita-sa-reia-negocierile-dar-rusia-se-eschiveaza",
+    "imagine": "https://www.ziarulnational.md/getimages/692x557x2/large/6b1b31c8d2a11_macron-casa-alba-ucraina-declaratii.webp",
+    "data": "2026-12-11T00:25:34Z"
+  },
+  {
+    "titlu": "Comunitățile din America Latină promovează agricultura prietenoasă cu solul",
+    "rezumat": "Mai multe comunități latino-americane adoptă metode agricole sustenabile pentru a proteja mediul înconjurător. Inițiativele locale urmăresc obținerea de hrană fără a degrada calitatea solului.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/latin-american-communities-food-without-harming-soil",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10185313/01-farmers-cecrusco-20230523_123710-1-1.jpg",
+    "data": "2026-12-11T00:25:34Z"
+  },
+  {
+    "titlu": "Un gol dintr-un meci amical a doborât recordul de vizualizări în Moldova",
+    "rezumat": "Un clip video cu un gol marcat în timpul unui meci de verificare a adunat opt milioane de vizualizări. Aceasta este o performanță fără precedent pentru fotbalul moldovenesc.",
+    "sursa": "Moldfootball",
+    "regiune": "MD",
+    "link": "https://moldfootball.com/ru/news/kak-gol-v-obychnom-sparringe-nabral-8-mi",
+    "imagine": "https://moldfootball.com/upfiles/info_line/e3de72b2f85bc7153d1778becc222adc62483166.jpg",
+    "data": "2026-12-11T00:25:34Z"
+  },
+  {
     "titlu": "Autoritățile verifică activitatea companiei Yandex Moldova și securitatea datelor",
     "rezumat": "Guvernul de la Chișinău a inițiat o investigație privind controlul exercitat asupra companiei Yandex Moldova. Consiliul de securitate analizează destinația datelor colectate de la clienți.",
     "sursa": "RISE Moldova",
@@ -51,15 +123,6 @@
     "regiune": "MD",
     "link": "https://moldfootball.com/ru/news/uefa-izmenil-format-otbora-na-evro-u21-c",
     "imagine": "https://moldfootball.com/upfiles/info_line/ca38f9dfcf9e21322b07132305add78755651648.png",
-    "data": "2026-12-11T00:16:01Z"
-  },
-  {
-    "titlu": "Sudul Californiei va reduce masiv consumul de apă din Colorado",
-    "rezumat": "Autoritățile din California vor implementa reduceri drastice ale consumului de apă pentru a stabiliza rezervele regionale. Măsurile vin în sprijinul planului ecologic pentru bazinul fluviului Colorado.",
-    "sursa": "Inside Climate News",
-    "regiune": "INT",
-    "link": "https://insideclimatenews.org/news/10122026/colorado-river-plan-southern-california-water-cuts",
-    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/ARV02570-2.jpg",
     "data": "2026-12-11T00:16:01Z"
   },
   {
@@ -6234,69 +6297,6 @@
     "regiune": "INT",
     "link": "https://cleantechnica.com/battery-powered-ev-charging",
     "imagine": "https://cleantechnica.com/wp-content/uploads/2023/11/jule_main.png",
-    "data": "2026-12-10T14:43:20Z"
-  },
-  {
-    "titlu": "Un club din Superligă se află în pericol iminent de faliment",
-    "rezumat": "Problemele financiare grave pun sub semnul întrebării viitorul uneia dintre echipele din prima ligă a României. Potrivit semnalelor din fotbalul intern, clubul riscă să intre în faliment în următorii ani dacă nu găsește rapid soluții de salvare.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/o-echipa-din-superliga-in-pragul-colapsului-intra-in-faliment-nu-mai-apuca-3-4-ani.html",
-    "imagine": "https://www.sport.ro/img/2026/08/01/082153/minge-superliga.webp?fm=jpg&q=80&fit=crop&crop=1280%2C719%2C0%2C0&w=1280",
-    "data": "2026-12-10T14:43:20Z"
-  },
-  {
-    "titlu": "Evoluția Bursei de Valori București și ultimele raportări ale emitenților",
-    "rezumat": "Bursa de Valori București prezintă cele mai recente informații despre evoluția acțiunilor și a indicelui BET. Buletinul informativ include noutăți privind raportările emitenților, deciziile AGA, activitatea ASF și evoluția Fondului Proprietatea.",
-    "sursa": "Bursa.ro",
-    "regiune": "RO",
-    "link": "https://www.bursa.ro/piata-de-capital",
-    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
-    "data": "2026-12-10T14:43:20Z"
-  },
-  {
-    "titlu": "România alocă un milion de dolari pentru bursele școlare FLEX în SUA",
-    "rezumat": "Guvernul a aprobat contribuția financiară a României pentru continuarea programelor de schimb educațional FLEX Global și FLEX Global Abroad. Astfel, elevii români vor avea posibilitatea de a studia în Statele Unite ale Americii în anul școlar 2027-2028.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/guvernul-a-aprobat-contributia-de-1-milion-de-dolari-a-romaniei-pentru-programul-de-burse-in-sua-pentru-elevii-romani-flex",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2023/08/programul-FLEX-e1690976817238.jpg",
-    "data": "2026-12-10T14:43:20Z"
-  },
-  {
-    "titlu": "Ce înseamnă „suveranitatea tranziției” ecologice pentru continentul african",
-    "rezumat": "Într-un interviu acordat publicației Mongabay, sociologul Oludele Solaja explică conceptul de „suveranitate a tranziției” în Africa. Discuția vizează provocările globale de mediu și modul în care comunitățile locale pot gestiona sustenabil resursele proprii.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/2026/12/what-transition-sovereignty-means-for-africa-interview-with-sociologist-oludele-solaja",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/10082101/Mine_boy-1200x800-1.jpeg",
-    "data": "2026-12-10T14:43:20Z"
-  },
-  {
-    "titlu": "Rapid intră în cursa pentru un atacant dorit și de Craiova",
-    "rezumat": "Dan Șucu pregătește o ofertă substanțială pentru Matej Deket, un atacant de 17 ani legitimat la Borac Banja Luka. Jucătorul, aflat deja pe lista Universității Craiova, atrage atenția mai multor cluburi importante din Europa.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/dan-sucu-a-intrat-pe-fir-si-e-gata-sa-i-dea-lovitura-craiovei-3-000-000-e-4653327",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxMCUyRjMxMjE0MTdfMzEyMTQxN19t/YXRlai1kZWtldC5wbmcmdz0xMjAwJmg9/NjMwJnpjPTEmaGFzaD05OTQwODU2NjVjMTZmMWFhODEyNTM2MTA2OTllYTljYw==.thumb.jpg",
-    "data": "2026-12-10T14:43:20Z"
-  },
-  {
-    "titlu": "Curtea Supremă SUA: Abonații pot da în judecată compania Paramount",
-    "rezumat": "Curtea Supremă a Statelor Unite a decis în unanimitate că abonații pot continua procesul împotriva companiei Paramount privind protecția datelor personale. Cazurile vizează utilizarea codului Facebook Pixel pentru urmărirea utilizatorilor care vizionau materiale video.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/supreme-court-paramount-video-privacy-newsletter-subscribers-121026",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/paramount.jpg",
-    "data": "2026-12-10T14:43:20Z"
-  },
-  {
-    "titlu": "Cum va funcționa portofelul digital și ce acte vor fi pe telefon",
-    "rezumat": "Cetățenii vor putea stoca actele de identitate și alte documente administrative direct pe telefonul mobil prin intermediul portofelului digital. Noul sistem își propune să elimine birocrația, dosarele cu șină și drumurile repetate la ghișeele instituțiilor publice.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/cum-va-functiona-portofelul-digital-al-romanilor-documentele-care-vor-puea-fi-pastrate-pe-telefon.html",
-    "imagine": "https://stirileprotv.ro/img/2025/09/28/210000/62578729.jpg?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
     "data": "2026-12-10T14:43:20Z"
   }
 ]
