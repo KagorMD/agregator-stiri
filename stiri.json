@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Detectorul Google SynthID verifică acum metadatele C2PA",
+    "rezumat": "Google a anunțat că instrumentul său SynthID poate detecta metadatele C2PA. Această funcție ajută la identificarea conținutului foto, video sau audio generat sau modificat cu ajutorul inteligenței artificiale.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602%2C15.469156959248%2C86.228123474121%2C73.518077575083&w=1200",
+    "data": "2026-12-11T23:22:13Z"
+  },
+  {
+    "titlu": "Schimb record de prizonieri între Rusia și Ucraina",
+    "rezumat": "Rusia și Ucraina au convenit asupra unui schimb masiv de 3.404 prizonieri de război. Operațiunea este considerată cea mai amplă de la declanșarea conflictului și se va desfășura în Belarus.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/externe/schimb-istoric-de-prizonieri-intre-rusia-si-ucraina-3-404-de-oameni-ar-urma-sa-se-intoarca-acasa-23858603",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2025/09/prizonieri-de-razboi-rusia-ucraina.jpg",
+    "data": "2026-12-11T23:22:13Z"
+  },
+  {
+    "titlu": "Maia Sandu, la aniversarea a 35 de ani a Carabinierilor",
+    "rezumat": "Președinția Republicii Moldova a marcat cea de-a 35-a aniversare a Trupelor de Carabinieri. Maia Sandu a participat la ceremonia festivă dedicată acestui eveniment.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/maia-sandu-a-participat-la-ceremonia-dedicata-celor-35-de-ani-ai-carabinierilor",
+    "imagine": "https://www.ziarulnational.md/getimages/800x534x2/large/6b1c73a4442a8_6b1c6cd2a3a92_2.webp",
+    "data": "2026-12-11T23:22:13Z"
+  },
+  {
     "titlu": "Maia Sandu subliniază calitățile esențiale ale juriștilor de mâine",
     "rezumat": "Președinta Republicii Moldova a declarat că viitorii juriști trebuie să dea dovadă de integritate, înaltă competență profesională și curaj în exercitarea profesiei. Aceasta a evidențiat rolul lor crucial în consolidarea statului de drept.",
     "sursa": "Ziarul Național",
@@ -6270,33 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.newscientist.com/article/2603644-astronomers-have-found-something-weird-at-the-edge-of-our-solar-system",
     "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323641677.jpg",
-    "data": "2026-12-11T12:02:12Z"
-  },
-  {
-    "titlu": "Vulnerabilitate critică în Windows exploatată masiv de hackeri",
-    "rezumat": "Mii de organizații din întreaga lume au fost vizate de atacuri cibernetice care folosesc exploit-uri NemesIIS. O mulțime de victime ar putea fi însă în necunoștință de cauză privind compromiterea sistemelor.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg",
-    "data": "2026-12-11T12:02:12Z"
-  },
-  {
-    "titlu": "Ministerul Sănătății suplimentează locurile la examenul de rezidențiat",
-    "rezumat": "Ministrul Sănătății, Alexandru Rogobete, a anunțat adăugarea a 823 de locuri noi pentru rezidențiat, axate în principal pe medicina de familie și de urgență. Totodată, transferurile vor fi permise încă din primul an de studiu.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/823-de-locuri-noi-la-rezidentiat-anunta-ministrul-sanatatii-transferurile-permise-din-primul-an-21087921",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/whatsapp-image-2026-12-11-at-12-09-03-1-e1796986254787.jpeg",
-    "data": "2026-12-11T12:02:12Z"
-  },
-  {
-    "titlu": "Situația alarmantă a abandonului universitar și a subfinanțării",
-    "rezumat": "Rectorul Politehnicii din București, Mihnea Costoiu, a vorbit despre decalajul major dintre România și media europeană în privința absolvenților de studii superioare. În 2025, doar puțin peste 23% dintre tinerii români dețineau o diplomă universitară.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/rectorul-politehnicii-bucuresti-mihnea-costoiu-despre-abandonul-universitar-si-su",
-    "imagine": "https://www.datocms-assets.com/43475/1795706524-costoiu.jpg?auto=format&fit=max&w=1200",
     "data": "2026-12-11T12:02:12Z"
   }
 ]
