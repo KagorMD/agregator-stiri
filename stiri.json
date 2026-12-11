@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Zelenski și Trump au discutat telefonic despre un nou schimb de prizonieri",
+    "rezumat": "Președintele Ucrainei a purtat o convorbire telefonică de peste 50 de minute cu Donald Trump. Cei doi au convenit asupra celui mai amplu schimb de prizonieri de la începutul conflictului.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/zelenski-a-discutat-cu-trump-la-telefon-aproape-o-ora",
+    "imagine": "https://www.datocms-assets.com/43475/1797021964-ap-trump-zelenski.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-11T21:02:16Z"
+  },
+  {
+    "titlu": "SpaceX ridică un zid uriaș în jurul centrului de date Colossus",
+    "rezumat": "SpaceX construiește un zid de aproape 20 de metri în jurul centrului său de date pentru a reduce zgomotul. Măsura vine în urma mai multor procese intentate de comunitatea locală.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
+    "data": "2026-12-11T21:02:16Z"
+  },
+  {
+    "titlu": "Rezultate și program la Campionatul European de Handbal Feminin",
+    "rezumat": "Suedia, Germania și Franța s-au impus în primele meciuri din grupa principală II de la Katowice. Sâmbătă, naționala României va întâlni reprezentativa Ungariei.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/handbal-feminin-rezultatele-din-prima-zi-in-grupa-principala-ii-a-ce2026-la-katowice-1922405511562026122223049308",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23049308/1/1.jpg?width=640",
+    "data": "2026-12-11T21:02:16Z"
+  },
+  {
+    "titlu": "Atac armat sângeros la un centru islamic din Milwaukee",
+    "rezumat": "Poliția americană a intervenit în urma unui incident armat produs la Centrul Islamic Da’wa din Wisconsin. Autoritățile au confirmat existența unor victime, ancheta fiind în desfășurare.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/atac-armat-soldat-cu-victime-la-un-centru-islamic-din-milwaukee-ce-se-stie-pana-acum-21088544",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/atac-armat-soldat-cu-victime-la-un-centru-islamic-din-milwaukee-ce-se-stie-pana-acum.jpeg",
+    "data": "2026-12-11T21:02:16Z"
+  },
+  {
     "titlu": "Ionuț Gârtoi, noul secretar de stat pentru învățământul preuniversitar",
     "rezumat": "Profesorul Constantin-Ionuț Gârtoi a fost numit secretar de stat în Ministerul Educației. Acesta va face parte din echipa ministrului delegat pentru învățământ preuniversitar.",
     "sursa": "Edupedu",
@@ -42,15 +78,6 @@
     "regiune": "RO",
     "link": "https://www.digi24.ro/stiri/sci-tech/la-o-distanta-de-o-zi-lumina-sonda-voyager-1-a-reluat-contactul-cu-nasa-dupa-4-saptamani-de-liniste-4076187",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjExJTJGMzEyMzQxNl8zMTIz/NDE2X3NvbmRhLXZveWFnZXItcHJvZmlt/ZWRpYS5qcGcmdz0xMjAwJmg9NjMwJnpj/PTEmaGFzaD1lZjMyNWE0NGFjZmVhNjU3ODgyZjkwYjA2MGM5YzA3MA==.thumb.jpg",
-    "data": "2026-12-11T20:52:17Z"
-  },
-  {
-    "titlu": "Un oficial al Rezervei Federale a șters un mesaj privind dobânzile de la Trump",
-    "rezumat": "Guvernatorul Christopher Waller a declarat că a șters un e-mail primit de la Casa Albă referitor la reducerile de dobândă. Mesajul a venit la scurt timp după ce Rezerva Federală a majorat ratele.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/waller-trump-email-rate-cuts-deleted-fed-121126",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/christopher-waller-fed-reserve.jpg",
     "data": "2026-12-11T20:52:17Z"
   },
   {
@@ -6271,32 +6298,5 @@
     "link": "https://point.md/ro/noutati/economic/motorina-in-moldova-se-va-ieftini-pana-la-nivelul-din-iulie-iar-benzina-continua-sa-se-scumpeasca",
     "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/0e6491648e0c777ee8660c30707ee873.jpg",
     "data": "2026-12-11T11:22:02Z"
-  },
-  {
-    "titlu": "Sistemul de garanție-returnare din Moldova, amânat până în mai 2027",
-    "rezumat": "Parlamentul a votat în primă lectură amânarea operaționalizării Sistemului de depozit pentru ambalaje. Noul termen de implementare a devenit 25 mai 2027, consumatorii urmând să recupereze 2 lei per recipient.",
-    "sursa": "Mold-Street",
-    "regiune": "MD",
-    "link": "https://www.mold-street.com/noutate/lansarea-sistemului-de-depozit-pentru-ambalaje-amanata-cu-patru-luni-consumatorii-vor-recupera-2-lei-per-recipient-abia-din-mai-2027",
-    "imagine": "https://www.mold-street.com/storage/news_img/2017/06/06/news2_mediu.jpg",
-    "data": "2026-12-11T11:12:22Z"
-  },
-  {
-    "titlu": "Ștefăniță Costin, numit secretar de stat la Ministerul Sănătății",
-    "rezumat": "Ștefan Costin a fost numit vineri în funcția de secretar de stat la Ministerul Sănătății. Anunțul a fost făcut în contextul noilor numiri din cadrul instituției.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/stefan-costin-noul-secretar-de-stat-in-ministerul-sanatatii-ce-spune-ministrul-sanatatii-21087937",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/932969561_1559534756232965_2534748976731685423_n-e1796986974180.jpg",
-    "data": "2026-12-11T11:12:22Z"
-  },
-  {
-    "titlu": "Salariile bugetarilor cresc cu 15% din 2027 în Republica Moldova",
-    "rezumat": "Deputații au aprobat în lectura a doua reforma salarială din sectorul bugetar. Peste 172.000 de funcții vor beneficia de majorări salariale medii de 15,7% începând cu 1 ianuarie 2027.",
-    "sursa": "Diez.md",
-    "regiune": "MD",
-    "link": "https://diez.md/2026/12/10/care-categorii-de-bugetari-vor-beneficia-de-cele-mai-mari-cresteri-salariale-din-2027-deputatii-au-aprobat-reforma-salariala",
-    "imagine": "https://diez.md/wp-content/uploads/2026/11/bani_optimized.jpg",
-    "data": "2026-12-11T11:12:22Z"
   }
 ]
