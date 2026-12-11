@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Provocarea de logică a zilei: Rezolvă Sudoku de vineri",
+    "rezumat": "Ia o pauză de la agitația zilnică și încearcă grila Sudoku de dificultate medie. Testează-ți abilitățile de logică și vezi dacă reușești să completezi corect toate cifrele lipsă.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/provocarea-zilei-pe-adevarul-sudoku-de-vineri-2578201.html",
+    "imagine": "https://cdn.adh.reperio.news/image-7/72ab8bca-a907-45bf-948d-be8527ea68ec/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-11T04:44:50Z"
+  },
+  {
+    "titlu": "O sabie istorică a lui Napoleon Bonaparte, scoasă la licitație",
+    "rezumat": "O sabie curbă, decorată cu elemente din aur și purtată odinioară de împăratul Napoleon, este scoasă la vânzare prin intermediul casei Sotheby's. Cu toate acestea, există o anumită condiție legată de această achiziție.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/napoleon-bonaparte-sword-auction-sothebys-b3100463.html",
+    "imagine": "https://static.independent.co.uk/2026/12/10/09/download..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-11T04:44:50Z"
+  },
+  {
+    "titlu": "Clinici din România vând terapii nevalidate pentru Alzheimer și ADHD",
+    "rezumat": "Mai multe clinici private din țară folosesc metode neștiințifice, precum „hărți ale creierului” și căști cu LED-uri, promițând diagnosticarea precoce a unor boli grave. Aceste practici ridică mari semne de întrebare privind eficacitatea și corectitudinea medicală.",
+    "sursa": "PressOne",
+    "regiune": "RO",
+    "link": "https://pressone.ro/video-mi-au-gasit-in-creier-simptome-pe-care-le-inventasem-clinici-din-romania-vand-harti-ale-creierului-cu-care-promit-sa-depisteze-alzheimerul-si-sa-trateze-adhd-ul",
+    "imagine": "https://img.pressone.ro/gLo5PwN0SKWlcD8b2cT_o71A_nE=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F07185206%2Fimagine-deschidere-brainmapping.jpeg",
+    "data": "2026-12-11T04:44:50Z"
+  },
+  {
     "titlu": "Camera Reprezentanților din SUA a votat o nouă rezoluție împotriva războiului cu Iranul",
     "rezumat": "Patru congresmeni republicani s-au alăturat democraților pentru a susține această măsură. Inițiativa legislativă urmărește, de asemenea, tăierea fondurilor alocate pentru conflict.",
     "sursa": "Al Jazeera",
@@ -6270,33 +6297,6 @@
     "regiune": "RO",
     "link": "https://stiintasitehnica.com/cum-a-salvat-chatgpt-viata-unui-barbat-detectand-un-accident-vascular-in-timpul-unei-discutii-banale",
     "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/4c941d10-f48c-11f1-8195-9b194497d3ab.jpg",
-    "data": "2026-12-10T15:22:24Z"
-  },
-  {
-    "titlu": "Sinteza știrilor economice și de anticorupție pe portalul Bursa.ro",
-    "rezumat": "Publicația Bursa.ro transmite informații actualizate în timp real din domeniile economic, politic și financiar. Portalul acoperă dosarele de anticorupție și evoluțiile majore din mediul de afaceri românesc.",
-    "sursa": "Bursa.ro",
-    "regiune": "RO",
-    "link": "https://www.bursa.ro/strategia-nationala-anticoruptie",
-    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
-    "data": "2026-12-10T15:22:24Z"
-  },
-  {
-    "titlu": "Un startup american propune o metodă ecologică de reciclare a pământurilor rare",
-    "rezumat": "Compania Alta intenționează să extindă un proces nepoluant de extragere a pământurilor rare din deșeurile electronice. Aceste minerale sunt esențiale pentru producția magneților folosiți în electronice și echipamente militare.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Startup-Promising-Cleaner-Rare-Earths-Business-Alta-Tech2026-1.webp",
-    "data": "2026-12-10T15:22:24Z"
-  },
-  {
-    "titlu": "Marea Britanie pregătește o strategie contra atacurilor cibernetice ransomware",
-    "rezumat": "Ministrul britanic al securității, Dan Jarvis, a prezentat în Parlament un plan destinat perturbării modelului de afaceri al infractorilor cibernetici. Măsura vine în contextul în care 43% dintre companii au fost vizate de atacuri informatice.",
-    "sursa": "Channel 4 News",
-    "regiune": "INT",
-    "link": "https://www.channel4.com/news/security-minister-reveals-plan-to-break-business-model-of-cyber-crime",
-    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/jarvis-thumb-1.jpg",
     "data": "2026-12-10T15:22:24Z"
   }
 ]
