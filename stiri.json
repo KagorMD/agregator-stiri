@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Date personale furate în urma unor atacuri cibernetice la companiile aeriene",
+    "rezumat": "Companiile Ryanair, Wizz Air și Jet2 au fost vizate de atacuri cibernetice, fiind compromise datele a peste 575.000 de pasageri. Wizz Air le recomandă clienților afectați să își schimbe urgent parolele.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/atacuri-cibernetice-la-ryanair-wizz-air-si-jet2-datele-a-peste-575000-de-pasageri",
+    "imagine": "https://www.datocms-assets.com/43475/1677513577-profimedia-0204949269.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-12T09:42:19Z"
+  },
+  {
+    "titlu": "A murit îndrăgitul artist de muzică folk Ducu Bertzi",
+    "rezumat": "Cântărețul de muzică folk Ducu Bertzi s-a stins din viață la vârsta de 71 de ani. Vestea tristă a fost făcută publică de familie prin intermediul rețelelor de socializare.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/ducu-bertzi-a-murit-artistul-avea-71-de-ani.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/12/090224/ducu-bertzi.jpg?fm=jpg&q=80&fit=crop&crop=1598%2C898%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-12T09:42:19Z"
+  },
+  {
+    "titlu": "Explozii devastatoare la o fabrică de armament din Serbia",
+    "rezumat": "O serie de detonări puternice la o uzină de explozibili din apropierea Belgradului s-a soldat cu morți și cel puțin 700 de răniți. O localitate din vecinătate a fost grav avariată în urma deflagrațiilor.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/stirile-zilei/tot-ce-stim-despre-exploziile-devastatoare-din-serbia-morti-cel-putin-700-de-raniti-si-o-localitate-grav-avariata-directorul-fabricii-explica-modul-in-care-s-a-declansat-dezastrul-23858675",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/serbiaexplozien.jpeg",
+    "data": "2026-12-12T09:42:19Z"
+  },
+  {
+    "titlu": "Transportatorii din Republica Moldova vor fi conectați la sistemele europene",
+    "rezumat": "Operatorii de transport rutier din Republica Moldova vor putea face schimb de date cu UE prin intermediul unor registre electronice comune. Proiectul de lege se află în prezent în etapa consultărilor publice.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/transportatorii-din-moldova-vor-fi-conectati-la-registrele-electronice-europene",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797068445607-v4tsvuivh.jpg",
+    "data": "2026-12-12T09:42:19Z"
+  },
+  {
+    "titlu": "Breșe majore de securitate la companiile Wizz Air și Ryanair",
+    "rezumat": "Datele a peste jumătate de milion de pasageri ai celor două companii aeriene au fost expuse în urma unor incidente cibernetice. Clienții sunt sfătuiți să ia măsuri urgente pentru protejarea conturilor.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/wizz-air-si-ryanair-lovite-de-doua-brese-de-securitate-datele-a-peste-jumatate-de-milion-de-pasageri-au-fost-expuse-ce-trebuie-sa-faca-urgent-clientii",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/profimedia-0792860888.jpg",
+    "data": "2026-12-12T09:42:19Z"
+  },
+  {
+    "titlu": "România oferă sprijin Serbiei după exploziile devastatoare",
+    "rezumat": "Autoritățile de la București sunt pregătite să acorde ajutor Serbiei, în special prin transportul aerian al persoanelor rănite spre unități medicale. Sprijinul va fi acordat dacă Belgradul va solicita asistență internațională.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/social/romania-pregatita-sa-ajute-serbia-dupa-explozie-arafat-in-mod-deosebitcu-transportul-aerian-al-ranitilor-4076517",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYwNyUyRjEyJTJGMjAyNDA1Nl8yMDI0/MDU2X3JhZWQtYXJhZmF0LnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTZlOTdl/NmFlYjIwMWM5YzMxZWIwZDdlNDk2MDM3ZjZj.thumb.jpg",
+    "data": "2026-12-12T09:42:19Z"
+  },
+  {
+    "titlu": "Reacție în lanț și zeci de detonări la uzina sârbă",
+    "rezumat": "O primă explozie produsă la o unitate de uscare a explozibililor a declanșat o serie de alte detonări la fabrica din Barič. Institutul Seismologic al Serbiei a monitorizat activitatea seismică generată de deflagrații.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/peste-10-explozii-in-15-minute-la-fabrica-de-armament-din-serbia-ce-spun-seismologii",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/explozie1.png",
+    "data": "2026-12-12T09:42:19Z"
+  },
+  {
     "titlu": "Cod galben de ninsori și polei în mare parte din țară",
     "rezumat": "Administrația Națională de Meteorologie a emis o atenționare Cod galben de precipitații mixte, vânt și polei valabilă până duminică seară. În București sunt așteptate schimbări ale vremii.",
     "sursa": "Observator News",
@@ -33,15 +96,6 @@
     "regiune": "RO",
     "link": "https://www.economica.net/producatorul-de-vinuri-ecologice-vifrana-a-vandut-124-de-hectare-de-vie-in-judesul-constanta-pentru-39-milioane-de-lei_1004351.html",
     "imagine": "https://www.economica.net/wp-content/uploads/2026/12/vifrana-vin-ecologic-1200x900-1.jpg",
-    "data": "2026-12-12T09:32:16Z"
-  },
-  {
-    "titlu": "Iuliana Beregoi s-a înscris în preselecția pentru Eurovision 2027",
-    "rezumat": "Artista și-a depus oficial dosarul pentru Selecția Națională Eurovision 2027, vizând participarea la concursul internațional.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/iuliana-beregoi-intra-in-competitia-eurovision-2027-lista-tuturor-concurentilor",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/iuliana-beregoi.png",
     "data": "2026-12-12T09:32:16Z"
   },
   {
@@ -6243,60 +6297,6 @@
     "regiune": "RO",
     "link": "https://stirileprotv.ro/stiri/actualitate/ce-au-descoperit-medicii-legisti-in-cazul-fetitei-de-3-ani-care-a-murit-dupa-ce-ar-fi-mancat-burgeri-la-un-fast-food.html",
     "imagine": "https://stirileprotv.ro/img/2026/12/07/151301/politie.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-11T14:32:03Z"
-  },
-  {
-    "titlu": "Uniunea Europeană a aprobat lansarea monedei euro digitale",
-    "rezumat": "UE a ajuns la un acord pentru crearea euro digital, o alternativă viabilă la giganții americani de plăți Visa și Mastercard. Noua monedă va putea fi utilizată atât pentru tranzacții online, cât și fizice.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/ad3123fbaae5c878/moment-istoric-ue-va-avea-euro-digital-care-va-face-concurenta-cardurilor-visa-si-mastercard.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261211161220/b03d740e4db7080e8bd4f74b7c2a566269384e281cb589a2164844afd3ae880b.png",
-    "data": "2026-12-11T14:32:03Z"
-  },
-  {
-    "titlu": "Decizia luată de Watford în cazul antrenorului Edi Iordănescu",
-    "rezumat": "Echipa lui Edi Iordănescu a remizat cu scorul de 3-3 în meciul împotriva celor de la Birmingham. Formația a reușit o revenire spectaculoasă după ce a fost condusă cu 2-0 la pauză.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/watford-a-luat-decizia-dupa-ce-edi-iordanescu-nu-a-castigat-in-primele-3-meciuri-pe-banca-echipei-4653149",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwMSUyRjMwOTQ2MzZfMzA5NDYzNl9D/YXB0dXJhLWRlLWVjcmFuLTIwMjYtMTIt/MDEtMTI1OTExLnBuZyZ3PTEyMDAmaD02/MzAmemM9MSZoYXNoPWFkMDcxYTRjYTJjMWI3Y2FlMTI1ZGQ1NDJkZDZiNmIy.thumb.jpg",
-    "data": "2026-12-11T14:32:03Z"
-  },
-  {
-    "titlu": "Nvidia ia în calcul relansarea plăcii video GeForce RTX 3070 Ti",
-    "rezumat": "Modelul lansat în urmă cu cinci ani ar putea reveni pe piață pentru a acoperi cererea de acceleratoare grafice destinate gamingului. Placa ar putea fi mai puțin atractivă pentru centrele de date axate pe inteligență artificială.",
-    "sursa": "Zona IT",
-    "regiune": "RO",
-    "link": "https://zonait.ro/geforce-rtx-3070-ti-relansat",
-    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/GeForce-RTX-3070-Ti.webp",
-    "data": "2026-12-11T14:32:03Z"
-  },
-  {
-    "titlu": "Pentagonul mută o unitate de rachete din Europa în Pacific",
-    "rezumat": "Armata SUA a reatribuit o unitate dotată cu capabilități de lovire cu rachete cu rază lungă de acțiune. Msura face parte dintr-o schimbare strategică amplă a Washingtonului spre regiunea Pacificului.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/pentagon-army-unit-europe-pacific-b3101145.html",
-    "imagine": "https://static.independent.co.uk/2026/12/10/18/Trump_8677_.jpg?width=1200&height=800&crop=1200:800",
-    "data": "2026-12-11T14:32:03Z"
-  },
-  {
-    "titlu": "Republica Moldova devine membră a fondului european de coproducții Eurimages",
-    "rezumat": "Republica Moldova s-a alăturat fondului Eurimages al Consiliului Europei. Această decizie va sprijini industria cinematografică locală și va facilita coproducțiile internaționale.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/republica-moldova-adera-la-eurimages-fondul-consiliului-europei-pentru-coproductii",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b1c031b87584_6b1bf504d865b_55701214917_2d231210ed_k.webp",
-    "data": "2026-12-11T14:32:03Z"
-  },
-  {
-    "titlu": "Radio Europa Liberă marchează 75 de ani de la prima emisie",
-    "rezumat": "Postul de radio a împlinit 75 de ani de la lansarea sa, care a avut loc de Ziua Independenței SUA. Arhiva foto surprinde parcursul instituției de la Războiul Rece și până în prezent.",
-    "sursa": "Europa Liberă România",
-    "regiune": "RO",
-    "link": "https://romania.europalibera.org/a/rferl-radio-free-europe-75-years-history-photos/33463136.html",
-    "imagine": "https://gdb.rferl.org/fb74e0f1-6514-40be-190b-08ddb85f8d7b_cx0_cy13_cw0_w1200_h630.jpg",
     "data": "2026-12-11T14:32:03Z"
   }
 ]
