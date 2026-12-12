@@ -1,5 +1,14 @@
 [
   {
+    "titlu": "Atac cibernetic la Ryanair: Datele a 500.000 de clienți, compromise",
+    "rezumat": "Compania aeriană Ryanair a confirmat o breșă de securitate care afectează o jumătate de milion de pasageri. Reprezentanții operatorului irlandez susțin că datele bancare nu au fost expuse în urma incidentului.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1c9bc88e87e-1797037000.jpg?resize=1920%2C1440",
+    "data": "2026-12-12T02:32:34Z"
+  },
+  {
     "titlu": "Mărturisirea unui fost angajat care simula întâlnirile de afaceri pentru a chiuli",
     "rezumat": "Un fost agent de vânzări a recunoscut că își programa întâlniri fictive pentru a merge la cinema și la cafenele în timpul programului. Deși recunoaște că s-a simțit vinovat față de șeful său, comportamentul său a generat numeroase reacții în mediul online.",
     "sursa": "Adevărul",
@@ -6288,15 +6297,6 @@
     "regiune": "RO",
     "link": "https://green-report.ro/parcul-national-fagaras-intre-promisiunea-prosperitatii-si-temerile-comunitatilor-locale",
     "imagine": "https://green-report.ro/wp-content/uploads/2026/07/Dezbatere-Fagaras-Fest-ok.jpg",
-    "data": "2026-12-11T12:12:26Z"
-  },
-  {
-    "titlu": "Evoluții recente în conflictul dintre SUA, Israel și Iran",
-    "rezumat": "Situația de securitate din Orientul Mijlociu rămâne tensionată în contextul confruntărilor dintre SUA, Israel și Iran. Canalele internaționale de știri oferă actualizări constante și analize despre evoluția conflictului.",
-    "sursa": "CBS News World",
-    "regiune": "INT",
-    "link": "https://www.cbsnews.com/us-iran-tensions",
-    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/03/05/7cd4c6d9-72c6-4312-8272-9fd50e1b4d3e/thumbnail/1200x630/69e37c73b1aec0e500b885ccea837373/gettyimages-2264013096.jpg",
     "data": "2026-12-11T12:12:26Z"
   }
 ]
