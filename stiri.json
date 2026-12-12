@@ -1,5 +1,14 @@
 [
   {
+    "titlu": "Mărturisirea unui fost angajat care simula întâlnirile de afaceri pentru a chiuli",
+    "rezumat": "Un fost agent de vânzări a recunoscut că își programa întâlniri fictive pentru a merge la cinema și la cafenele în timpul programului. Deși recunoaște că s-a simțit vinovat față de șeful său, comportamentul său a generat numeroase reacții în mediul online.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/programam-intalniri-fictive-ca-sa-plec-mai-2578347.html",
+    "imagine": "https://cdn.adh.reperio.news/image-d/d36935e8-8746-4b0b-a345-e43dcfb5ecfd/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-12T02:22:15Z"
+  },
+  {
     "titlu": "Atac armat mortal la un centru islamic din Milwaukee",
     "rezumat": "O persoană a fost ucisa intr-un atac armat comis la un centru islamic din Milwaukee. Atacatorul a transmis intreaga tragedie în direct pe internet.",
     "sursa": "Ziarul Național",
@@ -6288,15 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.cbsnews.com/us-iran-tensions",
     "imagine": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/03/05/7cd4c6d9-72c6-4312-8272-9fd50e1b4d3e/thumbnail/1200x630/69e37c73b1aec0e500b885ccea837373/gettyimages-2264013096.jpg",
-    "data": "2026-12-11T12:12:26Z"
-  },
-  {
-    "titlu": "Google actualizează Gemini Notebook, reducând erorile de generare cu 93%",
-    "rezumat": "Noul update lansat de Google pentru Gemini Notebook promite răspunsuri mai rapide și mai precise. Actualizarea adusă modelului reduce semnificativ riscul de erori în generarea textului.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3.jpg",
     "data": "2026-12-11T12:12:26Z"
   }
 ]
