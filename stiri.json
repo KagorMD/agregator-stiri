@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Guvernul României oferă sprijin Serbiei după exploziile de lângă Belgrad",
+    "rezumat": "Premierul Luca Niculescu a transmis solidaritatea României față de poporul sârb. Executivul de la București este pregătit să acorde asistență imediată.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/explozii-in-serbia-luca-niculescu-in-numele-guvernului-romaniei-imi-exprim-deplina-solidaritate-cu-serbia-si-cu-poporul-sarb-romania-este-pregatita-sa-ofere-imediat-sprijin-si-asistenta-1922401612002026121223050205",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23050205/1/luca-niculescu1.jpg?width=640",
+    "data": "2026-12-12T10:22:26Z"
+  },
+  {
+    "titlu": "O companie ucraineană produce drone rachetă în Germania",
+    "rezumat": "Un reprezentant al companiei Bars a discutat despre producția comună în Germania. Armata germană și-a manifestat interesul pentru această tehnologie.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/12/exclusive-interview-low-profile-ukrainian-drone-company-produces-weapons-in-germany",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/36/51/1200x675_cmsv2_0b59b4a2-b2a2-55c5-96a2-6c67ee776fb1-10023651.jpg",
+    "data": "2026-12-12T10:22:26Z"
+  },
+  {
+    "titlu": "Dan Nistor, confesiuni despre ratarea transferului la FCSB",
+    "rezumat": "Mijlocașul în vârstă de 38 de ani a vorbit deschis despre momentul în care a ratat transferul. El a făcut aceste declarații după ultimul meci pentru Universitatea Cluj.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/dan-nistor-a-rupt-tacerea-despre-transferul-ratat-la-fcsb-e-mai-bine-ca-nu-s-a-intamplat.html",
+    "imagine": "https://www.sport.ro/img/2026/12/12/100937/imago1073429682h.jpg?fm=jpg&q=80&fit=crop&crop=5573%2C3135%2C0%2C580&w=1280",
+    "data": "2026-12-12T10:22:26Z"
+  },
+  {
+    "titlu": "Atac cibernetic complex asupra operatorului Orange Moldova",
+    "rezumat": "Datele a circa 12.000 de clienți ar fi putut fi accesate într-un incident cibernetic bazat pe inteligență artificială. Compania a blocat sistemul vizat și a sesizat autoritățile.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/94fc58a4b952a813/atac-cibernetic-asupra-orange-moldova-datele-a-12-000-de-clienti-ar-fi-putut-fi-accesate-atacul-a-implicat-tehnologii-ai.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261212121216/d6e9dfa0-b132-40eb-a9e7-ea3648fd51a9.jpg",
+    "data": "2026-12-12T10:22:26Z"
+  },
+  {
+    "titlu": "Sistemul natural de reparare a ADN-ului stă la baza editării genice",
+    "rezumat": "Mecanismele celulare care repară leziunile zilnice ale ADN-ului sunt fundamentale pentru tehnologiile moderne de editare genetică. Aceste procese biologice asigură precizia intervențiilor asupra materialului genetic.",
+    "sursa": "Quanta Magazine",
+    "regiune": "INT",
+    "link": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123",
+    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/11/DNA-Repair-cr-Ada-Zejun-Shen-Social.jpg",
+    "data": "2026-12-12T10:22:26Z"
+  },
+  {
+    "titlu": "Peste 600 de răniți în urma exploziilor de la fabrica din Serbia",
+    "rezumat": "Bilanțul victimelor de la uzina de apărare Prva Iskra din localitatea Barič a crescut semnificativ. Informația a fost confirmată de postul public de televiziune RTS.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/international/numarul-persoanelor-ranite-in-urma-exploziilor-de-la-o-fabrica-de-aparare-din-serbia-a-ajuns-la-600",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/296641c01a3c1ed8c5d8497f84482b45.jpg",
+    "data": "2026-12-12T10:22:26Z"
+  },
+  {
+    "titlu": "Bucureștiul oferă ajutor Serbiei după deflagrația de la fabrica de armament",
+    "rezumat": "Premierul Luca Niculescu și MAE au transmis mesaje de susținere pentru Serbia. România s-a declarat pregătită să intervină cu sprijin de urgență.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/romania-solidara-cu-serbia-dupa-exploziile-de-langa-belgrad-niculescu-suntem-pregatiti-sa-oferim-sprijin-imediat-4076555",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjIwJTJGMzAyMzM1OV8zMDIz/MzU5X0ZmZ2JzcmcuanBnJnc9MTIwMCZo/PTYzMCZ6Yz0xJmhhc2g9Y2Q1NDc4OGI3NGE3NzVmYWJlZDczZTMwMzJlMzU5ZjM=.thumb.jpg",
+    "data": "2026-12-12T10:22:26Z"
+  },
+  {
+    "titlu": "Ianis Stoica, scos la vânzare de Estrela Amadora pentru cinci milioane de euro",
+    "rezumat": "Clubul portughez se confruntă cu datorii uriașe de 25 de milioane de euro. În aceste condiții financiare, internaționalul român este aproape de un transfer.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/estrela-amadora-l-a-scos-la-vanzare-pe-ianis-stoica-dupa-ce-a-acumulat-datorii-de-25-de-milioane-de-euro-4657073",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTEl/MkYyMiUyRjMwODE5ODZfMzA4MTk4Nl9p/YW5pcy1zdG9pY2EucG5nJnc9MTIwMCZo/PTYzMCZ6Yz0xJmhhc2g9Mjg4MTUxYmNiMWVhZGVkYWU4NjYxMDYzNTUyZWZlYmM=.thumb.jpg",
+    "data": "2026-12-12T10:22:26Z"
+  },
+  {
     "titlu": "Cel mai mare pasaj pentru animale sălbatice din lume, inaugurat în California",
     "rezumat": "Inspirat de celebrul puma P-22, un nou pod ecologic a fost deschis în California pentru a facilita traversarea în siguranță a animalelor sălbatice. Această infrastructură amplă își propune să reducă accidentele rutiere și să reconecteze habitatele naturale.",
     "sursa": "Inside Climate News",
@@ -6225,78 +6297,6 @@
     "regiune": "MD",
     "link": "https://moldova1.md/p/92448/deconectari-interzise-in-sezonul-rece-parlamentul-va-comasa-doua-proiecte-inainte-de-votul-final",
     "imagine": "https://storage.moldova1.md/images/067a66db-2f04-4a00-a9bb-370b4491182f.jpg",
-    "data": "2026-12-11T14:52:03Z"
-  },
-  {
-    "titlu": "Ghid pentru instalarea panourilor solare rezidențiale și economii maxime",
-    "rezumat": "Evoluția sistemelor fotovoltaice acasă aduce economii substanțiale și sporește eficiența utilizării mașinilor electrice și a pompelor de căldură. Această serie explorează pașii cheie pentru o instalare reușită și o eficiență energetică sporită.",
-    "sursa": "CleanTechnica",
-    "regiune": "INT",
-    "link": "https://cleantechnica.com/home-solar-and-electrification",
-    "imagine": "https://cleantechnica.com/wp-content/uploads/2023/11/Electrum-BS-card-1-1-800x450-1.jpg",
-    "data": "2026-12-11T14:52:03Z"
-  },
-  {
-    "titlu": "Euro și dolarul sunt în creștere la cursul Băncii Naționale",
-    "rezumat": "Leul moldovenesc s-a depreciat ușor în fața principalelor valute la sfârșitul săptămânii. Euro a înregistrat o scumpire de 3 bani, în timp ce dolarul american a urcat cu 5 bani.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/a17d5be7b70c285b/euro-si-dolarul-cresc-cursul-valutar-afisat-de-bnm-pentru-weekend.html",
-    "imagine": "https://media.unimedia.info/unimedia/20231102151128/72f04afef4d4e94d78e1f46890ee0f0c880589a331d9d00fbd8d0ed6fa2168b2.jpg",
-    "data": "2026-12-11T14:52:03Z"
-  },
-  {
-    "titlu": "Guvernul lasă la latura primăriilor indexarea impozitelor locale în 2027",
-    "rezumat": "Executivul a adoptat un proiect prin care administrațiile locale pot decide singure dacă aplică sau nu majorarea de 7,3% a taxelor pe clădiri, terenuri și mașini.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/modificarea-privind-impozitele-locale-adoptata-de-guvern-primariile-pot-decide-daca-aplica-indexarea-de-73-in-2027-23858379",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/dan-carbunaru-guvern.jpg",
-    "data": "2026-12-11T14:52:03Z"
-  },
-  {
-    "titlu": "Investirea noului bașcan al Găgăuziei și miza strategică a Chișinăului",
-    "rezumat": "Analiza subliniază importanța deciziilor luate pe plan local în autonomia găgăuză, în colaborare cu autoritățile centrale. Astfel, autonomia devine un partener stabil în raport cu influențele externe.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/analiza-investirea-lui-alexandr-stoianoglo-in-functia-de-bascan-al-gagauziei-victoria-strategica-a-chisinaului-consta-in-faptul-ca-deciziile-privind-autonomia-vor-fi-luate-la-comrat-si-la-chisinau-nu-la-moscova",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x837x2/large/bf0be9b962c2feef14577039d1f81b26.webp",
-    "data": "2026-12-11T14:52:03Z"
-  },
-  {
-    "titlu": "Calendarul fiscal al antreprenorilor la începutul activității economice",
-    "rezumat": "Nou-veniții în mediul de afaceri trebuie să respecte termene-limită stricte pentru plata taxelor și depunerea declarațiilor. Obligațiile Fiscale difere în funcție de obiectul de activitate, numărul de angajați și regimul de TVA.",
-    "sursa": "Start-up.ro",
-    "regiune": "RO",
-    "link": "https://start-up.ro/primul-an-in-afaceri-cum-arata-calendarul-fiscal-al-antreprenorilor",
-    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39503/image-39503-760x400-00-65.jpg?v=1796716567",
-    "data": "2026-12-11T14:52:03Z"
-  },
-  {
-    "titlu": "Jurnal de criză: Actualizări economice și financiare în timp real",
-    "rezumat": "Platforma oferă știri de ultimă oră din mediul de afaceri, economie, politică și tehnologie. Informațiile sunt actualizate constant pentru a asigura o perspectivă riguroasă asupra pieței.",
-    "sursa": "Bursa.ro",
-    "regiune": "RO",
-    "link": "https://www.bursa.ro/jurnal-de-criza",
-    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
-    "data": "2026-12-11T14:52:03Z"
-  },
-  {
-    "titlu": "Parlamentul a votat protejarea consumatorilor vulnerabili în sezonul rece",
-    "rezumat": "Deputații au aprobat un proiect care interzice deconectarea de la rețelele de energie pe perioada iernii. Măsura vizează gospodăriile care beneficiază de ajutor din partea statului și respectă anumite condiții de plată.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/bcc71d3cc7aed874/beneficiarii-de-compensatii-la-energie-nu-vor-fi-deconectati-in-sezonul-rece-ce-conditii-trebuie-sa-respecte.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261211161228/3851ff70-ad14-4815-a009-48caef0fff04.png",
-    "data": "2026-12-11T14:52:03Z"
-  },
-  {
-    "titlu": "Uniunea Europeană pregătește o majorare majoră a accizelor la tutun",
-    "rezumat": "Miniștrii Finanțelor din UE au decis să dubleze acciza minimă aplicată țigărilor. Noile măsuri fiscale vor fi extinse și asupra produselor alternative, cum ar fi țigările electronice și pliculețele cu nicotină.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/ue-pregateste-taxe-mai-mari-pentru-fumatori-acciza-minima-la-tigari-va-fi-majorata-de-peste-doua-ori",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/tigari-2.jpg",
     "data": "2026-12-11T14:52:03Z"
   }
 ]
