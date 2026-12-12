@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Patrimoniul arhitectural al Chișinăului, lăsat în paragină",
+    "rezumat": "Centrul istoric al Chișinăului se confruntă cu degradarea accentuată a numeroase monumente de arhitectură. Clădirile lăsate în paragină nu doar că știrbesc aspectul orașului, dar devin și un pericol pentru trecători.",
+    "sursa": "Știri.md",
+    "regiune": "MD",
+    "link": "https://stiri.md/article/social/chisinaul-isi-pierde-cladirile-istorice-cine-este-responsabil-de-salvarea-lor",
+    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/dcdc7e8c58ffd71763de260ca16305f3.jpg",
+    "data": "2026-12-12T14:42:31Z"
+  },
+  {
+    "titlu": "Inovație în materiale: plastic ignifug care blochează căldura",
+    "rezumat": "Cercetătorii au dezvoltat un nou tip de plastic capabil să încetinească transferul de căldură prin perturbarea vibrațiilor atomice. Materialul menține proprietățile mecanice și poate fi folosit pentru izolații avansate în diverse domenii.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/thdbt.webp",
+    "data": "2026-12-12T14:42:31Z"
+  },
+  {
+    "titlu": "Poziția Operei Comice pentru Copii în cazul de hărțuire",
+    "rezumat": "Opera Comică pentru Copii a reacționat după acuzațiile de hărțuire sexuală care vizează un solist balerin. Instituția a subliniat că nicio performanță artistică nu justifică încălcarea demnității umane.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/opera-comica-pentru-copii-reactie-scandal-hartuire-sexuala-21089005",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/foto-occ-scaled-1.jpg",
+    "data": "2026-12-12T14:42:31Z"
+  },
+  {
+    "titlu": "Eșec dramatic pentru Watford și Edi Iordănescu în Championship",
+    "rezumat": "Echipa antrenată de Edi Iordănescu a pierdut meciul din deplasare cu Queens Park Rangers, scor 2-3. Formația watfordiană a reușit să revină de la 0-2, dar a cedat pe final în etapa a 21-a.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/championship-revenire-de-la-0-2-dar-infrangere-pentru-edi-iordanescu-si-watford-2-3-la-londra-cu-qpr-1922403012162026121623050610",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23050610/1/iordanescu-fb-watford-fc.jpg?width=640",
+    "data": "2026-12-12T14:42:31Z"
+  },
+  {
+    "titlu": "Nemulțumiri în comunitatea sikh din Canada privind relațiile cu India",
+    "rezumat": "Apropierea diplomatică dintre Canada și India a stârnit sentimente de trădare printre unii membri ai comunității sikh. Aceștia redeschid dezbaterea privind siguranța celor care critică guvernul de la New Delhi.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/economy/2026/12/12/sense-of-betrayal-for-some-sikhs-as-canada-seeks-to-improve-india-ties",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/Al-Jazeera-Carney-Modi-7-1797018031.jpg?resize=1920%2C1440",
+    "data": "2026-12-12T14:42:31Z"
+  },
+  {
+    "titlu": "Start dificil pentru Edi Iordănescu pe banca tehnică a lui Watford",
+    "rezumat": "Edward Iordănescu a condus-o pe Watford într-o partidă cu un scenariu dramatic, în care echipa a fost condusă cu 2-0 încă din prima jumătate a reprizei. Tehnicianul încearcă să redreseze formația aflată în lupta pentru menținerea în ligă.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/stranieri/iordanescu-meci-nebun-cu-watford-echipa-sa-condusa-cu-2-0-dupa-32-de-minute-ce-a-urmat.html",
+    "imagine": "https://www.sport.ro/img/2026/12/12/143457/iordanescu-imago1086765066h.jpg?fm=jpg&q=80&fit=crop&crop=5605%2C3158%2C0%2C0&w=1280",
+    "data": "2026-12-12T14:42:31Z"
+  },
+  {
+    "titlu": "Valeriu Gheorghiță: Fără legătură între vaccinul anti-COVID și cancer",
+    "rezumat": "Medicul Valeriu Gheorghiță a confirmat că nu există nicio conexiune între vaccinarea anti-COVID-19 și apariția cancerului. Declarația se bazează pe concluziile unui studiu recent realizat în Franța.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/sanatate/valeriu-gheorghita-nu-exista-nicio-legatura-intre-vaccinul-anti-covid-si-aparitia-cancerului-ce-arata-un-studiu-realizat-in-franta-4076795",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYwNSUyRjI4JTJGMTk4NjQ3MV8xOTg2/NDcxX0dldHR5SW1hZ2VzLTEzMDE2MDgx/NzgtMS5qcGcmdz0xMjAwJmg9NjMwJnpj/PTEmaGFzaD1lNzgyYjNmNDIzNTc1NzNlNDlkZGZhYTRjNTRlNWI0Zg==.thumb.jpg",
+    "data": "2026-12-12T14:42:31Z"
+  },
+  {
     "titlu": "Topul celor mai căutate țări pentru pensionare în 2027",
     "rezumat": "Un nou clasament prezintă destinațiile de top alese de pensionari pentru un nou început. De la Portugalia și Grecia până în Panama și Italia, aceste state oferă cele mai bune condiții.",
     "sursa": "Știri.md",
@@ -24,15 +87,6 @@
     "regiune": "INT",
     "link": "https://www.sciencedaily.com/releases/2026/12/261209235655.htm",
     "imagine": "https://www.sciencedaily.com/images/1920/human-body-digestive-system-boost.webp",
-    "data": "2026-12-12T14:32:23Z"
-  },
-  {
-    "titlu": "Sesiune de cumpărături festive la Costco: Cele mai bune oferte",
-    "rezumat": "O experiență de cumpărături all-in-one pentru cadourile de Crăciun a scos la iveală reduceri importante la produse de marcă. Ofertele vizează atât articole pentru copii, cât și cadouri pentru adulți.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/christmas-gift-shopping-costco-best-presents-list-deals-2026-12",
-    "imagine": "https://i.insider.com/6b184e5f26e650c15721cf84?width=1200&format=jpeg",
     "data": "2026-12-12T14:32:23Z"
   },
   {
@@ -6244,59 +6298,5 @@
     "link": "https://playtech.ro/2026/tantarii-sunt-mai-atrasi-de-persoanele-care-beau-bere-si-impart-patul-cu-altcineva-descoperirea-surprinzatoare-facuta-de-cercetatori-la-un-festival-de-muzica",
     "imagine": "https://playtech.ro/wp-content/uploads/2026/07/Pune-aceste-doua-ingrediente-pe-noptiera-pentru-a-scapa-de-tantari.-Trucul-redescoperit-in-fiecare-vara.webp",
     "data": "2026-12-11T17:52:33Z"
-  },
-  {
-    "titlu": "Lupte spectaculoase la campionatele naționale de judo din Republica Moldova",
-    "rezumat": "Campionatele de judo ale Republicii Moldova au reunit sportivi de top din întreaga țară. În finala categoriei de 66 kg, Iaroslav Ailoaie s-a impus prin ippon în fața lui Vasile Să.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92467/procedee-spectaculoase-si-dueluri-echilibrate-la-campionatele-de-judo-ale-republicii-moldova",
-    "imagine": "https://storage.moldova1.md/images/f20c9616-cfd5-4bb1-96ea-abab2fdadc18.jpg",
-    "data": "2026-12-11T17:52:33Z"
-  },
-  {
-    "titlu": "Cum sunt recrutați adolescenții pe rețelele sociale pentru infracțiuni violente",
-    "rezumat": "Grupările infracționale folosesc internetul pentru a atrage tineri cu promisiunea unor câștiguri rapide. Autoritățile europene încearcă să găsească soluții pentru a combate acest fenomen de externalizare a violenței.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/11/how-did-the-mbappe-kidnap-plot-unfold-on-social-media",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/07/47/1200x675_cmsv2_0b6cee68-b9f1-5bd5-955d-11fba75d66e7-10020747.jpg",
-    "data": "2026-12-11T17:52:33Z"
-  },
-  {
-    "titlu": "Jensen Huang și șefii din tech, criticați dur în Congresul SUA",
-    "rezumat": "Reprezentantul Pat Fallon a criticat dur activitatea lui Jensen Huang în fața Congresului american. Ac Acesta a pus sub semnul întrebării integritatea deciziilor luate, invocând posibile nereguli grave.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
-    "data": "2026-12-11T17:42:29Z"
-  },
-  {
-    "titlu": "Modificări importante pregătite la SIS privind interceptările și dosarele secrete",
-    "rezumat": "Vârsta de pensionare pentru ofițerii SIS va crește cu cinci ani, iar foștii angajați vor putea reveni în sistem. De asemenea, regimul dosarelor speciale și al interceptărilor va suferi schimbări legislative.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/sis-pregateste-schimbari-importante-ce-se-intampla-cu-dosarele-secrete-si-interceptarile",
-    "imagine": "https://realitatea.md/wp-content/uploads/2024/01/SIS.jpg",
-    "data": "2026-12-11T17:42:29Z"
-  },
-  {
-    "titlu": "Kevin De Bruyne vrea să plece de la Napoli după doar un an",
-    "rezumat": "Mijlocașul belgian este nemulțumit de proiectul sportiv al echipei italiene și își dorește transferul. Acesta nu s-a putut impune în vestiar și vrea să părăsească formația.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/astronomic-kevin-de-bruyne-pleaca-de-la-napoli-si-si-a-dat-acordul-pentru-transfer-4655975",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxMSUyRjMxMjMzMDlfMzEyMzMwOV9w/cm9maW1lZGlhLTExNTg4OTgyNzQuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/OTA3NTZiZGE4ZjA1MDQ3MzdiMmM2ZjQyMzU1MDI5MTA=.thumb.jpg",
-    "data": "2026-12-11T17:42:29Z"
-  },
-  {
-    "titlu": "Tăieri ilegale de arbori descoperite în raionul Orhei",
-    "rezumat": "Poliția investighează patru bărbați bănuiți de defrișări ilegale în Orhei. Prejudiciul adus mediului în urma celor două cazuri documentate depășește 216.000 de lei.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/social/taieri-ilegale-de-arbori-la-orhei-prejudicii-de-peste-216-000-de-lei",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/85f3571d0073fc2babd0e0dc351586e5.jpg",
-    "data": "2026-12-11T17:42:29Z"
   }
 ]
