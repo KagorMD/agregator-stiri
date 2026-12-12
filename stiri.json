@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Măsuri de siguranță pentru clienții Wizz Air după o breșă de securitate",
+    "rezumat": "Compania aeriană le recomandă pasagerilor vizați de incidentul cibernetic să își schimbe imediat parola contului. Noua parolă trebuie să fie unică și setată direct în aplicație sau pe site-ul oficial.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/alerta-pentru-clientii-wizz-air-dupa-ce-datele-2578551.html",
+    "imagine": "https://cdn.adh.reperio.news/image-4/4e965b40-c1f7-43bb-b457-2c6331a26ee8/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-12T13:32:24Z"
+  },
+  {
+    "titlu": "Reprezentanții turismului cer majorarea voucherelor de vacanță la 1.600 de lei",
+    "rezumat": "Corina Martin, președintele RESTO Constanța, susține că valoarea tichetelor de vacanță ar trebui să revină la 1.600 de lei. Măsura este considerată necesară pentru susținerea industriei ospitalității din România.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/corina-martin-resto-constanta-valoarea-voucherelor-de-vacanta-ar-trebui-sa-revina-la-1-600-de-lei_1004395.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/04/Corina-Martin.jpg",
+    "data": "2026-12-12T13:32:24Z"
+  },
+  {
+    "titlu": "Sistemul 112 se modernizează cu apeluri video, chat și localizare automată",
+    "rezumat": "Serviciul de Telecomunicații Speciale aduce funcționalități noi pentru sistemul de urgență 112. Cetățenii vor putea cere ajutor prin mesaje text, apeluri silențioase sau video, iar salvatorii le vor putea localiza mai ușor poziția.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/sts-modernizeaza-sistemul-de-urgenta-112-apeluri-silentioase-chat-video-21088966",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/picture-1-3.jpeg",
+    "data": "2026-12-12T13:32:24Z"
+  },
+  {
+    "titlu": "Modificări ale cotelor de piață pentru fotbaliștii din Superligă",
+    "rezumat": "Transfermarkt a publicat datele actualizate privind cotele de piață ale jucătorilor din Superligă. Analiza evidențiază fotbaliștii care au înregistrat cele mai mari creșteri și scăderi valorice.",
+    "sursa": "Moldfootball",
+    "regiune": "MD",
+    "link": "https://moldfootball.com/ru/news/kto-bolise-vseh-pribavil-i-poterial-v-ce",
+    "imagine": "https://moldfootball.com/upfiles/info_line/c12248194e30fa6520e0d40ab36be97323355192.png",
+    "data": "2026-12-12T13:32:24Z"
+  },
+  {
+    "titlu": "Premierul a comentat despre numirea noului ministru al Apărării",
+    "rezumat": "Guvernul va anunța în curând candidatul pentru portofoliul Apărării, fără a grăbi însă procesul de selecție. Premierul a subliniat că prioritatea principală este redobândirea încrederii cetățenilor în această instituție-cheie.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/video-cand-va-avea-republica-moldova-un-nou-ministru-al-apararii-raspunsul-premierului",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/tofan-1.png",
+    "data": "2026-12-12T13:32:24Z"
+  },
+  {
+    "titlu": "Proteste de amploare în Tunisia pentru locuri de muncă și libertate",
+    "rezumat": "Mai mulți cetățeni au ieșit în stradă în patru regiuni ale țării pentru a cere locuri de muncă și reforme democratice. Manifestanții au contestat actualul guvern și au cerut încetarea presiunilor asupra criticilor regimului.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/12/tunisians-rally-in-four-regions-for-jobs-freedom-and-dialogue",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1d358653fb7-1797076358.jpg?resize=1920%2C1440",
+    "data": "2026-12-12T13:32:24Z"
+  },
+  {
+    "titlu": "Creștere de peste 4% a traficului aerian de pasageri în România",
+    "rezumat": "Numărul persoanelor care au zburat cu avionul a urcat la peste 9 milioane în al treilea trimestru al anului. Datele Institutului Național de Statistică arată o majorare de 4,4% față de aceeași perioadă din 2025.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/economie/numarul-pasagerilor-care-au-calatorit-cu-avionul-in-romania-a-crescut-cu-44-care-sunt-cele-mai-aglomerate-aeroporturi-4076731",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEyJTJGMzEyMzkxM18zMTIz/OTEzX0dldHR5SW1hZ2VzLTIyNTc3Njk2/NjMuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9M2YxNDFkZmQ1NzVlMmQwYTI0YzNmZjIwM2Y5ZTQ0YWU=.thumb.jpg",
+    "data": "2026-12-12T13:32:24Z"
+  },
+  {
+    "titlu": "Patronatele din turism solictă tichete de vacanță mai mari pentru salvarea sectorului",
+    "rezumat": "Liderii industriei ospitalității cer revenirea valorii tichetelor de vacanță la 1.600 de lei. Potrivit acestora, măsura este vitală pentru a scoate sectorul turistic din criza actuală.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/patronatele-cer-majorarea-voucherelor-de-vacanta-pentru-iesirea-din-actuala-criza-in-care-industria-ospitalita-ii-se-afla.html",
+    "imagine": "https://stirileprotv.ro/img/2022/06/07/210000/62264654.jpg?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-12T13:32:24Z"
+  },
+  {
     "titlu": "Meta pregătește lansarea unui dispozitiv inovator asemănător unui smartphone",
     "rezumat": "După investiții masive în realitatea virtuală, compania Meta analizează posibilitatea de a dezvolta un nou tip de dispozitiv mobil. Strategia actuală marchează o reîntoarcere a gigantului tech pe piața telefoanelor inteligente.",
     "sursa": "Realitatea.md",
@@ -6226,77 +6298,5 @@
     "link": "https://unimedia.info/ro/news/1e030707555eb80a/javokhir-sindarov-este-noul-campion-mondial-la-sah-l-a-detronat-pe-gukesh-dommaraju-si-a-cucerit-titlul-suprem.html",
     "imagine": "https://media.unimedia.info/unimedia/20261211181240/6a3430d0-0d58-44ad-a21d-f4cfe66d0261.png",
     "data": "2026-12-11T16:52:13Z"
-  },
-  {
-    "titlu": "Speranțe pentru pisicile cu afecțiuni renale: tratament experimental inovator",
-    "rezumat": "Un cercetător japonez dezvoltă un tratament experimental menit să prelungească viața felinelor cu boli cronice de rinichi. Această afecțiune este una dintre principalele cauze de deces la pisicile în vârstă.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/o-injectie-experimentala-le-ar-putea-oferi-pisicilor-cu-probleme-renale-sansa-la-o-viata-mai-lunga-cand-ar-putea-aparea-tratamentul",
-    "imagine": "https://playtech.ro/wp-content/uploads/2025/07/Rasele-de-pisici-si-personalitatile-lor.png",
-    "data": "2026-12-11T16:52:13Z"
-  },
-  {
-    "titlu": "Marja bancară pentru creditele „Prima Casă” rămâne plafonată la 3% în 2027",
-    "rezumat": "Ministerul Finanțelor a decis menținerea marjei maxime de 3% pentru creditele „Prima Casă” și pe parcursul anului 2027. Măsura urmărește echilibrarea costurilor bancare cu accesibilitatea împrumuturilor pentru cetățeni.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/marja-maxima-aplicata-de-banci-pentru-creditele-prima-casa-ramane-la-nivelul-de-3-si-in-2027",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797005531243-mkw4dkn8dog.jpg",
-    "data": "2026-12-11T16:52:13Z"
-  },
-  {
-    "titlu": "Anatolie Nosatîi a demisionat din funcția de ministru al Apărării",
-    "rezumat": "Președinta Maia Sandu a acceptat demisia lui Anatolie Nosatîi după ce acesta a renunțat la mandat pe fondul unui scandal. Decizia vine în urma unor controverse privind achizițiile publice din sistemul de apărare.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92458/maia-sandu-a-semnat-decretul-privind-demisia-lui-anatolie-nosatii-din-functia-de-ministru-al-apararii",
-    "imagine": "https://storage.moldova1.md/images/3f06304b-c9a0-4847-a216-22950b563971.jpg",
-    "data": "2026-12-11T16:52:13Z"
-  },
-  {
-    "titlu": "Ministerul Agriculturii reacționează după suspendarea ordinului privind carnea de porc",
-    "rezumat": "Conducerea Ministerului Agriculturii face precizări oficiale în urma deciziei Curții de Apel București. Instanța a dispus suspendarea ordinului referitor la valabilitatea cărnii proaspete de porc.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/ministerul-agriculturii-cauta-solutii-dupa-suspendarea-regulilor-privind-valabilitatea-carnii-proaspete-de-porc.html",
-    "imagine": "https://stirileprotv.ro/img/2026/11/17/163519/carne-de-porc.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C561%2C0%2C63&watermark=og&w=1280",
-    "data": "2026-12-11T16:42:17Z"
-  },
-  {
-    "titlu": "Răzvan Sava este pregătit să plece de la Universitatea Craiova",
-    "rezumat": "Presa din Italia anunță că portarul ar fi gata să se despartă de clubul oltean. Acesta revenise în fotbalul românesc vara trecută.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/italienii-au-facut-anuntul-despre-transferul-lui-razvan-sava-e-gata-sa-plece-de-la-craiova.html",
-    "imagine": "https://www.sport.ro/img/2026/12/11/162818/imago1084700023h.jpg?fm=jpg&q=80&fit=crop&crop=3907%2C2200%2C0%2C0&w=1280",
-    "data": "2026-12-11T16:42:17Z"
-  },
-  {
-    "titlu": "Zeci de morți în Ucraina în urma unor atacuri brutale",
-    "rezumat": "Cel puțin 25 de persoane au fost ucise în atacuri recente asupra unor autobuze. Între timp, Vladimir Putin amenință cu o extindere globală a conflictului.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-storm-shadow-missiles-b3098496.html",
-    "imagine": "https://static.independent.co.uk/2026/12/11/15/2026-12-11T151047Z_2046390376_RC2Q5PAKFXNP_RTRMADP_3_UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA-BUS.JPG?trim=31,0,182,160&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-11T16:42:17Z"
-  },
-  {
-    "titlu": "Maia Sandu a acceptat demisia ministrului Apărării, Anatolie Nosatîi",
-    "rezumat": "Președinta Republicii Moldova a semnat decretul privind plecarea din funcție a ministrului. Decizia vine pe fondul unui scandal de corupție la Apărare.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/546fd78e37c5d806/ultima-ora-maia-sandu-a-semnat-decretul-privind-demisia-lui-nosatii-pe-fondul-scandalului-de-coruptie-de-la-aparare.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261211181224/a81397f4402e8a007f5c37693ad96bb7da19260f9db19e99032ef161d88f2a2a.png",
-    "data": "2026-12-11T16:42:17Z"
-  },
-  {
-    "titlu": "Pașapoartele unor celebrități, accesate în urma unor breșe de securitate",
-    "rezumat": "Un cercetător în securitate cibernetică a reușit să acceseze documentele unor figuri importante. Printre acestea se numără Sam Altman și Bill Gates.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305717997.jpg?quality=90&strip=all&crop=0%2C11.238002761744%2C100%2C77.523994476513&w=1200",
-    "data": "2026-12-11T16:42:17Z"
   }
 ]
