@@ -1,5 +1,50 @@
 [
   {
+    "titlu": "Prognoza meteo: Cer noros și precipitații slabe în următoarele zile",
+    "rezumat": "Meteorologii anunță o vreme predominant noroasă pentru următoarele trei zile. Pe parcursul acestei perioade vor cădea precipitații slabe, mixte, exceptând ziua de duminică.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/vreme-noroasa-si-precipitatii-slabe-in-urmatoarele-zile",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797060066984-wavntd7b9mc.jpg",
+    "data": "2026-12-12T07:22:34Z"
+  },
+  {
+    "titlu": "Masa gratuită în școli crește prezența la cursuri și sprijină familiile",
+    "rezumat": "Un studiu realizat la Londra arată că acordarea meselor gratuite elevilor din școlile primare îmbunătățește participarea școlară și incluziunea socială. Totodată, programul contribuie la dezvoltarea autonomiei și a abilităților sociale ale copiilor.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/masa-gratuita-pentru-toti-elevii-din-scolile-primare-aduce-echivalentul-a-48-000-de-zile-in-plus-de-prezenta-la-cursuri-pe-an-la-londra-cercetatorii-evidentiaza-beneficiile-pentru-familii-si-incluz",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/dreamstime_s_24716997.jpg",
+    "data": "2026-12-12T07:22:34Z"
+  },
+  {
+    "titlu": "Explozii violente la o fabrică de muniții de lângă Belgrad",
+    "rezumat": "O serie de explozii puternice au avut loc la o uzină de muniții din apropierea capitalei Serbiei, provocând pagube materiale și numeroși răniți. Autoritățile au emis ordine de evacuare pentru populația din zona afectată.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/update-explozii-puternice-zguduie-belgradul-urma-unui-incident-fabrica-munitii-ordin-evacuare-populatia-zona-medic-300-raniti-primul-val-locuinte-avariate-exploziile-resimtite-romania-video-1922400412002026120823049803",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23049803/2/explozie.png?width=640",
+    "data": "2026-12-12T07:22:34Z"
+  },
+  {
+    "titlu": "Vreme rece și cer mohorât în Republica Moldova",
+    "rezumat": "Meteorologii prognozează o vreme rece, de iarnă, cu cer mai mult acoperit pe tot teritoriul țării. Sunt așteptate ninsori slabe izolate, urmând ca atmosfera să se stabilizeze spre seară.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/26da45951a5a8a73/cer-mohorat-si-temperaturi-scazute-ce-vreme-ne-asteapta-astazi.html",
+    "imagine": "https://media.unimedia.info/unimedia/20230724190756/97e3f6d7799e676faa3c53a3e06356969eda72d181ae2d687036d5ae9a4d78da.jpg",
+    "data": "2026-12-12T07:22:34Z"
+  },
+  {
+    "titlu": "Noi sancțiuni pentru practici comerciale neloiale propuse în Parlament",
+    "rezumat": "Un nou proiect legislativ înregistrat în Parlament prevede amenzi drastice pentru companiile care folosesc practici comerciale neloiale. Sancțiunile vor fi calculate ca procent din cifra de afaceri a întreprinderilor.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/economic/amenda-pentru-practici-comerciale-neloiale-in-moldova-va-constitui-0-5-1-din-cifra-de-afaceri-a-intreprinderii",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/dfb5f91f055daa5ffbd29277b715719a.jpg",
+    "data": "2026-12-12T07:22:34Z"
+  },
+  {
     "titlu": "Seria de explozii la fabrica de muniții din Serbia",
     "rezumat": "O serie de explozii puternice s-au produs la o fabrică de explozibili din apropierea Belgradului. Autoritățile au impus starea de urgență, iar populația din zonă a fost evacuată.",
     "sursa": "Moldova 1 (TRM)",
@@ -6252,51 +6297,6 @@
     "regiune": "MD",
     "link": "https://moldova1.md/p/92443/rusia-a-lansat-16-rachete-balistice-asupra-kievului-si-dnipro-sunt-morti-si-raniti",
     "imagine": "https://storage.moldova1.md/images/e91941b1-92cd-42ad-bbd4-b1a53d92764e.jpg",
-    "data": "2026-12-11T13:12:16Z"
-  },
-  {
-    "titlu": "Explozie violentă a unei mașini soldată cu patru morți la Kiev",
-    "rezumat": "Un autovehicul a explodat în capitala ucraineană, provocând decesul a patru persoane. Autoritățile militare au infirmat însă informațiile privind uciderea unui ofițer de rang înalt.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/patru-morti-in-explozia-unei-masini-la-kiev-armata-dezminte-uciderea-unui-ofiter-de-rang-inalt",
-    "imagine": "https://www.ziarulnational.md/getimages/860x617x2/large/6b1be88f6d7c7_kiev-explozie-masina-reut-lef.webp",
-    "data": "2026-12-11T13:12:16Z"
-  },
-  {
-    "titlu": "Avertisment CNAIR privind achiziționarea rovinietelor pe 12 decembrie 2026",
-    "rezumat": "Compania Națională de Administrare a Infrastructurii Rutiere anunță posibile întârzieri în emiterea rovinietelor. Problemele tehnice pot apărea în intervalul orar 08:00 - 16:00.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/avertisment-soferi-roviniete-12-decembrie-2026-cnair-21088033",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2024/02/Rovinieta-control.webp",
-    "data": "2026-12-11T13:12:16Z"
-  },
-  {
-    "titlu": "Reacția amuzantă a lui Mirel Rădoi la prima mașină a lui Dorin Goian",
-    "rezumat": "Dorin Goian a povestit o întâmplare haioasă din perioada în care s-a transferat la FCSB. Reacția lui Mirel Rădoi la vederea mașinii sale a rămas memorabilă pentru foștii colegi.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/mirel-radoi-nu-s-a-mai-abtinut-dupa-ce-si-a-vazut-colegul-cu-ce-masina-a-venit-la-antrenament-a-cui-e-cutia-aia-4655563",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxMSUyRjMxMjI5ODBfMzEyMjk4MF9w/cm9maW1lZGlhLTAyNTY0ODAxMzUtMS5q/cGcmdz0xMjAwJmg9NjMwJnpjPTEmaGFz/aD1kZjc3NWMxNTM1ZWI2YzBhNDEyZmEwNDQ3MDU0YzYyZA==.thumb.jpg",
-    "data": "2026-12-11T13:12:16Z"
-  },
-  {
-    "titlu": "Corupția și instabilitatea țin investitorii străini departe de Republica Moldova",
-    "rezumat": "Un diplomat străin avertizează că justiția greoaie și riscurile regionale descurajează investitorii. Autoritățile trebuie să accelereze reformele pentru a atrage capital extern.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/politica/ambasador-coruptia-si-instabilitatea-juridica-tin-investitorii-la-distanta-de-moldova",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/15fafb1b42ff4a1981ab472ad45a4a43.jpg",
-    "data": "2026-12-11T13:12:16Z"
-  },
-  {
-    "titlu": "Topul averilor și banilor din conturile parlamentarilor români",
-    "rezumat": "O investigație recentă publică lista aleșilor care dețin cele mai mari sume în conturi. Materialul scoate la iveală detalii despre împrumuturi și proprietăți deținute de politicieni.",
-    "sursa": "Context.ro",
-    "regiune": "RO",
-    "link": "https://context.ro/info-sud-est-si-context-ro-publica-lista-parlamentarilor-care-detin-cei-mai-multi-bani-in-conturi-afla-in-material-cine-este-magistratul-devenit-milionar-doar-din-functii-publice-cine-l-a-imprumut",
-    "imagine": "https://context.ro/wp-content/uploads/2026/12/parlamentari-covers-1.png",
     "data": "2026-12-11T13:12:16Z"
   }
 ]
