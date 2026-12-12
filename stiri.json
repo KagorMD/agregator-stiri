@@ -1,5 +1,50 @@
 [
   {
+    "titlu": "Noile prețuri la carburanți: Se scumpește benzina, scade prețul la motorină",
+    "rezumat": "ANRE a stabilit prețurile plafon pentru carburanți valabile în weekendul 12-14 decembrie 2026. Benzina A95 se scumpește cu 6 bani, în timp ce motorina înregistrează o ieftinire de 27 de bani.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/scumpire-pentru-benzina-si-ieftinire-pentru-motorina-cat-vor-costa-carburantii-in-weekend",
+    "imagine": "https://realitatea.md/wp-content/uploads/2022/06/benzinarie-3.png",
+    "data": "2026-12-12T07:32:10Z"
+  },
+  {
+    "titlu": "Amal și George Clooney, în audiență la Papa Leon al XIV-lea",
+    "rezumat": "Avocata Amal Clooney și actorul George Clooney au fost primiți vineri la Vatican de Papa Leon al XIV-lea. Cu această ocazie, Amal a purtat o ținută elegantă, inspirată din stilul celebrei Jackie Kennedy.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/cultura-media/amal-si-george-clooney-primiti-de-papa-leon-la-vatican-avocata-a-purtat-o-tinuta-inspirata-de-jackie-kennedy-1922402812312026120923049883",
+    "imagine": "https://i0.1616.ro/media/2/2701/33658/23049883/1/amal.jpg?width=640",
+    "data": "2026-12-12T07:32:10Z"
+  },
+  {
+    "titlu": "Presa italiană ironizează situația lui Cristi Chivu la Inter Milano",
+    "rezumat": "Problemele defensive cu care se confruntă Inter Milano au atras atenția jurnaliștilor italieni asupra lui Cristi Chivu. Aceștia i-au propus românului soluții inedite în urma ultimelor rezultate ale echipei.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-extern/cristi-chivu-trimis-la-baschet-dupa-ultimele-rezultate-ale-lui-inter-milano-sa-l-sune-acum.html",
+    "imagine": "https://www.sport.ro/img/2026/12/02/085042/chivu-inter-imago1086646334h.jpg?fm=jpg&q=80&fit=crop&crop=10500%2C5906%2C0%2C219&w=1280",
+    "data": "2026-12-12T07:32:10Z"
+  },
+  {
+    "titlu": "A murit la 117 ani cea mai vârstnică persoană din lume",
+    "rezumat": "Britanica Ethel Caterham s-a stins din viață la vârsta de 117 ani și 111 zile. Ea era ultimul om din lume născut înainte de 1910, supraviețuind a două războaie mondiale și trecând cu bine peste COVID-19 la vârsta de 110 ani.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92487/cea-mai-varstnica-persoana-din-lume-a-murit-la-117-ani-britanica-ethel-caterham-s-a-nascut-in-1909",
+    "imagine": "https://storage.moldova1.md/images/30eb2223-62be-4011-a6ce-f6732315617b.jpg",
+    "data": "2026-12-12T07:32:10Z"
+  },
+  {
+    "titlu": "Atenție, șoferi: Riscurile și amenzile pentru dezghețarea parbrizului cu motorul pornit",
+    "rezumat": "Odată cu venirea frigului, mulți șoferi lasă motorul pornit pentru a curăța parbrizul sau a încălzi mașina. Codul rutier sancționează însă această practică frecventă în rândul conducătorilor auto.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/cod-rutier/amenda-motor-masina-pornit-dezghetare-parbriz-2053165",
+    "imagine": "https://s2.ziareromania.ro/?mmid=c159556b410a060d8d",
+    "data": "2026-12-12T07:32:10Z"
+  },
+  {
     "titlu": "Prognoza meteo: Cer noros și precipitații slabe în următoarele zile",
     "rezumat": "Meteorologii anunță o vreme predominant noroasă pentru următoarele trei zile. Pe parcursul acestei perioade vor cădea precipitații slabe, mixte, exceptând ziua de duminică.",
     "sursa": "Deschide.md",
@@ -6252,51 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.euronews.com/2026/12/11/do-you-fear-tatageddon-here-are-euronews-cultures-words-of-the-year-for-2026",
     "imagine": "https://images.euronews.com/articles/stories/10/02/87/69/1200x675_cmsv2_decf493e-fa87-5fc1-b1c3-28eae60ef8a3-10028769.jpg",
-    "data": "2026-12-11T13:12:16Z"
-  },
-  {
-    "titlu": "Sistemele de inteligență artificială nu pot avea drepturi și imunitate",
-    "rezumat": "Dezbaterea privind statutul juridic al tehnologiei subliniază că inteligența artificială nu poate beneficia simultan de libertate de exprimare și de imunitate juridică pentru erori.",
-    "sursa": "IEEE Spectrum",
-    "regiune": "INT",
-    "link": "https://spectrum.ieee.org/human-vs-machine-rights",
-    "imagine": "https://spectrum.ieee.org/media-library/image.jpg?id=68858998&width=1200&height=600&coordinates=0%2C231%2C0%2C232",
-    "data": "2026-12-11T13:12:16Z"
-  },
-  {
-    "titlu": "Inginer Google demisionar din cauza ritmului periculos de dezvoltare a AI",
-    "rezumat": "După 14 ani la companie, inginerul Jeff Klingner a demisionat în semn de protest. El acuză renunțarea la principiile etice privind armele autonome și viteza riscantă de dezvoltare a inteligenței artificiale.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
-    "data": "2026-12-11T13:12:16Z"
-  },
-  {
-    "titlu": "Probleme actuale legate de infracțiunile de import ilegal de deșeuri",
-    "rezumat": "Sunt analizate aspectele economice, legislative și educaționale privind protecția mediului. Materialul subliniază necesitatea unor măsuri stricte împotriva importului ilegal de deșeuri.",
-    "sursa": "Green Report",
-    "regiune": "RO",
-    "link": "https://green-report.ro/infractiunile-de-import-ilegal-de-deseuri",
-    "imagine": "https://green-report.ro/wp-content/uploads/2025/11/Av.-otilia-Ghenici-2-scaled.jpg",
-    "data": "2026-12-11T13:12:16Z"
-  },
-  {
-    "titlu": "Bulgaria se opune noilor sancțiuni UE care afectează centrala Kozlodui",
-    "rezumat": "Guvernul bulgar a respins noul pachet de sancțiuni împotriva Rusiei. Executivul invocă riscuri majore pentru propria securitate energetică din cauza legăturilor vizate de la centrala nucleară.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/bulgaria-respinge-noile-sanctiuni-ale-ue-impotriva-rusiei-care-i-afecteaza-centrala-nucleara-de-la-kozlodui-4075597",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYwMyUyRjIxJTJGMTkzNTAwOF8xOTM1/MDA4X2NlbnRyYWxhLW51Y2xlYXJhLWtv/c2xvZHVpLmpwZyZ3PTEyMDAmaD02MzAm/emM9MSZoYXNoPWUxNzYxMmRkZTBmNjgxZjI4ZGY1NzJmYzBlOGIwNzU5.thumb.jpg",
-    "data": "2026-12-11T13:12:16Z"
-  },
-  {
-    "titlu": "Atac masiv cu rachete balistice asupra orașelor Kiev și Dnipro",
-    "rezumat": "Armata rusă a lansat 16 rachete balistice, provocând morți și răniți în Ucraina. Atacurile au lăsat capitala parțial fără apă și curent electric în plină iarnă.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92443/rusia-a-lansat-16-rachete-balistice-asupra-kievului-si-dnipro-sunt-morti-si-raniti",
-    "imagine": "https://storage.moldova1.md/images/e91941b1-92cd-42ad-bbd4-b1a53d92764e.jpg",
     "data": "2026-12-11T13:12:16Z"
   }
 ]
