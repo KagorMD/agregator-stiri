@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Imagini dramatice cu explozia de la fabrica de muniții lângă Belgrad",
+    "rezumat": "O fabrică de muniții din localitatea Baric a fost zguduită de o explozie puternică. Momentul deflagrației a fost surprins de mai mulți martori oculari.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/video-momentul-exploziei-de-la-fabrica-de-munitii-de-langa-belgrad-surprins-de-martori",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797071272245-o3zylxol6l.jpg",
+    "data": "2026-12-12T10:32:31Z"
+  },
+  {
+    "titlu": "Carles Puigdemont revine în Spania după aproape un deceniu de exil",
+    "rezumat": "Fostul lider separatist catalan s-a întors în Spania, beneficiind de aplicarea legii amnistiei de către Curtea Supremă. Acesta intenționează să revigoreze mișcarea separatistă.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/separatistul-catalan-carles-puigdemont-se-intoarce-in-spania-dupa-noua-ani-de-exil-curtea-suprema-a-aplicat-legea-amnistiei-1922400012352026121223050164",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23050164/1/puigdemont-avion.jpg?width=640",
+    "data": "2026-12-12T10:32:31Z"
+  },
+  {
+    "titlu": "Țepari pe Airbnb: Turiste trimise într-o clădire abandonată din București",
+    "rezumat": "Mai mulți turiști cad victime unor escrocherii online și rămân fără cazare din cauza unor anunțuri false. Unele dintre acestea folosesc chiar imagini generate cu inteligența artificială.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/patru-turiste-au-ajuns-la-o-cladire-abandonata-in-bucuresti-dupa-ce-au-rezervat-un-apartament-ultracentral-pe-airbnb.html",
+    "imagine": "https://stirileprotv.ro/img/2025/12/31/220000/62603049.jpg?fm=jpg&q=80&fit=crop&crop=1920%2C1080%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-12T10:32:31Z"
+  },
+  {
+    "titlu": "Avertisment: Moscova va încerca destabilizarea Republicii Moldova pe calea europeană",
+    "rezumat": "Vasile Tofan susține că Rusia va intensifica eforturile de destabilizare pe măsură ce Chișinăul avansează spre UE. Totodată, oficialii mizează pe o reintegrare treptată a regiunii transnistrene.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/politica/tofan-moscova-va-incerca-sa-destabilizeze-situatia-pe-masura-apropierii-republicii-moldova-de-ue",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/2a2b9089784489cc94cd79d6d3d57ef9.jpg",
+    "data": "2026-12-12T10:32:31Z"
+  },
+  {
+    "titlu": "Intervenție rapidă în trafic pentru a evita incendierea unui microbuz la Peresecina",
+    "rezumat": "Un microbuz a fost la un pas de a lua foc în apropierea localității Peresecina. Al alți șoferi au intervenit prompt după ce au observat fum dens ieșind din vehicul.",
+    "sursa": "Știri.md",
+    "regiune": "MD",
+    "link": "https://stiri.md/article/social/un-microbuz-la-un-pas-de-a-lua-foc-in-apropiere-de-peresecina-soferii-au-intervenit",
+    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/8f27305234c204c6c5776855cd6005c7.jpg",
+    "data": "2026-12-12T10:32:31Z"
+  },
+  {
+    "titlu": "Contrabandă de 15.000 de țigări ascunse în cafea și scutece pe Otopeni",
+    "rezumat": "Polițiștii de frontieră au descoperit peste 15.000 de țigarete ascunse în bagajele unei femei sosite din Istanbul. Marfa de contrabandă era camuflată în cutii cu cafea, scutece și medicamente.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/social/peste-15-000-de-tigari-ascunse-in-cutii-cu-cafea-scutece-si-medicamente-descoperirea-facuta-pe-aeroportul-otopeni-4076551",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEyJTJGMzEyMzcxNF8zMTIz/NzE0XzE3OTcwNjMzMTYzMzYtNTA5NDIt/UzQuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9ZGJiNzY1NTBhNzZlZmJjNDc3YTk0Zjc0NWRiNGJmMTc=.thumb.jpg",
+    "data": "2026-12-12T10:32:31Z"
+  },
+  {
     "titlu": "Guvernul României oferă sprijin Serbiei după exploziile de lângă Belgrad",
     "rezumat": "Premierul Luca Niculescu a transmis solidaritatea României față de poporul sârb. Executivul de la București este pregătit să acorde asistență imediată.",
     "sursa": "News.ro",
@@ -6244,59 +6298,5 @@
     "link": "https://www.euronews.com/2026/12/11/australian-university-develops-font-designed-to-block-ai-scraping",
     "imagine": "https://images.euronews.com/articles/stories/10/03/09/51/1200x675_cmsv2_3c0284be-a948-58b4-9459-c3ad260719c9-10030951.jpg",
     "data": "2026-12-11T15:02:22Z"
-  },
-  {
-    "titlu": "A murit Roger Cohn, fondatorul publicației Yale Environment 360",
-    "rezumat": "Roger Cohn, o figură marcantă a jurnalismului de mediu, s-a stins din viață după o scurtă suferință. Acesta a condus revista timp de aproape două decenii.",
-    "sursa": "Yale Environment 360",
-    "regiune": "INT",
-    "link": "https://e360.yale.edu/features/remembering-roger-cohn",
-    "imagine": "https://yale-threesixty.transforms.svdcdn.com/production/Roger-Cohn_Gabe-Cohn.jpg?w=1200&q=60&auto=format&fit=max&dm=1796209284&s=ecd3539da969e0f44ae31609b57ffd01",
-    "data": "2026-12-11T15:02:22Z"
-  },
-  {
-    "titlu": "Raport ONU: Provocările globale privind utilizarea terenurilor și clima",
-    "rezumat": "Carbon Brief prezintă principalele concluzii ale raportului ONU referitor la utilizarea terenurilor. Analiza vizează impactul asupra climei, securității alimentare și conservării naturii.",
-    "sursa": "Carbon Brief",
-    "regiune": "INT",
-    "link": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
-    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/12/3FYFDNB.webp",
-    "data": "2026-12-11T15:02:22Z"
-  },
-  {
-    "titlu": "Schimbările climatice reprezintă un risc major pentru sănătatea publică",
-    "rezumat": "Oamenii de știință avertizează asupra pericolelor climatice iminente. Subiectul a stârnit dezbateri după ce EPA a revizuit o poziție oficială anterioară.",
-    "sursa": "Știință & Tehnică",
-    "regiune": "RO",
-    "link": "https://stiintasitehnica.com/de-ce-spun-oamenii-de-stiinta-ca-schimbarile-climatice-sunt-o-amenintare-clara-pentru-sanatate",
-    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/GettyImages-2192313726-1024x648-1.jpg",
-    "data": "2026-12-11T15:02:22Z"
-  },
-  {
-    "titlu": "Chișinăul refuză să recunoască alegerile organizate de administrația de la Tiraspol",
-    "rezumat": "Igor Grosu, președintele Parlamentului, a declarat că procesul electoral din stânga Nistrului nu are legitimitate. Chișinăul menține poziția de nerecunoaștere a acestui vot.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/politica/grosu-chisinaul-nu-recunoaste-alegerile-sefului-administratiei-de-la-tiraspol",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/5503ba429f213d1c3d664b6ddf29b44b.jpg",
-    "data": "2026-12-11T15:02:22Z"
-  },
-  {
-    "titlu": "Filipe Coelho, criticat pentru declarațiile după meciul cu Kairat Almaty",
-    "rezumat": "Discursul antrenorului Filipe Coelho a generat reacții negative. Analiștii sportivi consideră exagerate afirmațiile acestuia după victoria echipei în fața celor de la Kairat.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/conference-league/filipe-coelho-taxat-pentru-discursul-de-dupa-succesul-cu-kairat-almaty-nu-sunt-de-acord-cu-exagerarile-lui.html",
-    "imagine": "https://www.sport.ro/img/2026/08/28/045713/filipe-coelho.jpg?fm=jpg&q=80&fit=crop&crop=5944%2C3340%2C0%2C135&w=1280",
-    "data": "2026-12-11T15:02:22Z"
-  },
-  {
-    "titlu": "Protecție la energie: consumatorii vulnerabili nu pot fi debranșați iarna",
-    "rezumat": "Gospodăriile care primesc compensații nu vor putea fi deconectate de la utilități între 1 noiembrie și 31 martie. Măsura se aplică dacă achită cel puțin jumătate din factura curentă și nu acumulează restanțe mari.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92448/deconectari-interzise-in-sezonul-rece-parlamentul-va-comasa-doua-proiecte-inainte-de-votul-final",
-    "imagine": "https://storage.moldova1.md/images/067a66db-2f04-4a00-a9bb-370b4491182f.jpg",
-    "data": "2026-12-11T14:52:03Z"
   }
 ]
