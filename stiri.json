@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Percheziții federale la sediul trupei Shen Yun din New York",
+    "rezumat": "Agenții federali americani au efectuat percheziții la sediul din statul New York al companiei de dans Shen Yun, afiliată mișcării Falun Gong. Informația a fost confirmată de avocatul organizației, fără a fi oferite momentan detalii suplimentare despre motivele intervenției.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1cc8583cd90-1797048408.jpg?resize=1920%2C1440",
+    "data": "2026-12-12T05:02:16Z"
+  },
+  {
+    "titlu": "Breșă de securitate informatică la Ryanair, Wizz Air și Jet2",
+    "rezumat": "Datele personale a peste 575.000 de pasageri au fost furate în urma unor atacuri cibernetice care au vizat un procesator terț de plăți. Incidentul afectează trei mari companii aeriene low-cost care operează în Europa: Ryanair, Wizz Air și Jet2.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/mai-multe-companii-aeriene-europene-printre-care-ryanair-si-wizz-airm-afectate-de-o-bresa-de-securitate-informatica-1922404812372026120623049744",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23049744/1/internet-php-tw.jpg?width=640",
+    "data": "2026-12-12T05:02:16Z"
+  },
+  {
+    "titlu": "Volodimir Zelenski: „Nu am fost un tată bun” din cauza războiului",
+    "rezumat": "Într-un interviu acordat publicației Politico, președintele ucrainean a vorbit despre impactul devastator al conflictului asupra vieții sale private. El a mărturisit că războiul l-a făcut insensibil emoțional și că nu știe dacă va mai dori să conducă țara după încheierea luptelor.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/nu-am-fost-un-tata-bun-zelenski-dezvaluie-ce-inseamna-razboiul-pentru-viata-lui-privata-politico-4075669",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNyUyRjEyJTJGMjg0NDE5MV8yODQ0/MTkxX3ZvbG9kaW1pci16ZWxlbnNraS1n/ZXR0eWltYWdlcy5qcGcmdz0xMjAwJmg9/NjMwJnpjPTEmaGFzaD05MTVmZDcwOGUwNTA5YjNlZmZiZmI2MWEyZTMwNjE4ZQ==.thumb.jpg",
+    "data": "2026-12-12T05:02:16Z"
+  },
+  {
     "titlu": "Cofondatorul Anthropic donează acțiuni pentru 20 de milioane de copii",
     "rezumat": "Tom Brown, cofondator al companiei Anthropic, va dona acțiuni personale către aproape 20 de milioane de copii americani. Donația va fi realizată prin intermediul programului de investiții Trump Accounts, urmând exemplul altor miliardari.",
     "sursa": "News.ro",
@@ -6270,33 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.euronews.com/2026/12/11/global-oil-demand-to-stay-well-below-2025-levels-in-2027-iea-says",
     "imagine": "https://images.euronews.com/articles/stories/10/03/04/60/1200x675_cmsv2_c8febef5-eb66-538f-bb79-638da81344d7-10030460.jpg",
-    "data": "2026-12-11T12:22:10Z"
-  },
-  {
-    "titlu": "Noi descoperiri despre supervulcanul Toba și riscul unor erupții viitoare",
-    "rezumat": "Supervulcanul Toba din insula Sumatra a provocat acum circa 74.000 de ani cea mai amplă erupție vulcanică din ultimii 2,6 milioane de ani. Cercetătorii analizează noi indicii pentru a înțelege mai bine riscurile unor viitoare evenimente similare.",
-    "sursa": "Știință & Tehnică",
-    "regiune": "RO",
-    "link": "https://stiintasitehnica.com/supervulcanul-toba-ce-ne-spun-noile-descoperiri-despre-riscul-unor-mari-eruptii-viitoare",
-    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/GettyImages-1149741066-1152x648-1.jpg",
-    "data": "2026-12-11T12:22:10Z"
-  },
-  {
-    "titlu": "Inteligența artificială aduce progrese majore în fizica cuantică",
-    "rezumat": "O serie de descoperiri recente bazate pe inteligența artificială au revigorat un domeniu al fizicii matematice considerat inactiv. Cercetătorii își adaptează metodele de lucru pentru a ține pasul cu noile evoluții teoretice.",
-    "sursa": "Quanta Magazine",
-    "regiune": "INT",
-    "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209",
-    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Social.jpg",
-    "data": "2026-12-11T12:22:10Z"
-  },
-  {
-    "titlu": "Nicuşor Dan a câștigat definitiv procesul cu AEP privind campania prezidențială",
-    "rezumat": "Înalta Curte de Casație și Justiție a respins recursul Autorității Electorale Permanente, decizia fiind definitivă. Astfel, instituția este obligată să ramburseze aproape un milion de lei cheltuiți de Nicușor Dan în campania pentru alegerile prezidențiale.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/justitie/nicusor-dan-castiga-definitiv-procesul-intentat-aep-dupa-autoritatea-refuzat-ramburseze-aproape-milion-lei-cheltuiti-campania-prezidentiale-decizia-inaltei-curti-casatie-justitie-1922404111002026121223047943",
-    "imagine": "https://i0.1616.ro/media/2/2701/33598/23047943/1/nicusor-dan.jpg?width=640",
     "data": "2026-12-11T12:22:10Z"
   }
 ]
