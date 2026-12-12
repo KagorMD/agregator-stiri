@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Moscova confirmă apelul Trump-Putin și amenință cu represalii pentru Kaliningrad",
+    "rezumat": "Autoritățile ruse au confirmat că au inițiat convorbirea dintre Donald Trump și Vladimir Putin. Liderul de la Kremlin a lansat avertismente dure privind eventuale măsuri referitoare la enclava Kaliningrad.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/rusia-spune-ca-a-initiat-convorbirea-trumpputin-putin-avertizeaza-cu-masuri-dure-pentru-kaliningrad",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x740x2/large/6b1c83210af9c_iuri-usakov-kremlin.webp",
+    "data": "2026-12-12T00:12:34Z"
+  },
+  {
+    "titlu": "Ambasadorul Israelului în Statele Unite și-a prezentat demisia",
+    "rezumat": "Diplomatul israelian, apropiat al fostului premier Benjamin Netanyahu și susținător al coloniilor, a demisionat din funcție. Plecarea sa vine pe fondul schimbărilor politice de la Ierusalim, noul premier dorind o resetare a relațiilor cu Washingtonul.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/ambasadorul-israelului-in-sua-si-a-dat-demisia-1922400212152026120223049563",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23049563/1/yechiel-leiter.jpg?width=640",
+    "data": "2026-12-12T00:12:34Z"
+  },
+  {
     "titlu": "Tensiuni în Australia: Companiile AI cer modificarea legilor privind drepturile de autor",
     "rezumat": "Reprezentanții industriei de inteligență artificială solicită schimbarea legislației australiene privind drepturile de autor. În același timp, comunitatea artistică locală protestează față de aceste inițiative.",
     "sursa": "Ziarul Național",
@@ -6280,23 +6298,5 @@
     "link": "https://www.rise.md/articol/fugarul-moldovean-de-langa-ambasadorul-rus",
     "imagine": "https://www.rise.md/wp-content/uploads/2026/11/tripadus_rise_zezvaz_16x9_2.jpg",
     "data": "2026-12-11T12:12:26Z"
-  },
-  {
-    "titlu": "Stoianoglo a fost învestit în funcția de bașcan la Comrat",
-    "rezumat": "Alexandr Stoianoglo a fost învestit oficial în funcția de bașcan al Găgăuziei în cadrul unei ceremonii organizate la Comrat. La eveniment au participat ambasadorii Uniunii Europene, ai Rusiei și ai Turciei, alături de alți oficiali.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/video-ambasadorii-ue-si-rusiei-prezenti-la-comrat-la-investirea-lui-alexandr-stoianoglo-in-functia-de-bascan",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/11-1.jpg",
-    "data": "2026-12-11T12:02:12Z"
-  },
-  {
-    "titlu": "Maimuțica devenit virală după ce a adoptat un pluș a murit la un an",
-    "rezumat": "Maimuța Punch, care a impresionat internetul după ce s-a atașat profund de o jucărie de pluș în urma abandonului matern, a murit la vârsta de doar un an.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/asia/japan/punch-the-monkey-dead-zoo-b3100940.html",
-    "imagine": "https://static.independent.co.uk/2026/05/18/08/2266656722..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-11T12:02:12Z"
   }
 ]
