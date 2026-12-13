@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Accident rutier pe DN1C: Trei persoane rănite, inclusiv doi copii",
+    "rezumat": "Trei autovehicule au fost implicate într-un accident rutier produs duminică după-amiază pe DN1C, între Gherla și Cluj-Napoca. Traficul în zonă se desfășoară cu dificultate, iar trei persoane, printre care doi minori, au fost transportate la spital.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/trei-persoane-intre-care-doi-minori-au-ajuns-la-spital-dupa-un-accident-pe-dn1c-traficul-e-ingreunat.html",
+    "imagine": "https://stirileprotv.ro/img/2026/11/18/051457/smurd-2.jpg?fm=jpg&q=80&fit=crop&crop=4107%2C2310%2C0%2C86&watermark=og&w=1280",
+    "data": "2026-12-13T12:22:19Z"
+  },
+  {
+    "titlu": "Investiție majoră: Farmec construiește o fabrică de 70 de milioane de euro",
+    "rezumat": "Producătorul Farmec pregătește o investiție de 70 de milioane de euro pentru o nouă fabrică în localitatea Dezmir, comuna Apahida. Proiectul, inițial estimat la 40 de milioane de euro, va dubla capacitatea actuală de producție a companiei.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/farmec-investitie-de-70-mil-euro-la-apahida_1004494.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Farmec-SA.jpg",
+    "data": "2026-12-13T12:22:19Z"
+  },
+  {
+    "titlu": "Reorientare profesională de succes după o concediere la 57 de ani",
+    "rezumat": "După ce și-a pierdut neașteptat locul de muncă la vârsta de 50 de ani și s-a confruntat cu dificultăți în cutarea unui job, Robert Steffek și-a schimbat perspectiva. Această schimbare de mentalitate l-a ajutat să își reorienteze cariera pe o cale mult mai stabilă și fericită.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/57-and-laid-off-insecure-until-mindset-shift-2026-12",
+    "imagine": "https://i.insider.com/6b196e04e826e23b6a9b72ec?width=1200&format=jpeg",
+    "data": "2026-12-13T12:22:19Z"
+  },
+  {
+    "titlu": "Edi Iordănescu, fără victorie pe banca celor de la Watford",
+    "rezumat": "Edi Iordănescu continuă seria fără succes la conducerea echipei Watford din Championship. În urma ultimei etape, formația a căzut pe un loc retrogradabil, iar tehnicianul român a făcut declarații ironice la adresa situației.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-extern/iordanescu-face-haz-de-necaz-la-watford-ma-gandesc-sa-trimit-o-cerere-oficiala-la-liga.html",
+    "imagine": "https://www.sport.ro/img/2026/12/13/120710/edi-iordanescu-4.jpg?fm=jpg&q=80&fit=crop&crop=5545%2C3119%2C0%2C0&w=1280",
+    "data": "2026-12-13T12:22:19Z"
+  },
+  {
+    "titlu": "Urmări grave după exploziile din Serbia: Trei indonezieni dispăruți",
+    "rezumat": "Trei cetățeni din Indonezia sunt dați dispăruți în urma exploziilor recente produse în Serbia. Alte șapte persoane au fost rănite și internate în spital pentru îngrijiri medicale.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/trei-cetateni-indonezieni-dati-disparuti-dupa-exploziile-din-serbia-alti-sapte-sunt-spitalizati",
+    "imagine": "https://www.ziarulnational.md/getimages/863x1200x2/large/6b1e7d642ff1a_baric.webp",
+    "data": "2026-12-13T12:22:19Z"
+  },
+  {
+    "titlu": "Prima reacție a lui Benjamin Netanyahu după protestele din Tel Aviv",
+    "rezumat": "Fostul premier israelian Benjamin Netanyahu a declarat că mobilizarea susținătorilor săi este abia la început. Reacția vine după ce mii de manifestanți de dreapta au protestat la Tel Aviv împotriva noului executiv.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/stirile-zilei/abia-am-inceput-prima-reactie-a-lui-benjamin-netanyahu-dupa-protestele-violente-de-la-tel-aviv-23859151",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8177377-mediafax_foto-dpa_hepta-scaled.jpg",
+    "data": "2026-12-13T12:22:19Z"
+  },
+  {
+    "titlu": "Riscuri majore pentru cel mai mare producător de oțel din Moldova",
+    "rezumat": "Compania BPM PC STRAND, unicul producător de cabluri din oțel pretensionat pentru beton armat din Republica Moldova, riscă să piardă piețele de export. Situația actuală amenință activitatea principalului producător de materiale metalice din țară.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/economic/cel-mai-mare-producator-din-moldova-de-produse-din-otel-ar-putea-ramane-fara-exporturi",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/3d11748c7e475773c64b5b3c69eeda60.jpg",
+    "data": "2026-12-13T12:22:19Z"
+  },
+  {
+    "titlu": "Noi întreruperi în comercializarea unor medicamente esențiale în România",
+    "rezumat": "Agenția Națională a Medicamentului a fost notificată privind oprirea temporară sau definitivă a vânzării unor medicamente. Pe listă se află anestezice, tratamente oncologice, precum și medicamente pentru afecțiuni cardiovasculare și neurologice.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/agentia-nationala-a-medicamentului-si-a-dispozitivelor-medicale-noi-notificari-privind-intreruperea-comercializarii-unor-medicamente-in-romania-inclusiv-anestezice-si-tratamente-oncologice-1922401613472026121423052437",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23052437/1/medicamente1-shutterstock.jpg?width=640",
+    "data": "2026-12-13T12:22:19Z"
+  },
+  {
+    "titlu": "Statul ar putea plăti salariile restante ale angajaților din firme insolvabile",
+    "rezumat": "Un proiect de lege elaborat de Ministerul Muncii propune ca statul să garanteze plata salariilor neachitate de angajatorii aflați în insolvabilitate. Măsura are rolul de a proteja drepturile angajaților și aliniază legislația națională la directivele europene.",
+    "sursa": "Știri.md",
+    "regiune": "MD",
+    "link": "https://stiri.md/article/social/salariile-neachitate-de-angajatorii-insolvabili-ar-putea-fi-acoperite-de-stat",
+    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/2db21e9ea8be3d1ff53f44da3514d847.jpg",
+    "data": "2026-12-13T12:22:19Z"
+  },
+  {
     "titlu": "Presa străină cere noului premier israelian acces liber în Gaza",
     "rezumat": "Asociaţia Presei Străine i-a solicitat noului premier Gadi Eisenkot să permită jurnaliștilor accesul neîngrădit în Fâşia Gaza. Accesul presei independente în enclavă este interzis încă din octombrie 2023.",
     "sursa": "Digi24",
@@ -51,24 +132,6 @@
     "regiune": "MD",
     "link": "https://deschide.md/trei-petroliere-sunt-in-flacari-in-stramtoarea-ormuz",
     "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797163728813-qw9g00ypoh.webp",
-    "data": "2026-12-13T12:12:13Z"
-  },
-  {
-    "titlu": "Azerbaidjanul anunță o schimbare în cooperarea economică cu SUA",
-    "rezumat": "Baku și Washingtonul au semnat noi acorduri energetice și tehnologice înainte de summitul G20. Ministrul azer al Economiei consideră că acest pas reflectă o evoluție majoră a parteneriatului bilateral.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/13/shift-in-nature-of-economic-cooperation-with-us-says-azerbaijan-as-deals-signed-ahead-of-g",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/24/22/1200x675_cmsv2_aee7d0c7-615d-56c5-b8c0-0b4d90e7b55b-10032422.jpg",
-    "data": "2026-12-13T12:12:13Z"
-  },
-  {
-    "titlu": "Motivul pentru care Warren Buffett a refuzat să investească în Tesla",
-    "rezumat": "Elon Musk și-a dorit ani la rând ca celebrul investitor să sprijine financiar compania Tesla. Cu toate acestea, oportunitatea nu s-a materializat niciodată, parteneriatul fiind considerat nepotrivit de către Buffett.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/elon-musk-warren-buffett-death-tesla-spacex-stock-investing-legacy-2026-12",
-    "imagine": "https://i.insider.com/6a85b8987e0482203ed1787b?width=1200&format=jpeg",
     "data": "2026-12-13T12:12:13Z"
   },
   {
@@ -6235,68 +6298,5 @@
     "link": "https://www.news.ro/externe/update-explozii-puternice-zguduie-belgradul-urma-unui-incident-fabrica-munitii-bilant-11-morti-peste-1-600-raniti-populatie-evacuata-locuinte-avariate-spune-ministrul-apararii-deflagratiile-1922400412002026120823049803",
     "imagine": "https://i0.1616.ro/media/2/2701/33639/23049803/3/explozie-sarbi.jpg?width=640",
     "data": "2026-12-12T14:12:37Z"
-  },
-  {
-    "titlu": "Atac cibernetic la Agenția pentru Energie Atomică din Marea Britanie",
-    "rezumat": "Agenția britanică pentru Energie Atomică a fost ținta unui atac informatic. Instituția a fost nevoită să suspende mai multe operațiuni și să blocheze accesul la platforma Microsoft 365.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/securitate-informatica/atac-cibernetic-in-marea-britanie-agentia-pentru-energie-atomica-si-a-suspendat-o-parte-din-operatiuni-si-a-blocat-microsoft-365-19291270",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/08/2151967412.jpg",
-    "data": "2026-12-12T14:12:37Z"
-  },
-  {
-    "titlu": "Criză politică în Belgia: Premierul intenționează să demisioneze",
-    "rezumat": "Prim-ministrul belgian Bart De Wever urmează să prezinte regelui demisia guvernului său. Decizia vine pe fondul eșecului de a ajunge la un compromis în coaliție privind direcția bugetară.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/criza-politica-in-belgia-prim-ministrul-bart-de-wever-intentioneaza-sa-si-dea-demisia-surse_1004404.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/bart_de_wever.jpg",
-    "data": "2026-12-12T14:12:37Z"
-  },
-  {
-    "titlu": "Noul amplificator Teenage Engineering KO-Amp impresionează prin sunet",
-    "rezumat": "Dispozitivul KO-Amp 35 oferă o experiență audio plăcută și distractivă, însă este criticat pentru lipsa unor controale fizice esențiale. Produsul menține standardul de design inedit al producătorului.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSCF1479.jpg?quality=90&strip=all&crop=0%2C10.751163467132%2C100%2C78.497673065736&w=1200",
-    "data": "2026-12-12T14:12:37Z"
-  },
-  {
-    "titlu": "Halterofila Nicoleta Cojocaru a stabilit trei recorduri mondiale la Doha",
-    "rezumat": "Sportiva de 17 ani Nicoleta Cojocaru a stabilit trei recorduri mondiale în categoria U17 la turneul de calificare pentru Jocurile Olimpice de la Los Angeles, desfășurat în Qatar.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/1b2d2b4febcc7ba9/performanta-remarcabila-la-doha-halterofila-nicoleta-cojocaru-a-stabilit-trei-recorduri-mondiale-u17.html",
-    "imagine": "https://media.unimedia.info/unimedia/superdesk/2018092109098/1e3c1da3-4693-4eb4-90c4-58ec0fe74502.png",
-    "data": "2026-12-12T14:02:34Z"
-  },
-  {
-    "titlu": "Tratamentul pentru slăbit Mounjaro reduce riscul de deces prin infecții",
-    "rezumat": "Un studiu amplu arată că tirzepatida oferă beneficii majore dincolo de pierderea în greutate, reducând semnificativ riscul de spitalizare și mortalitate din cauza infecțiilor.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/mounjaro-weight-loss-pen-stomach-injection.webp",
-    "data": "2026-12-12T14:02:34Z"
-  },
-  {
-    "titlu": "Creștere de 4,4% pentru transportul aerian de pasageri în România",
-    "rezumat": "Numărul pasagerilor care au folosit transportul aerian a depășit pragul de 9 milioane în trimestrul al treilea din 2026, conform datelor publicate de INS.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/transportul-aerian-de-pasageri-in-crestere-21088952",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/transportul-aerian-de-pasageri-in-crestere-cu-44-fata-de-anul-trecut-ce-arata-ultimele-date-ale-institutului-national-de-statistica2-scaled.jpg",
-    "data": "2026-12-12T14:02:34Z"
-  },
-  {
-    "titlu": "Tot mai mulți tineri aleg școlile profesionale și colegiile din țară",
-    "rezumat": "Peste 52.000 de elevi studiază în învățământul profesional tehnic din Republica Moldova, în creștere cu 3,7% față de anul trecut. Cele mai căutate domenii sunt mecanica auto, gastronomia, medicina și dreptul.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92509/tot-mai-multi-tineri-aleg-invatamantul-profesional-tehnic-care-sunt-cele-mai-solicitate-meserii-si-specialitati",
-    "imagine": "https://storage.moldova1.md/images/583d9645-0cf9-4dc5-94ea-5754855de7d8.jpg",
-    "data": "2026-12-12T14:02:34Z"
   }
 ]
