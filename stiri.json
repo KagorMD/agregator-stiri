@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Bilanțul ministrului demisionar al Apărării, Anatolie Nosatîi",
+    "rezumat": "Ministrul demisionar al Apărării, Anatolie Nosatîi, susține că realizările din mandatul său sunt vizibile în activitatea armatei. El a subliniat că instituția a primit o direcție clară în perioada în care a condus portofoliul.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/ministrul-demisionar-de-la-aparare-a-nosatii-trage-linia-dupa-ce-maia-sandu-i-a-acceptat-plecarea-realizarile-sunt-vizibile/33918886.html",
+    "imagine": "https://gdb.rferl.org/fbd7ad44-1c36-479e-9c4d-08df3eea91fd_cx0_cy8_cw0_w1200_h630.jpg",
+    "data": "2026-12-13T10:22:23Z"
+  },
+  {
+    "titlu": "Vladimir Putin avertizează Europa și laudă noua rachetă nucleară",
+    "rezumat": "Președintele rus Vladimir Putin a anunțat că noua rachetă balistică intercontinentală „Sarmat”, capabilă să transporte focoase nucleare, a intrat în serviciu operațional. Anunțul a fost transmis de presa de stat rusă și preluat de agențiile internaționale.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/vladimir-putin-flutura-arsenalul-nuclear-al-rusiei-si-avertizeaza-europa",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797156805820-2yxwxltmr7u.webp",
+    "data": "2026-12-13T10:22:23Z"
+  },
+  {
+    "titlu": "Proiect de peste 100 de milioane de euro pentru Parcul Pantelimon",
+    "rezumat": "Primăria Sectorului 3 vrea să transforme 26 de hectare din Parcul Pantelimon într-un parc tematic inspirat din folclorul românesc. Investiția depășește 100 de milioane de euro, stârnind însă rezerve din partea localnicilor.",
+    "sursa": "PressOne",
+    "regiune": "RO",
+    "link": "https://pressone.ro/disneyland-de-pantelimon-un-vis-de-peste-100-de-milioane-de-euro-pe-care-locuitorii-nu-l-impartasesc",
+    "imagine": "https://img.pressone.ro/epaT0xlB5Dx8rJWgbGO6eD8HOUs=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F09175321%2F921993163_2107859009839575_1900894330260149192_n.jpg",
+    "data": "2026-12-13T10:22:23Z"
+  },
+  {
+    "titlu": "Fabricile de bere din România funcționează cu capacitate neutilizată",
+    "rezumat": "Producătorii de bere din România s-au confruntat cu o capacitate semnificativă de producție lăsată nefolosită în prima jumătate a anului. Situația reflectă tendințele actuale de pe piața internă a băuturilor.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/productia-de-bere-din-romania-50-capacitate-neutilizata_1004482.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/05/Fabrica-de-bere-Ursus-Breweries-Buzau.webp",
+    "data": "2026-12-13T10:22:23Z"
+  },
+  {
+    "titlu": "Nedumerirea unui turist străin legată de hotelurile din România",
+    "rezumat": "Un turist străin care a vizitat România timp de două săptămâni s-a arătat surprins de lipsa unui produs esențial de igienă în majoritatea unităților de cazare. Situația a generat discuții despre standardele din turismul local.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/produsul-de-igiena-care-lipseste-din-hotelurile-2578664.html",
+    "imagine": "https://cdn.adh.reperio.news/image-1/14f8fadb-18c7-4668-8ad1-82183bdd584b/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-13T10:22:23Z"
+  },
+  {
+    "titlu": "Intervenții nocturne ale drumarilor pentru prevenirea poleiului",
+    "rezumat": "Echipurile de drumari au acționat pe parcursul nopții în raioanele Briceni și Soroca. Aceștia au împrăștiat material antiderapant pentru a preveni formarea poleiului și a asigura siguranța traficului.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/9b229dcb3654998d/drumarii-au-intervenit-pe-parcursul-noptii-pe-traseele-din-briceni-si-soroca-pentru-a-preveni-formarea-poleiului.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261213111212/34c2f0ac-4041-4339-8cb3-8d9c80ec67f4.jpg",
+    "data": "2026-12-13T10:22:23Z"
+  },
+  {
+    "titlu": "Poliția acționează în pasurile montane din Maramureș din cauza zăpezii",
+    "rezumat": "Polițiștii din Maramureș monitorizează traficul în pasurile montane pentru a-i depista pe șoferii care circulă fără anvelope de iarnă pe timp de ninsori. Autoritățile recomandă evitarea deplasărilor inutile în aceste zone.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/maramures-echipaje-politiei-actioneaza-zona-pasurilor-montane-prevenirea-evenimentelor-provocate-soferi-pleaca-drum-anvelope-iarna-politistii-recomanda-soferilor-evite-deplasarile-absolut-necesare-1922401313002026121223052224",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23052224/1/mm.png?width=640",
+    "data": "2026-12-13T10:22:23Z"
+  },
+  {
     "titlu": "Regizorul Cristian Mungiu a primit cetățenia Republicii Moldova",
     "rezumat": "Președinta Maia Sandu i-a acordat cetățenia Republicii Moldova cunoscutului regizor Cristian Mungiu. Cineastul a declarat că a acceptat-o din datorie față de familie și strămoși.",
     "sursa": "Point.md",
@@ -6235,68 +6298,5 @@
     "link": "https://realitatea.md/s-a-stins-din-viata-ducu-bertzi-artistul-care-a-dedicat-cinci-decenii-muzicii-folk",
     "imagine": "https://realitatea.md/wp-content/uploads/2026/12/ducu-bertzi.png",
     "data": "2026-12-12T12:02:08Z"
-  },
-  {
-    "titlu": "Universitatea Craiova menține speranțele de calificare după victoria cu Kairat Almaty",
-    "rezumat": "Universitatea Craiova s-a impus cu scorul de 3-0 în fața formației Kairat Almaty. În urma acestui rezultat, șansele de calificare directă în optimile Conference League au crescut semnificativ.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/anuntul-momentului-la-universitatea-craiova-sunt-discutii.html",
-    "imagine": "https://www.sport.ro/img/2026/12/12/114017/imago1084907392h.jpg?fm=jpg&q=80&fit=crop&crop=4000%2C2248%2C0%2C83&w=1280",
-    "data": "2026-12-12T12:02:08Z"
-  },
-  {
-    "titlu": "Artistul folk Ducu Bertzi a încetat din viață la Spitalul Floreasca",
-    "rezumat": "Ducu Bertzi s-a stins din viață sâmbătă dimineață, fiind internat de două săptămâni la Terapie Intensivă. Decursul carierei sale se întinde pe parcursul a jumătate de secol, timp în care a susținut mii de spectacole.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/a4b52de4f5acf8fa/s-a-stins-din-viata-ducu-bertzi-artistul-folk-a-sustinut-peste-5-000-de-spectacole-in-aproape-jumatate-de-secol-de-cariera.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261212131248/72878e95-3651-4312-ad1b-61033357c8b7.png",
-    "data": "2026-12-12T12:02:08Z"
-  },
-  {
-    "titlu": "Moldoveanul acuzat de uciderea socrului în Italia are un trecut violent",
-    "rezumat": "Cetățeanul moldovean suspectat de uciderea socrului său în Italia a fost cercetat anterior pentru tentativă de omor. În trecut, acesta a lovit intenționat două fete cu mașina.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/incidente/moldoveanul-acuzat-de-uciderea-socrului-in-italia-a-lovit-anterior-intentionat-cu-masina-doua-fete",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/024b8cc3466e04270b8c5244572e13d3.jpg",
-    "data": "2026-12-12T12:02:08Z"
-  },
-  {
-    "titlu": "Omagii emoționante pentru faimoasa maimuță Punch din Japonia",
-    "rezumat": "Un macac în vârstă de 16 luni a devenit o vedetă pe internet datorită atașamentului său față de o jucărie de pluș IKEA. Oamenii au venit să aducă un omagiu animalului considerat o prezență solitară.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1d21e30d3a-1797071331.jpg?resize=1920%2C1440",
-    "data": "2026-12-12T12:02:08Z"
-  },
-  {
-    "titlu": "Petrișor Peiu critică dur numirea lui Cristian Bușoi la Ministerul Energiei",
-    "rezumat": "Liderul senatorilor AUR, Petrișor Peiu, a criticat vehement numirea lui Cristian Bușoi în funcție. El susține că această decizie reflectă ridicolul și josnicia actualei scene politice românești.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/petrisor-peiu-aur-critica-acid-numirea-lui-busoi-la-energie-nou-nivel-de-josnicie-si-ridicol-al-politicii-romanesti-pnl-se-afla-la-guvernare-deghizat-mai-bine-sau-mai-prost_1004369.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/08/Petrisor-Peiu-scaled-1.jpg",
-    "data": "2026-12-12T12:02:08Z"
-  },
-  {
-    "titlu": "Georgia a interzis maternitatea surogat prin lege",
-    "rezumat": "Parlamentul georgian a interzis complet serviciile de maternitate surogat pentru a preveni traficul de persoane. Noua legislație prevede pedepse de până la șase ani de închisoare.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/ae39726b59c9d8c4/georgia-interzice-maternitatea-surogat-legea-adoptata-de-parlament-prevede-pedepse-de-pana-la-sase-ani-de-inchisoare.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261212131248/0c0286c0a58e2ad454ab63e936ebf1f9c0a19e7d541493d942c23f6acb47ac87.png",
-    "data": "2026-12-12T11:52:27Z"
-  },
-  {
-    "titlu": "Republica Moldova lansează un registru al presei",
-    "rezumat": "Începând din martie 2027, cetățenii vor putea verifica cine deține instituțiile media și cum sunt finanțate acestea. Măsura face parte din noua Lege privind mass-media și include și platformele online.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/republica-moldova-va-avea-un-registru-al-furnizorilor-de-servicii-mass-media-ce-informatii-va-contine",
-    "imagine": "https://realitatea.md/wp-content/uploads/2022/02/laptopuri.png",
-    "data": "2026-12-12T11:52:27Z"
   }
 ]
