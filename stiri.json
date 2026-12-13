@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Cum se pregătește Estonia pentru un conflict armat cu Rusia",
+    "rezumat": "Statul baltic își fortifică frontierele și crește bugetul pentru apărare, pe fondul avertismentelor lansate de oficiali privind o potențială agresiune rusă până în 2028. Experții militari analizează eficiența măsurilor luate de autorități pentru a descuraja un eventual atac.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/estonia-russia-border-poland-finland-b3101271.html",
+    "imagine": "https://static.independent.co.uk/2026/12/07/15/2026-12-05T130637Z_1565941797_RC2K1PAKSRCR_RTRMADP_3_ESTONIA-DEFENCE-RESERVISTS.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-13T06:12:42Z"
+  },
+  {
+    "titlu": "Criza substanțelor chimice din Italia trage un semnal de alarmă pentru Europa",
+    "rezumat": "Contaminarea cu PFAS a fost identificată în zeci de mii de locații de pe continent, însă amploarea reală a fenomenului rămâne neclară. Cazul din Italia evidențiază riscurile majore la adresa mediului și a sănătății publice.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/13/we-avoid-it-even-to-brush-our-teeth-how-forever-chemicals-infested-the-famed-italian-rivie",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/01/17/1200x675_cmsv2_b01dcf10-0723-519e-be80-50b637cf96cd-10030117.jpg",
+    "data": "2026-12-13T06:12:42Z"
+  },
+  {
+    "titlu": "Un cunoscut jurnalist auto german a izbucnit în lacrimi la volanul unui SUV chinezesc",
+    "rezumat": "Testarea modelului Li Auto L8 Livis l-a marcat profund pe specialistul german Thomas Majchrzak. Acesta și-a exprimat îngrijorarea cu privire la viitorul industriei auto europene în fața concurenței asiatice.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/auto/video-un-jurnalist-auto-german-a-izbucnit-in-lacrimi-in-timp-ce-testa-un-suv-chinezesc-se-incheie-o-epoca-19291272",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/I-honestly-couldnt-believe-it-myself.-Is-it-really-over-now-Li-Auto-L8-Livis-REVIEW-00-00-02.png",
+    "data": "2026-12-13T06:12:42Z"
+  },
+  {
+    "titlu": "A murit artistul Ducu Bertzi, o legendă a muzicii folk românești",
+    "rezumat": "Cunoscutul cantautor a încetat din viață la vârsta de 71 de ani, lăsând în urmă o carieră marcantă începută în anii cenaclului Flacăra. Colegii de scenă și admiratorii i-au adus numeroase omagii.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/colegii-de-scena-il-omagiaza-pe-ducu-bertzi-era-un-prieten-bun-adevarat-artistul-era-internat-la-ati.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/12/091801/agerpres-10449839.jpeg?fm=jpg&q=80&fit=crop&crop=3824%2C2152%2C0%2C398&watermark=og&w=1280",
+    "data": "2026-12-13T06:12:42Z"
+  },
+  {
+    "titlu": "Noi perspective în tratarea cancerului cu ajutorul laserului de la Măgurele",
+    "rezumat": "Cercetările avansează pentru utilizarea ionilor de carbon accelerați de lasere de mare putere în scopuri medicale. Directorul ELI-NP a explicat stadiul actual al proiectului și potențialul său revoluționar.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/cat-mai-avem-pana-la-tratarea-cancerului-cu-2576022.html",
+    "imagine": "https://cdn.adh.reperio.news/image-f/f29feefe-d39e-460a-bf34-06149770a558/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-13T06:12:42Z"
+  },
+  {
+    "titlu": "Tragedie la un festival de muzică electronică din Australia: doi morți și trei răniți grav",
+    "rezumat": "Două persoane și-au pierdut viața, iar alte trei sunt în stare critică în urma unor incidente survenite în timpul unui eveniment din Sydney. Poliția a deschis o anchetă pentru a stabili cauzele exactecare au dus la această situație.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/australia-doua-persoane-au-murit-iar-trei-se-afla-in-stare-critica-dupa-ce-li-s-a-facut-rau-la-un-festival-de-muzica-electronica-1922400013002026120823051744",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23051744/1/australia.jpg?width=640",
+    "data": "2026-12-13T06:12:42Z"
+  },
+  {
+    "titlu": "Liderii lumii se reunesc la summitul G20, cu Vladimir Putin în format video",
+    "rezumat": "Reuniunea internațională aduce în prim-plan teme economice și politice majore. Participarea liderului de la Kremlin prin videoconferință se află în centrul atenției presei globale.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/summitul-g20-incepe-la-miami-cu-putin-asteptat-sa-participe-prin-videoconferinta",
+    "imagine": "https://www.ziarulnational.md/getimages/680x416x2/large/6b1e290095c21_g20.webp",
+    "data": "2026-12-13T06:12:42Z"
+  },
+  {
+    "titlu": "Cele mai populare trasee de drumeție din lume în 2026",
+    "rezumat": "Un raport recent arată că traseul Skyline Loop din Statele Unite ocupă primul loc în preferințele turiștilor la nivel mondial. Pe listă figurează și celebra rută Llanberis din Țara Galiilor, singura reprezentantă a Europei în top.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/13/this-european-hiking-route-is-among-the-worlds-top-10-most-visited-trails-of-2026-accordin",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/69/36/1200x675_cmsv2_b1b52b2b-91ca-5652-bc2f-a19dfe33089d-10026936.jpg",
+    "data": "2026-12-13T06:12:42Z"
+  },
+  {
+    "titlu": "Ce poți face dacă luminițele de Crăciun ale vecinilor îți deranjează somnul",
+    "rezumat": "Decorațiunile luminoase amplasate pe balcoane pot deveni o sursă de disconfort nocturn pentru locatarii din jur. Există însă limite legale și condiții în care cetățenii pot depune plângere împotriva vecinilor.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/magazin/stil-de-viata/casa-si-gradina/instalatiile-de-craciun-de-pe-balconul-vecinului-iti-lumineaza-locuinta-toata-noaptea-in-ce-conditii-poti-face-reclamatie-4075721",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjExJTJGMzEyMzA2NF8zMTIz/MDY0X0NhbmQtZGV2aW4taW5zdGFsYXRp/aWxlLWRlLUNyYWNpdW4tZGUtcGUtYmFs/Y29uLW1vdGl2LWRlLXJlY2xhbWF0aWVf/LVN1cnNhLUZvdG8tR2V0dHktSW1hZ2Vz/LmpwZyZ3PTEyMDAmaD02MzAmemM9MSZo/YXNoPTM1MDZhOTYyYmFkYTBlZDg1ZWM5MThkNjU4ZThmNTk5.thumb.jpg",
+    "data": "2026-12-13T06:12:42Z"
+  },
+  {
     "titlu": "Putin va participa online la summitul G20, anunță Trump",
     "rezumat": "Președintele american Donald Trump a anunțat că omologul său rus, Vladimir Putin, va lua parte prin legătură video la următorul summit G20. De asemenea, Trump a precizat că liderul ucrainean Volodimir Zelenski nu a primit nicio invitație la evenimentul din SUA.",
     "sursa": "Observator News",
@@ -6217,86 +6298,5 @@
     "link": "https://point.md/ro/noutati/politica/burduja-republica-moldova-risca-stagnarea-economica-pe-fondul-inflatiei-ridicate",
     "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/9c70617bd5e19bffc07efa06f47d926f.jpg",
     "data": "2026-12-12T08:02:14Z"
-  },
-  {
-    "titlu": "Avertismentul Comisiei Europene privind jucăriile cumpărate online de Crăciun",
-    "rezumat": "Comisia Europeană trage un semnal de alarmă pentru părinți cu privire la riscurile ascunse ale jucăriilor achiziționate de pe internet pentru Sărbători. Autoritățile recomandă vigilență maximă la siguranța produselor.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/comisia-europeana-avertizeaza-asupra-pericolului-ascuns-din-spatele-cumparaturilor-online-de-jucarii-de-craciun-la-ce-trebuie-sa-fie-atenti-parintii-21088639",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2024/10/cumparaturi_online_sursa_Freepik.jpg",
-    "data": "2026-12-12T08:02:14Z"
-  },
-  {
-    "titlu": "Probleme cu dispozitivele Bluetooth după ultimele actualizări Windows",
-    "rezumat": "Microsoft a confirmat că actualizarea de securitate Windows 11 lansată în decembrie creează dificultăți de conectare prin Bluetooth. Utilizatorii întâmpină probleme mai ales atunci când încearcă să efectueze apeluri folosind căștile.",
-    "sursa": "Zona IT",
-    "regiune": "RO",
-    "link": "https://zonait.ro/windows-11-kb5135566-bluetooth-hands-free",
-    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/Windows_11_Bluetooth.jpg",
-    "data": "2026-12-12T08:02:14Z"
-  },
-  {
-    "titlu": "Explozii violente la o fabrică de explozibili de lângă Belgrad",
-    "rezumat": "Aproximativ 300 de persoane rănite au fost internate la Centrul de urgențe din Belgrad în urma unei explozii puternice. Deflagrația s-a produs în noaptea de vineri spre sâmbătă la o uzină din apropierea capitalei sârbe.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/explozii-puternice-in-zona-unei-fabrici-de-explozibili-situate-in-apropiere-de-belgrad-circa-300-de-persoane-ranite-au-fost-internate_1004337.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Explozie-fabrica-Serbic.jpg",
-    "data": "2026-12-12T08:02:14Z"
-  },
-  {
-    "titlu": "Situl de restaurare al apeductului lui Claudius din Roma, deschis publicului",
-    "rezumat": "Turiștii pot vizita pe 12 și 13 decembrie șantierul de restaurare al Anticului Apeduct din Roma. Vizitatorii vor avea parte de o panoramă unică de pe arcele istorice, accesibile prin intermediul scheletelor și al unui ascensor.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/12/rome-opens-claudius-aqueduct-restoration-site-to-the-public-for-the-first-time",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/12/49/1200x675_cmsv2_43c4db78-d944-5f99-94ed-de35e439b65b-10031249.jpg",
-    "data": "2026-12-12T08:02:14Z"
-  },
-  {
-    "titlu": "Guvernul de la Chișinău revizuiește prognozele privind agenda de reforme",
-    "rezumat": "Executivul a adoptat un scenariu economic mai prudent, estimând o rată de implementare a reformelor de 80-85%. Aceasta reprezintă o scădere față de ținta anterioară de 90-95%.",
-    "sursa": "Mold-Street",
-    "regiune": "MD",
-    "link": "https://www.mold-street.com/noutate/guvernul-ajusteaza-scenariul-pesimist-din-cadrul-macroeconomic-rata-estimata-de-implementare-a-agendei-de-reforme-scade-la-80-85",
-    "imagine": "https://www.mold-street.com/storage/mediu_gallery//1786604166.jpg",
-    "data": "2026-12-12T08:02:14Z"
-  },
-  {
-    "titlu": "Țeapă imobiliară pe o platformă de rezervări în Capitală",
-    "rezumat": "Patru turiști din Toronto au căzut victime unei escrocherii pe Airbnb în București. Ajunși la destinație, aceștia au descoperit că apartamentul rezervat se afla într-o clădire părăsită.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/business/teapa-pe-airbnb-in-bucuresti-patru-turisti-din-toronto-au-descoperit-ca-apartamentul-rezervat-era-o-cladire-parasita-19291216",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/airbnb-app_prf.jpg",
-    "data": "2026-12-12T08:02:14Z"
-  },
-  {
-    "titlu": "Zeci de mii de elevi din mediul rural merg pe jos la școală",
-    "rezumat": "Un audit recent arată că peste 53.000 de copii din sate parcurg zilnic pe jos peste doi kilometri până la unitățile de învățământ. Situația persistă din cauza gestionării defectuoase a transportului școlar.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92473/audit--peste-53-000-de-elevi-din-sate-merg-pe-jos-mai-mult-de-doi-kilometri-pana-la-scoala",
-    "imagine": "https://storage.moldova1.md/images/c5511e13-d62d-4546-9ec0-ae99c2c07962.jpg",
-    "data": "2026-12-12T08:02:14Z"
-  },
-  {
-    "titlu": "Vreme rece, lapoviță și temperaturi negative în acest sfârșit de săptămână",
-    "rezumat": "Meteorologii anunță o vreme deosebit de rece în Republica Moldova pentru weekendul 12-13 decembrie. Pe parcursul zilei sunt așteptate precipitații slabe și lapoviță, iar nopțile vor aduce temperaturi sub zero grade.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/1246b9282751d896/frig-precipitatii-slabe-si-lapovita-in-mai-multe-regiuni-ale-tarii-se-anunta-temperaturi-sub-zero-grade-pe-timpul-noptii.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261212011212/969baad1-7fb9-4e89-af26-bb1389ab0655.jpg",
-    "data": "2026-12-12T08:02:14Z"
-  },
-  {
-    "titlu": "SUA prelungesc licența companiei petroliere NIS, controlată de ruși",
-    "rezumat": "Statele Unite au prelungit până în ianuarie 2027 licența companiei sârbe NIS, permițându-i să funcționeze în ciuda sancțiunilor. Decizia intervine în timp ce grupul ungar MOL așteaptă preluarea pachetului majoritar de acțiuni.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/sua-mai-dau-cinci-saptamani-de-oxigen-unui-gigant-petrolier-controlat-de-rusi-ungurii-asteapta-sa-preia-afacerea",
-    "imagine": "https://bani.md/wp-content/uploads/2026/01/MOL-NIS-1.jpg",
-    "data": "2026-12-12T07:52:33Z"
   }
 ]
