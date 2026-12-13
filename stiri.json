@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Motivul pentru care Warren Buffett a refuzat să investească în companiile lui Elon Musk",
+    "rezumat": "Elon Musk a căutat în mod repetat sprijinul financiar al lui Warren Buffett, însă celebrul investitor a evitat constant să finanțeze Tesla sau SpaceX. Află care sunt motivele din spatele acestei decizii.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/business/elon-musk-si-a-dorit-ani-la-rand-o-investitie-din-partea-lui-warren-buffett-dar-nu-a-obtinut-o-niciodata-iata-de-ce-19291324",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/musk-buffett.jpg",
+    "data": "2026-12-13T15:02:09Z"
+  },
+  {
+    "titlu": "Scădere demografică accentuată în România: Mai puțini copii și elevi",
+    "rezumat": "România înregistrează cu aproape un sfert mai puțin copii sub trei ani comparativ cu acum zece ani. Aceste schimbări demografice își pun deja amprenta asupra întregului sistem educațional.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/social/romania-are-tot-mai-putini-copii-unde-scade-si-unde-creste-numarul-elevilor",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/copii-Romania-pexels-ugur-hamzayev-1669656455-35573005-scaled.jpg",
+    "data": "2026-12-13T15:02:09Z"
+  },
+  {
+    "titlu": "Boox lansează Picco, noul e-reader de dimensiuni miniaturale",
+    "rezumat": "Noul dispozitiv Picco de la Boox vine ca o replică la mini-cititoarele electronice de la Xteink. Acesta aduce îmbunătățiri semnificative la nivelul componentelor hardware și oferă un software mult mai accesibil.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/booxpicco1.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+    "data": "2026-12-13T15:02:09Z"
+  },
+  {
+    "titlu": "Cadouri de Crăciun fără ecrane pentru copii, preferate de părinți",
+    "rezumat": "Jurnaliștii și părinții de la Business Insider dezvăluie ce cadouri le cumpără copiilor anul acesta de Crăciun. Tendința principală se îndreaptă spre jucării educative STEM, camere foto fără ecrane și adidași populari.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/business-insider-parents-christmas-gifts-kids-screen-free-toys-2026-12",
+    "imagine": "https://i.insider.com/6b1c193cb54e5809c74e10b2?width=1200&format=jpeg",
+    "data": "2026-12-13T15:02:09Z"
+  },
+  {
+    "titlu": "România, învinsă categoric de Ungaria la Campionatul European de handbal feminin",
+    "rezumat": "Naționala României a pierdut meciul din grupele principale împotriva Ungariei, scor 19-34. Partida disputată la Cluj-Napoca reprezintă cel mai slab rezultat al tricolorelor de la acest turneu final.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92578/echipa-nationala-a-romaniei-a-suferit-o-infrangere-usturatoare-in-faza-grupelor-principale-a-campionatului-european-de-handbal-feminin",
+    "imagine": "https://storage.moldova1.md/images/9af78558-4560-4aaa-8f9d-960a2e4eea66.jpg",
+    "data": "2026-12-13T15:02:09Z"
+  },
+  {
+    "titlu": "Salarii în Republica Moldova: Jumătate dintre angajați câștigă sub 12.600 de lei",
+    "rezumat": "Au fost făcute publice datele privind cele mai bine și cele mai slab plătite domenii de activitate din Republica Moldova. Sectorul IT se menține pe primul loc în topul salarizării.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/economic/jumatate-dintre-angajatii-din-moldova-primesc-mai-putin-de-12-600-de-lei-sectorul-it-lider-la-salarii",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/3369719c99b78a104d61453c27ec9693.jpg",
+    "data": "2026-12-13T15:02:09Z"
+  },
+  {
+    "titlu": "România solicită la Bruxelles o poziție dură față de atacurile hibride rusești",
+    "rezumat": "Ministrul de Externe participă luni la reuniunea Consiliului Afaceri Externe de la Bruxelles. Oficialul român va pleda pentru o reacție europeană fermă și o cooperare strânsă împotriva amenințărilor hibride.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/social/romania-cere-un-raspuns-ferm-la-atacurile-hibride-ale-rusiei-ministrul-de-externe-participa-luni-la-reuniunea-ue-de-la-bruxelles-4077495",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjIwJTJGMzAyMzE5NF8zMDIz/MTk0X3NlYmFzdGlhbi1kYW51dC1uZWN1/bGFlc2N1LWRhbi1uZWN1bGFlc2N1LTEu/anBnJnc9MTIwMCZoPTYzMCZ6Yz0xJmhh/c2g9NzBjMWRiMTA5YWNjZTUwNGUzMWIxNGM3ZjM5NzQxMDU=.thumb.jpg",
+    "data": "2026-12-13T15:02:09Z"
+  },
+  {
+    "titlu": "Avarii la CET Progresul: Apa caldă și căldura, oprite în sectoarele 4 și 5",
+    "rezumat": "O defecțiune survenită duminică la CET Progresul a dus la oprirea furnizării agentului termic în sudul Capitalei. Compania Termoenergetica lucrează la remedierea problemei care afectează mii de locuitori.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/calorifere-reci-in-sectoarele-4-si-5-din-bucuresti-termoenergetica-cet-progresul-a-fost-oprit-din-cauza-unei-defectiuni-23859178",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/7952770-mediafax_foto-dpa_hepta-scaled.jpg",
+    "data": "2026-12-13T15:02:09Z"
+  },
+  {
+    "titlu": "Ultimele știri și analize despre temuta rachetă rusă Satan II",
+    "rezumat": "Urmărește cele mai recente informații, transmisiuni în direct și analize detaliate despre programul de rachete balistice Satan II. Platforma oferă o sinteză zilnică a celor mai importante evenimente militare.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/cautare/rachete-satan-ii",
+    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
+    "data": "2026-12-13T15:02:09Z"
+  },
+  {
     "titlu": "UNICEF împlinește 80 de ani de activitate la nivel mondial",
     "rezumat": "Organizația marchează opt decenii de la fondare, timp în care a sprijinit milioane de copii prin programe de sănătate și educație. În Republica Moldova, UNICEF este prezentă de peste trei decenii.",
     "sursa": "Știri.md",
@@ -6217,86 +6298,5 @@
     "link": "https://www.news.ro/entertainment/vulpe-filmata-pe-transalpina-de-lucratorii-de-la-drdp-craiova-foto-video-1922405612502026121823050847",
     "imagine": "https://i0.1616.ro/media/2/2701/33647/23050847/1/vulpe.png?width=640",
     "data": "2026-12-12T17:02:28Z"
-  },
-  {
-    "titlu": "Donald Trump și Xi Jinping se întâlnesc la Miami pentru discuții economice",
-    "rezumat": "Cei doi lideri se reunesc pentru a discuta despre extinderea armistițiului comercial dintre Statele Unite și China.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/trump-si-xi-jinping-cina-miami-g20-armistitiu-comercial_1004434.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/05/Trump.jpg",
-    "data": "2026-12-12T17:02:28Z"
-  },
-  {
-    "titlu": "Bilanțul tragic al exploziei din Serbia a crescut la 11 morți",
-    "rezumat": "Numărul victimelor în urma exploziilor de la fabrica de explozibili de lângă Belgrad a urcat la 11 morți, în timp ce sute de persoane au fost rănite.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/bilantul-tragediei-de-la-fabrica-din-serbia-11-morti-si-peste-1600-de-raniti-122-de-persoane-sunt-internate-in-spital",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797094629493-rw5qh10l28.jpg",
-    "data": "2026-12-12T17:02:28Z"
-  },
-  {
-    "titlu": "Bilanț tragic în Serbia: 11 morți în urma exploziilor de la o fabrică",
-    "rezumat": "O serie de explozii puternice la fabrica de explozibili Prva Iskra din apropiere de Belgrad s-a soldat cu cel puțin 11 morți și peste 1.770 de răniți. Autoritățile sârbe iau în calcul ipoteza unui sabotaj și au decretat trei zile de doliu național.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/externe/exploziile-devastatoare-din-serbia-noul-bilant-cel-putin-11-morti-si-peste-1-770-de-raniti-autoritatile-nu-exclud-ipoteza-unui-sabotaj-trei-zile-de-doliu-national-23858675",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8177057-mediafax_foto-abacapress_hepta-scaled.jpg",
-    "data": "2026-12-12T16:52:32Z"
-  },
-  {
-    "titlu": "Voucherele de vacanță pentru bugetari ar putea crește din 2024",
-    "rezumat": "Valoarea voucherelor de vacanță acordate angajaților din sectorul bugetar ar putea fi majorată de la 800 la 1.235 de lei începând cu 1 ianuarie. Măsura este inclusă într-un proiect de ordonanță a Guvernului.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/economie/voucherele-de-vacanta-pentru-bugetari-ar-putea-creste-de-la-1-ianuarie-care-va-fi-noul-prag-de-salariu-pentru-acordarea-lor-4076887",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNCUyRjE5JTJGMjY4OTQwMV8yNjg5/NDAxX0dldHR5SW1hZ2VzLTIyMDgzMjU3/MTQuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9NTI1MGIzN2E4NWFiNGNjOTU4NzliMmZlMjU1M2E1ZDM=.thumb.jpg",
-    "data": "2026-12-12T16:52:32Z"
-  },
-  {
-    "titlu": "Ianis Stoica, vizat de un transfer important la Estrela Amadora",
-    "rezumat": "Atacantul român în vârstă de 23 de ani are șanse tot mai mari să facă pasul către un transfer important. Evoluțiile sale recente au atras atenția clubului portughez.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/ce-transferuri-echipa-care-ii-vrea-la-pachet-pe-ianis-stoica-si-romelu-lukaku-4657865",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxMiUyRjMxMjQxMzFfMzEyNDEzMV9p/YW5pc3N0b2ljYS1zaS1yb21lbHUtbHVr/YWt1LmpwZyZ3PTEyMDAmaD02MzAmemM9/MSZoYXNoPTM0NjhlOGJjMTQwOTc0ZGUyNDcyMGQ0ZTQ5OTg0Y2Y5.thumb.jpg",
-    "data": "2026-12-12T16:52:32Z"
-  },
-  {
-    "titlu": "Explozia de lângă Belgrad s-a resimțit ca un seism și în România",
-    "rezumat": "Deflagrația produsă la fabrica de armament din Serbia a fost atât de violentă încât unda de șoc a fost simțită și pe teritoriul României. Experții în securitate analizează diferențele dintre un atac terorist și un sabotaj în cazul unor astfel de incidente majore.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/diferenta-intre-atentat-terorist-si-sabotaj-de-ce-2578526.html",
-    "imagine": "https://cdn.adh.reperio.news/image-0/0f3c4e61-0e4b-485d-a4d7-e725c306f337/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-12T16:52:32Z"
-  },
-  {
-    "titlu": "Presa italiană: AUR ar putea mobiliza diaspora pentru partidul Giorgiei Meloni",
-    "rezumat": "Publicațiile din Italia susțin că formațiunea politică AUR intenționează să mobilizeze cetățenii români cu dublă cetățenie să voteze pentru partidul premierului Giorgia Meloni. Acțiunea ar urma să aibă loc la alegerile parlamentare din Italia programate pentru anul 2027.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/george-simion-aur-romani-dubla-cetatenie-alegeri-italia-2027-21089059",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/george-simion.webp",
-    "data": "2026-12-12T16:52:32Z"
-  },
-  {
-    "titlu": "Gadgetul pentru copii care transformă treburile casnice în joc",
-    "rezumat": "Dispozitivul Skylight Buddy funcționează ca un asistent personal pentru copii. Acesta îi ajută să își îndeplinească rutina zilnică, cum ar fi spălatul pe dinți sau făcutul patului.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/SkylightBuddy.png?w=1200",
-    "data": "2026-12-12T16:42:23Z"
-  },
-  {
-    "titlu": "Imagini apocaliptice lângă Belgrad în urma unor distrugeri masive",
-    "rezumat": "Mai multe locuințe au fost distruse complet, mii de oameni au fost evacuați, iar operațiunile de căutare continuă. O jurnalistă locală a relatat în direct despre amploarea dezastrului din Serbia.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/corespondenta-speciala-euronews-serbia-imagini-ale-dezastrului-de-langa-belgrad-u",
-    "imagine": "https://www.datocms-assets.com/43475/1797092545-jurnalistaaa.png?auto=format&fit=max&w=1200",
-    "data": "2026-12-12T16:42:23Z"
   }
 ]
