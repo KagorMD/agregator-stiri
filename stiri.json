@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Rachete rusești s-au prăbușit pe propriul teritoriu în regiunea Briansk",
+    "rezumat": "Mai multe rachete de croazieră Kh-22, lansate de bombardiere rusești, au suferit defecțiuni și au căzut în Rusia înainte de a ajunge la țintele din Ucraina. Experții militari descriu aceste rachete sovietice drept armament primitiv.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/rachete-lansate-de-bombardierele-lui-putin-au-cazut-in-rusia-expert-militar-kh-22-o-racheta-sovietica-primitiva",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797152896385-h59lu6v23xr.jpg",
+    "data": "2026-12-13T09:12:26Z"
+  },
+  {
+    "titlu": "Rezultatele tragerilor la sorți Loto din 13 decembrie",
+    "rezumat": "Aflați numerele extrase în cadrul tragerilor Loto din data de 13 decembrie. Detalii complete despre premiile puse în joc sunt disponibile în transmisiunile oficiale.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/cautare/loto-13-decembrie",
+    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
+    "data": "2026-12-13T09:12:26Z"
+  },
+  {
+    "titlu": "Alegeri prezidențiale nerecunoscute în regiunea separatistă Transnistria",
+    "rezumat": "În Transnistria au loc alegeri pentru funcția de lider al administrației de la Tiraspol, după finalizarea mandatului lui Vadim Krasnoselski. Procesul electoral este organizat în absența unei recunoașteri internaționale.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/regimul-de-la-tiraspol-organizeaza-asa-zise-alegeri-prezidentiale",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/alegeri-Transnistria.jpg",
+    "data": "2026-12-13T09:12:26Z"
+  },
+  {
+    "titlu": "Apel de urgență la Fabrica de Pulberi Făgăraș după exploziile din Serbia",
+    "rezumat": "Sindicaliștii de la Făgăraș avertizează asupra riscurilor majore de securitate din fabrică. Aceștia cer măsuri imediate pentru a evita o catastrofă similară cu cea produsă recent în Serbia.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/nu-lasati-fagarasul-sa-devina-urmatoarea-stire-de-2578654.html",
+    "imagine": "https://cdn.adh.reperio.news/image-6/64f94134-79f7-4c9a-aefb-45487649d9b8/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-13T09:12:26Z"
+  },
+  {
+    "titlu": "Bilanț după exploziile din Serbia: Trei dispăruți și șapte spitalizați",
+    "rezumat": "Ambasada Indoneziei la Belgrad a raportat că trei cetățeni sunt căutați în urma exploziilor din localitatea Barič. Alte șapte persoane primesc îngrijiri medicale în unitățile spitalicești din regiune.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/explozii-in-serbia-trei-cetateni-indonezieni-sunt-dati-disparuti-iar-alti-sapte-sunt-spitalizati-1922400413292026121123052043",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23052043/1/baric.jpg?width=640",
+    "data": "2026-12-13T09:12:26Z"
+  },
+  {
+    "titlu": "România și Italia au blocat extinderea taxei climatice EU-ETS",
+    "rezumat": "Un grup de state membre UE a oprit temporar extinderea mecanismului de taxare a emisiilor. Măsura ar fi dus la scumpiri ale carburanților și gazelor începând cu anul 2028.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/romania-a-sfidat-bruxelles-ul-nicusor-dan-s-a-alaturat-giorgiei-meloni-si-a-blocat-extinderea-mecanismului-eu-ets-deocamdata-urmeaza-sa-intre-in-vigoare-in-2028-si-aduce-cresteri-de-pret-la-carbura_1004475.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/03/co2.jpg",
+    "data": "2026-12-13T09:12:26Z"
+  },
+  {
+    "titlu": "Tragedie în Dolj: O tânără de 26 de ani și-a ucis partenera",
+    "rezumat": "O crimă pasională a avut loc în comuna Cerăt, județul Dolj. O femeie de 26 de ani este acuzată că și-a sugrumat iubita în vârstă de 30 de ani.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/crima-in-dolj-tanara-si-ar-fi-sugrumat-iubita-21089356",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/crima-pasionala-in-dolj-o-tanara-de-26-de-ani-si-a-sugrumat-iubita-de-30-ani2-scaled.jpg",
+    "data": "2026-12-13T09:12:26Z"
+  },
+  {
+    "titlu": "Trump anticipează dezescaladarea războiului din Ucraina de către Putin",
+    "rezumat": "Donald Trump și-a exprimat convingerea că liderul rus va opri escaladarea conflictului din Ucraina. De asemenea, a fost anunțată participarea lui Vladimir Putin la summitul G20 prin videoconferință.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/23/14/1200x675_cmsv2_29804984-71be-5fc4-ae0c-e773d798168c-10032314.jpg",
+    "data": "2026-12-13T09:12:26Z"
+  },
+  {
+    "titlu": "Cifrele pierderilor rusești în conflictul din Ucraina",
+    "rezumat": "Conform ultimelor date raportate, numărul pierderilor suferite de armata rusă de la debutul invaziei a atins cifra de peste 1,6 milioane de soldați. Informația reflectă bilanțul actualizat al conflictului.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/rusia-ar-fi-pierdut-1684111-de-soldati-in-ucraina-de-la-inceputul-invaziei",
+    "imagine": "https://www.ziarulnational.md/getimages/860x472x2/large/6b1e532b2dfc3_rusia-pierderi-bbc-mediazona-tw.webp",
+    "data": "2026-12-13T09:12:26Z"
+  },
+  {
     "titlu": "Cristian Bușoi depune jurământul pentru portofoliul Energiei",
     "rezumat": "Cristian-Silviu Bușoi va depune duminică jurământul ca ministru al Energiei în cadrul unei ceremonii oficiale organizate la Palatul Cotroceni. La eveniment va lua parte și premierul.",
     "sursa": "Digi24",
@@ -6217,86 +6298,5 @@
     "link": "https://moldova1.md/p/92494/uzina-metalurgica-de-la-rabnita-nu-functioneaza-si-ar-putea-obtine-autorizatia-de-mediu-cel-mai-devreme-in-aprilie-2027",
     "imagine": "https://storage.moldova1.md/images/c77de739-2a9c-4ecb-9a5c-651a49e3c2f4.jpg",
     "data": "2026-12-12T11:02:15Z"
-  },
-  {
-    "titlu": "Google pregătiți o interfață nouă pentru Android Auto",
-    "rezumat": "Actualizarea numită „Cielo” aduce un design modern care include mod luminos și hărți extinse pe tot ecranul. De asemenea, sistemul va beneficia de integrare nativă cu asistentul Gemini.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/aplicatii/google-lanseaza-noul-design-cielo-pentru-android-auto-in-versiune-beta-mod-luminos-google-maps-pe-tot-ecranul-si-integrare-gemini-discreta-19291219",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/profimedia-0995944775.jpg",
-    "data": "2026-12-12T11:02:15Z"
-  },
-  {
-    "titlu": "România oferă sprijin Serbiei după exploziile devastatoare de lângă Belgrad",
-    "rezumat": "Guvernul României și-a exprimat solidaritatea cu Serbia în urma exploziilor recente de lângă Belgrad. Premierul a anunțat că țara noastră este pregătită să acorde imediat asistență medicală și umanitară.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/romania-pregatita-sa-sprijine-serbia-dupa-exploziile-soldate-cu-sute-de-raniti-mesajul-transmis-de-premier.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/04/111311/agerpres-luca-niculescu-sedinta-de-guvern-4-decembrie.jpeg?fm=jpg&q=80&fit=crop&crop=5440%2C3060%2C0%2C567&watermark=og&w=1280",
-    "data": "2026-12-12T10:52:29Z"
-  },
-  {
-    "titlu": "Meci important în SuperLigă: FCSB întâlnește Sepsi în această seară",
-    "rezumat": "Formația FCSB joacă împotriva celor de la Sepsi, într-o partidă transmisă în format LIVE TEXT. Confruntarea pune față în față strategiile celor doi tehnicieni.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/fcsb-sepsi-ora-20-00-live-text-reghecampf-isi-masoara-fortele-cu-burca.html",
-    "imagine": "https://www.sport.ro/img/2026/12/12/093709/imago1085223874h.jpg?fm=jpg&q=80&fit=crop&crop=2048%2C1152%2C0%2C0&w=1280",
-    "data": "2026-12-12T10:52:29Z"
-  },
-  {
-    "titlu": "Peste 15.000 de țigări de contrabandă, descoperite pe Aeroportul Otopeni",
-    "rezumat": "Polițiștii de frontieră au depistat peste 15.000 de țigarete ascunse în bagajele unei femei venite din Istanbul. Marfa era camuflată în cutii cu cafea, scutece și diverse medicamente.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/contrabanda-cu-tigari-pe-aeroportul-otopeni-21088757",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/contrabanda-cu-peste-15-000-tigari-pe-aeroportul-otopeni-marfa-ascunsa-in-cutii-cu-cafea-scutece-si-medicamente3-scaled.jpg",
-    "data": "2026-12-12T10:52:29Z"
-  },
-  {
-    "titlu": "Ipoteza sabotajului în Serbia după exploziile de la fabrica de armament",
-    "rezumat": "Autoritățile de la Belgrad nu exclud un sabotaj în cazul deflagrației produse la fabrica de explozibili de lângă capitală. Ministrul interimar al Apărării s-a deplasat de urgență la fața locului.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/serbia-nu-exclude-un-sabotaj-in-cazul-exploziilor-de-la-fabrica-de-langa-belgrad-ce-spune-ministrul-apararii-4076575",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEyJTJGMzEyMzYxNl8zMTIz/NjE2X3Byb2ZpbWVkaWEtMTE1OTUxMTY3/Ny5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD03OWFkYTliOWU4YWQ3OGM2MDM3OTlkMWFlMDE2OTYyZQ==.thumb.jpg",
-    "data": "2026-12-12T10:52:29Z"
-  },
-  {
-    "titlu": "Trafic rutier blocat pentru camioane la vama Giurgiulești-Galați",
-    "rezumat": "Trecerea frontierei pentru camioane prin punctul Giurgiulești-Galați este oprită temporar din cauza unor erori tehnice în sistemele informatice din România. Șoferii sunt sfătuiți să utilizeze alte rute alternative.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/01700219fd8fc99d/camioanele-nu-pot-traversa-frontiera-pe-la-giurgiulesti-galati-probleme-tehnice-la-sistemele-vamale-din-romania.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261212121244/6a455512-ff99-4b09-ad57-ada5850710af.jpg",
-    "data": "2026-12-12T10:52:29Z"
-  },
-  {
-    "titlu": "Performanță istorică pentru halterofila Nicoleta Cojocaru la turneul din Doha",
-    "rezumat": "Sportiva din Republica Moldova a doborât trei recorduri mondiale la categoria U17. Aceasta a concurat în cadrul turneului de calificare pentru Jocurile Olimpice de la Los Angeles.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/trei-recorduri-mondiale-la-doha-pentru-halterofila-nicoleta-cojocaru",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797072417854-7v0eh3a27a.jpeg",
-    "data": "2026-12-12T10:52:29Z"
-  },
-  {
-    "titlu": "Spitale din România, pregătite să trateze răniți grav din Serbia",
-    "rezumat": "Ministerul Sănătății a anunțat că spitalele din București și Timișoara pot prelua pacienți grav răniți în urma exploziilor din Serbia. În prezent, sunt disponibile 11 locuri pentru politraumatisme.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-extern/explozii-serbia-ministrul-sanatatii-romania-pregatita-preia-raniti-urma-exploziilor-fabrica-apropierea-belgradului-11-locuri-disponibile-pacientii-politraumatisme-grave-spitale-bucuresti-timisoara-1922404812282026121223050257",
-    "imagine": "https://i0.1616.ro/media/2/2701/33635/23050257/1/rogobete-8-dec-26.jpg?width=640",
-    "data": "2026-12-12T10:52:29Z"
-  },
-  {
-    "titlu": "A murit la 117 ani cea mai vârstnică persoană din lume",
-    "rezumat": "Ethel Caterham s-a stins din viață în somn, la vârsta de 117 ani, într-un cămin din Marea Britanie. Aceasta era recunoscută drept cea mai în vârstă persoană din lume conform evidențelor oficiale.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/70618694d22e4829/a-murit-cea-mai-in-varsta-persoana-din-lume-femeia-avea-117-ani-si-dezvaluise-anii-trecuti-secretele-longevitatii-sale.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261212121248/7dae1fdd-7002-4f3a-ab6c-81e18d1b87d7.png",
-    "data": "2026-12-12T10:52:29Z"
   }
 ]
