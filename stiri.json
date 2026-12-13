@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Accident frontal grav lângă Șoldănești: Un copil a fost rănit",
+    "rezumat": "Două automobile s-au ciocnit frontal în apropierea orașului Șoldănești. În urma impactului violent, un copil a suferit răni grave.",
+    "sursa": "Știri.md",
+    "regiune": "MD",
+    "link": "https://stiri.md/article/social/grav-accident-la-soldanesti-un-copil-ar-fi-fost-ranit",
+    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/69dd679eb61dbfc1cb2f756c61f6cc21.jpg",
+    "data": "2026-12-13T18:52:34Z"
+  },
+  {
+    "titlu": "Modernizarea căii ferate Brașov-Sighișoara este blocată",
+    "rezumat": "Tunelul Mureni este gata de mai bine de un an, dar trenurile nu pot circula încă. Asociația Pro Infrastructură avertizează că restul lucrărilor de pe traseu întârzie deschiderea.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/economic/tunelul-mureni-strapuns-de-peste-un-an-dar-prin-care-trenurile-nu-vor-circula-prea-curand-pro-infrstructura-modernizarea-caii-ferate-brasov-sighisoara-in-impas-23859255",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/tunel-1.jpg",
+    "data": "2026-12-13T18:52:34Z"
+  },
+  {
+    "titlu": "Promisiuni pentru redobândirea prestigiului extern al Israelului",
+    "rezumat": "Noul ministru de Externe al Israelului a promis că va repara diplomația țării. Acesta critică gestionarea anterioară și își propune să îmbunătățească imaginea internațională a statului.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/noul-ministru-de-externe-al-israelului-promite-iesirea-din-cea-mai-grava-criza-diplomatica-din-istoria-tarii",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797187645237-6eo0tgmta3i.webp",
+    "data": "2026-12-13T18:52:34Z"
+  },
+  {
+    "titlu": "Noi semne de întrebare după publicarea dosarului privind întâlnirile lui Burnham",
+    "rezumat": "Conservatorii cer clarificări după ce Guvernul a făcut publice detaliile a 54 de întâlniri. Documentul vizează discuțiile dintre Andy Burnham și oficiali ai clubului Manchester City.",
+    "sursa": "Channel 4 News",
+    "regiune": "INT",
+    "link": "https://www.channel4.com/news/questions-remain-after-burnham-releases-details-of-meetings-with-man-city-officials",
+    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/MAN-CITY-MISRA-vtr.transfer_frame_715.jpeg",
+    "data": "2026-12-13T18:52:34Z"
+  },
+  {
+    "titlu": "Protest violent la Roma: Poliția a intervenit cu tunurile cu apă",
+    "rezumat": "Manifestațiile antiguvernamentale din capitala Italiei s-au soldat cu confruntări violente. Cel puțin două persoane au fost reținute, iar opt polițiști au fost răniți.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92596/proteste-de-amploare-la-roma-unde-politia-a-folosit-tunuri-cu-apa-pentru-a-dispersa-multimea",
+    "imagine": "https://storage.moldova1.md/images/17dd5a69-c127-43da-8bfb-b7b83a100e6a.jpg",
+    "data": "2026-12-13T18:52:34Z"
+  },
+  {
+    "titlu": "Investițiile în zootehnie au adus un plus de 1,5 milioane de purcei",
+    "rezumat": "Ministrul Agriculturii anunță rezultatele investițiilor în sectorul suin din ultimii trei ani. Obiectivul principal rămâne atingerea unei autosuficiențe alimentare de 100% în România.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/economie/agricultura/ministrul-agriculturii-am-investit-in-dezvoltarea-sectorului-suin-rezultatul-15-milioane-de-purcei-in-plus-obtinuti-in-3-ani-4077699",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEzJTJGMzEyNDgxMF8zMTI0/ODEwX2Zsb3Jpbi1iYXJidS1wb3JjaS5q/cGcmdz0xMjAwJmg9NjMwJnpjPTEmaGFz/aD0wODAzOGNlMTA0ZjgzODBjMzUxNGM5M2Y3YzYyNDAzZQ==.thumb.jpg",
+    "data": "2026-12-13T18:52:34Z"
+  },
+  {
     "titlu": "Pierre-Emerick Aubameyang este aproape de prelungirea contractului cu Deportivo",
     "rezumat": "Atacantul gabonez traversează o formă excelentă la Deportivo La Coruna. Conducerea clubului spaniol vrea să-i prelungească înțelegerea actuală.",
     "sursa": "Sport.ro",
@@ -6244,59 +6298,5 @@
     "link": "https://www.ziarulnational.md/vreme-schimbatoare-in-moldova-prognoza-pentru-1319-decembrie",
     "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b1daa196baf7_ComfyUIu593.webp",
     "data": "2026-12-12T21:12:24Z"
-  },
-  {
-    "titlu": "Măsuri sporite de securitate la fabricile de armament din România",
-    "rezumat": "Unitățile de producție a armamentului sunt păzite nonstop în punctele critice. Aceste măsuri vin pe fondul unor riscuri recente de sabotaj și al unor incidente similare înregistrate în regiune.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/armament/radu-oprea-mapn-fabrici-2053284",
-    "imagine": "https://s1.ziareromania.ro/?mmid=8ecf456b3d3e0b581f",
-    "data": "2026-12-12T21:12:24Z"
-  },
-  {
-    "titlu": "Mamelodi Sundowns s-a calificat în finala Cupei Intercontinentale FIFA",
-    "rezumat": "Formația sud-africană a învins-o pe Palmeiras la loviturile de departajare, cu scorul de 5-4. În ultimul act al competiției, Mamelodi Sundowns va juca împotriva celor de la PSG.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/cupa-intercontinentala-fifa-mamelodi-sundowns-va-juca-in-finala-cu-detinatoarea-trofeului-psg-1922400112242026122323051233",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23051233/1/fifa-intercontinetal-cup.jpg?width=640",
-    "data": "2026-12-12T21:12:24Z"
-  },
-  {
-    "titlu": "Nicușor Dan a discuta nocturn cu Giorgia Meloni despre certificatele de carbon",
-    "rezumat": "Ministra Mediului a lăudat implicarea președintelui Nicușor Dan pentru apărarea intereselor românești. România a făcut front comun cu alte state europene pe tema certificatelor de carbon.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/ministra-mediului-nicusor-dan-a-sunat-o-pe-giorgia-meloni-azi-noapte-l-am-vazut-ca-omul-de-stat-care-se-lupta-pentru-romani-4077061",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjI2JTJGMzA4NzMzOV8zMDg3/MzM5X2dpb3JnaWEtbWVsb25pLW5pY3Vz/b3ItZGFuLTEuanBnJnc9MTIwMCZoPTYz/MCZ6Yz0xJmhhc2g9NTUyZmE0MzBkNDc2YzdiNGI5OTZhYThiOGVkNTYwNjE=.thumb.jpg",
-    "data": "2026-12-12T21:12:24Z"
-  },
-  {
-    "titlu": "Călin Georgescu, interviu cu jurnalistul american Del Bigtree",
-    "rezumat": "Călin Georgescu a acordat un interviu realizatorului american Del Bigtree, cunoscut pentru susținerea sa față de Donald Trump. Discuția a avut loc în timpul vizitei acestuia în România.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/calin-georgescu-intervievat-de-un-celebru-jurnalist-conservator-american-del-bigtree-este-un-sustinator-al-lui-donald-trump-21089242",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/screenshot-2026-12-12-at-22-36-41.png",
-    "data": "2026-12-12T21:02:41Z"
-  },
-  {
-    "titlu": "Ilie Bolojan cere liderilor PNL asumarea de decizii dificile",
-    "rezumat": "Președintele PNL, Ilie Bolojan, le-a transmis liberalilor din Maramureș că partidul trebuie să evite populismul. El a subliniat importanța asumării unor măsuri dificile, dar necesare, în ciuda lipsei de popularitate.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/bolojan-la-pnl-maramures-nu-putem-fi-populisti-trebuie-sa-avem-curajul-de-a-ne-asuma-decizii-dificile-chiar-daca-acestea-nu-sunt-populare-1922404712372026122223051226",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23051226/1/936027825-2689548988164281-7641584195387556853-n.jpg?width=640",
-    "data": "2026-12-12T21:02:41Z"
-  },
-  {
-    "titlu": "Explozii în Serbia: Ministrul Mediului spune că România este în siguranță",
-    "rezumat": "Autoritățile anunță că nu există un pericol iminent de poluare în România după exploziile recente de lângă Belgrad. Direcția vântului este favorabilă, iar Administrația Națională Apele Române monitorizează atent calitatea apei pe Dunăre.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/ministra-mediului-despre-riscul-de-poluare-dupa-exploziile-din-serbia-vantul-e-cu-noroc-pentru-romania-anar-verifica-cursul-dunarii-4077055",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEyJTJGMzEyNDI4Ml8zMTI0/MjgyX3Byb2ZpbWVkaWEtMTE1OTU3MTE0/My5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1hYTY3MDE4NTYxYTU2N2QzOWZkYjVhY2JiZmZiYjVkMA==.thumb.jpg",
-    "data": "2026-12-12T20:52:34Z"
   }
 ]
