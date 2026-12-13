@@ -1,20 +1,56 @@
 [
   {
+    "titlu": "Accident rutier grav la Șoldănești: Doi șoferi și-au pierdut viața",
+    "rezumat": "Un impact violent între două automobile în raionul Șoldănești s-a soldat cu decesul a doi șoferi. O pasageră rănită a fost transportată de urgență la spital pentru îngrijiri medicale.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/13/foto-accident-cumplit-la-soldanesti-doi-soferi-au-murit-iar-o-pasagera-a-ajuns-la-spital/314377",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F13%2Fd6916325-a92c-42fe-9ccd-5ca8d8bea9c7_Emilia-2026-12-13T213852.857.webp&width=1200&height=630",
+    "data": "2026-12-13T19:42:31Z"
+  },
+  {
+    "titlu": "Tragedie pe șosea la Șoldănești: Coliziune frontală soldată cu doi morți",
+    "rezumat": "Două persoane au murit și alta a fost rănită într-un accident frontal produs duminică seara lângă satul Dobrușa. Echipele de intervenție s-au deplasat imediat la fața locului.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92599/accident-in-raionul-soldanesti-doi-morti-si-un-ranit-dupa-ce-doua-automobile-s-au-tamponat",
+    "imagine": "https://storage.moldova1.md/images/5ba80348-9f62-4f95-8884-d45a2ac79d64.jpg",
+    "data": "2026-12-13T19:42:31Z"
+  },
+  {
+    "titlu": "Strategia Ucrainei pentru o iarnă dificilă pe front",
+    "rezumat": "Bazându-se pe inovație tehnologică și tactici moderne, forțele ucrainene intră în această iarnă de pe o poziție mult mai avantajoasă. Experții militari remarcă adaptabilitatea armatei în fața trupelor ruse.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/ucraina-se-pregateste-pentru-o-iarna-grea-dar-din-cea-mai-buna-pozitie-pe-campul-de-lupta-din-ultimii-ani-ce-a-schimbat",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797190717270-xonbol2oz49.webp",
+    "data": "2026-12-13T19:42:31Z"
+  },
+  {
+    "titlu": "Situație dificilă pentru Radu Drăgușin la Fiorentina",
+    "rezumat": "Cotat printre cei mai valoroși fotbaliști români, fundașul întâmpină dificultăți majore în carieră. Evoluțiile sale recente reflectă problemele echipelor la care activează.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/italia/dragusin-din-lac-in-put-a-scapat-de-la-retrogradare-cu-tottenham-acum-traieste-un-cosmar-la-fiorentina.html",
+    "imagine": "https://www.sport.ro/img/2026/12/13/193213/deschidere-dragusin.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C562%2C0%2C0&w=1280",
+    "data": "2026-12-13T19:42:31Z"
+  },
+  {
+    "titlu": "Serbia sporește securitatea militară după exploziile devastatoare",
+    "rezumat": "Autoritățile sârbe au întărit paza la obiectivele militare și industriale, în urma unei explozii care a ucis 14 oameni. Belgradul gestionează intern situația răniților și investighează cauzele tragediei.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/explozii-serbia-serbia-intareste-paza-tuturor-obiectivelor-militare-industriei-aparare-dupa-exploziile-soldate-14-morti-potrivit-unui-bilant-belgradul-spune-isi-trata-ranitii-nevoie-ajutor-medical-1922401413082026122123053100",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23053100/1/baric-novo.jpg?width=640",
+    "data": "2026-12-13T19:42:31Z"
+  },
+  {
     "titlu": "Accident frontal grav la Șoldănești: Doi tineri și-au pierdut viața",
     "rezumat": "Un accident rutier frontal produs în apropierea satului Dobrușa s-a soldat cu decesul a doi șoferi, de 24 și 25 de ani. O pasageră a fost rănită și transportată la spital pentru îngrijiri medicale.",
     "sursa": "UNIMEDIA",
     "regiune": "MD",
     "link": "https://unimedia.info/ro/news/9cc50d5d6d881977/foto-accident-cumplit-la-soldanesti-un-bmw-si-un-volkswagen-s-au-lovit-frontal-doi-tineri-soferi-au-murit-iar-o-pasagera-e-la-spital.html",
     "imagine": "https://media.unimedia.info/unimedia/20261213211220/572cf3a4b0df27e1f3392e0637551da42ccfbbee0ac002395d2e55166ead1e4d.jpg",
-    "data": "2026-12-13T19:32:43Z"
-  },
-  {
-    "titlu": "Provocări pentru noua conducere din Găgăuzia și relația cu Chișinăul",
-    "rezumat": "Investirea lui Alexandr Stoianoglo în funcția de bașcan poate îmbunătăți relațiile dintre Chișinău și Comrat. Experții subliniază însă că succesul va depinde de reducerea influenței ruse și de rezolvarea divergențelor politice.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92598/investirea-lui-stoianoglo-o-oportunitate-pentru-reconcilierea-cu-chisinaul-expertii-avertizeaza-asupra-influentei-ruse",
-    "imagine": "https://storage.moldova1.md/images/5ecfe7cc-3ea0-4233-9f67-f6790945b102.jpg",
     "data": "2026-12-13T19:32:43Z"
   },
   {
@@ -6262,41 +6298,5 @@
     "link": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government",
     "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1dd6bf-1797117631.jpg?resize=1920%2C1440",
     "data": "2026-12-13T00:52:24Z"
-  },
-  {
-    "titlu": "Zelenski pune sub semnul întrebării poziția lui Trump față de Putin",
-    "rezumat": "Într-un interviu pentru Sky News, Volodimir Zelenski și-a exprimat confuzia legată de încrederea pe care Donald Trump i-o acordă liderului de la Kremlin. De asemenea, liderul ucrainean a criticat nerespectarea armistițiului de către Rusia și a lamentat lipsa unei invitații la summitul G20.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/externe/zelenski-la-sky-news-nu-stiu-de-ce-presedintele-trump-are-incredere-in-putin-chiar-nu-stiu-23859032",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/8168711-hepta_mediafax_foto-dpa_hepta-1-scaled.jpg",
-    "data": "2026-12-13T00:32:33Z"
-  },
-  {
-    "titlu": "A murit supraviețuitoarea Holocaustului Ginette Kolinka la 101 ani",
-    "rezumat": "Ginette Kolinka, supraviețuitoare a lagărului de la Auschwitz, s-a stins din viață la vârsta de 101 ani. Ultimele decenii ale vieții sale le-a dedicat activismului împotriva discriminării.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/ginette-kolinka-dead-auschwitz-nazis-b3100007.html",
-    "imagine": "https://static.independent.co.uk/2026/12/09/22/2261683076..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-13T00:32:33Z"
-  },
-  {
-    "titlu": "JD Vance susține că Trump a câștigat dezbaterea privind imigrația",
-    "rezumat": "Vicepreședintele SUA, JD Vance, va afirma în fața liderilor marilor companii americane că Donald Trump a câștigat dezbaterea pe tema imigrației. Declarațiile vin înaintea summitului G20, în cadrul unei reuniuni organizate de Business Roundtable.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/externe/jd-vance-donald-trump-a-castigat-dezbaterea-privind-imigratia-vicepresedintele-sua-isi-va-apara-politicile-in-fata-liderilor-celor-mai-mari-companii-americane-23858966",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/02/8098322-hepta_mediafax_foto-abacapress_hepta-scaled.jpg",
-    "data": "2026-12-13T00:22:34Z"
-  },
-  {
-    "titlu": "Donald Trump are încredere că Vladimir Putin va opri escaladarea războiului",
-    "rezumat": "Donald Trump s-a arătat încrezător că liderul rus Vladimir Putin va pune capăt escaladării conflictului din Ucraina. Declarația vine la scurt timp după un atac sângeros în sudul Ucrainei și relatări privind o discuție tensionată a lui Trump cu Volodimir Zelenski.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/donald-trump-declara-increzator-vladimir-putin-inceta-intensifice-razboiul-ucraina-opreasca-potrivit-ft-ar-ridicat-tonul-zelenski-i-ar-cerut-duca-moscova-1922402213002026120123051366",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23051366/1/zelenski-trump-cearta-captura.jpg?width=640",
-    "data": "2026-12-13T00:22:34Z"
   }
 ]
