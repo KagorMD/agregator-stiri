@@ -1,5 +1,50 @@
 [
   {
+    "titlu": "Bilanț tragic în Serbia: 11 morți și mii de răniți după explozie",
+    "rezumat": "Serbia continuă să își numere morții în urma catastrofei de la fabrica de armament de lângă Belgrad. Cel puțin 11 persoane și-au pierdut viața și alte 1.800 au fost rănite, iar autoritățile avertizează că pericolul încă nu a trecut.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/urmarile-dezastrului-din-serbia-11-morti-1800-de-raniti-si-un-oras-distrus-pericolul-nu-a-trecut-675397.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/13/HgfFoc8KSMy_2O.jpg",
+    "data": "2026-12-13T05:42:12Z"
+  },
+  {
+    "titlu": "Inteligența artificială revoluționează cercetarea matematică mondială",
+    "rezumat": "Sistemele de inteligență artificială au reușit să rezolve în doar câteva luni probleme matematice considerate imposibile timp de decenii. Aceste performanțe deschid perspective uriașe pentru știință, stârnind însă și dezbateri privind viitorul matematicienilor.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/inteligenta-artificiala-revolutioneaza-matematica-rezolvand-probleme-considerate-de-nerezolvat-timp-de-decenii-1922403813002026120723051048",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23051048/1/cip.png?width=640",
+    "data": "2026-12-13T05:42:12Z"
+  },
+  {
+    "titlu": "Eșec sever pentru naționala de handbal feminin a României la EURO",
+    "rezumat": "Tricolorele au înregistrat o înfrângere drastică în fața Ungariei, scor 19-34, în etapa a doua a grupei principale de la EHF EURO. Rezultatul afectează poziția României în clasamentul competiției.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/handbal/pe-loc-este-romania-dupa-meciurile-din-etapa-a-doua-a-grupei-principale-de-la-ehf-euro-voyo.html",
+    "imagine": "https://www.sport.ro/img/2026/12/12/213616/ungaria-romania-ehf-euro-2026-12122026.jpeg?fm=jpg&q=80&fit=crop&crop=5702%2C3207%2C0%2C119&w=1280",
+    "data": "2026-12-13T05:42:12Z"
+  },
+  {
+    "titlu": "Donald Trump i-ar fi cerut lui Volodimir Zelenski să meargă la Moscova",
+    "rezumat": "În a 1.753-a zi a războiului din Ucraina, Donald chipurile i-a solicitat președintelui ucrainean să se deplaseze personal la Moscova. Scopul acestei vizite ar fi purtarea unor negocieri directe de pace cu Vladimir Putin.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/razboi-in-ucraina-ziua-1-753-trump-i-a-cerut-lui-zelenski-sa-se-duca-personal-la-moscova-pentru-a-negocia-pacea-cu-putin-21089251",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/10/trump-zelenski-profimedia.webp",
+    "data": "2026-12-13T05:42:12Z"
+  },
+  {
+    "titlu": "Atac armat la Viena: Patru răniți, inclusiv un polițist",
+    "rezumat": "Autoritățile austriece au declanșat o anchetă de amploare în urma unui incident violent petrecut la Viena. Un cetățean austriac în vârstă de 22 de ani a atacat mai trecători pe stradă, rănind patru persoane, printre care și un agent de poliție.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/incident-la-viena-trei-trecatori-si-un-politist-raniti_1004457.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/07/viena-austria-4365876.jpg",
+    "data": "2026-12-13T05:42:12Z"
+  },
+  {
     "titlu": "De ce cresc prețurile biletelor de avion la finalul rezervării",
     "rezumat": "Biletele de avion ieftine pot ajunge să coste mult mai mult la finalizarea achiziției. Taxele ascunse pentru bagaje, selectarea locurilor sau serviciile opționale umflă considerabil nota de plată.",
     "sursa": "Digi24",
@@ -6252,51 +6297,6 @@
     "regiune": "MD",
     "link": "https://bani.md/tinerii-din-moldova-se-indreapta-spre-meserii-tehnice-doi-din-trei-elevi-aleg-ingineria-industria-si-constructiile",
     "imagine": "https://bani.md/wp-content/uploads/2021/08/burse-elevi.jpg",
-    "data": "2026-12-12T07:42:34Z"
-  },
-  {
-    "titlu": "Cofondatorul Anthropic va dona acțiuni pentru milioane de copii americani",
-    "rezumat": "Tom Brown a anunțat că va oferi titluri din portofoliul său personal prin intermediul unor conturi speciale de investiții. Donația vizează aproape 20 de milioane de minori.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/sua/aproape-20-de-milioane-de-copii-americani-vor-primi-actiuni-de-la-unul-din-cofondatorii-anthropic-care-este-valoarea-donatiei-4076411",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOSUyRjI5JTJGMjk4MTY3MF8yOTgx/NjcwX0FudGhyb3BpY18tSW1hZ2luZS1j/dS1jYXJhY3Rlci1pbHVzdHJhdGl2Xy1G/b3RvLVByb2ZpbWVkaWEtMS5qcGcmdz0x/MjAwJmg9NjMwJnpjPTEmaGFzaD04NjBk/ZTZmYzc0NTgxNWU4ZGZiODUwMDc1Mzc5Yzg5Mg==.thumb.jpg",
-    "data": "2026-12-12T07:42:34Z"
-  },
-  {
-    "titlu": "Brigăzile de arbitri delegate pentru meciurile de sâmbătă din Superligă",
-    "rezumat": "Liga Profesionistă de Fotbal a anunțat oficial arbitrii și observatorii desemnați pentru partidele programate sâmbătă în etapa a 19-a. Printre acestea se numără și duelul echipei FCSB.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/arbitrii-partidelor-de-sambata-din-superliga-cine-a-fost-delegat-la-fcsb-sepsi-osk-1922401212202026120923049806",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23049806/1/arbitru-shutterstock.jpg?width=640",
-    "data": "2026-12-12T07:42:34Z"
-  },
-  {
-    "titlu": "Atac cibernetic la Wizz Air: Datele pasagerilor români, vizate",
-    "rezumat": "Compania aeriană își avertizează clienții despre un incident de securitate care a expus adresele de e-mail și parolele criptate. Reprezentanții recomandă schimbarea urgentă a parolelor.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/atac-cibernetic-la-wizz-air-sunt-afectate-inclusiv-conturile-pasagerilor-din-romania_1004328.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/06/wizz_air_76859485_17541500.jpg",
-    "data": "2026-12-12T07:42:34Z"
-  },
-  {
-    "titlu": "Explozii devastatoare la o fabrică de armament de lângă Belgrad",
-    "rezumat": "Deflagrații puternice au zguduit o fabrică din apropierea capitalei Serbiei în primele ore ale dimineții. Incidentul s-a soldat cu pagube materiale, case prăbușite și mai mulți răniți.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/457e3d1f44d03907/explozii-puternice-la-o-fabrica-de-armament-din-serbia-langa-belgrad-case-prabusite-si-mai-multe-persoane-ranite.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261212091232/b63ba9ed-d347-4f69-ae7e-5de77b7df638.png",
-    "data": "2026-12-12T07:42:34Z"
-  },
-  {
-    "titlu": "Deflagrații la o uzină de explozivi din Serbia și evacuări de urgență",
-    "rezumat": "O serie de explozii au avut loc la o fabrică din localitatea Barič, situată în apropierea Belgradului. Autoritățile au intervenit rapid, iar populația din zonele vecine a fost evacuată.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/explozii-puternice-la-o-fabrica-de-explozivi-de-langa-belgrad-cu-evacuari-masive-in-vecinatate/33918368.html",
-    "imagine": "https://gdb.rferl.org/d438dea9-08b9-4854-9e01-0dfaeca5ecb2_w1200_h630.jpg",
     "data": "2026-12-12T07:42:34Z"
   }
 ]
