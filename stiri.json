@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Trump anunță că va vizita Ucraina doar după instalarea păcii",
+    "rezumat": "Președintele american Donald Trump a declarat că va efectua o vizită în Ucraina abia după încetarea conflictului armat. Declarația a fost făcută în fața jurnaliștilor și difuzată de postul Fox News.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/trump-precizeaza-cand-va-veni-in-ucraina-dupa-ce-a-fost-invitat-de-zelenski-1922400113502026120223051443",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23051443/1/trump-declaratii-afara.jpg?width=640",
+    "data": "2026-12-13T00:12:29Z"
+  },
+  {
+    "titlu": "Alexandr Stoianoglo a preluat mandatul de bașcan al Găgăuziei",
+    "rezumat": "Alexandr Stoianoglo a fost învestit în funcția de bașcan al Găgăuziei. Premierul a exprimat deschidere pentru o colaborare instituțională cu noua conducere a autonomiei.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/alexandr-stoianoglo-investit-ca-bascan-al-gagauziei-premierul-anunta-deschidere-pentru-colaborare",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b1dd4b1deb9e_stoianoglo-bascan.webp",
+    "data": "2026-12-13T00:12:29Z"
+  },
+  {
+    "titlu": "Presa din Ungaria, entuziasmată după victoria clară la handbal cu România",
+    "rezumat": "Publicațiile maghiare au lăudat la unison evoluția echipei naționale după succesul categoric obținut în fața României la Cluj-Napoca. Selecționerul Vladimir Golovin s-a declarat mândru de potențialul demonstrat de jucătoarele sale.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/sport/reactii-in-presa-maghiara-dupa-meciul-de-handbal-ungaria-romania-o-adevarata-capodopera-23859029",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/ungaria.jpg",
+    "data": "2026-12-13T00:12:29Z"
+  },
+  {
     "titlu": "Trump acceptă invitația lui Zelenski în Ucraina, dar condiționează vizita de pace",
     "rezumat": "Donald Trump a declarat că este dispus să viziteze Ucraina, însă doar după ce Rusia și Ucraina vor semna un acord de pace. Anunțul a fost făcut la Casa Albă, la scurt timp după ce a primit o invitație oficială din partea președintelui Volodimir Zelenski.",
     "sursa": "Mediafax",
@@ -6270,33 +6297,6 @@
     "regiune": "MD",
     "link": "https://www.ziarulnational.md/lilia-dabija-la-15-ani-ai-retelei-femeilor-primare-contam-pe-implicarea-autoritatilor-locale-in-realizarea-reformelor",
     "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b1cd609712cf_6b1cd4db0968c_20261210-1ES_1539_0.webp",
-    "data": "2026-12-12T06:32:26Z"
-  },
-  {
-    "titlu": "Victorie categorică a Franței împotriva Țărilor de Jos la EHF EURO 2026",
-    "rezumat": "Reprezentativa Franței s-a impus cu scorul de 41-31 în fața formației din Țările de Jos. Meciul a contat pentru prima etapă din Grupa 2 principală a turneului.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/handbal/franta-a-rapus-tarile-de-jos-rezultatele-clasamentul-si-programul-grupei-2-din-faza-principala-a-ehf-euro-2026.html",
-    "imagine": "https://www.sport.ro/img/2026/12/11/214437/euro26w-netherlands-vs-france-em105757-em.webp?fm=jpg&q=80&fit=crop&crop=1020%2C573%2C0%2C0&w=1280",
-    "data": "2026-12-12T06:32:26Z"
-  },
-  {
-    "titlu": "Seria de explozii la fabrica de armament de lângă Belgrad",
-    "rezumat": "Mai multe detonări puternice au zguduit zona limitrofă a capitalei Serbiei. Incidentul a fost semnalat de presa locală și confirmat prin imagini video.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/update-explozii-puternice-zguduie-belgradul-in-urma-unui-incident-la-o-fabrica-de-armament-video-1922400412002026120823049803",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23049803/2/explozie.png?width=640",
-    "data": "2026-12-12T06:32:26Z"
-  },
-  {
-    "titlu": "Apel la evacuare în capitala Serbiei în urma unei explozii majore",
-    "rezumat": "Locuitorii din apropierea zonei afectate au fost îndemnați să se evacueze. Măsura a fost luată din cauza riscului ridicat de producere a unor noi deflagrații.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/serbia-explosion-belgrade-today-latest-baric-blast-b3101531.html",
-    "imagine": "https://static.independent.co.uk/2026/12/12/06/2308889345..?trim=0,1,0,1&width=1200&height=800&crop=1200:800",
     "data": "2026-12-12T06:32:26Z"
   }
 ]
