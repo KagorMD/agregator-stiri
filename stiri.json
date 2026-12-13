@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Nicușor Dan confirmă negocierile cu Germania pentru amplasarea de radare",
+    "rezumat": "Președintele Nicușor Dan a declarat că discuțiile purtate cu Germania și Polonia privind instalarea unor radare de mare distanță sunt de natură tehnică, fiind gestionate de ministerele de resort.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-confirma-discutiile-romaniei-cu-germania-pentru-a-instala-radare-care-detecteaza-amenintari-aeriene-4077665",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjExJTJGMzEyMjQ4M18zMTIy/NDgzX0JhemEtc2lzdGVtdWx1aS1kZS1h/cGFyYXJlLWFudGlyYWNoZXRhLUFlZ2lz/LUFzaG9yZS1BQU1EUy1kaW4tUG9sb25p/YS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1hYmI5YmQyOGI3MGIyYzc4OTg0ZjliYzRmZjRiM2EyMQ==.thumb.jpg",
+    "data": "2026-12-13T17:32:32Z"
+  },
+  {
+    "titlu": "UE își exprimă deschiderea spre o nouă etapă în relația cu Israelul",
+    "rezumat": "Șefa Comisiei Europene, Ursula von der Leyen, a purtat o discuție telefonică cu noul premier israelian, Gadi Eisenkot, pentru a-l felicita pentru preluarea mandatului.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/uniunea-europeana-este-pregatita-sa-relanseze-relatia-cu-israelul-dupa-plecarea-lui-netanyahu-mesajul-ursulei-von-der-leyen",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797182548342-9zorgalg5mb.webp",
+    "data": "2026-12-13T17:32:32Z"
+  },
+  {
+    "titlu": "Președintele României explică stadiul discuțiilor privind radarele germane",
+    "rezumat": "Nicușor Dan a precizat că negocierile referitoare la instalarea sistemelor radar din Germania implică în mod direct structurile militare și ministerele apărării din statele vizate.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/nicusor-dan-despre-radarele-germane-in-romania-ce-spune-presedintele-despre-negocieri.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/13/104204/nicusor-dan-07-dec-2026-11-presidency-ro.jpg?fm=jpg&q=80&fit=crop&crop=4000%2C2251%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-13T17:32:32Z"
+  },
+  {
+    "titlu": "Presa internațională analizează scrutinul contestat din regiunea transnistreană",
+    "rezumat": "Alegerile din stânga Nistrului, nerecunoscute de Chișinău, au atras atenția marilor instituții media internaționale, care au subliniat caracterul previzibil al rezultatului.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92588/schimbare-de-lider-fara-schimbare-de-directie-la-tiraspol-cum-reflecta-presa-internationala-alegerile-din-regiune",
+    "imagine": "https://storage.moldova1.md/images/e29431ab-a58a-4e34-9a0a-132054fff738.jpg",
+    "data": "2026-12-13T17:32:32Z"
+  },
+  {
+    "titlu": "Cristian Bușoi a depus jurământul ca ministru al Energiei la Cotroceni",
+    "rezumat": "Ceremonia de învestitură a noului ministru al Energiei, Cristian Bușoi, s-a desfășurat la Palatul Cotroceni, în prezența conducerii statului.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/cristian-busoi-a-depus-juramantul-de-investitura-ca-ministru-al-energiei-21089708",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/screenshot-2026-12-13-191115.png",
+    "data": "2026-12-13T17:32:32Z"
+  },
+  {
+    "titlu": "Ministrul israelian de Externe etichetează drept teroriști coloniștii violenti",
+    "rezumat": "Șeful diplomației israeliene i-a numit teroriști pe coloniștii implicați în acte de violență în Cisiordania și a respins acuzațiile de apartheid și genocid aduse statului israelian.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1e93a8888d-1797165992.jpg?resize=1920%2C1440",
+    "data": "2026-12-13T17:32:32Z"
+  },
+  {
+    "titlu": "Avarie la CET Progresu: ELCEN anunță oprirea temporară a instalației",
+    "rezumat": "O defecțiune la turbina cu abur a oprit temporar activitatea CET Progresu, afectând parțial alimentarea cu energie, în timp ce restul termocentralelor funcționează normal.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/elcen-cet-progresu-a-fost-oprita-ca-urmare-a-unei-avarii-la-turbina-cu-abur-manevrele-de-repornire-sunt-in-curs-va-reveni-treptat-in-parametrii-optimi-in-cursul-acestei-ser-1922402713362026121923052906",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23052906/2/936558694-1655592113247546-3491805984533806560-n.jpg?width=640",
+    "data": "2026-12-13T17:32:32Z"
+  },
+  {
+    "titlu": "Noi detalii de la Cotroceni despre radarele militare oferite de Germania",
+    "rezumat": "Președintele României a confirmat existența unor consultări tehnice cu partea germană pentru aducerea unor sisteme avansate de detecție aeriană pe teritoriul național.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/nicusor-dan-confirma-discutiile-cu-germania-privind-instalarea-de-radare-antibalistice-in-romania",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/Nicusor-Dan.jpg",
+    "data": "2026-12-13T17:32:32Z"
+  },
+  {
+    "titlu": "Cristina Gherasimov: Justiția are nevoie în continuare de procese stricte de vetting",
+    "rezumat": "Vicepremierul pentru Integrare Europeană a subliniat că autoritățile sunt nevoite să intervină legislativ, deoarece sistemul judecătoresc eșuează în a se curăța singur de problemele de integritate.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/video-gherasimov-am-sperat-ca-justitia-va-incepe-sa-se-autocurete-dar-mai-sunt-probleme-de-integritate",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/cristina-gherasimov.jpg",
+    "data": "2026-12-13T17:32:32Z"
+  },
+  {
     "titlu": "Guvernul amână din nou reformele esențiale din educație",
     "rezumat": "Proiectul ordonanței trenuleț prevede amânarea reformelor din educație până în 2028. Măsuri precum masa caldă pentru copii sau voucherele CES sunt din nou amânate.",
     "sursa": "Edupedu",
@@ -15,15 +96,6 @@
     "regiune": "MD",
     "link": "https://unimedia.info/ro/news/132d100692557899/video-imagini-virale-din-dubai-cum-se-desfasoara-cursele-de-camile-cu-roboti-jochei-controlati-de-la-distanta.html",
     "imagine": "https://media.unimedia.info/unimedia/20261213181252/e5d282759ed0f51b075c0e0fd8dc59bac3582b28df88472eaa56efa5083dc237.jpg",
-    "data": "2026-12-13T17:22:16Z"
-  },
-  {
-    "titlu": "România invită Portugalia în noul hub de securitate",
-    "rezumat": "Autoritățile române doresc implicarea Portugaliei în viitorul hub de securitate de la Marea Neagră. Inițiativa valorifică experiența maritimă a statului lusitan și parteneriatul militar bilateral.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/nicusor-dan-romania-a-invitat-portugalia-sa-participe-la-viitorul-hub-de-securita",
-    "imagine": "https://www.datocms-assets.com/43475/1781799902-nicusor-dan.jpeg?auto=format&fit=max&w=1200",
     "data": "2026-12-13T17:22:16Z"
   },
   {
@@ -6226,77 +6298,5 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
     "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0.10125%2C0%2C99.7975%2C100&w=1200",
     "data": "2026-12-12T19:32:26Z"
-  },
-  {
-    "titlu": "Cristiano Ronaldo a marcat golul 989 din carieră",
-    "rezumat": "Atacantul portughez a înscris pentru Al-Nassr în partida câștigată cu 2-1 împotriva celor de la Al-Shabab. Astfel, Ronaldo se apropie tot mai mult de borna istorică de 1.000 de goluri.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/arabia-saudita-cristiano-ronaldo-a-mai-facut-un-pas-spre-golul-1-000-a-marcat-in-al-nassr-al-shabab-2-1-golul-cu-numarul-989-1922402212092026122123051068",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23051068/1/cristiano-ronaldo-al-nassr-foto-x-actucr7.jpg?width=640",
-    "data": "2026-12-12T19:32:26Z"
-  },
-  {
-    "titlu": "Explozie devastatoare la o fabrică de armament din Serbia",
-    "rezumat": "O deflagrație masivă produsă la o uzină de explozibili din Serbia s-a soldat cu 11 morți și aproape 1.800 de răniți. Premierul sârb a descris situația drept una apocaliptică.",
-    "sursa": "BBC News",
-    "regiune": "INT",
-    "link": "https://www.bbc.com/news/videos/cwj3k6vd008jo",
-    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/9d87/live/cf54efb0-f651-11f1-8195-9b194497d3ab.jpg",
-    "data": "2026-12-12T19:32:26Z"
-  },
-  {
-    "titlu": "Poate mucegaiul din locuință să declanșeze episoade de psihoză?",
-    "rezumat": "Un incident violent din Washington a relansat dezbaterea privind legătura dintre expunerea la mucegai și apariția unor tulburări psihice grave. Pe rețelele sociale au apărut numeroase discuții despre o presupusă legătură directă între toxinele din locuințe și izbucnirile de furie extremă.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/poate-mucegaiul-din-locuinta-sa-provoace-psihoza-si-accese-de-furie-ce-spun-cercetatorii",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/mucegai.png",
-    "data": "2026-12-12T19:22:41Z"
-  },
-  {
-    "titlu": "România oferă sprijin medical victimelor exploziilor din Serbia",
-    "rezumat": "Ministrul Apărării, Radu Oprea, a anunțat că România este pregătită să trateze răniți din Serbia sau să îi transfere în alte spitale europene. Autoritățile au intensificat măsurile de precauție pentru a preveni eventuale acte de sabotaj pe plan intern.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/politic/ministrul-apararii-dupa-exploziile-din-serbia-putem-sa-transportam-in-alte-spitale-din-europa-daca-suntem-solicitati-ce-spune-radu-oprea-despre-riscul-unor-actiuni-de-sabotaj-in-r-23858936",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8176513-mediafax_foto-alexandru_nechez-1-scaled.jpg",
-    "data": "2026-12-12T19:22:41Z"
-  },
-  {
-    "titlu": "Detectoare de fum montate în zeci de locuințe din Soroca",
-    "rezumat": "Douăzeci de familii din satul Stoicani au primit detectoare de fum pentru prevenirea incendiilor în sezonul rece. Măsura vine în contextul în care localitatea s-a confruntat cu mai multe incidente similare în anul precedent.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92535/paza-buna-trece-primejdia-rea-detectoare-de-fum-instalate-la-20-de-familii-din-stoicani",
-    "imagine": "https://storage.moldova1.md/images/2a5b411a-5a76-4c31-9d21-c380a5a65312.jpg",
-    "data": "2026-12-12T19:22:41Z"
-  },
-  {
-    "titlu": "Ascensiunea diplomatică a fiicei liderului din Uzbekistan",
-    "rezumat": "Fiica președintelui autoritar din Uzbekistan câștigă tot mai mult teren pe scena internațională. Aceasta a avut întrevederi la nivel înalt cu lideri mondiali precum Donald Trump și Vladimir Putin.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/mapamond/trump-putin-si-papa-cum-fascineaza-printesa-mostenitoare-a-uzbekistanului-liderii-mondiali-4069439",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA3JTJGMzExNDc2Nl8zMTE0/NzY2X3Byb2ZpbWVkaWEtMTE1Njc5OTQ2/OS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD0zMWRlZDkxNGRkN2YxNjlmOTg5NjkwYjljNzBkMmM1NA==.thumb.jpg",
-    "data": "2026-12-12T19:22:41Z"
-  },
-  {
-    "titlu": "Investiții de 75 de milioane de euro în parcuri industriale din Oltenia",
-    "rezumat": "Opt parcuri industriale din județele Dolj și Gorj vor fi finanțate din fonduri europene. Proiectul include dezvoltarea Oltenia Business Park, care va deveni al doilea ca mărime din țară.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/opt-parcuri-industriale-dolj-gorj-finantare-europeana-21089212",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/lia-olguta-vasilescu-avertizeaza-ca-romanii-nu-si-mai-pot-plati-impozitele-ce-spune-despre-reforma-impozitarii-proprietatilor-asumata-prin-pnrr-scaled-1.jpg",
-    "data": "2026-12-12T19:22:41Z"
-  },
-  {
-    "titlu": "Regizorul Cristian Mungiu a primit cetățenia Republicii Moldova",
-    "rezumat": "Președinta Maia Sandu i-a acordat cetățenia moldovenească celebrului regizor Cristian Mungiu, dublu laureat la Cannes. Decizia vine în semn de recunoaștere, având în vedere că familia din partea mamei a regizorului provine din Cahul.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/cultura-media/presedinta-maia-sandu-i-a-acordat-regizorului-cristian-mungiu-cetatenia-republicii-moldova-1922404912192026121823050823",
-    "imagine": "https://i0.1616.ro/media/2/2701/33658/23050823/1/mungiu-cu-maia-sandu.jpg?width=640",
-    "data": "2026-12-12T19:22:41Z"
   }
 ]
