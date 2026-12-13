@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Papa Leon al XIV-lea va numi șapte noi cardinali",
+    "rezumat": "Suveranul Pontif a anunțat numirea primilor șapte cardinali din timpul mandatului său. Consistoriul va avea loc la Vatican, în perioada 22-25 februarie 2027.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/cultura-media/papa-leon-al-xiv-lea-anunta-numirea-a-sapte-noi-cardinali-primii-din-timpul-pontificatului-sau-1922404113302026121423052441",
+    "imagine": "https://i0.1616.ro/media/2/2701/33658/23052441/1/papa-vatican-media.jpg?width=640",
+    "data": "2026-12-13T12:52:35Z"
+  },
+  {
+    "titlu": "Noi reguli și evaluare digitală pentru olimpiada de lectură",
+    "rezumat": "Olimpiada Națională „Lectura ca abilitate de viață” vine cu noutăți pentru ediția 2027. Probele se pot desfășura și online, iar lucrările vor putea fi evaluate digital.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/regulament-nou-pentru-olimpiada-lectura-ca-abilitate-de-viata-olav-2027-probele-pot-fi-organizate-online-iar-lucrarile-pot-fi-evaluate-digital",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2024/06/dreamstime_s_9789574.jpg",
+    "data": "2026-12-13T12:52:35Z"
+  },
+  {
+    "titlu": "Promisiuni și tensiuni politice în noul guvern israelian",
+    "rezumat": "Executivul condus de Gadi Eisenkot anunță anchete privind eșecurile de securitate din 2023 și o nouă politică externă. Între timp, Benjamin Netanyahu amenință cu declanșarea unor noi proteste.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/noul-guvern-israelian-promite-anchete-si-schimbari-in-vreme-ce-netanyahu-ameninta-cu-noi-proteste/33918937.html",
+    "imagine": "https://gdb.rferl.org/6efc8927-f1ad-42b3-982f-d67de04c8489_cx0_cy12_cw0_w1200_h630.jpg",
+    "data": "2026-12-13T12:52:35Z"
+  },
+  {
+    "titlu": "De ce un cuplu a renunțat complet la cadourile de sărbători",
+    "rezumat": "Pornind de la o constrângere financiară din tinerețe, un cuplu a transformat neachiziționarea de cadouri într-o tradiție de peste 30 de ani. Ei susțin că această alegere le-a adus sărbători mai fericite și își exprimă afecțiunea prin alte metode.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/husband-wife-never-buy-holiday-gifts-2026-12",
+    "imagine": "https://i.insider.com/6b199ca4cc2b68f64e7320cb?width=640&format=jpeg",
+    "data": "2026-12-13T12:52:35Z"
+  },
+  {
+    "titlu": "Doliu național în Serbia după tragedia dintr-o fabrică",
+    "rezumat": "Serbia a decretat trei zile de doliu național, în urma exploziilor produse în apropiere de Belgrad. Bilanțul tragic a ajuns la 13 morți, iar alte peste 1.700 de persoane au fost rănite.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T141613Z_87152619_RC276PA2HNXM_RTRMADP_3_SERBIA-BLAST-1797164930.jpg?resize=1920%2C1440",
+    "data": "2026-12-13T12:52:35Z"
+  },
+  {
+    "titlu": "Banca Mondială finanțează proiecte de infrastructură în Uzbekistan",
+    "rezumat": "Instituția financiară internațională susține modernizarea sistemului de termoficare din orașul Chirchiq. De asemenea, fondurile sunt direcționate către extinderea accesului la educație preșcolară în comunitățile izolate.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/13/uzbekistan-upgrades-heating-and-widens-access-to-early-education-with-world-bank-support",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/85/35/1200x675_cmsv2_d3060e46-eaa2-58de-884e-d5451534d747-10028535.jpg",
+    "data": "2026-12-13T12:52:35Z"
+  },
+  {
+    "titlu": "Tehnicianul Ivaylo Petev, amenințat de mafia bulgară din cauza unui jucător",
+    "rezumat": "Fostul antrenor al Universității Craiova a fost contactat de interlopi din Bulgaria. Motivul este legat de o datorie de cinci milioane de euro a elevului său, Zdravko Dimitrov.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/fostul-antrenor-de-la-craiova-sunat-de-mafia-bulgara-din-cauza-datoriei-de-5-milioane-de-euro-a-lui-dimitrov-4659229",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDIzJTJGMTEl/MkYwNyUyRjE4MzQ1MTFfMTgzNDUxMV9S/b3RhcnUtc2ktSXZheWxvLVBldGV2LTQu/anBlZyZ3PTEyMDAmaD02MzAmemM9MSZo/YXNoPWVjZDA4NWJjMjhhZjkxMWUxZjNjNWYzZjc3MmQyYWUy.thumb.jpg",
+    "data": "2026-12-13T12:52:35Z"
+  },
+  {
+    "titlu": "Edil din Mureș, reținut după un conflict cu un polițist",
+    "rezumat": "Primarul orașului Miercurea Nirajului a fost plasat în arest preventiv pentru ultraj, fiind acuzat că a lovit un agent într-o secție de poliție. Conducerea UDMR a solicitat o anchetă obiectivă asupra acestui incident.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/stirile-zilei/un-primar-udmr-din-mures-a-fost-arestat-preventiv-dupa-ce-ar-fi-agresat-un-politist-23859155",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/https___www-gandul-ro_wp-content_uploads_2026_12_687032706_1586946773430597_7826622287510985733_n-1.webp",
+    "data": "2026-12-13T12:52:35Z"
+  },
+  {
+    "titlu": "Ministrul Justiției a discutat la Trieste despre drepturile românilor din Italia",
+    "rezumat": "Radu Marinescu s-a întâlnit cu consulul general al României pentru a analiza sprijinul acordat cetățenilor aflați în dificultate. Cei doi au abordat și modalități de consolidare a cooperării judiciare bilaterale.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/cum-vor-fi-sprijiniti-romanii-aflati-in-situatii-dificile-in-italia-discutiile-purtate-de-ministrul-justitiei-4077393",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
+    "data": "2026-12-13T12:52:35Z"
+  },
+  {
     "titlu": "România, printre țările europene cele mai afectate de virusul West Nile",
     "rezumat": "Autoritățile europene de sănătate publică arată că România se află printre statele cu cele mai multe cazuri de infecție cu virusul West Nile. Datele epidemiologice subliniază extinderea virusului și necesitatea unor măsuri stricte de supraveghere.",
     "sursa": "News.ro",
@@ -6217,86 +6298,5 @@
     "link": "https://www.sciencedaily.com/releases/2026/12/261209235655.htm",
     "imagine": "https://www.sciencedaily.com/images/1920/human-body-digestive-system-boost.webp",
     "data": "2026-12-12T14:32:23Z"
-  },
-  {
-    "titlu": "Maia Sandu critică dur strategia Rusiei în Ucraina",
-    "rezumat": "Președinta Republicii Moldova a condamnat acțiunile Moscovei de a transforma orașele ucrainene în zone de nelocuit. Aceasta a transmis condoleanțe familiilor victimelor și a reiterat sprijinul pentru populația afectată de conflict.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/bd4b0ea9a0958960/maia-sandu-condamna-planul-rusiei-vrea-sa-transforme-orasele-ucrainei-in-locuri-de-nelocuit-sa-faca-viata-infricosatoare.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261212151228/b7155fc8-9f07-42ea-8be9-9695e2dc80e9.png",
-    "data": "2026-12-12T14:32:23Z"
-  },
-  {
-    "titlu": "Autoritățile din Canada au elucidat cauza decesului lui Dudu Georgescu",
-    "rezumat": "La aproape trei săptămâni de la moartea fostului mare fotbalist român, anchetatorii canadieni au finalizat investigațiile. Aceștia au stabilit cu exactitate circumstanțele în care s-a produs tragicului eveniment.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/sport/fotbal/autoritatile-canadiene-au-incheiat-ancheta-in-cazul-lui-dudu-georgescu-care-e-cauza-mortii-fostului-mare-atacant-roman-4076813",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjIyJTJGMzA4MTU3Nl8zMDgx/NTc2X2R1ZHUtZ2Vvcmdlc2N1MS5qcGcm/dz0xMjAwJmg9NjMwJnpjPTEmaGFzaD1h/NzBlZTMyMTFjNWRhMmE0MTFiOThlNDgxNjg4YTk2Yw==.thumb.jpg",
-    "data": "2026-12-12T14:32:23Z"
-  },
-  {
-    "titlu": "Giorgia Meloni a blocat o reformă majoră a UE privind clima",
-    "rezumat": "Premierul Italiei a intervenit decisiv în discuțiile cu liderii României și Greciei împiedicând adoptarea reformei pieței carbonului. Gestul subliniază divergențele profunde din Uniunea Europeană privind politicile climatice.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/externe/meloni-a-blocat-o-reforma-majora-a-ue-dupa-discutii-de-ultim-moment-cu-liderii-romaniei-si-greciei-23858769",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/7973186-hepta_mediafax_foto-anadolu_agency_hepta-scaled.jpg",
-    "data": "2026-12-12T14:32:23Z"
-  },
-  {
-    "titlu": "România trimite o aeronavă Spartan cu echipaj SMURD în Serbia",
-    "rezumat": "Ministerul Apărării Naționale a pregătit o aeronavă specială pentru evacuarea medicală a răniților din Serbia. Aeronava este dotată cu echipament SMURD pentru transportul în siguranță spre spitale din țară și din Europa.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/romania-a-pregatit-o-aeronava-spartan-cu-echipaj-smurd-pentru-a-evacua-ranitii-din-serbia.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/12/141752/explozia-baric-gettyimages-2308900038.jpg?fm=jpg&q=80&fit=crop&crop=3240%2C1823%2C0%2C338&watermark=og&w=1280",
-    "data": "2026-12-12T14:32:23Z"
-  },
-  {
-    "titlu": "Gigi Becali a ratat o afacere de milioane de euro la FCSB",
-    "rezumat": "Un important jucător din lotul campioanei României a fost aproape de un transfer record în străinătate. Mutarea a căzut în ultimul moment, spre surprinderea finanțatorului echipei.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/gigi-becali-teapa-de-9-000-000-de-euro-iti-vine-sa-crezi.html",
-    "imagine": "https://www.sport.ro/img/2026/10/11/112529/gigi-becali-3.jpg?fm=jpg&q=80&fit=crop&crop=2560%2C1440%2C0%2C0&w=1280",
-    "data": "2026-12-12T14:32:23Z"
-  },
-  {
-    "titlu": "Tensiuni politice la nivel înalt în Martinica",
-    "rezumat": "Turneul de final de mandat al președintelui Emmanuel Macron s-a intersectat cu campania lui Jean-Luc Mélenchon în Martinica. Întrebat despre o posibilă întâlnire, liderul de la Palatul Elysée a avut o reacție rezervată.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/12/macrons-farewell-tour-and-melenchons-campaign-trail-collide-in-martinique",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/17/63/1200x675_cmsv2_2b347f29-eecb-5825-862c-ea97a1a01bdc-10031763.jpg",
-    "data": "2026-12-12T14:32:23Z"
-  },
-  {
-    "titlu": "Maia Sandu, mesaj de solidaritate cu Serbia după exploziile de lângă Belgrad",
-    "rezumat": "Președinta Republicii Moldova a transmis un mesaj de susținere poporului sârb în urma exploziilor de la fabrica din Barič. Ea și-a exprimat compasiunea față de familiile victimelor și salvatori.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/politica/maia-sandu-mesaj-de-solidaritate-cu-serbia-dupa-exploziile-devastatoare-de-la-baric",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/d9476887c5a4af556ad5b0840dc47100.jpg",
-    "data": "2026-12-12T14:22:04Z"
-  },
-  {
-    "titlu": "Valeriu Gheorghiță: Cea mai gravă dezinformare medicală a fost legată de infertilitate",
-    "rezumat": "Fostul coordonator al campaniei de vaccinare anti-COVID-19 susține că cel mai harmful mit din pandemie a fost cel conform căruia serurile ar provoca sterilitate.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/cea-mai-mare-dezinformare-din-domeniul-medical-este-in-opinia-medicului-valeriu-gheorghita-aceea-ca-vaccinul-ar-duce-la-infertilitate-1922400912562026121623050584",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23050584/1/dr-valeriu-gheorghita-1.jpg?width=640",
-    "data": "2026-12-12T14:22:04Z"
-  },
-  {
-    "titlu": "MApN a pregătit o aeronavă Spartan pentru transportul răniților din Serbia",
-    "rezumat": "Ministrul Apărării a anunțat mobilizarea unei aeronave cu echipaj SMURD, pregătită să transfere răniții din Serbia la spitale din România sau Europa, în urma exploziei recente.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/armata-romana/serbia-aeronava-spartan-transport-raniti-2053227",
-    "imagine": "https://s2.ziareromania.ro/?mmid=1ff6456aa1da065a00",
-    "data": "2026-12-12T14:22:04Z"
   }
 ]
