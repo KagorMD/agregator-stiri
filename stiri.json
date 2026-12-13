@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Guvernul se reunește miercuri în ședință ordinară",
+    "rezumat": "Cabinetul de miniștri se va întruni mâine, 14 decembrie, într-o nouă ședință condusă de prim-ministrul Vasile Tofan. Pe ordinea de zi figurează mai multe proiecte de lege și hotărâri guvernamentale.",
+    "sursa": "Știri.md",
+    "regiune": "MD",
+    "link": "https://stiri.md/article/social/sedinta-guvernului-din-14-decembrie-proiectele-de-pe-ordinea-de-zi",
+    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/909e3fae50a04e82495d4be947098c7a.jpg",
+    "data": "2026-12-13T16:42:25Z"
+  },
+  {
+    "titlu": "Măsuri sporite de securitate la fabricile de armament",
+    "rezumat": "Nicușor Dan anunță că măsurile de securitate din fabricile de armament din România au fost consolidate. Decizia vine în urma exploziilor recente înregistrate în Serbia.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/nicusor-dan-securitatea-fabricilor-de-armament-din-romania-21089697",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/screenshot-2026-12-13-at-18-23-19.png",
+    "data": "2026-12-13T16:42:25Z"
+  },
+  {
+    "titlu": "Avertisment privind riscul unor explozii la fabricile de armament",
+    "rezumat": "Fostul ministru al Apărării, Radu Miruță, avertizează că incidente similare celor din Serbia se pot produce și în România. Acesta susține că paza obiectivelor strategice ar trebui asigurată de Armată.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/radu-miruta/mapn-paza-fabrici-explozii-2053395",
+    "imagine": "https://s1.ziareromania.ro/?mmid=f7ec256b35f58603f3",
+    "data": "2026-12-13T16:42:25Z"
+  },
+  {
+    "titlu": "Șase soldați columbieni uciși într-un atac armat",
+    "rezumat": "Șase militari au murit în urma unui atac comis în apropierea graniței cu Venezuela. Președintele Abelardo de la Espriella a promis că vinovații vor fi găsiți și pedepsiți.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261210__E22N3KE__v1__HighRes__ColombiaPoliticsConflictAttack-1797171014_881b79-1797173197.jpg?resize=1200%2C630&quality=80",
+    "data": "2026-12-13T16:42:25Z"
+  },
+  {
+    "titlu": "Marius Șumudică, demis de la CFR Cluj",
+    "rezumat": "Problemele financiare și recentele sancțiuni primite în clasament au dus la despărțirea dintre CFR Cluj și antrenorul Marius Șumudică. Clubul din Gruia traversează o perioadă extrem de dificilă.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/marius-sumudica-out-de-la-cfr-cluj.html",
+    "imagine": "https://www.sport.ro/img/2026/09/12/181552/sumudica.jpg?fm=jpg&q=80&fit=crop&crop=4876%2C2743%2C0%2C406&w=1280",
+    "data": "2026-12-13T16:42:25Z"
+  },
+  {
+    "titlu": "Riscurile traseelor montane planificate cu ajutorul inteligenței artificiale",
+    "rezumat": "Salvamontiștii din întreaga lume intervin tot mai des pentru a salva turiști rătăciți din cauza indicațiilor greșite date de chatboturi. Experții recomandă consultarea unor surse umane specializate.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/pericolul-traseelor-montane-planificate-cu-ai-de-2578742.html",
+    "imagine": "https://cdn.adh.reperio.news/image-c/ce5c203f-7e31-48b7-84aa-9ddbc1a51e28/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-13T16:42:25Z"
+  },
+  {
+    "titlu": "Vladimir Putin va participa online la summitul G20",
+    "rezumat": "Liderul de la Kremlin va lua parte prin videoconferință la summitul G20 organizat la Miami. În replică, Volodimir Zelenski a subliniat importanța de a nu uita cine este adevăratul agresor.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/putin-va-participa-prin-zoom-la-summitul-g20-de-la-miami-zelenski-nu-trebuie-sa-u",
+    "imagine": "https://www.datocms-assets.com/43475/1785773111-zelenski-si-putin.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-13T16:42:25Z"
+  },
+  {
+    "titlu": "Investiție de succes în pomicultură inițiată de o tânără familie",
+    "rezumat": "Tot mai mulți tineri aleg să dezvolte afaceri în agricultură, mizând pe muncă și implicare. O tânără de 25 de ani și soțul ei au reușit să pună pe picioare o livadă profitabilă de meri și pruni.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92585/curaj-si-ambitie-pentru-afacere-de-succes-exemplul-unei-tinere-care-impreuna-cu-sotul-ei-investeste-in-pomicultura",
+    "imagine": "https://storage.moldova1.md/images/b5330873-90d3-4867-a41c-a0beb29376fc.jpg",
+    "data": "2026-12-13T16:42:25Z"
+  },
+  {
     "titlu": "Comunitatea islamică din Milwaukee își plânge victimele",
     "rezumat": "Un centru islamic din Milwaukee este în stare de șoc după un atac armat mortal. Fratele mai mare al victimei a transmis un mesaj emoționant în memora acestuia.",
     "sursa": "CBS News World",
@@ -6226,77 +6298,5 @@
     "link": "https://www.euronews.com/2026/12/12/footage-shows-huge-fireball-at-serbian-explosives-factory",
     "imagine": "https://images.euronews.com/articles/stories/10/03/20/29/1200x675_cmsv2_98d3e4fc-334e-5986-92d6-40077b5acce4-10032029.jpg",
     "data": "2026-12-12T18:42:31Z"
-  },
-  {
-    "titlu": "Accident grav în județul Bihor: un mort și patru răniți",
-    "rezumat": "Un accident rutier în care au fost implicate trei autoturisme s-a produs sâmbătă pe un drum din Bihor. Un bărbat a murit, iar alte patru persoane au fost rănite.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/accident-rutier-in-judetul-bihor-un-barbat-a-murit-iar-alte-patru-persoane-ranite.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/07/144047/politie.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-12T18:42:31Z"
-  },
-  {
-    "titlu": "Cel mai mare parc eolian plutitor din lume a primit undă verde",
-    "rezumat": "Proiectul eolian offshore Ossian, cu o capacitate de 3,6 GW în Marea Nordului, a primit aprobarea guvernului scoțian. Aceasta reprezintă cea mai mare investiție de acest gen aprobată până în prezent.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/cel-mai-mare-parc-eolian-plutitor-din-lume-de-3-600-mw-a-fost-avizat-este-in-europa_1004443.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/eolian-flotant.webp",
-    "data": "2026-12-12T18:42:31Z"
-  },
-  {
-    "titlu": "Doliu național în Serbia după explozia devastatoare de la fabrică",
-    "rezumat": "Autoritățile din Serbia au instituit trei zile de doliu național în urma deflagrației violente de la fabrica de explozibili de lângă Belgrad. Tragedia s-a soldat cu 11 victime fatale.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/serbia-trei-zile-de-doliu-national-dupa-deflagratia-produsa-la-o-fabrica-de-explozibili-soldata-cu-11-morti",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797100464898-3440a823slm.jpg",
-    "data": "2026-12-12T18:42:31Z"
-  },
-  {
-    "titlu": "Boston Celtics a câștigat în premieră Cupa NBA",
-    "rezumat": "Formația Boston Celtics s-a impus cu 94-84 în fața celor de la San Antonio Spurs, în finala de la Indianapolis. Astfel, echipa din Boston și-a adjudecat în premieră trofeul pus în joc în liga nord-americană de baschet.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92518/boston-celtics-au-cucerit-nba-cup",
-    "imagine": "https://storage.moldova1.md/images/ecfb811e-b8f4-452d-b747-2aabbe134da0.jpg",
-    "data": "2026-12-12T18:32:14Z"
-  },
-  {
-    "titlu": "Urmărire ca în filme pe străzile Capitalei: un șofer fără permis a lovit un autobuz",
-    "rezumat": "Un tânăr de 26 de ani, care nu poseda permis de conducere, a fugit de polițiști prin traficul din București. Urmărirea s-a soldat cu producerea unui accident în care a fost avariat un autobuz.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/eveniment/filmul-unei-curse-nebune-pe-strazile-din-capitala-un-hot-fara-permis-a-fugit-de-politie-si-a-lovit-un-autobuz-675386.html",
-    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/12/h47xGJiQYCo_3O.jpg",
-    "data": "2026-12-12T18:32:14Z"
-  },
-  {
-    "titlu": "Premierul Vasile Tofan: Numirea noului ministru al Apărării nu trebuie grăbită",
-    "rezumat": "Premierul Vasile Tofan a declarat că funcția de ministru al Apărării este extrem de importantă. Din acest motiv, desemnarea unui nou conducător la cârma instituției se va face cu maximă atenție, fără grabă.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/politica/tofan-despre-desemnarea-noului-ministru-al-apararii-nu-vrem-sa-ne-grabim",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/bc4345de0cbd24edecca9409d3a94fcd.jpg",
-    "data": "2026-12-12T18:32:14Z"
-  },
-  {
-    "titlu": "Proteste masive în Lisabona și Roma din cauza crizei locuințelor",
-    "rezumat": "mii de oameni au ieșit în stradă în orașe precum Porto, Coimbra și Lisabona pentru a protesta față de costul ridicat al vieții și criza imobiliară. Manifestații similare au avut loc și în capitala Italiei, la Roma.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/12/lisbon-and-rome-see-mass-protests-over-housing-crisis-and-soaring-living-costs",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/17/25/1200x675_cmsv2_d765ac14-6b75-5a0a-b5e2-a27e1e419994-10031725.jpg",
-    "data": "2026-12-12T18:32:14Z"
-  },
-  {
-    "titlu": "Un tânăr de 22 de ani a fost împușcat mortal de polițiști la Viena",
-    "rezumat": "Poliția austriacă a împușcat mortal un bărbat în vârstă de 22 de ani, după ce acesta a atacat și rănit mai multe persoane în Viena. Patru oameni au căzut victimă agresiunii înainte ca forțele de ordine să intervină.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/un-tanar-de-22-de-ani-a-fost-impuscat-mortal-de-politie-dupa-ce-a-atacat-mai-multi-oameni-la-viena-4076969",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEyJTJGMzEyNDIwNF8zMTI0/MjA0X3Byb2ZpbWVkaWEtMDE1MjQ0ODQ4/My5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD0zNjRlYWRmOGY3OTk5M2Y5ODY0MWQ2MzhiZWZjYTdiZA==.thumb.jpg",
-    "data": "2026-12-12T18:32:14Z"
   }
 ]
