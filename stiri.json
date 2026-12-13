@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Alegeri prezidențiale în stânga Nistrului",
+    "rezumat": "În regiunea transnistreană au loc alegeri pentru conducerea administrației de la Tiraspol, la care participă doi candidați. Scrutinul marchează sfârșitul celui de-al doilea mandat al lui Vadim Krasnoselski.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/regimul-de-la-tiraspol-organizeaza-asa-zise-alegeri-prezidentiale",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797149282747-npk88nn4thp.jpeg",
+    "data": "2026-12-13T08:32:36Z"
+  },
+  {
+    "titlu": "Rosie O’Donnell s-a întors în America",
+    "rezumat": "Fosta prezentatoare TV în vârstă de 64 de ani a revenit definitiv în Statele Unite. Ea locuise o perioadă în Irlanda, decizie luată inițial în urma rezultatului alegerilor prezidențiale.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/entertainment/rosie-o-donnell-s-a-intors-in-sua-dupa-ce-se-stabilise-in-irlanda-din-cauza-realegerii-lui-trump-1922402613242026121023051948",
+    "imagine": "https://i0.1616.ro/media/2/2701/33647/23051948/1/rosieo.jpg?width=640",
+    "data": "2026-12-13T08:32:36Z"
+  },
+  {
+    "titlu": "Cod galben și portocaliu de viscol în România",
+    "rezumat": "Administrația Națională de Meteorologie a emis avertizări de vreme severă pentru mai multe regiuni din țară. Fenomenele vizate includ ninsori abundente, polei și viscol.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/vremea/romania-sub-asediul-iernii-cod-galben-si-portocaliu-de-ninsori-polei-si-viscol-in-mai-multe-zone-din-tara-675410.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F13%2F675410%2Fshutterstock-2500703985-bd57f1a1.jpg&w=1200&h=630&c=1",
+    "data": "2026-12-13T08:32:36Z"
+  },
+  {
+    "titlu": "Scrutin nerecunoscut de Chișinău în stânga Nistrului",
+    "rezumat": "Locuitorii din regiunea transnistreană își aleg astăzi liderul dintre doi candidați: Vitali Neagu și Vadim Cravciuc. Procesul electoral nu este recunoscut de autoritățile constituționale.",
+    "sursa": "Știri.md",
+    "regiune": "MD",
+    "link": "https://stiri.md/article/politica/regiunea-transnistreana-isi-alege-astazi-liderul-scrutinul-nerecunoscut-de-chisinau",
+    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/f6e7afabec25999082c67120e588c09c.jpg",
+    "data": "2026-12-13T08:32:36Z"
+  },
+  {
+    "titlu": "Vot pentru un nou lider la Tiraspol",
+    "rezumat": "Alegătorii din regiunea transnistreană sunt chemați la urne pentru a desemna un successor al lui Vadim Krasnoselski. În cursa electorală au rămas doi candidați, într-un scrutin ignorat de Chișinău.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92549/alegeri-cu-rezultat-previzibil-in-regiunea-transnistreana-vitali-neagu-si-vadim-cravciuc-candidatii-la-sefia-regiunii",
+    "imagine": "https://storage.moldova1.md/images/a089b5a7-37d5-4efd-87c0-329197183f3b.jpg",
+    "data": "2026-12-13T08:32:36Z"
+  },
+  {
+    "titlu": "Rețetă biologică descifrată pentru un medicament anti-cancer",
+    "rezumat": "Cercetătorii au reușit să reproducă în plante de tutun procesul biologic de sinteză a unui tratament vital împotriva cancerului. Această descoperire ar putea reduce semnificativ costurile de producție ale medicamentului.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/tobacco-plants-leaves-sunshine.webp",
+    "data": "2026-12-13T08:32:36Z"
+  },
+  {
+    "titlu": "A murit actorul și cascadorul Al Leong",
+    "rezumat": "Cunoscutul artist din producții celebre precum „Die Hard” s-a stins din viață la vârsta de 74 de ani. Anunțul decesului a fost făcut în California.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/muzica-si-filme/al-leong-celebrul-actor-din-die-hard-si-lethal-weapon-a-murit-la-varsta-de-74-de-ani-19291282",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/al-leong-scaled.jpg",
+    "data": "2026-12-13T08:32:36Z"
+  },
+  {
+    "titlu": "Înfrângere dură a naționalei de handbal cu Ungaria",
+    "rezumat": "Reprezentativa României a pierdut categoric meciul disputat la Cluj-Napoca în cadrul Campionatului European. Scorul final al partidei a fost de 19-34 în favoarea formației maghiare.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/handbal/a-spus-o-in-direct-dupa-infrangerea-usturatoare-cu-ungaria-nu-mi-s-a-parut-in-niciun-moment-ca-jucam-in-romania.html",
+    "imagine": "https://www.sport.ro/img/2026/12/13/082403/ungaria-romania-ehf-euro-2026-12122026.jpeg?fm=jpg&q=80&fit=crop&crop=4218%2C2373%2C0%2C0&w=1280",
+    "data": "2026-12-13T08:32:36Z"
+  },
+  {
+    "titlu": "Doliu în Serbia și fonduri PNRR blocate pentru România",
+    "rezumat": "Serbia a decretat trei zile de doliu național, în timp ce România se confruntă cu suspendarea unor fonduri europene semnificative. Pe lista evenimentelor recente se află și atacuri cibernetice asupra unor companii aeriene.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/pe-scurt-trei-zile-de-doliu-national-in-serbia-romania-are-suspendate-217-miliard",
+    "imagine": "https://www.datocms-assets.com/43475/1797098504-digest-poza-main.png?auto=format&fit=max&w=1200",
+    "data": "2026-12-13T08:32:36Z"
+  },
+  {
     "titlu": "Anchetă preluată de procurorii anti-mafia după exploziile din Serbia",
     "rezumat": "Procurorii anti-mafia au preluat ancheta privind exploziile de la fabrica de armament de lângă Belgrad, soldate cu morți și numeroși răniți. Serbia a decretat doliu național și a convocat Consiliul Național de Securitate.",
     "sursa": "Deschide.md",
@@ -6217,86 +6298,5 @@
     "link": "https://stirileprotv.ro/stiri/actualitate/o-femeie-din-vietnam-a-atras-atentia-autoritatilor-pe-aeroportul-otopeni-ce-ascundea-printre-cafea-si-scutece.html",
     "imagine": "https://stirileprotv.ro/img/2019/05/05/210000/62043208.jpg?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
     "data": "2026-12-12T10:12:14Z"
-  },
-  {
-    "titlu": "Controverse privind testul antidrog în cazul tragicului accident de la Trebujeni",
-    "rezumat": "Procuratura Generală a confirmat că rezultatul testului antidrog pentru șoferul BMW-ului implicat în accidentul mortal de la Orhei a fost negativ. Totuși, autoritățile continuă verificările privind circumstanțele testării.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/social/accidentul-de-la-trebujeni-procuratura-generala-nu-stie-cine-si-cand-l-a-testat-pe-soferul-bmw-ului-la-droguri",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/874744a938fb893ee3b901d13c640548.jpg",
-    "data": "2026-12-12T10:12:14Z"
-  },
-  {
-    "titlu": "Horoscopul zilei: Predicții astrologice și evenimente actuale",
-    "rezumat": "Consultă horoscopul zilnic și cele mai recente știri din politică, economie, monden și sport. Portalul oferă actualizări constante pentru publicul din Republica Moldova.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/horoscopul-zilei-12122026",
-    "imagine": "https://www.ziarulnational.md/getimages/1024x1024x2/large/6b1d18ca3a6ce_horoscop_3.webp",
-    "data": "2026-12-12T10:12:14Z"
-  },
-  {
-    "titlu": "Povestea din spatele celor mai cunoscute șlagăre interpretate de Ducu Bertzi",
-    "rezumat": "Artistul Ducu Bertzi a dezvăluit în cadrul unui podcast detalii inedite despre geneza pieselor sale celebre. Acesta a povestit cum au prins viață melodii care au definit generații întregi.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/cum-s-au-nascut-slagarele-lui-ducu-bertzi-21088741",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/screenshot-2026-12-12-120456.png",
-    "data": "2026-12-12T10:12:14Z"
-  },
-  {
-    "titlu": "Contrabandă cu țigăni zădărnicită pe Aeroportul Internațional Otopeni",
-    "rezumat": "În urma unui control de rutină bazat pe analiză de risc, inspectorii vamali și polițiștii de frontieră au depistat peste 15.000 de țigări nedeclarate. Bagajele suspecte aparțineau unei pasagere sosite din Istanbul.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/peste-15000-de-tigari-descoperite-pe-aeroportul-2578508.html",
-    "imagine": "https://cdn.adh.reperio.news/image-3/3e6ca512-49d5-420c-8a99-b3e0bb5a170c/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-12T10:12:14Z"
-  },
-  {
-    "titlu": "Terenuri din Chișinău vândute cu peste 200 de milioane de lei",
-    "rezumat": "Primăria Chișinău va încasa circa 208 milioane de lei după ce 12 din cele 15 terenuri scoase la licitație au fost adjudecate. Cel mai scump lot, situat pe strada Nicolae Sulac, s-a vândut cu 80 de milioane de lei.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/licitatie-funciara-la-chisinau-12-terenuri-vandute-cu-208-milioane-de-lei",
-    "imagine": "https://realitatea.md/wp-content/uploads/2024/07/ciocan-licitatie.jpg",
-    "data": "2026-12-12T10:02:09Z"
-  },
-  {
-    "titlu": "Summitul eșuat din decembrie și culisele negocierilor politice",
-    "rezumat": "Corespondentul politic Jorge Liboreiro analizează evenimentele dramatice care au dus la eșuarea mult-mediatizatului acord bugetar din decembrie. Newsletterul explorează tensiunile din culisele summitului.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/12/off-the-record-the-bloody-december-summit-that-never-was",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/07/83/1200x675_cmsv2_b425ca62-3404-52f6-b12d-b5d07fc6a85c-10030783.jpg",
-    "data": "2026-12-12T10:02:09Z"
-  },
-  {
-    "titlu": "Defrișările din Indonezija au amplificat efectele fenomenei El Niño",
-    "rezumat": "Ani de desecare a turbăriilor din Indonezija pentru crearea de plantații au creat condițiile ideale pentru dezastre ecologice. Fenomenul El Niño a intensificat considerabil valul de ceață toxică din Asia de Sud-Est.",
-    "sursa": "Inside Climate News",
-    "regiune": "INT",
-    "link": "https://insideclimatenews.org/news/12122026/southeast-asia-el-nino-haze",
-    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2299893480.jpg",
-    "data": "2026-12-12T10:02:09Z"
-  },
-  {
-    "titlu": "Celebrele gravuri ale lui Hokusai, vândute pe o sumă record la Paris",
-    "rezumat": "Gravura „Marele Val de la Kanagawa” de Hokusai a fost adjudecată pentru 2,7 milioane de euro în cadrul unei licitații organizate la Paris. Suma reprezintă un record pentru această operă a artistului japonez.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/celebra-gravura-marele-val-de-la-kanagawa-a-artistului-japonez-hokusai-a-fost-vanduta-la-o-licitatie-organizata-la-paris-pentru-o-suma-record_1004358.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Katsushika_Hokusai_-_The_Great_Wave_off_the_Coast_of_Kanagawa_LCCN2008660568.jpg",
-    "data": "2026-12-12T10:02:09Z"
-  },
-  {
-    "titlu": "Sportivul Nicu Colța, întâmpinat cu entuziasm după aurul mondial",
-    "rezumat": "Nicu Colța a fost întâmpinat cu flori și aplauze pe aeroport, după ce a cucerit medalia de aur la Campionatul Mondial de powerlifting din SUA. Sportivul a declarat că competiția i-a cerut o autodepășire semnificativă.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/6738fe4ff6db19a0/foto-video-am-vrut-sa-scriu-istorie-nicu-colta-intampinat-cu-flori-si-aplauze-la-aeroport-dupa-ce-a-cucerit-aurul-la-campionatul-mondial-de-powerlifting-din-sua.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261212091224/154cb9b43448eee356c1c24c36bc9163844deb97d5c1bc7ed1edcea73c8b1df0.png",
-    "data": "2026-12-12T10:02:09Z"
   }
 ]
