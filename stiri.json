@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Australia cere control uman în fața creșterii atacurilor cibernetice bazate pe AI",
+    "rezumat": "Premierul australian solicită intervenție umană pe fondul intensificării atacurilor cibernetice. Opoziția susține că țara se află sub un asediu digital după ce datele a milioane de cetățeni au fost expuse.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-13T230653Z_219691367_RC257PAZLYEQ_RTRMADP_3_AUSTRALIA-CYBER-1797209382.jpg?resize=1920%2C1440",
+    "data": "2026-12-14T04:12:06Z"
+  },
+  {
+    "titlu": "Camera Deputaților dezbate două moțiuni simple împotriva miniștrilor Apărării și Agriculturii",
+    "rezumat": "Deputații dezbat luni două moțiuni simple depuse împotriva miniștrilor Apărării și Agriculturii. Votul final în plen este programat pentru ședința de miercuri.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/camera-deputatilor-dezbate-luni-doua-motiuni-simple-impotriva-ministrului-apararii-si-impotriva-ministrului-agriculturii-votul-in-sedinta-de-plen-de-miercuri-1922400014002026120623053107",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23053107/1/plen.jpg?width=640",
+    "data": "2026-12-14T04:12:06Z"
+  },
+  {
+    "titlu": "Cel puțin 39 de morți în provincia chineză Gansu în urma unui cutremur puternic",
+    "rezumat": "Un seism violent a provocat moartea a cel puțin 39 de persoane în China. Autoritățile locale avertizează că pot urma replici puternice și îndeamnă populația la prudență.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/29/73/1200x675_cmsv2_0fd5f8eb-a567-5aab-a256-b05fc47cd25a-10032973.jpg",
+    "data": "2026-12-14T04:12:06Z"
+  },
+  {
+    "titlu": "De ce are nevoie Europa și de cipuri obișnuite, nu doar pentru AI",
+    "rezumat": "Inițiativa Chips Act 2.0 aduce în discuție importanța semiconductorilor esențiali pentru mașini, fabrici și rețele energetice. Experții analizează și potențialul de contribuție al României în acest sector.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/chips-act-2-0-si-semiconductorii-obisnuiti-de-ce-europa-nu-are-nevoie-doar-de-cipuri-pentru-ai",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Chips_Act_2_0_semiconductori.jpg",
+    "data": "2026-12-14T04:12:06Z"
+  },
+  {
     "titlu": "Seism puternic în China: Cel puțin 39 de morți și zeci de dispăruți",
     "rezumat": "Un cutremur cu magnitudinea 5,8 a lovit nord-vestul Chinei, provocând moartea a cel puțin 39 de persoane. Operațiunile de salvare sunt îngreunate de ninsori și temperaturi scăzute.",
     "sursa": "Mediafax",
@@ -6261,42 +6297,6 @@
     "regiune": "RO",
     "link": "https://observatornews.ro/economic/ce-poti-cumpara-cu-10-lei-de-la-targul-de-craciun-din-cluj-nu-toata-lumea-are-buget-675402.html",
     "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/13/fsjXDNiTPFS_3O.jpg",
-    "data": "2026-12-13T07:32:10Z"
-  },
-  {
-    "titlu": "Îngrijorări privind poluarea Dunării după explozia din Serbia",
-    "rezumat": "O explozie urmată de un incendiu la o fabrică de explozibili din Serbia ridică temeri legate de mediu. Specialiștii avertizează că substanțele chimice ar putea afecta solul, aerul și apele din regiune.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/cat-de-mare-este-pericolul-pentru-dunare-dupa-2578630.html",
-    "imagine": "https://cdn.adh.reperio.news/image-e/eb8b38b0-3ee5-42be-a104-23175997fe52/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-13T07:32:10Z"
-  },
-  {
-    "titlu": "Noi alegeri nerecunoscute organizate la Tiraspol",
-    "rezumat": "Autoritățile separatiste de la Tiraspol organizează un nou scrutin considerat ilegal. Sute de mii de alegători sunt așteptați la urne în cadrul votului monitorizat de la distanță de Chișinău.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/b3aca4a63e38b82f/video-un-nou-scrutin-ilegal-la-tiraspol-vicepremier-oamenii-din-regiunea-transnistreana-nu-mai-accepta-povesti.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261213091220/c4746a48-292a-4ac8-97cb-4a82955c99cd.jpg",
-    "data": "2026-12-13T07:32:10Z"
-  },
-  {
-    "titlu": "Caravana „Educație la Înălțime” pornește în 2027",
-    "rezumat": "Asociația Însemne a lansat proiectul care aduce lecții filmate cu drona din toate județele țării. Inițiativa își propune să completeze lipsa cadrelor didactice prin metode moderne de predare.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/lectii-live-filmate-cu-drona-din-toate-cele-41-de-judete-proiectul-educatie-la-inaltime-porneste-in-2027-o-caravana-nationala-ministrul-sorin-costreie-astfel-de-lectii-pot-suplini-lipsa-profesoril",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/Educatie-la-Inaltime-UNESCO.jpg",
-    "data": "2026-12-13T07:32:10Z"
-  },
-  {
-    "titlu": "Gala aniversară a Teatrului „George Ciprian” din Buzău",
-    "rezumat": "Teatrul „George Ciprian” a împlinit 30 de ani de activitate printr-o gală festivă. La eveniment au participat numeroase personalități din lumea teatrului și a filmului românesc.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/cultura-media/magda-catone-adriana-trandafir-adrian-paduraru-si-matei-visniec-la-buzau-la-gala-aniversara-a-teatrului-george-ciprian-foto-1922402413192026120923051874",
-    "imagine": "https://i0.1616.ro/media/2/2701/33658/23051874/1/t1.jpg?width=640",
     "data": "2026-12-13T07:32:10Z"
   }
 ]
