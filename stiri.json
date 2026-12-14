@@ -1,20 +1,119 @@
 [
   {
+    "titlu": "Nigeria, a doua cea mai afectată țară de conflicte în 2026",
+    "rezumat": "Cea mai populată țară din Africa a înregistrat peste 7.600 de incidente violente în decurs de un an. Această cifră marchează o creștere de 10,6% față de perioada anterioară.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/14/nigeria-second-deadliest-conflict-hit-country-after-ukraine-in-2026-monitor-says",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/36/27/1200x675_cmsv2_33311146-2e18-5bf5-8114-56b365514d39-10033627.jpg",
+    "data": "2026-12-14T10:32:16Z"
+  },
+  {
+    "titlu": "Parlamentul dezbate luni două moțiuni simple împotriva miniștrilor",
+    "rezumat": "Deputații analizează moțiunile simple depuse împotriva șefilor de la Apărare și Agricultură. Votul final asupra celor două inițiative va fi dat miercuri.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/parlamentul-dezbate-luni-doua-motiuni-simple-impotriva-ministrilor-de-la-aparare-si-agricultura-cand-are-loc-votul-final-23859475",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2025/04/8014374-mediafax_foto-andreea_alexandru-2-scaled-e1796810992816.jpg",
+    "data": "2026-12-14T10:32:16Z"
+  },
+  {
+    "titlu": "Tânără de 24 de ani, spitalizată după o căzătură în Capitală",
+    "rezumat": "O persoană a fost găsită căzută la pământ pe o stradă din sectorul Râșcani. Autoritățile au fost sesizate în dimineața zilei de luni.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/incidente/o-tanara-de-24-de-ani-spitalizata-dupa-ce-a-cazut-de-la-inaltime-in-capitala",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/c88f4bf1e2b1b2627a8c4d211bc135ff.jpg",
+    "data": "2026-12-14T10:32:16Z"
+  },
+  {
+    "titlu": "Dezbatere publică la București despre prevenirea hărțuirii școlare",
+    "rezumat": "Profesori, părinți și consilieri sunt invitați la un eveniment dedicat combaterii cyberbullyingului. Întâlnirea își propune să ofere soluții practice pentru elevi.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/azi-de-la-ora-1700-intalnire-pentru-profesori-consilieri-scolari-si-parinti-la-bucuresti-pe-tema-prevenirii-cyberbullyingului-cum-ii-invatam-pe-elevi-sa-intervina-atunci-cand-sunt-martori-la-ha",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2019/06/Profesori-fericiti-in-cancelarie-Pexels-e1608023235124.jpg",
+    "data": "2026-12-14T10:32:16Z"
+  },
+  {
+    "titlu": "Julian Alvarez ar putea reveni în atenția campioanei Europei",
+    "rezumat": "Atacantul argentinian în vârstă de 26 de ani ar putea pleca de la Atletico Madrid. Clubul european și-a manifestat din nou interesul pentru transferul său.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/spania/julian-alvarez-si-a-ales-urmatoarea-destinatie-2.html",
+    "imagine": "https://www.sport.ro/img/2026/08/24/082722/julian-alvarez-5.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C576%2C0%2C43&w=1280",
+    "data": "2026-12-14T10:32:16Z"
+  },
+  {
+    "titlu": "A murit regizoarea Elisabeta Bostan, o legendă a filmului românesc",
+    "rezumat": "Cunoscuta creatoare a cinematografiei pentru copii din România s-a stins din viață la vârsta de 95 de ani. Anunțul trist a fost făcut de Uniunea Cineaștilor.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/elisabeta-bostan-mama-cinematografiei-pentru-copii-din-romania-a-murit-la-varsta-de-95-de-ani.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/14/083020/elisabeta-bostan-agerpres-13253891.jpeg?fm=jpg&q=80&fit=crop&crop=4083%2C2300%2C0%2C76&watermark=og&w=1280",
+    "data": "2026-12-14T10:32:16Z"
+  },
+  {
+    "titlu": "Investigație Financial Times: Miliarde rulate prin rețeaua lui Ilan Șor",
+    "rezumat": "O nouă anchetă dezvăluie tranzacții masive în criptomonede și numerar derulate de o rețea bancară rusă. Sumele vehiculate se ridică la peste 10 miliarde de dolari în șase luni.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/miliardele-lui-sor-carate-cu-valiza-financial-times-dezvaluie-tranzactii-de-peste-10-miliarde-dolari-in-sase-luni",
+    "imagine": "https://bani.md/wp-content/uploads/2022/05/sor.jpg",
+    "data": "2026-12-14T10:32:16Z"
+  },
+  {
+    "titlu": "Tânărul decedat în accidentul de la Telenești, condus pe ultimul drum",
+    "rezumat": "Băiatul de 22 de ani a fost înmormântat după tragica sa dispariție de la începutul lunii. Cortegiul funerar a fost însoțit de o coloană de mașini aproprietate a prietenilor.",
+    "sursa": "Știri.md",
+    "regiune": "MD",
+    "link": "https://stiri.md/article/social/claxoane-si-motoare-turate-tanarul-decedat-la-telenesti-condus-pe-ultimul-drum",
+    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/369c767ab3fde9ec9980db0fc10c70c2.jpg",
+    "data": "2026-12-14T10:32:16Z"
+  },
+  {
+    "titlu": "Asociația Pro Infrastructură: Trenurile PESA, retrase temporar de pe rute",
+    "rezumat": "Călătorii cu bilete la trenurile operate cu rame PESA au primit notificări privind realocarea locurilor. Măsura afectează mai multe garnituri regio și interregio.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/trenurile-pesa_1004609.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/08/pesa-obor2.jpg",
+    "data": "2026-12-14T10:32:16Z"
+  },
+  {
+    "titlu": "Rolul tot mai mare al roboților bazați pe inteligență artificială în cumpărături",
+    "rezumat": "Agenții de cumpărături virtuali și-au triplat comenzile în perioada Black Friday. Deși reprezintă încă un segment mic, prezența lor aduce beneficii comercianților.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/ai-robots-holiday-shopping-black-friday-121426",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2297777417%20(2).jpg",
+    "data": "2026-12-14T10:32:16Z"
+  },
+  {
+    "titlu": "Omagiu emoționant pentru regretatul artist Ducu Bertzi la Sala Radio",
+    "rezumat": "Trupul neînsuflețit al muzicianului a fost depus pentru a fi plâns de admiratori și apropiați. Fanii pot aduce un ultim omagiu înainte de înmormântarea de la Cimitirul Bellu.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/e8c4a114b88779d7/primele-imagini-de-la-sala-radio-de-la-funeraliile-lui-ducu-bertzi-cine-a-venit-sa-isi-ia-ramas-bun-de-la-regretatul-artist.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261214121224/10f6891d2a8e2bfaec98ae771cc2eed5e53c03cc8631747a0544c07647a1ca17.png",
+    "data": "2026-12-14T10:32:16Z"
+  },
+  {
+    "titlu": "Bărbat din Soroca, reținut de CNA pentru trafic de influență",
+    "rezumat": "Un individ ar fi cerut și primit 10.000 de euro de la tatăl unui suspect. Acesta promitea că poate influența un judecător pentru a obține o pedeapsă mai blândă.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/ar-fi-primit-10-mii-de-euro-pentru-a-influenta-decizia-unui-judecator-un-barbat-din-soroca-retinut-de-cna",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797243376856-fzbxjkh3838.jpg",
+    "data": "2026-12-14T10:32:16Z"
+  },
+  {
     "titlu": "Marea Britanie acuză Rusia de atacuri cibernetice asupra sectorului energetic",
     "rezumat": "Londra a impus sancțiuni unei unități din cadrul serviciilor ruse de informații specializată în operațiuni cibernetice. Decizia vine ca răspuns la atacurile informatice care au vizat infrastructura energetică britanică.",
     "sursa": "Al Jazeera",
     "regiune": "INT",
     "link": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector",
     "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1fb26c-1797239404.jpg?resize=1920%2C1440",
-    "data": "2026-12-14T10:22:21Z"
-  },
-  {
-    "titlu": "Presa spaniolă: Grecia oferă lecții economice României pentru reducerea deficitului",
-    "rezumat": "Grecia, afectată grav în trecut de criza euro, a înregistrat o redresare economică solidă și are în prezent finanțe publice sănătoase. În schimb, România se confruntă cu unul dintre cele mai mari deficite bugetare din Uniunea Europeană.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/stirile-zilei/presa-spaniola-spune-ca-romanii-iau-lectii-de-la-greci-elevul-slab-al-ue-a-devenit-profesor-pentru-economiile-cu-dificultati-precum-cea-a-romaniei-23859504",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/colaj-nicusor-dan-grecia-euro-jpg.jpeg",
     "data": "2026-12-14T10:22:21Z"
   },
   {
@@ -6199,104 +6298,5 @@
     "link": "https://stiri.md/article/social/incetisor-ca-doarme-procuratura-uratura-la-protestul-din-centrul-capitalei",
     "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/05124e1772977064bbcff0fae62a12a9.jpg",
     "data": "2026-12-13T14:42:19Z"
-  },
-  {
-    "titlu": "Bilanțul tragic al exploziilor din Serbia a ajuns la 13 morți",
-    "rezumat": "Numărul victimelor în urma exploziilor de la uzina de armament din Serbia a crescut la 13, după ce echipele de salvare au găsit noi trupuri neînsuflețite. În țară a fost decretată doliu național pentru trei zile.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/extern/bilantul-exploziilor-din-serbia-a-crescut-la-13-morti-trei-zile-de-doliu-national-in-tara-vecina-675447.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F13%2F675447%2Ffotojet-2026-12-13t163629-972-b713a3df.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-13T14:42:19Z"
-  },
-  {
-    "titlu": "Israelul va investiga erorile din 7 octombrie",
-    "rezumat": "Noul prim-ministru israelian a promis o anchetă independentă privind eșecurile de securitate din 7 octombrie. Această măsură vine după ce predecesorul său, Benjamin Netanyahu, s-a opus constant unei asemenea investigații.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b013c0851-1795243016.jpg?resize=1920%2C1440",
-    "data": "2026-12-13T14:32:06Z"
-  },
-  {
-    "titlu": "Radu Miruță avertizează asupra riscului unor explozii în fabricile de armament",
-    "rezumat": "Fostul ministru avertizează că România se confruntă cu riscul unor explozii similare celor din Serbia. El a pledat anterior pentru înlocuirea pazei private cu una militarizată sau de stat la obiectivele strategice.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/explozii-serbia-radu-miruta-riscul-explozii-similare-produca-romania-risc-exista-cerut-eram-ministerul-economiei-paza-fabricile-armament-fie-una-privata-1922405813362026121523052609",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23052609/1/600300386-1328023966004378-5864321945612092386-n.jpg?width=640",
-    "data": "2026-12-13T14:32:06Z"
-  },
-  {
-    "titlu": "Cristian Bușoi anunță măsuri pentru securitatea energetică a României",
-    "rezumat": "Ministrul Energiei susține că aprovizionarea țării este sigură, însă autoritățile trebuie să fie pregătite pentru orice situație. În acest sens, va fi convocat săptămânal un comandament energetic dedicat prevenirii crizelor.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/economie/energie/comandament-energetic-saptamanal-si-capacitati-noi-de-productie-anuntul-lui-cristian-busoi-despre-securitatea-energetica-a-romaniei-4077473",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjExJTJGMzEyMjQ3N18zMTIy/NDc3X0NvcHktb2YtVW50aXRsZWQtMTIu/cG5nJnc9MTIwMCZoPTYzMCZ6Yz0xJmhh/c2g9NmE1NjVhZjc0YWRlYmY0YWUxMmU3ZjU0NzE0OTZjMzk=.thumb.jpg",
-    "data": "2026-12-13T14:32:06Z"
-  },
-  {
-    "titlu": "Situația reală a trupelor ruse din Transnistria",
-    "rezumat": "Premierul Vasile Tofan explică faptul că prezența militară rusă în stânga Nistrului nu trebuie exagerată. O mare parte dintre efective este alcătuită din localnici care dețin pașapoarte rusești.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/politica/ce-a-mai-ramas-din-armata-rusa-in-stanga-nistrului-explicatiile-lui-vasile-tofan",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/29de5843e091c609386df169433e751a.jpg",
-    "data": "2026-12-13T14:32:06Z"
-  },
-  {
-    "titlu": "Scumpiri de șapte la sută pentru biletele de tren",
-    "rezumat": "Odată cu intrarea în vigoare a noului mers al trenurilor, prețurile biletelor și abonamentelor au crescut cu aproximativ șapte la sută. Măsura se aplică operatorilor feroviari la nivel național.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/biletele-de-tren-s-au-scumpit-din-13-decembrie-noile-preturi-si-schimbarile-aduse",
-    "imagine": "https://www.datocms-assets.com/43475/1734341986-trenuri.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-13T14:32:06Z"
-  },
-  {
-    "titlu": "Detaliile salariului încasat de Florin Maxim la Corvinul Hunedoara",
-    "rezumat": "Impresarul Bogdan Apostu a făcut publice detalii despre remunerația lunară a tehnicianului de la Corvinul Hunedoara. Echipa se menține pe o poziție de play-off la finalul anului 2026.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/cati-bani-castiga-florin-maxim-la-corvinul-revelatia-superligii-nu-este-in-primii-10.html",
-    "imagine": "https://www.sport.ro/img/2026/11/28/174051/florin-maxim.jpg?fm=jpg&q=80&fit=crop&crop=5670%2C3186%2C0%2C0&w=1280",
-    "data": "2026-12-13T14:32:06Z"
-  },
-  {
-    "titlu": "Nicușor Dan l-a primit pe președintele Portugaliei la Cotroceni",
-    "rezumat": "Șeful statului l-a găzduit la Palatul Cotroceni pe președintele portughez António José Martins Seguro. Agenda discuțiilor a inclus cooperarea militară bilaterală și securitatea regională la Marea Neagră.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/nicusor-dan-presedintele-portugaliei-vizita-romania-cotroceni-21089619",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/screenshot-2026-12-13-at-16-23-46.png",
-    "data": "2026-12-13T14:32:06Z"
-  },
-  {
-    "titlu": "Pădurile pluviale din Marea Britanie pot reduce masiv riscul de inundații",
-    "rezumat": "Restaurarea pădurilor temperate din Marea Britanie ar putea reduce vârfurile viiturilor cu până la 40%. Mușchii, ferigile și lichenii acționează ca niște bureți naturali uriași împotriva ploilor abundente.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/river-fowey-moss-covered-tree-and-river-banks.webp",
-    "data": "2026-12-13T14:22:23Z"
-  },
-  {
-    "titlu": "Exploziile din Serbia pot afecta industria militară românească",
-    "rezumat": "Fostul ministru Radu Miruță avertizează că o fabrică sârbă de armament era un furnizor regional esențial. Afectarea producției de acolo riscă să provoace întârzieri în livrarea de muniție pentru România.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/exclusiv-exploziile-din-serbia-ar-putea-afecta-industria-de-armament-din-romania",
-    "imagine": "https://www.datocms-assets.com/43475/1768250639-miruta.png?auto=format&fit=max&w=1200",
-    "data": "2026-12-13T14:22:23Z"
-  },
-  {
-    "titlu": "Poliția din Atena folosește câini roboți pentru patrulare",
-    "rezumat": "Poliția Municipală din Atena a integrat câini roboți în misiuni de protecție civilă, prevenire a incendiilor și educație rutieră. Noile patrule ajută la intervenții în zone dificile.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/drone/rex-pensionat-politia-din-atena-patruleaza-cu-caini-roboti-in-misiunile-de-protectie-civila-si-in-scoli-19291319",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/robot-unitree.jpg",
-    "data": "2026-12-13T14:22:23Z"
   }
 ]
