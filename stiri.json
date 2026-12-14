@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Atacuri cibernetice masive exploatează o vulnerabilitate critică din Windows",
+    "rezumat": "O breșă majoră de securitate din Windows, denumită NemesIIS, este folosită intens în atacuri informatice recente. Amenințarea a provocat un val de incidente cu un impact fără precedent.",
+    "sursa": "Știință & Tehnică",
+    "regiune": "RO",
+    "link": "https://stiintasitehnica.com/unul-dintre-cele-mai-grave-puncte-slabe-din-windows-este-exploatat-masiv-de-hackeri",
+    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/code-vulnerability-security-1000x648-1.jpg",
+    "data": "2026-12-14T23:52:44Z"
+  },
+  {
+    "titlu": "Conservarea faunei sălbatice în Republica Democrată Congo în timpul conflictelor",
+    "rezumat": "Organizațiile de mediu se confruntă cu provocări majore în protejarea naturii din R.D. Congo. Eforturile de conservare continuă în ciuda situației instabile din regiune.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/protecting-wildlife-in-drc-amid-conflict",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14123530/AP21010549846880-1.jpg",
+    "data": "2026-12-14T23:52:44Z"
+  },
+  {
     "titlu": "Strategiile similare algoritmilor folosite de maimuțe în rezolvarea problemelor",
     "rezumat": "Studiile arată că primatele folosesc strategii complexe, asemănătoare unor algoritmi informatici, pentru a depăși situații dificile. Acest comportament oferă noi perspective asupra evoluției inteligenței și a procesului de luare a deciziilor.",
     "sursa": "Știință & Tehnică",
@@ -6279,24 +6297,6 @@
     "regiune": "RO",
     "link": "https://start-up.ro/patru-liceeni-au-castigat-hackstage-hackathon-dedicat-industriei-de-entertainment-din-romania",
     "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39551/image-39551-760x400-00-65.jpg?v=1797246829",
-    "data": "2026-12-14T11:22:29Z"
-  },
-  {
-    "titlu": "Creștere a numărului de locuințe date în folosință în 2026",
-    "rezumat": "Institutul Național de Statistică arată că locuințele finalizate în primele nouă luni ale anului au crescut cu 4.717 unități față de aceeași perioadă din 2025.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/cate-locuinte-au-fost-date-in-folosinta-in-primele-noua-luni-din-2026-date-ins_1004646.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/constructii-58856767.jpg",
-    "data": "2026-12-14T11:22:29Z"
-  },
-  {
-    "titlu": "Procurorii cer pedepse mai aspre în dosarul concesionării aeroportului",
-    "rezumat": "Procuratura Anticorupție a contestat sentința inițială și solicită pedepse de până la șase ani de închisoare cu executare. Acuzatorii consideră că sancțiunile acordate anterior au fost prea blânde.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92641/procurorii-contesta-sentinta-in-dosarul-aeroportului-si-cer-pedepse-de-pana-la-sase-ani-de-inchisoare-si-executarea-efectiva-a-pedepselor-pentru-trei-",
-    "imagine": "https://storage.moldova1.md/images/802f7aae-baeb-4e09-91c2-20cc3ebdcece.jpg",
     "data": "2026-12-14T11:22:29Z"
   }
 ]
