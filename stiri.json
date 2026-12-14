@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Seism puternic în China: Cel puțin 39 de morți și zeci de dispăruți",
+    "rezumat": "Un cutremur cu magnitudinea 5,8 a lovit nord-vestul Chinei, provocând moartea a cel puțin 39 de persoane. Operațiunile de salvare sunt îngreunate de ninsori și temperaturi scăzute.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/externe/cutremur-devastator-in-china-cel-putin-39-de-morti-si-zeci-de-oameni-prinsi-sub-daramaturi-seismul-s-a-produs-la-doar-10-kilometri-adancime-23859353",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/hepta_9044659-scaled.jpg",
+    "data": "2026-12-14T04:02:05Z"
+  },
+  {
+    "titlu": "Declin demografic dramatic: Populația școlară a României s-a redus masiv",
+    "rezumat": "Numărul copiilor de vârstă școlară a scăzut cu peste 207.000 în ultimul deceniu. Institutul Național de Statistică estimează o continuare a acestui declin până în anul 2080.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/romania-fara-copii-populatia-de-varsta-scolara-a-scazut-21089776",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/8066084-mediafax_foto-dragos_pascaneanu-scaled.jpg",
+    "data": "2026-12-14T04:02:05Z"
+  },
+  {
+    "titlu": "Bilanț tragic în urma seismului din nord-vestul Chinei",
+    "rezumat": "Un cutremur cu magnitudinea de 5,8 s-a soldat cu moartea a 39 de oameni în China. Autoritățile locale continuă căutările pentru a găsi supraviețuitori sub dărâmături.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/cutremur-puternic-in-china-au-murit-39-de-persoane-1922405714582026120523053543",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23053543/1/cutremur-tw.jpg?width=640",
+    "data": "2026-12-14T04:02:05Z"
+  },
+  {
     "titlu": "Iranul susține că a atacat o bază americană din Kuweit",
     "rezumat": "Gardienii Revoluției din Iran au anunțat un atac cu rachete și drone asupra bazei aeriene Ali Al Salem din Kuweit. Potrivit autorităților iraniene, un centru american de comandă a fost distrus în urma acțiunii.",
     "sursa": "Mediafax",
@@ -6271,32 +6298,5 @@
     "link": "https://www.news.ro/cultura-media/magda-catone-adriana-trandafir-adrian-paduraru-si-matei-visniec-la-buzau-la-gala-aniversara-a-teatrului-george-ciprian-foto-1922402413192026120923051874",
     "imagine": "https://i0.1616.ro/media/2/2701/33658/23051874/1/t1.jpg?width=640",
     "data": "2026-12-13T07:32:10Z"
-  },
-  {
-    "titlu": "Progrese majore în tratarea cancerului la Berlin",
-    "rezumat": "Un medic oncolog de la spitalul Charité din Berlin anunță rezultate încurajatoare în lupta împotriva tumorilor agresive. Specialistul a explicat și care sunt pașii pe care pacienții trebuie să îi urmeze.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/13/charite-oncologist-reports-major-progress-in-bowel-and-pancreatic-cancer-therapy",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/82/01/1200x675_cmsv2_3896383c-c473-5f3e-817b-464562ec51e0-10028201.jpg",
-    "data": "2026-12-13T07:32:10Z"
-  },
-  {
-    "titlu": "Ploaia de meteoriți Geminide luminează cerul Europei",
-    "rezumat": "Cunoscutul fenomen al stelelor căzătoare ajunge la intensitatea maximă în noaptea de 13 spre 14 decembrie. Condițiile favorabile din acest an permit o vizibilitate excelentă a spectacolului ceresc.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/13/geminid-meteor-shower-to-light-up-europes-december-2026-skies-with-easy-evening-views",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/04/56/1200x675_cmsv2_bb0a6187-7d14-5bf1-ae83-456976ad4b7b-10030456.jpg",
-    "data": "2026-12-13T07:32:10Z"
-  },
-  {
-    "titlu": "Incursiune în culisele centrelor de date pentru inteligență artificială din SUA",
-    "rezumat": "Jurnaliștii au vizitat centrul de date Hyperion al companiei Meta din statul Louisiana. Această facilitate este pe cale să devină una dintre cele mai mari ferme de servere AI din lume.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/giant-ai-data-centers-reshaping-americas-energy-map-2026-12",
-    "imagine": "https://i.insider.com/6b195d0026e650c15721d2d5?width=1200&format=jpeg",
-    "data": "2026-12-13T07:22:19Z"
   }
 ]
