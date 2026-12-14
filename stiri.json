@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Guvernul a alocat 700 de milioane de lei pentru salariile magistraților",
+    "rezumat": "Executivul a aprobat suplimentarea fondurilor din Fondul de Rezervă pentru achitarea drepturilor salariale ale magistraților. Sumele acoperă atât plățile curente, cât și restanțele stabilite prin instanță.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/guvernul-a-alocat-peste-700-de-milioane-de-lei-din-fondul-de-rezerva-pentru-plata-drepturilor-salariale-ale-magistratilor-1922402914332026122223055432",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23055432/1/bani-buni.jpg?width=640",
+    "data": "2026-12-14T20:52:18Z"
+  },
+  {
+    "titlu": "Descoperiri arheologice spectaculoase la Beijing: Marelui Zid Chinezesc și ambarcațiuni vechi",
+    "rezumat": "Arheologii au scos la lumină primul segment din dinastia Sui al Marelui Zid Chinezesc identificat în capitală. În cadrul aceleiași sit, au fost descoperite și trei ambarcațiuni vechi de 1.800 de ani.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/descoperiri-arheologice-beijing-marele-zid-ambarcatiuni-vechi-21090806",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/shutterstock_439146565-scaled.jpg",
+    "data": "2026-12-14T20:52:18Z"
+  },
+  {
+    "titlu": "Kelemen Hunor: Suspendarea lui Nicușor Dan nu ar fi o mișcare serioasă",
+    "rezumat": "Liderul UDMR susține că politicienii nu vor arunca țara în haos prin suspendarea președintelui. În opinia sa, o astfel de decizie este puțin probabilă din cauza riscurilor majore.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/kelemen-hunor-spune-ca-lucrurile-pentru-nicusor-dan-sunt-relativ-complicate-dar-nu-crede-ca-suspendarea-sa-ar-fi-ceva-serios-4079655",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE0JTJGMzEyNjk1Nl8zMTI2/OTU2X2tlbGVtZW4taHVub3ItY2FwdHVy/YS5wbmcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD0yZWVjYjA2N2M0ZDU2OTdmOGM3ZTZhNzM4OTIxMGRhYQ==.thumb.jpg",
+    "data": "2026-12-14T20:52:18Z"
+  },
+  {
+    "titlu": "Cum va crește salariul minim în România până în 2027",
+    "rezumat": "Un nou raport propune ca salariul minim brut să ajungă la 4.593 de lei în 2027. Sindicatele vor discuta cu autoritățile pe marginea mai multor variante de majorare.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/cat-va-fi-salariul-minim-in-2027-documentul-care-ajunge-pe-masa-guvernului-si-cele-trei-variante-de-majorare_1004841.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/salariu-75854855775.jpg",
+    "data": "2026-12-14T20:52:18Z"
+  },
+  {
+    "titlu": "Teatrul Regal de Balet și Operă marchează jumătate de secol de spectacole școlare",
+    "rezumat": "Instituția sărbătorește 50 de ani de la primele reprezentații dedicate elevilor. Cu toate acestea, dezbaterile privind accesul egal al copiilor la cultură rămân actuale.",
+    "sursa": "Channel 4 News",
+    "regiune": "INT",
+    "link": "https://www.channel4.com/news/50-years-of-school-matinees-as-questions-over-access-continue",
+    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/1412-BALLET-STILL.png",
+    "data": "2026-12-14T20:52:18Z"
+  },
+  {
+    "titlu": "Un jucător de la FCSB ajută o echipă din Superligă penalizată",
+    "rezumat": "Oțelul Galați a fost sancționată cu o penalizare de un punct din cauza unor probleme financiare. Un fotbalist de la FCSB intervine pentru a acoperi costurile salariale.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/jucatorul-lui-fcsb-scoate-din-groapa-o-echipa-depunctata-din-superliga-e-o-suma-care-sa-acopere-un-salariu.html",
+    "imagine": "https://www.sport.ro/img/2026/12/14/204342/fcsb-2.jpg?fm=jpg&q=80&fit=crop&crop=5946%2C3345%2C0%2C139&w=1280",
+    "data": "2026-12-14T20:52:18Z"
+  },
+  {
     "titlu": "Kelemen Hunor: Reorganizarea teritorială are nevoie de referendum local",
     "rezumat": "Liderul UDMR, Kelemen Hunor, susține că orice schimbare în administrația publică locală trebuie decisă prin referendum. El consideră un nonsens organizarea unui vot la nivel național pe această temă.",
     "sursa": "News.ro",
@@ -6243,60 +6297,6 @@
     "regiune": "MD",
     "link": "https://point.md/ro/noutati/politica/guvernul-despre-spargerea-evo-de-catre-hackeri-rusi-inca-o-confirmare-a-razboiului-hibrid",
     "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/c4043018bb28afd06237b1ddd9b999cd.jpg",
-    "data": "2026-12-14T10:12:09Z"
-  },
-  {
-    "titlu": "Japonia își extinde rezervele petroliere pentru a preveni crize de aprovizionare",
-    "rezumat": "Japonia negociază extinderea acordurilor de stocare a petrolului cu state din Golf pentru a asigura livrări prioritare în situații de urgență. Înțelegerea oferă producătorilor din Golf spații de depozitare mai aproape de piețele asiatice.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/14/japan-plans-to-more-than-double-oil-storage-for-gulf-producers-to-52-million-barrels",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/89/73/1200x675_cmsv2_e2f78030-a888-57f1-aa98-3de31e3ab940-10028973.jpg",
-    "data": "2026-12-14T10:12:09Z"
-  },
-  {
-    "titlu": "Alianța cu Le Pen ar putea afecta relația dintre Meloni și Von der Leyen",
-    "rezumat": "Un expert în științe politice susține că premierul Italiei, Giorgia Meloni, nu a decis încă dacă își va întări legăturile politice cu lidera franceză Marine Le Pen.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/14/far-right-coalition-might-undermine-melonis-ties-with-von-der-leyen-and-merz-expert-says",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/31/05/1200x675_cmsv2_e364b0d0-023c-505b-aa1a-911b865817a4-10033105.jpg",
-    "data": "2026-12-14T10:12:09Z"
-  },
-  {
-    "titlu": "Prețul motorinei scade ușor, în timp ce benzina se scumpește",
-    "rezumat": "Șoferii vor plăti cu 30 de bani mai puțin pentru un litru de motorină și cu un ban în plus pentru benzină, potrivit noilor tarife stabilite de ANRE pentru ziua de marți.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/motorina-se-ieftineste-cu-inca-30-de-bani-dar-benzina-continua-sa-se-scumpeasca",
-    "imagine": "https://bani.md/wp-content/uploads/2026/06/benzina.jpg",
-    "data": "2026-12-14T10:12:09Z"
-  },
-  {
-    "titlu": "Utilizatorii platformei Claude cer măsuri sporite pentru siguranța inteligenței artificiale",
-    "rezumat": "Un studiu recent realizat de compania Anthropic pe aproape 500.000 de persoane arată că siguranța utilizării inteligenței artificiale reprezintă principala preocupare a publicului.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/utilizatorii-claude-cer-dezvoltarea-mai-sigura-a-ai-ce-a-descoperit-anthropic-dupa-ce-a-chestionat-aproape-500-000-de-persoane",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/10/Anthropic-a-discutat-cu-teologi-si-filosofi-despre-moralitatea-lui-Claude-si-posibila-constiinta-a-AI-ului.jpg",
-    "data": "2026-12-14T10:12:09Z"
-  },
-  {
-    "titlu": "Ilie Bolojan pregătește excluderile din grupul PNL de la Camera Deputaților",
-    "rezumat": "Surse politice indică faptul că președintele PNL, Ilie Bolojan, intenționează să-i sancționeze pe parlamentarii rebeli din partid printr-o excludere din grupul parlamentar.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/politic/bolojan-se-pregateste-sai-excluda-pe-pucistii-propsd-din-grupul-pnl-de-la-camera-deputatilor-surse-675506.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F14%2F675506%2Fbolojan-se-pregateste-sa-excluda-pucistii-pro-psd-din-grupul-e71558ae.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-14T10:12:09Z"
-  },
-  {
-    "titlu": "Chișinăul califică drept „farsă electorală” scrutinul din regiunea transnistreană",
-    "rezumat": "Vicepremierul pentru reintegrare, Valeriu Chiveri, a criticat alegerile organizate în stânga Nistrului, subliniind că acestea s-au desfășurat cu numeroase nereguli și nu pot fi considerate legitime.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/22893c2155b8baa9/video-o-farsa-electorala-prima-reactie-a-chisinaului-dupa-asa-zisele-alegeri-din-stanga-nistrului-ce-spune-chiveri-despre-posibile-discutii-cu-noul-lider-de-facto-al-regiunii.html",
-    "imagine": "https://media.unimedia.info/unimedia/2026121412124/25cb8ce318c4c9334edafeec4e2dd50da96e3c84f3c0c412a06efdaae1bb9417.png",
     "data": "2026-12-14T10:12:09Z"
   }
 ]
