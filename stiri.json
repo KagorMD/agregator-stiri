@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Pană majoră Microsoft: zboruri anulate și aplicații Meta oprite",
+    "rezumat": "Compania aeriană IndiGo a anulat peste 12% din zborurile programate din cauza unei pene majore în sistemul Microsoft Azure. Totodată, gigantul Meta s-a confruntat cu o problemă tehnică internă care a perturbat temporar serviciile sale.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/microsoft-azure-outage-indigo-flights-meta-apps-121426",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2276491742.jpg",
+    "data": "2026-12-14T12:32:39Z"
+  },
+  {
+    "titlu": "Cum s-au transformat iernile în Chișinău de-a lungul timpului",
+    "rezumat": "Un fotoreportaj analizează contrastul dintre iernile bogate în zăpadă de altădată și iernile recente din Chișinău, marcate de lipsa precipitațiilor solide. Materialul surprinde schimbările climatice vizibile în peisajul urban al capitalei.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/14/fotoreportaj-zapada-in-chisinau-vs-capitala-fara-omat-cum-s-au-schimbat-iernile-in-oras/293990",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2025%2F12%2F16%2F2175cda6-74bb-4eb8-94b4-22086fca948a_SMM17.webp&width=1200&height=630",
+    "data": "2026-12-14T12:32:39Z"
+  },
+  {
+    "titlu": "Moldindconbank marchează 35 de ani printr-o nouă identitate vizuală",
+    "rezumat": "Cu ocazia aniversării a 35 de ani de activitate pe piața financiară, instituția bancară și-a reînnoit identitatea vizuală. Banca continuă să ofere clienților servicii moderne și actualizări constante privind activitatea sa economică.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/la-35-de-ani-de-activitate-o-noua-identitate-vizuala-pentru-moldindconbank",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x675x2/large/cfb652b5bea26d007fc371d4fd71174e.webp",
+    "data": "2026-12-14T12:32:39Z"
+  },
+  {
+    "titlu": "Doi bărbați, reținuți în Republica Moldova pentru trafic de droguri",
+    "rezumat": "Doi suspecți cu vârstele de 31 și 53 de ani au fost plasați în arest preventiv pentru 30 de zile, fiind acuzați de contrabandă și vânzare de droguri sintetice. În urma perchezițiilor, oamenii legii au confiscat aproximativ două kilograme de substanțe interzise.",
+    "sursa": "Știri.md",
+    "regiune": "MD",
+    "link": "https://stiri.md/article/social/trafic-de-droguri-in-mai-multe-orase-din-moldova-doi-barbati-retinuti-de-politisti",
+    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/706277b42b18709735f837dd136f996b.jpg",
+    "data": "2026-12-14T12:32:39Z"
+  },
+  {
+    "titlu": "Regina Maria preia spitalul de oftalmologie Oculus",
+    "rezumat": "Rețeaua privată de sănătate Regina Maria a primit avizul Consiliului Concurenței pentru achiziția spitalului Oculus. Tranzacția va deveni pe deplin operațională începând cu data de 1 ianuarie 2027.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/regina-maria-oculus_1004680.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/img1.jpg",
+    "data": "2026-12-14T12:32:39Z"
+  },
+  {
+    "titlu": "Modelul auto care a detronat Toyota în topul fiabilității",
+    "rezumat": "Cel mai fiabil automobil din clasamentul realizat de Consumer Reports nu aparține mărcii clasate oficial pe primul loc în topul încrederii. Studiul aduce în atenție surprize majore privind durabilitatea unor modele auto.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/cea-mai-fiabila-masina-nu-vine-de-la-marca-aflata-pe-primul-loc-in-clasament-ce-model-a-depasit-toyota",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/masina-fiabila-subaru.jpg",
+    "data": "2026-12-14T12:32:39Z"
+  },
+  {
+    "titlu": "Guvernul estimează un salariu mediu de 18.800 de lei până în 2027",
+    "rezumat": "Autoritățile au aprobat o majorare a salariului minim, care va ajunge la 7.000 de lei lunar de la 1 ianuarie 2027. Această creștere de circa 11% se aplică pentru un program complet de muncă.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/economic/guvernul-prognozeaza-cresterea-salariului-mediu-pe-economie-pana-la-18-800-de-lei-in-2027",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/755775cab4b6ce20fde4546e4290fb9c.jpg",
+    "data": "2026-12-14T12:32:39Z"
+  },
+  {
+    "titlu": "JK Rowling va lipsi de la premiera serialului „Harry Potter”",
+    "rezumat": "Autoarea seriei „Harry Potter” a decis să nu participe la premiera mondială a noului serial produs de HBO. Evenimentul este programat pentru săptămâna viitoare la Londra, pe fondul unor reacții publice nefavorabile.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/cultura-media/jk-rowling-nu-va-participa-la-premiera-mondiala-a-serialului-tv-harry-potter-pe-fondul-reactiilor-negative-1922401814392026121423054449",
+    "imagine": "https://i0.1616.ro/media/2/2701/33658/23054449/1/jk-rowling-bfmtv.jpg?width=640",
+    "data": "2026-12-14T12:32:39Z"
+  },
+  {
+    "titlu": "Asociația „Tighina” inițiază o colectă de fonduri pentru Ucraina",
+    "rezumat": "O nouă campanie de solidaritate și strângere de fonduri în sprijinul Ucrainei a fost lansată de Asociația „Tighina”. Inițiatorii subliniază că acest ajutor contribuie direct la securitatea regională.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/video-campanie-de-colectare-de-fonduri-pentru-ucraina-lansata-de-asociatia-tighina",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797250675751-u7hqqerluwh.jpg",
+    "data": "2026-12-14T12:32:39Z"
+  },
+  {
+    "titlu": "Președintele Portugaliei le-a vorbit în română militarilor de la Caracal",
+    "rezumat": "Șeful statului portughez a transmis un mesaj de mulțumire militarilor staționați la Caracal, folosind limba română. Evenimentul a avut loc înaintea sărbătorilor de Crăciun, în prezența oficialilor români.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/presedintele-portugaliei-mesaj-militari-caracal-craciun-21090223",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/screenshot-2026-12-14-141132.png",
+    "data": "2026-12-14T12:32:39Z"
+  },
+  {
+    "titlu": "Test pilot pentru urcarea exclusivă pe ușa din față în autobuze",
+    "rezumat": "Călătorii din București și Ilfov ar putea fi obligați să urce în autobuze doar pe ușa din față, începând de anul viitor. Măsura este testată timp de 60 de zile prin intermediul unui proiect-pilot lansat de TPBI pe linia 479.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/accesul-in-autobuzele-din-bucuresti-si-ilfov-s-ar-putea-face-doar-pe-usa-din-fata-de-anul-viitor-proiect-pilot-al-tpbi-pe-linia-479-4078817",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYxMiUyRjEzJTJGMjE0OTYyMV8yMTQ5/NjIxX3Ryb2xlaWJ1ei1zaS1hdXRvYnV6/LXN0Yi5qcGcmdz0xMjAwJmg9NjMwJnpj/PTEmaGFzaD1iMDQxMTVlNmM0MjQ1YmY2ZWE4OTZiMjJkMGJjMzFkMA==.thumb.jpg",
+    "data": "2026-12-14T12:32:39Z"
+  },
+  {
     "titlu": "CEO-ul Anthropic: Nimeni nu știe cu adevărat cum funcționează inteligența artificială",
     "rezumat": "Dario Amodei avertizează că lipsa de înțelegere a modului în care funcționează modelele AI generează riscuri majore pentru siguranță. Totuși, el consideră că riscul ca inteligența artificială să elimine omenirea este mai mic decât estimările pesimiste ale unor cercetători.",
     "sursa": "Quartz",
@@ -6199,104 +6298,5 @@
     "link": "https://realitatea.md/luminitele-de-sarbatori-pot-deveni-periculoase-avertismentul-anre",
     "imagine": "https://realitatea.md/wp-content/uploads/2026/12/pericol-luminite-craciun.jpg",
     "data": "2026-12-13T17:42:15Z"
-  },
-  {
-    "titlu": "Riscurile ignorării unei accidentări la genunchi, explicate de medici",
-    "rezumat": "Specialiștii în ortopedie avertizează că o leziune a genunchiului lăsată fără tratament poate degenera în timp. Neglijarea acestor probleme medicale crește semnificativ riscul de apariție a artrozei.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/sanatate/dr-razvan-dragomir-ortoped-la-sanador-poti-2578315.html",
-    "imagine": "https://cdn.adh.reperio.news/image-5/58175335-0631-4725-94f3-30284b54a74f/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0%252C1%252C0.714",
-    "data": "2026-12-13T17:42:15Z"
-  },
-  {
-    "titlu": "Apariție spectaculoasă a actriței Elizabeth Hurley la vârsta de 61 de ani",
-    "rezumat": "Actrița a atras din nou atenția publicului printr-o serie de imagini postate pe rețelele de socializare de la plajă. Apariția sa a generat rapid numeroase reacții apreciative din partea fanilor.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/64a2ce218aa3ab5a/foto-elizabeth-hurley-aparitie-incendiara-in-costum-de-baie-la-61-de-ani-cum-au-reactionat-fanii-si-ce-mesaj-i-a-transmis-logodnicul-ei-billy-ray-cyrus.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261213191232/ab941cdd-a396-41ec-b76f-7c1895dd9577",
-    "data": "2026-12-13T17:42:15Z"
-  },
-  {
-    "titlu": "Măsuri sporite de securitate în fabricile de armament din România",
-    "rezumat": "Președintele Nicușor Dan a afirmat că protocoalele de securitate din industria de apărare au fost revizuite recent. Decizia vine pe fondul riscurilor de securitate și al tentativelor de sabotaj din Europa.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/politic/nicusor-dan-masurile-de-securitate-din-fabricile-de-armament-au-fost-reevaluate-si-intarite-in-ultimii-ani-23859234",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8177510-mediafax_foto-alexandru_dobre-scaled.jpg",
-    "data": "2026-12-13T17:42:15Z"
-  },
-  {
-    "titlu": "Bilanț tragic în Serbia: Cel puțin 13 morți după explozia de la fabrică",
-    "rezumat": "Deflagrațiile puternice produse sâmbătă dimineața în localitatea Barič au distrus locuințe și clădiri din apropiere. Cel puțin 13 persoane și-au pierdut viața, iar alte peste 1.800 au fost rănite.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/13/baric-residents-in-shock-over-devastated-homes-in-aftermath-of-deadly-serbian-factory-blas",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/26/65/1200x675_cmsv2_8953fd9c-08ff-5d55-89e3-5574ca21d5f9-10032665.jpg",
-    "data": "2026-12-13T17:42:15Z"
-  },
-  {
-    "titlu": "Nicușor Dan confirmă negocierile cu Germania pentru amplasarea de radare",
-    "rezumat": "Președintele Nicușor Dan a declarat că discuțiile purtate cu Germania și Polonia privind instalarea unor radare de mare distanță sunt de natură tehnică, fiind gestionate de ministerele de resort.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-confirma-discutiile-romaniei-cu-germania-pentru-a-instala-radare-care-detecteaza-amenintari-aeriene-4077665",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjExJTJGMzEyMjQ4M18zMTIy/NDgzX0JhemEtc2lzdGVtdWx1aS1kZS1h/cGFyYXJlLWFudGlyYWNoZXRhLUFlZ2lz/LUFzaG9yZS1BQU1EUy1kaW4tUG9sb25p/YS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1hYmI5YmQyOGI3MGIyYzc4OTg0ZjliYzRmZjRiM2EyMQ==.thumb.jpg",
-    "data": "2026-12-13T17:32:32Z"
-  },
-  {
-    "titlu": "UE își exprimă deschiderea spre o nouă etapă în relația cu Israelul",
-    "rezumat": "Șefa Comisiei Europene, Ursula von der Leyen, a purtat o discuție telefonică cu noul premier israelian, Gadi Eisenkot, pentru a-l felicita pentru preluarea mandatului.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/uniunea-europeana-este-pregatita-sa-relanseze-relatia-cu-israelul-dupa-plecarea-lui-netanyahu-mesajul-ursulei-von-der-leyen",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797182548342-9zorgalg5mb.webp",
-    "data": "2026-12-13T17:32:32Z"
-  },
-  {
-    "titlu": "Președintele României explică stadiul discuțiilor privind radarele germane",
-    "rezumat": "Nicușor Dan a precizat că negocierile referitoare la instalarea sistemelor radar din Germania implică în mod direct structurile militare și ministerele apărării din statele vizate.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/nicusor-dan-despre-radarele-germane-in-romania-ce-spune-presedintele-despre-negocieri.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/13/104204/nicusor-dan-07-dec-2026-11-presidency-ro.jpg?fm=jpg&q=80&fit=crop&crop=4000%2C2251%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-13T17:32:32Z"
-  },
-  {
-    "titlu": "Presa internațională analizează scrutinul contestat din regiunea transnistreană",
-    "rezumat": "Alegerile din stânga Nistrului, nerecunoscute de Chișinău, au atras atenția marilor instituții media internaționale, care au subliniat caracterul previzibil al rezultatului.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92588/schimbare-de-lider-fara-schimbare-de-directie-la-tiraspol-cum-reflecta-presa-internationala-alegerile-din-regiune",
-    "imagine": "https://storage.moldova1.md/images/e29431ab-a58a-4e34-9a0a-132054fff738.jpg",
-    "data": "2026-12-13T17:32:32Z"
-  },
-  {
-    "titlu": "Cristian Bușoi a depus jurământul ca ministru al Energiei la Cotroceni",
-    "rezumat": "Ceremonia de învestitură a noului ministru al Energiei, Cristian Bușoi, s-a desfășurat la Palatul Cotroceni, în prezența conducerii statului.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/cristian-busoi-a-depus-juramantul-de-investitura-ca-ministru-al-energiei-21089708",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/screenshot-2026-12-13-191115.png",
-    "data": "2026-12-13T17:32:32Z"
-  },
-  {
-    "titlu": "Ministrul israelian de Externe etichetează drept teroriști coloniștii violenti",
-    "rezumat": "Șeful diplomației israeliene i-a numit teroriști pe coloniștii implicați în acte de violență în Cisiordania și a respins acuzațiile de apartheid și genocid aduse statului israelian.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1e93a8888d-1797165992.jpg?resize=1920%2C1440",
-    "data": "2026-12-13T17:32:32Z"
-  },
-  {
-    "titlu": "Avarie la CET Progresu: ELCEN anunță oprirea temporară a instalației",
-    "rezumat": "O defecțiune la turbina cu abur a oprit temporar activitatea CET Progresu, afectând parțial alimentarea cu energie, în timp ce restul termocentralelor funcționează normal.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/elcen-cet-progresu-a-fost-oprita-ca-urmare-a-unei-avarii-la-turbina-cu-abur-manevrele-de-repornire-sunt-in-curs-va-reveni-treptat-in-parametrii-optimi-in-cursul-acestei-ser-1922402713362026121923052906",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23052906/2/936558694-1655592113247546-3491805984533806560-n.jpg?width=640",
-    "data": "2026-12-13T17:32:32Z"
   }
 ]
