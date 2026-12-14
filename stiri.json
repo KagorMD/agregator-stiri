@@ -1,5 +1,122 @@
 [
   {
+    "titlu": "Parisul renunță la biletele de metrou din carton",
+    "rezumat": "După mai bine de un secol, celebra cartelă de metrou din Paris este înlocuită complet de carduri reîncărcabile și plăti digitale. Această tranziție poate crea inițial confuzie printre turiștii care vizitează capitala Franței.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/14/paris-scraps-cardboard-metro-tickets-as-navigo-cards-and-apps-take-over",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/40/41/1200x675_cmsv2_991f8325-e19f-5878-b4ce-a1ecad4e2c5a-10034041.jpg",
+    "data": "2026-12-14T15:52:27Z"
+  },
+  {
+    "titlu": "Meta a folosit milioane de cărți fără acordul autorilor",
+    "rezumat": "Documente recente arată detalii din culisele proiectului secret al companiei Meta, denumit „Project Vellum”. Această inițiativă a constat în antrenarea inteligenței artificiale pe un număr imens de cărți, fără a plăti drepturile de autor.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/meta-project-vellum-ai-training-books-without-paying-authors-2026-12",
+    "imagine": "https://i.insider.com/6b200a484fa8f1b815ac24da?width=1200&format=jpeg",
+    "data": "2026-12-14T15:52:27Z"
+  },
+  {
+    "titlu": "Percheziții la Drochia: Droguri și muniții descoperite de polițiști",
+    "rezumat": "Polițiștii au efectuat descinderi la domiciliile unor persoane din Drochia vizate într-un dosar de trafic de droguri și nerespectarea regimului armelor. Oamenii legii au ridicat marijuana în valoare de 150.000 de lei și mai multe cartușe.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/droguri-de-150-000-de-lei-si-zeci-de-cartuse-descoperite-in-urma-unor-perchezitii-trei-barbati-cercetati",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/droguri-cartuse.jpg",
+    "data": "2026-12-14T15:52:27Z"
+  },
+  {
+    "titlu": "Hackerii au atacat zeci de site-uri guvernamentale americane",
+    "rezumat": "Un grup de atacatori cibernetici a preluat controlul total asupra a 31 de servere aparținând guvernului SUA, folosind instrumente bazate pe inteligență artificială. Tentativele similare îndreptate împotriva unor servere militare au fost însă eșuate.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/chinese-speaking-hackers-ai-tool-80-government-sites-121426",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/hacking.jpg",
+    "data": "2026-12-14T15:52:27Z"
+  },
+  {
+    "titlu": "Portarul Ionuț Radu, victimă a unei infracțiuni grave în Spania",
+    "rezumat": "Portarul român Ionuț Radu a fost sechestrat și jefuit în locuința sa din Spania, aflată în compania unui prieten. Poliția investighează cazul în contextul unui fenomen infracțional extins în regiune.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/sport/ionut-radu-sechestrat-si-jefuit-romanul-victima-unui-fenomen-in-spania-pe-cine-suspecteaza-politistii-675559.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F14%2F675559%2Fionut-radu-0c29e096.jpg",
+    "data": "2026-12-14T15:52:27Z"
+  },
+  {
+    "titlu": "Tensiuni între ONG-ul Declic și CNA privind un spot TV",
+    "rezumat": "Asociația Declic acuză Consiliul Național al Audiovizualului că i-a interzis difuzarea unei reclame TV despre etichetarea alimentelor. Reprezentanții CNA resping ferm acuzațiile de cenzură aduse instituției.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/declic-acuza-cna-ca-a-blocat-difuzarea-unui-spot-tv-21090553",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/cna.png",
+    "data": "2026-12-14T15:52:27Z"
+  },
+  {
+    "titlu": "Cercetătorii au descoperit că pietrele au o formă de memorie",
+    "rezumat": "Un studiu recent arată că rocile păstrează urmele stresului și ale experiențelor prin care trec. Deși nu au sistem nervos, acestea își modifică rezistența în funcție de factorii externi.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/pietrele-au-o-forma-surprinzatoare-de-memorie-cercetatorii-au-descoperit-ca-stresul-le-poate-face-mai-rezistente",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Pietrele-au-o-forma-surprinzatoare-de-memorie.jpg",
+    "data": "2026-12-14T15:52:27Z"
+  },
+  {
+    "titlu": "România păstrează șanse la calificare după victoria cu Muntenegru",
+    "rezumat": "Reprezentativa României a obținut primul succes în grupa principală de la EURO 2026, impunându-se dramatic în fața Muntenegrului. Echipa menține șanse reale pentru o clasare în primele opt locuri.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/handbal/cum-arata-clasamentul-in-grupa-principala-a-romaniei-dupa-victoria-cu-muntenegru-pastram-sanse-la-o-clasare-in-primele-8.html",
+    "imagine": "https://www.sport.ro/img/2026/12/14/153530/muntenegru-romania-ehf-euro-2026-14122026-4.jpeg?fm=jpg&q=80&fit=crop&crop=5242%2C2949%2C0%2C437&w=1280",
+    "data": "2026-12-14T15:52:27Z"
+  },
+  {
+    "titlu": "Eurostar pierde monopolul pe ruta Amsterdam - Paris",
+    "rezumat": "Compania Eurostar nu mai este singurul operator pe trenurile directe dintre Amsterdam și Paris, odată cu intrarea pe piață a unui competitor low-cost. Noua opțiune oferă tarife mai accesibile pentru călătorii dispuși să accepte o durată mai mare a călătoriei.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/14/eurostar-loses-amsterdam-paris-monopoly-as-19-rival-launches",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/40/62/1200x675_cmsv2_48d1a42b-f2bf-56c4-86d9-ecad9bd56a65-10034062.jpg",
+    "data": "2026-12-14T15:52:27Z"
+  },
+  {
+    "titlu": "Manchester City își începe apelul în cazul celor 114 acuzații",
+    "rezumat": "Clubul de fotbal Manchester City a contestat oficial numeroasele capete de acuzare formulate de Premier League. O decizie finală este așteptată anul viitor și ar putea include penalizări drastice, inclusiv retrogradarea.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/14/manchester-city-begin-appeal-against-114-premier-league-charges",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/40/66/1200x675_cmsv2_997d4e7e-fb30-57ec-9b3d-591c2b69652f-10034066.jpg",
+    "data": "2026-12-14T15:52:27Z"
+  },
+  {
+    "titlu": "Angajații de la Liberty Galați își primesc salariile restante",
+    "rezumat": "Peste 3.000 de siderurgiști de la combinatul din Galați, neplătiți din luna mai, urmează să primească cinci salarii restante prin intermediul unui fond de garantare. Impactul financiar total al acestei măsuri guvernamentale se ridică la aproximativ 96,5 milioane de lei.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/neplatiti-din-mai-angajatii-liberty-galati-primesc-cinci-din-cele-sase-salarii-restante-fondurile-vin-de-la-fondul-de-garantare-pentru-plata-creantelor-salariale-1922404514002026121723054925",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23054925/1/bani-buni.jpg?width=640",
+    "data": "2026-12-14T15:52:27Z"
+  },
+  {
+    "titlu": "Experții analizează eficiența Fondului de convergență pentru Transnistria",
+    "rezumat": "Specialiștii consideră că noul Fond de convergență destinat regiunii transnistrene este un instrument util, dar insuficient fără o politică amplă de reintegrare. Mecanismul urmează să devină operațional la începutul anului 2027.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92672/fondul-de-convergenta--experti-mecanismul-nu-poate-inlocui-o-politica-ampla-de-reintegrare",
+    "imagine": "https://storage.moldova1.md/images/285a1189-3d5a-4316-ae9e-40bd3485acc8.jpg",
+    "data": "2026-12-14T15:52:27Z"
+  },
+  {
+    "titlu": "Percheziții la Drochia: Droguri și muniții ridicate de polițiști",
+    "rezumat": "Oamenii legii au efectuat descinderi la domiciliile a trei bărbați din Drochia, bănuiți de trafic de droguri și deținere ilegală de arme. În urma perchezițiilor, au fost confiscate cantități de marijuana și zeci de cartușe.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/751e6b8be93c38c6/video-perchezitii-la-drochia-marijuana-de-150-mii-de-lei-si-24-de-cartuse-descoperite-de-politisti-trei-barbati-cercetati-pentru-trafic-de-droguri-si-detinere-ilegala-de-munitii.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261214171220/84dd2b17c52819332958812165f15b92bbc36f48fa5d263e2847da0834d17511.png",
+    "data": "2026-12-14T15:52:27Z"
+  },
+  {
     "titlu": "România și Bulgaria vor construi trei noi poduri peste Dunăre",
     "rezumat": "Premierul bulgar a pledat pentru accelerarea proiectelor de infrastructură transfrontalieră pentru a atrage fonduri europene. Oficialul a subliniat că autoritățile vor continua demersurile în această direcție.",
     "sursa": "Știrile ProTV",
@@ -6181,122 +6298,5 @@
     "link": "https://stirileprotv.ro/stiri/actualitate/facebook-instagram-si-whatsapp-au-picat-utilizatorii-nu-isi-pot-accesa-conturile-sunt-probleme-si-in-romania.html",
     "imagine": "https://stirileprotv.ro/img/2025/10/06/210000/62580869.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C563%2C0%2C104&watermark=og&w=1280",
     "data": "2026-12-14T05:42:05Z"
-  },
-  {
-    "titlu": "Trafic rutier în condiții de iarnă în mai multe județe",
-    "rezumat": "Centrul Infotrafic anunță că nu sunt drumuri blocate sau accidente grave, însă în mai multe zone se circulă pe ninsori și ploi slabe. Șoferii sunt sfătuiți să adapteze viteza la condițiile de drum.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/cum-se-circula-pe-drumurile-din-tara-infotrafic-anunta-precipitatii-in-mai-multe-judete-soferii-indrumati-sa-adapteze-viteza-23859362",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2025/10/trafic-ceata-3.png",
-    "data": "2026-12-14T05:32:30Z"
-  },
-  {
-    "titlu": "Americani mutați în Rusia, folosiți pentru propaganda Kremlinului",
-    "rezumat": "Mai mulți cetățeni americani nemulțumiți s-au mutat în Rusia lui Vladimir Putin. Această migrație este intens folosită de Kremlin în scopuri propagandistice.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/rusia/rusia-lui-vladimir-putin-refugiu-pentru-americanii-nemultumiti-de-propria-tara-cum-transforma-kremlinul-migratia-in-propaganda-4069327",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjI5JTJGMzAzNTY4NF8zMDM1/Njg0X09XVXdNV1EzTkdGaFkyWmtOV1kw/T0RNd09EYzFaR0UyWkRjNE5ERTJPQV90/aHVtYl8uanBnJnc9MTIwMCZoPTYzMCZ6/Yz0xJmhhc2g9Njc5NzU2NWRlMDRmODQxNWM0YzhiMjAxNmM5NWJjNjA=.thumb.jpg",
-    "data": "2026-12-14T05:32:30Z"
-  },
-  {
-    "titlu": "Chișinăul cere Rusiei despăgubiri pentru poluarea râului Nistru",
-    "rezumat": "Republica Moldova va solicita Federației Ruse despăgubiri de peste 455 de milioane de lei pentru prejudiciile aduse mediului. Suma acoperă daunele provocate de poluarea râului Nistru înregistrată în această vară.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92602/r-moldova-va-cere-rusiei-despagubiri-pentru-poluarea-mediului-ministrul-hajder--e-important-sa-cerem-sa-aratam-cat-de-mult-am-fost-afectati-",
-    "imagine": "https://storage.moldova1.md/images/bfe6c232-f287-4ae8-8b82-2ce60257504e.jpg",
-    "data": "2026-12-14T05:32:30Z"
-  },
-  {
-    "titlu": "Noi măsuri de austeritate pregătite de Guvern pentru anul 2027",
-    "rezumat": "Guvernul intenționează să mențină înghețate salariile bugetarilor, sporurile și alocațiile și în anul 2027. Totodată, Executivul plănuiește înființarea unui nou fond de consultanță și reprezentare.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/economie/inca-un-an-cu-cureaua-stransa-salarii-alocatii-si-pensii-speciale-inghetate-in-2027-guvernul-isi-face-insa-un-fond-nou-de-reprezentare-si-consultanta-document",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2025/10/bani_pexels-emil-kalibradov-7085776-scaled.jpg",
-    "data": "2026-12-14T05:32:30Z"
-  },
-  {
-    "titlu": "Cursul valutar anunțat de Banca Națională a Moldovei",
-    "rezumat": "Banca Națională a Moldovei a stabilit cursul oficial pentru euro la 20,18 lei, iar dolarul american la 18,64 lei. Leul românesc este cotat la 3,77 lei.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/cursul-valutar-pentru-14-decembrie-cat-costa-euro-si-dolarul",
-    "imagine": "https://realitatea.md/wp-content/uploads/2023/03/FotoJet-3-4.jpg",
-    "data": "2026-12-14T05:32:30Z"
-  },
-  {
-    "titlu": "Personalul din învățământ își primește salariile",
-    "rezumat": "Profesorii și angajații din sistemul de educație își încasează drepturile salariale. Aplicația de salarizare a fost recent actualizată pentru a include voucherele de vacanță și hotărârile judecătorești.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/zi-de-salariu-pentru-profesorii-si-angajatii-din-invatamant-recent-aplicatia-de-salarizare-a-fost-actualizata-in-legatura-cu-plata-hotararilor-judecatoresti-si-voucherele-de-vacanta-2026",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2023/07/dreamstime_s_42651535.jpg",
-    "data": "2026-12-14T05:32:30Z"
-  },
-  {
-    "titlu": "Provocările mamelor de adolescenți: Misha vorbește despre fiica ei",
-    "rezumat": "Artista Misha a povestit cu umor despre provocările aduse de adolescența fiicei sale, Maya. Aceasta a recunoscut că trecerea la noua etapă a vieții testează constant răbdarea părinților.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/82268fb850bc682c/misha-confesiuni-savuroase-despre-maya-fiica-ei-si-a-lui-connect-r-cum-gestioneaza-artista-provocarile-adolescentei.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261214071212/02d9cddc76777386c17c1ebf582f669186e0b4d7df663e3e51ff5ca34e57a11d.png",
-    "data": "2026-12-14T05:32:30Z"
-  },
-  {
-    "titlu": "Probleme tehnice majore la rețelele de socializare Meta",
-    "rezumat": "Platformele Facebook, Instagram și WhatsApp au înregistrat întreruperi de funcționare. Utilizatorii din mai multe state au semnalat că nu își pot accesa conturile.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/tehnologie/facebook-instagram-si-whatsapp-au-picat-utilizatorii-nu-pot-accesa-conturile-675472.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F14%2F675472%2Fshutterstock-2797793719-06105cab.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-14T05:32:30Z"
-  },
-  {
-    "titlu": "Decizia privind indexarea pensiilor va fi luată în câteva zile",
-    "rezumat": "Guvernul va stabili în curând procentul de indexare a pensiilor. Ministrul Muncii s-a arătat optimist cu privire la termenul în care va fi adoptată hotărârea.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/ministrul-muncii-a-anuntat-cand-va-lua-decizia-privind-indexarea-pensiilor-eu-sunt-foarte-optimist.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/07/144031/shutterstock-oameni-strazi.jpg?fm=jpg&q=80&fit=crop&crop=4898%2C2755%2C0%2C32&watermark=og&w=1280",
-    "data": "2026-12-14T05:22:11Z"
-  },
-  {
-    "titlu": "Atac iranian asupra unei baze militare din Kuweit",
-    "rezumat": "Gărzile Revoluționare Iraniene au vizat un centru de comunicații pentru drone americane la baza aeriană Ali Al Salem. Acesta este primul incident de acest fel semnalat în ultima perioadă.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/corpul-garzilor-revolutionare-iraniene-a-atacat-un-centru-de-comunicatii-pentru-ghidarea-dronelor-americane-in-kuweit-1922400914442026120723053664",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23053664/1/tinta-kuwait-x.jpg?width=640",
-    "data": "2026-12-14T05:22:11Z"
-  },
-  {
-    "titlu": "Prognoza meteo pentru 14 decembrie: cer înnorat și temperaturi scăzute",
-    "rezumat": "Vremea va fi înnorată în toată țara, cu temperaturi maxime de până la 7 grade Celsius în sud. În nordul țării, valorile termice vor fi mai coborâte, ajungând la cel mult 2 grade.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/vremea-pentru-14-decembrie-cate-grade-vor-indica-termometrele",
-    "imagine": "https://realitatea.md/wp-content/uploads/2024/09/cer-noros.jpg",
-    "data": "2026-12-14T05:22:11Z"
-  },
-  {
-    "titlu": "Probleme tehnice majore pentru WhatsApp, Facebook și Instagram",
-    "rezumat": "Utilizatori din România și din alte țări au raportat dificultăți la trimiterea mesajelor și accesarea conturilor. Deranjamentele au afectat funcționarea mai multor platforme sociale importante.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/whatsapp-nu-functioneaza-pentru-unii-utilizatori-2578798.html",
-    "imagine": "https://cdn.adh.reperio.news/image-4/4415214c-9caa-4afc-aaf3-be0c609d6b40/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-14T05:22:11Z"
-  },
-  {
-    "titlu": "Calendarul zilei de 14 decembrie: aniversări și comemorări",
-    "rezumat": "Cunoscuta interpretă Aura Urziceanu împlinește vârsta de 80 de ani. Totodată, sunt comemorați doi ani de la trecerea în neființă a lui Mircea Diaconu.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/14-decembrie-calendarul-zilei-aura-urziceanu-80-de-ani-mircea-diaconu-rob-reiner-21088348",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/14d.jpg",
-    "data": "2026-12-14T05:22:11Z"
   }
 ]
