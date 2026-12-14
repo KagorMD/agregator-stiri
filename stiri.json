@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Marea Britanie avertizează: Rusia își va intensifica atacurile până în 2027",
+    "rezumat": "Șeful armatei britanice va avertiza că Rusia își va amplifica ofensiva în Ucraina și acțiunile hibride împotriva Europei până în 2027. Declarația face parte din discursul anual privind starea forțelor armate ale Regatului Unit.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/reuters-rusia-va-intensifica-atacurile-asupra-ucrainei-si-razboiul-hibrid-in-2027-va-avertiza-luni-seful-armatei-britanice-1922403614542026120623053603",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23053603/1/putin-conf-presa-eur.jpg?width=640",
+    "data": "2026-12-14T04:42:19Z"
+  },
+  {
+    "titlu": "Operațiune majoră de salvare în India după o explozie într-o mină",
+    "rezumat": "Autoritățile din India au mobilizat o echipă de salvare a forțelor aeriene după ce 40 de muncitori au rămas blocați în mina Chinakuri. Incidentul a avut loc în statul West Bengal, în urma unei explozii.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/india/india-west-bengal-mine-blast-workers-trapped-b3102003.html",
+    "imagine": "https://static.independent.co.uk/2026/12/14/04/1247126839..?trim=55,0,55,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-14T04:42:19Z"
+  },
+  {
     "titlu": "Testul de vocabular și logică propus astăzi de Adevărul",
     "rezumat": "Rubrica interactivă „Jocurile zilei” propune cititorilor un nou rebus menit să le testeze atenția și cultura generală. Exercițiul este conceput pentru câteva minute de concentrare și antrenament mental.",
     "sursa": "Adevărul",
@@ -6279,24 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.news.ro/externe/rusia-a-pierdut-1-684-111-de-soldati-in-ucraina-de-la-inceputul-invaziei-din-24-februarie-2022-1922403313262026120923051827",
     "imagine": "https://i0.1616.ro/media/2/2701/33639/23051827/1/rusia-pierderi-bbc-mediazona-tw.png?width=640",
-    "data": "2026-12-13T07:42:34Z"
-  },
-  {
-    "titlu": "Vreme rece de iarnă și maxime de 5 grade în Republica Moldova",
-    "rezumat": "Meteorologii anunță o vreme stabilă, fără precipitații, cu temperaturi maxime de până la 5 grade Celsius în țară și 3 grade în Chișinău.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/ce233101ac5649e4/vreme-fara-precipitatii-cu-maxime-de-pana-la-5-grade-celsius.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261213071224/0354b583-4d0f-4bc6-a45c-ef9d2f6586af.jpg",
-    "data": "2026-12-13T07:42:34Z"
-  },
-  {
-    "titlu": "Efectele devastatoare ale războiului asupra economiei Rusiei",
-    "rezumat": "Calculul greșit al lui Vladimir privind invazia din Ucraina amenință să sufoce economia Rusiei pe termen lung, în timp ce bombardamentele continuă.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/cum-este-distrusa-rusia-de-razboiul-lui-putin-efectele-ascunse-ale-conflictului-din-ucraina-ameninta-sa-ingroape-economia-rusa",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797147650584-gvjoweanm1.jpg",
     "data": "2026-12-13T07:42:34Z"
   }
 ]
