@@ -1,12 +1,102 @@
 [
   {
-    "titlu": "Kazahstanul vizează parteneriate cu SUA în tehnologie și industrie",
-    "rezumat": "Kazahstanul urmărește extinderea cooperării cu companii americane în domenii precum inteligența artificială, explorarea spațială și producția industrială. Scopul este consolidarea sectorului tehnologic și creșterea valorii adăugate a economiei naționale.",
-    "sursa": "Euronews",
+    "titlu": "Celta Vigo îl susține în continuare pe portarul Ionuț Radu",
+    "rezumat": "Clubul spaniol Celta Vigo i-a acordat întreaga sa încredere portarului român Ionuț Radu, în urma unui incident neplăcut în care acesta a fost implicat.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/spania/decizia-luata-de-celta-vigo-dupa-ce-ionut-radu-a-fost-sechestrat-de-hoti.html",
+    "imagine": "https://www.sport.ro/img/2026/11/09/063459/ionut-radu-2.jpg?fm=jpg&q=80&fit=crop&crop=3015%2C1697%2C0%2C42&w=1280",
+    "data": "2026-12-14T19:52:28Z"
+  },
+  {
+    "titlu": "Doliu în învățământ: A murit Ana Ivlev, fostă directoare",
+    "rezumat": "Comunitatea Liceului „Miguel de Cervantes” din Chișinău anunță cu regret decesul Anei Ivlev, fostă directoare a instituției. Profesorii au transmis mesaje de condoleanțe și au evocat contribuția sa la dezvoltarea școlii.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/b62642adefeb8ae1/doliu-la-liceul-miguel-de-cervantes-din-chisinau-fosta-directoare-ana-ivlev-a-decedat.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261214211232/97830e42-ffa7-4adc-8371-40c24430c74c.png",
+    "data": "2026-12-14T19:52:28Z"
+  },
+  {
+    "titlu": "Contradicțiile lui Vladimir Putin privind conflictul din Ucraina la G20",
+    "rezumat": "În cadrul summitului G20, liderul de la Kremlin s-a contrazicut singur negând invazia din Ucraina, dar încercând în același timp să o justifice.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/summitul-g20-putin-se-contrazice-cand-neaga-invazia-in-ucraina-dar-in-acelasi-timp-o-justifica",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/11/Putin.jpg",
+    "data": "2026-12-14T19:52:28Z"
+  },
+  {
+    "titlu": "Kelemen Hunor avertizează asupra riscurilor unei alianțe PSD-AUR",
+    "rezumat": "Președintele UDMR susține că apropierea dintre PSD și aripa AUR va duce la normalizarea discursurilor extremiste în societate. El consideră că această strategie va avea un cost politic ridicat pentru social-democrați.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/kelemen-hunor-despre-pericolul-colaborarii-psd-aur-incet-incet-lumea-se-va-obisnui-cu-raul-4079599",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
+    "data": "2026-12-14T19:52:28Z"
+  },
+  {
+    "titlu": "Donald Trump urmărește un acord petrolier cu Xi Jinping la G20",
+    "rezumat": "Președintele american a declarat că speră să încheie o înțelegere cu omologul său chinez pentru a crește exporturile de petrol către China. Anunțul a fost făcut la deschiderea summitului G20.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/g20-trump-spera-sa-ajunga-la-un-acord-cu-xi-jinping-pentru-ca-sua-sa-vanda-mai-mult-petrol-chinei_1004845.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/09/Trump-si-Xi-Jinping-4365.webp",
+    "data": "2026-12-14T19:52:28Z"
+  },
+  {
+    "titlu": "Amazon amenință clienții din New York cu scumpiri din cauza unei legi",
+    "rezumat": "Gigantul american avertizează că ar putea adăuga o taxă de până la 5 dolari per comandă. Măsura vine ca reacție la o nouă propunere legislativă susținută de autoritățile locale.",
+    "sursa": "Business Insider",
     "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/14/tokayev-discusses-space-ai-and-industrial-cooperation-with-us-companies-ahead-of-g20",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/36/29/1200x675_cmsv2_6ee9503b-7327-577e-a47e-e415b329ef1a-10033629.jpg",
-    "data": "2026-12-14T19:42:26Z"
+    "link": "https://www.businessinsider.com/amazon-new-york-delivery-protection-action-5-dollars-2026-12",
+    "imagine": "https://i.insider.com/6b20384c1d46fc6a7bdf7e45?width=1200&format=jpeg",
+    "data": "2026-12-14T19:52:28Z"
+  },
+  {
+    "titlu": "Noi probleme pentru platforma cloud Microsoft în urma unei pane majore",
+    "rezumat": "Serviciul Azure s-a confruntat cu o întrerupere de 11 ore care a afectat negativ activitatea utilizatorilor. Problemele legate de permisiuni au întârziat procesul de recuperare automată.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Microsoft_Azure_Storage_Racks.png",
+    "data": "2026-12-14T19:52:28Z"
+  },
+  {
+    "titlu": "Uniunea Europeană impune sancțiuni împotriva Iranului pentru atacuri cibernetice",
+    "rezumat": "Bruxellesul a sancționat o unitate cibernetică a Gărzilor Revoluționare Iraniene. Măsura a fost luată după atacuri informatice care au provocat incendii și pierderi de alimente.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6af305e6-1794311654.jpg?resize=1920%2C1440",
+    "data": "2026-12-14T19:52:28Z"
+  },
+  {
+    "titlu": "Critici la adresa summitului G20: O întâlnire axată mai mult pe imagine",
+    "rezumat": "Foști oficiali americani descriu summitul drept un eveniment cu oportunități bune de fotografiere, dar lipsit de substanță politică reală. Discuțiile nu au generat rezultate majore.",
+    "sursa": "Channel 4 News",
+    "regiune": "INT",
+    "link": "https://www.channel4.com/news/g20-summit-good-photo-opportunities-not-a-lot-of-substance-former-us-govt-advisor",
+    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/1411-US-GUEST-THUMB.png",
+    "data": "2026-12-14T19:52:28Z"
+  },
+  {
+    "titlu": "Parlamentul European extinde criteriile pentru eticheta „Made in Europe”",
+    "rezumat": "Comisiile parlamentare au aprobat includerea mașinilor electrice din Marea Britanie, Norvegia și Elveția în normele europene de achiziții. De asemenea, piesele auto asiatice vor beneficia de aceleași reglementări.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/parlamentarii-europeni-sustin-includerea-vehiculelor-electrice-britanice-si-a-componentelor-auto-asiatice-in-categoria-made-in-europe-1922404514002026122123055272",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23055272/1/pe-tw.jpg?width=640",
+    "data": "2026-12-14T19:52:28Z"
+  },
+  {
+    "titlu": "ANRE obligă furnizorii de energie să informeze clienții despre ofertele ieftine",
+    "rezumat": "Autoritatea de reglementare pregătește o nouă regulă pentru piața de energie electrică. Furnizorii vor trebui să trimită notificări trimestriale consumatorilor cu privire la tarifele mai avantajoase disponibile.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/anre-pregateste-o-schimbare-importanta-pentru-clientii-la-energie-furnizorii-vor-fi-obligati-sa-anunte-ofertele-mai-ieftine.html",
+    "imagine": "https://stirileprotv.ro/img/2026/07/02/140647/factura-energie.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C562%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-14T19:52:28Z"
   },
   {
     "titlu": "Noi reguli FCC pentru transparența produselor electronice vândute online",
@@ -60,15 +150,6 @@
     "regiune": "INT",
     "link": "https://news.mongabay.com/2026/12/dna-swabs-reveal-vultures-mysterious-eating-habits-and-whales-are-on-the-menu",
     "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14192111/Picture1.jpg",
-    "data": "2026-12-14T19:42:26Z"
-  },
-  {
-    "titlu": "România și oferta Germaniei de a instala radare balistice",
-    "rezumat": "Analistul Ștefan Popescu ridică semne de întrebare privind condițiile în care Germania propune instalarea unor radare de avertizare timpurie în România. Subiectul vizează implicațiile strategice și negocierea acestui parteneriat de securitate.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/opinii/stefan-popescu-germania-radare-in-romania-21090701",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/editorial-stefan-popescu.jpg",
     "data": "2026-12-14T19:42:26Z"
   },
   {
@@ -6217,86 +6298,5 @@
     "link": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank",
     "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-14T065633Z_1196927299_RC2I7PAH810R_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-PROTESTS-1797234695.jpg?resize=1920%2C1440",
     "data": "2026-12-14T09:42:10Z"
-  },
-  {
-    "titlu": "Cei doi șoferi care au blocat tunelul Momaia, sancționați de poliție",
-    "rezumat": "Persoanele care au oprit nejustificat în tunelul Momaia au fost identificate și amendate de poliția rutieră. Acesta a fost al doilea incident de securitate înregistrat în zonă în ultimele zile.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/tunelul-momaia/barbati-coborat-masina-identificati-amendati-cnair-2053496",
-    "imagine": "https://s1.ziareromania.ro/?mmid=7249356b4164801e1f",
-    "data": "2026-12-14T09:42:10Z"
-  },
-  {
-    "titlu": "Tunelul Mureni, finalizat, dar neutilizabil în viitorul apropiat",
-    "rezumat": "Deși tunelul feroviar de pe ruta Brașov-Sighișoara este gata de peste un an, trenurile nu vor circula prin el prea curând. Asociația Pro Infrastructură estimează că deschiderea ar putea fi amânată cu un deceniu.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/tunelul-mureni-este-gata-de-peste-un-an-insa-trenurile-nu-vor-trece-prea-curand-probabil-nu-in-acest-deceniu.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/14/075500/asociatia-pro-infrastructura-facebook.jpg?fm=jpg&q=80&fit=crop&crop=1321%2C744%2C209%2C0&watermark=og&w=1280",
-    "data": "2026-12-14T09:42:10Z"
-  },
-  {
-    "titlu": "Noi reguli pentru radierea mașinilor avariate și verificarea numerelor de înmatriculare",
-    "rezumat": "Autoritățile din Republica Moldova vor permite radierea vehiculelor grav avariate din registrul de stat. De asemenea, poliția va putea ridica temporar certificatele de înmatriculare suspectate de falsificare.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92627/automobilele-grav-avariate-vor-putea-fi-radiate-din-circulatie-iar-certificatele-de-inmatriculare-suspectate-de-falsificare--ridicate-temporar",
-    "imagine": "https://storage.moldova1.md/images/af54f392-741b-46a2-95ea-62c485eedeb4.jpg",
-    "data": "2026-12-14T09:42:10Z"
-  },
-  {
-    "titlu": "Donald Trump cere respect pentru Putin la summitul G20",
-    "rezumat": "Președintele american Donald Trump a declarat că se așteaptă ca liderii G20 să îl trateze cu respect pe Vladimir Putin. Liderul de la Kremlin va participa la summitul de la Miami prin videoconferință.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/trump-sare-iar-in-apararea-lui-putin-sunt-convins-ca-se-vor-comporta-cu-respect",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797240817743-pm844bznwwd.png",
-    "data": "2026-12-14T09:42:10Z"
-  },
-  {
-    "titlu": "Traian Băsescu susține unirea Republicii Moldova cu România",
-    "rezumat": "Fostul președinte al României, Traian Băsescu, este convins că unirea dintre cele două țări se va produce treptat. Acesta a amintit de inițiativele luate în timpul mandatului său pentru a sprijini această apropiere.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/politica/basescu-este-convins-ca-moldova-se-va-uni-cu-romania-treptat-acest-lucru-se-va-intampla",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/dfb402983fb2ca3617c0fa7f569b2d02.jpg",
-    "data": "2026-12-14T09:32:05Z"
-  },
-  {
-    "titlu": "Spania cere UE amânarea ridicării sancțiunilor pentru Venezuela",
-    "rezumat": "Guvernul de la Madrid solicită Uniunii Europene să suspende planurile de ridicare a sancțiunilor impuse Venezuelei. Schimbarea de poziție vine pe fondul opoziției exprimate de noul executiv conservator spaniol.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/14/madrid-puts-brakes-on-eu-sanctions-relief-for-venezuelas-delcy-rodriguez",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/34/20/1200x675_cmsv2_bff41919-c617-5557-9b96-95a5d6c381da-10033420.jpg",
-    "data": "2026-12-14T09:32:05Z"
-  },
-  {
-    "titlu": "Schimbări majore în calculul indicelui ROBOR de către BNR",
-    "rezumat": "Pentru prima dată în ultimele trei decenii, cotația ROBOR a fost publicată la ora 14:00, în loc de ora 11:00. Indicele este stabilit acum direct de Banca Națională a României pe baza tranzacțiilor interbancare.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/dupa-30-de-ani-azi-aflam-la-ora-14-in-loc-de-11-cat-e-indicele-robor-va-fi-calculat-de-bnr_1004584.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/06/robor1-1024x576-1.webp",
-    "data": "2026-12-14T09:32:05Z"
-  },
-  {
-    "titlu": "Propunerea privind evaluarea entuziasmului profesoarelor stârnește reacții",
-    "rezumat": "Ministerul Educației a propus ca entuziasmul la catedră să devină un criteriu în evaluarea cadrelor didactice. Ideea a fost criticată dur de profesori, care cer mai întâi soluționarea problemelor reale din sistem.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/entuziasmetru-omologat-comisii-de-masurare-si-6-pentru-educatie-sau-demisia-cum-au-primit-profesorii-propunerea-lui-sorin-costreie-de-a-evalua-entuziasmul-la-cate",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/Entuziasmetru-omologat.png",
-    "data": "2026-12-14T09:32:05Z"
-  },
-  {
-    "titlu": "Un bărbat din Anenii Noi, lăsat fără economii prin înșelăciune",
-    "rezumat": "Un vârstnic de 66 de ani a pierdut peste un milion de lei după ce a căzut în plasă unor escroci. Poliția a înregistrat mai multe cazuri similare în același weekend, prejudiciul total depășind două milioane de lei.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/social/un-barbat-din-anenii-noi-escrocat-de-peste-un-milion-de-lei-printr-un-apel-telefonic",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/d419df5f4980acd6848ee2e2170af225.jpg",
-    "data": "2026-12-14T09:32:05Z"
   }
 ]
