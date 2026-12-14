@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Întrevedere bilaterală la Giurgiu și Ruse între oficiali români și bulgari",
+    "rezumat": "Premierul a efectuat o vizită de lucru la Giurgiu și Ruse, unde s-a întâlnit cu omologul său bulgar. Cei doi oficiali au purtat discuții oficiale și au susținut o conferință de presă comună.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/luca-niculescu-se-intalneste-astazi-cu-omologul-sau-bulgar-rumen-radev-intrevederi-la-giurgiu-si-ruse-23859366",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/10/8165092-mediafax_foto-mihai_pop_gmn-scaled.jpg",
+    "data": "2026-12-14T06:12:10Z"
+  },
+  {
+    "titlu": "Cutremur devastator în China: Zeci de morți și ninsori care blochează salvarea",
+    "rezumat": "Un cutremur cu magnitudinea de 5,8 s-a produs în nord-vestul Chinei, provocând zeci de morți și răniți. Intervenția echipajelor de salvare este îngreunată semnificativ de ninsorile abundente din zonă.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/cutremur-puternic-in-china-cel-putin-39-de-morti-si-zeci-de-oameni-prinsi-sub-daramaturi-ninsorile-ingreuneaza-interventia-salvatorilor",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/cutremur-china.jpg",
+    "data": "2026-12-14T06:12:10Z"
+  },
+  {
+    "titlu": "Macron a cerut sprijin pentru Ucraina în discuțiile cu Trump",
+    "rezumat": "Președintele Franței a insistat în fața liderului american asupra necesității sprijinului pentru Ucraina. Demersul a avut loc înaintea summitului G20.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/macron-a-insistat-pe-langa-trump-pentru-sprijinirea-ucrainei-inaintea-summitului-g20",
+    "imagine": "https://www.ziarulnational.md/getimages/860x568x2/large/6b1f7a793ee2d_macron-sanchez-madrid-tw.webp",
+    "data": "2026-12-14T06:12:10Z"
+  },
+  {
+    "titlu": "Viitorul lui Cristi Chivu la Inter Milano după remiza cu Torino",
+    "rezumat": "Echipa antrenată de tehnicianul român traversează o perioadă dificilă în actualul sezon. Clubul a analizat situația băncii tehnice în urma rezultatului de egalitate.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/italia/dupa-3-3-cu-torino-inter-milano-i-a-decis-soarta-lui-cristi-chivu.html",
+    "imagine": "https://www.sport.ro/img/2026/12/14/060042/imago1087146634h.jpg?fm=jpg&q=80&fit=crop&crop=10500%2C5906%2C0%2C0&w=1280",
+    "data": "2026-12-14T06:12:10Z"
+  },
+  {
+    "titlu": "Întreruperi programate de curent electric în mai multe zone din Republica Moldova",
+    "rezumat": "Furnizorul de energie a anunțat deconectări temporare pentru lucrări de întreținere și modernizare a rețelelor. Măsurile au rolul de a îmbunătăți calitatea serviciilor oferite clienților.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/133cef36f496a92d/deconectari-masive-de-lumina-astazi-in-moldova-lista-adreselor-care-nu-vor-avea-curent-electric.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261214071228/10d968879567832bd85b2090b6eb4a4f170359d5b97e08fbd95ebbb2b9d22ccd.png",
+    "data": "2026-12-14T06:12:10Z"
+  },
+  {
+    "titlu": "Probleme tehnice globale pentru rețelele Facebook, Instagram și WhatsApp",
+    "rezumat": "Platformele de socializare deținute de Meta au înregistrat întreruperi majore la nivel mondial. Zeci de mii de utilizatori au raportat dificultăți de accesare.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/probleme-de-functionare-pentru-facebook-whatsapp-si-instagram-luni-dimineata",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797228349113-sjwixz5zuz.jpg",
+    "data": "2026-12-14T06:12:10Z"
+  },
+  {
+    "titlu": "Iranul susține că a atacat cu dronă o bază aeriană din Kuweit",
+    "rezumat": "Gărzile Revoluționare Iraniene afirmă că baza aeriană Ali Al Salem din Kuweit este utilizată pentru ghidarea dronelor americane. Anunțul vine pe fondul tensiunilor regionale crescute.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-03-02T131608Z_2029272926_RC2BWJAQYS90_RTRMADP_3_IRAN-CRISIS-GULF-KUWAIT-1797223809.jpg?resize=1200%2C630",
+    "data": "2026-12-14T06:12:10Z"
+  },
+  {
+    "titlu": "De ce sunt îngrijorați oamenii de știință în privința ghețarilor din Antarctida",
+    "rezumat": "Două mari platforme de gheață din Antarctida joacă un rol esențial în încetinirea scurgerii gheții spre ocean. Stabilitatea lor este crucială pentru limitarea creșterii nivelului mărilor globale.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/14/antarcticas-ice-shelves-could-trigger-irreversible-sea-level-rise-can-we-stop-their-demise",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/05/98/1200x675_cmsv2_1ae58c87-4f66-56e0-84aa-92afa7aafd9b-10030598.jpg",
+    "data": "2026-12-14T06:12:10Z"
+  },
+  {
+    "titlu": "Avertisment Microsoft: Factorul uman este cea mai mare amenințare cibernetică",
+    "rezumat": "Președintele Microsoft avertizează că lumea se confruntă cu o criză cibernetică majoră. Recentele disfuncționalități globale oferă un semnal de alarmă privind vulnerabilitățile actuale.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/microsoft-president-brad-smith-cybersecurity-ai-perfect-storm-bad-actors-2026-12",
+    "imagine": "https://i.insider.com/6b1f55a0efeedefff8b7c092?width=1200&format=jpeg",
+    "data": "2026-12-14T06:12:10Z"
+  },
+  {
+    "titlu": "Câte mii de ore trebuie să muncească un român pentru o locuință",
+    "rezumat": "Un salariat cu venit mediu trebuie să lucreze zeci de mii de ore pentru achiziția unei case sau a unui apartament prin credit. Accesul la o locuință proprie rămâne o provocare financiară majoră.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/cate-ore-de-munca-sunt-necesare-pentru-cumpararea-unei-locuinte-21089828",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/colaj-electrician.jpg",
+    "data": "2026-12-14T06:12:10Z"
+  },
+  {
+    "titlu": "Ecuadorul a decretat stare de urgență din cauza fenomenului climatic El Niño",
+    "rezumat": "Autoritățile din Ecuador au instituit starea de urgență pentru o perioadă de 90 de zile. Potrivit ONU, actualul fenomen El Niño este cel mai intens înregistrat începând din 1950.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/14/ecuador-declares-90-day-national-emergency-over-el-nino-related-storm-damage",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/31/23/1200x675_cmsv2_5fe74f20-2368-5f8b-b1d0-35b29850360a-10033123.jpg",
+    "data": "2026-12-14T06:12:10Z"
+  },
+  {
+    "titlu": "Bugetul de criză al unui pensionar între facturi și masa de Crăciun",
+    "rezumat": "O simulare financiară arată câți bani îi mai rămân unui pensionar din Capitală după achitarea cheltuielilor de bază. Creșterea prețurilor lasă marje tot mai restrânse pentru Sărbători.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/economie/un-pensionar-cu-2000-de-lei-intre-facturi-si-2578122.html",
+    "imagine": "https://cdn.adh.reperio.news/image-e/e4117b55-5a4b-45b2-8e9d-8f373c0c82a4/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-14T06:12:10Z"
+  },
+  {
     "titlu": "Quizadero: jocul românesc care îmbină cultura generală cu strategia",
     "rezumat": "Dezvoltat de Bogdan Iliescu și Andrei Jugăurs, Quizadero este un joc de cultură generală în care jucătorii pot cuceri teritorii printr-un răspuns corect. Fondatorii își propun să extindă proiectul dincolo de granițele actuale.",
     "sursa": "Start-up.ro",
@@ -6190,113 +6298,5 @@
     "link": "https://www.go4it.ro/content/business/trei-roboti-de-muls-lely-astronaut-a5-next-cresc-productia-medie-de-lapte-cu-2-litri-pe-vaca-la-o-ferma-din-dambovita-19291288",
     "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/robot-muls-lely.jpg",
     "data": "2026-12-13T08:52:33Z"
-  },
-  {
-    "titlu": "Crimă cutremurătoare în Dolj: o tânără și-a ucis iubita",
-    "rezumat": "O femeie de 30 de ani a fost găsită moartă în județul Dolj. Partenera ei în vârstă de 26 de ani a sunat singură la numărul de urgență pentru a mărturisi fapta.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/crima-in-dolj-o-tanara-de-26-de-ani-si-a-ucis-iubita-de-30-de-ani-si-a-sunat-la-112-pentru-a-anunta-fapta-23859095",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/7515327-mediafax_foto-emanuel_titus_iliesi-scaled.jpg",
-    "data": "2026-12-13T08:52:33Z"
-  },
-  {
-    "titlu": "Motivația instanței pentru eliberarea unui patron de la Colectiv",
-    "rezumat": "Paul Cătălin Gancea a fost eliberat condiționat după ce judecătorii i-au analizat comportamentul din penitenciar. Aceștia au luat în calcul cele 31 de recompense și activitățile de voluntariat.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/de-ce-a-fost-eliberat-conditionat-paul-gancea-2578652.html",
-    "imagine": "https://cdn.adh.reperio.news/image-d/dad3b158-1d2b-48c0-b05f-cc1696850c84/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-13T08:52:33Z"
-  },
-  {
-    "titlu": "Creștinii pe stil vechi îl sărbătoresc pe Sfântul Andrei",
-    "rezumat": "Credincioșii care respectă calendarul iulian prăznuiesc sfinții și participă la slujbe religioase. Cei aflați în post beneficiază de dezlegare la pește și vin.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/crestinii-ortodocsi-de-stil-vechi-il-sarbatoresc-astazi-pe-sfantul-andrei",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797151011973-uahs67lem5c.jpg",
-    "data": "2026-12-13T08:52:33Z"
-  },
-  {
-    "titlu": "Alegeri controversate în regiunea transnistreană",
-    "rezumat": "În stânga Nistrului se desfășoară scrutinul pentru funcția de lider al regiunii. Doi candidați se luptă pentru succesiunea lui Vadim Krasnoselski, aflat la final de mandat.",
-    "sursa": "Diez.md",
-    "regiune": "MD",
-    "link": "https://diez.md/2026/12/13/in-regiunea-transnistreana-se-desfasoara-asa-numitele-alegeri-prezidentiale-tot-ce-trebuie-sa-stii",
-    "imagine": "https://diez.md/wp-content/uploads/2026/12/alegeri.jpg",
-    "data": "2026-12-13T08:52:33Z"
-  },
-  {
-    "titlu": "Care a fost pensia medie în România la finalul toamnei",
-    "rezumat": "Casa Națională de Pensii Publice a publicat datele oficiale privind numărul beneficiarilor din sistem. Câștigul mediu lunar a ajuns la o valoare de 2.786 de lei.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/date-cnpp-pensionari-pensia-medie-a-fost-2-786-lei_1004465.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/06/pensionari-6758498576584930.jpg",
-    "data": "2026-12-13T08:52:33Z"
-  },
-  {
-    "titlu": "Doliu național în Serbia după o explozie devastatoare",
-    "rezumat": "O uzină de muniții din apropierea Belgradului a fost oprită în urma unei deflagrații catastrofale. Autoritățile au decretat trei zile de doliu național în memoria victimelor.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/doliu-national-in-serbia-dupa-explozia-de-la-fabrica-de-munitie-prva-iskra-soldata-cu-cel-putin-11-morti-si-sute-de-raniti/33918857.html",
-    "imagine": "https://gdb.rferl.org/68aad308-6255-4f99-a234-512ec08add3d_cx0_cy3_cw0_w1200_h630.jpg",
-    "data": "2026-12-13T08:52:33Z"
-  },
-  {
-    "titlu": "Năsui, despre atacul cibernetic care a lovit Republica Moldova",
-    "rezumat": "Ministrul digitalizării susține că autorii atacului informatic de amploare nu au fost încă identificați. Incidentul a dus anterior la compromiterea datelor a sute de mii de cetățeni.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/politica/cine-se-afla-in-spatele-atacului-cibernetic-din-moldova-raspunsul-lui-nasui",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/53cc62e7c8fc9452cfb2462e525348fb.jpg",
-    "data": "2026-12-13T08:52:33Z"
-  },
-  {
-    "titlu": "Bilanțul sumbru al armatei ruse după patru ani de război",
-    "rezumat": "Statul Major de la Kiev raportează pierderi urmas-e în rândul trupelor Moscovei. Cifra totală a victimelor a depășit pragul de 1,6 milioane de militari de la începutul invaziei.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92552/rusia-a-pierdut-peste-1-68-de-milioane-de-soldati-in-aproape-patru-ani-de-razboi",
-    "imagine": "https://storage.moldova1.md/images/f89b4075-dd12-4437-bd04-9af9980036f6.jpg",
-    "data": "2026-12-13T08:52:33Z"
-  },
-  {
-    "titlu": "Produse la 10 lei disponibile la Târgul de Crăciun din Cluj",
-    "rezumat": "Vizitatorii Târgului de Crăciun din Cluj pot achiziționa dulciuri, gustări calde, decorațiuni și brățări handmade cu doar 10 lei. Comercianții spun că aceste opțiuni accesibile sunt foarte căutate de public.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/ce-poti-cumpara-cu-10-lei-de-la-targul-de-craciun-din-cluj-21089312",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/cumparaturi-de-buget-ce-poti-cumpara-cu-doar-10-lei-de-la-targul-de-craciun-din-cluj-comerciant-mai-cauta-lumea-si-ceva-mai-ieftin-scaled.jpg",
-    "data": "2026-12-13T08:42:31Z"
-  },
-  {
-    "titlu": "Reacția emoționantă a Lorenei Ostase după eșecul cu Ungaria",
-    "rezumat": "Handbalistă Lorena Ostase a vorbit despre starea echipei la o zi după înfrângerea severă suferită de România în fața Ungariei, scor 19-34, la EHF EURO 2026. Jucătoarea a subliniat greutatea emoțională a acestui eșec din grupa principală.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/handbal/lorena-ostase-daramata-la-o-zi-dupa-socul-cu-ungaria-doar-noi-stim-ce-a-fost-in-sufletul-nostru.html",
-    "imagine": "https://www.sport.ro/img/2026/12/13/083135/lorena-ostase.jpeg?fm=jpg&q=80&fit=crop&crop=4175%2C2348%2C0%2C87&w=1280",
-    "data": "2026-12-13T08:42:31Z"
-  },
-  {
-    "titlu": "Donald Trump exclude momentan o intervenție militară în Cuba",
-    "rezumat": "Președintele american Donald Trump a declarat că nu planifică o acțiune militară iminentă în Cuba, în despite zvonurilor privind presiunile de la Washington. El a menționat totuși că situația s-ar putea schimba în viitorul apropiat.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/trump-exclude-pentru-moment-o-interventie-militara-in-cuba-ceva-se-va-intampla-intr-un-viitor-nu-foarte-indepartat-4077235",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjA2JTJGMzA1NTAyMV8zMDU1/MDIxX0RvbmFsZC1UcnVtcC1pbi1CaXJv/dWwtT3ZhbF8tRm90by1Qcm9maW1lZGlh/LmpwZyZ3PTEyMDAmaD02MzAmemM9MSZo/YXNoPTQ1N2FmZTc0ODIzZjIzZWJhNDNjN2I2MTA2OTBiZGY1.thumb.jpg",
-    "data": "2026-12-13T08:42:31Z"
-  },
-  {
-    "titlu": "Economii la energie pentru o familie din Orhei cu un EcoVoucher",
-    "rezumat": "O familie din raionul Orhei și-a redus facturile la electricitate după ce a înlocuit vechiul frigider cu un model eficient energetic. Achiziția a fost sprijinită printr-un program finanțat de Uniunea Europeană.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/social/frigider-nou-cu-un-ecovoucher-cat-economiseste-o-familie-din-orhei",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/44218c546d5bfc6c4102bfc806f7b0b0.jpg",
-    "data": "2026-12-13T08:42:31Z"
   }
 ]
