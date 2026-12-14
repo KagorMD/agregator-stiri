@@ -1,5 +1,131 @@
 [
   {
+    "titlu": "CEO-ul Anthropic: Nimeni nu știe cu adevărat cum funcționează inteligența artificială",
+    "rezumat": "Dario Amodei avertizează că lipsa de înțelegere a modului în care funcționează modelele AI generează riscuri majore pentru siguranță. Totuși, el consideră că riscul ca inteligența artificială să elimine omenirea este mai mic decât estimările pesimiste ale unor cercetători.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/anthropic-amodei-nobody-knows-ai-models-work-121426",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/anthropic_ai.jpg",
+    "data": "2026-12-14T12:22:08Z"
+  },
+  {
+    "titlu": "Rusia propune un fond comun cu SUA pentru reconstrucția Ucrainei",
+    "rezumat": "Un emisar al președintelui Vladimir Putin a declarat că poartă discuții cu parteneri americani privind crearea unui fond financiar destinat reconstrucției regiunii ucrainene afectate de conflict, după încheierea războiului.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/externe/politico-rusia-propune-un-fond-comun-cu-sua-pentru-reconstructia-ucrainei-dupa-razboi-23859536",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/03/8033530-mediafax_foto-abacapress_hepta-scaled.jpg",
+    "data": "2026-12-14T12:22:08Z"
+  },
+  {
+    "titlu": "Cea mai mare companie aeriană din India a anulat 300 de zboruri din cauza unei pene informatice",
+    "rezumat": "Problemele majore legate de sistemul Microsoft Azure au provocat anulări și întârzieri masive de zboruri. Peste 51.000 de pasageri au fost afectați de aceste perturbații.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/india/microsoft-azure-outage-indigo-flights-cancelled-b3102233.html",
+    "imagine": "https://static.independent.co.uk/2026/12/14/10/2026-12-14T050246Z_1329287400_RC2F7PAHW7V1_RTRMADP_3_INTERGLOBE-FLIGHTS.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-14T12:22:08Z"
+  },
+  {
+    "titlu": "Jandarmeriță ucisă în explozia de la o fabrică de muniții după ce și-a salvat copiii",
+    "rezumat": "O femeie maior din Jandarmeria Serbiei și-a pierdut viața într-o explozie violentă la o fabrică din Barič. Aceasta a reușit să le salveze viața celor doi fii ai săi, protejându-i cu propriul corp în momentul deflagrației.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/0ed21f8e7b5b8a64/povestea-jandarmeritei-care-a-murit-in-explozia-de-la-baric-dar-a-reusit-sa-si-salveze-cei-doi-copii-cu-propriul-corp.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261214141216/0624eb67-59e9-4a0e-8f21-b1b30c74480e.png",
+    "data": "2026-12-14T12:22:08Z"
+  },
+  {
+    "titlu": "Prima reacție a portarului Ionuț Radu după incidentul grav din Spania",
+    "rezumat": "Portarul român de la Celta Vigo a trecut prin momente de panică după ce a fost sechestrat și jefuit în propria locuință din Spania, unde se afla împreună cu un prieten.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/spania/ce-a-facut-ionut-radu-la-doua-zile-dupa-ce-a-fost-jefuit-si-sechestrat-de-hoti.html",
+    "imagine": "https://www.sport.ro/img/2026/12/14/121840/imago1082328910h.jpg?fm=jpg&q=80&fit=crop&crop=1042%2C588%2C0%2C22&w=1280",
+    "data": "2026-12-14T12:22:08Z"
+  },
+  {
+    "titlu": "Premierul francez trece cu bine peste noi moțiuni de cenzură",
+    "rezumat": "Șeful guvernului din Franța se află sub o presiune uriașă pentru a adopta bugetul înainte de sărbătorile de iarnă. Totul se întâmplă în contextul pregătirilor pentru alegerile prezidențiale de anul viitor.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/14/french-pm-sebastien-lecornu-survives-new-no-confidence-votes-in-budget-marathon",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/37/32/1200x675_cmsv2_f0086725-f844-591e-a194-a283ee1747f1-10033732.jpg",
+    "data": "2026-12-14T12:22:08Z"
+  },
+  {
+    "titlu": "Apel emoționant al tinerilor în Parlament privind violența școlară și sănătatea mintală",
+    "rezumat": "Patru elevi au cerut în fața senatorilor accesul adolescenților la consiliere psihologică fără a fi nevoie de acordul părinților. Aceștia au tras un semnal de alarmă cu privire la teama resimțită zilnic de elevi față de violența din școli.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/cum-v-ati-simti-daca-v-ati-trezi-in-fiecare-dimineata-cu-teama-de-a-merge-la-scoala-cand-un-copil-este-ranit-tacerea-noastra-devine-o-complicitate-mesajele-transmise-parlamentarilor-de-patru-tin",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/Elevi-in-plenul-Senatului-20-noiembrie.jpg",
+    "data": "2026-12-14T12:22:08Z"
+  },
+  {
+    "titlu": "Parlamentul găzduiește o expoziție dedicată tradițiilor de iarnă realizată de elevi din Drochia",
+    "rezumat": "Instituția legislativă a expus lucrări artistice inspirate din datinele de iarnă. Expoziția a fost creată de elevii din raionul Drochia.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/traditiile-de-iarna-in-culori-expozitia-elevilor-din-drochia-gazduita-de-parlament",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x787x2/large/6b1fdb884b3b0_6b1fd46ccad0a_55695046146_4c08468106_k.webp",
+    "data": "2026-12-14T12:22:08Z"
+  },
+  {
+    "titlu": "Ultimele noutăți despre cariera lui Cristian Chivu la Inter",
+    "rezumat": "Portalul de știri oferă cele mai recente informații, analize și transmisiuni live despre activitatea lui Cristian Chivu la clubul italian Inter.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/cautare/cristi-chivu-inter",
+    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
+    "data": "2026-12-14T12:22:08Z"
+  },
+  {
+    "titlu": "Andrei Spînu critică actuala guvernare privind achizițiile de gaze naturale",
+    "rezumat": "Fostul ministru al Infrastructurii susține că achizițiile făcute în sezonul cald ar fi putut reduce semnificativ tariful la gazele naturale pentru consumatori. Declarația vine pe fondul nemulțumirilor legate de costurile actuale din energie.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/economic/spinu-despre-achizitiile-de-gaze-daca-am-fi-cumparat-vara-tariful-ar-fi-fost-de-16-lei",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/5a89a9d1be2278fc806c687e1643b77a.jpg",
+    "data": "2026-12-14T12:22:08Z"
+  },
+  {
+    "titlu": "Medicul Alexandru Herdea: Particularitățile tratamentului ortopedic la copii",
+    "rezumat": "Specialistul în ortopedie pediatrică subliniază că organismul infantil nu trebuie privit la fel ca cel al unui adult. Abordarea medicală în cazul celor mici necesită o atenție și o pregătire complet diferită.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/sanatate/dr-alexandru-herdea-copilul-nu-este-un-adult-in-2578925.html",
+    "imagine": "https://cdn.adh.reperio.news/image-b/b2863957-12c7-4836-adf8-063cfe040f4c/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-14T12:22:08Z"
+  },
+  {
+    "titlu": "Valabilitatea plăcuțelor neutre pentru mașinile din Transnistria ar putea fi prelungită",
+    "rezumat": "Autoritățile analizează extinderea cu încă doi ani a termenului în care șoferii din regiunea transnistreană pot obține plăcuțe de înmatriculare neutre pentru autovehiculele lor.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/termenul-pentru-obtinerea-placutelor-neutre-pentru-vehiculele-din-regiunea-transnistreana-poate-fi-prelungit-cu-2-ani",
+    "imagine": "https://realitatea.md/wp-content/uploads/2021/05/placute-de-inmatriculare.jpg",
+    "data": "2026-12-14T12:22:08Z"
+  },
+  {
+    "titlu": "A început votul pentru desemnarea cel mai bun fotbalist moldovean din 2026",
+    "rezumat": "Portalul de specialitate a dat startul tradiționalului sondaj prin care fanii pot vota cel mai bun fotbalist din Republica Moldova pentru anul 2026.",
+    "sursa": "Moldfootball",
+    "regiune": "MD",
+    "link": "https://moldfootball.com/ru/news/kto-luchsii-futbolist-moldovy-2026-golos",
+    "imagine": "https://moldfootball.com/upfiles/info_line/5505ca03788ab68c43382c8179c956c426152715.webp",
+    "data": "2026-12-14T12:22:08Z"
+  },
+  {
+    "titlu": "Test cu un SUV chinezesc dotat cu frigider și scuaturi cu masaj",
+    "rezumat": "Un jurnalist auto a testat în SUA modelul Li Auto L8 Livis, un SUV de 64.000 de dolari. Vehiculul impresionează prin dotări neobișnuite, precum un frigider încorporat și scaune cu masaj cu pietre calde.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/chinese-ev-li-auto-l8-livis-review-2026-12",
+    "imagine": "https://i.insider.com/6b19d3e6efeedefff8b7b2d8?width=1200&format=jpeg",
+    "data": "2026-12-14T12:22:08Z"
+  },
+  {
     "titlu": "Primul magazin Golden Goose s-a deschis în București",
     "rezumat": "Brandul internațional de lux a inaugurat prima sa reprezentanță din România pe strada George Enescu din Capitală. Magazinul aduce pe piața locală renumitele articole de încălțăminte ale brandului.",
     "sursa": "Economica.net",
@@ -96,15 +222,6 @@
     "regiune": "RO",
     "link": "https://www.news.ro/externe/explozii-serbia-directorul-uzinei-baric-atrage-atentia-asupra-constructiilor-ilegale-ridicate-apropierea-fabricii-respectarea-distantelor-siguranta-sustine-lungul-anilor-sesizat-autoritatile-1922402914102026121323054271",
     "imagine": "https://i0.1616.ro/media/2/2701/33639/23054271/1/director-uzina-baric-nova.jpg?width=640",
-    "data": "2026-12-14T12:12:20Z"
-  },
-  {
-    "titlu": "Un nou traseu turistic rural a fost inaugurat în Anenii Noi",
-    "rezumat": "Inițiativa conectează mai multe localități și antreprenori locali pentru a promova patrimoniul cultural și natural al zonei. Lansarea a avut loc la Castel Mimi, atrăgând vizitatori către mediul rural.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/drumul-impletit-un-nou-itinerar-turistic-in-raionul-anenii-noi-de-la-castel-mimi-spre-comunitatile-locale",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/bulboaca.jpg",
     "data": "2026-12-14T12:12:20Z"
   },
   {
@@ -6181,122 +6298,5 @@
     "link": "https://www.news.ro/economic/elcen-cet-progresu-a-fost-oprita-ca-urmare-a-unei-avarii-la-turbina-cu-abur-manevrele-de-repornire-sunt-in-curs-va-reveni-treptat-in-parametrii-optimi-in-cursul-acestei-ser-1922402713362026121923052906",
     "imagine": "https://i0.1616.ro/media/2/2701/33613/23052906/2/936558694-1655592113247546-3491805984533806560-n.jpg?width=640",
     "data": "2026-12-13T17:32:32Z"
-  },
-  {
-    "titlu": "Noi detalii de la Cotroceni despre radarele militare oferite de Germania",
-    "rezumat": "Președintele României a confirmat existența unor consultări tehnice cu partea germană pentru aducerea unor sisteme avansate de detecție aeriană pe teritoriul național.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/eveniment/nicusor-dan-confirma-discutiile-cu-germania-privind-instalarea-de-radare-antibalistice-in-romania",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/Nicusor-Dan.jpg",
-    "data": "2026-12-13T17:32:32Z"
-  },
-  {
-    "titlu": "Cristina Gherasimov: Justiția are nevoie în continuare de procese stricte de vetting",
-    "rezumat": "Vicepremierul pentru Integrare Europeană a subliniat că autoritățile sunt nevoite să intervină legislativ, deoarece sistemul judecătoresc eșuează în a se curăța singur de problemele de integritate.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/video-gherasimov-am-sperat-ca-justitia-va-incepe-sa-se-autocurete-dar-mai-sunt-probleme-de-integritate",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/cristina-gherasimov.jpg",
-    "data": "2026-12-13T17:32:32Z"
-  },
-  {
-    "titlu": "Guvernul amână din nou reformele esențiale din educație",
-    "rezumat": "Proiectul ordonanței trenuleț prevede amânarea reformelor din educație până în 2028. Măsuri precum masa caldă pentru copii sau voucherele CES sunt din nou amânate.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/ultima-ora-ordonanta-trenulet-amana-a-patra-oara-reformele-din-legea-educatiei-masa-sanatoasa-pentru-un-milion-de-copii-voucherele-ces-scoala-dupa-scoala-desfiintarea-inspectoratelor-scolare-si-fi",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2023/03/dreamstime_s_62559715.jpg",
-    "data": "2026-12-13T17:22:16Z"
-  },
-  {
-    "titlu": "Curse spectaculoase de cămile cu roboți-jochei în Dubai",
-    "rezumat": "Imagini virale din Dubai arată curse de cămile unde jocheii tradiționali au fost înlocuiți cu roboți. Dispozitivele sunt controlate de la distanță de antrenori aflați în vehicule pe o pistă paralelă.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/132d100692557899/video-imagini-virale-din-dubai-cum-se-desfasoara-cursele-de-camile-cu-roboti-jochei-controlati-de-la-distanta.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261213181252/e5d282759ed0f51b075c0e0fd8dc59bac3582b28df88472eaa56efa5083dc237.jpg",
-    "data": "2026-12-13T17:22:16Z"
-  },
-  {
-    "titlu": "Noi detalii șocante înancheta crimei din județul Dolj",
-    "rezumat": "Ancheta privind uciderea tinerei de 30 de ani din Dolj a luat o întorsătură neașteptată. Două femei sunt suspectate că au pus la cale asasinatul, iar procurorii au stabilit motivul crimei.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/rasturnare-de-situatie-in-cazul-crimei-din-dolj-2578751.html",
-    "imagine": "https://cdn.adh.reperio.news/image-7/77d15af8-fe03-49ef-8acc-b850a30f8a49/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-13T17:22:16Z"
-  },
-  {
-    "titlu": "Orașul de coastă din SUA care farmecă vizitatorii de sărbători",
-    "rezumat": "O locuitoare din regiunea New England a descoperit un oraș pitoresc ideal pentru vacanța de iarnă. Localitatea Old Saybrook din Connecticut impresionează prin atmosfera sa festivă și farmecul specific.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/best-coastal-town-to-visit-holidays-new-england-connecticut-2026-12",
-    "imagine": "https://i.insider.com/6b1ace3befeedefff8b7b5dd?width=1200&format=jpeg",
-    "data": "2026-12-13T17:22:16Z"
-  },
-  {
-    "titlu": "Zeci de producători prezenți la Vernisajul Vinului de Iarnă",
-    "rezumat": "Cea de-a 26-a ediție a Vernisajului Vinului de Iarnă a reunit 69 de producători autohtoni. Evenimentul a celebrat realizările industriei vitivinicole din Republica Moldova într-o atmosferă de gală.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/69-de-producatori-si-sute-de-vinuri-la-vernisajul-vinului-de-iarna",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/vernisajul-vinului-2026.jpg",
-    "data": "2026-12-13T17:22:16Z"
-  },
-  {
-    "titlu": "Cristian Bușoi: Prețurile mari la energie reprezintă o provocare majoră",
-    "rezumat": "Noul ministru al Energiei declară că nu există o soluție magică pentru ieftinirea curentului și a gazelor. Prioritatea actuală este asigurarea resurselor energetice necesare pentru populație.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/ministrul-energiei-cristian-busoi-provocarea-cea-mai-dificila-cea-a-preturilor-mari-la-electricitate-si-gaz-natural-nu-exista-o-solutie-magica-care-sa-rezolve-problema-1922401713002026121923052885",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23052885/3/busoi-cristian.jpg?width=640",
-    "data": "2026-12-13T17:22:16Z"
-  },
-  {
-    "titlu": "Primar din Mureș arestat după ce a agresat un polițist",
-    "rezumat": "Un edil din județul Mureș a fost reținut pentru 30 de zile după un incident violent într-o secție de poliție. Acesta l-a lovit pe un agent în urma unui scandal spontan.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/un-primar-din-mures-a-fost-arestat-dupa-ce-a-lovit-un-politist-intr-o-sectie-de-politie-cum-a-pornit-scandalul-4077615",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOSUyRjExJTJGMjk1NTI0OV8yOTU1/MjQ5X21hc2luYS1wb2xpdGllLmpwZyZ3/PTEyMDAmaD02MzAmemM9MSZoYXNoPTM2/NTdjMWE0M2E0YzJhMzVjMzI3MTNmZGIxNDI1M2I2.thumb.jpg",
-    "data": "2026-12-13T17:22:16Z"
-  },
-  {
-    "titlu": "De ce vacanțele în familie pot fi mai relaxante în străinătate",
-    "rezumat": "Călătoriile multigeneraționale în afara țării pot îmbunătăți relațiile de familie. Astfel de experiențe eliminate stresul legat de găzduire și apropiere membrii familiei.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/multigenerational-travel-instead-visiting-family-vacation-2026-12",
-    "imagine": "https://i.insider.com/6b12da9d18e77727cb0cadf3?width=1200&format=jpeg",
-    "data": "2026-12-13T17:12:32Z"
-  },
-  {
-    "titlu": "România ocupă locul 12 în lume la nivelul de cunoaștere a limbii engleze",
-    "rezumat": "România se menține în topul global al competențelor lingvistice pentru limba engleză. Performanța reflectă o deschidere tot mai mare a populației către comunicarea internațională.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/romania-pe-locul-12-in-lume-la-cunoasterea-limbii-engleze-in-2026",
-    "imagine": "https://www.ziarulnational.md/getimages/1025x1535x2/large/6b1ec21980024_English-Proficiency-Around-the-World_12032026-1.webp",
-    "data": "2026-12-13T17:12:32Z"
-  },
-  {
-    "titlu": "Nicuşor Dan avertizează asupra riscurilor tot mai mari ale războiului hibrid",
-    "rezumat": "Preşedintele a subliniat că războiul hibrid nu depinde de distanță, menționând recentele sabotaje, dezinformări și atacuri cibernetice din Europa. Declarația a fost făcută în cadrul vizitei oficiale a omologului său portughez.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/nicusor-dan-razboiul-hibrid-e-mult-putin-dependent-distanta-ati-vazut-incercarile-sabotaj-diferite-locuri-europa-ati-vazut-campanii-dezinformare-atacuri-cibernetice-multe-tari-europa-1922400013302026121923052841",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23052841/1/screenshot-2026-12-13-190230.png?width=640",
-    "data": "2026-12-13T17:12:32Z"
-  },
-  {
-    "titlu": "Armata SUA a testat cu succes o dronă realizată prin imprimare 3D",
-    "rezumat": "Infanteriștii marini americani au reuşit să printeze, să asambleze şi să piloteze o dronă contra cronometru. Testul a avut loc în cadrul exercițiului militar Steel Knight 26.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/tehnologie-militara/infanteristii-marini-americani-au-imprimat-3d-asamblat-si-testat-o-drona-in-cadrul-unui-exercitiu-militar-19291308",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/DB_image_4010.jpg",
-    "data": "2026-12-13T17:12:32Z"
   }
 ]
