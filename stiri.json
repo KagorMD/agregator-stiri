@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Misterul din spatele inteligenței artificiale: Ce recunosc șefii din industrie",
+    "rezumat": "Dario Amodei, directorul Anthropic, a recunoscut că niciun producător nu înțelege pe deplin mecanismele interne ale modelelor actuale de inteligență artificială. El a glumit pe tema deciziilor majore, menționând că se consultă uneori cu calul său.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/seful-anthropic-nu-stim-cum-functioneaza-modelele-de-inteligenta-artificiala-de-c",
+    "imagine": "https://www.datocms-assets.com/43475/1797252468-ap26323608948940.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-14T13:52:08Z"
+  },
+  {
+    "titlu": "Avertismente ignorate înainte de tragedia de la uzina din Barič",
+    "rezumat": "Directorul fabricii din Barič trăsese anterior un semnal de alarmă către autorități cu privire la construcțiile ilegale ridicate în imediata apropiere a amplasamentului. Incidentul a stârnit îngrijorări majore privind siguranța zonei.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/directorul-uzinei-din-bari-avertizase-autoritatile-despre-constructiile-ilegale-din-apropiere",
+    "imagine": "https://www.ziarulnational.md/getimages/972x575x2/large/6b1feb015332b_director-uzina-baric-nova.webp",
+    "data": "2026-12-14T13:52:08Z"
+  },
+  {
+    "titlu": "Microprocesoarele viitorului: Firele microscopice care depășesc performanța cuprului",
+    "rezumat": "Cercetătorii de la Stanford au descoperit că fosfura de niobiu devine un conductor electric mai bun pe măsură ce se micșorează. Această inovație ar putea sta la baza unei noi generații de cipuri mult mai mici și mai eficiente energetic.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/nanoscale-wires-conduct-electricity.webp",
+    "data": "2026-12-14T13:52:08Z"
+  },
+  {
+    "titlu": "Subiectele de la simularea Evaluării Naționale 2026 în județul Timiș",
+    "rezumat": "Elevii de clasa a VIII-a din Timiș au susținut simularea probei de limba și literatura română. Aceștia au avut de rezolvat cerințe pe baza unui fragment din romanul „Toate pânzele sus” de Radu Tudoran.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/subiectele-de-la-simularea-judeteana-timis-evaluare-nationala-2026-proba-de-limba-romana-elevii-au-avut-de-rezolvat-cerinte-pe-baza-unui-fragment-din-toate-panzele-sus-de-radu-tudoran",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/07/dreamstime_m_229181570.jpg",
+    "data": "2026-12-14T13:52:08Z"
+  },
+  {
+    "titlu": "Guvernul suplimentează fondurile pentru întreținerea drumurilor naționale în 2026",
+    "rezumat": "Executivul a aprobat suplimentarea bugetului pentru infrastructura rutieră cu 300 de milioane de lei, totalul depășind 2,1 miliarde de lei. Sumele vor fi folosite pentru deszăpezire, reparații și reabilitarea tronsoanelor cu probleme.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/peste-21-miliarde-de-lei-pentru-drumurile-nationale-unde-vor-fi-alocati-banii-suplimentari",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/11/drumuri-1.jpg",
+    "data": "2026-12-14T13:52:08Z"
+  },
+  {
+    "titlu": "Reacția presei din Ungaria după jaful armat suferit de Ionuț Radu",
+    "rezumat": "Incidentul nefericit în care portarul Ionuț Radu a fost jefuit și sechestrat de hoți în Spania a atras atenția presei internaționale. Cazul a fost preluat și mediatizat pe larg și de jurnaliștii maghiari.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/stranieri/ce-a-scris-presa-din-ungaria-dupa-ce-ionut-radu-a-fost-jefuit-si-sechestrat-de-hoti-in-spania.html",
+    "imagine": "https://www.sport.ro/img/2026/11/09/063459/ionut-radu-2.jpg?fm=jpg&q=80&fit=crop&crop=3015%2C1696%2C0%2C63&w=1280",
+    "data": "2026-12-14T13:52:08Z"
+  },
+  {
+    "titlu": "OpenAI lansează GPT-6.3 Astra, sistemul capabil de autonomie totală",
+    "rezumat": "Noua inteligență artificială prezentată de OpenAI poate funcționa autonom timp de 24 de ore. Sistemul aduce capabilități avansate de analiză directă pentru conținut audio și video.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/openai-lanseaza-gpt-6-3-astra-inteligenta-artificiala-care-poate-lucra-autonom-timp-de-24-de-ore-si-poate-analiza-direct-inregistrari-audio-si-video",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/GPT-6.3-Astra.jpg",
+    "data": "2026-12-14T13:52:08Z"
+  },
+  {
+    "titlu": "ANM anunță cum va fi vremea de Crăciun: Ninsori și oscilații termice",
+    "rezumat": "Administrația Națională de Meteorologie prognozează o perioadă cu variații mari de temperatură în toată țara. Meteorologii anunță că iarna își va intra în drepturi, cu șanse mari de ninsori de sărbători.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/meteo/cum-va-fi-vremea-de-craciun-anm-anunta-schimbari-importante-de-temperatura-si-revenirea-ninsorilor-prognoza-pentru-urmatoarele-doua-saptamani-23859550",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/02/8098932-mediafax_foto-alexandru_dobre-scaled.jpg",
+    "data": "2026-12-14T13:52:08Z"
+  },
+  {
+    "titlu": "Blocaje administrative pentru un nou complex rezidențial în Chișinău",
+    "rezumat": "Un proiect imobiliar propus pe locul unei foste construcții sovietice din centrul Chișinăului întâmpină noi obstacole birocratice. Companiile dezvoltatoare acuză dificultăți în finalizarea demersurilor legale, deși obținuseră avize inițiale.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/7cd7e9d6a9fa0a5e/video-proiect-rezidential-blocat-langa-artico-jurist-pentru-noi-a-fost-halucinant-sa-aflam-ca-app-ne-permite-sa-finalizam-casa-pionerilor.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261214151236/a8adac1cd02e5026d9d4bf56e06ee9551590967f90effbba5458978e8fa1231f.jpg",
+    "data": "2026-12-14T13:52:08Z"
+  },
+  {
+    "titlu": "Procuratura Anticorupție cere pedepse mai aspre în dosarul Aeroportului Chișinău",
+    "rezumat": "Autoritățile judiciare au contestat sentința pronunțată în dosarul concesionării aeroportului. Procurorii solicită sancțiuni mai severe în cauza în care fostul premier Iurie Leancă a primit o condamnare de șase ani.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/procuratura-anticoruptie-cere-pedepse-mai-aspre-in-dosarul-concesionarii-aeroportului-chisinau/33919566.html",
+    "imagine": "https://gdb.rferl.org/01000000-0a00-0242-6ebd-08db57b7f010_w1200_h630.jpg",
+    "data": "2026-12-14T13:52:08Z"
+  },
+  {
+    "titlu": "Casa Albă obligă agențiile federale să folosească inteligența artificială în securitatea cibernetică",
+    "rezumat": "O nouă directivă semnată de Donald Trump stabilește termene stricte pentru instituțiile guvernamentale. Acestea trebuie să își inventarieze sistemele, să evalueze riscurile și să remedieze vulnerabilitățile folosind instrumente AI.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/trump-cybersecurity-memo-federal-agencies-ai-defenses-121426",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/donald-trump-signs-121426.jpg",
+    "data": "2026-12-14T13:52:08Z"
+  },
+  {
     "titlu": "Crimă cutremurătoare în Iași: o femeie, ucisă de propriul soț",
     "rezumat": "O femeie de 43 de ani din județul Iași a fost înjunghiată mortal de soț în locuința lor. După comiterea faptei, bărbatul a sunat la 112 pentru a anunța crima.",
     "sursa": "Știrile ProTV",
@@ -6199,104 +6298,5 @@
     "link": "https://stiri.md/article/international/abia-am-inceput-prima-reactie-a-lui-netanyahu-dupa-protestele-de-la-tel-aviv",
     "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/c743b6dcd4216b0c883c79504c21e2b5.jpg",
     "data": "2026-12-13T20:02:37Z"
-  },
-  {
-    "titlu": "Guvernul va decide în curând indexarea pensiilor, estimată la 7,3%",
-    "rezumat": "Ministrul Muncii a anunțat că Executivul va stabili în câteva zile procentul pentru indexarea pensiilor. Oficialul s-a arătat optimist că variantă finală va fi de 7,3%.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/ministrul-muncii-anunta-ca-in-cateva-zile-guvernul-va-lua-decizia-privind-indexarea-pensiilor-nu-stiu-daca-e-maine-cred-ca-e-poimaine-eu-sunt-foarte-optimist-ca-7-3-va-fi-varianta-finala-1922405813262026122123053171",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23053171/1/screenshot-2026-03-18-155622.jpg?width=640",
-    "data": "2026-12-13T20:02:37Z"
-  },
-  {
-    "titlu": "Bastonul pliabil HurryCane: stabilitate sporită și design compact pentru utilizatori",
-    "rezumat": "Bastonul pliabil HurryCane oferă mobilitate și siguranță datorită bazei cu trei puncte de contact. Produsul se remarcă prin greutate redusă, înălțime reglabilă și un design ușor de manevrat.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/accesorii/dispozitivul-de-sprijin-pentru-mobilitate-hurrycane-are-design-pliabil-si-baza-cu-trei-puncte-de-contact-19291316",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/hurrycane-scaled.jpg",
-    "data": "2026-12-13T20:02:37Z"
-  },
-  {
-    "titlu": "Critici dure în presa din Italia pentru Radu Drăgușin după eșecul Fiorentinei",
-    "rezumat": "Fiorentina a fost învinsă în deplasare de Parma, scor 1-0, în etapa a 15-a din Serie A. Radu Drăgușin a evoluat integralist, dar a fost aspru criticat de presa italiană pentru prestația sa.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/stranieri/italienii-il-distrug-pe-radu-dragusin-dupa-parma-fiorentina-1-0-iarasi-a-dormit.html",
-    "imagine": "https://www.sport.ro/img/2026/12/13/195659/dragusin-parma-1.jpg?fm=jpg&q=80&fit=crop&crop=3291%2C1851%2C0%2C206&w=1280",
-    "data": "2026-12-13T20:02:37Z"
-  },
-  {
-    "titlu": "73 de migranți salvați în apropierea insulei Lanzarote din Spania",
-    "rezumat": "Autoritățile spaniole au salvat 73 de persoane în apele Canarelor, după o perioadă de acalmie de opt zile fără debarcări. Îmbunătățirea vremii pe mare ar putea genera noi plecări de pe coasta Africii.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/13/73-migrants-rescued-off-lanzarote-as-services-prepare-for-possible-new-canary-islands-arri",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/25/28/1200x675_cmsv2_8a3458e2-7e34-5609-ae87-de87e7df084c-10032528.jpg",
-    "data": "2026-12-13T20:02:37Z"
-  },
-  {
-    "titlu": "Aston Villa s-a impus fără emoții în fața celor de la Coventry",
-    "rezumat": "Formația pregătită de Unai Emery a obținut o victorie categorică împotriva celor de la Coventry City, într-o partidă contând pentru etapa a 15-a din campionatul englez.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/anglia/set-in-premier-league-unai-emery-victorie-clara-in-fata-lui-coventry.html",
-    "imagine": "https://www.sport.ro/img/2026/01/29/132157/unai-emery.jpg?fm=jpg&q=80&fit=crop&crop=2697%2C1518%2C0%2C114&w=1280",
-    "data": "2026-12-13T19:52:28Z"
-  },
-  {
-    "titlu": "Florin Manole: Indexarea pensiilor cu 7,3% rămâne baza pentru noul buget",
-    "rezumat": "Ministrul Muncii a precizat că nu există o propunere oficială alternativă pentru majorarea pensiilor de la 1 ianuarie. El a subliniat că această valoare reprezintă punctul de plecare pentru construcția bugetară.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/florin-manole-spune-ca-nu-a-primit-oficial-nicio-alternativa-la-indexarea-cu-73-a-pensiilor-cu-asta-incepem-bugetul-nu-e-o-surpriza-4077735",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjI3JTJGMzA4OTg5Nl8zMDg5/ODk2X0lEMjk1NzczLUlOUVVBTS1QSE9U/T1MtR0VPUkdFLUNBTElOLmpwZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTBkYjYz/YmNmMDI0ZTcwYjk4NTJhYzliMTJiYmYzM2Yx.thumb.jpg",
-    "data": "2026-12-13T19:52:28Z"
-  },
-  {
-    "titlu": "Lindsey Vonn, operată de cancer la pleoapă la 10 luni după Jocurile Olimpice",
-    "rezumat": "Fosta mare sportivă a anunțat că a trecut printr-o intervenție chirurgicală pentru a elimina celule canceroase de pe pleoapă. Aceasta a bifat noua problemă medicală la mai puțin de un an de la gravul accident suferit la Jocurile Olimpice din 2026.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/lindsey-vonn-a-suferit-o-interventie-chirurgicala-pentru-indepartarea-unor-celule-canceroase-de-pe-pleoapa-la-10-luni-dupa-accidentul-de-la-jocurile-olimpice-1922404513162026122123053124",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23053124/1/lindsey-vonn.jpg?width=640",
-    "data": "2026-12-13T19:52:28Z"
-  },
-  {
-    "titlu": "Donald Trump îi cere lui Volodimir Zelenski să negocieze pacea cu Rusia",
-    "rezumat": "Înaintea summitului G20, Donald Trump i-ar fi cerut liderului ucrainean să încheie un acord direct cu Vladimir Putin pentru a opri pierderile de vieți omenești. În timp ce Washingtonul presează pentru negocieri, Kievul susține că Moscova nu este interesată de pace.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92600/donald-trump-in-ajunul-summitului-g20-trebuie-sa-se-ajunga-la-un-acord-intre-rusia-si-ucraina-prea-multi-oameni-isi-pierd-viata",
-    "imagine": "https://storage.moldova1.md/images/fddae627-a344-4e86-9ff1-96a569c69929.jpg",
-    "data": "2026-12-13T19:52:28Z"
-  },
-  {
-    "titlu": "Producătorii de bere cer înghețarea accizelor pe fondul unei crize majore",
-    "rezumat": "Piața berii din România a ajuns la cel mai scăzut nivel din ultimii 20 de ani, fabricile operând cu până la jumătate din capacitate neutilizată. Patronatele solicită Guvernului blocarea creșterii accizelor pentru anii următori.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/fabricile-de-bere-din-romania-functioneaza-la-jumatate-din-capacitate-21089800",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/7952913-hepta_mediafax_foto-dpa_hepta-1024x716-1.webp",
-    "data": "2026-12-13T19:52:28Z"
-  },
-  {
-    "titlu": "Union SG a învins-o fără drept de apel pe KV Mechelen",
-    "rezumat": "Campioana Belgiei s-a impus cu scorul de 4-0 în partida disputată în etapa a 14-a din Jupiler Pro League. Meciul l-a inclus și pe mijlocașul român Darius Olaru, care a evoluat pentru formația gazdă.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/darius-olaru-a-atins-mingea-de-6-ori-nota-primita-dupa-ce-a-jucat-din-nou-in-belgia-4660195",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDgl/MkYwMSUyRjI4NzY1MjlfMjg3NjUyOV9v/bGFydS5wbmcmdz0xMjAwJmg9NjMwJnpj/PTEmaGFzaD0zYTY2ZTM1YzY5YWFjZWE1N2MwZWZjYjZhZWU5OWM1YQ==.thumb.jpg",
-    "data": "2026-12-13T19:52:28Z"
-  },
-  {
-    "titlu": "Accident rutier tragic în raionul Șoldănești: Doi tineri și-au pierdut viața",
-    "rezumat": "Două automobile s-au ciocnit frontal pe un traseu din Șoldănești, în urma unui impact extrem de violent. Doi tineri în vârstă de 24, respectiv 25 de ani, au decedat la fața locului.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/0fbd678adbfa28b2/foto-accident-tragic-la-soldanesti-doi-tineri-au-decedat-dupa-ce-masinile-in-care-se-aflau-s-au-ciocnit-frontal.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261213211240/8ee8672f-6856-49f9-93d4-185aba5f14c5.jpg",
-    "data": "2026-12-13T19:52:28Z"
   }
 ]
