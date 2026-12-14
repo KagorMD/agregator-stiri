@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Vulnerabilitate critică în Windows exploatată intens",
+    "rezumat": "O vulnerabilitate majoră descoperită în sistemul Windows continuă să fie intens vizată de atacatori. Experții avertizează că efectele incidentului încă se resimt în mod semnificativ.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security.jpg",
+    "data": "2026-12-14T21:42:17Z"
+  },
+  {
+    "titlu": "Doliu național în Brazilia după decesul liderului indigen Raoni",
+    "rezumat": "Brazilia a decretat doliu național în memoria liderului amazonian Raoni, care și-a petrecut decenii luptând împotriva defrișărilor ilegale. Președintele țării i-a lăsat moștenirea morală, subliniind că vocea sa a rezonat în întreaga lume.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/14/brazil-declares-three-days-of-national-mourning-for-amazon-activist-chief-raoni",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/44/75/1200x675_cmsv2_994daf9a-e70d-5eb3-ab29-3e4e65dc5e16-10034475.jpg",
+    "data": "2026-12-14T21:42:17Z"
+  },
+  {
+    "titlu": "Rusia și Ucraina convin asupra a trei armistiții de sărbători",
+    "rezumat": "Moscova și Kievul au confirmat respectarea a trei armistiții temporare în perioada sărbătorilor, în urma unor negocieri mediate de președintele american Donald Trump. Înțelegerile vizează Crăciunul, Anul Nou și Crăciunul pe stil vechi.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/ue/rusia-si-ucraina-confirma-trei-armistitii-de-sarbatori-dupa-negocierile-lui-trump-cu-putin-cand-vor-inceta-luptele-4079747",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjI5JTJGMzAzNjM5MV8zMDM2/MzkxX2lsdXN0cmF0aWUtdHJ1bXAtcHV0/aW4temVsZW5za2kuanBnJnc9MTIwMCZo/PTYzMCZ6Yz0xJmhhc2g9ODM4Njk1MzM5ZDc2MzBmMDcyYTczOGMxMDJkM2FkZjQ=.thumb.jpg",
+    "data": "2026-12-14T21:42:17Z"
+  },
+  {
+    "titlu": "Majorare propusă pentru tariful de salubrizare în Chișinău",
+    "rezumat": "Întreprinderea Municipală „Autosalubritate” vrea să crească tariful pentru evacuarea deșeurilor în capitală de la 17,5 la 26 de lei. Măsura este motivată prin inflație și majorarea costurilor de exploatare.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/social/tariful-pentru-evacuarea-gunoiului-in-capitala-urmeaza-sa-fie-majorat-de-la-17-5-la-26-de-lei",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/6ddc058bf6f9df131959910d5eb00d68.jpg",
+    "data": "2026-12-14T21:42:17Z"
+  },
+  {
+    "titlu": "Noi detalii despre strategia financiară a lui Gigi Becali la FCSB",
+    "rezumat": "Gigi Becali continuă campania de transferuri pentru a întări lotul echipei FCSB. Patronul clubului investește sume importante în jucători considerați esențiali pentru viitorul echipei.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/s-a-aflat-cat-plateste-gigi-becali-pentru-transferul-fotbalistului-mai-bun-decat-pintilii-si-bourceanu.html",
+    "imagine": "https://www.sport.ro/img/2026/12/14/213727/hagen.jpg?fm=jpg&q=80&fit=crop&crop=4202%2C2368%2C0%2C88&w=1280",
+    "data": "2026-12-14T21:42:17Z"
+  },
+  {
+    "titlu": "Noi sancțiuni impuse de UE împotriva Rusiei pentru dezinformare",
+    "rezumat": "Uniunea Europeană a sancționat opt persoane și trei entități rusești pentru implicare în operațiuni de dezinformare și ingerințe electorale. Printre cei vizați se află și oficiali din cadrul Administrației Prezidențiale de la Moscova.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/ue-sanctioneaza-opt-persoane-si-trei-entitati-din-rusia-pentru-dezinformare-si-ingerinte-in-alegeri",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/09/UE-1.jpg",
+    "data": "2026-12-14T21:42:17Z"
+  },
+  {
+    "titlu": "Nicușor Dan a vizitat două unități de învățământ din Caracal",
+    "rezumat": "Președintele Nicușor Dan s-a aflat în vizită la două licee din Caracal, unde a discutat cu elevii despre oportunitățile de pe piața muncii. De asemenea, el a abordat cu profesorii probleme legate de subfinanțare și programa școlară.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/nicusor-dan-in-vizita-la-doua-licee-din-caracal-2579119.html",
+    "imagine": "https://cdn.adh.reperio.news/image-8/8db4969a-a6a6-46c7-83c1-ac8aaf53f6fe/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0%252C1%252C0.855",
+    "data": "2026-12-14T21:42:17Z"
+  },
+  {
+    "titlu": "Chipotle renunță la suprafețele antiaderente de gătit în urma criticilor",
+    "rezumat": "Restaurantul fast-food Chipotle a decis să înlocuiască suprafețele antiaderente de pe grătare, ca răspuns la nemulțumirile exprimate de clienți online. Compania susține că echipamentele sunt sigure, dar a acționat pentru a menține încrederea cumpărătorilor.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/chipotle-drops-nonstick-grills-online-backlash-teflon-safe-2026-12",
+    "imagine": "https://i.insider.com/6b205efa2c534153594968b7?width=1200&format=jpeg",
+    "data": "2026-12-14T21:42:17Z"
+  },
+  {
+    "titlu": "Șefa diplomației europene, Kaja Kallas, în vizită oficială în Israel",
+    "rezumat": "Înaltul reprezentant al UE pentru afaceri externe se îndreaptă spre Israel pentru discuții cu noul guvern. Kallas a descris drept „pozitive” primele semnale venite de la Executivul israelian privind situația din Fâșia Gaza și Cisiordania.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2049fd0e46-1797278205.jpg?resize=1920%2C1440",
+    "data": "2026-12-14T21:42:17Z"
+  },
+  {
+    "titlu": "Kelemen Hunor: Ideea suspendării președintelui nu este un demers serios",
+    "rezumat": "Liderul UDMR, Kelemen Hunor, consideră că discuțiile despre suspendarea președintelui Nicușor Dan nu reprezintă o acțiune serioasă. El apreciază că șeful statului acționează responsabil și ține cont de criticile argumentate aduse activității sale.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/kelemen-niciodata-n-crezut-suspendarea-presedintelui-ar-ceva-serios-presedintele-spatiu-relativ-strans-manevra-convins-tine-cont-criticile-argumentate-dreptate-ingrijorarea-privind-2028-1922403714012026122323055546",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23055546/1/captura-de-ecran-2024-12-02-192205.png?width=640",
+    "data": "2026-12-14T21:42:17Z"
+  },
+  {
     "titlu": "Kelemen Hunor: O alianță cu AUR va duce la dispariția PSD",
     "rezumat": "Liderul UDMR, Kelemen Hunor, avertizează că o apropiere între PSD și AUR va avantaja formațiunea extremistă. El susține că ascensiunea AUR în funcții cheie normalizează un comportament politic nociv.",
     "sursa": "News.ro",
@@ -6208,95 +6298,5 @@
     "link": "https://www.independent.co.uk/news/world/europe/brussels-kaja-kallas-revolutionary-guard-dan-jarvis-hackers-b3102212.html",
     "imagine": "https://static.independent.co.uk/2026/12/14/10/Belgium_EU_Foreign_Ministers_2_7_.jpg?width=1200&height=800&crop=1200:800",
     "data": "2026-12-14T10:52:09Z"
-  },
-  {
-    "titlu": "Procurorii cer pedepse mai aspre în dosarul Aeroportului Chișinău",
-    "rezumat": "Reprezentanții acuzei au atacat decizia primei instanțe la Curtea de Apel. Aceștia solicită câte șase ani de închisoare pentru foștii oficiali Valeriu Lazăr și Tudor Copaci, alături de ceilalți implicați.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/e4288f3bbe3409ae/dosarul-concesionarii-aeroportului-ajunge-la-apel-procurorii-contesta-sentintele-si-cer-cate-6-ani-de-inchisoare-pentru-lazar-copaci-si-susanu.html",
-    "imagine": "https://media.unimedia.info/unimedia/2025080114084/49374ca68815a480c7da4eee94ba05ec7d6e79355ee46ae0ae3f5f4af56539fc.jpg",
-    "data": "2026-12-14T10:52:09Z"
-  },
-  {
-    "titlu": "Startup-ul cofondat de românul Mircea Pașoi devine unicorn",
-    "rezumat": "Compania americană Brain Co. a obținut o finanțare de 150 de milioane de dolari într-o rundă condusă de fondul Kleiner Perkins. Astfel, startup-ul de inteligență artificială a atins mult doritul statut de unicorn.",
-    "sursa": "Start-up.ro",
-    "regiune": "RO",
-    "link": "https://start-up.ro/brain-co-startup-ul-american-cofondat-de-romanul-mircea-pasoi-devine-unicorn-dupa-o-runda-de-150-de-milioane-de-dolari",
-    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39550/image-39550-760x400-00-65.jpg?v=1797244545",
-    "data": "2026-12-14T10:52:09Z"
-  },
-  {
-    "titlu": "Preferințele românilor la comenzi online pe platformele de livrare",
-    "rezumat": "Comportamentul consumatorilor români s-a diversificat considerabil în ultimul an, de la alimente premium până la produse de valoare ridicată. O analiză recentă arată principalele tendințe de consum pe piața locală.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/retrospectiva-glovo-2026-ce-au-comandat-romanii-in-acest-an-de-la-burgeri-cu-trufe-si-produse-de-parafarmacie-la-smartphone-uri-de-aproape-5-700-de-euro_1004625.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/GLOVO-RETROSPECTIVA-2026.jpeg",
-    "data": "2026-12-14T10:52:09Z"
-  },
-  {
-    "titlu": "Șapte persoane reținute pentru tentativă de contrabandă masivă",
-    "rezumat": "Un lot de mărfuri în valoare de peste un milion de lei a fost oprit la punctele de trecere a frontierei. Șapte suspecți sunt cercetați penal în urma unei operațiuni desfășurate de autorități.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/9424e550b7f4685b/video-contrabanda-cu-marfuri-de-peste-un-milion-de-lei-sapte-persoane-retinute.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261214111220/2d3cd0ee-7359-407f-be6a-e122d1031de7.jpg",
-    "data": "2026-12-14T10:52:09Z"
-  },
-  {
-    "titlu": "Italia a cucerit în premieră Cupa Mondială de fotbal U17",
-    "rezumat": "Naționala de fotbal sub 17 ani a Italiei a câștigat în premieră Campionatul Mondial. În finala disputată în Qatar, italienii s-au impus în fața Spaniei cu scorul de 3-1.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92632/italia-a-castigat-campionatul-mondial-de-fotbal-destinat-jucatorilor-cu-varsta-de-pana-la-17-ani",
-    "imagine": "https://storage.moldova1.md/images/745602b4-d68b-4f22-8dbc-caeee6836142.jpg",
-    "data": "2026-12-14T10:42:16Z"
-  },
-  {
-    "titlu": "Istoricul Robert Kagan avertizează asupra riscului unui atac rus asupra NATO",
-    "rezumat": "Politologul american Robert Kagan avertizează că incertitudinea privind sprijinul militar al SUA în Europa ar putea încuraja Rusia să atace o țară membră NATO. Într-un document informal separat, Moscova propune federalizarea Republicii Moldova.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/istoricul-american-robert-kagan-avertizeaza-intr-analiza-the-atlantic-atac-direct-rusiei-asupra-unei-tari-membre-nato-ar-putea-iminent-intr-document-informal-rusia-propune-federalizarea-republicii-1922403714542026121223053903",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23053903/1/kagan.jpg?width=640",
-    "data": "2026-12-14T10:42:16Z"
-  },
-  {
-    "titlu": "Guvernul majorează salariul minim la 7.000 de lei din 2027",
-    "rezumat": "Autoritățile de la Chișinău au aprobat majorarea salariului minim pe țară cu 11,1%, începând cu 1 ianuarie 2027. De asemenea, salariul mediu lunar prognozat pentru anul viitor a fost stabilit la 18.800 de lei.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/guvernul-majoreaza-salariul-minim-la-7-000-de-lei-si-stabileste-salariul-mediu-prognozat-la-18-800-de-lei-pentru-2027/33919402.html",
-    "imagine": "https://gdb.rferl.org/635CCD4C-8259-4CF6-B342-E621084644FD.jpg",
-    "data": "2026-12-14T10:42:16Z"
-  },
-  {
-    "titlu": "Turmă de animale, atacată de un urs în județul Dâmbovița",
-    "rezumat": "Un fermier din localitatea Glodeni a pierdut trei animale în urma unui atac al unui urs. Primarul din comună a emis un avertisment privind pericolul urșilor în zonă.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/atac-ursi-dambovita-fermier-glodeni-21090118",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/animale-2.jpg",
-    "data": "2026-12-14T10:42:16Z"
-  },
-  {
-    "titlu": "Portugalia și România, unite prin valori comune în cadrul Uniunii Europene",
-    "rezumat": "Cele două state situate la extremitățile geografice ale Uniunii Europene împărtășesc viziuni și valori comune. Platformele online oferă constant cele mai noi informații politice, economice și sociale din regiune.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/portugalia-si-romania-la-extremitatile-ue-unite-de-valori-comune",
-    "imagine": "https://www.ziarulnational.md/getimages/1192x747x2/large/6b1fc0c582b16_screenshot-2026-12-13-183207.webp",
-    "data": "2026-12-14T10:42:16Z"
-  },
-  {
-    "titlu": "Dispute administrative în jurul unei clădiri abandonate din centrul Chișinăului",
-    "rezumat": "Un complex rezidențial ar urma să înlocuiască o construcție sovietică nefinalizată din centrul Capitalei. Companiile imobiliare întâmpină însă obstacole birocratice în realizarea proiectului.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/video-o-constructie-abandonata-din-centrul-chisinaului-motiv-de-disputa-intre-o-companie-si-app",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/cladire-abandonata-Chisinau.jpg",
-    "data": "2026-12-14T10:42:16Z"
   }
 ]
