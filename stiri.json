@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Angajații Hidroserv au declanșat greva japoneză și acuză conducerea Hidroelectrica",
+    "rezumat": "Sindicatul Național Hidroenergetica a anunțat că angajații SSH Hidroserv au intrat în grevă japoneză. Protestatarii aduc acuzații grave la adresa conducerii companiei mamă, Hidroelectrica.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/angajatii-hidroserv-intra-de-astazi-in-greva-japoneza-si-anunta-noi-forme-de-protest-pentru-zilele-urmatoare-sindicatul-salariatilor-aduce-acuze-grave-conducerii-hidroelectrica_1004817.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/hdr.png",
+    "data": "2026-12-14T19:02:18Z"
+  },
+  {
+    "titlu": "OpenAI lansează Skydive, interfața care controlează computerul în locul utilizatorului",
+    "rezumat": "OpenAI a prezentat Skydive, o nouă funcție pentru ChatGPT capabilă să execute sarcini complexe pe desktop mult mai rapid decât un om. Compania susține că noul instrument va reduce considerabil timpul de lucru pentru diverse activități.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Product-Image.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+    "data": "2026-12-14T19:02:18Z"
+  },
+  {
+    "titlu": "Ce trebuie să negocieze România pentru radarele germane de apărare",
+    "rezumat": "Berlinul s-a oferit să amplaseze în România radare de avertizare timpurie, performante în detectarea rachetelor balistice. Analiștii ridică însă problema condițiilor și a negocierilor pe care Bucureștiul ar trebui să le ducă.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/stefan-popescu-germania-radare-in-romania-21090701",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/editorial-stefan-popescu.jpg",
+    "data": "2026-12-14T19:02:18Z"
+  },
+  {
+    "titlu": "Indonezia trebuie să ofere mai multe detalii despre relocarea rinocerilor de Java",
+    "rezumat": "Organizațiile de mediu cer transparență din partea autorităților din Indonezia înainte de mutarea exemplarelor de rinocer de Java. Decizia este criticată de experții în conservare din cauza lipsei de informații suficiente.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/indonesia-must-provide-more-information-before-moving-javan-rhinos-commentary",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2019/03/03054609/JavanRhino_Face.jpg",
+    "data": "2026-12-14T19:02:18Z"
+  },
+  {
+    "titlu": "Mircea Abrudean vorbește despre riscul pierderii șefiei Senatului",
+    "rezumat": "Președintele Senatului, Mircea Abrudean, a declarat că situația politică și o eventuală alianță PSD-AUR se vor lămuri la începutul viitoarei sesiuni parlamentare. Liberalul a subliniat că va urmări cu atenție acțiunile partidelor din opoziție.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/abrudean-intrebat-cand-ar-putea-pierde-sefia-senatului-o-sa-ne-dam-seama-foarte-repede-daca-psd-si-aur-vor-trece-la-actiune-4079471",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNSUyRjEyJTJGMjcyNzYyNl8yNzI3/NjI2X0lEMjU0NzA5LUlOUVVBTS1QSE9U/T1MtR0VPUkdFLUNBTElOLmpwZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTBmN2E5/MjFhOTBmN2UwMjkwODA5ZDJkODE0NzhiMDUy.thumb.jpg",
+    "data": "2026-12-14T19:02:18Z"
+  },
+  {
+    "titlu": "Reacții emoționante ale localnicilor din Serbia după explozia de la fabrica de armament",
+    "rezumat": "Locuitorii din localitatea sârbă afectată de explozia puternică de la fabrica de armament sunt în stare de șoc. Tragedia s-a soldat cu moartea a 14 persoane și distrugerea mai multor locuințe din zonă.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/extern/nu-voi-uita-asta-cat-voi-trai-reactiile-sarbilor-din-baric-dupa-explozia-care-lea-distrus-casele-675589.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/14/KfQM4UKat2t_3O.jpg",
+    "data": "2026-12-14T19:02:18Z"
+  },
+  {
     "titlu": "Mii de copii așteaptă răspuns la scrisorile trimise lui Moș Crăciun",
     "rezumat": "Peste 4.000 de scrisori au ajuns la „Căsuța lui Moș Crăciun”, o inițiativă caritabilă din Republica Moldova. Sute de copii și-au găsit deja binefăcători, dar mulți alții încă așteaptă cadouri.",
     "sursa": "Deschide.md",
@@ -6243,60 +6297,6 @@
     "regiune": "MD",
     "link": "https://moldova.europalibera.org/a/guvernul-acuza-rusia-de-implicare-in-atacul-cibernetic-asupra-platformei-evo-revendicat-de-doua-grupari-de-hackeri/33919364.html",
     "imagine": "https://gdb.rferl.org/284A0945-ED5D-45FE-9BEC-A6692ECA9310.jpg",
-    "data": "2026-12-14T08:52:00Z"
-  },
-  {
-    "titlu": "A murit regizoarea Elisabeta Bostan, creatoarea filmului „Veronica”",
-    "rezumat": "Renumita regizoare s-a stins din viață la vârsta de 95 de ani. Anunțul tragic a fost făcut de conducerea Uniunii Cineaștilor din România.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/regizoarea-elisabeta-bostan-a-murit-mama-cinematografiei-pentru-copii-s-a-stins-l",
-    "imagine": "https://www.datocms-assets.com/43475/1797237113-agerpres_elisabeta-bostan.jpeg?auto=format&fit=max&w=1200",
-    "data": "2026-12-14T08:52:00Z"
-  },
-  {
-    "titlu": "SIG SAUER promite un transfer major de tehnologie pentru armata română",
-    "rezumat": "Compania americană promite cel mai important transfer de tehnologie din afara SUA, condiționat de câștigarea contractului prin programul SAFE.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/tehnologie-militara/un-mare-producator-de-arme-promite-cel-mai-mare-transfer-de-tehnologie-pe-care-l-a-facut-vreodata-in-afara-sua-daca-primeste-unda-verde-pentru-proiectul-sau-din-romania-investitia-se-va-ridi-19291366",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/arma-sig.jpg",
-    "data": "2026-12-14T08:52:00Z"
-  },
-  {
-    "titlu": "Luni sunt anunțate rezultatele pentru compensațiile la energie din noiembrie",
-    "rezumat": "Ministerul Muncii de la Chișinău va prezenta datele oficiale privind programul de sprijin financiar pentru resursele energetice.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/social/rezultatele-programului-ajutor-la-contor-pentru-luna-noiembrie-vor-fi-anuntate-luni",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/c1a1c53bd18ac1162c5af026f8efca7a.jpg",
-    "data": "2026-12-14T08:52:00Z"
-  },
-  {
-    "titlu": "Etihad Airways începe zborurile directe între București și Abu Dhabi",
-    "rezumat": "Noua companie aeriană va opera patru curse săptămânale de pe Aeroportul Otopeni începând de miercuri.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/o-noua-companie-aeriana-in-romania-cand-va-avea-loc-primul-zbor-de-pe-aeroportul-otopeni.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/14/081650/etihad-airways-profimedia.jpg?fm=jpg&q=80&fit=crop&crop=3507%2C1971%2C0%2C214&watermark=og&w=1280",
-    "data": "2026-12-14T08:52:00Z"
-  },
-  {
-    "titlu": "Economia Republicii Moldova a înregistrat o creștere de doar 1,4% în nouă luni",
-    "rezumat": "PIB-ul țării a ajuns la 274,2 miliarde de lei, impulsionat parțial de revigorarea economică modestă din trimestrul al treilea.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/economia-moldovei-se-misca-greu-doar-14-crestere-in-primele-noua-luni",
-    "imagine": "https://bani.md/wp-content/uploads/2026/07/economie11.jpg",
-    "data": "2026-12-14T08:52:00Z"
-  },
-  {
-    "titlu": "O tânără de 28 de ani a fost ucisă în județul Vâlcea",
-    "rezumat": "Principalul suspect a ajuns cu victima în brațe la Unitatea de Primiri Urgențe din Slatina, după ce a trecut cu mașina prin bariera spitalului.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/tanara-de-28-de-ani-ucisa-in-valcea-suspectul-ar-2578839.html",
-    "imagine": "https://cdn.adh.reperio.news/image-9/9ed21327-12da-4f5b-a84b-7f58c3a58175/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
     "data": "2026-12-14T08:52:00Z"
   }
 ]
