@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "GTA VI stabilește noi standarde în categoria jocurilor open-world",
+    "rezumat": "Noul titlu al celor de la Rockstar impresionează prin complexitatea și amploarea lumii din Leonida. Jocul este considerat o adevărată demonstrație de forță în industrie.",
+    "sursa": "Zona IT",
+    "regiune": "RO",
+    "link": "https://zonait.ro/gta-vi-review",
+    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/image-1-scaled.png",
+    "data": "2026-12-14T10:52:09Z"
+  },
+  {
+    "titlu": "Apel în dosarul concesionării aeroportului: procurorii cer pedepse cu executare",
+    "rezumat": "Procuratura Anticorupție a contestat sentința inițială și cere până la șase ani de închisoare pentru șapte inculpați. De asemenea, se solicită eliminarea suspendării condiționate a pedepselor pentru trei dintre aceștia.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/dosarul-concesionarii-aeroportului-chisinau-procuratura-anticoruptie-cere-pedepse-mai-dure-pentru-sapte-inculpati",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797245241771-1loxbqomfvy.jpeg",
+    "data": "2026-12-14T10:52:09Z"
+  },
+  {
+    "titlu": "Bucureștiul este pregătit să discute cu Rusia despre tezaur",
+    "rezumat": "Șeful diplomației române a declarat la reuniunea miniștrilor de Externe din UE că România este deschisă discuțiilor privind tezaurul. Reacția vine după ce partea rusă a adus în discuție aspecte legate de trecut.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/dan-neculaescu-ministrul-de-externe-rusia-a-vorbit-despre-trecut-suntem-pregatiti",
+    "imagine": "https://www.datocms-assets.com/43475/1797243781-dan-neculaescu.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-14T10:52:09Z"
+  },
+  {
+    "titlu": "Autoritățile pregătesc o nouă strategie pentru întreținerea drumurilor",
+    "rezumat": "Infrastructura rutieră din Republica Moldova suferă din cauza investițiilor insuficiente și a strategiilor ineficiente din ultimele decenii. Ministrul Vladimir Bolea a anunțat trecerea la un sistem de întreținere bazat pe performanță.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/moldova-tara-drumurilor-ciuruite-bolea-promite-intretinere-in-baza-de-performanta",
+    "imagine": "https://bani.md/wp-content/uploads/2026/08/bolea.jpg",
+    "data": "2026-12-14T10:52:09Z"
+  },
+  {
+    "titlu": "Consiliul Județean Timiș vrea să ajute victimele exploziilor din Serbia",
+    "rezumat": "Președintele CJ Timiș, Alfred Simonis, va propune alocarea unui milion de lei din fondul de urgență. Suma este destinată sprijinirii victimelor afectate de tragedia din localitatea sârbă Barič.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/cj-timis-propune-alocarea-a-1-milion-de-lei-pentru-victimele-exploziilor-de-la-baric-serbia.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/12/141752/explozia-baric-gettyimages-2308900038.jpg?fm=jpg&q=80&fit=crop&crop=3240%2C1823%2C0%2C338&watermark=og&w=1280",
+    "data": "2026-12-14T10:52:09Z"
+  },
+  {
+    "titlu": "Vlogger moldovean, la un pas de tragedie după un truc pirotehnic",
+    "rezumat": "Valeriu Coadă a riscat să provoace un incendiu în locuința sa. Acesta a recurs la un gest periculos cu artificii pentru a sărbători pragul de un milion de abonați pe YouTube.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/social/un-vlogger-moldovean-a-aprins-artificii-in-apartament-si-a-fost-la-un-pas-de-a-provoca-un-incendiu",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/a20b99f4428fd6f84773f9c79fdbfca3.jpg",
+    "data": "2026-12-14T10:52:09Z"
+  },
+  {
+    "titlu": "Uniunea Europeană impune sancțiuni unor actori statali iranieni",
+    "rezumat": "Bruxellesul a aprobat noi sancțiuni vizând o unitate cibernetică militară din Iran. Măsura vine în urma atacurilor cibernetice îndreptate împotriva unor supermarketuri.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/brussels-kaja-kallas-revolutionary-guard-dan-jarvis-hackers-b3102212.html",
+    "imagine": "https://static.independent.co.uk/2026/12/14/10/Belgium_EU_Foreign_Ministers_2_7_.jpg?width=1200&height=800&crop=1200:800",
+    "data": "2026-12-14T10:52:09Z"
+  },
+  {
+    "titlu": "Procurorii cer pedepse mai aspre în dosarul Aeroportului Chișinău",
+    "rezumat": "Reprezentanții acuzei au atacat decizia primei instanțe la Curtea de Apel. Aceștia solicită câte șase ani de închisoare pentru foștii oficiali Valeriu Lazăr și Tudor Copaci, alături de ceilalți implicați.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/e4288f3bbe3409ae/dosarul-concesionarii-aeroportului-ajunge-la-apel-procurorii-contesta-sentintele-si-cer-cate-6-ani-de-inchisoare-pentru-lazar-copaci-si-susanu.html",
+    "imagine": "https://media.unimedia.info/unimedia/2025080114084/49374ca68815a480c7da4eee94ba05ec7d6e79355ee46ae0ae3f5f4af56539fc.jpg",
+    "data": "2026-12-14T10:52:09Z"
+  },
+  {
+    "titlu": "Startup-ul cofondat de românul Mircea Pașoi devine unicorn",
+    "rezumat": "Compania americană Brain Co. a obținut o finanțare de 150 de milioane de dolari într-o rundă condusă de fondul Kleiner Perkins. Astfel, startup-ul de inteligență artificială a atins mult doritul statut de unicorn.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/brain-co-startup-ul-american-cofondat-de-romanul-mircea-pasoi-devine-unicorn-dupa-o-runda-de-150-de-milioane-de-dolari",
+    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39550/image-39550-760x400-00-65.jpg?v=1797244545",
+    "data": "2026-12-14T10:52:09Z"
+  },
+  {
+    "titlu": "Preferințele românilor la comenzi online pe platformele de livrare",
+    "rezumat": "Comportamentul consumatorilor români s-a diversificat considerabil în ultimul an, de la alimente premium până la produse de valoare ridicată. O analiză recentă arată principalele tendințe de consum pe piața locală.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/retrospectiva-glovo-2026-ce-au-comandat-romanii-in-acest-an-de-la-burgeri-cu-trufe-si-produse-de-parafarmacie-la-smartphone-uri-de-aproape-5-700-de-euro_1004625.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/GLOVO-RETROSPECTIVA-2026.jpeg",
+    "data": "2026-12-14T10:52:09Z"
+  },
+  {
+    "titlu": "Șapte persoane reținute pentru tentativă de contrabandă masivă",
+    "rezumat": "Un lot de mărfuri în valoare de peste un milion de lei a fost oprit la punctele de trecere a frontierei. Șapte suspecți sunt cercetați penal în urma unei operațiuni desfășurate de autorități.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/9424e550b7f4685b/video-contrabanda-cu-marfuri-de-peste-un-milion-de-lei-sapte-persoane-retinute.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261214111220/2d3cd0ee-7359-407f-be6a-e122d1031de7.jpg",
+    "data": "2026-12-14T10:52:09Z"
+  },
+  {
     "titlu": "Italia a cucerit în premieră Cupa Mondială de fotbal U17",
     "rezumat": "Naționala de fotbal sub 17 ani a Italiei a câștigat în premieră Campionatul Mondial. În finala disputată în Qatar, italienii s-au impus în fața Spaniei cu scorul de 3-1.",
     "sursa": "Moldova 1 (TRM)",
@@ -6199,104 +6298,5 @@
     "link": "https://spotmedia.ro/stiri/social/romania-are-tot-mai-putini-copii-unde-scade-si-unde-creste-numarul-elevilor",
     "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/copii-Romania-pexels-ugur-hamzayev-1669656455-35573005-scaled.jpg",
     "data": "2026-12-13T15:02:09Z"
-  },
-  {
-    "titlu": "Boox lansează Picco, noul e-reader de dimensiuni miniaturale",
-    "rezumat": "Noul dispozitiv Picco de la Boox vine ca o replică la mini-cititoarele electronice de la Xteink. Acesta aduce îmbunătățiri semnificative la nivelul componentelor hardware și oferă un software mult mai accesibil.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/booxpicco1.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
-    "data": "2026-12-13T15:02:09Z"
-  },
-  {
-    "titlu": "Cadouri de Crăciun fără ecrane pentru copii, preferate de părinți",
-    "rezumat": "Jurnaliștii și părinții de la Business Insider dezvăluie ce cadouri le cumpără copiilor anul acesta de Crăciun. Tendința principală se îndreaptă spre jucării educative STEM, camere foto fără ecrane și adidași populari.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/business-insider-parents-christmas-gifts-kids-screen-free-toys-2026-12",
-    "imagine": "https://i.insider.com/6b1c193cb54e5809c74e10b2?width=1200&format=jpeg",
-    "data": "2026-12-13T15:02:09Z"
-  },
-  {
-    "titlu": "România, învinsă categoric de Ungaria la Campionatul European de handbal feminin",
-    "rezumat": "Naționala României a pierdut meciul din grupele principale împotriva Ungariei, scor 19-34. Partida disputată la Cluj-Napoca reprezintă cel mai slab rezultat al tricolorelor de la acest turneu final.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92578/echipa-nationala-a-romaniei-a-suferit-o-infrangere-usturatoare-in-faza-grupelor-principale-a-campionatului-european-de-handbal-feminin",
-    "imagine": "https://storage.moldova1.md/images/9af78558-4560-4aaa-8f9d-960a2e4eea66.jpg",
-    "data": "2026-12-13T15:02:09Z"
-  },
-  {
-    "titlu": "Salarii în Republica Moldova: Jumătate dintre angajați câștigă sub 12.600 de lei",
-    "rezumat": "Au fost făcute publice datele privind cele mai bine și cele mai slab plătite domenii de activitate din Republica Moldova. Sectorul IT se menține pe primul loc în topul salarizării.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/economic/jumatate-dintre-angajatii-din-moldova-primesc-mai-putin-de-12-600-de-lei-sectorul-it-lider-la-salarii",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/3369719c99b78a104d61453c27ec9693.jpg",
-    "data": "2026-12-13T15:02:09Z"
-  },
-  {
-    "titlu": "România solicită la Bruxelles o poziție dură față de atacurile hibride rusești",
-    "rezumat": "Ministrul de Externe participă luni la reuniunea Consiliului Afaceri Externe de la Bruxelles. Oficialul român va pleda pentru o reacție europeană fermă și o cooperare strânsă împotriva amenințărilor hibride.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/social/romania-cere-un-raspuns-ferm-la-atacurile-hibride-ale-rusiei-ministrul-de-externe-participa-luni-la-reuniunea-ue-de-la-bruxelles-4077495",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjIwJTJGMzAyMzE5NF8zMDIz/MTk0X3NlYmFzdGlhbi1kYW51dC1uZWN1/bGFlc2N1LWRhbi1uZWN1bGFlc2N1LTEu/anBnJnc9MTIwMCZoPTYzMCZ6Yz0xJmhh/c2g9NzBjMWRiMTA5YWNjZTUwNGUzMWIxNGM3ZjM5NzQxMDU=.thumb.jpg",
-    "data": "2026-12-13T15:02:09Z"
-  },
-  {
-    "titlu": "Avarii la CET Progresul: Apa caldă și căldura, oprite în sectoarele 4 și 5",
-    "rezumat": "O defecțiune survenită duminică la CET Progresul a dus la oprirea furnizării agentului termic în sudul Capitalei. Compania Termoenergetica lucrează la remedierea problemei care afectează mii de locuitori.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/calorifere-reci-in-sectoarele-4-si-5-din-bucuresti-termoenergetica-cet-progresul-a-fost-oprit-din-cauza-unei-defectiuni-23859178",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/7952770-mediafax_foto-dpa_hepta-scaled.jpg",
-    "data": "2026-12-13T15:02:09Z"
-  },
-  {
-    "titlu": "Ultimele știri și analize despre temuta rachetă rusă Satan II",
-    "rezumat": "Urmărește cele mai recente informații, transmisiuni în direct și analize detaliate despre programul de rachete balistice Satan II. Platforma oferă o sinteză zilnică a celor mai importante evenimente militare.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/cautare/rachete-satan-ii",
-    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
-    "data": "2026-12-13T15:02:09Z"
-  },
-  {
-    "titlu": "UNICEF împlinește 80 de ani de activitate la nivel mondial",
-    "rezumat": "Organizația marchează opt decenii de la fondare, timp în care a sprijinit milioane de copii prin programe de sănătate și educație. În Republica Moldova, UNICEF este prezentă de peste trei decenii.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/social/unicef-marcheaza-80-de-ani-de-activitate-ce-a-schimbat-in-viata-copiilor-din-moldova",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/9b66ce109c4fa6bfff4a60980f86e9b6.jpg",
-    "data": "2026-12-13T14:52:10Z"
-  },
-  {
-    "titlu": "Motivul pentru care Zalazar ar putea semna cu FCSB",
-    "rezumat": "Patronul Gigi Becali prefațează campania de transferuri din iarnă cu mutări neașteptate. Jucătorul s-a arătat tentat de o mutare la echipa bucureșteană.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/surprinzator-ce-l-a-facut-pe-zalazar-sa-accepte-transferul-la-fcsb-este-tentant.html",
-    "imagine": "https://www.sport.ro/img/2026/12/12/105726/maximiliano-zalazar-7.jpg?fm=jpg&q=80&fit=crop&crop=1400%2C787%2C0%2C0&w=1280",
-    "data": "2026-12-13T14:52:10Z"
-  },
-  {
-    "titlu": "Luni se anunță rezultatele pentru programul „Ajutor la contor”",
-    "rezumat": "Ministerul Muncii va prezenta datele privind compensațiile la energie acordate pentru luna noiembrie. Aproape 700.000 de gospodării s-au înregistrat în cadrul programului guvernamental.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/rezultatele-programului-ajutor-la-contor-pentru-luna-noiembrie-vor-fi-anuntate-luni-circa-690000-de-gospodarii-s-au-inregistrat",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797173064564-395os9c8m12.jpg",
-    "data": "2026-12-13T14:52:10Z"
-  },
-  {
-    "titlu": "Noi măsuri pregătite de Ministerul Sănătății pentru criza medicamentelor",
-    "rezumat": "Disponibilitatea redusă a tratamentelor rămâne o problemă majoră în România. Situația afectează în special pacienții oncologici, cei cu afecțiuni psihice sau ADHD.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/sanatate/schimbare-pentru-pacientii-care-cauta-medicamente-in-zeci-de-farmacii-ce-pregateste-ministerul-sanatatii-675442.html",
-    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/13/RagplqtiM3p_3O.jpg",
-    "data": "2026-12-13T14:52:10Z"
   }
 ]
