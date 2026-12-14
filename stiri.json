@@ -1,12 +1,120 @@
 [
   {
-    "titlu": "Fonduri de 52 de milioane de dolari pentru eficiența energetică",
-    "rezumat": "Peste 40 de clădiri publice vor beneficia de modernizări energetice majore. Proiectul urmărește reducerea consumului și a emisiilor poluante.",
+    "titlu": "Consiliul Concurenței a aprobat preluarea MIG Marketing Investment Group",
+    "rezumat": "Autoritatea de concurență a dat avizul pentru preluarea companiei MIG Marketing Investment Group RO de către BDS RO Sport. Ambele firme activează pe piața de profil a echipamentelor sportive.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/consiliul-concurentei-a-autorizat-preluarea-mig-marketing-investment-group-ro-de-catre-bds-ro-sport-1922401514372026121323054294",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23054294/1/consiliul-concurentei.jpg?width=640",
+    "data": "2026-12-14T11:22:29Z"
+  },
+  {
+    "titlu": "Patru liceeni au câștigat competiția de tehnologie HACKSTAGE",
+    "rezumat": "Hackathonul dedicat industriei de entertainment a reunit 1.200 de participanți organizați în 368 de echipe. Concurenții au avut la dispoziție 24 de ore pentru a dezvolta proiecte inovatoare.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/patru-liceeni-au-castigat-hackstage-hackathon-dedicat-industriei-de-entertainment-din-romania",
+    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39551/image-39551-760x400-00-65.jpg?v=1797246829",
+    "data": "2026-12-14T11:22:29Z"
+  },
+  {
+    "titlu": "Creștere a numărului de locuințe date în folosință în 2026",
+    "rezumat": "Institutul Național de Statistică arată că locuințele finalizate în primele nouă luni ale anului au crescut cu 4.717 unități față de aceeași perioadă din 2025.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/cate-locuinte-au-fost-date-in-folosinta-in-primele-noua-luni-din-2026-date-ins_1004646.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/constructii-58856767.jpg",
+    "data": "2026-12-14T11:22:29Z"
+  },
+  {
+    "titlu": "Procurorii cer pedepse mai aspre în dosarul concesionării aeroportului",
+    "rezumat": "Procuratura Anticorupție a contestat sentința inițială și solicită pedepse de până la șase ani de închisoare cu executare. Acuzatorii consideră că sancțiunile acordate anterior au fost prea blânde.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92641/procurorii-contesta-sentinta-in-dosarul-aeroportului-si-cer-pedepse-de-pana-la-sase-ani-de-inchisoare-si-executarea-efectiva-a-pedepselor-pentru-trei-",
+    "imagine": "https://storage.moldova1.md/images/802f7aae-baeb-4e09-91c2-20cc3ebdcece.jpg",
+    "data": "2026-12-14T11:22:29Z"
+  },
+  {
+    "titlu": "Portarul Ionuț Radu, sechestrat în propria locuință din Spania",
+    "rezumat": "Fotbalistul român a fost victima unui jaf armat în locuința sa din Spania, unde a fost legat și sechestrat de hoți. Poliția spaniolă a deschis o anchetă amplă pentru identificarea autorilor.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/portarul-ionut-radu-legat-si-sechestrat-dupa-ce-hotii-au-dat-buzna-peste-el-in-ca",
+    "imagine": "https://www.datocms-assets.com/43475/1797246376-profimedia-1158163260.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-14T11:22:29Z"
+  },
+  {
+    "titlu": "Un bărbat din Soroca a fost reținut pentru trafic de influență",
+    "rezumat": "Individul este bănuit că ar fi cerut o sumă de 10.000 de euro pentru a interveni pe lângă magistrați. Acesta ar fi promis obținerea unei sentințe favorabile într-un dosar aflat pe rol.",
     "sursa": "Ziarul Național",
     "regiune": "MD",
-    "link": "https://www.ziarulnational.md/52-de-milioane-de-dolari-pentru-modernizarea-energetica-a-peste-40-de-cladiri-publice",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b1fcd69b0d3e_6b1fc1b72d7b5_DSC_8801.webp",
-    "data": "2026-12-14T11:12:31Z"
+    "link": "https://www.ziarulnational.md/barbat-din-soroca-retinut-dupa-ce-ar-fi-cerut-10-000-de-euro-pentru-influentarea-unei-sentinte",
+    "imagine": "https://www.ziarulnational.md/getimages/635x358x2/large/6b1fc35a0739a_img_9789.webp",
+    "data": "2026-12-14T11:22:29Z"
+  },
+  {
+    "titlu": "Guvernul a suplimentat fondul rutier cu 300 de milioane de lei",
+    "rezumat": "Executivul a aprobat modificarea programului de alocare a mijloacelor pentru infrastructură. Noile fonduri vor fi utilizate cu precădere pentru întreținerea drumurilor naționale în sezonul rece.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/b13d04764bad988e/fondul-rutier-majorat-cu-300-de-milioane-de-lei-noi-alocatii-pentru-intretinerea-drumurilor-pe-timp-de-iarna.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261214121236/e971c6c2-e39c-4fca-8edc-0e51590f643a.jpg",
+    "data": "2026-12-14T11:22:29Z"
+  },
+  {
+    "titlu": "Cum s-au schimbat strategiile micilor investitori la bursă în 2026",
+    "rezumat": "Datele JPMorgan arată că investitorii de retail au evitat achizițiile la scădere și au suferit pierderi pe acțiunile din sectorul semiconductorilor. Cu toate acestea, interesul pentru acțiunile Nvidia a rămas constant.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/retail-investors-stock-market-trading-trends-nvidia-chips-dip-buying-outlook-2026-12",
+    "imagine": "https://i.insider.com/6b1f4d0aefeedefff8b7c08b?width=1200&format=jpeg",
+    "data": "2026-12-14T11:22:29Z"
+  },
+  {
+    "titlu": "Trupurile neinsuflețite ale unui star TV și ale familiei au fost găsite",
+    "rezumat": "Rămășițele fostului concurent de la emisiunea de talente din Portugalia, alături de partenera sa și de fratele său, au fost descoperite printre fiarele unei aeronave prăbușite. Artistul organizase zborul respectiv.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/jose-duarte-joao-soares-plane-crash-b3102227.html",
+    "imagine": "https://static.independent.co.uk/2026/12/14/11/47/Jam_Press_JMP947590.jpeg?trim=502,0,342,6&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-14T11:22:29Z"
+  },
+  {
+    "titlu": "Condamnat după ce a dat 10.000 de euro ca să-și scape fiul",
+    "rezumat": "Un bărbat din Soroca a luat banii promițând influență asupra unui judecător, însă tânărul implicat într-un accident mortal a primit totuși o condamnare cu executare. Denunțul faptei a dus la reținerea intermediarului.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/70b61661feb2a88d/a-dat-10000euro-ca-sa-si-scape-fiul-de-puscarie-dar-a-fost-tras-pe-sfoara-barbatul-a-denuntat-persoana-cu-influente-care-a-ajuns-si-ea-dupa-gratii.html",
+    "imagine": "https://media.unimedia.info/unimedia/20230724180720/98b285d2e57f848c0232099983bba931bdd31df8d7a1d71978b27b82f0434594.jpg",
+    "data": "2026-12-14T11:22:29Z"
+  },
+  {
+    "titlu": "Lansare în România: Ce aduce nou smartwatch-ul HONOR Watch 6 Pro",
+    "rezumat": "Noul ceas inteligent dezvoltat de HONOR a fost lansat oficial pe piața românească. Dispozitivul se adresează pasionaților de sport și celor care își monitorizează constant starea de sănătate.",
+    "sursa": "Zona IT",
+    "regiune": "RO",
+    "link": "https://zonait.ro/review-honor-watch-6-pro-cat-de-pro-este-un-ceas-honor",
+    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/honor_watch6pro2.jpg",
+    "data": "2026-12-14T11:22:29Z"
+  },
+  {
+    "titlu": "Detalii privind includerea unor politicieni moldoveni pe lista de sancțiuni UE",
+    "rezumat": "Măsurile restrictive împotriva unor figuri politice au fost instituite în urma solicitărilor formulate de Republica Moldova. Detaliile despre aceste acțiuni de destabilizare au ieșit la iveală prin documente ale Tribunalului UE.",
+    "sursa": "Știri.md",
+    "regiune": "MD",
+    "link": "https://stiri.md/article/politica/cum-au-ajuns-sor-tauber-plahotniuc-si-alte-doua-persoane-pe-lista-ue",
+    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/7363a5f1342f45b96ee1d27e718653bb.jpg",
+    "data": "2026-12-14T11:22:29Z"
+  },
+  {
+    "titlu": "Moneda unică europeană s-a depreciat pe fondul îngrijorărilor bugetare",
+    "rezumat": "Euro a coborât la aproximativ 1,07 dolari, înregistrând scăderi și în raport cu lira sterlină și yenul japonez. Crizele bugetare din Franța și Belgia pun o presiune suplimentară asupra monedei.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/14/euro-falls-against-major-currencies-as-debt-troubles-spread-across-the-eu",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/35/65/1200x675_cmsv2_331c69ad-df1f-57e0-9d55-4d5fae1b8fda-10033565.jpg",
+    "data": "2026-12-14T11:22:29Z"
   },
   {
     "titlu": "Prognoza meteo de Crăciun a fost actualizată de ANM",
@@ -6190,113 +6298,5 @@
     "link": "https://www.jurnal.md/ro/news/cfdcc4103d9e796e/fara-iubire-nu-exista-comedie-zece-ani-de-revelion-cu-jurnal-tv-de-la-carciuma-in-cosmos-foto.html",
     "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261213171232/4c9ee7a2-3767-45be-a1fb-d422a3825ff9.jpg",
     "data": "2026-12-13T15:42:17Z"
-  },
-  {
-    "titlu": "Avariere la CET Progresul: Locuitorii au rămas fără căldură",
-    "rezumat": "O defecțiune apărută la CET Progresul a dus la oprirea echipamentelor și la scăderea bruscă a temperaturii agentului termic. Mai multe cartiere din Capitală sunt afectate de întreruperea furnizării de apă caldă și căldură.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/social/termoenergetica-cet-progresul-a-fost-oprit-din-cauza-unei-defectiuni-ce-cartiere-raman-fara-apa-calda-si-caldura-4077541",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjAzJTJGMzA0Mjg4Ml8zMDQy/ODgyX0RlLWNlLXJhbWFuZS1jYWxvcmlm/ZXJ1bC1yZWNlLWluLXBhcnRlYS1kZS1z/dXNfLUZvdG8tR2V0dHktSW1hZ2VzLmpw/ZyZ3PTEyMDAmaD02MzAmemM9MSZoYXNo/PTM4ZDVmNWE4MzI5MGZjZDAxNGRiYWRmMmMzYmFhYjhh.thumb.jpg",
-    "data": "2026-12-13T15:42:17Z"
-  },
-  {
-    "titlu": "Indivizi prinși la tăiere ilegală de stejari în Nisporeni",
-    "rezumat": "Doi bărbați au fost surprinși în flagrant în timp ce tăiau ilegal arbori într-o pădure din raionul Nisporeni. Aceștia au încercat să scape de inspectori, dar au fost prinși la scurt timp.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/doi-barbati-prinsi-in-timp-ce-taiau-ilegal-stejari-la-nisporeni-au-incercat-sa-fuga-de-inspectori",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/taieri-ilegale-bursuc-main.jpg",
-    "data": "2026-12-13T15:42:17Z"
-  },
-  {
-    "titlu": "De ce folosesc producătorii auto mochetă în interiorul mașinilor",
-    "rezumat": "Producătorii echipează automobilele cu mochetă în locul unor pardoseli din cauciuc din motive bine întemeiate. Aceasta asigură o izolare fonică superioară, confort termic și eficiență din punct de vedere al costurilor.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/auto/motivul-tehnic-pentru-care-automobilele-vin-din-fabrica-cu-mocheta-si-nu-cu-cauciuc-19291299",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/124688.jpg",
-    "data": "2026-12-13T15:42:17Z"
-  },
-  {
-    "titlu": "Noi proiecte de lege votate de Parlament",
-    "rezumat": "Parlamentul a adoptat o serie de modificări legislative privind concediul anual, sancțiunile pentru staționare neregulamentară și protecția consumatorilor vulnerabili la energie. Noile reguli aduc schimbări importante pentru cetățeni.",
-    "sursa": "CU SENS",
-    "regiune": "MD",
-    "link": "https://cusens.md/ro/pe-scurt-din-parlament/concediul-anual-de-la-28-de-zile-calendaristice-la-22-de-zile-lucratoare",
-    "imagine": "https://cusens.md/wp-content/uploads/2026/12/cover-clean-13-1.jpg",
-    "data": "2026-12-13T15:42:17Z"
-  },
-  {
-    "titlu": "Avertisment privind riscul unor explozii la fabricile de armament",
-    "rezumat": "Fostul oficial Radu Miruță trage un semnal de alarmă cu privire la riscul unor incidente similare celor din Serbia. Acesta cere implicarea Armatei pentru paza fabricilor de armament din țară.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/eveniment/radu-miruta-avertizeaza-ca-riscul-unor-explozii-ca-in-serbia-exista-si-in-romania-am-cerut-ca-fabricile-de-armament-sa-fie-pazite-de-armata",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2025/07/Radu-Miruta-1.jpg",
-    "data": "2026-12-13T15:42:17Z"
-  },
-  {
-    "titlu": "Mihai Stoica, replică tăioasă pentru Marius Baciu privind autoritatea la FCSB",
-    "rezumat": "Oficialul roș-albaștrilor i-a dat o replică dură fostului antrenor Marius Baciu. Ac Acesta din urmă se plânsese că era subminat la echipă din cauza implicării patronului Gigi Becali.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-intern/mihai-stoica-replica-taioasa-pentru-un-fost-antrenor-al-fcsb-toti-vin-alergand-in-sprint.html",
-    "imagine": "https://www.sport.ro/img/2026/08/22/120435/marius-baciu.jpg?fm=jpg&q=80&fit=crop&crop=3289%2C1853%2C0%2C62&w=1280",
-    "data": "2026-12-13T15:32:35Z"
-  },
-  {
-    "titlu": "Papa Leon al XIV-lea a numit primii șapte cardinali ai pontificatului său",
-    "rezumat": "Suveranul pontif a anunțat numirea a șapte noi membri în Colegiul Cardinalilor. Consistoriul oficial va avea loc la Vatican în perioada 22-25 februarie 2027.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/papa-leon-al-xiv-lea-numeste-primii-sapte-cardinali-ai-pontificatului-sau-cine-sunt-noii-membri",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/papa-leon.webp",
-    "data": "2026-12-13T15:32:35Z"
-  },
-  {
-    "titlu": "Papa Leon face primii pași pentru a-și contura succesiunea",
-    "rezumat": "Suveranul pontif a surprins observatorii Vaticanului după ce a așteptat mai mult de un an până să numească noi cardinali. Această mutare este văzută ca o strategie de a influența viitoarea conducere a Bisericii Catolice.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/pope-leo-cardinals-new-york-westminster-b3101852.html",
-    "imagine": "https://static.independent.co.uk/2026/12/13/15/2026-12-13T111313Z_1517937469_RC2Z6PAPSSA4_RTRMADP_3_POPE-PRAYER.JPG?trim=40,0,40,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-13T15:32:35Z"
-  },
-  {
-    "titlu": "Ultimele știri și informații despre evoluția virusului West Nile",
-    "rezumat": "Portalul de știri oferă o sinteză a celor mai importante evenimente și anchete legate de virusul West Nile. Publicul poate urmări transmisiuni live și analize pe această temă.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/cautare/virusul-west-nile",
-    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
-    "data": "2026-12-13T15:32:35Z"
-  },
-  {
-    "titlu": "Carlos Viver, antrenorul Gloriei Bistrița, a devenit vicecampion al Africii cu Angola",
-    "rezumat": "Tehnicianul spaniol a condus naționala Angolei până pe treapta a doua a podiumului la Campionatul Africii, după o finală disputată împotriva Congo. Viver pregătește în paralel și formația Gloria Bistrița.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/handbal-feminin-carlos-viver-antrenorul-campioanei-gloria-bistrita-vicecampionul-africii-cu-angola-1922402613182026121723052732",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23052732/1/ihf.jpg?width=640",
-    "data": "2026-12-13T15:32:35Z"
-  },
-  {
-    "titlu": "Exporturile de servicii ale Republicii Moldova au depășit pragul de 3 miliarde de euro",
-    "rezumat": "Economia moldovenească înregistrează o creștere accelerată a exporturilor de servicii, devansând media globală. Pe lângă sectorul IT, un aport important îl aduc serviciile medicale, educaționale și turistice.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92582/exportul-de-servicii-al-r-moldova-a-depasit-trei-miliarde-de-euro-medicina-it-ul-si-turismul-printre-domeniile-cu-potential-de-crestere",
-    "imagine": "https://storage.moldova1.md/images/71e9f3ff-2dc4-494a-8869-3185a28be6e4.jpg",
-    "data": "2026-12-13T15:32:35Z"
-  },
-  {
-    "titlu": "Crimă cutremurătoare la Lugoj: o femeie a fost ucisă, iar suspectul s-a sinucis",
-    "rezumat": "O femeie din Lugoj a fost găsită strangulată în propria locuință, manevrele de resuscitare fiind inutile. Principalul suspect, fostul ei iubit și coleg de muncă, a fost găsit ulterior spânzurat.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/o-femeie-a-fost-gasita-strangulata-la-lugoj-principalul-suspect-fost-iubit-si-coleg-de-serviciu-la-o-multinationala-s-a-sinucis-4077537",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOCUyRjE5JTJGMjkxNTEwMF8yOTE1/MTAwX2FuY2hldGEtcG9saXRpZS1jcmlt/YS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD04N2UzMDFmN2Q5OTU2OWU5NDYzZmQwODQ1NGY5OWI1YQ==.thumb.jpg",
-    "data": "2026-12-13T15:32:35Z"
   }
 ]
