@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "OpenAI lansează GPT-6.3 Astra, punând accent pe eficiență și siguranță",
+    "rezumat": "OpenAI a prezentat noul model GPT-6.3 Astra, conceput pentru a optimiza sarcinile complexe. Lansarea vine pe fondul presiunilor globale de a încetini ritmul accelerat de dezvoltare în inteligența artificială.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/14/what-does-openai-say-about-its-new-model-as-calls-grow-to-slow-ai-development",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/34/04/1200x675_cmsv2_343f7bdf-3c02-5e4f-9806-71dac613773c-10033404.jpg",
+    "data": "2026-12-14T09:42:10Z"
+  },
+  {
+    "titlu": "Economia Republicii Moldova a crescut cu 1,4% în 2026",
+    "rezumat": "PIB-ul Moldovei a ajuns la 274,2 miliarde de lei în primele nouă luni ale anului. Deși trimestrul al treilea a adus o accelerare la 2,6%, consumul general rămâne în scădere.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/economia-moldovei-bate-pasul-pe-loc-crestere-de-doar-14-in-primele-noua-luni-in-timp-ce-consumul-este-in-scadere",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/economie.png",
+    "data": "2026-12-14T09:42:10Z"
+  },
+  {
+    "titlu": "Dificultățile Europei în dezvoltarea unei alternative la Starlink",
+    "rezumat": "Europa încearcă să reducă dependența tehnologică de Starlink și Elon Musk. Proiectul unei rețele proprii de internet prin satelit se confruntă cu provocări majore de natură geopolitică și tehnică.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/europa-vrea-sa-scape-de-dependenta-de-starlink-si-elon-musk-de-ce-este-atat-de-greu-sa-construiasca-propria-retea-de-internet-prin-satelit",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/11/Elon-Musk-Starlink-Sateliti-internet-cabluri.jpg",
+    "data": "2026-12-14T09:42:10Z"
+  },
+  {
+    "titlu": "Trafic blocat în tunelul Momaia după oprirea neautorizată a unui vehicul",
+    "rezumat": "Sistemele de siguranță ale tunelului Momaia s-au declanșat automat după ce un șofer a oprit mașina și a coborât pe carosabil. CNAIR a sesizat autoritățile pentru acest incident periculos.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/evenimente/tunelul-momaia-de-pe-a1-s-a-inchis-automat-dupa-ce-doi-oameni-au-oprit-masina-iar-unul-a-coborat-pe-carosabil-cnair-a-sesizat-politia-4078245",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE0JTJGMzEyNTI3MF8zMTI1/MjcwX0NvcHktb2YtVW50aXRsZWQtMTMu/cG5nJnc9MTIwMCZoPTYzMCZ6Yz0xJmhh/c2g9MmFjNjMyY2NiZjBjZjY3NDI5ZjkyNmFlYTEyMTI5MDU=.thumb.jpg",
+    "data": "2026-12-14T09:42:10Z"
+  },
+  {
+    "titlu": "ANAF a actualizat platforma online și Spațiul Privat Virtual",
+    "rezumat": "ANAF a lansat o nouă interfață pentru portalul său oficial și pentru Spațiul Privat Virtual. Contribuabilii au acum acces mai facil la declarațiile fiscale și la documentele oficiale.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/schimbare-majora-la-anaf-cum-s-a-modificat-spatiul-privat-virtual-si-cum-te-poti-inregistra-acum-21090066",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/10/anaf-lei-jpg.jpeg",
+    "data": "2026-12-14T09:42:10Z"
+  },
+  {
+    "titlu": "Moldtelecom devine lider la viteza internetului mobil în Republica Moldova",
+    "rezumat": "Conform datelor ARCOM, Moldtelecom a înregistrat un progres tehnologic major în ultimii trei ani. Operatorul raportează viteze superioare de download și upload, alături de o acoperire 4G extinsă.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/464a55e5578e19c4/moldtelecom-devine-lider-la-viteza-internetului-mobil-in-republica-moldova-conform-datelor-oficiale-arcom.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261214111228/e8eff89f-3455-4aee-a9d7-ff374325f49f.jpg",
+    "data": "2026-12-14T09:42:10Z"
+  },
+  {
+    "titlu": "O tânără de 24 de ani a căzut de la înălțime pe strada Albișoara",
+    "rezumat": "O femeie a fost transportată la spital cu multiple traumatisme după ce a fost găsită la sol în sectorul Rîșcani. Poliția investighează cazul, suspectând o cădere de la înălțime.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/8243c45dbaff3881/o-tanara-de-24-de-ani-transportata-de-urgenta-la-spital-dupa-ce-ar-fi-cazut-de-la-inaltime-pe-str-albisoara-ce-a-gasit-politia-pe-balconul-blocului.html",
+    "imagine": "https://media.unimedia.info/unimedia/20230724210756/117ebb6eb724ac24c61c3e2f49fa6761b7834e14422cbb8f7634ed7cd127bd40.jpg",
+    "data": "2026-12-14T09:42:10Z"
+  },
+  {
+    "titlu": "Proteste pro-Hezbollah blochează străzile din apropierea Băncii Centrale a Libanului",
+    "rezumat": "Susținătorii grupării susținute de Iran au organizat manifestații timp de două săptămâni. Protestele vizează exercitarea presiunilor asupra autorităților libaneze în legătură cu un dosar privind deținerea de arme.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-14T065633Z_1196927299_RC2I7PAH810R_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-PROTESTS-1797234695.jpg?resize=1920%2C1440",
+    "data": "2026-12-14T09:42:10Z"
+  },
+  {
+    "titlu": "Cei doi șoferi care au blocat tunelul Momaia, sancționați de poliție",
+    "rezumat": "Persoanele care au oprit nejustificat în tunelul Momaia au fost identificate și amendate de poliția rutieră. Acesta a fost al doilea incident de securitate înregistrat în zonă în ultimele zile.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/tunelul-momaia/barbati-coborat-masina-identificati-amendati-cnair-2053496",
+    "imagine": "https://s1.ziareromania.ro/?mmid=7249356b4164801e1f",
+    "data": "2026-12-14T09:42:10Z"
+  },
+  {
+    "titlu": "Tunelul Mureni, finalizat, dar neutilizabil în viitorul apropiat",
+    "rezumat": "Deși tunelul feroviar de pe ruta Brașov-Sighișoara este gata de peste un an, trenurile nu vor circula prin el prea curând. Asociația Pro Infrastructură estimează că deschiderea ar putea fi amânată cu un deceniu.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/tunelul-mureni-este-gata-de-peste-un-an-insa-trenurile-nu-vor-trece-prea-curand-probabil-nu-in-acest-deceniu.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/14/075500/asociatia-pro-infrastructura-facebook.jpg?fm=jpg&q=80&fit=crop&crop=1321%2C744%2C209%2C0&watermark=og&w=1280",
+    "data": "2026-12-14T09:42:10Z"
+  },
+  {
+    "titlu": "Noi reguli pentru radierea mașinilor avariate și verificarea numerelor de înmatriculare",
+    "rezumat": "Autoritățile din Republica Moldova vor permite radierea vehiculelor grav avariate din registrul de stat. De asemenea, poliția va putea ridica temporar certificatele de înmatriculare suspectate de falsificare.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92627/automobilele-grav-avariate-vor-putea-fi-radiate-din-circulatie-iar-certificatele-de-inmatriculare-suspectate-de-falsificare--ridicate-temporar",
+    "imagine": "https://storage.moldova1.md/images/af54f392-741b-46a2-95ea-62c485eedeb4.jpg",
+    "data": "2026-12-14T09:42:10Z"
+  },
+  {
+    "titlu": "Donald Trump cere respect pentru Putin la summitul G20",
+    "rezumat": "Președintele american Donald Trump a declarat că se așteaptă ca liderii G20 să îl trateze cu respect pe Vladimir Putin. Liderul de la Kremlin va participa la summitul de la Miami prin videoconferință.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/trump-sare-iar-in-apararea-lui-putin-sunt-convins-ca-se-vor-comporta-cu-respect",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797240817743-pm844bznwwd.png",
+    "data": "2026-12-14T09:42:10Z"
+  },
+  {
     "titlu": "Traian Băsescu susține unirea Republicii Moldova cu România",
     "rezumat": "Fostul președinte al României, Traian Băsescu, este convins că unirea dintre cele două țări se va produce treptat. Acesta a amintit de inițiativele luate în timpul mandatului său pentru a sprijini această apropiere.",
     "sursa": "Point.md",
@@ -6190,113 +6298,5 @@
     "link": "https://ziare.com/crima-dolj/marturii-localnici-localitate-femeie-ucis-iubita-2053362",
     "imagine": "https://s1.ziareromania.ro/?mmid=9bea156b41478b55ca",
     "data": "2026-12-13T13:32:41Z"
-  },
-  {
-    "titlu": "Prețul țigărilor ar putea crește semnificativ în România până în 2032",
-    "rezumat": "Pachetele de țigări s-ar putea scumpi cu aproximativ 8 lei în următorii ani. Măsura vine în urma unei decizii a miniștrilor de Finanțe din UE de a majora nivelul minim de referință al accizelor.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/tigarile-s-ar-putea-scumpi-cu-8-lei-pe-pachet-pana-in-2032-cum-vor-creste-accizel",
-    "imagine": "https://www.datocms-assets.com/43475/1689692504-fumat-tigara-aprinsa.jpeg?auto=format&fit=max&w=1200",
-    "data": "2026-12-13T13:32:41Z"
-  },
-  {
-    "titlu": "Papa a numit șapte noi cardinali, printre care un american",
-    "rezumat": "Suveranul Pontif a anunțat numirea a șapte noi cardinali în Colegiul Cardinalilor. Printre aceștia se numără și Ronald Hicks, arhiepiscopul New Yorkului.",
-    "sursa": "CBS News World",
-    "regiune": "INT",
-    "link": "https://www.cbsnews.com/news/pope-leo-xiv-announces-7-new-cardinals-including-american",
-    "imagine": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/13/c5590742-dbfc-4ea7-a1ee-3282a010d822/thumbnail/1200x630/fca9d22c8a9909104a4c2c523e600c1b/ap26347429369335.jpg",
-    "data": "2026-12-13T13:22:33Z"
-  },
-  {
-    "titlu": "Primar din Mureș, arestat preventiv după ce a agresat un polițist",
-    "rezumat": "Primarul orașului Miercurea Nirajului a fost reținut pentru 30 de ani și este cercetat pentru ultraj. Decizia a fost luată de Judecătoria Târgu Mureș în urma unui incident petrecut într-o secție de poliție.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/primar-udmr-din-mures-arestat-preventiv-30-de-2578702.html",
-    "imagine": "https://cdn.adh.reperio.news/image-b/b68726a7-63e8-485a-b4ad-3c9c7bb2b1e5/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-13T13:22:33Z"
-  },
-  {
-    "titlu": "Lecțiile Georgiei pentru Republica Moldova privind parcursul european",
-    "rezumat": "Blocarea parcursului european al Georgiei demonstrează că integrarea nu este garantată nici după ani de reforme. Experții subliniază importanța menținerii direcției proeuropene, în timp ce populația continuă să susțină aderarea.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92566/interviu--nimic-nu-e-garantat-in-democratie--cum-a-ajuns-georgia-sa-si-opreasca-parcursul-european-si-ce-lectii-poate-invata-r-moldova",
-    "imagine": "https://storage.moldova1.md/images/49d807fd-2381-4746-868f-783db4869144.jpg",
-    "data": "2026-12-13T13:22:33Z"
-  },
-  {
-    "titlu": "Coreea de Nord amenință bazele militare rachete din Japonia",
-    "rezumat": "Phenianul a avertizat că va viza amplasamentele militare din Japonia echipate cu arme cu rază lungă de acțiune. Măsura vine ca reacție la consolidarea capacităților de apărare ale Tokyo-ului și instalarea unui nou sistem de rachete.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/coreea-de-nord-ameninta-sa-includa-amplasamentele-japoneze-de-rachete-printre-tintele-sale-militare_1004499.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/04/racheta-coreea-de-nord-intercontinentala-noiembrie-2024.jpg",
-    "data": "2026-12-13T13:22:33Z"
-  },
-  {
-    "titlu": "Discuții privind sprijinirea cetățenilor români aflați în dificultate în Italia",
-    "rezumat": "Ministrul Justiției s-a întâlnit cu consulul general al României la Trieste pentru a discuta despre protejarea drepturilor românilor din diaspora. Oficialii au abordat și teme legate de întărirea cooperării judiciare bilaterale.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/justitie/cum-vor-fi-sprijiniti-romanii-aflati-in-situatii-dificile-in-italia-discutiile-purtate-de-ministrul-justitiei-4077393",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEzJTJGMzEyNDU3Ml8zMTI0/NTcyX3JhZHUtbWFyaW5lc2N1LXRyaWVz/dGUtaXRhbGlhLmpwZyZ3PTEyMDAmaD02/MzAmemM9MSZoYXNoPTZmZjYxZTE2MzkxMGY2MDFiZTZmYWE5YzU5OTE3MTRk.thumb.jpg",
-    "data": "2026-12-13T13:22:33Z"
-  },
-  {
-    "titlu": "Atacuri cu drone asupra orașelor Odesa și Poltava",
-    "rezumat": "Mai multe zone din Odesa și Poltava au fost vizate de atacuri recente, care au provocat avarii unor blocuri de locuințe. Ministerul rus al Apărării a revendicat lovirea unor nave în portul Odesa și în Marea Neagră.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/international/fortele-armate-ale-rusiei-au-atacat-odesa-si-poltava-au-fost-avariate-blocuri-de-locuinte",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/dccad4f4aea617974474dfcc8d5b4bda.jpg",
-    "data": "2026-12-13T13:22:33Z"
-  },
-  {
-    "titlu": "Mărturii emoționante despre fostul fotbalist Ibrahim Dossey",
-    "rezumat": "Fiica fostului portar, Jennifer Dossey, a vorbit despre tatăl său în cadrul unei emisiuni speciale. Aceasta a împărtășit momente emoționante și un mesaj simbolic dedicat memoriei acestuia.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/atletism/ce-i-ar-spune-jennifer-dossey-tatalui-sau-ibrahim-daca-ar-putea-sa-ii-mai-transmita-un-mesaj.html",
-    "imagine": "https://www.sport.ro/img/2026/11/10/122812/jennifer-dossey-emisiune-02.png?fm=jpg&q=80&fit=crop&crop=624%2C351%2C0%2C11&w=1280",
-    "data": "2026-12-13T13:22:33Z"
-  },
-  {
-    "titlu": "Mihai Chirica critică DNA după trimisul în judecată în Dosarul Păcura",
-    "rezumat": "Primarul Iașiului susține că acțiunile procurorilor sunt programate strategic înaintea sărbătorilor pentru a genera impact mediatic. Reacția vine după ce edilul a fost trimis în judecată de Direcția Națională Anticorupție.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/edilul-iasiului-mihai-chirica-dupa-ce-a-fost-trimis-in-judecata-de-catre-dna-in-dosarul-pacura-anumiti-procurori-si-au-facut-un-obicei-din-a-si-programa-cadourile-de-imagine-fix-in-prag-de-sarbatori-1922405113142026121423052488",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23052488/1/chirica.jpg?width=640",
-    "data": "2026-12-13T13:22:33Z"
-  },
-  {
-    "titlu": "Apelul lui Zelenski privind Rusia înainte de summitul G20",
-    "rezumat": "Liderul de la Kiev a cerut comunității internaționale să nu uite cine este agresorul, înaintea reuniunii G20 din SUA. Summitul este marcat de controverse după ce Vladimir Putin a fost invitat să participe prin videoconferință.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/avertismentul-lui-zelenski-inaintea-summitului-g20-unde-trump-l-a-invitat-pe-putin-dar-a-lasat-ucraina-pe-dinafara",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/Zelenski-1.webp",
-    "data": "2026-12-13T13:22:33Z"
-  },
-  {
-    "titlu": "Avertisment pentru turiști: traseele de creastă din Brașov, interzise din cauza vântului",
-    "rezumat": "Salvamontiștii din Brașov le recomandă turiștilor să evite traseele de altitudine din cauza rafalelor puternice de vânt. Drumeții sunt sfătuiți să își adapteze planurile în funcție de condițiile meteo din teren.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/eveniment/turistii-sfatuiti-sa-evite-traseele-de-creasta-din-judetul-brasov-unde-vantul-sufla-cu-putere-in-rafale-video-1922405313582026121423052492",
-    "imagine": "https://i0.1616.ro/media/2/2701/33631/23052492/1/bv.png?width=640",
-    "data": "2026-12-13T13:12:45Z"
-  },
-  {
-    "titlu": "OpenAI a ratat ținta de vânzări pentru companii în trimestrul patru",
-    "rezumat": "OpenAI a înregistrat o ratare de 42% a obiectivului de venituri din vânzările către companii în ultimul trimestru. Între timp, compania a lansat noul model GPT-6.3 Astra, conform relatărilor din presă.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/inteligenta-artificiala/openai-nu-si-a-atins-obiectivul-de-venituri-din-vanzari-cu-42-19291295",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/09/openai-sediu.jpg",
-    "data": "2026-12-13T13:12:45Z"
   }
 ]
