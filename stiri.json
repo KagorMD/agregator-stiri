@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Google relansează asistentul AI Gemini pentru a concura cu Meta și OpenAI",
+    "rezumat": "Google a lansat o nouă versiune a agentului său AI Gemini, capabil să efectueze apeluri, să facă cumpărături și să gestioneze corespondența. Noua tehnologie intensifică rivalitatea pe piața asistenților virtuali cu companii precum Meta și OpenAI.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/google-isi-relanseaza-agentul-ai-gemini-pentru-a-concura-cu-muse-al-meta-si-dots-al-openai-1922402515002026120623055316",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23055316/1/gemini.jpg?width=640",
+    "data": "2026-12-15T04:32:36Z"
+  },
+  {
+    "titlu": "O ipoteză majoră privind materia întunecată ar putea fi greșită",
+    "rezumat": "Un fizician a contestat o ipoteză veche de zeci de ani despre materia întunecată, sugerând că anumite modele cu găuri negre primordiale sunt mai plauzibile decât teoriile clasice bazate pe particule. Această descoperire ar putea redeschide direcții promițătoare în căutarea materiei lipsă din univers.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/supermassive-black-hole-powerful-jet.webp",
+    "data": "2026-12-15T04:32:36Z"
+  },
+  {
+    "titlu": "Marocul numește primul său ambasador în Israel",
+    "rezumat": "Regele Mohammed al VI-lea l-a numit pe diplomatul de carieră Bentahila în funcția de ambasador în Israel. Numirea face parte dintr-o serie de 17 noi numiri diplomatice stabilite în cadrul unei ședințe de la palatul regal din Rabat.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/15/morocco-appoints-zineb-bentahila-as-first-ever-ambassador-to-israel-years-after-abraham-ac",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/45/65/1200x675_cmsv2_6911f7d0-8f3d-5497-8474-b91b032d26c6-10034565.jpg",
+    "data": "2026-12-15T04:32:36Z"
+  },
+  {
     "titlu": "Departamentul de Justiție nu o anchetează pe Lisa Cook, guvernatoarea Fed",
     "rezumat": "Autoritățile americane nu desfășoară nicio investigație penală împotriva guvernatoarei Rezervei Federale Lisa Cook. Informația a fost confirmată de Kevin Hassett, consilier economic al președintelui Donald Trump.",
     "sursa": "News.ro",
@@ -6270,33 +6297,6 @@
     "regiune": "MD",
     "link": "https://deschide.md/internetul-rusesc-tot-mai-izolat-noul-proiect-de-lege-propune-taxe-pentru-traficul-international-peste-50-gb",
     "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797247226624-z7cikxleq2.jpeg",
-    "data": "2026-12-14T11:52:18Z"
-  },
-  {
-    "titlu": "Coreea de Sud lansează o platformă națională gratuită de inteligență artificială",
-    "rezumat": "Guvernul de la Seul a prezentat un serviciu propriu de inteligență artificială, conceput ca alternativă locală la marile modele internaționale precum ChatGPT. Noua platformă va fi pusă la dispoziția publicului începând de marți.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/217513e6eb9718dc/coreea-de-sud-si-a-prezentat-modelul-gratuit-de-ai-un-model-unic-in-lume-ce-servicii-va-oferi-noua-platforma.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261214131236/ab042e180616a1a0a2d5f99a39c802cdd58f4a31dd1cf994bb2d8b6df7b77b33.png",
-    "data": "2026-12-14T11:52:18Z"
-  },
-  {
-    "titlu": "Legia Varșovia pregătește un înlocuitor pentru portarul Otto Hindrich",
-    "rezumat": "Portarul Otto Hindrich, în vârstă de 24 de ani, ar putea părăsi clubul Legia Varșovia la doar un an după transferul de la CFR Cluj. Între timp, formația poloneză a adus deja un nou jucător pe postul său.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/stranieri/6-000-000-de-euro-pentru-otto-hindrich-legia-varsovia-i-a-transferat-deja-inlocuitorul-bun-venit.html",
-    "imagine": "https://www.sport.ro/img/2026/11/23/131320/otto-hindrich-2.jpg?fm=jpg&q=80&fit=crop&crop=4073%2C2291%2C0%2C85&w=1280",
-    "data": "2026-12-14T11:52:18Z"
-  },
-  {
-    "titlu": "Guvernul israelian ordonă o anchetă oficială privind atacurile din 7 octombrie",
-    "rezumat": "Cabinetul condus de premierul Gadi Eisenkot a aprobat o investigație oficială asupra breșelor de securitate care au făcut posibile atacurile din 7 octombrie. Decizia marchează o schimbare de poziție față de mandatul fostului premier Netanyahu.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/stirile-zilei/schimbare-de-directie-in-israel-guvernul-lui-gadi-eisenkot-deschide-o-ancheta-oficiala-pentru-atacurile-din-7-octombrie-23859518",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8170518-hepta_mediafax_foto-dpa_hepta-1-scaled.jpg",
     "data": "2026-12-14T11:52:18Z"
   }
 ]
