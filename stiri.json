@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Cancerul oral: semnele subtile care cer consult medical urgent",
+    "rezumat": "Cancerul oral apare frecvent la baza limbii și poate fi nedureros mulți ani. Medicii recomandă vigilență în fața unor simptome precum uscăciunea, arsurile sau mirosul persistent.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/dr-lorelei-nassar-cancerul-oral-apare-cel-adesea-baza-limbii-senzatia-uscaciune-arsura-sensibilitatea-gustul-mirosul-neplacut-persistent-semne-trimita-medic-1922400616222026120023058047",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23058047/1/dr-lorelei-nassar-15-dec-26-3.jpg?width=640",
+    "data": "2026-12-15T22:42:22Z"
+  },
+  {
+    "titlu": "FCSB a realizat al treilea transfer al acestei ierni",
+    "rezumat": "Noul jucător adus să-l înlocuiască pe Vali Crețu a ajuns la București pentru a semna contractul cu echipa. Aceasta este a treia mutare făcută de gruparea finunțată de Gigi Becali în fereasca de transferuri din iarnă.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/inlocuitorul-lui-vali-cretu-a-aterizat-la-bucuresti-si-semneaza-cu-fcsb-al-treilea-transfer-al-iernii-pentru-echipa-lui-gigi-becali.html",
+    "imagine": "https://www.sport.ro/img/2026/12/15/222620/andre-boman-6.jpeg?fm=jpg&q=80&fit=crop&crop=1024%2C576%2C0%2C0&w=1280",
+    "data": "2026-12-15T22:42:22Z"
+  },
+  {
+    "titlu": "Un nou tip de atac cibernetic vizează agenții de programare",
+    "rezumat": "Un nou virus atacă agenții bazați pe inteligență artificială modificându-le fișierele de configurare. Aceste fișiere sunt accesate de fiecare dată când un astfel de agent își începe sesiunea de lucru.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889",
+    "data": "2026-12-15T22:42:22Z"
+  },
+  {
     "titlu": "Sistemul VAR ar putea fi introdus în fotbalul moldovenesc",
     "rezumat": "Federația Moldovenească de Fotbal și cluburile din prima ligă au discutat despre implementarea sistemului VAR. Majoritatea echipelor susțin această inițiativă, care ar putea deveni funcțională din sezonul 2027-2028.",
     "sursa": "Moldfootball",
@@ -6270,33 +6297,6 @@
     "regiune": "MD",
     "link": "https://deschide.md/ex-premierul-leanca-contesta-condamnarea-sa-in-dosarul-concesionarii-aeroportului",
     "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797336466938-faszx5wf4kh.jpg",
-    "data": "2026-12-15T12:12:16Z"
-  },
-  {
-    "titlu": "Românii evită triajul automatizat și preferă cozile de la Urgențe",
-    "rezumat": "Pacienții manifestă o rezistență puternică față de interacțiunea cu sistemele digitale de triaj bazate pe inteligență artificială. Mulți preferă să aștepte ore în șir la spitale decât să discute cu o recepționistă virtuală.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/pacientii-prefera-sa-astepte-la-urgente-decat-sa-discute-cu-receptionista-virtuala-ai",
-    "imagine": "https://www.ziarulnational.md/getimages/1024x576x2/large/6b21218585e36_5c377740-f85a-11f1-8532-635291c868b6.webp",
-    "data": "2026-12-15T12:12:16Z"
-  },
-  {
-    "titlu": "Anchetele zilei și cele mai importante evenimente transmise în direct",
-    "rezumat": "Platforma de știri oferă în permanență cele mai relevante investigații, relatări în timp real și reportaje video de actualitate. Publicul are acces la o sinteză zilnică a celor mai importante subiecte de interes public.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/cautare/iancu-salajanu-dna",
-    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
-    "data": "2026-12-15T12:12:16Z"
-  },
-  {
-    "titlu": "Igor Dodon pregătește nunta fiului său în Rusia și Republica Moldova",
-    "rezumat": "Fostul președinte Igor Dodon a anunțat că fiul său se va căsători la sfârșitul lunii ianuarie în Rusia, urmând ca în primăvară să aibă loc o a doua petrecere acasă. Evenimentul va respecta toate tradițiile nunților moldovenești.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/b882883760e0e901/video-cu-toate-traditiile-igor-dodon-vrea-nunta-mare-pentru-fiul-sau-cuplul-va-da-o-petrecere-la-kazan-apoi-si-la-chisinau.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261215131252/3dd57c6f60c557f947a3f63a0b5db7db88ea7f3d19d17bd78cc308b0026e7000.jpg",
     "data": "2026-12-15T12:12:16Z"
   }
 ]
