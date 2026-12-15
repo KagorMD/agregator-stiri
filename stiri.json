@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "O organismă bizară descoperită în izvoare termale uimește oamenii de știință",
+    "rezumat": "Cercetătorii au descoperit o amoebă capabilă să supraviețuiască la temperaturi extreme în izvoarele vulcanice din California. Această creatură microscopică se dezvoltă la 63 de grade Celsius datorită unor adaptări genetice speciale.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/incendiamoeba-cell-mitosis-lassen-national-park.webp",
+    "data": "2026-12-15T04:42:47Z"
+  },
+  {
+    "titlu": "Coreea de Nord anunță măsuri decisive pentru întărirea arsenalului nuclear",
+    "rezumat": "Liderul Kim Jong Un a stabilit obiective pe termen lung pentru dezvoltarea sectorului nuclear. Phenianul intenționează să își consolideze postura strategică prin pași concreți în fiecare an.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/east-asia/north-korea-nuclear-workers-party-meeting-kim-jong-un-b3102737.html",
+    "imagine": "https://static.independent.co.uk/2026/12/15/00/Koreas_Tensions_29221.jpg?width=1200&height=800&crop=1200:800",
+    "data": "2026-12-15T04:42:47Z"
+  },
+  {
     "titlu": "Google relansează asistentul AI Gemini pentru a concura cu Meta și OpenAI",
     "rezumat": "Google a lansat o nouă versiune a agentului său AI Gemini, capabil să efectueze apeluri, să facă cumpărături și să gestioneze corespondența. Noua tehnologie intensifică rivalitatea pe piața asistenților virtuali cu companii precum Meta și OpenAI.",
     "sursa": "News.ro",
@@ -6279,24 +6297,6 @@
     "regiune": "RO",
     "link": "https://playtech.ro/2026/seful-anthropic-avertizeaza-ca-inteligenta-artificiala-este-imprevizibila-ce-nu-inteleg-liderii-marilor-companii-de-tehnologie-despre-ai",
     "imagine": "https://playtech.ro/wp-content/uploads/2026/07/Controversa-legata-de-Anthropic.jpg",
-    "data": "2026-12-14T11:52:18Z"
-  },
-  {
-    "titlu": "Nereguli majore și probleme de siguranță descoperite în centrele pentru copii",
-    "rezumat": "Ministerul Muncii a depistat deficiențe grave în centrele de plasament, incluzând alocări financiare parțiale pentru beneficiari. De asemenea, au fost identificate probleme legate de siguranța și accesibilitatea spațiilor locative.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/nereguli-grave-in-centrele-pentru-copii-bani-2578887.html",
-    "imagine": "https://cdn.adh.reperio.news/image-c/cc064f5d-819e-46df-899c-0c7e1b1ebc7d/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-14T11:52:18Z"
-  },
-  {
-    "titlu": "Rusia ia în calcul taxarea traficului de internet extern peste 50 GB",
-    "rezumat": "Autoritățiile ruse analizează impunerea unei limite de 50 de gigabytes per utilizator pentru traficul de internet către afara țării. Depășirea acestui prag ar urma să fie taxată suplimentar, accentuând izolarea digitală a statului.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/internetul-rusesc-tot-mai-izolat-noul-proiect-de-lege-propune-taxe-pentru-traficul-international-peste-50-gb",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797247226624-z7cikxleq2.jpeg",
     "data": "2026-12-14T11:52:18Z"
   }
 ]
