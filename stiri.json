@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Profesor ucrainean, ucis de o dronă în timpul unui curs online",
+    "rezumat": "O profesoară din regiunea Dnipropetrovsk a fost ucisă de o dronă rusească în timp ce preda online elevilor săi. Aceasta avea o experiență de peste 30 de ani în învățământ și era mamă a trei copii.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/o-invatatoare-din-ucraina-mama-a-trei-copii-a-fost-ucisa-de-o-drona-ruseasca-in-timp-ce-le-preda-elevilor-o-lectie-online",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797330806549-meapzo12f8c.jpg",
+    "data": "2026-12-15T10:42:53Z"
+  },
+  {
+    "titlu": "Interes uriaș pentru programul de apă și canalizare finanțat de stat",
+    "rezumat": "Administrația Fondului pentru Mediu a înregistrat 200 de cereri de finanțare în prima oră de la lansarea sesiunii. Programul beneficiază de un buget total de 2,27 miliarde de lei.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/afm-interes-major-pentru-programul-apa-canal-200-de-cereri-de-finantare-depuse-in-prima-ora-de-la-deschiderea-sesiunii-de-inscriere-programul-are-alocat-un-buget-de-2-27-miliarde-de-lei-1922403315522026121223056443",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23056443/1/afm.jpg?width=640",
+    "data": "2026-12-15T10:42:53Z"
+  },
+  {
+    "titlu": "Echipa de handbal a Muntenegrului mizează pe șapte jucătoare din România",
+    "rezumat": "Reprezentativa Muntenegrului, condusă de o tânără antrenoare de 34 de ani, pregătește un parcurs surpriză la Campionatul European. Competiția este transmisă în exclusivitate pe platforma VOYO.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/handbal/muntenegru-poate-produce-surpriza-daca-bate-danemarca-au-antrenoare-de-34-de-ani-si-sapte-jucatoare-din-romania.html",
+    "imagine": "https://www.sport.ro/img/2026/12/15/083113/muntenegru-handbal-8.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C576%2C0%2C21&w=1280",
+    "data": "2026-12-15T10:42:53Z"
+  },
+  {
+    "titlu": "Un expert internațional remarcă apropierea poziției lui Trump față de Moscova",
+    "rezumat": "Directorul executiv al Rasmussen Global susține că președintele american preia retorica rusă. Această tendință a fost evidențiată în cadrul recentului summit G20.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/15/g20-summit-confirms-trump-has-tilted-towards-moscow-says-expert",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/46/83/1200x675_cmsv2_a2b8a82e-2ffe-5614-a7df-0f86c91cbc5d-10034683.jpg",
+    "data": "2026-12-15T10:42:53Z"
+  },
+  {
+    "titlu": "NVIDIA sistează din nou livrările de cipuri AI către piața chineză",
+    "rezumat": "Compania americană a decis să oprească exportul de procesoare avansate destinate inteligenței artificiale în China. Decizia pune sub semnul întrebării contracte majore evaluate la zeci de miliarde de dolari.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/inteligenta-artificiala/nvidia-suspenda-din-nou-livrarile-de-cipuri-ai-catre-china-comenzi-de-zeci-de-miliarde-de-dolari-sub-semnul-intrebarii-19291408",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/02/semiconductor-china.jpg",
+    "data": "2026-12-15T10:42:53Z"
+  },
+  {
+    "titlu": "Primăria Constanța debutează la bursă cu prima sa emisiune de obligațiuni",
+    "rezumat": "Municipiul a lansat la Bursa de Valori București o emisiune de obligațiuni în valoare de 110 milioane de euro. Subscrierile au depășit deja 281% din pragul stabilit, cu scadența în noiembrie 2036.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/prima-emisiune-de-obligatiuni-pentru-municipiul-constanta-subscrierile-au-ajuns-deja-la-peste-281-bvb_1005010.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/constanta-756545547.jpg",
+    "data": "2026-12-15T10:42:53Z"
+  },
+  {
+    "titlu": "Accident la sol între două avioane pe aeroportul JFK din New York",
+    "rezumat": "Două aeronave au intrat în coliziune pe o pistă de rulare a aeroportului internațional. În urma impactului, trei persoane au suferit răni ușoare.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/trei-persoane-ranite-usor-dupa-o-coliziune-intre-doua-avioane-la-aeroportul-jfk",
+    "imagine": "https://www.ziarulnational.md/getimages/900x1199x2/large/6b21125272e86_coliziune-jfk.webp",
+    "data": "2026-12-15T10:42:53Z"
+  },
+  {
+    "titlu": "Trei răniți ușor după impactul a două avioane la New York",
+    "rezumat": "Cozile a două aeronave s-au lovit pe o cale de rulare a aeroportului JFK. Autoritățile au confirmat că trei persoane au fost rănite ușor în urma incidentului nocturn.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/bc8a8ca573d3a8a1/video-oprim-motoarele-coliziune-intre-doua-avioane-pe-aeroportul-jfk-din-new-york-trei-persoane-au-fost-ranite.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261215121232/0b7baddd3fb79e929cd17900c6e6e5a4e6cdee06974f02ce20505ca724191e6b.png",
+    "data": "2026-12-15T10:42:53Z"
+  },
+  {
+    "titlu": "Lucian Bode lansează acuzații dure după excluderea din grup",
+    "rezumat": "Fostul ministru liberal l-a criticat public pe Ilie Bolojan prin intermediul unei postări pe rețelele sociale. Acesta a făcut referire la cheltuielile din campaniile electorale precedente și a promis noi dezvăluiri.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/lucian-bode-dezvaluiri-si-acuzatii-grave-la-adresa-lui-bolojan-si-motreanu-dupa-ce-a-fost-exclus-din-grupul-de-la-camera-va-urma-4080293",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjMl/MkYwNSUyRjExJTJGMTcyNzg1OV8xNzI3/ODU5X0x1Y2lhbi1Cb2RlLmpwZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPWY1NmM1/MDQ2MDQ4YzA5YzE2MzNiNzE3YzlhMmUzNTU2.thumb.jpg",
+    "data": "2026-12-15T10:42:53Z"
+  },
+  {
+    "titlu": "Coreea de Nord își va extinde arsenalul nuclear pe fondul tensiunilor regionale",
+    "rezumat": "Phenianul a anunțat că intenționează să își consolideze capabilitățile nucleare. Măsura vine ca răspuns la amenințările militare venite din partea Statelor Unite, Coreei de Sud și Japoniei.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/15/north-korea-says-us-south-korea-japan-threats-prompt-nuclear-policy-shift",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/50/14/1200x675_cmsv2_b4c4bf0b-c134-507c-a69a-c34ae50e9d7d-10035014.jpg",
+    "data": "2026-12-15T10:42:53Z"
+  },
+  {
+    "titlu": "Un microbuz școlar s-a răsturnat pe drumul spre Comrat",
+    "rezumat": "Un vehicul care transporta 21 de elevi a ieșit de pe carosabil și s-a răsturnat în timpul dimineții. În urma accidentului, o fetiță a necesitat îngrijiri medicale după ce a fost rănită.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/un-microbuz-cu-21-de-elevi-s-a-rasturnat-in-drum-spre-comrat-o-fetita-a-fost-ranita/33920186.html",
+    "imagine": "https://gdb.rferl.org/81914CC0-5E5E-441E-8B4D-711DC6FFFEF9.jpg",
+    "data": "2026-12-15T10:42:53Z"
+  },
+  {
+    "titlu": "Curtea Constituțională respinge inițiativa opoziției privind serviciul militar",
+    "rezumat": "Curtea a emis un aviz negativ referitor la eliminarea obligativității stagiului militar prin modificarea Legii Supreme. Proiectul propus de opoziție nu poate fi adoptat în această formă.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/15/serviciul-militar-obligatoriu-nu-poate-fi-eliminat-prin-modificarea-constitutiei-cc-da-aviz-negativ-la-un-proiect-al-opozitiei/314472",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F10%2F14%2Fd5e0855c-4352-4501-b603-cc2f032da48f_Moldovaarmatasoldatmilitar.webp&width=1200&height=630",
+    "data": "2026-12-15T10:42:53Z"
+  },
+  {
     "titlu": "Teodor Lungu, eliminat în premieră în campionatul României",
     "rezumat": "Mijlocașul moldovean Teodor Lungu, legitimat la Oțelul Galați, a primit primul său cartonaș roșu din acest sezon. Jucătorul în vârstă de 31 de ani a fost sancționat cu două cartonașe galbene în decurs de patru minute, ambele pentru faulturi dure.",
     "sursa": "Moldova 1 (TRM)",
@@ -78,15 +186,6 @@
     "regiune": "INT",
     "link": "https://www.euronews.com/2026/12/15/mep-demands-increased-testing-of-autonomous-cars-in-europe",
     "imagine": "https://images.euronews.com/articles/stories/10/03/46/81/1200x675_cmsv2_afd0b5f2-04e0-5261-88a8-def13b60900f-10034681.jpg",
-    "data": "2026-12-15T10:32:20Z"
-  },
-  {
-    "titlu": "Agenda bilaterală dintre Republica Moldova și Estonia, axată pe integrarea europeană",
-    "rezumat": "Oficialii din cele două state au purtat discuții privind parcursul european al Chișinăului. De asemenea, s-a pus accent pe aprofundarea parteneriatului și a cooperării bilaterale în diverse domenii de interes.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/moldova-si-estonia-discuta-parcursul-european-si-consolidarea-cooperarii-bilaterale",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b2110d89db1b_6b21051944fc3_0B1A3935.webp",
     "data": "2026-12-15T10:32:20Z"
   },
   {
@@ -6199,104 +6298,5 @@
     "link": "https://www.edupedu.ro/nu-luati-banii-generatiilor-de-maine-ca-sa-platiti-vacantele-de-azi-semnaleaza-romanian-business-leaders-care-cere-comisiilor-senatului-sa-respinga-proiectul-de-lege-care-ar-finanta-voucherele-de-vac",
     "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2025/07/dreamstime_m_235807550.jpg",
     "data": "2026-12-14T16:52:26Z"
-  },
-  {
-    "titlu": "Summit G20 la Miami: Liderii lumii sosesc la complexul lui Trump",
-    "rezumat": "Liderii statelor G20 s-au reunit la complexul de golf Doral al lui Donald Trump pentru un summit de două zile. În timp ce Zelenski nu a fost invitat, Vladimir Putin urmează să participe la discuții printr-o intervenție online.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/foto-video-liderii-lumii-sosesc-la-complexul-trump-national-doral-pentru-summitul-g20-zelenski-nu-e-invitat-putin-va-avea-o-interventie-online",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797265944563-hraxxv40aa.jpg",
-    "data": "2026-12-14T16:52:26Z"
-  },
-  {
-    "titlu": "Echipa națională a României participă la Campionatul Mondial de PUBG Mobile 2026",
-    "rezumat": "România este reprezentată la Campionatul Mondial IESF 2026 de o echipă formată din patru jucători de PUBG Mobile. Sportivii combină experiența internațională cu talentul pentru a lupta pentru titlul mondial în esports.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/romania-participa-la-campionatul-mondial-de-pubg-2579050.html",
-    "imagine": "https://cdn.adh.reperio.news/image-9/9db79d9f-3355-477e-ad95-2ac5ffbdf18c/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0.134%252C0.163%252C0.829%252C0.449",
-    "data": "2026-12-14T16:52:26Z"
-  },
-  {
-    "titlu": "România a învins Muntenegru la Campionatul European de Handbal",
-    "rezumat": "Naționala de handbal a României a câștigat cu 32-29, însă victoria oferă șanse minime pentru calificarea în fazele superioare. Parcursul ulterior depinde acum de rezultatele celorlalte partide din grupă.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/romania-muntenegru-32-29-la-campionatul-european-de-handbal",
-    "imagine": "https://www.datocms-assets.com/43475/1797266760-sorina-grozav-in-meciul-romania-muntenegru.jpeg?auto=format&fit=max&w=1200",
-    "data": "2026-12-14T16:52:26Z"
-  },
-  {
-    "titlu": "Stellantis suspendă producția în nouă fabrici din America de Nord",
-    "rezumat": "Grupul Stellantis oprește temporar activitatea în mai multe fabrici pentru a reduce stocurile excesive. Unitățile din Windsor și Toledo vor intra în pauză pentru reechipare și ajustări de producție.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/stellantis-idling-nine-north-american-plants-inventory-121426",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2149246956.jpg",
-    "data": "2026-12-14T16:52:26Z"
-  },
-  {
-    "titlu": "Germania sprijină noi soluții de finanțare pentru eficiența energetică în Moldova",
-    "rezumat": "Proprietarii de locuințe din Republica Moldova ar putea accesa noi instrumente financiare pentru renovarea energetică a clădirilor. Programul este susținut de Germania și urmărește atragerea capitalului privat în proiecte de eficiență.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92678/noi-solutii-de-finantare-pentru-renovarea-locuintelor-cu-sprijinul-germaniei--vrem-sa-construim-instrumente-financiare-stabile-",
-    "imagine": "https://storage.moldova1.md/images/5bd9063e-08af-4dfa-aaf3-42415b5133a3.jpg",
-    "data": "2026-12-14T16:52:26Z"
-  },
-  {
-    "titlu": "Disney Plus introduce conținut video de pe TikTok în platforma sa",
-    "rezumat": "Disney începe să integreze clipuri realizate de fani de pe TikTok direct în aplicația sa de streaming. Primele conținuturi care vor apărea sunt legate de producția „Avengers: Doomsday”.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1055762/youll-start-seeing-tiktok-videos-on-disney-plus-this-week",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TikTok-on-Disney-Header.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-    "data": "2026-12-14T16:52:26Z"
-  },
-  {
-    "titlu": "Negocierile pentru prelungirea contractului lui Alex Dobre cu Rapid, blocate",
-    "rezumat": "Discuțiile dintre conducerea Rapidului și Alex Dobre au intrat într-un impas, deși jucătorul va intra curând în ultimele șase luni de contract. Anunțul vine într-un moment critic, chiar înainte de derby-ul cu Dinamo.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/negocierile-dintre-rapid-si-alex-dobre-puse-pe-hold-anuntul-venit-din-giulesti-inaintea-derby-ului-cu-dinamo.html",
-    "imagine": "https://www.sport.ro/img/2026/12/14/162925/alex-dobre.jpg?fm=jpg&q=80&fit=crop&crop=8035%2C4527%2C0%2C303&w=1280",
-    "data": "2026-12-14T16:52:26Z"
-  },
-  {
-    "titlu": "Premierul olandez vrea să convingă SUA să renunțe la restricțiile asupra cipurilor",
-    "rezumat": "Olanda intenționează să facă lobby la Washington pentru a proteja compania ASML de noile restricții americane privind exportul de cipuri. Măsurile ar putea afecta grav industria tehnologică europeană.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/14/dutch-pm-vows-to-lobby-trump-against-us-chip-export-crackdown",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/42/20/1200x675_cmsv2_63032896-95ca-5ef4-bfbc-418672d8d90f-10034220.jpg",
-    "data": "2026-12-14T16:52:26Z"
-  },
-  {
-    "titlu": "Mii de moldoveni, excluși de la compensațiile pentru energie din cauza veniturilor",
-    "rezumat": "Aproximativ 16.000 de cetățeni moldoveni nu s-au calificat pentru compensații la energie în acest sezon. Motivele principale includ deținerea unor mașini noi sau venituri considerabile din dobânzi bancare.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/social/masini-noi-si-bani-in-banci-de-ce-unii-moldoveni-au-ramas-fara-compensatii",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/1ddbffe892e8ce6e36b591baff41349e.jpg",
-    "data": "2026-12-14T16:52:26Z"
-  },
-  {
-    "titlu": "Studiu: Emoțiile oamenilor influențează direct starea fizică a pisicilor",
-    "rezumat": "Cercetătorii japonezi au descoperit o legătură strânsă între starea emoțională a stăpânilor și nivelurile hormonale ale pisicilor. Descoperirea arată că animalele sunt mult mai receptive la stările noastre decât se credea anterior.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/pisicile-si-stapanii-lor-legatura-dintre-emotiile-oamenilor-si-starea-animalelor-21090594",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/shutterstock_719363608-scaled.jpg",
-    "data": "2026-12-14T16:42:13Z"
-  },
-  {
-    "titlu": "Metrorex va cumpăra 12 trenuri noi pentru Magistrala 4",
-    "rezumat": "Ministerul Transporturilor și Metrorex au semnat un contract de finanțare de peste un miliard de lei. Fondurile vor fi utilizate pentru achiziția a 12 garnituri noi care vor înlocui trenurile vechi de pe această rută.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/metrorex-achizitioneaza-12-trenuri-noi-de-metrou-pentru-magistrala-4-gara-de-nord-straulesti-contract-de-finantare-de-peste-un-miliard-de-lei-semnat-cu-ministerul-transporturilor-1922403614202026121823055031",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23055031/1/metrou.jpg?width=640",
-    "data": "2026-12-14T16:42:13Z"
   }
 ]
