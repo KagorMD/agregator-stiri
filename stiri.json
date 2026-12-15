@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Războiul din Ucraina și energia, în topul discuțiilor de la G20",
+    "rezumat": "Situația din Ucraina a reprezentat o temă centrală la summitul G20. Liderii mondiali au dezbătut această criză, deși țara nu a participat oficial la reuniune.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b21a570-1797367152.jpg?resize=1920%2C1440",
+    "data": "2026-12-15T23:42:11Z"
+  },
+  {
+    "titlu": "FDA aprobă un test de sânge pentru mai multe tipuri de cancer",
+    "rezumat": "Noua analiză, care costă 800 de dolari, a fost aprobată de autoritățile americane. Specialiștii își exprimă însă rezervele din cauza riscului ridicat de rezultate fals pozitive sau fals negative.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388.jpg",
+    "data": "2026-12-15T23:42:11Z"
+  },
+  {
     "titlu": "Sequoia Capital lansează un fond uriaș dedicat exclusiv companiei Stripe",
     "rezumat": "Fondul de investiții Sequoia a creat un nou vehicul financiar masiv axat exclusiv pe acțiuni Stripe. Această mișcare evaluează gigantul de plăți online la impresionanta sumă de 159 de miliarde de dolari.",
     "sursa": "TechCrunch",
@@ -6279,24 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.news.ro/sport/la-cinci-luni-si-jumatate-de-la-revenire-giovanni-van-bronckhorst-si-a-dat-demisia-din-functia-de-antenor-al-echipei-feyenoord-1922401415272026121423056697",
     "imagine": "https://i0.1616.ro/media/2/2701/33670/23056697/1/giovanni.jpg?width=640",
-    "data": "2026-12-15T12:22:17Z"
-  },
-  {
-    "titlu": "Eleva din Sibiu care și-a atacat profesoara a fost reținută",
-    "rezumat": "O tânără de 19 ani de la un colegiu național din Sibiu a fost reținută după ce a încercat să-și incendieze profesoara. Aceasta riscă acuzații grave, inclusiv exmatricularea.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/eveniment/eleva-care-a-incercat-sa-si-incendieze-profesoara-a-fost-retinuta-risca-si-exmatricularea",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2023/03/inchisoare-gratii.jpg",
-    "data": "2026-12-15T12:22:17Z"
-  },
-  {
-    "titlu": "Reacții mixte după lansarea noului instrument AI de la OpenAI",
-    "rezumat": "Noua funcție lansată de OpenAI le permite utilizatorilor să controleze computerele Mac prin comenzi vocale. Reacțiile din piață variază de la entuziasm și glume până la îngrijorări privind costurile.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/openai-skydive-chatgpt-reactions-iron-man-memes-praise-warnings-2026-12",
-    "imagine": "https://i.insider.com/6b2124861d46fc6a7bdf8127?width=1200&format=jpeg",
     "data": "2026-12-15T12:22:17Z"
   }
 ]
