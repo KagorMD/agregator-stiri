@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Reacții internaționale împărțite privind eșecul summitului climatic COP31",
+    "rezumat": "Publicațiile internaționale au avut opinii divergente cu privire la rezultatele obținute la conferința COP31. Analiza reunește diversele puncte de vedere exprimate în presă.",
+    "sursa": "Carbon Brief",
+    "regiune": "INT",
+    "link": "https://www.carbonbrief.org/media-reaction-who-is-to-blame-for-cop31-failure",
+    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/11/media-reax-china.jpg",
+    "data": "2026-12-15T12:52:24Z"
+  },
+  {
+    "titlu": "Apple amână lansarea unor funcții pentru ceasurile inteligente",
+    "rezumat": "Noile opțiuni Siri Recap și Live Rewind, prezente în versiunea beta watchOS 27.3, nu vor fi activate deocamdată. Măsura vine în contextul unor suspiciuni legate de confidențialitatea utilizatorilor.",
+    "sursa": "Zona IT",
+    "regiune": "RO",
+    "link": "https://zonait.ro/apple-watch-siri-recap-live-rewind",
+    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/Apple-Watch-Series-12-close-up.jpg",
+    "data": "2026-12-15T12:52:24Z"
+  },
+  {
+    "titlu": "Uniunea Europeană pregătește schimbări majore privind legislația tutunului",
+    "rezumat": "UE analizează revizuirea normelor pentru produsele din tutun, în timp ce aproape un sfert dintre europeni continuă să fumeze. Experții subliniază că eficiența noilor reguli va depinde de abordarea diferențiată a produselor existente.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/europa-pregateste-revizuirea-legislatiei-privind-tutunul-ce-schimbari-sunt-analizate",
+    "imagine": "https://realitatea.md/wp-content/uploads/2025/12/cover-tigari.jpg",
+    "data": "2026-12-15T12:52:24Z"
+  },
+  {
+    "titlu": "Parteneriate strategice pentru educație și cercetare",
+    "rezumat": "Publicația își exprimă recunoștința față de instituțiile, școlile și companiile care sprijină educația și cercetarea. Proiectul continuă să se dezvolte alături de acești parteneri de încredere.",
+    "sursa": "Știință & Tehnică",
+    "regiune": "RO",
+    "link": "https://stiintasitehnica.com/parteneri-stiinta-si-tehnica",
+    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2025/05/fundatia-cosmonaut-dumitru-dorin-prunariu.png",
+    "data": "2026-12-15T12:52:24Z"
+  },
+  {
+    "titlu": "Abordarea pas cu pas pentru proiecte complexe cu inteligență artificială",
+    "rezumat": "Un inginer OpenAI recomandă dezvoltarea treptată a proiectelor cu agenți AI și testarea lor continuă. Această metodă previne erorile majore care pot apărea în cazul unei singure implementări globale.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/openai-engineer-recommends-5-steps-coding-ai-agents-workflow-2026-12",
+    "imagine": "https://i.insider.com/6b2095df1d46fc6a7bdf8095?width=1200&format=jpeg",
+    "data": "2026-12-15T12:52:24Z"
+  },
+  {
+    "titlu": "Finlanda modifică Constituția pentru a extinde puterile serviciilor de informații",
+    "rezumat": "Amendamentul constituțional recent adoptat deschide calea pentru noi legi care le vor permite autorităților să adune informații direct din locuințe. Măsura extinde semnificativ competențele structurilor de securitate.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/15/finnish-lawmakers-amend-constitution-to-expand-powers-of-intelligence-services",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/62/07/1200x675_cmsv2_1e74af51-0045-5cb4-ad9c-bea021d23e73-10036207.jpg",
+    "data": "2026-12-15T12:52:24Z"
+  },
+  {
+    "titlu": "BNR a calculat primii indici ROBOR în conformitate cu noua metodologie",
+    "rezumat": "Ratele ROBOR la trei și șase luni au înregistrat ușoare creșteri. Aceasta este prima situație în care indicii au fost stabiliți conform regulilor aplicabile în scenarii excepționale.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/primul-robor-calculat-de-bnr-cat-au-fost-indicii-la-trei-si-sase-luni-date-15-decembrie-2026_1005081.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2025/12/DOBANDA-6758495867.jpg",
+    "data": "2026-12-15T12:52:24Z"
+  },
+  {
+    "titlu": "Cea mai mare captură de droguri sintetice din acest an, confiscată în Moldova",
+    "rezumat": "Poliția a retras din circuitul ilegal aproximativ 21 de kilograme de substanțe interzise. Un cetățean ucrainean în vârstă de 43 de ani a fost reținut în cadrul acestei operațiuni.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92737/cea-mai-mare-captura-de-droguri-din-acest-an-un-cetatean-ucrainean-retinut-cu-21-de-kilograme-de-sare-",
+    "imagine": "https://storage.moldova1.md/images/73c4bd42-f227-4ca8-8ad5-fa39b8497721.jpg",
+    "data": "2026-12-15T12:52:24Z"
+  },
+  {
+    "titlu": "Ministerul Educației propune sancțiuni mai severe pentru elevii agresori",
+    "rezumat": "Autoritățile pregătesc pedepse mai aspre pentru cazurile de hărțuire și violență îndreptate împotriva cadrelor didactice. Decizia vine în urma unui incident grav petrecut recent într-o școală din Sibiu.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/elevii-care-isi-agreseaza-profesorii-ar-putea-fi-sanctionati-mai-aspru-masurile-m",
+    "imagine": "https://www.datocms-assets.com/43475/1797334813-sorin-ionescu.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-15T12:52:24Z"
+  },
+  {
+    "titlu": "Noi reportaje și anchete jurnalistice la emisiunea România, te iubesc!",
+    "rezumat": "Echipa emisiunii aduce în fața telespectatorilor investigații în premieră și subiecte de actualitate. Cele mai importante noutăți pot fi urmărite constant în cadrul programului difuzat de Pro TV.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/romania-te-iubesc",
+    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
+    "data": "2026-12-15T12:52:24Z"
+  },
+  {
+    "titlu": "Acționarii Trump Media au aprobat fuziunea cu TAE Technologies",
+    "rezumat": "Aproape 98,8% dintre voturi au susținut propunerea de fuziune a companiei. Finalizarea tranzacției este estimată cel târziu pentru data de 18 decembrie.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/trump-media-tae-technologies-merger-shareholders-approve-121526",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/donald-trump-speaks-to-the-media-121026.jpg",
+    "data": "2026-12-15T12:52:24Z"
+  },
+  {
+    "titlu": "O fetiță de trei ani a murit în India din cauza unei amibe rare",
+    "rezumat": "Copila este al doilea caz mortal înregistrat în această lună în statul Kerala din cauza infecției cu organismul care distruge țesutul cerebral. Specialiștii trag un semnal de alarmă privind această problemă rară de sănătate.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/india/kerala-brain-eating-amoeba-death-symptoms-b3102815.html",
+    "imagine": "https://static.independent.co.uk/2022/08/18/16/iStock-1293685394.jpg?width=1200&height=800&crop=1200:800",
+    "data": "2026-12-15T12:52:24Z"
+  },
+  {
     "titlu": "Măsuri fiscale și salarii mai mari anunțate pentru 2027",
     "rezumat": "Ministra Finanțelor a prezentat principalele măsuri pentru 2027, care includ majorări salariale în sectorul public și facilități fiscale. De asemenea, sunt prevăzute fonduri importante pentru investiții în infrastructură, sănătate și educație.",
     "sursa": "Moldova 1 (TRM)",
@@ -69,15 +177,6 @@
     "regiune": "INT",
     "link": "https://www.businessinsider.com/google-gemini-meta-muse-openai-dots-instinct-ai-agents-compared-2026-12",
     "imagine": "https://i.insider.com/6b206b7b1d46fc6a7bdf800c?width=1200&format=jpeg",
-    "data": "2026-12-15T12:42:24Z"
-  },
-  {
-    "titlu": "Revista Știință & Tehnică continuă tradiția promovării inovației în România",
-    "rezumat": "Cu o istorie de peste șapte decenii, publicația aduce în atenția publicului teme de actualitate despre viitor și tehnologie. Inițiativa urmărește să pregătească societatea românească pentru provocările tehnologice viitoare.",
-    "sursa": "Știință & Tehnică",
-    "regiune": "RO",
-    "link": "https://stiintasitehnica.com/pregatim-romania-pentru-impactul-cu-viitorul",
-    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2024/05/st.jpg",
     "data": "2026-12-15T12:42:24Z"
   },
   {
@@ -6199,104 +6298,5 @@
     "link": "https://www.news.ro/economic/facebook-instagram-si-whatsapp-afectate-de-o-defectiune-tehnica-meta-exclude-un-atac-cibernetic-1922400514122026122123055226",
     "imagine": "https://i0.1616.ro/media/2/2701/33613/23055226/1/meta-platforms.jpg?width=640",
     "data": "2026-12-14T19:22:40Z"
-  },
-  {
-    "titlu": "Propunere de descentralizare a României după model elvețian",
-    "rezumat": "Un expert sugerează ca România să adopte un model de regiuni autonome bazat pe criterii economice, inspirat din practicile Elveției și Poloniei. Propunerea stârnește însă rezerve și neîncredere în mediul politic.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/regiuni-autonome-dupa-model-elvetian-pentru-2579042.html",
-    "imagine": "https://cdn.adh.reperio.news/image-4/4b16da7c-da1e-45a3-abeb-1c4d56d35b49/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-14T19:22:40Z"
-  },
-  {
-    "titlu": "Dispute aprinse pe tema Ucrainei la summitul G20",
-    "rezumat": "Liderii lumii s-au reunit la Miami, unde războiul din Ucraina a dominat dezbaterile. În timp ce Vladimir Putin și-a justificat invazia prin videoconferință, oficialii occidentali i-au cerut oprirea imediată a ostilităților.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92688/g20-fara-zelenski-putin-isi-justifica-invazia-iar-londra-ii-cere-sa-opreasca-razboiul",
-    "imagine": "https://storage.moldova1.md/images/72889dca-6a0e-4c1f-a2a2-4a8fe27536d7.jpg",
-    "data": "2026-12-14T19:22:40Z"
-  },
-  {
-    "titlu": "Declarații cheie ale directorului general Anthropic, Dario Amodei",
-    "rezumat": "Dario Amodei a abordat într-un interviu teme variate, de la provocările din copilărie până la competiția globală în domeniul inteligenței artificiale cu China. De asemenea, el a explicat cum folosește chatbotul Claude în cadrul companiei.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/takeaways-from-anthropic-ceo-dario-amodei-60-minutes-interview-2026-12",
-    "imagine": "https://i.insider.com/6b2039422c53415359496758?width=1200&format=jpeg",
-    "data": "2026-12-14T19:22:40Z"
-  },
-  {
-    "titlu": "A murit Raoni Metuktire, simbol al luptei din Amazonia",
-    "rezumat": "Cunoscutul lider indigen Raoni Metuktire s-a stins din viață în Brazilia la vârsta de 94 de ani. El și-a dedicat întreaga viață apărării pădurilor tropicale și a drepturilor comunităților indigene.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/a-murit-raoni-metuktire-lider-indigen-amazon-21090724",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/profimedia-1111672502.jpg",
-    "data": "2026-12-14T19:22:40Z"
-  },
-  {
-    "titlu": "Critici dure la adresa declarațiilor lui Sorin Lavric",
-    "rezumat": "Președintele Senatului, Mircea Abrudean, a catalogat drept periculoase luările de poziție ale senatorului AUR Sorin Lavric. Reacția vine după ce acesta a refuzat să își retracteze declarațiile controversate din trecut.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/presedintele-senatului-critica-noile-declaratii-controversate-ale-lui-sorin-lavric-cu-siguranta-este-foarte-periculos-4079531",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE0JTJGMzEyNjkwNF8zMTI2/OTA0X0lEMjk1ODkxLUlOUVVBTS1QSE9U/T1MtR0VPUkdFLUNBTElOLmpwZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPWM1NWU2/ZTYwYTllMjdlZGMzZmMwZDI1YjE0ZTI0ODJi.thumb.jpg",
-    "data": "2026-12-14T19:22:40Z"
-  },
-  {
-    "titlu": "Apeluri repetate pentru negocieri de pace la G20",
-    "rezumat": "Premierul italian Giorgi Meloni i-a cerut lui Vladimir Putin să accepte începerea negocierilor pentru oprirea războiului din Ucraina. La rândul său, cancelarul german a subliniat că un armistițiu temporar de Crăciun nu este suficient.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/g20-meloni-ii-cere-lui-putin-sa-vina-in-sfarsit-la-masa-negocierilor-merz-spune-ca-armistitiul-de-craciun-nu-este-suficient",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797275591009-h1t17ytvd1.webp",
-    "data": "2026-12-14T19:22:40Z"
-  },
-  {
-    "titlu": "Confruntare de poziții între Rusia și Occident la G20",
-    "rezumat": "Liderul de la Kremlin și-a apărat ofensiva militară din Ucraina în cadrul reuniunii internaționale. În același timp, liderii occidentali au continuat să exercite presiuni pentru încetarea conflictului armat.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/burnham-ii-cere-lui-putin-sa-puna-capat-razboiului-din-ucraina-iar-liderul-rus-isi-apara-ofensiva",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x1598x2/large/6b2031582f2e6_wikimedia.webp",
-    "data": "2026-12-14T19:22:40Z"
-  },
-  {
-    "titlu": "Serviciile Meta au fost restabilite după o pană globală",
-    "rezumat": "Zeci de mii de utilizatori au raportat probleme de accesare a platformelor Meta pe parcursul zilei de luni. Problemele tehnice au fost remediate, iar aplicațiile funcționează din nou în parametrii normali.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2012e2-1797264098.jpg?resize=1920%2C1440",
-    "data": "2026-12-14T19:22:40Z"
-  },
-  {
-    "titlu": "Noi beneficii audio fără reclame pentru abonații The Verge",
-    "rezumat": "Abonații publicației au acum acces la versiuni fără reclame pentru podcasturile populare ale rețelei. Compania a publicat ghidul pas cu pas pentru configurarea noilor fluxuri audio.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/bulletin/795051/verge-podcast-ad-free-set-up-how-to",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/Ad_Free_Collage.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-14T19:22:40Z"
-  },
-  {
-    "titlu": "Tarife majore pentru salubritate în Capitală",
-    "rezumat": "Regia „Autosalubritate” propune majorarea tarifului pentru evacuarea deșeurilor în Chișinău de la 17,50 la 26 de lei pe lună de persoană. Măsura este motivată prin creșterea costurilor de colectare și transport, cauzată în special de scumpirea combustibilului.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/de-la-1750-la-26-de-lei-pe-luna-autosalubritate-majoreaza-tariful-pentru-evacuarea-deseurilor",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/autosalubritatea.jpg",
-    "data": "2026-12-14T19:12:21Z"
-  },
-  {
-    "titlu": "Informări periodice obligatorii pentru clienții casnici de energie",
-    "rezumat": "Furnizorii de energie electrică vor fi obligați să își informeze trimestrial clienții din serviciu universal despre cele mai avantajoase oferte concurențiale. Măsura urmărește să ajute consumatorii să obțină facturi mai mici, conform unei noi reglementări anunțate de ANRE.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/23-milioane-de-clienti-casnici-de-energie-electrica-vor-primi-scrisori-acasa-informare-pentru-cei-ramasi-in-serviciu-universal-urmeaza-reglementare-anre_1004820.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/george-niculescu-anre.jpg",
-    "data": "2026-12-14T19:12:21Z"
   }
 ]
