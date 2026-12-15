@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Prețul motorinei scade începând de miercuri",
+    "rezumat": "ANRE a anunțat o ieftinire a motorinei cu 35 de bani pe litru. Prețul benzinei rămâne neschimbat la pompă.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/noi-preturi-la-pompa-motorina-mai-ieftina-cu-35-de-bani",
+    "imagine": "https://bani.md/wp-content/uploads/2022/06/preturi-carburanti-29-iunie-benzina-motorina.jpg",
+    "data": "2026-12-15T10:02:33Z"
+  },
+  {
+    "titlu": "Alertă în București: Avarie majoră în rețeaua de termoficare",
+    "rezumat": "ELCEN a raportat o pierdere bruscă de peste 300 de tone de apă pe oră în sistemul de termoficare. Autoritățile avertizează asupra riscului unei avarii majore.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/posibila-avarie-majora-in-reteaua-de-termoficare-din-bucuresti-elcen-anunta-pierderi-suplimentare-de-peste-300-de-tone-de-apa-pe-ora-21091161",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/928233783_29218669537784362_7268837641004026421_n.jpg",
+    "data": "2026-12-15T10:02:33Z"
+  },
+  {
+    "titlu": "Degradarea terenurilor, un pericol pentru securitatea alimentară",
+    "rezumat": "Un raport ONU subliniază necesitatea unei schimbări fundamentale în gestionarea terenurilor agricole. Experții avertizează că degradarea solului amenință stabilitatea alimentară și politică globală.",
+    "sursa": "Inside Climate News",
+    "regiune": "INT",
+    "link": "https://insideclimatenews.org/news/15122026/land-degradation-threatens-crops",
+    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1241608542.jpg",
+    "data": "2026-12-15T10:02:33Z"
+  },
+  {
+    "titlu": "Filmul „La Gradiva” intră în cinematografele din România",
+    "rezumat": "Nominalizat la Premiile Academiei Europene de Film, lungmetrajul „La Gradiva” va avea premiera în România pe 22 ianuarie 2027. Pelicula este considerată una dintre cele mai bune producții ale anului.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/entertainment/la-gradiva-unul-dintre-cele-mai-bune-filme-ale-anului-2026-se-vede-in-romania-video-1922403815472026121123056250",
+    "imagine": "https://i0.1616.ro/media/2/2701/33647/23056250/1/lagradiva-1920x1080-2.jpg?width=640",
+    "data": "2026-12-15T10:02:33Z"
+  },
+  {
+    "titlu": "Google actualizează Gemini Live cu noi funcții inteligente",
+    "rezumat": "Asistentul AI Gemini Live primește îmbunătățiri majore, incluzând suport pentru multitasking și interacțiuni vizuale prin cameră. Acum, aplicația poate rula eficient sarcini în fundal.",
+    "sursa": "Zona IT",
+    "regiune": "RO",
+    "link": "https://zonait.ro/google-live-multitasking",
+    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/videoframe_2-scaled.png",
+    "data": "2026-12-15T10:02:33Z"
+  },
+  {
+    "titlu": "Igor Dodon, invitat la un interviu despre criza politică",
+    "rezumat": "Liderul PSRM, Igor Dodon, a discutat despre proteste, scandalurile de corupție și recentele decizii privind cetățenia. Acesta a comentat, de asemenea, investigațiile internaționale care vizează situația politică din Republica Moldova.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/f17398a61d088b9b/uninterviu-cu-igor-dodon-despre-proteste-scandalul-de-coruptie-preturi-la-gaz-ostaticul-tofan-dosare-si-alegeri-ca-si-in-cazul-verisoarelor-butonul-s-a-apasat-din-afara-tarii.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261215111252/3f3e24d2379dbbf7777cbb328edb79b4bb4164813751df2eb5bb667147627ad8.jpg",
+    "data": "2026-12-15T10:02:33Z"
+  },
+  {
+    "titlu": "Accident feroviar în raionul Șoldănești",
+    "rezumat": "Un autoturism a fost lovit de o locomotivă pe tronsonul feroviar Rogojeni–Șoldănești. Incidentul a avut loc marți, 15 decembrie.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/foto-accident-feroviar-la-soldanesti-un-automobil-lovit-de-o-locomotiva",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797327071880-8t618p50z6.jpg",
+    "data": "2026-12-15T10:02:33Z"
+  },
+  {
+    "titlu": "Naționala Ungariei la handbal, susținută frenetic la Cluj",
+    "rezumat": "Echipa feminină de handbal a Ungariei se bucură de un sprijin masiv din partea fanilor la Cluj-Napoca. Atmosfera creată de suporterii maghiari a fost notată în timpul competiției.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/handbal/acesta-e-steagul-care-a-intors-stomacuri-la-cluj-ce-mesaj-au-afisat-ungurii-la-marea-victorie-cu-danemarca.html",
+    "imagine": "https://www.sport.ro/img/2026/12/04/060320/ungaria-muntenegru-ehf-euro-2026-4.jpg?fm=jpg&q=80&fit=crop&crop=7352%2C4136%2C0%2C0&w=1280",
+    "data": "2026-12-15T10:02:33Z"
+  },
+  {
+    "titlu": "Propunere: Valoarea tichetelor de masă ar putea crește la 100 de lei",
+    "rezumat": "Patronatele au solicitat majorarea valorii tichetelor de masă de la 75 la 100 de lei. Ministerul Finanțelor analizează propunerea în cadrul consultărilor colective.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/tichetele-de-masa-ar-putea-ajunge-la-100-de-lei-cine-cere-majorarea",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/masa.jpg",
+    "data": "2026-12-15T10:02:33Z"
+  },
+  {
+    "titlu": "Curtea Constituțională respinge anularea stagiului militar obligatoriu",
+    "rezumat": "Judecătorii constituționali au avizat negativ inițiativa de a elimina serviciul militar obligatoriu pe timp de pace. Instanța a argumentat că măsura ar slăbi capacitatea de apărare a țării.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92718/curtea-constitutionala-respinge-initiativa-de-eliminare-a-serviciului-militar-obligatoriu--apararea-patriei-este-o-datorie-sfanta-",
+    "imagine": "https://storage.moldova1.md/images/0c986130-f4ca-4de4-b24a-7d8a7a0357dd.jpg",
+    "data": "2026-12-15T10:02:33Z"
+  },
+  {
+    "titlu": "Iulian Stanciu co-fondează „Startups for Europe” la Bruxelles",
+    "rezumat": "Antreprenorul Iulian Stanciu s-a alăturat noii organizații europene care susține interesele startup-urilor. „Startups for Europe” reunește peste 40 de asociații pentru a promova inovația pe continent.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/iulian-stanciu-se-alatura-fondatorilor-startups-for-europe-prima-organizatie-care-isi-propune-sa-redefineasca-viitorul-startup-urilor-din-europa_1004990.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Iulian-Stanciu-SfE.jpeg",
+    "data": "2026-12-15T10:02:33Z"
+  },
+  {
     "titlu": "WhatsApp testează funcția de filtrare a apelurilor pentru numere necunoscute",
     "rezumat": "WhatsApp introduce o funcție beta pentru Android care permite utilizatorilor să solicite identificarea apelantului înainte de a răspunde. Opțiunea include și posibilitatea de a bloca complet apelurile de la numere necunoscute.",
     "sursa": "The Verge",
@@ -6199,104 +6298,5 @@
     "link": "https://playtech.ro/2026/oamenii-de-stiinta-au-creat-ochi-bionici-inspirati-de-crapi-robotii-ar-putea-beneficia-de-o-densitate-a-pixelilor-de-patru-ori-mai-mare-decat-cea-a-ecranului-unui-iphone-18-pro",
     "imagine": "https://playtech.ro/wp-content/uploads/2015/08/ochi-bionic.jpg",
     "data": "2026-12-14T16:12:49Z"
-  },
-  {
-    "titlu": "Bilanț CNA: Zeci de percheziții și rețineri pentru fapte de corupție",
-    "rezumat": "Centrul Național Anticorupție a efectuat 108 percheziții și a reținut 13 persoane în urma investigațiilor recente. Autoritățile au aplicat sechestre pe bunuri în valoare de aproximativ 14 milioane de lei.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/social/sinteza-cna-108-perchezitii-13-persoane-retinute-si-sechestre-de-14-milioane-de-lei",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/666c9ba57af43eecf543106e44b64889.jpg",
-    "data": "2026-12-14T16:02:38Z"
-  },
-  {
-    "titlu": "Dragoș Neamu, noul manager interimar al Muzeului Național „George Enescu”",
-    "rezumat": "Ministerul Culturii a anunțat numirea lui Dragoș Neamu în funcția de manager interimar al Muzeului Național „George Enescu”. Specialistul are o experiență de peste 20 de ani în managementul cultural.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/cultura-media/dragos-neamu-preia-mandatul-de-manager-interimar-al-muzeului-national-george-enescu-1922405614062026121723054970",
-    "imagine": "https://i0.1616.ro/media/2/2701/33658/23054970/1/dragos-neamu.jpg?width=640",
-    "data": "2026-12-14T16:02:38Z"
-  },
-  {
-    "titlu": "Rusia pregătește pedepse cu închisoarea pentru mediatizarea atacurilor aeriene",
-    "rezumat": "Duma de Stat ar putea interzice publicarea informațiilor despre urmările atacurilor asupra teritoriului rus. Proiectul de lege prevede pedepse de până la cinci ani de detenție pentru încălcări.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/rusii-care-vor-publica-imagini-cu-atacurile-ucrainene-vor-risca-cinci-ani-de-inchisoare",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797263760627-v8gwk0vl8me.jpg",
-    "data": "2026-12-14T16:02:38Z"
-  },
-  {
-    "titlu": "Pensiile vor crește de la 1 ianuarie 2027",
-    "rezumat": "Ministrul Muncii, Florin Manole, a confirmat majorarea pensiilor cu 7,3% începând cu ianuarie 2027. Instituția a demarat deja pregătirile pentru tipărirea noilor taloane de pensie.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/stirile-zilei/pensiile-se-vor-majora-cu-73-florin-manole-totul-este-pregatit-pentru-tiparirea-noilor-taloane-23859758",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/10/8053045-mediafax_foto-alexandru_dobre-scaled.jpg",
-    "data": "2026-12-14T16:02:38Z"
-  },
-  {
-    "titlu": "Primar din Mureș, reținut după un incident violent într-o secție de poliție",
-    "rezumat": "Primarul orașului Miercurea Nirajului a fost arestat preventiv sub acuzația de ultraj. Acesta este bănuit că a lovit un polițist chiar în sediul instituției.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/primar-din-mures-arestat-dupa-ce-a-lovit-un-politist-chiar-in-sectia-de-politie.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/14/144312/vlcsnap-2026-12-14-16h36m29s886.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-14T16:02:38Z"
-  },
-  {
-    "titlu": "Tensiuni în UE: Danemarca și Italia, poziții divergente privind vizele pentru turiștii ruși",
-    "rezumat": "Danemarca susține interzicerea vizelor turistice pentru cetățenii ruși în spațiul UE. Italia a calificat această propunere drept problematică, refuzând să susțină măsura.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/14/denmark-and-italy-butt-heads-over-visa-ban-for-russian-tourists",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/38/96/1200x675_cmsv2_0a81c434-a64d-5f82-a769-7226e8434d63-10033896.jpg",
-    "data": "2026-12-14T16:02:38Z"
-  },
-  {
-    "titlu": "Punctul de pensie crește la 87 de lei din ianuarie",
-    "rezumat": "Guvernul a redactat ordonanța de urgență prin care punctul de referință al pensiilor crește de la 81 la 87 de lei. Valoarea pensiei minime va ajunge astfel la 1.375 de lei.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/oug-de-crestere-a-pensiilor-de-la-1-ianuarie-a-fost-scrisa-pensiile-vor-creste-cu-74_1004755.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/florin-manole-ministrul-propus-al-muncii-sunt-bani-pentru-pensii-si-salarii-982973.jpg",
-    "data": "2026-12-14T16:02:38Z"
-  },
-  {
-    "titlu": "Peste 600.000 de gospodării vor primi compensații pentru încălzire",
-    "rezumat": "Peste 617.000 de familii au fost incluse în programul de compensații pentru sezonul rece. Ajutorul financiar va varia în funcție de tipul sursei de încălzire utilizate.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/video-care-vor-fi-compensatiile-medii-in-functie-de-tipul-incalzirii-peste-617-000-de-gospodarii-le-vor-primi",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/11/compensatii-3.jpg",
-    "data": "2026-12-14T16:02:38Z"
-  },
-  {
-    "titlu": "Peste 600.000 de cereri pentru „Ajutorul la contor” au fost aprobate",
-    "rezumat": "Guvernul a finalizat procesarea cererilor pentru compensații la energie în luna noiembrie. Peste 617 mii de gospodării vor beneficia de plăți directe, deși o parte din solicitări au fost respinse.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/ajutorul-la-contor-revine-peste-617-mii-de-gospodarii-s-au-calificat-pentru-compensatii-in-luna-noiembrie/33919673.html",
-    "imagine": "https://gdb.rferl.org/5cdcd814-3a4f-42a9-339a-08df3eea91f6_cx7_cy20_cw82_w1200_h630.jpg",
-    "data": "2026-12-14T16:02:38Z"
-  },
-  {
-    "titlu": "SUA redeschid un punct vamal pentru importul de vite din Mexic",
-    "rezumat": "Autoritățile americane vor redeschide punctul vamal din Del Rio pentru importurile de vite din Mexic. Decizia vine în ciuda îngrijorărilor legate de propagarea unor paraziți la animale.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/usda-reopen-del-rio-port-mexican-cattle-screwworm-121426",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/cattle.webp",
-    "data": "2026-12-14T16:02:38Z"
-  },
-  {
-    "titlu": "Ministra de Externe a Ungariei efectuează o vizită oficială la Chișinău",
-    "rezumat": "Anita Orbán va discuta marți cu omologul său moldovean, Mihai Popșoi, despre relațiile bilaterale. Agenda vizitei include sprijinul Ungariei pentru parcursul european al Republicii Moldova.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/f2ac89a8aaf3cb98/ministra-afacerilor-externe-a-ungariei-anita-orban-asteptata-maine-la-chisinau-cu-cine-se-va-intalni-si-ce-subiecte-vor-fi-discutate.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261214171216/4059eec0-366f-42f0-bfd4-f831117dfe85.png",
-    "data": "2026-12-14T16:02:38Z"
   }
 ]
