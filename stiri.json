@@ -1,5 +1,14 @@
 [
   {
+    "titlu": "Startup-urile americane de AI își reduc colaborarea cu firmele din China",
+    "rezumat": "Companiile Surge AI și Mercor își limitează vânzările de date de antrenament către firmele chineze de inteligență artificială. Decizia vine pe fondul îngrijorărilor legate de securitatea națională exprimate de Congresul SUA.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/surge-ai-scales-back-china-work-us-data-backlash-2026-12",
+    "imagine": "https://i.insider.com/6b2086462c53415359496975?width=1200&format=jpeg",
+    "data": "2026-12-15T01:22:15Z"
+  },
+  {
     "titlu": "Coreea de Nord își extinde programul nuclear în sfidarea apelurilor internaționale",
     "rezumat": "Phenianul anunță planuri de revizuire și intensificare a programului nuclear. Decizia vine în urma unei vizite a liderului Kim Jong Un la o bază militară, pe fondul discuțiilor dintre SUA și Coreea de Sud.",
     "sursa": "Al Jazeera",
@@ -6288,15 +6297,6 @@
     "regiune": "MD",
     "link": "https://deschide.md/tiraspolul-intentioneaza-sa-instituie-din-nou-starea-de-urgenta-in-economie",
     "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797247284475-ctddv35ty3d.webp",
-    "data": "2026-12-14T11:32:08Z"
-  },
-  {
-    "titlu": "Guvernul pregătit să scoată din circulație mașinile grav avariate",
-    "rezumat": "Vehiculele puternic avariate care nu mai pot fi reparate în siguranță vor fi radiate oficial din Registrul de stat. Un proiect de lege în acest sens a fost aprobat de Cabinetul de miniștri.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/social/automobilele-grav-avariate-vor-fi-eliminate-din-circulatie",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/e75f4b5f0fdefffdb265397ead5ff9a1.jpg",
     "data": "2026-12-14T11:32:08Z"
   }
 ]
