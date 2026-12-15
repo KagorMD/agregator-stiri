@@ -1,20 +1,92 @@
 [
   {
+    "titlu": "Alertă aeriană în nordul României: Ținta identificată a fost un balon",
+    "rezumat": "MApN a monitorizat o țintă aeriană detectată în spațiul ucrainean, lângă Sighetu Marmației. Autoritățile au emis mesaje RO-Alert în mai multe județe, confirmând ulterior că obiectul era un balon meteorologic.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/update-mapn-tinta-aeriana-36-km-sighetu-marmatiei-spatiul-aerian-ucrainean-mesaje-alert-maramures-bistrita-nasaud-cluj-alba-sibiu-gorj-hunedoara-pilotii-f-16-au-raportat-balon-meteorologic-acesta-1922403715002026122023057567",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23057567/1/mapn1.jpg?width=640",
+    "data": "2026-12-15T19:52:31Z"
+  },
+  {
+    "titlu": "Polonia inaugurează primul adăpost subteran modern de protecție civilă",
+    "rezumat": "În contextul tensiunilor regionale, Polonia a deschis un nou buncăr capabil să găzduiască 180 de persoane. Această inițiativă face parte dintr-un plan național amplu de modernizare a infrastructurii de apărare civilă.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/polonia-isi-intareste-apararea-civila-a-inaugurat-un-adapost-subteran-pentru-180-de-persoane",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/polonia.jpg",
+    "data": "2026-12-15T19:52:31Z"
+  },
+  {
+    "titlu": "Clarificări oficiale privind zvonurile despre o dronă prăbușită în Maramureș",
+    "rezumat": "Ministerul Apărării a infirmat informațiile false despre prăbușirea unei drone în Maramureș. Radarul a detectat doar o țintă aeriană în spațiul ucrainean, la 36 de kilometri de graniță.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/informatii-false-despre-o-drona-prabusita-peste-o-2579445.html",
+    "imagine": "https://cdn.adh.reperio.news/image-f/fc400c3d-a6de-4374-bbbf-b31b93e82d53/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-15T19:52:31Z"
+  },
+  {
+    "titlu": "Rolul planurilor de management în conservarea rețelei Natura 2000",
+    "rezumat": "Articolul analizează importanța planurilor de management pentru protejarea biodiversității. Aceste instrumente sunt esențiale pentru conservarea eficientă a ariilor naturale incluse în rețeaua europeană.",
+    "sursa": "Green Report",
+    "regiune": "RO",
+    "link": "https://green-report.ro/reteaua-natura-2000-cum-salveaza-planurile-de-management-natura",
+    "imagine": "https://green-report.ro/wp-content/uploads/2026/01/441224311_7590623414353833_380915285292665830_n-1024x576-1.jpg",
+    "data": "2026-12-15T19:52:31Z"
+  },
+  {
+    "titlu": "Aproximativ 200 de sportivi au luptat pentru titlurile naționale la judo",
+    "rezumat": "Campionatul Național de Judo pentru seniori a avut loc recent la Chișinău Arena. Competiția a reunit cei mai buni judocani din Republica Moldova pentru a disputa medaliile de campion.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/ddfad12b7e562a97/foto-spectacol-pe-tatami-circa-200-de-sportivi-au-concurat-la-campionatul-national-de-judo-pentru-seniori-cine-a-cucerit-titlurile-nationale.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261215161220/00ffc1c30fb57007f2d730c14f6c64fd3c12194f119a47183e656fc0f9d05579.png",
+    "data": "2026-12-15T19:52:31Z"
+  },
+  {
+    "titlu": "Texasul cere ajutor federal pentru a combate invazia de muște parazite",
+    "rezumat": "Legislatorii din Texas solicită o intervenție rapidă a administrației Trump pentru a opri proliferarea muștelor parazite. Cazurile de infestare s-au triplat începând cu luna noiembrie.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae.png",
+    "data": "2026-12-15T19:52:31Z"
+  },
+  {
+    "titlu": "113 absolvenți străini ai USMF au depus jurământul lui Hipocrate",
+    "rezumat": "Un grup de 113 tineri străini au finalizat studiile medicale în Republica Moldova. Aceștia au depus jurământul și sunt pregătiți să înceapă cariera în domeniul sănătății.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92779/-iubesc-republica-moldova--absolventi-straini-ai-usmf-gata-sa-inceapa-cariera-medicala",
+    "imagine": "https://storage.moldova1.md/images/a0d07b87-3ffa-4453-acb7-c30758160723.jpg",
+    "data": "2026-12-15T19:52:31Z"
+  },
+  {
+    "titlu": "Președintele Lituaniei contrazice avertismentele lui Zelenski despre trupele din Kaliningrad",
+    "rezumat": "Gitanas Nauseda consideră că declarațiile lui Zelenski privind întărirea militară a enclavei ruse Kaliningrad sunt exagerate. Liderul lituanian susține că situația este monitorizată, dar nu confirmă o mobilizare masivă.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/lituania-crede-ca-zelenski-exagereaza-desfasurarea-trupelor-ruse-in-kaliningrad-face-alarma-sa-sune-mai-tare-4081231",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAzJTJGMzA5NzgxNV8zMDk3/ODE1X2thbGluaW5ncmFkLS5qcGcmdz0x/MjAwJmg9NjMwJnpjPTEmaGFzaD05NTU5/N2RmMDc2M2Y2YTQ5YTcxZjEwOGU4NjQ5MWNiYw==.thumb.jpg",
+    "data": "2026-12-15T19:52:31Z"
+  },
+  {
+    "titlu": "Filmul „Fjord” avansează pe listele scurte pentru premiile Oscar 2027",
+    "rezumat": "Producția cinematografică „Fjord” a reușit să treacă de selecția preliminară pentru premiile Oscar. Filmul reprezintă oficial România în cursa pentru cele trei categorii vizate.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/life-entertaiment/filmul-fjord-reprezentantul-romaniei-la-oscar-2027-a-intrat-pe-listele-scurte-la-trei-categorii-23860504",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/05/fjord-scaled.jpg",
+    "data": "2026-12-15T19:52:31Z"
+  },
+  {
     "titlu": "Ofițer de poliție obține în instanță o majorare salarială retroactivă",
     "rezumat": "Tribunalul Covasna a decis ca IGPR să recalculeze salariul unui ofițer de la Combaterea Criminalității Organizate. Acesta va primi o majorare de 12,5%, incluzând restanțele și dobânzile aferente.",
     "sursa": "Ziare.com",
     "regiune": "RO",
     "link": "https://ziare.com/salariu-politist/majorare-instanta-urmele-magistratilor-2053912",
     "imagine": "https://s2.ziareromania.ro/?mmid=ba7a956b41e784b2ab",
-    "data": "2026-12-15T19:42:16Z"
-  },
-  {
-    "titlu": "Kai Cenat și eroii Marvel: noua strategie de promovare a studiourilor",
-    "rezumat": "Colaborarea dintre influenceri precum Kai Cenat și marile studiouri de film reflectă adaptarea industriei la economia atenției. Transmisiunea live a filmului Avengers subliniază schimbarea modului în care producătorii interacționează cu publicul tânăr.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-3.57.31-PM.png?quality=90&strip=all&crop=36.183750915527%2C23.875885681781%2C63.816249084473%2C66.942182456757&w=1200",
     "data": "2026-12-15T19:42:16Z"
   },
   {
@@ -6225,78 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.independent.co.uk/news/world/europe/ukrain-russia-prisoner-swap-belarus-b3102941.html",
     "imagine": "https://static.independent.co.uk/2026/12/15/10/2301135604..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-15T10:32:20Z"
-  },
-  {
-    "titlu": "Maia Sandu a retras cetățenia moldovenească pentru zeci de persoane",
-    "rezumat": "Președintele Republicii Moldova a semnat decretele prin care cetățenia a fost retrasă pentru 41 de persoane din regiunea transnistreană. Măsura îi vizează pe cei care activează în structurile militare și de securitate ilegale din stânga Nistrului.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/politic/cine-sunt-moldovenii-carora-maia-sandu-le-a-retras-cetatenia-pentru-activitatea-in-structurile-ilegale-din-regiunea-transnistreana-seful-scolii-militare-suvorov-primul-pe-lista-foto---2774222.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/15/1797330054-336cc8db-03ca-4973-930c-b9bdaed75ddd.webp",
-    "data": "2026-12-15T10:32:20Z"
-  },
-  {
-    "titlu": "Uniunea Europeană pregătește reguli noi privind produsele din tutun",
-    "rezumat": "Bruxellesul analizează o revizuire a legislației pentru produsele din tutun, în contextul în care un sfert dintre europeni continuă să fumeze. Specialiștii cer autorităților să aplice o reglementare diferențiată în funcție de riscurile asociate fiecărui produs.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/ue-pregateste-noi-reguli-pentru-produsele-din-tutun-expertii-cer-diferentierea-acestora-in-functie-de-riscuri",
-    "imagine": "https://bani.md/wp-content/uploads/2025/06/tigari-fumat-1.jpg",
-    "data": "2026-12-15T10:32:20Z"
-  },
-  {
-    "titlu": "Precizările Ministerului Educației după accidentul rutier din Sălaj",
-    "rezumat": "Instituția a clarificat că microbuzul implicat într-un accident pe traseul Sadîc-Congazcic fusese închiriat în mod privat de părinți. Vehiculul nu face parte din rețeaua oficială de transport școlar organizat.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/d92e63ee8c170a04/ministerul-educatiei-precizari-dupa-accidentul-cu-implicarea-elevilor-din-satul-sadic-microbuzul-era-inchiriat-de-parinti.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261215121224/104f7b60-84dd-436f-b430-d7f25fea002b.jpg",
-    "data": "2026-12-15T10:32:20Z"
-  },
-  {
-    "titlu": "Măsuri restrictive noi pentru șeful Consiliului Județean Sălaj",
-    "rezumat": "Procurorii anticorupție au dispus din nou plasarea sub control judiciar a președintelui CJ Sălaj, Dinu Iancu-Sălăjanu. Această decizie îi impune o serie de restricții în exercitarea atribuțiilor de la conducerea instituției.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/dinu-iancu-salajanu-nu-mai-poate-conduce-consiliul-2579210.html",
-    "imagine": "https://cdn.adh.reperio.news/image-5/51393d8c-3850-43fa-93cb-b13e354640e5/index.webp?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-15T10:32:20Z"
-  },
-  {
-    "titlu": "Un eurodeputat cere reguli mai stricte pentru mașinile autonome în UE",
-    "rezumat": "Europarlamentarul italian Brando Benifei susține că Uniunea Europeană are nevoie de o abordare legislativă unitară. Acesta solicită intensificarea testărilor și o reglementare mai clară pentru vehiculele fără șofer pe teritoriul comunitar.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/15/mep-demands-increased-testing-of-autonomous-cars-in-europe",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/46/81/1200x675_cmsv2_afd0b5f2-04e0-5261-88a8-def13b60900f-10034681.jpg",
-    "data": "2026-12-15T10:32:20Z"
-  },
-  {
-    "titlu": "Ajutor financiar majorat pentru facturile la energie în 2027",
-    "rezumat": "Autoritățile române au anunțat că sprijinul acordat pentru plata energiei electrice va crește la 100 de lei pe lună. Această majorare se va aplica pe parcursul primelor trei luni din anul 2027.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/bani-pentru-facturi-tichetul-de-energie-se-dubleaza-la-100-lei-luna-in-primele-trei-luni-din-2027-anpis_1004995.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/factura-electric-54665768.jpg",
-    "data": "2026-12-15T10:32:20Z"
-  },
-  {
-    "titlu": "Parcursul actual al atacantului Virgiliu Postolachi la patru luni de la plecarea din Cluj",
-    "rezumat": "Fotbalistul în vârstă de 26 de ani a bifat o experiență de un an în tricoul echipei Universitatea Cluj. În prezent, acesta își continuă cariera sportivă la o altă formație.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/ce-mai-face-virgiliu-postolachi-la-patru-luni-de-cand-a-plecat-de-la-u-cluj.html",
-    "imagine": "https://www.sport.ro/img/2026/12/15/102549/.jpg?fm=jpg&q=80&fit=crop&crop=1080%2C607%2C0%2C65&w=1280",
-    "data": "2026-12-15T10:32:20Z"
-  },
-  {
-    "titlu": "Efectele negative ale evaluărilor stricte asupra angajaților în companii",
-    "rezumat": "Studiile arată că sistemele dure de ierarhizare a personalului erodează încrederea în rândul angajaților. Deși companiile pot obține rezultate pe termen scurt, acestea riscă să piardă oameni valoroși și să blocheze colaborarea în echipă.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/forced-ranking-trust-strong-performers-quit",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2269200489.jpg",
     "data": "2026-12-15T10:32:20Z"
   }
 ]
