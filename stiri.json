@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Măsuri de autoprotecție în caz de atac aerian",
+    "rezumat": "Alertele aeriene și exploziile pot genera panică în rândul populației dacă lipsesc reacțiile adecvate. Respectarea indicațiilor autorităților și aplicarea măsurilor de bază pot face diferența în situații de criză.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/cum-ne-protejam-in-cazul-unui-atac-aerian-ce-2579457.html",
+    "imagine": "https://cdn.adh.reperio.news/image-7/7338ec04-3a7f-4b03-badb-8ca94d3df9f1/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-15T21:12:16Z"
+  },
+  {
+    "titlu": "John Ternus s-a consultat cusoția înainte de a accepta conducerea Apple",
+    "rezumat": "Deși era o alegere evidentă pentru funcția de CEO al companiei Apple, John Ternus a dezvăluit că nu a dat un răspuns final ofertei fără să se sfătuiască mai întâi cu soția sa.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/john-ternus-consulted-wife-before-accepting-apple-ceo-job-2026-12",
+    "imagine": "https://i.insider.com/6b219d936a13df8526f54180?width=1200&format=jpeg",
+    "data": "2026-12-15T21:12:16Z"
+  },
+  {
+    "titlu": "Ursula von der Leyen merge în Serbia după o explozie devastatoare",
+    "rezumat": "Președinta Comisiei Europene și comisarul pentru Extindere vor vizita Serbia în urma unei explozii soldate cu numeroase victime. Belgradul a solicitat sprijin de urgență din partea Uniunii Europene pentru a gestiona consecințele dezastrului.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/ursula-von-der-leyen-merge-in-serbia-dupa-explozia-devastatoare-ue-trimite-ajutoare-de-urgenta",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/ursula-von-der-leyen-serbia.webp",
+    "data": "2026-12-15T21:12:16Z"
+  },
+  {
+    "titlu": "Noile măsuri fiscale pentru 2027: salarii și alocații înghețate",
+    "rezumat": "Guvernul pregătește un pachet bugetar pentru 2027 care include înghețarea veniturilor bugetarilor și a alocațiilor, blocarea angajărilor la stat. De asemenea, sunt prevăzute vouchere de vacanță majorate și noi reguli pentru pensii.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/ordonanta-trenulet-pentru-2027-salarii-si-alocatii-inghetate-vouchere-de-vacanta-de-1-000-de-lei-si-noi-reguli-pentru-taxarea-pensiilor-lista-principalelor-masuri-23860533",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/10/luca-niculescumediafax_foto-mihai_pop_gmn.jpg",
+    "data": "2026-12-15T21:12:16Z"
+  },
+  {
+    "titlu": "Ministerul Finanțelor a prezentat pachetul de măsuri bugetare pentru 2027",
+    "rezumat": "Proiectul lansat în transparență publică stabilește baza pentru bugetul din 2027. Măsurile vizează prioritizarea investițiilor publice, disciplina financiară și menținerea unor forme de sprijin pentru populație.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/ultima-ora-ministerul-finantelor-a-anuntat-masurile-pentru-bugetul-2027-salarii-si-alocatii-inghetate-cresc-moderat-pensiile-ce-se-va-intampla-cu-taxele-si-preturile-plafonate_1005309.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/bani-200-lei-56467456.webp",
+    "data": "2026-12-15T21:12:16Z"
+  },
+  {
+    "titlu": "Oficial american din imigrație, pus sub acuzare pentru uciderea lui Alex Pretti",
+    "rezumat": "Primarul din Minneapolis, Jacob Frey, a transmis un mesaj emoționant despre Alex Pretti. Acesta a subliniat că victima și-a dedicat viața ajutorării celorlalți și și-a pierdut viața încercând să își protejeze vecinii.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/67/87/1200x675_cmsv2_c6dbb88c-42cb-50dd-b8c4-2e0f60aa285a-10036787.jpg",
+    "data": "2026-12-15T21:12:16Z"
+  },
+  {
+    "titlu": "Marco Rubio explică discuțiile avute cu Serghei Lavrov la Mar-a-Lago",
+    "rezumat": "Secretarul de stat american a declarat presei la Miami că întâlnirea sa cu ministrul rus de Externe a avut un caracter pur social. Discuțiile dintre cei doi oficiali au avut loc anterior la reședința din Florida.",
+    "sursa": "Channel 4 News",
+    "regiune": "INT",
+    "link": "https://www.channel4.com/news/rubios-spokesman-questioned-over-social-encounter-with-lavrov",
+    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/int-thumb-1.png",
+    "data": "2026-12-15T21:12:16Z"
+  },
+  {
+    "titlu": "OpenAI, Anthropic și Meta deconspiră o operațiune rusească bazată pe inteligența artificială",
+    "rezumat": "Marile companii din domeniul tehnologiei au identificat și dezvăluit o operațiune coordonată de recrutare care folosea instrumente de inteligență artificială. Campania avea legături cu Rusia.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/openai-anthropic-si-meta-dezvaluie-impreuna-o-operatiune-ruseasca-de-recrutare-cu-ajutorul-ai",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x675x2/large/6b219f0bd4237_title_card.webp",
+    "data": "2026-12-15T21:12:16Z"
+  },
+  {
+    "titlu": "The New York Times a semnat un acord privind inteligența artificială cu Google",
+    "rezumat": "Noua înțelegere permite gigantului tehnologic Google să utilizeze articolele publicate de cotidianul The New York Times în cadrul funcțiilor sale bazate pe inteligență artificială.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0%2C10.735416741667%2C100%2C78.529166516666&w=1200",
+    "data": "2026-12-15T21:12:16Z"
+  },
+  {
+    "titlu": "Alexandru Golban: „Chiar și când înscriam, eram numit lemn”",
+    "rezumat": "Fostul atacant al naționalei Moldovei a acordat un interviu în care vorbește deschis despre lipsa de tehnică din carieră. Acesta explică faptul că determinarea l-a ajutat să nu renunțe la visul său fotbalistic.",
+    "sursa": "Moldfootball",
+    "regiune": "MD",
+    "link": "https://moldfootball.com/ru/news/aleksandr-golban-dazhe-kogda-ia-zabival",
+    "imagine": "https://moldfootball.com/upfiles/info_line/fca295df00bc385d85bc51b19c60770374714435.jpg",
+    "data": "2026-12-15T21:12:16Z"
+  },
+  {
+    "titlu": "Trump respinge reglementările globale pentru AI la summitul G20",
+    "rezumat": "Președintele american s-a opus oricăror reguli mondialiste privind inteligența artificială în cadrul reuniunii din Florida. La același summit, Serghei Lavrov a criticat dur autoritățile de la Kiev, iar Trump a încheiat evenimentul cu o cină bilaterală alături de omologul său chinez.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/trump-respinge-doua-sesiune-plenara-g20-doral-reglementare-mondialista-lavrov-catalogheaza-timpul-sesiunii-guvernul-ucrainean-drept-regim-nazist-trump-incheie-summitul-mic-dineu-bilateral-xi-1922400215582026122323057809",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23057809/1/g20-doral-trump-xi-afp.jpg?width=640",
+    "data": "2026-12-15T21:12:16Z"
+  },
+  {
     "titlu": "Producție record de grâu pentru România în sezonul 2026/2027",
     "rezumat": "Fermierii români au obținut o recoltă record de 12,9 milioane de tone de grâu, potrivit unui raport al Departamentului pentru Agricultură al SUA. Randamentele au depășit media ultimilor cinci ani, depășind estimările oficiale inițiale de la sfârșitul lunii iulie.",
     "sursa": "Economica.net",
@@ -6199,104 +6298,5 @@
     "link": "https://www.businessinsider.com/former-millennium-investor-george-jikovski-launching-credit-hedge-fund-2026-12",
     "imagine": "https://i.insider.com/6b203be04fa8f1b815ac262e?width=1200&format=jpeg",
     "data": "2026-12-15T11:32:15Z"
-  },
-  {
-    "titlu": "Vladimir Putin a părăsit rapid reuniunea plenară a G20",
-    "rezumat": "Liderul rus a participat doar o jumătate de oră la sesiunea G20, conform Kremlinului. În discursul său, Putin a criticat dur sancțiunile occidentale impuse din cauza conflictului din Ucraina.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/15/putin-tuned-out-from-g20-plenary-after-about-half-an-hour-kremlin-says",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/55/36/1200x675_cmsv2_e81f8153-05c0-579f-b867-c8914313e167-10035536.jpg",
-    "data": "2026-12-15T11:32:15Z"
-  },
-  {
-    "titlu": "Fujifilm avertizează împotriva utilizării firmware-ului generat de AI",
-    "rezumat": "Pasionatii de fotografie apelează tot mai des la instrumente de programare bazate pe inteligență artificială pentru a modifica camerele. Producătorul Fujifilm avertizează însă utilizatorii să evite această tendință riscantă.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&strip=all&crop=0,10.879685472671,100,78.240629054658",
-    "data": "2026-12-15T11:32:15Z"
-  },
-  {
-    "titlu": "Analize și noutăți de pe scena politică din Franța și Europa",
-    "rezumat": "Platforma oferă o acoperire amplă a evenimentelor politice europene și franceze. Vizitatorii au acces la interviuri exclusive, reportaje detaliate și analize aprofundate.",
-    "sursa": "Politico Europe",
-    "regiune": "INT",
-    "link": "https://www.politico.eu/france-politics-news",
-    "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2022/10/06/parishubheader-edited.png",
-    "data": "2026-12-15T11:32:15Z"
-  },
-  {
-    "titlu": "Alum SA obține în instanță 4,6 milioane de lei de la ANAF",
-    "rezumat": "Alum SA, parte din grupul ALRO și companie în care Pavăl Holding deține peste 23% din acțiuni, a câștigat în primă instanță procesul împotriva ANAF. În urma deciziei judecătorești, societatea are de recuperat 4,6 milioane de lei de la Fisc.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/alum-tulcea-paval-holding_1005036.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/asum-sa.jpg",
-    "data": "2026-12-15T11:22:17Z"
-  },
-  {
-    "titlu": "Tribunalul București suspendă interzicerea jocurilor de noroc în Ploiești",
-    "rezumat": "Tribunalul București a suspendat decizia Consiliului Local Ploiești privind interzicerea jocurilor de noroc pe raza municipiului. Hotărârea vine în urma sesizării depuse de un operator din domeniu. Deși decizia nu este definitivă, ea ar putea crea un precedent cu efecte în lanț pentru alte localități.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/interzicere-jocuri-noroc/ploiesti-suspendata-tribunalul-bucuresti-2053786",
-    "imagine": "https://s2.ziareromania.ro/?mmid=dc00356b023c80d16e",
-    "data": "2026-12-15T11:22:17Z"
-  },
-  {
-    "titlu": "Un influencer din Mexic a fost împușcat mortal în timpul unui livestream",
-    "rezumat": "Creatorul de conținut Carlos Aguilar León a fost ucis prin împușcare în propriul magazin din Mexic. Atacul armat a avut loc în timp ce acesta prezenta șepci în cadrul unei transmisii în direct pe Facebook.",
-    "sursa": "CBS News World",
-    "regiune": "INT",
-    "link": "https://www.cbsnews.com/news/social-media-personality-killed-livestream-mexico",
-    "imagine": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/15/c69ecae7-fe12-4b27-abb6-3b62a706e29f/thumbnail/1200x630g4/df364a3691e0613ec2354333b8cafd0e/2026-12-14t173306z-491220179-rc2n7pa3jng5-rtrmadp-3-mexico-crime-influencer.jpg",
-    "data": "2026-12-15T11:22:17Z"
-  },
-  {
-    "titlu": "Transport ilegal de lemn de stejar depistat în raionul Anenii Noi",
-    "rezumat": "Inspectorii de mediu și polițiștii au demarat o anchetă după ce au oprit un tractor care transporta zece metri steri de lemn de stejar în satul Cobusca Nouă. Oamenii legii au constatat că actele de proveniență ale lemnului erau folosite în mod repetat pentru mai multe transporturi.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/6193eb10c4194800/transportau-lemne-de-stejar-intr-o-veselie-pe-baza-unei-singure-facturi-politia-si-inspectorii-de-mediu-au-pornit-o-ancheta.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261215121220/d42c0d95-e7b3-47d8-8988-a7992f916d2b.jpg",
-    "data": "2026-12-15T11:22:17Z"
-  },
-  {
-    "titlu": "Cel mai mare muzeu din lume urmează să fie deschis în India",
-    "rezumat": "India pregătește lansarea celui mai mare muzeu din lume în capitala New Delhi. Noul complex muzeal va depăși ca dimensiune și capacitate celebrul Muzeu Luvru din Paris.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/travel/news-and-advice/india-new-delhi-louvre-worlds-largest-museum-b3102997.html",
-    "imagine": "https://static.independent.co.uk/2026/12/14/11/58/iStock-522913067.jpeg?trim=0,329,434,322&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-15T11:22:17Z"
-  },
-  {
-    "titlu": "Vladimir Putin susține că sancțiunile au dus la dezindustrializarea Europei",
-    "rezumat": "În discursul susținut la summitul G20, președintele rus Vladimir Putin a declarat că războiul din Ucraina nu reprezintă o invazie. Totodată, liderul de la Kremlin a afirmat că sancțiunile economice impuse Moscovei au provocat dezindustrializarea Europei.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b20d7f72417-1797314551_24bc18-1797315603.jpg?resize=1200%2C630&quality=80",
-    "data": "2026-12-15T11:22:17Z"
-  },
-  {
-    "titlu": "Startups for Europe: o nouă organizație lansată pentru sprijinirea startup-urilor europene",
-    "rezumat": "Organizația Startups for Europe a fost lansată oficial pe 15 decembrie pentru a sprijini ecosistemul antreprenorial de pe continent. Noua entitate își propune să reprezinte interesele companiilor la început de drum în relația cu instituțiile europene.",
-    "sursa": "Start-up.ro",
-    "regiune": "RO",
-    "link": "https://start-up.ro/startups-for-europe-organizatia-europeana-care-vrea-sa-schimbe-regulile-pentru-startup-uri-iulian-stanciu-se-alatura-initiativei",
-    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39561/image-39561-760x400-00-65.jpg?v=1797333390",
-    "data": "2026-12-15T11:22:17Z"
-  },
-  {
-    "titlu": "Percheziții și rețineri într-un dosar de corupție și abuz în funcție",
-    "rezumat": "Autoritățile au desfășurat o serie de percheziții și rețineri care vizează persoane cu funcții înalte în organele de stat. Dosarul vizează infracțiuni grave de corupție, luare de mită, contrabandă și abuz în serviciu.",
-    "sursa": "Noi.md",
-    "regiune": "MD",
-    "link": "https://noi.md/md/themes/perchezitii-si-retineri",
-    "imagine": "https://noi.md/uploads/newsthumbs/760_500/2026_12_15/924651.webp",
-    "data": "2026-12-15T11:22:17Z"
   }
 ]
