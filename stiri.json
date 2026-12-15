@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Polonia a inaugurat un adăpost subteran modern aproape de frontiera rusă",
+    "rezumat": "Polonia a deschis primul său adăpost anti-explozie modern, parte a unui plan național de pregătire pentru eventuale conflicte regionale. Structura poate găzdui 180 de persoane și reflectă intensificarea măsurilor de apărare civilă în contextul războiului din Ucraina.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/polonia-a-inaugurat-un-adapost-subteran-rezistent-la-explozii-aproape-de-kaliningrad-pericolul-ar-putea-sa-ne-bata-la-usa",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797357863188-p04jlg5j82.jpg",
+    "data": "2026-12-15T18:12:33Z"
+  },
+  {
+    "titlu": "Franța vizează interzicerea rețelelor sociale pentru copiii sub 15 ani",
+    "rezumat": "Emmanuel Macron susține decizia Comisiei Europene care permite Parisului să implementeze restricții privind utilizarea platformelor sociale de către minori. Măsura face parte dintr-o inițiativă mai amplă de protejare a copiilor în mediul online.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/15/france-proposes-social-media-ban-for-children",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/10/2025-12-08T035646Z_1928703762_RC2D1IAGMIJH_RTRMADP_3_AUSTRALIA-SOCIALMEDIA-MENTALHEALTH-1792755485.jpg?resize=1200%2C675",
+    "data": "2026-12-15T18:12:33Z"
+  },
+  {
+    "titlu": "Accident rutier în centrul Capitalei: cinci mașini implicate",
+    "rezumat": "Un impact violent între cinci vehicule a avut loc pe bulevardul Ștefan cel Mare, incidentul fiind provocat, conform primelor date, de o șoferiță. Două persoane au avut nevoie de îngrijiri medicale, dar au refuzat spitalizarea.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/detalii-noi-despre-accidentul-de-pe-bulevardul-stefan-cel-mare-o-soferita-ar-fi-provocat-impactul",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/accident-.jpg",
+    "data": "2026-12-15T18:12:33Z"
+  },
+  {
+    "titlu": "SUA: Justiția încearcă deblocarea construcției unui monument susținut de Donald Trump",
+    "rezumat": "Departamentul de Justiție a solicitat Curții de Apel permisiunea de a începe lucrările la un arc de triumf dorit de Donald Trump în Washington. Proiectul fusese blocat anterior de deciziile a două instanțe federale.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/departamentul-de-justitie-al-sua-incearca-sa-deblocheze-proiectul-arcului-de-triumf-al-lui-trump-oprit-de-doua-instante-federale-4081153",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNCUyRjEwJTJGMjY4MDMzMV8yNjgw/MzMxX3Byb2ZpbWVkaWEtMTA5MDA0MDcw/OC5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD02YjEyYjdmZDc3ZjZjNmNjMTFmY2RiZjBmNGExYzAzYw==.thumb.jpg",
+    "data": "2026-12-15T18:12:33Z"
+  },
+  {
+    "titlu": "Sinteza știrilor economice și politice la zi",
+    "rezumat": "Platforma Bursa.ro oferă o actualizare constantă a fluxului de știri din domeniul economic, financiar și politic. Informațiile vizează evoluții curente din tehnologie, sănătate și afaceri.",
+    "sursa": "Bursa.ro",
+    "regiune": "RO",
+    "link": "https://www.bursa.ro/strategia-nationala-anticoruptie",
+    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
+    "data": "2026-12-15T18:12:33Z"
+  },
+  {
+    "titlu": "Un district din Texas implementează un sistem AI pentru apelurile non-urgență",
+    "rezumat": "Un district cu peste 800.000 de locuitori a introdus un asistent virtual bazat pe inteligență artificială pentru gestionarea apelurilor. Sistemul este capabil să traducă texte în aproape 300 de limbi și să poarte conversații vocale în 35 de limbi.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/el-paso-911-using-ai-to-answer-non-emergency-calls-2026-12",
+    "imagine": "https://i.insider.com/6b217b991d46fc6a7bdf83e5?width=1200&format=jpeg",
+    "data": "2026-12-15T18:12:33Z"
+  },
+  {
+    "titlu": "Ghid util: Cum poți prelungi durata de viață a unui SSD",
+    "rezumat": "Articolul explică indicatorii tehnici TBW și DWPD și oferă recomandări practice pentru optimizarea utilizării unui SSD. Menținerea spațiului liber este una dintre metodele esențiale pentru a preveni uzura prematură a unității.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/componente-pc/cat-rezista-de-obicei-un-ssd-si-cum-ii-poti-prelungi-durata-de-viata-19291454",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/29625.jpg",
+    "data": "2026-12-15T18:12:33Z"
+  },
+  {
+    "titlu": "SpaceX scoate de pe orbită 1.000 de sateliți Starlink",
+    "rezumat": "Compania condusă de Elon Musk a decis retragerea a 1.000 de sateliți din constelația Starlink. Măsura vizează reducerea riscurilor pe orbită și gestionarea eficientă a infrastructurii spațiale.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/spacex-retrage-1-000-de-sateliti-starlink-de-pe-orbita-de-ce-a-luat-compania-lui-elon-musk-aceasta-decizie",
+    "imagine": "https://playtech.ro/wp-content/uploads/2025/02/spaceX.jpg",
+    "data": "2026-12-15T18:12:33Z"
+  },
+  {
+    "titlu": "Comisia Europeană propune reguli noi împotriva concedierilor bazate pe AI",
+    "rezumat": "Executivul comunitar a lansat o directivă pentru a proteja angajații împotriva deciziilor arbitrare luate de algoritmi de inteligență artificială. Noua legislație urmărește consolidarea drepturilor muncii și oferirea unei siguranțe juridice mai mari în companii.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/comisia-europeana-prezinta-directiva-pentru-locuri-de-munca-de-calitate-executivul-european-vrea-sa-impiedice-companiile-sa-concedieze-angajatii-pe-baza-evaluarilor-facte-de-ai_1005244.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2025/12/angajati-it.jpeg",
+    "data": "2026-12-15T18:12:33Z"
+  },
+  {
     "titlu": "(video) Ce se întâmplă la Briceni, în timp ce toată lumea spune că tinerii pleacă? Al patrulea episod „Direcția: NORD” - #diez",
     "rezumat": "Călătoria noastră prin nordul Republicii Moldova continuă! De data aceasta am mers în raionul Briceni, să cunoaștem tinerii și tinerele de acolo. Am aflat cu ce se ocupă, la ce aspiră și, în general, cum este viața lor.",
     "sursa": "Diez.md",
@@ -6216,87 +6297,6 @@
     "regiune": "MD",
     "link": "https://moldova1.md/p/92696/brazii-de-craciun-cum-poate-fi-evitata-risipa-si-de-ce-un-brad-natural-poate-fi-o-alegere-mai-prietenoasa-cu-mediul",
     "imagine": "https://storage.moldova1.md/images/b20c2208-6768-48e6-88c4-c423123418da.jpg",
-    "data": "2026-12-15T09:02:14Z"
-  },
-  {
-    "titlu": "Ultimul omagiu adus regizoarei Elisabeta Bostan",
-    "rezumat": "Cei care vor să o conducă pe ultimul drum pe regizoarea Elisabeta Bostan o pot face la Capela Cimitirului Bellu. Înmormântarea va avea loc miercuri, conform anunțului oficial.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/unatc-ultim-omagiu-adus-regizoarei-elisabeta-bostan-de-marti-la-capela-cimitirului-bellu-inmormantarea-are-loc-miercuri-4080149",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
-    "data": "2026-12-15T09:02:14Z"
-  },
-  {
-    "titlu": "BNR aplică reguli excepționale pentru ratele ROBID și ROBOR",
-    "rezumat": "Banca Națională a României a anunțat aplicarea unei metodologii speciale pentru calcularea ratelor de referință. Noile reglementări sunt valabile începând cu 15 decembrie 2026.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/mugur-isaerescu-decide-acum-ce-dobanda-platesti-la-credit-bnr-calculeaza-ratele-de-referinta-robid-si-robor-potrivit-metodologiei-aplicabile-in-situatii-exceptionale_1004964.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/08/euro-romania-bani-isarescu-67898765.jpg",
-    "data": "2026-12-15T09:02:14Z"
-  },
-  {
-    "titlu": "Venezuela eliberează sute de deținuți politici",
-    "rezumat": "Președintele interimar al Venezuelei a semnat un decret de grațiere pentru mai mulți deținuți. Măsura vine în contextul presiunilor internaționale pentru relaxarea sancțiunilor.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/15/venezuela-pardons-1200-as-kallas-pushes-for-sanctions-relief",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/48/02/1200x675_cmsv2_2cabf76f-5036-5c40-b672-48e8bfac0441-10034802.jpg",
-    "data": "2026-12-15T09:02:14Z"
-  },
-  {
-    "titlu": "Critici la adresa lui Trump pentru summitul G20 de la Miami",
-    "rezumat": "Donald Trump este acuzat de conflict de interese după ce a decis să găzduiască summitul G20 la propriul său resort de lux. Evenimentul a stârnit controverse privind costurile ridicate.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/68a5d3e750a398fc/trump-atacat-pentru-decizia-absurda-de-a-gazdui-summitul-g20-la-clubul-sau-din-miami-cat-costa-camerele-si-cat-platesc-jurnalistii-pe-o-apa-minerala.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261215101256/2757e3b106166aae70066450d06d2a7dbd71ae978faf0987605e8dc8861b7bbd.png",
-    "data": "2026-12-15T09:02:14Z"
-  },
-  {
-    "titlu": "Postul CNews, amendat aspru pentru propagandă rusă",
-    "rezumat": "Autoritatea franceză de reglementare a sancționat televiziunea CNews cu 400.000 de euro. Postul a fost găsit vinovat de difuzarea de conținut pro-rus referitor la războiul din Ucraina.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/componente-pc/amenda-record-de-400-000-de-euro-pentru-postul-francez-cnews-sanctionat-pentru-difuzarea-propagandei-ruse-despre-razboiul-din-ucraina-19291440",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/2149719012.jpg",
-    "data": "2026-12-15T09:02:14Z"
-  },
-  {
-    "titlu": "Facturile la energie ar putea crește de la 1 ianuarie",
-    "rezumat": "Locuitorii s-ar putea confrunta cu scumpiri de până la 5% la energie la începutul anului viitor. Majorarea este determinată de creșterea tarifelor de distribuție aprobate de ANRE.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/majorare-facturi-energie-2027-tarife-distributie-anre-21091054",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/cu-cat-ar-putea-sa-se-majoreze-facturile-la-energie-la-inceputul-lui-2027-noile-tarife-de-distributie-ar-urma-sa-fie-aprobate-de-anre2-scaled.jpg",
-    "data": "2026-12-15T09:02:14Z"
-  },
-  {
-    "titlu": "Un cunoscut fotbalist se transferă la U Cluj",
-    "rezumat": "Un important jucător al naționalei își va continua cariera la U Cluj începând din ianuarie 2027. Schimbarea vine pe fondul unor regrete legate de revenirea anterioară în campionatul intern.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/atacantul-de-top-regreta-ca-s-a-intors-la-fcsb-avertizeaza-lui-stanciu-ii-va-fi-mai-greu-in-romania.html",
-    "imagine": "https://www.sport.ro/img/2026/12/15/085243/stanciu-keseru-imago1007222875h.jpg?fm=jpg&q=80&fit=crop&crop=1711%2C963%2C0%2C75&w=1280",
-    "data": "2026-12-15T09:02:14Z"
-  },
-  {
-    "titlu": "Standard wireless nou pentru dispozitive inteligente",
-    "rezumat": "Thread Group a anunțat un nou protocol de comunicație de joasă frecvență numit Tweed. Ac Acesta va oferi o rază de acțiune extinsă și o mai bună penetrare prin obstacole.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1056131/tweed-is-a-new-sub-ghz-protocol-from-the-makers-of-thread",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-6.27.54-PM.png?quality=90&strip=all&crop=0,4.1884816753927,100,91.623036649215",
-    "data": "2026-12-15T09:02:14Z"
-  },
-  {
-    "titlu": "Microbuz școlar răsturnat la Comrat",
-    "rezumat": "Un microbuz care transporta 21 de copii a ieșit de pe carosabil și s-a răsturnat. O fetiță de opt ani a fost rănită și transportată de urgență la spital.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/eccb17c7e43d4829/accident-la-comrat-s-a-rasturnat-un-microbuz-cu-21-de-copii-foto.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261215101232/b609f646-dc54-4b22-bebc-da99ba3a21b2.jpg",
     "data": "2026-12-15T09:02:14Z"
   }
 ]
