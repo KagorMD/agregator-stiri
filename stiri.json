@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Jurnalul de știri al postului CBS News",
+    "rezumat": "Emisiunea informativă de seară aduce în fața publicului reportaje și interviuri originale. Programul oferă context și perspective asupra celor mai importante evenimente ale zilei.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/the-daily-report",
+    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/2024/12/04/0a0c822a-8597-467d-820c-71792b80e23a/thedailyreport-keyart.jpg",
+    "data": "2026-12-15T18:22:34Z"
+  },
+  {
+    "titlu": "Google lansează modelul Lyria 4 pentru structurarea melodiilor",
+    "rezumat": "Google a lansat Lyria 4, o versiune care permite editarea unor părți specifice din piese muzicale. Sistemul oferă suport pentru fișiere audio încărcate și melodii marcate cronologic.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&strip=all&crop=0.3474609375%2C0%2C99.305078125%2C100&w=1200",
+    "data": "2026-12-15T18:22:34Z"
+  },
+  {
+    "titlu": "Salarii mai mari în universități și colegii din 2027",
+    "rezumat": "Angajații din învățământul superior vor beneficia de majorări salariale de până la 39,1% începând cu anul 2027. De asemenea, veniturile personalului din colegii și școli profesionale vor crește cu până la 20,7%.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92772/salarii-mai-mari-in-universitati-din-2027-peste-25-000-de-lei-pentru-profesori",
+    "imagine": "https://storage.moldova1.md/images/ccb0b890-e1f2-49a9-89f5-8e6947114960.jpg",
+    "data": "2026-12-15T18:22:34Z"
+  },
+  {
+    "titlu": "Alertă extremă RO-ALERT în județul Maramureș",
+    "rezumat": "Locuitorii din Maramureș au primit un mesaj de alertă extremă referitor la o posibilă incursiune de drone. Avertizarea a fost emisă în cursul serii de marți.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/alerta-extrema-ro-alert-in-maramures-populatia-avertizata-asupra-unei-posibile-in",
+    "imagine": "https://www.datocms-assets.com/43475/1785139715-profimedia-drona-geran.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-15T18:22:34Z"
+  },
+  {
+    "titlu": "Provocările sistemului educațional privind alfabetizarea funcțională",
+    "rezumat": "Deși rata generală de alfabetizare este foarte ridicată în Republica Moldova, rezultatele PISA arată că mulți elevi au lacune majore la matematică. Specialiștii analizează modalități de îmbunătățire a predării în școli.",
+    "sursa": "Diez.md",
+    "regiune": "MD",
+    "link": "https://diez.md/2026/11/16/cum-am-putea-reduce-analfabetismul-functional-printre-elevii-din-moldova-si-ce-ar-putea-schimba-profesorii-in-modul-in-care-se-preda-la-scoala",
+    "imagine": "https://diez.md/wp-content/uploads/2026/03/Clasa-scoala.jpg",
+    "data": "2026-12-15T18:22:34Z"
+  },
+  {
+    "titlu": "Testarea căștilor pentru somn Anker Soundcore Sleep A30",
+    "rezumat": "Căștile Anker Soundcore Sleep A30 vin în ajutorul persoanelor care își doresc un somn mai liniștit. Dispozitivul a fost testat ca alternativă la metodele clasice de relaxare.",
+    "sursa": "Zona IT",
+    "regiune": "RO",
+    "link": "https://zonait.ro/anker-soundcore-sleep-a30-un-mic-ajutor-pentru-un-somn-mai-linistit-la-propriu",
+    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/SFARSITUL-unei-ERE-si-noul-tehno-FEUDALISM-0-23-38-scaled.jpeg",
+    "data": "2026-12-15T18:22:34Z"
+  },
+  {
+    "titlu": "Noul șef al Agenției Antidrog preia conducerea fără o strategie clară",
+    "rezumat": "România încheie anul fără o strategie antidrog aprobată, în timp ce conducerea noii agenții a fost preluată de un fost jandarm. Instituția are responsabilitatea de a combate consumul și traficul de droguri.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/anchete-observator/noul-sef-de-la-antidrog-e-un-fost-jandarm-si-fost-antrenor-de-arte-martiale-cum-vrea-sa-combata-flagelul-675715.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F15%2F675715%2Fnoul-sef-1-7d1cd731.jpg",
+    "data": "2026-12-15T18:22:34Z"
+  },
+  {
+    "titlu": "Cele mai bune tablete cu cerneală electronică",
+    "rezumat": "Piața oferă diverse opțiuni performante de tablete echipate cu ecrane E Ink. Aceste dispozitive sunt ideale pentru citit și luat notițe în condiții optime.",
+    "sursa": "Engadget",
+    "regiune": "INT",
+    "link": "https://www.engadget.com/mobile/tablets/best-e-ink-tablet-130037939.html",
+    "imagine": "https://www.engadget.com/engadget/best-e-ink-tablet-130037939/1ccb20d0-d75d-11f0-aeff-61a83ba6683c.jpg",
+    "data": "2026-12-15T18:22:34Z"
+  },
+  {
+    "titlu": "De ce companiile de utilități vor profita de boom-ul inteligenței artificiale",
+    "rezumat": "Consumul ridicat de energie a reprezentat o provocare pentru dezvoltarea inteligenței artificiale. Potrivit BlackRock, companiile de utilități sunt acum poziționate ideal pentru a beneficia de această expansiune.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/ai-stocks-utilities-outlook-blackrock-jean-boivin-2026-12",
+    "imagine": "https://i.insider.com/6b216f5e2c53415359496c2d?width=1200&format=jpeg",
+    "data": "2026-12-15T18:22:34Z"
+  },
+  {
+    "titlu": "CNAIR a desemnat câștigătorul pentru noua variantă ocolitoare Techirghiol",
+    "rezumat": "A fost stabilit constructorul pentru drumul de mare viteză care va face legătura între Autostrada A4 și localitatea 23 August. Proiectul are o valoare de miliarde de lei și va descongestiona traficul pe litoral.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/noua-autostrada-de-pe-litoral-intre-a4-si-23-august-face-un-pas-inainte-cine-a-castigat-contractul-de-3-5-miliarde-de-lei.html",
+    "imagine": "https://stirileprotv.ro/img/2025/10/22/210000/62585359.jpg?fm=jpg&q=80&fit=crop&crop=600%2C338%2C0%2C13&watermark=og&w=1280",
+    "data": "2026-12-15T18:22:34Z"
+  },
+  {
+    "titlu": "Accesorii recomandate pentru vehiculele electrice Tesla",
+    "rezumat": "Proprietarii de mașini Tesla pot găsi o gamă variată de accesorii inedite. Compania Tesloid oferă numeroase opțiuni pentru personalizarea și îmbunătățirea experienței de conducere.",
+    "sursa": "CleanTechnica",
+    "regiune": "INT",
+    "link": "https://cleantechnica.com/best-tesla-accessories",
+    "imagine": "https://cleantechnica.com/wp-content/uploads/2023/08/Tesla_Model_3_wheel_covers_sport-18.jpg",
+    "data": "2026-12-15T18:22:34Z"
+  },
+  {
+    "titlu": "Drum expres nou pentru ocolirea aglomerației de pe litoral",
+    "rezumat": "Șoferii care se îndreaptă spre sudul litoralului vor putea circula pe autostradă aproape de stațiunea Olimp. Noul proiect rutier va elimina ambuteiajele din zona Eforie.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/economie/pe-autostrada-de-la-bucuresti-pana-aproape-de-olimp-a-fost-ales-constructorul-drumului-care-va-ocoli-aglomeratia-de-la-eforie",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/01/aglomeratie-masini-trafic-pexels.jpg",
+    "data": "2026-12-15T18:22:34Z"
+  },
+  {
     "titlu": "Polonia a inaugurat un adăpost subteran modern aproape de frontiera rusă",
     "rezumat": "Polonia a deschis primul său adăpost anti-explozie modern, parte a unui plan național de pregătire pentru eventuale conflicte regionale. Structura poate găzdui 180 de persoane și reflectă intensificarea măsurilor de apărare civilă în contextul războiului din Ucraina.",
     "sursa": "Deschide.md",
@@ -60,15 +168,6 @@
     "regiune": "RO",
     "link": "https://www.go4it.ro/content/componente-pc/cat-rezista-de-obicei-un-ssd-si-cum-ii-poti-prelungi-durata-de-viata-19291454",
     "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/29625.jpg",
-    "data": "2026-12-15T18:12:33Z"
-  },
-  {
-    "titlu": "SpaceX scoate de pe orbită 1.000 de sateliți Starlink",
-    "rezumat": "Compania condusă de Elon Musk a decis retragerea a 1.000 de sateliți din constelația Starlink. Măsura vizează reducerea riscurilor pe orbită și gestionarea eficientă a infrastructurii spațiale.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/spacex-retrage-1-000-de-sateliti-starlink-de-pe-orbita-de-ce-a-luat-compania-lui-elon-musk-aceasta-decizie",
-    "imagine": "https://playtech.ro/wp-content/uploads/2025/02/spaceX.jpg",
     "data": "2026-12-15T18:12:33Z"
   },
   {
@@ -6199,104 +6298,5 @@
     "link": "https://unimedia.info/ro/news/6272ed5c78d07819/video-sufletul-meu-durere-de-nedescris-in-familia-soferului-de-24-de-ani-decedat-in-accidentul-de-la-soldanesti-unde-ai-plecat-ingerasul-nostru.html",
     "imagine": "https://media.unimedia.info/unimedia/20261215101244/cc30fed2-d849-4eb7-8dc8-e8384fcfe5ab.jpg",
     "data": "2026-12-15T09:12:29Z"
-  },
-  {
-    "titlu": "Israelul înființează o comisie de anchetă privind atacul din 7 octombrie 2023",
-    "rezumat": "Guvernul israelian a aprobat în unanimitate crearea unei comisii independente de investigare. Scopul este analizarea breșelor de securitate care au făcut posibil atacul Hamas din toamna anului 2023.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92714/israelul-cauta-raspunsuri-dupa-atacul-care-a-zguduit-tara-pe-7-octombrie-2023",
-    "imagine": "https://storage.moldova1.md/images/40db5585-22d7-4b16-ad17-6d3a997e2836.jpg",
-    "data": "2026-12-15T09:12:29Z"
-  },
-  {
-    "titlu": "Lady Gaga va juca rolul principalului antagonist în jocul The Witcher 4",
-    "rezumat": "Cântăreața și actrița Lady Gaga se alătură distribuției jocului video The Witcher 4 în calitate de personaj negativ. Anunțul a surprins fanii universului fantasy creat de CD Projekt Red.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/surpriza-uriasa-pentru-gameri-lady-gaga-va-fi-personajul-negativ-in-the-witcher-4-artista-recunoaste-ca-a-jucat-deja-celebrele-jocuri",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Lady-Gaga-Aurelia-The-Witcher-4.jpg",
-    "data": "2026-12-15T09:12:29Z"
-  },
-  {
-    "titlu": "Avertisment ANM: Risc ridicat de polei în mai multe regiuni ale țării",
-    "rezumat": "Meteorologii au emis o informare de polei valabilă pentru miercuri în Maramureș, Transilvania, Moldova și Crișana. Șoferii sunt sfătuiți să circule cu prudență pe drumurile afectate.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/risc-de-polei-in-mai-multe-regiuni-ale-tarii-avertizarea-anm-este-valabila-miercuri-23860097",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/7508342-mediafax_foto-alexandru_dobre-scaled-e1796879754757.jpg",
-    "data": "2026-12-15T09:12:29Z"
-  },
-  {
-    "titlu": "Curtea Constituțională a decis că serviciul militar rămâne obligatoriu",
-    "rezumat": "Curtea Constituțională a respins propunerea legislativă care viza introducerea serviciului militar voluntar. Astfel, obligativitatea efectuării stagiului militar se menține.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/serviciul-militar-ramane-obligatoriu-curtea-constitutionala-a-respins-propunerea-de-a-l-efectua-benevol",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/02/armata.png",
-    "data": "2026-12-15T09:12:29Z"
-  },
-  {
-    "titlu": "BNR aplică temporar o nouă metodologie pentru ratele ROBID și ROBOR",
-    "rezumat": "Banca Națională a României a anunțat utilizarea unei metodologii excepționale pentru calculul ratelor de referință ROBID și ROBOR. Măsura a intrat în vigoare la mijlocul lunii decembrie și are caracter temporar.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/anunt-bnr-ratele-de-referinta-robid-si-robor-sunt-calculate-potrivit-metodologiei-aplicabile-in-situatii-exceptionale-incepand-cu-data-de-15-decembrie-2026-metodologia-va-fi-utilizata-temporar-1922400115292026121123056253",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23056253/1/bnr-inq-octav-ganea.jpg?width=640",
-    "data": "2026-12-15T09:12:29Z"
-  },
-  {
-    "titlu": "Poate inteligența artificială să înlocuiască interpreții umani în Parlamentul European?",
-    "rezumat": "Deși instrumentele de traducere automată evoluează rapid, experții consideră că acestea nu pot înlocui factorul uman. Transmiterea emoțiilor, a contextului și a nuanțelor politice necesită în continuare prezența unui interpret.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/15/can-ai-replace-human-interpreters-one-european-parliament-linguist-is-not-convinced",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/49/66/1200x675_cmsv2_54ae04a7-3372-5237-8cbe-d9d8558ade31-10034966.jpg",
-    "data": "2026-12-15T09:12:29Z"
-  },
-  {
-    "titlu": "Salariul minim din Moldova ar trebui să fie mai mare",
-    "rezumat": "Deși salariul minim va crește la 7.000 de lei din 2027, experții spun că acesta este prea mic. Valoarea ar trebui să ajungă la 9.400 de lei pentru a se alinia standardelor europene.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/salariul-minim-de-7000-de-lei-prea-mic-pentru-standardele-europene-cat-ar-trebui-sa-primeasca-moldovenii",
-    "imagine": "https://bani.md/wp-content/uploads/2021/11/lei-moldovenesti-1.jpg",
-    "data": "2026-12-15T09:02:14Z"
-  },
-  {
-    "titlu": "Cea mai mică structură din univers ar putea fi o gaură neagră",
-    "rezumat": "Definirea celui mai mic obiect din univers este dificilă, însă analizele sugerează că acesta ar putea fi o gaură neagră. Specialiștii continuă să dezbată această ipoteză fascinantă.",
-    "sursa": "New Scientist",
-    "regiune": "INT",
-    "link": "https://www.newscientist.com/article/2604035-the-smallest-thing-in-the-universe-could-be-a-black-hole",
-    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323724219.jpg",
-    "data": "2026-12-15T09:02:14Z"
-  },
-  {
-    "titlu": "Roboții cu inteligență artificială ajung în fabrici",
-    "rezumat": "Sistemele robotizate dezvoltate de TARSBOT și Aptiv sunt integrate în liniile de producție reale. Această tehnologie marchează trecerea inteligenței artificiale corporale de la teste la mediul industrial.",
-    "sursa": "IEEE Spectrum",
-    "regiune": "INT",
-    "link": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-    "imagine": "https://spectrum.ieee.org/media-library/humanoid-robots-with-multi-jointed-arms-assembling-components-in-a-high-tech-factory.png?id=68721547&width=1200&height=600&coordinates=0%2C106%2C0%2C107",
-    "data": "2026-12-15T09:02:14Z"
-  },
-  {
-    "titlu": "Două ipoteze privind incendiul devastator din Chișinău",
-    "rezumat": "Inspectoratul General pentru Situații de Urgență investighează două cauze probabile pentru incendiul de pe stradela Studenților. Este vorba despre un scurtcircuit electric și despre neglijență în timpul fumatului.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/incendiul-de-proportii-de-pe-stradela-studentilor-igsu-examineaza-doua-versiuni-privind-izbucnirea-focului",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797321384331-ut0dpeboj0a.jpg",
-    "data": "2026-12-15T09:02:14Z"
-  },
-  {
-    "titlu": "Alegerea unui brad natural de Crăciun protejează natura",
-    "rezumat": "Un brad natural provenit din pepiniere locale este mai ecologic decât unul artificial nou. Totuși, reutilizarea unui brad sintetic timp de peste un deceniu poate reduce impactul asupra mediului.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92696/brazii-de-craciun-cum-poate-fi-evitata-risipa-si-de-ce-un-brad-natural-poate-fi-o-alegere-mai-prietenoasa-cu-mediul",
-    "imagine": "https://storage.moldova1.md/images/b20c2208-6768-48e6-88c4-c423123418da.jpg",
-    "data": "2026-12-15T09:02:14Z"
   }
 ]
