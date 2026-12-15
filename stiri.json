@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Orașele din SUA unde îngrijirile medicale sunt cel mai greu de plătit",
+    "rezumat": "Chiar și în orașele cu prețuri mai mici la servicii medicale, costurile pot afecta grav bugetele familiilor. Analiza identifică 20 de localități din SUA unde accesul la sănătate este cel mai puțin accesibil financiar.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/cities-highest-healthcare-costs-vs-income-2026-12",
+    "imagine": "https://i.insider.com/6b205d114fa8f1b815ac2749?width=1200&format=jpeg",
+    "data": "2026-12-15T14:02:09Z"
+  },
+  {
+    "titlu": "Adaptarea Asiei Centrale la schimbările climatice prin soluții inovatoare",
+    "rezumat": "Comunitățile din Asia Centrală implementează proiecte inedite, precum ghețari artificiali și împăduriri, pentru a face față secetei și creșterii temperaturilor. Aceste măsuri sunt esențiale pentru menținerea resurselor de apă și a mijloacelor de subzistență.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/15/forests-on-a-dry-seabed-how-central-asia-is-adapting-to-climate-change",
+    "imagine": "https://images.euronews.com/articles/stories/10/00/44/53/1200x675_cmsv2_cba4da98-3b8a-5f4b-a19d-9916e7f9d1a0-10004453.jpg",
+    "data": "2026-12-15T14:02:09Z"
+  },
+  {
+    "titlu": "Tragedie pe aeroportul din Treviso: Un moldovean a decedat înainte de a zbura acasă",
+    "rezumat": "Un cetățean al Republicii Moldova, în vârstă de 60 de ani, a murit pe aeroportul italian Canova în timp ce se îndrepta spre terminal. Echipele medicale ajunse la fața locului nu au mai putut face nimic pentru a-i salva viața.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/ab71bd74df0c1a98/tragedie-in-italia-un-moldovean-de-60-de-ani-a-murit-pe-aeroport-in-timp-ce-se-pregatea-sa-revina-acasa.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261215151252/8ef88e42-b59b-43e6-a799-f2c96fc95b50.png",
+    "data": "2026-12-15T14:02:09Z"
+  },
+  {
+    "titlu": "Explozie a cazurilor de gripă în R. Moldova: Autoritățile recomandă vaccinarea",
+    "rezumat": "Numărul îmbolnăvirilor de gripă s-a triplat într-o singură săptămână, ajungând la 112 cazuri confirmate. În paralel, au fost raportate și 20 de îmbolnăviri de COVID-19, autoritățile insistând pe importanța imunizării.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92746/cazurile-de-gripa-aproape-s-au-triplat-intr-o-saptamana-autoritatile-indeamna-populatia-sa-se-vaccineze",
+    "imagine": "https://storage.moldova1.md/images/755a7b47-5094-417f-8267-d70a8f6b5997.jpg",
+    "data": "2026-12-15T14:02:09Z"
+  },
+  {
+    "titlu": "Chișinăul caută investiții estoniene pentru dezvoltare și reconstrucția Ucrainei",
+    "rezumat": "Premierul Vasile Tofan a discutat cu ambasadoarea Estoniei despre consolidarea relațiilor economice bilaterale. Discuțiile au vizat atragerea investitorilor estonieni în R. Moldova și implicarea în proiecte comune pentru reconstrucția Ucrainei.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/moldova-vrea-sa-atraga-investitii-estoniene-si-sa-participe-la-reconstructia-ucrainei",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797343121327-tl6puiav7r8.jpg",
+    "data": "2026-12-15T14:02:09Z"
+  },
+  {
+    "titlu": "Controverse în jurul declarațiilor lui Sorin Lavric despre mișcarea legionară",
+    "rezumat": "Noul președinte al Comisiei de Cultură din Senat, Sorin Lavric, a susținut că mișcarea legionară nu ar fi fost o organizație criminală. Afirmația a stârnit dezbateri aprinse din cauza istoricului violent al grupării.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/sorin-lavric-noul-sef-al-comisiei-de-cultura-aur-miscarea-legionara-nu-a-fost-o-o",
+    "imagine": "https://www.datocms-assets.com/43475/1797339314-lavric.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-15T14:02:09Z"
+  },
+  {
+    "titlu": "Deficit acut de medici de familie în satele din Republica Moldova",
+    "rezumat": "Raportul Curții de Conturi indică o criză majoră de personal în medicina de familie, unde jumătate dintre specialiști au depășit vârsta de 55 de ani. Lipsa medicilor este resimțită cel mai acut în zonele rurale, precum raionul Florești.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/criza-de-medici-de-familie-in-r-moldova-jumatate-dintre-specialisti-au-peste-55-de-ani/33920320.html",
+    "imagine": "https://gdb.rferl.org/5AE53329-E297-4B01-88BF-407E2FCD7FDA.jpg",
+    "data": "2026-12-15T14:02:09Z"
+  },
+  {
+    "titlu": "Victoriabank modernizează bankingul digital prin lansarea aplicației VB24",
+    "rezumat": "Banca a lansat noua aplicație VB24, promițând o experiență de utilizare regândită și funcționalități avansate. Proiectul face parte din strategia de digitalizare a instituției financiare.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/cu-pofta-de-upgrade-victoriabank-lanseaza-vb24-o-noua-aplicatie-de-banking",
+    "imagine": "https://bani.md/wp-content/uploads/2026/12/photo_2026-12-15_15-40-23.jpg",
+    "data": "2026-12-15T14:02:09Z"
+  },
+  {
+    "titlu": "Atac cu sabie într-o școală din Suedia: Autoritățile verifică o pistă teroristă",
+    "rezumat": "Un tânăr de 18 ani a atacat mai mulți elevi într-o școală din orașul Fagersta pe 21 august. Poliția investighează cazul pentru a determina dacă a fost un act de terorism.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/sweden-fagersta-sword-school-attack-b3103098.html",
+    "imagine": "https://static.independent.co.uk/2026/12/15/13/2026-12-15T130346Z_495034936_RC233NAN2U7I_RTRMADP_3_SWEDEN-POLICE.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-15T14:02:09Z"
+  },
+  {
+    "titlu": "BNR avertizează: Riscuri majore pentru economia României în context global",
+    "rezumat": "Tensiunile geopolitice și volatilitatea prețurilor la energie reprezintă riscuri sistemice pentru stabilitatea financiară a României. Raportul Băncii Naționale evidențiază dificultățile menținerii sustenabilității economice în acest climat instabil.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/doua-riscuri-sistemice-severe-pentru-romania-ce-a-anuntat-bnr_1005114.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/romania-98765678765678654.jpg",
+    "data": "2026-12-15T14:02:09Z"
+  },
+  {
+    "titlu": "PSD cere parlamentarilor bilanțul guvernării direct la firul ierbii",
+    "rezumat": "Secretarul general al PSD, Claudiu Manda, le-a solicitat social-democraților să organizeze întâlniri cu alegătorii. Scopul acțiunii este prezentarea măsurilor luate de Guvern în primele două luni de mandat.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/surse-circulara-de-final-de-an-in-psd-claudiu-manda-le-cere-social-democratilor-sa-mearga-la-intalniri-cu-cetatenii-pentru-a-prezenta-bilantul-guvernarii-23860261",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/09/8158298-mediafax_foto-alex_nicodim-scaled.jpg",
+    "data": "2026-12-15T14:02:09Z"
+  },
+  {
+    "titlu": "Fondatorul Telegram critică GTA 6, stârnind curiozitatea fanilor și a lui Musk",
+    "rezumat": "Pavel Durov a comentat ironic noul titlu produs de Rockstar Games, evidențiind detalii pe care le consideră omise în realismul jocului. Reacția a atras atenția comunității online, inclusiv a lui Elon Musk.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/pavel-durov-fondatorul-telegram-ironizeaza-gta-6-detaliul-pe-care-rockstar-games-l-ar-fi-omis-si-reactia-lui-elon-musk",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/colaj_durov_gta6.jpg",
+    "data": "2026-12-15T14:02:09Z"
+  },
+  {
+    "titlu": "Subvenții de 27.000 de lei pentru tinerii aflați la primul job",
+    "rezumat": "Ministrul Florin Manole a anunțat lansarea programului „Primul Job”, destinat integrării tinerilor pe piața muncii. Aceștia pot primi o sumă consistentă pe lângă salariul lunar.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/programul-primul-job-tineri-27000-de-lei-21091433",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/img-20260226-wa0008-jpg-1024x683-1.webp",
+    "data": "2026-12-15T14:02:09Z"
+  },
+  {
+    "titlu": "Demisii în masă în poliția din Oklahoma după un incident violent",
+    "rezumat": "Întregul departament de poliție dintr-un oraș american și-a dat demisia după ce un ofițer a folosit un dispozitiv cu electroșocuri asupra unei femei de 70 de ani. Incidentul a provocat un val de indignare și anularea evenimentelor locale.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/articles/cm5y15nqgyx4o",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/3a22/live/00b1db90-f80f-11f1-b1fc-3d2ba3261f7b.jpg",
+    "data": "2026-12-15T14:02:09Z"
+  },
+  {
+    "titlu": "Rețele de boți influențează politica imitând comportamentul alegătorilor reali",
+    "rezumat": "O analiză recentă arată cum campaniile electorale, inclusiv în Brazilia, utilizează rețele automatizate care simulează activitatea utilizatorilor reali. Aceste strategii ascunse manipulează discursul public online sub o mască de autenticitate.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/bot-detection-social-media",
+    "imagine": "https://spectrum.ieee.org/media-library/why-platforms-struggle-to-separate-bots-from-campaigns.jpg?id=68904744&width=1200&height=600&coordinates=0%2C672%2C0%2C673",
+    "data": "2026-12-15T14:02:09Z"
+  },
+  {
     "titlu": "Platforma Digi24: Resurse despre mediu, ecologie și dezastre naturale",
     "rezumat": "Secțiunea dedicată mediului informează publicul despre fenomene naturale, poluare și importanța protejării ecosistemelor globale.",
     "sursa": "Digi24",
@@ -6163,140 +6298,5 @@
     "link": "https://realitatea.md/video-imagini-inedite-cu-taxiurile-zburatoare-din-dubai-la-primul-lor-zbor-de-testare-reusit",
     "imagine": "https://realitatea.md/wp-content/uploads/2026/12/taxiuri-zburatoare-dubai.jpg",
     "data": "2026-12-14T21:22:19Z"
-  },
-  {
-    "titlu": "Startup-ul nuclear Antares a atras fonduri uriașe pe fondul cererii de energie",
-    "rezumat": "Compania Antares Nuclear a obținut finanțări masive într-un timp record pentru dezvoltarea de reactoare modulare mici. Proiectele sunt destinate susținerii armatei americane și cererii uriașe din sectorul inteligenței artificiale.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/07/Antares_Factory-Floor_1.jpg?resize=1200,502",
-    "data": "2026-12-14T21:22:19Z"
-  },
-  {
-    "titlu": "Republica Moldova, inclusă în scenariile de viitor ale Uniunii Europene",
-    "rezumat": "Conducerea Parlamentului European a analizat un raport privind evoluția Uniunii Europene până în 2040. În acest context, Republica Moldova este vizată în mod direct de unul dintre scenariile luate în calcul.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/politica/republica-moldova-se-incadreaza-intr-unul-dintre-scenariile-viitorului-ue-pana-in-2040",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/5ce28cd0aa29c0fa606b9f798ddac8be.jpg",
-    "data": "2026-12-14T21:22:19Z"
-  },
-  {
-    "titlu": "Echipe municipale mobilizate la Chișinău din cauza riscului de polei",
-    "rezumat": "Autoritățile din Chișinău au mobilizat echipele de intervenție pe parcursul nopții pentru a combate formarea poleiului. Măsura vine în contextul temperaturilor negative și al ninsorilor prognozate în capitală.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/risc-de-polei-pe-drumurile-si-trotuarele-din-chisinau-echipele-municipale-mobilizate-pe-parcursul-noptii",
-    "imagine": "https://realitatea.md/wp-content/uploads/2021/12/ghetus1.png",
-    "data": "2026-12-14T21:12:29Z"
-  },
-  {
-    "titlu": "OpenAI lansează funcția Skydive pentru controlul vocal al computerului",
-    "rezumat": "Noua funcție Skydive le permite utilizatorilor să își controleze computerele direct prin comenzi vocale adresate modelelor OpenAI. Această tehnologie oferă o interacțiune rapidă și facilă cu sistemul.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024",
-    "data": "2026-12-14T21:12:29Z"
-  },
-  {
-    "titlu": "Menlo Ventures pregătește un nou fond de investiții de 2 miliarde de dolari",
-    "rezumat": "Compania Menlo Ventures intenționează să lanseze un fond de creștere în valoare de 2 miliarde de dolari. Decizia vine la scurt timp după o rundă importantă de finanțare și succesul înregistrat pe piață.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/menlo-ventures-launching-new-2-billion-fund-after-anthropic-ipo-2026-12",
-    "imagine": "https://i.insider.com/6b20539c4fa8f1b815ac26cc?width=1200&format=jpeg",
-    "data": "2026-12-14T21:12:29Z"
-  },
-  {
-    "titlu": "Emmanuel Macron îi cere lui Vladimir Putin oprirea războiului",
-    "rezumat": "Președintele Franței i-a solicitat liderului de la Kremlin să pună capăt conflictului din Ucraina. În schimbul încheierii războiului, liderul de la Paris a pus în discuție ridicarea sancțiunilor internaționale.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/macron-ii-cere-lui-putin-sa-incheie-razboiul-pentru-ridicarea-sanctiunilor",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x1660x2/large/6b204d79d6dff_wikimedia.webp",
-    "data": "2026-12-14T21:12:29Z"
-  },
-  {
-    "titlu": "Guvernul alocă 750 de milioane de lei pentru salarii în justiție",
-    "rezumat": "Executivul a aprobat suplimentarea bugetelor pentru Înalta Curte, Ministerul Public și CSM. Fondurile provin din rezerva bugetară și sunt destinate achitării unor drepturi salariale restante.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/justitie/guvernul-acorda-750-de-milioane-de-lei-din-fondul-de-rezerva-pentru-salarii-si-restante-la-inalta-curte-parchetul-general-si-csm-4079717",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
-    "data": "2026-12-14T21:12:29Z"
-  },
-  {
-    "titlu": "Cei doi cetățeni moldoveni reținuți în Albania au fost eliberați",
-    "rezumat": "Un tribunal din Tirana a declarat ilegale reținerile celor doi cetățeni moldoveni, implicați anterior în proteste violente. Instanța a dispus măsuri mai blânde și în cazul unui adolescent de 16 ani vizat de poliție.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/social/cei-doi-moldoveni-retinuti-in-albania-dupa-protestele-violente-eliberati",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/f6a537625a9a154a8ed5d48572992af3.jpg",
-    "data": "2026-12-14T21:12:29Z"
-  },
-  {
-    "titlu": "Formele feminine ale profesiilor scapă de eticheta colocvială",
-    "rezumat": "Ministrul Culturii anunță că formele feminine ale numelor de profesii nu vor mai fi considerate colocviale. Decizia oferă femeilor libertatea de a alege cum le este numită funcția.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/profesoara-avocata-ministra-ministrul-2579115.html",
-    "imagine": "https://cdn.adh.reperio.news/image-c/cd85f0e1-569a-485b-9af9-d3e9817cc006/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-14T21:02:39Z"
-  },
-  {
-    "titlu": "Ministrul Mediului explică transferurile financiare primite de la mama sa",
-    "rezumat": "Ministrul Gheorghe Hajder a confirmat că a primit aproximativ 10.000 de euro de la părinții săi stabiliți în străinătate. Banii l-au ajutat să-și achite creditele bancare.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/politica/hajder-despre-transferurile-banesti-de-la-mama-ma-ajuta-sa-mi-achit-creditele",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/b0139430521397b08f2749c590db0476.jpg",
-    "data": "2026-12-14T21:02:39Z"
-  },
-  {
-    "titlu": "Ce șanse mai are România la EHF EURO 2026",
-    "rezumat": "Naționala României mai are de disputat un meci în grupa principală de la Campionatul European. Tricolorele păstrează șanse matematice pentru ocuparea locului 4.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/handbal/acum-e-clar-ce-urmeaza-pentru-romania-dupa-marea-victorie-a-ungariei-de-la-ehf-euro-2026-si-de-ce-rezultate-avem-nevoie.html",
-    "imagine": "https://www.sport.ro/img/2026/12/14/205324/muntenegru-romania-ehf-euro-2026-14122026-13.jpeg?fm=jpg&q=80&fit=crop&crop=4752%2C2675%2C0%2C90&w=1280",
-    "data": "2026-12-14T21:02:39Z"
-  },
-  {
-    "titlu": "Cancelarul german Friedrich Merz l-a atacat dur pe Serghei Lavrov la G20",
-    "rezumat": "În cadrul summitului G20 de la Miami, cancelarul Germaniei l-a chestionat direct pe ministrul rus de Externe privind pierderile umane din Ucraina. Oficialul de la Berlin a cerut oprirea imediată a războiului.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92699/video--merz-catre-lavrov-la-summitul-g20--cati-soldati-rusi-intentionati-sa-sacrificati-pentru-acest-razboi-fara-sens-",
-    "imagine": "https://storage.moldova1.md/images/60a9f7bc-a578-4342-b73e-eb00d6a9117c.jpg",
-    "data": "2026-12-14T21:02:39Z"
-  },
-  {
-    "titlu": "A murit actorul Lee Majors, celebrul „Omul de șase milioane de dolari”",
-    "rezumat": "Actorul american a încetat din viață. El a devenit o celebritate mondială datorită faimosului serial de acțiune din anii '70.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/majors9-1152x648-1797279441.jpg",
-    "data": "2026-12-14T21:02:39Z"
-  },
-  {
-    "titlu": "Kelemen Hunor: Indexarea pensiilor este o obligație legală, nu un cadou",
-    "rezumat": "Liderul UDMR subliniază că majorarea pensiilor de la începutul anului viitor respectă legea în vigoare. Acesta a menționat și necesitatea indexării salariilor din sectorul bugetar.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/presedintele-udmr-afirma-ca-indexarea-pensiilor-nu-este-o-inventie-nu-este-un-cadou-din-partea-guvernului-e-conform-legii-1922405214522026122223055485",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23055485/1/screenshot-2026-04-14-181500.jpg?width=640",
-    "data": "2026-12-14T21:02:39Z"
-  },
-  {
-    "titlu": "O pastilă experimentală ar putea combate îmbătrânirea articulațiilor",
-    "rezumat": "Un medicament nou a protejat cartilajele șoarecilor în vârstă și ale celor cu leziuni. Această descoperire deschide perspective promițătoare pentru tratarea artrozei la oameni.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/tehnologie/pastila-experimentala-articulatii-2053565",
-    "imagine": "https://s2.ziareromania.ro/?mmid=0846856b41790fe700",
-    "data": "2026-12-14T21:02:39Z"
   }
 ]
