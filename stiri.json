@@ -1,5 +1,122 @@
 [
   {
+    "titlu": "Creșterea neîncrederii în știință și legile naturii în rândul românilor",
+    "rezumat": "Tot mai multe teorii ale conspirației și informații false sunt promovate în spațiul public românesc. Fenomenul duce la o ignorare tot mai accentuată a dovezilor științifice și a legilor naturii.",
+    "sursa": "Știință & Tehnică",
+    "regiune": "RO",
+    "link": "https://stiintasitehnica.com/manifestul-stiinta-si-tehnica",
+    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2019/06/pamant-plat.jpg",
+    "data": "2026-12-15T13:02:26Z"
+  },
+  {
+    "titlu": "Producătorii de telefoane folosesc memorii reciclate pentru reduceri de costuri",
+    "rezumat": "Companiile folosesc componente de memorie recondiționate pentru a reduce prețurile de producție. Până anul viitor, aceste piese ar putea ajunge în zeci de milioane de smartphone-uri ieftine.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1056243/smartphone-makers-are-turning-to-recycled-ram-to-keep-costs-down",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/a5324410-f7a7-11f1-9d70-5f2b93998742.webp?quality=90&strip=all&crop=3.0477326968974,0,93.904534606205,100",
+    "data": "2026-12-15T13:02:26Z"
+  },
+  {
+    "titlu": "Alin Tișe cere demisia conducerii PNL în urma dezvăluirilor lui Lucian Bode",
+    "rezumat": "Liderul liberal Alin Tișe a lansat un atac dur la adresa conducerii partidului. El cere plecarea celor pe care îi consideră vinovați de distrugerea formațiunii politice.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/alin-tise-atac-dur-conducerea-pnl-dezvaluirile-lucian-bode-21091312",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/10/tise.jpg",
+    "data": "2026-12-15T13:02:26Z"
+  },
+  {
+    "titlu": "Slovacia încalcă legislația UE prin tratamentul aplicat elevilor de etnie romă",
+    "rezumat": "Curtea Europeană a sancționat Slovacia pentru discriminarea elevilor romi în sistemul de educație. Țara riscă sancțiuni financiare importante din partea Comisiei Europene dacă nu se conformează rapid.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/15/slovakias-treatment-of-some-roma-children-breaches-eu-law-court-rules",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/59/00/1200x675_cmsv2_08f79869-e587-576a-9627-c17d89652deb-10035900.jpg",
+    "data": "2026-12-15T13:02:26Z"
+  },
+  {
+    "titlu": "Explozii și incendiu lângă o uzină de avioane militare din Rusia",
+    "rezumat": "Mai multe explozii au fost semnalate în orașul rus Taganrog, în apropierea unui important complex aeronautic militar. Deocamdată nu se cunoaște exact amploarea pagubelor suferite de instalațiile de producție.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/explozii-si-incendiu-in-apropierea-unei-importante-uzine-de-avioane-militare-din-rusia-la-taganrog-sunt-intretinute-celebrele-tu-95ms",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797339196852-1ywyzfsr1mo.jpg",
+    "data": "2026-12-15T13:02:26Z"
+  },
+  {
+    "titlu": "Sancțiuni SUA împotriva unor companii din Republica Moldova implicate cu Rusia",
+    "rezumat": "Statele Unite au impus sancțiuni vizând două cetățenie moldovence și trei firme locale. Acestea sunt acuzate de implicare în gestionarea flotei petroliere din umbră a Rusiei.",
+    "sursa": "RISE Moldova",
+    "regiune": "MD",
+    "link": "https://www.rise.md/flota-rusa-din-moldova-sanctionata-de-sua-dupa-dezvaluirile-rise",
+    "imagine": "https://www.rise.md/wp-content/uploads/2026/12/tanker-Bella-1-marinera-new-york-times.jpg",
+    "data": "2026-12-15T13:02:26Z"
+  },
+  {
+    "titlu": "Modele de inteligență artificială ultra-ușoare transformă telefoanele 2G în dispozitive smart",
+    "rezumat": "Noi modele de inteligență artificială dezvoltate de PMAOS necesită resurse hardware extrem de reduse. Acestea pot rula pe dispozitive simple, cu doar câțiva megabaiți de memorie RAM.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/tiny-ai-models-china-startup",
+    "imagine": "https://spectrum.ieee.org/media-library/a-man-in-business-casual-attire-smiling-with-his-mouth-closed-while-holding-up-a-push-button-cellphone.jpg?id=68881257&width=1200&height=600&coordinates=0%2C251%2C0%2C920",
+    "data": "2026-12-15T13:02:26Z"
+  },
+  {
+    "titlu": "Femei din Franța acuză gazul lacrimogen de perturbarea ciclului menstrual",
+    "rezumat": "Mii de franțuzoaice susțin că au suferit probleme ginecologice din cauza expunerii la substanțe iritante. Ele reclamă dureri severe asociate utilizării gazelor lacrimogene în timpul protestelor.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/france-tear-gas-menstrual-cycle-b3102895.html",
+    "imagine": "https://static.independent.co.uk/2026/12/15/11/2026-12-15T070014Z_1422410050_RC2BUNA64ZHO_RTRMADP_3_FRANCE-PROTEST-TEAR-GAS-WOMEN.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-15T13:02:26Z"
+  },
+  {
+    "titlu": "Transnistria prelungește starea de urgență economică pe fondul crizei",
+    "rezumat": "Administrația separatistă de la Tiraspol a instituit din nou starea de urgență în economie pentru 30 de zile. Măsura a fost aprobată în cadrul unei ședințe extraordinare de către liderul regiunii.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/criza-se-adanceste-in-transnistria-tiraspolul-instituie-din-nou-stare-de-urgenta-in-economie",
+    "imagine": "https://bani.md/wp-content/uploads/2026/05/transnistria.jpg",
+    "data": "2026-12-15T13:02:26Z"
+  },
+  {
+    "titlu": "Explozie devastatoare la o uzină de armament din Serbia",
+    "rezumat": "O uzină de armament din Serbia a fost zguduită de o serie de explozii soldate cu numeroase victime și pagube materiale uriașe. Directorul fabricii susține că incidentul ar fi putut fi provocat de un trăsnet sau un sabotaj.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/explozii-serbia-directorul-uzinei-armament-sustine-numai-trasnet-sabotaj-ar-putut-provoca-dezastrul-toti-cei-sapte-muncitori-aflati-schimbul-noapte-au-supravietuit-belgradul-cerut-ajutorul-ue-1922402015002026121223056345",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23056345/1/stanoje-biocanin-blic.jpg?width=640",
+    "data": "2026-12-15T13:02:26Z"
+  },
+  {
+    "titlu": "Cercetarea fuziunii reci continuă în fizica modernă",
+    "rezumat": "Deși nu va rezolva criza energetică globală, domeniul fuziunii reci rămâne un program activ de cercetare. Oamenii de știință explorează atomi exotici pentru a împinge limitele fizicii actuale.",
+    "sursa": "Quanta Magazine",
+    "regiune": "INT",
+    "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102",
+    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/10/Qualia-Muon-Fussion-cr.Oleg-Borodin-Social.jpg",
+    "data": "2026-12-15T13:02:26Z"
+  },
+  {
+    "titlu": "PressOne lansează o nouă modalitate simplă de finanțare prin SMS",
+    "rezumat": "Publicul poate susține investigațiile jurnalistice PressOne printr-un simplu SMS lunar. Noua metodă nu necesită carduri bancare sau formulare complexe.",
+    "sursa": "PressOne",
+    "regiune": "RO",
+    "link": "https://pressone.ro/de-azi-poti-finanta-o-ancheta-pressone-cu-un-sms-trimite-aflu-la-8864",
+    "imagine": "https://img.pressone.ro/EN7RkbsjoRNzewiOYWNS8TNllEg=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F07%2F08133732%2FSustine-PressOne-2.jpg",
+    "data": "2026-12-15T13:02:26Z"
+  },
+  {
+    "titlu": "Probleme financiare majore și noi litigii la FIFA pentru CFR Cluj",
+    "rezumat": "CFR Cluj se confruntă cu un nou val de litigii înregistrate la nivelul FIFA. Penalizarea recentă de 11 puncte pare a fi doar începutul dificultăților pentru clubul din Gruia.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/cosmar-fara-sfarsit-pentru-cfr-cluj-cate-litigii-a-strans-la-fifa-in-mai-putin-de-o-saptamana.html",
+    "imagine": "https://www.sport.ro/img/2026/12/15/123002/marius-sumudica-2.jpg?fm=jpg&q=80&fit=crop&crop=2560%2C1440%2C0%2C0&w=1280",
+    "data": "2026-12-15T13:02:26Z"
+  },
+  {
     "titlu": "Reacții internaționale împărțite privind eșecul summitului climatic COP31",
     "rezumat": "Publicațiile internaționale au avut opinii divergente cu privire la rezultatele obținute la conferința COP31. Analiza reunește diversele puncte de vedere exprimate în presă.",
     "sursa": "Carbon Brief",
@@ -24,15 +141,6 @@
     "regiune": "MD",
     "link": "https://realitatea.md/europa-pregateste-revizuirea-legislatiei-privind-tutunul-ce-schimbari-sunt-analizate",
     "imagine": "https://realitatea.md/wp-content/uploads/2025/12/cover-tigari.jpg",
-    "data": "2026-12-15T12:52:24Z"
-  },
-  {
-    "titlu": "Parteneriate strategice pentru educație și cercetare",
-    "rezumat": "Publicația își exprimă recunoștința față de instituțiile, școlile și companiile care sprijină educația și cercetarea. Proiectul continuă să se dezvolte alături de acești parteneri de încredere.",
-    "sursa": "Știință & Tehnică",
-    "regiune": "RO",
-    "link": "https://stiintasitehnica.com/parteneri-stiinta-si-tehnica",
-    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2025/05/fundatia-cosmonaut-dumitru-dorin-prunariu.png",
     "data": "2026-12-15T12:52:24Z"
   },
   {
@@ -6190,113 +6298,5 @@
     "link": "https://www.economica.net/ionut-sava-este-noul-director-general-al-egis-romania_1004836.html",
     "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Ionut-Sava.png",
     "data": "2026-12-14T19:42:26Z"
-  },
-  {
-    "titlu": "Apele Române: Risc redus de poluare pe Dunăre după accidente în Serbia",
-    "rezumat": "Evaluările tehnice ale ANAR indică un risc redus de contaminare a apei pe sectorul românesc al Dunării. Măsura vine în urma accidentelor industriale recente din Serbia, de la Baric și Kragujevac.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/apele-romane-nu-exista-semne-de-poluare-a-dunarii-dupa-accidentele-industriale-din-serbia.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/14/065504/getty-serbia-explozie-1.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C576%2C0%2C40&watermark=og&w=1280",
-    "data": "2026-12-14T19:32:33Z"
-  },
-  {
-    "titlu": "Biciclist de 76 de ani, lovit mortal de o mașină la Sângerei",
-    "rezumat": "Un bărbat și-a pierdut viața în localitatea Drăgănești, după ce a fost acroșat de un autoturism condus de o șoferiță de 33 de ani. Poliția a deschis o anchetă pentru a stabili circumstanțele accidentului.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/un-biciclist-si-a-pierdut-viata-dupa-ce-a-fost-tamponat-de-o-masina-la-sangerei",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/accident-rutier-draganesti.jpg",
-    "data": "2026-12-14T19:32:33Z"
-  },
-  {
-    "titlu": "Mircea Abrudean critică trecerea lui Cristian Bușoi la Guvernul PSD",
-    "rezumat": "Liderul liberal a comentat la Digi24 numirea lui Cristian Bușoi ca ministru al Energiei. Acesta a pus sub semnul întrebării motivele acceptării funcției, în contextul susținerii politice primite.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/mircea-abrudean-oricat-ar-spune-cristian-busoi-ca-este-independent-el-este-sustinut-de-psd-in-guvernul-psd-4079541",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE0JTJGMzEyNjkxN18zMTI2/OTE3X21pcmNlYS1hYnJ1ZGVhbi1jYXB0/dXJhLnBuZyZ3PTEyMDAmaD02MzAmemM9/MSZoYXNoPWNjZDVlODdjZmEzYmVlZTQ2OWM0MTM2MzAyY2UxNmJh.thumb.jpg",
-    "data": "2026-12-14T19:32:33Z"
-  },
-  {
-    "titlu": "Luptătorul Alexandr Gaidarlî țintește Jocurile Olimpice de la Los Angeles",
-    "rezumat": "După un an plin de succese și trei medalii internaționale, sportivul moldovean și-a schimbat categoria de greutate. El își continuă parcursul pentru a obține calificarea olimpică.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92675/un-pas-spre-visul-olimpic-alexandr-gaidarli-a-schimbat-categoria-de-greutate-si-va-lupta-pentru-calificarea-la-jocurile-olimpice-de-la-los-angeles",
-    "imagine": "https://storage.moldova1.md/images/037de6e2-ae00-489a-8b49-b62b5f84c3a0.jpg",
-    "data": "2026-12-14T19:32:33Z"
-  },
-  {
-    "titlu": "Ministrul Finanțelor avertizează asupra costurilor lipsei de responsabilitate bugetară",
-    "rezumat": "Alexandru Nazare susține că efectele derapajelor bugetare afectează întreaga economie și populația. Miza principală pentru 2027 rămâne trecerea de la stabilizare la consolidarea economică.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/alexandru-nazare-costul-lipsei-de-responsabilitate-bugetara-nu-este-suportat-doar-de-stat-ci-de-intreaga-economie-de-companii-si-de-populatie_1004839.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/Nazare-1.jpg",
-    "data": "2026-12-14T19:32:33Z"
-  },
-  {
-    "titlu": "Radu Drăgușin pregătește un transfer definitiv de 25 de milioane de euro",
-    "rezumat": "Fundașul român este aproape de finalizarea mutării care îi va decide viitorul profesional. Suma vehiculată pentru transferul său se ridică la 25 de milioane de euro.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/stranieri/radu-dragusin-semneaza-la-inceputul-anului-25-de-milioane-de-euro.html",
-    "imagine": "https://www.sport.ro/img/2026/11/03/125810/deschidere-dragusin.png?fm=jpg&q=80&fit=crop&crop=877%2C494%2C0%2C0&w=1280",
-    "data": "2026-12-14T19:32:33Z"
-  },
-  {
-    "titlu": "Întreruperi programate de curent în Chișinău și mai multe raioane",
-    "rezumat": "Premier Energy anunță deconectări temporare de la rețea pentru marți, 15 decembrie 2026. Măsura este necesară pentru efectuarea unor lucrări de modernizare și întreținere.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/d42dda1acf435ad8/deconectari-de-curent-in-chisinau-si-mai-multe-raioane-din-tara-lista-adreselor-care-nu-vor-avea-lumina-maine.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261214181216/e6c0e4d5acb5b76a4501da6fd6f5218197d608c4f4e603cdd385f913776e5cae.png",
-    "data": "2026-12-14T19:32:33Z"
-  },
-  {
-    "titlu": "Răzvan Lucescu a câștigat Cupa Qatarului cu Al-Sadd",
-    "rezumat": "Formația condusă de tehnicianul român s-a impus cu scorul de 2-0 în fața celor de la Al-Rayyan. Această victorie aduce un nou trofeu important în palmaresul antrenorului.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/razvan-lucescu-a-dat-lovitura-3-800-000e-4662043",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxNCUyRjMxMjY5MTJfMzEyNjkxMl9w/cm9maW1lZGlhLTEwOTY2NzAwOTIuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/YTBiMGFlYmE3MTc1NDAxMTMxYjBhOTkzMmZhNjdlZjg=.thumb.jpg",
-    "data": "2026-12-14T19:32:33Z"
-  },
-  {
-    "titlu": "OPEC dă asigurări privind stabilitatea pieței petroliere în fața conflictelor",
-    "rezumat": "Secretarul general al OPEC a declarat că organizația poate gestiona instabilitatea din Iran și Yemen. Totodată, oficialul a respins estimările privind o scădere a cererii de petrol în 2027.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b20243ad3-1797268538.jpg?resize=1200%2C675",
-    "data": "2026-12-14T19:32:33Z"
-  },
-  {
-    "titlu": "Liderii lumii s-au reunit la summitul G20 din SUA",
-    "rezumat": "Șefii de stat și de guvern participă la summitul G20 găzduit la clubul de golf din Miami de președintele Donald Trump. Pe agenda discuțiilor se află războiul din Ucraina și situația economiei globale.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/donald-trump-g20-vladimir-putin-russia-mark-carney-b3102602.html",
-    "imagine": "https://static.independent.co.uk/2026/12/14/19/G2__Summit_Trump_24253.jpg?width=1200&height=800&crop=1200:800",
-    "data": "2026-12-14T19:22:40Z"
-  },
-  {
-    "titlu": "Termene noi pentru reorganizarea administrativă a României",
-    "rezumat": "Europarlamentarul PSD Dragoș Benea a anunțat termenele la care ar putea fi gata o hartă oficială pentru reforma administrativ-teritorială a țării. Proiectul vizează eficientizarea administrației publice locale și centrale.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/stirile-zilei/cand-ar-putea-avea-romania-o-harta-oficiala-pentru-reorganizarea-administrativa-termenele-oferite-de-dragos-benea-23859858",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/dragos-benea-coordonatorul-grupului-de-lucru-al-psd-pentru-reforma-administrativ-teritoriala-e1795465099289.jpg",
-    "data": "2026-12-14T19:22:40Z"
-  },
-  {
-    "titlu": "Probleme tehnice majore pentru Facebook, Instagram și WhatsApp",
-    "rezumat": "Platformele deținute de grupul Meta s-au confruntat cu întreruperi ale serviciilor din cauza unei defecțiuni tehnice interne. Reprezentanții companiei au exclus varianta unui atac cibernetic.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/facebook-instagram-si-whatsapp-afectate-de-o-defectiune-tehnica-meta-exclude-un-atac-cibernetic-1922400514122026122123055226",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23055226/1/meta-platforms.jpg?width=640",
-    "data": "2026-12-14T19:22:40Z"
   }
 ]
