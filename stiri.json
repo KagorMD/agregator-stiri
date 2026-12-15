@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Un concept fundamental din chimie ar putea fi greșit",
+    "rezumat": "Cercetătorii australieni și britanici au descoperit, cu ajutorul modelării computerizate, că efectul inductiv nu se aplică în toate cazurile. Această revelație contrazice o teorie predată în manuale de aproape un secol.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/chemistry-textbooks-need-rewriting.webp",
+    "data": "2026-12-15T04:52:28Z"
+  },
+  {
+    "titlu": "Atacuri cibernetice bazate pe AI împotriva instituțiilor din SUA",
+    "rezumat": "O nouă campanie informatică a afectat NASA, Departamentul Energiei și alte aproape 80 de instituții federale și statale. Informațiile au fost dezvăluite în cadrul unei investigații de presă recente.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/val-de-atacuri-ai-in-sua-nasa-departamentul-energiei-si-oficiul-pentru-brevete-printre-victime",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/11/romania-victima-hackeri-scaled.jpg",
+    "data": "2026-12-15T04:52:28Z"
+  },
+  {
+    "titlu": "Gigantul BP se retrage din Marea Nordului după șase decenii",
+    "rezumat": "Grupul petrolier BP și-a vândut activele de petrol și gaze din Marea Nordului către Serica Energy pentru suma de 3,6 miliarde de dolari. Astfel, compania încheie o prezență de peste 60 de ani în apele teritoriale britanice.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/bp-se-retrage-din-marea-nordului-dupa-peste-60-de-ani-de-productie-printr-o-tranzactie-de-3-6-miliarde-de-dolari-1922404515002026120623055322",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23055322/1/bp-marea-nordului.jpg?width=640",
+    "data": "2026-12-15T04:52:28Z"
+  },
+  {
     "titlu": "O organismă bizară descoperită în izvoare termale uimește oamenii de știință",
     "rezumat": "Cercetătorii au descoperit o amoebă capabilă să supraviețuiască la temperaturi extreme în izvoarele vulcanice din California. Această creatură microscopică se dezvoltă la 63 de grade Celsius datorită unor adaptări genetice speciale.",
     "sursa": "ScienceDaily",
@@ -6270,33 +6297,6 @@
     "regiune": "MD",
     "link": "https://realitatea.md/dosarul-concesionarii-aeroportului-procurorii-cer-pedepse-mai-mari-pentru-sapte-inculpati",
     "imagine": "https://realitatea.md/wp-content/uploads/2026/12/aeroport.jpeg",
-    "data": "2026-12-14T11:52:18Z"
-  },
-  {
-    "titlu": "Premierul Vasile Tofan despre Fondul de convergență și planurile pentru 2027",
-    "rezumat": "Prim-ministrul Vasile Tofan a subliniat importanța separării autorităților de cetățenii din regiune, în contextul priorităților guvernamentale stabilite pentru anul 2027. Declarațiile vin pe fondul discuțiilor despre fondul de convergență.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/premierul-vasile-tofan-despre-fondul-de-convergenta-trebuie-sa-distingem-intre-asa-zisele-autoritati-si-oamenii-din-regiune-ce-bani-aloca-guvernul-in-2027",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b1fcd7468c98_6b1fc1b98ba35_DSC_9459.webp",
-    "data": "2026-12-14T11:52:18Z"
-  },
-  {
-    "titlu": "Acordul nuclear SUA-Arabia Saudită, blocat de divergențele privind Israelul",
-    "rezumat": "Washingtonul solicită Riadului să recunoască Israelul înainte de finalizarea acordului nuclear bilateral pe 30 de ani. În același timp, Arabia Saudită cere un parcurs clar spre statalitatea Palestiniană.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/14/us-saudi-nuclear-deal-faces-uncertainty-over-washingtons-demand-for-israel-recognition",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/34/86/1200x675_cmsv2_36a8a61a-e9ff-5935-8c78-ffaea7fa3e3e-10033486.jpg",
-    "data": "2026-12-14T11:52:18Z"
-  },
-  {
-    "titlu": "Avertismentul Anthropic: Inteligența artificială rămâne un domeniu imprevizibil",
-    "rezumat": "Unul dintre liderii revoluției tehnologice actuale atrage atenția asupra riscurilor majore pe care industria de inteligență artificială tinde să le neglijeze. Specialiștii avertizează că sistemele actuale devin din ce în ce mai greu de controlat.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/seful-anthropic-avertizeaza-ca-inteligenta-artificiala-este-imprevizibila-ce-nu-inteleg-liderii-marilor-companii-de-tehnologie-despre-ai",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/07/Controversa-legata-de-Anthropic.jpg",
     "data": "2026-12-14T11:52:18Z"
   }
 ]
