@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Meta lansează aplicația Muse pentru sistemul Windows",
+    "rezumat": "Compania Meta a lansat o aplicație dedicată Windows pentru agentul său bazat pe inteligență artificială, numit Muse. Utilizatorii pot descărca noul program direct din magazinul oficial Microsoft Store.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+    "data": "2026-12-15T18:52:16Z"
+  },
+  {
+    "titlu": "George Simion susține că a fost chemat la Parchet",
+    "rezumat": "Liderul AUR afirmă că Horațiu Potra și influencerul Norocel Baranga au fost citați de procurori pentru a face declarații împotriva sa. Anchetatorii instrumentează un dosar care vizează infracțiunea de instigare publică.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/george-simion-horatiu-potra-norocel-baranga-chemati-la-procurori-21091725",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/https___www-gandul-ro_wp-content_uploads_2025_09_profimedia-1021770091-1280x853-1.webp",
+    "data": "2026-12-15T18:52:16Z"
+  },
+  {
+    "titlu": "Noile tarife pentru salubritate au intrat în vigoare la Chișinău",
+    "rezumat": "Regia „Autosalubritate” a confirmat că noile tarife pentru colectarea și depozitarea deșeurilor sunt aplicate începând de luni. Locuitorii de la bloc achită 26 de lei de persoană lunar, în timp ce proprietarii de case plătesc 52 de lei.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/regia-autosalubritate-anunta-ca-noile-tarife-pentru-evacuarea-deseurilor-au-intrat-in-vigoare-de-luni",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797352564503-t91arr3twlj.jpg",
+    "data": "2026-12-15T18:52:16Z"
+  },
+  {
+    "titlu": "Costurile hardware pentru Wikipedia s-au triplat din cauza centrelor de date AI",
+    "rezumat": "Fundația Wikimedia întâmpină costuri operaționale mult mai mari pentru administrarea propriilor servere. Creșterea prețurilor este alimentată în mare măsură de dezvoltarea centrelor de date dedicate inteligenței artificiale.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server.jpeg",
+    "data": "2026-12-15T18:52:16Z"
+  },
+  {
+    "titlu": "Alertă aeriană și avioane F-16 ridicate în nordul României",
+    "rezumat": "Locuitorii din județele Maramureș, Bistrița-Năsăud și Cluj au primit mesaje RO-ALERT marți seara, în urma unei posibile incursiuni de drone. Două aeronave F-16 au fost mobilizate pentru a investiga situația din spațiul aerian.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/alarma-aeriana-in-maramures-bistrita-nasaud-si-cluj-doua-avioane-f-16-au-fost-ridicate-de-la-sol-ce-au-descoperit-pilotii",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/08/hepta_8007029-scaled.jpg",
+    "data": "2026-12-15T18:52:16Z"
+  },
+  {
+    "titlu": "Igor Dodon: Premierul Tofan este un ostatic al partidului PAS",
+    "rezumat": "Liderul socialiștilor, Igor Dodon, susține că șeful Executivului nu poate schimba direcția actualei guvernări. În opinia sa, PAS l-ar fi folosit pe premier doar pentru a-și îmbunătăți imaginea publică.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/71ad6aaaf9f0e9bb/video-dodon-despre-premierul-tofan-el-este-ostaticul-pas-a-incercat-sa-demonstreze-ceva-dar-cu-partidul-acest-lucru-este-imposibil.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261215111252/95fce70b92b48d3e7092d77495ac0ca735a73ec20169bd0a14eb465c308e5748.jpg",
+    "data": "2026-12-15T18:52:16Z"
+  },
+  {
+    "titlu": "Europa vrea un program spațial propriu pentru a trimite oameni pe Lună",
+    "rezumat": "Miniștrii europeni din sectorul spațial au aprobat un plan pentru a reduce dependența de NASA și SpaceX. Proiectul, estimat la 10 miliarde de euro, își propune să trimită astronauți europeni în spațiu.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/ue/europa-a-votat-pentru-dezvoltarea-unui-program-spatial-independent-de-nasa-si-spacex-obiectivul-trimiterea-astronautilor-pe-luna-4081183",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE1JTJGMzEyOTYyOV8zMTI5/NjI5X2VzYS5qcGcmdz0xMjAwJmg9NjMw/JnpjPTEmaGFzaD0wYWFjMzE0YzcxMzQwODlhZTIyZTVkZmE3ZTdhNjQxZQ==.thumb.jpg",
+    "data": "2026-12-15T18:52:16Z"
+  },
+  {
+    "titlu": "Directorul general al Anthropic se implică direct în cercetarea biologică",
+    "rezumat": "Co-fondatorul Jack Clark a dezvăluit că Dario Amodei participă constant la ședințele dedicate științelor vieții. Compania dezvoltă în prezent instrumente avansate de inteligență artificială destinate cercetării medicale.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/anthropic-ceo-amodei-biology-life-sciences-meetings-121526",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/anthropic-dario-amodei-121026.jpg",
+    "data": "2026-12-15T18:52:16Z"
+  },
+  {
+    "titlu": "Mesaje RO-Alert de panică în Baia Mare din cauza unei posibile drone",
+    "rezumat": "Locuitorii din Baia Mare au primit marți seară avertizări prin sistemul RO-Alert privind o potențială amenințare aeriană. Primarul a confirmat că măsura a avut un caracter preventiv, fiind solicitată de Armata Română.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/drona-romania/panica-telefoanele-locuitorilor-baia-mare-2053907",
+    "imagine": "https://s1.ziareromania.ro/?mmid=c89fb56b41e605c2e0",
+    "data": "2026-12-15T18:52:16Z"
+  },
+  {
+    "titlu": "MApN: Țintă aeriană detectată în Ucraina și avioane F-16 ridicate la sol",
+    "rezumat": "Ministerul Apărării Naționale a anunțat detectarea unei ținte în apropierea graniței și a emis avertizări RO-Alert în trei județe. Piloții avioanelor F-16 trimise în misiune au raportat ulterior prezența unui posibil balon meteorologic.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/mapn-tinta-aeriana-detectata-36-kilometri-nord-sighetu-marmatiei-spatiul-aerian-ucrainean-mesaje-alert-transmise-judetele-maramures-bistrita-nasaud-cluj-pilotii-aeronavele-f-16-au-raportat-posibil-1922403715002026122023057567",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23057567/1/mapn1.jpg?width=640",
+    "data": "2026-12-15T18:52:16Z"
+  },
+  {
+    "titlu": "Victorie pentru naționala de handbal feminin a României la Campionatul European",
+    "rezumat": "Reprezentativa feminine a României a încheiat cu succes parcursul din grupele principale ale Campionatului European. „Tricolorele” s-au impus în fața Spaniei cu scorul de 32-30, într-o partidă disputată la Cluj-Napoca.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92777/romania-a-incheiat-cu-o-victorie-participarea-la-campionatul-european-de-handbal-feminin",
+    "imagine": "https://storage.moldova1.md/images/a9a432ac-7610-4807-8896-75aa0e651be2.jpg",
+    "data": "2026-12-15T18:52:16Z"
+  },
+  {
     "titlu": "Brazilia plânge dispariția liderului indigen și activistului Raoni",
     "rezumat": "Liderul indigen și activistul pentru protejarea Amazonului, Raoni, a încetat din viață la vârsta de 94 de ani. Comunitățile locale și locuitorii din Brasília au adus un omagiu celui considerat un pilon al patrimoniului cultural.",
     "sursa": "Euronews Green",
@@ -6199,104 +6298,5 @@
     "link": "https://realitatea.md/unim-generatii-moldindcon-bank-sarbatoreste-35-de-ani-cu-o-noua-identitate",
     "imagine": "https://realitatea.md/wp-content/uploads/2026/12/principala.png",
     "data": "2026-12-15T09:42:52Z"
-  },
-  {
-    "titlu": "HP extinde integrarea inteligenței artificiale în mediul de lucru",
-    "rezumat": "Prin noile soluții „Advanced Compute”, compania HP își propune să ajute organizațiile să adopte și să scaleze tehnologiile bazate pe AI. Demersul face parte din strategia prezentată în cadrul evenimentului HP Amplify 2026.",
-    "sursa": "Zona IT",
-    "regiune": "RO",
-    "link": "https://zonait.ro/hp-amplify-2026-hp-integreaza-ai-in-mediul-de-lucru",
-    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/Laptop-HP-ZBook-Ultra-G3a-14.jpg",
-    "data": "2026-12-15T09:42:52Z"
-  },
-  {
-    "titlu": "Columbia a rupt relațiile diplomatice cu Cuba și Nicaragua",
-    "rezumat": "Președintele columbian a anunțat ruperea relațiilor cu Cuba și Nicaragua, numindu-le regimuri autoritare. Personalul diplomatic din cele două țări a primit termen 24 de ore să părăsească statul.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/c9b7fc6bde623832/columbia-a-rupt-relatiile-cu-doua-tari-si-le-a-dat-24-de-ore-sa-si-retraga-toti-diplomatii.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261215111224/0619af17ec106b3488847dec56a6dc4863ed7e7a68a60b39947fca22e84a6186.png",
-    "data": "2026-12-15T09:32:37Z"
-  },
-  {
-    "titlu": "Ministrul Educației pune accent pe excelență și echitate",
-    "rezumat": "Ministrul Educației a declarat la premiere că sistemul trebuie clădit pe excelență și echitate. El a subliniat disparitățile majore din societate și importanța susținerii performanței.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/edu-news/sorin-costreie-educatia-asezata-doi-piloni-excelenta-echitate-speram-romania-merge-acest-drum-performantei-traim-doua-romanii-copii-au-avut-sustinerea-necesara-s-au-pierdut-drum-1922401615182026121123056272",
-    "imagine": "https://i0.1616.ro/media/2/2701/40846/23056272/1/edu1.png?width=640",
-    "data": "2026-12-15T09:32:37Z"
-  },
-  {
-    "titlu": "Salvamontiștii avertizează asupra pericolelor traseelor montane generate de AI",
-    "rezumat": "Tot mai mulți turiști își planifică drumețiile pe munte folosind instrumente bazate pe inteligență artificială. Salvamontiștii trag un semnal de alarmă privind riscurile ascunse ale acestor rute.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/inteligenta-artificiala/pericolul-ascuns-din-spatele-traseelor-montane-generate-de-inteligenta-artificiala-salvamontistii-trag-un-semnal-de-alarma-19291406",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/11/12856.jpg",
-    "data": "2026-12-15T09:32:37Z"
-  },
-  {
-    "titlu": "Iranul amenință navele SUA și anunță începerea blocadei",
-    "rezumat": "Un oficial iranian a declarat că forțele armate au primit ordin să acționeze și vor lovi bazele americane implicate în atacuri. Între timp, CENTCOM a redirecționat numeroase nave comerciale.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/44/78/1200x675_cmsv2_65007b4d-aeb2-5acf-81f1-a6a32e40779d-10034478.jpg",
-    "data": "2026-12-15T09:32:37Z"
-  },
-  {
-    "titlu": "Două ipoteze privind incendiul de la depozitul din Chișinău",
-    "rezumat": "IGSU a anunțat principalele două cauze luate în calcul pentru incendiul de pe stradela Studenților. Este vorba despre un scurtcircuit sau despre imprudență în timpul fumatului.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/e410a777f81a3885/expertii-igsu-au-doua-versiuni-privind-incendiul-de-la-depozitul-de-pe-stradela-studentilor.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261215101248/09627702-d7fe-456b-9fff-401c69ea9410.jpg",
-    "data": "2026-12-15T09:32:37Z"
-  },
-  {
-    "titlu": "Prezență de marcă la finala câștigată de Răzvan Lucescu",
-    "rezumat": "Cupa Qatarului, cucerită de Al-Sadd Doha după 2-0 cu Al-Rayyan, a avut un oaspete de seamă în tribune. Cel mai important om din fotbalul mondial a asistat la partidă.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/ce-onoare-pentru-lucescu-cel-mai-puternic-om-din-fotbalul-mondial-in-tribune-la-finala-castigata-de-razvan.html",
-    "imagine": "https://www.sport.ro/img/2026/12/15/092425/deschidere-lucescu.jpg?fm=jpg&q=80&fit=crop&crop=675%2C380%2C0%2C0&w=1280",
-    "data": "2026-12-15T09:32:37Z"
-  },
-  {
-    "titlu": "Bărbatul care și-a ucis partenera și a transportat-o în portbagaj și-a recunoscut fapta",
-    "rezumat": "Suspectul în vârstă de 38 de ani a fost arestat preventiv pentru omor, mobilul fiind gelozia. Acesta a dus trupul victimei la spitalul din Slatina după agresiune.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/femeie-ucisa/transportata-portbagaj-slatina-barbat-arest-2053750",
-    "imagine": "https://s2.ziareromania.ro/?mmid=ab78856b41638dc2e5",
-    "data": "2026-12-15T09:32:37Z"
-  },
-  {
-    "titlu": "NASA stabilește reguli clare pentru utilizarea mărcii sale",
-    "rezumat": "Agenția spațială americană a implementat ghiduri specifice pentru folosirea brandului, a produselor cu însemne oficiale și a materialelor media. Măsura are rolul de a asigura o utilizare corectă a imaginii instituției.",
-    "sursa": "NASA News",
-    "regiune": "INT",
-    "link": "https://www.nasa.gov/nasa-brand-center",
-    "imagine": "https://www.nasa.gov/wp-content/uploads/2023/07/lrc-2016-h1-p-meatball-092805.jpg",
-    "data": "2026-12-15T09:32:37Z"
-  },
-  {
-    "titlu": "Cât cheltuiesc europenii lunar pe produse alimentare",
-    "rezumat": "Locuitorii Europei alocă în medie 238 de euro pe lună pentru mâncare și băuturi nealcoolice. Sumele variază semnificativ de la un stat la altul, de la 150 de euro în Turcia până la 348 de euro în Elveția.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/mancarea-inghite-bugetele-europenilor-unde-oamenii-cheltuiesc-aproape-o-treime-din-bani-doar-pe-alimente",
-    "imagine": "https://bani.md/wp-content/uploads/2022/03/alimente-4.jpg",
-    "data": "2026-12-15T09:32:37Z"
-  },
-  {
-    "titlu": "Japonia și-a desemnat cuvântul anului în cadrul unui eveniment",
-    "rezumat": "Termenul ales reflectă un an marcat de fenomene meteo distructive, scumpiri și atacuri cibernetice. De asemenea, acesta amintește de destrămarea unei celebre formații pop.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/asia/japan/japan-word-of-the-year-arashi-typhoon-b3102832.html",
-    "imagine": "https://static.independent.co.uk/2026/12/15/8/51/Screenshot-2026-12-15-140815.png?trim=0,13,0,95&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-15T09:32:37Z"
   }
 ]
