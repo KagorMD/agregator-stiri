@@ -1,5 +1,131 @@
 [
   {
+    "titlu": "Salariul minim din Moldova ar trebui să fie mai mare",
+    "rezumat": "Deși salariul minim va crește la 7.000 de lei din 2027, experții spun că acesta este prea mic. Valoarea ar trebui să ajungă la 9.400 de lei pentru a se alinia standardelor europene.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/salariul-minim-de-7000-de-lei-prea-mic-pentru-standardele-europene-cat-ar-trebui-sa-primeasca-moldovenii",
+    "imagine": "https://bani.md/wp-content/uploads/2021/11/lei-moldovenesti-1.jpg",
+    "data": "2026-12-15T09:02:14Z"
+  },
+  {
+    "titlu": "Cea mai mică structură din univers ar putea fi o gaură neagră",
+    "rezumat": "Definirea celui mai mic obiect din univers este dificilă, însă analizele sugerează că acesta ar putea fi o gaură neagră. Specialiștii continuă să dezbată această ipoteză fascinantă.",
+    "sursa": "New Scientist",
+    "regiune": "INT",
+    "link": "https://www.newscientist.com/article/2604035-the-smallest-thing-in-the-universe-could-be-a-black-hole",
+    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323724219.jpg",
+    "data": "2026-12-15T09:02:14Z"
+  },
+  {
+    "titlu": "Roboții cu inteligență artificială ajung în fabrici",
+    "rezumat": "Sistemele robotizate dezvoltate de TARSBOT și Aptiv sunt integrate în liniile de producție reale. Această tehnologie marchează trecerea inteligenței artificiale corporale de la teste la mediul industrial.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+    "imagine": "https://spectrum.ieee.org/media-library/humanoid-robots-with-multi-jointed-arms-assembling-components-in-a-high-tech-factory.png?id=68721547&width=1200&height=600&coordinates=0%2C106%2C0%2C107",
+    "data": "2026-12-15T09:02:14Z"
+  },
+  {
+    "titlu": "Două ipoteze privind incendiul devastator din Chișinău",
+    "rezumat": "Inspectoratul General pentru Situații de Urgență investighează două cauze probabile pentru incendiul de pe stradela Studenților. Este vorba despre un scurtcircuit electric și despre neglijență în timpul fumatului.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/incendiul-de-proportii-de-pe-stradela-studentilor-igsu-examineaza-doua-versiuni-privind-izbucnirea-focului",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797321384331-ut0dpeboj0a.jpg",
+    "data": "2026-12-15T09:02:14Z"
+  },
+  {
+    "titlu": "Alegerea unui brad natural de Crăciun protejează natura",
+    "rezumat": "Un brad natural provenit din pepiniere locale este mai ecologic decât unul artificial nou. Totuși, reutilizarea unui brad sintetic timp de peste un deceniu poate reduce impactul asupra mediului.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92696/brazii-de-craciun-cum-poate-fi-evitata-risipa-si-de-ce-un-brad-natural-poate-fi-o-alegere-mai-prietenoasa-cu-mediul",
+    "imagine": "https://storage.moldova1.md/images/b20c2208-6768-48e6-88c4-c423123418da.jpg",
+    "data": "2026-12-15T09:02:14Z"
+  },
+  {
+    "titlu": "Ultimul omagiu adus regizoarei Elisabeta Bostan",
+    "rezumat": "Cei care vor să o conducă pe ultimul drum pe regizoarea Elisabeta Bostan o pot face la Capela Cimitirului Bellu. Înmormântarea va avea loc miercuri, conform anunțului oficial.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/unatc-ultim-omagiu-adus-regizoarei-elisabeta-bostan-de-marti-la-capela-cimitirului-bellu-inmormantarea-are-loc-miercuri-4080149",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
+    "data": "2026-12-15T09:02:14Z"
+  },
+  {
+    "titlu": "BNR aplică reguli excepționale pentru ratele ROBID și ROBOR",
+    "rezumat": "Banca Națională a României a anunțat aplicarea unei metodologii speciale pentru calcularea ratelor de referință. Noile reglementări sunt valabile începând cu 15 decembrie 2026.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/mugur-isaerescu-decide-acum-ce-dobanda-platesti-la-credit-bnr-calculeaza-ratele-de-referinta-robid-si-robor-potrivit-metodologiei-aplicabile-in-situatii-exceptionale_1004964.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/08/euro-romania-bani-isarescu-67898765.jpg",
+    "data": "2026-12-15T09:02:14Z"
+  },
+  {
+    "titlu": "Venezuela eliberează sute de deținuți politici",
+    "rezumat": "Președintele interimar al Venezuelei a semnat un decret de grațiere pentru mai mulți deținuți. Măsura vine în contextul presiunilor internaționale pentru relaxarea sancțiunilor.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/15/venezuela-pardons-1200-as-kallas-pushes-for-sanctions-relief",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/48/02/1200x675_cmsv2_2cabf76f-5036-5c40-b672-48e8bfac0441-10034802.jpg",
+    "data": "2026-12-15T09:02:14Z"
+  },
+  {
+    "titlu": "Critici la adresa lui Trump pentru summitul G20 de la Miami",
+    "rezumat": "Donald Trump este acuzat de conflict de interese după ce a decis să găzduiască summitul G20 la propriul său resort de lux. Evenimentul a stârnit controverse privind costurile ridicate.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/68a5d3e750a398fc/trump-atacat-pentru-decizia-absurda-de-a-gazdui-summitul-g20-la-clubul-sau-din-miami-cat-costa-camerele-si-cat-platesc-jurnalistii-pe-o-apa-minerala.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261215101256/2757e3b106166aae70066450d06d2a7dbd71ae978faf0987605e8dc8861b7bbd.png",
+    "data": "2026-12-15T09:02:14Z"
+  },
+  {
+    "titlu": "Postul CNews, amendat aspru pentru propagandă rusă",
+    "rezumat": "Autoritatea franceză de reglementare a sancționat televiziunea CNews cu 400.000 de euro. Postul a fost găsit vinovat de difuzarea de conținut pro-rus referitor la războiul din Ucraina.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/componente-pc/amenda-record-de-400-000-de-euro-pentru-postul-francez-cnews-sanctionat-pentru-difuzarea-propagandei-ruse-despre-razboiul-din-ucraina-19291440",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/2149719012.jpg",
+    "data": "2026-12-15T09:02:14Z"
+  },
+  {
+    "titlu": "Facturile la energie ar putea crește de la 1 ianuarie",
+    "rezumat": "Locuitorii s-ar putea confrunta cu scumpiri de până la 5% la energie la începutul anului viitor. Majorarea este determinată de creșterea tarifelor de distribuție aprobate de ANRE.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/majorare-facturi-energie-2027-tarife-distributie-anre-21091054",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/cu-cat-ar-putea-sa-se-majoreze-facturile-la-energie-la-inceputul-lui-2027-noile-tarife-de-distributie-ar-urma-sa-fie-aprobate-de-anre2-scaled.jpg",
+    "data": "2026-12-15T09:02:14Z"
+  },
+  {
+    "titlu": "Un cunoscut fotbalist se transferă la U Cluj",
+    "rezumat": "Un important jucător al naționalei își va continua cariera la U Cluj începând din ianuarie 2027. Schimbarea vine pe fondul unor regrete legate de revenirea anterioară în campionatul intern.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/atacantul-de-top-regreta-ca-s-a-intors-la-fcsb-avertizeaza-lui-stanciu-ii-va-fi-mai-greu-in-romania.html",
+    "imagine": "https://www.sport.ro/img/2026/12/15/085243/stanciu-keseru-imago1007222875h.jpg?fm=jpg&q=80&fit=crop&crop=1711%2C963%2C0%2C75&w=1280",
+    "data": "2026-12-15T09:02:14Z"
+  },
+  {
+    "titlu": "Standard wireless nou pentru dispozitive inteligente",
+    "rezumat": "Thread Group a anunțat un nou protocol de comunicație de joasă frecvență numit Tweed. Ac Acesta va oferi o rază de acțiune extinsă și o mai bună penetrare prin obstacole.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1056131/tweed-is-a-new-sub-ghz-protocol-from-the-makers-of-thread",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-6.27.54-PM.png?quality=90&strip=all&crop=0,4.1884816753927,100,91.623036649215",
+    "data": "2026-12-15T09:02:14Z"
+  },
+  {
+    "titlu": "Microbuz școlar răsturnat la Comrat",
+    "rezumat": "Un microbuz care transporta 21 de copii a ieșit de pe carosabil și s-a răsturnat. O fetiță de opt ani a fost rănită și transportată de urgență la spital.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/eccb17c7e43d4829/accident-la-comrat-s-a-rasturnat-un-microbuz-cu-21-de-copii-foto.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261215101232/b609f646-dc54-4b22-bebc-da99ba3a21b2.jpg",
+    "data": "2026-12-15T09:02:14Z"
+  },
+  {
     "titlu": "Maia Sandu a retras cetățenia moldovenească a 41 de persoane",
     "rezumat": "Președinta Republicii Moldova a semnat decretele privind retragerea cetățeniei pentru 41 de persoane care activează în structurile militare și de securitate din Transnistria.",
     "sursa": "Point.md",
@@ -6172,131 +6298,5 @@
     "link": "https://www.euronews.com/2026/12/14/un-der-pressure-david-bowie-to-be-honoured-by-united-nations-on-80th-birthday",
     "imagine": "https://images.euronews.com/articles/stories/10/03/40/46/1200x675_cmsv2_7f989f8a-637d-5449-9b1b-fe5e2a918840-10034046.jpg",
     "data": "2026-12-14T15:02:33Z"
-  },
-  {
-    "titlu": "Nicoleta Pauliuc îi cere lui Ilie Bolojan organizarea de alegeri interne",
-    "rezumat": "Nicoleta Pauliuc i-a solicitat liderului liberal Ilie Bolojan să deblocheze organizarea de alegeri în cadrul Organizației Femeilor Liberale. Aceasta cere ca femeile din partid să își poată decide singure noua conducere.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/nicoleta-pauliuc-ii-cere-lui-ilie-bolojan-sa-organizeze-alegeri-in-organizatia-femeilor-liberale-lasati-le-sa-decida-singure-cine-le-conduce-21090418",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/05/nicoleta-pauliuc-mesaj-similar-cu-cel-al-lui-catalin-predoiu-pnl-trebuie-sa-ramana-parte-a-unei-guvernari-pro-europene-scaled.jpg",
-    "data": "2026-12-14T15:02:33Z"
-  },
-  {
-    "titlu": "Expert în biologie structurală: Provocările inteligenței artificiale în știință",
-    "rezumat": "Cercetătorul Mohammed AlQuraishi vorbește despre impactul revoluției AI asupra biologiei structurale. Acesta analizează direcțiile actuale ale cercetării și modul în care se face știința în era digitală modernă.",
-    "sursa": "Quanta Magazine",
-    "regiune": "INT",
-    "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214",
-    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Social.jpg",
-    "data": "2026-12-14T15:02:33Z"
-  },
-  {
-    "titlu": "Strategii de reintegrare și rolul Fondului de convergență pentru Tiraspol",
-    "rezumat": "Analiză privind instrumentele diplomatice și economice pe care Chișinăul le are la dispoziție pentru reintegrarea regiunii transnenistrene. Contextul politic actual subliniază importanța noilor măsuri de sprijin economic.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/fondul-de-convergenta-si-schimbarile-de-la-tiraspol-ce-instrumente-are-chisinaul-pentru-reintegrare",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x675x2/large/6b1ff79cf368f_title_card.webp",
-    "data": "2026-12-14T15:02:33Z"
-  },
-  {
-    "titlu": "Rezerva Federală din St. Louis anticipează noi majorări ale dobânzilor",
-    "rezumat": "Oficialul Fed Alberto Musalem susține că banca centrală trebuie să continue ajustarea politicii monetare. Măsura vine în contextul menținerii unei strategii prudente de control al inflației.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/musalem-st-louis-fed-rate-hikes-spring-121426",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/alberto-musalem-president-of-the-federal-reserve-bank-121426.jpg",
-    "data": "2026-12-14T15:02:33Z"
-  },
-  {
-    "titlu": "First Love, un sintetizator inedit și plin de farmec",
-    "rezumat": "Primul instrument muzical lansat de Love Synthesizers atrage atenția prin designul său simpatic și neconvențional. Dispozitivul oferă o experiență sonoră unică, ieșită din tiparele obișnuite.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Love-Synth-First-Love-55.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-14T15:02:33Z"
-  },
-  {
-    "titlu": "Cristiano Ronaldo Jr, ofertat de Al-Nassr pe o sumă uriașă",
-    "rezumat": "Clubul saudit Al-Nassr vrea să îi ofere lui Cristiano Ronaldo Junior, în vârstă de 16 ani, un contract pe trei sezoane. Acesta ar putea încasa un salariu de aproape un milion de euro pe an, antrenându-se deja alături de seniori.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/f8dd9f0b9c58f81f/cristiano-ronaldo-jr-ofertat-pentru-o-suma-colosala-ce-salariul-ar-urma-sa-aiba-fiul-lui-cr7-la-doar-16-ani.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261214161252/fa4913967472616eb5b26ded017b9bfff048ad779b4200a71d6bff1cd444dc09.png",
-    "data": "2026-12-14T15:02:33Z"
-  },
-  {
-    "titlu": "PNL a exclus 11 deputați din grupul parlamentar pentru op Poziție contrară",
-    "rezumat": "Conducerea PNL a decis excluderea a 11 deputați, printre care Alina Gorghiu, Lucian Bode și Ionuț Stroe, din cauza unor poziții contrare liniei partidului. Conducerea formațiunii susține că măsura este pe deplin justificată.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/update-pnl-exclus-grupul-parlamentar-11-deputati-printre-alina-gorghiu-lucian-bode-ionut-stroe-pozitii-contrare-partidului-ionel-bogdan-cei-spun-decizia-e-abuziva-n-au-spuna-vor-decizie-similara-1922401014002026121523054566",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23054566/1/618702079-1419428979534322-5037798890212834261-n.jpg?width=640",
-    "data": "2026-12-14T15:02:33Z"
-  },
-  {
-    "titlu": "Ce camere să eviți și pe care să le alegi pe un vas de croazieră",
-    "rezumat": "Un pasager experimentat sfătuiește turiștii să evite cabinele amplasate în prova vasului și cele garantate de companie. Cea mai bună alegere rămân camerele situate în zona mediană a navei.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/best-cruise-rooms-to-book-worst-cabins-avoid-frequent-cruiser-2026-12",
-    "imagine": "https://i.insider.com/6b1ffecac75b31e9e328c004?width=1200&format=jpeg",
-    "data": "2026-12-14T15:02:33Z"
-  },
-  {
-    "titlu": "Atacul cibernetic din octombrie asupra instituțiilor din Moldova, pus pe seama Rusiei",
-    "rezumat": "Experții în securitate avertizează că atacul cibernetic recent asupra sistemelor guvernamentale face parte dintr-o campanie de destabilizare. În spatele operațiunii s-ar afla grupări de hackeri cu legături în Rusia.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92661/urme-rusesti-in-atacul-cibernetic-din-octombrie-experti-scopul-este-destabilizarea-republicii-moldova",
-    "imagine": "https://storage.moldova1.md/images/ac2dbee7-552d-4d77-8065-603cf5efbc77.jpg",
-    "data": "2026-12-14T15:02:33Z"
-  },
-  {
-    "titlu": "Unsprezece parlamentari PNL, excluși din grupul din Camera Deputaților",
-    "rezumat": "Mai mulți parlamentari liberali, printre care Alina Gorghiu și Ionuț Stroe, au fost excluși din grupul parlamentar al partidului. Decizia a fost luată în urma unor neînțelegeri legate de strategia politică a formațiunii.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/11-parlamentari-pnl-au-fost-exclusi-din-grupul-partidului-de-la-camera-deputatilor-printre-ei-alina-gorghiu-si-lucian-bode_1004725.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/bode-ciolacu_73a14654ae.jpg",
-    "data": "2026-12-14T15:02:33Z"
-  },
-  {
-    "titlu": "TPBI testează urcarea exclusivă pe ușa din față în autobuze",
-    "rezumat": "Asociația de Transport București-Ilfov testează pe o linie unică un nou sistem de acces în mijloacele de transport. Proiectul-pilot ar putea fi extins în rețeaua publică începând cu anul 2027.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/schimbari-la-transportul-in-comun-in-2027-urcarea-in-autobuzele-din-bucuresti-si",
-    "imagine": "https://www.datocms-assets.com/43475/1700833046-autobuz-stb.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-14T15:02:33Z"
-  },
-  {
-    "titlu": "Adriano Galliani, noul președinte al Federației Italiene de Fotbal",
-    "rezumat": "La 82 de ani, Adriano Galliani a fost ales cu majoritate de voturi la conducerea fotbalului italian. Acesta l-a învins în cursa pentru președinție pe contracandidatul său, Giovanni Malago.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/fotbalul-din-italia-are-un-nou-sef-de-82-de-ani-a-facut-deja-prima-victima-4661565",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxNCUyRjMxMjYzMzRfMzEyNjMzNF9w/cm9maW1lZGlhLTExNjAwOTMzMDguanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/NjAyNTU5ZmVjODU2ZDc0NTFlNWU3N2FjYTRiYWM5N2Y=.thumb.jpg",
-    "data": "2026-12-14T15:02:33Z"
-  },
-  {
-    "titlu": "Peste 75% dintre beneficiarii de compensații din Moldova primesc suma maximă",
-    "rezumat": "Aproximativ 617.000 de gospodării din Republica Moldova au obținut dreptul la ajutor pentru resursele energetice în noiembrie. Pentru marea majoritate a acestora a fost aprobat nivelul maxim de compensare.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/social/in-moldova-la-peste-75-dintre-beneficiarii-compensatiilor-a-fost-stabilita-suma-maxima",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/0cb504a9ec5e1b3191e36b80bbb2f093.jpg",
-    "data": "2026-12-14T15:02:33Z"
-  },
-  {
-    "titlu": "Inteligența Artificială ar putea revoluționa tratarea bolilor rare",
-    "rezumat": "CEO-ul Anthropic a declarat că modelul Claude este utilizat deja pentru analiza genomului și cercetare farmaceutică. Tehnologia promite să accelereze descoperirea unor tratamente noi și repoziționarea medicamentelor existente.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/anthropic-amodei-ai-cure-disease-rare-disease-research-121426",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/anthropic-dario-amodei.jpg",
-    "data": "2026-12-14T14:52:27Z"
   }
 ]
