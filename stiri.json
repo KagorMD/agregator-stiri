@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Vreme mai caldă de Crăciun și Revelion, dar cu ploi în vest și sud",
+    "rezumat": "Meteorologii anunță temperaturi peste media perioadei în toată țara, atât de Crăciun, cât și de Revelion. În vestul și sudul țării, precipitațiile vor depăși valorile normale.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/temperaturile-vor-fi-mai-ridicate-decat-cele-normale-in-toata-tara-in-saptamana-craciunului-dar-si-de-revelion-precipitatii-excedentare-in-vestul-si-sudul-tarii-in-perioada-craciunului-1922400015592026120823055905",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23055905/1/captura-de-ecran-2026-01-12-124454.png?width=640",
+    "data": "2026-12-15T06:12:25Z"
+  },
+  {
+    "titlu": "Cum ar putea folosi Vladimir Putin criticile recente pentru a crește presiunea asupra Marii Britanii",
+    "rezumat": "Confruntarea liderului rus la summitul G20 a fost prezentată drept o demonstrație de forță. Totuși, umilirea publică l-ar putea determina pe Putin să riposteze și să intensifice presiunile asupra Londrei.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/andy-burnham-putin-g20-russia-uk-b3102597.html",
+    "imagine": "https://static.independent.co.uk/2026/12/01/16/34/putin-and-burnham-split.jpeg?trim=0,1,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-15T06:12:25Z"
+  },
+  {
+    "titlu": "Atacuri israeliene asupra infrastructurii subterane Hezbollah din Liban",
+    "rezumat": "Armata israeliană a lovit mai multe situri subterane din Liban folosite de Hezbollah pentru depozitarea armelor. Una dintre locații se afla într-o zonă civilă.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/israelul-anunta-ca-a-lovit-tinte-ale-infrastructurii-hezbollah-din-liban_1004877.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/06/f-16-israel-5789457575.jpg",
+    "data": "2026-12-15T06:12:25Z"
+  },
+  {
+    "titlu": "Guvernul pregătește majorarea pensiilor cu 7,3% din 2027",
+    "rezumat": "Executivul a renunțat la propunerea de a acorda o sumă fixă pensionarilor. În schimb, s-a decis o creștere a pensiilor cu 7,3% începând de la 1 ianuarie 2027.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/economic/guvernul-renunta-la-varianta-celor-125-de-lei-pentru-fiecare-pensionar-cu-cat-vor-creste-pensiile-675601.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F15%2F675601%2Fportofel-401edd0c.jpg&w=1200&h=630&c=1",
+    "data": "2026-12-15T06:12:25Z"
+  },
+  {
+    "titlu": "Președintele Nicușor Dan, vizită neașteptată la două licee din Caracal",
+    "rezumat": "Șeful statului a vizitat două unități de învățământ pentru a înțelege problemele reale din sistem. El a subliniat că educația performantă are nevoie de profesori motivați și respectați.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/presedintele-nicusor-dan-dupa-vizitele-in-doua-licee-din-caracal-am-vrut-sa-inteleg-mai-bine-ce-se-intampla-in-scoli-dincolo-de-statistici-si-rapoarte-nu-putem-construi-o-educatie-performanta-far",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/nicusor-dan-caracal-1.jpeg",
+    "data": "2026-12-15T06:12:25Z"
+  },
+  {
+    "titlu": "Metoda bizară folosită de chinezi pentru a face baie în hoteluri",
+    "rezumat": "Un turist român a rămas surprins să vadă că în camerele de hotel din China trebuie să folosească o folie de plastic specială pentru a face baie în cadă.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/cum-fac-chinezii-baie-in-cazile-din-camerele-de-hotel-un-turist-roman-a-ramas-fara-cuvinte-mi-au-dat-o-punga-21090883",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/2-main-13.jpg",
+    "data": "2026-12-15T06:12:25Z"
+  },
+  {
+    "titlu": "Noi dispute la Curtea de Apel privind probele din dosarul lui Vladimir Plahotniuc",
+    "rezumat": "Magistrații analizează autenticitatea probelor în cazul condamnării lui Vladimir Plahotniuc la 19 ani de închisoare. Se dorește audierea acestuia direct în sala de judecată.",
+    "sursa": "Point.md",
+    "regiune": "MD",
+    "link": "https://point.md/ro/noutati/politica/plahotniuc-pe-care-vor-sa-l-audieze-in-sala-de-judecata-pe-fondul-disputelor-privind-autenticitatea-probelor",
+    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/c30c83a2dc900fe75f2caa4f67a25bba.jpg",
+    "data": "2026-12-15T06:12:25Z"
+  },
+  {
     "titlu": "Rusia anunță una dintre cele mai mari scumpiri ale gazelor",
     "rezumat": "Guvernul rus a aprobat o majorare de peste 10% a prețurilor angro la gazele naturale, aplicabilă din iulie 2027. Aceasta reprezintă a doua cea mai mare scumpire unică din ultimul deceniu.",
     "sursa": "Moldova 1 (TRM)",
@@ -6235,68 +6298,5 @@
     "link": "https://www.jurnal.md/ro/news/b9d5b2e4b5e3f9e6/update-tanara-de-24-de-ani-gasita-cu-multiple-traumatisme-langa-un-bloc-din-chisinau-a-decedat-la-spital.html",
     "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261214121248/617fd3a8-97cf-4244-b2d6-188daafdbb74.jpg",
     "data": "2026-12-14T12:42:37Z"
-  },
-  {
-    "titlu": "Impactul exploziei de la uzina sârbă asupra industriei europene de apărare",
-    "rezumat": "Catastrofa de la uzina Prva Iskra din Serbia amenință lanțul de aprovizionare cu armament în Europa. Producția de TNT era destinată exportului, iar clienții sunt nevoiți să caute alternative.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/economic/explozia-din-serbia-cine-va-profita-de-pe-urma-disparitiei-fabricii-sarbe-23859548",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/09/design-fara-titlu-31.png",
-    "data": "2026-12-14T12:42:37Z"
-  },
-  {
-    "titlu": "Explozii continue la fabrica de explozibili Prva Iskra din Serbia",
-    "rezumat": "Echipele de intervenție întâmpină dificultăți majore în accesarea sitului fabricii din cauza exploziilor repetate. Uzina este cunoscută pentru producția de TNT și substanțe de înaltă explozie.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/14/ongoing-detonations-hinder-emergency-access-to-serbia-explosives-factory-blast-site",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/38/41/1200x675_cmsv2_39b4a32d-4da3-5e53-820d-800a3a1bd578-10033841.jpg",
-    "data": "2026-12-14T12:42:37Z"
-  },
-  {
-    "titlu": "Propunerea Moscovei pentru un fond comun ruso-american de reconstrucție a Ucrainei",
-    "rezumat": "Un reprezentant rus a propus crearea unui fond comun cu SUA pentru reconstrucția Ucrainei post-conflict. Ideea a fost exprimată în cadrul unei conferințe a investitorilor din Miami.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/o-noua-propunere-cinica-din-partea-rusiei-fond-comun-cu-sua-pentru-reconstructia-ucrainei-dupa-razboi",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797251480849-91k2mkzh61.jpg",
-    "data": "2026-12-14T12:42:37Z"
-  },
-  {
-    "titlu": "Pană majoră Microsoft: zboruri anulate și aplicații Meta oprite",
-    "rezumat": "Compania aeriană IndiGo a anulat peste 12% din zborurile programate din cauza unei pene majore în sistemul Microsoft Azure. Totodată, gigantul Meta s-a confruntat cu o problemă tehnică internă care a perturbat temporar serviciile sale.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/microsoft-azure-outage-indigo-flights-meta-apps-121426",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2276491742.jpg",
-    "data": "2026-12-14T12:32:39Z"
-  },
-  {
-    "titlu": "Cum s-au transformat iernile în Chișinău de-a lungul timpului",
-    "rezumat": "Un fotoreportaj analizează contrastul dintre iernile bogate în zăpadă de altădată și iernile recente din Chișinău, marcate de lipsa precipitațiilor solide. Materialul surprinde schimbările climatice vizibile în peisajul urban al capitalei.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/14/fotoreportaj-zapada-in-chisinau-vs-capitala-fara-omat-cum-s-au-schimbat-iernile-in-oras/293990",
-    "imagine": "https://api.tv8.md/v2/jpeg?path=2025%2F12%2F16%2F2175cda6-74bb-4eb8-94b4-22086fca948a_SMM17.webp&width=1200&height=630",
-    "data": "2026-12-14T12:32:39Z"
-  },
-  {
-    "titlu": "Moldindconbank marchează 35 de ani printr-o nouă identitate vizuală",
-    "rezumat": "Cu ocazia aniversării a 35 de ani de activitate pe piața financiară, instituția bancară și-a reînnoit identitatea vizuală. Banca continuă să ofere clienților servicii moderne și actualizări constante privind activitatea sa economică.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/la-35-de-ani-de-activitate-o-noua-identitate-vizuala-pentru-moldindconbank",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x675x2/large/cfb652b5bea26d007fc371d4fd71174e.webp",
-    "data": "2026-12-14T12:32:39Z"
-  },
-  {
-    "titlu": "Doi bărbați, reținuți în Republica Moldova pentru trafic de droguri",
-    "rezumat": "Doi suspecți cu vârstele de 31 și 53 de ani au fost plasați în arest preventiv pentru 30 de zile, fiind acuzați de contrabandă și vânzare de droguri sintetice. În urma perchezițiilor, oamenii legii au confiscat aproximativ două kilograme de substanțe interzise.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/social/trafic-de-droguri-in-mai-multe-orase-din-moldova-doi-barbati-retinuti-de-politisti",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/706277b42b18709735f837dd136f996b.jpg",
-    "data": "2026-12-14T12:32:39Z"
   }
 ]
