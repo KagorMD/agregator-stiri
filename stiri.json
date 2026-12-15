@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Actualități economice și știri de ultimă oră din presă",
+    "rezumat": "Bursa.ro oferă acces la informații în timp real din domenii precum economia, politica, tehnologia și sănătatea. Platforma pune la dispoziție relatări riguroase și știri verificate din surse sigure.",
+    "sursa": "Bursa.ro",
+    "regiune": "RO",
+    "link": "https://www.bursa.ro/comunicate-de-presa",
+    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
+    "data": "2026-12-15T11:12:20Z"
+  },
+  {
+    "titlu": "Escrocherie bancară la Bălți: O tânără a rămas cu un credit de 276 mii lei",
+    "rezumat": "O tânără din Bălți a fost păcălită de indivizi care s-au dat drept angajați ai instituțiilor statului și ai Moldtelecom. Victima a contractat un credit considerabil sub pretextul unor proceduri de securitate fictive.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/escrocherie-telefonica-la-balti-o-tanara-convinsa-de-falsi-angajati-ai-moldtelecom-politiei-si-sis-sa-contracteze-un-credit-de-aproape-276-de-mii-de-lei",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797331663302-4u3nbh3cjfe.jpg",
+    "data": "2026-12-15T11:12:20Z"
+  },
+  {
+    "titlu": "Igor Dodon critică dur retragerea cetățeniei moldovenești pentru 41 de persoane",
+    "rezumat": "Fostul președinte Igor Dodon a comparat decizia Maiei Sandu de a retrage cetățenia moldovenească a 41 de persoane cu practicile staliniste. Liderul PSRM a acuzat-o pe șefa statului de un comportament autoritar și arbitrar.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/fdc8dceab2b38816/video-se-poarta-ca-un-feudal-igor-dodon-dupa-ce-maia-sandu-a-lasat-fara-cetatenie-41-de-moldoveni-ca-in-perioada-stalinista-cand-diferiti-stucaci-si-nacealnici-faceau-liste.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261215121240/d4d7cb5f95b55308abd35e3a0f5cb8a08eca9f1d04b77846bf2f13c6613f9c72.jpg",
+    "data": "2026-12-15T11:12:20Z"
+  },
+  {
+    "titlu": "Actualizările Windows 11 afectează PC-urile necompatibile",
+    "rezumat": "Utilizatorii care au instalat Windows 11 pe sisteme fără modul TPM se confruntă cu probleme de performanță. Noile actualizări de securitate de la Microsoft încetinesc semnificativ funcționarea acestor calculatoare.",
+    "sursa": "Zona IT",
+    "regiune": "RO",
+    "link": "https://zonait.ro/windows-11-tpm-2-0",
+    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/Windows-11-bad.jpg",
+    "data": "2026-12-15T11:12:20Z"
+  },
+  {
+    "titlu": "Cheful italian Vincenzo Manicone aduce experiența Michelin la Chișinău",
+    "rezumat": "Pe 18 decembrie, restaurantul DIVA găzduiește o cină gastronomică specială pregătită de Vincenzo Manicone. Acesta este renumit pentru experiența sa în restaurante distinse cu stele Michelin.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/din-bucatariile-cu-stele-michelin-direct-la-restaurantul-diva-cheful-italian-vincenzo-manicone-vine-la-chisinau",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/cover-cina.jpg",
+    "data": "2026-12-15T11:12:20Z"
+  },
+  {
+    "titlu": "Criză de medici oncologi în spitalele raionale din Republica Moldova",
+    "rezumat": "Multe unități medicale din raioane duc lipsă de oncologi, deși cancerul rămâne o cauză majoră de deces. La Rezina, un medic de familie cu experiență preia sarcina de a consulta zeci de pacienți zilnic.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/cancerul-nu-asteapta-dar-nu-toate-spitalele-au-oncologi-la-rezina-un-medic-de-70-de-ani-consulta-pana-la-27-de-pacienti-pe-zi/33920203.html",
+    "imagine": "https://gdb.rferl.org/D825475A-BE03-4799-9843-E2AE661A0524.jpg",
+    "data": "2026-12-15T11:12:20Z"
+  },
+  {
+    "titlu": "Virgil Bălăceanu analizează suspiciunile de sabotaj rusesc la fabrica de muniții din Serbia",
+    "rezumat": "Generalul în rezervă Virgil Bălăceanu sugerează că explozia de la fabrica de explozivi din Baric ar putea fi un act de sabotaj. Ipoteza indică posibila implicare a unor interese rusești în incident.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/de-ce-ar-avea-rusia-interesul-sa-saboteze-o-2579237.html",
+    "imagine": "https://cdn.adh.reperio.news/image-0/0f3c4e61-0e4b-485d-a4d7-e725c306f337/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-15T11:12:20Z"
+  },
+  {
+    "titlu": "Spectral Labs obține 27 milioane dolari pentru dezvoltarea AI în producția industrială",
+    "rezumat": "Startup-ul Spectral Labs a atras o finanțare de 27 de milioane de dolari pentru platforma Quartz. Tehnologia utilizează agenți AI pentru a ajuta inginerii să proiecteze componente fizice complexe, precum piesele de avion.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/spectral-labs-funding-startup-ai-cad-manufacturing-2026-12",
+    "imagine": "https://i.insider.com/6b2007b42c53415359496612?width=1200&format=jpeg",
+    "data": "2026-12-15T11:12:20Z"
+  },
+  {
+    "titlu": "BNR preia calculul ratelor ROBID și ROBOR după blocajul băncilor",
+    "rezumat": "Banca Națională a României va calcula ratele de piață în urma refuzului băncilor de a participa la panelul de fixing. Măsura a fost luată în contextul tensiunilor apărute după Raportul Concurenței.",
+    "sursa": "CursDeGuvernare",
+    "regiune": "RO",
+    "link": "https://cursdeguvernare.ro/bancile-au-refuzat-sa-intre-la-fixing-dupa-raportul-concurentei-piata-monetar-bancara-e-blocata-bnr-va-incepe-sa-calculeze-ratele-robid-si-robor.html",
+    "imagine": "https://cdn.cursdeguvernare.ro/wp-content/uploads/2026/04/bnr-banca-nationala-a-romaniei-bnr-isarescu.png",
+    "data": "2026-12-15T11:12:20Z"
+  },
+  {
+    "titlu": "Spitalul Clinic Județean din Galați introduce sistemul de monitorizare digitală a pacienților",
+    "rezumat": "Cea mai mare unitate medicală din sud-estul țării a implementat un sistem digital pentru informarea în timp real a statusului pacienților. Această dotare modernă îmbunătățește fluxul de comunicare în spital.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/premiera-cel-mai-mare-spital-din-sud-estul-romaniei-dotat-cu-sistem-digital-de-informare-in-timp-real-cu-privire-la-statusul-pacientilor-23860207",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/panou-sp-judetean.jpg",
+    "data": "2026-12-15T11:12:20Z"
+  },
+  {
+    "titlu": "Cozi la oficiile poștale pentru ridicarea compensațiilor de încălzire",
+    "rezumat": "Locuitorii capitalei care nu dețin carduri bancare au format cozi la poștă pentru a-și ridica ajutoarele pentru sezonul rece. Procesul de distribuție a compensațiilor continuă în regim normal.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/jurnale-de-stiri/stirile-pro-tv-de-la-ora-13-00-cu-daniela-andreev-15-12-2026---2774225.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/15/1797332489-9f89a900-5d8c-4347-b33e-7646f5578488.webp",
+    "data": "2026-12-15T11:12:20Z"
+  },
+  {
     "titlu": "Cursul euro ar putea ajunge la 5,46 lei până în 2027",
     "rezumat": "Analiștii financiari din cadrul asociației CFA estimează că moneda unică europeană ar putea atinge pragul de 5,46 lei în următorii ani. Prognoza vine pe fondul evoluțiilor economice actuale și are un impact direct asupra pieței imobiliare.",
     "sursa": "Observator News",
@@ -6199,104 +6298,5 @@
     "link": "https://www.news.ro/politic-intern/florin-manole-pensiile-vor-majora-prevede-legea-1-ianuarie-2027-7-3-majorarea-aplica-pensiile-sociale-minime-pensiile-militare-m-asigurat-totul-e-pregatit-tiparirea-noilor-taloane-1922405814002026121723054973",
     "imagine": "https://i0.1616.ro/media/2/2701/33605/23054973/1/florin-manole-17-iun.jpg?width=640",
     "data": "2026-12-14T17:32:16Z"
-  },
-  {
-    "titlu": "Tradiție seculară descoperită de cercetători în pădurea Amazoniană",
-    "rezumat": "Oamenii de știință au analizat 44 de bucăți de pâine indigenă descoperite în Amazon. Una dintre aceste artefacte alimentare are o vechime impresionantă de 750 de ani.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/traditie-veche-de-sute-de-ani-descoperita-in-amazon-paine-indigena-21090626",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/shutterstock_2517427783-scaled.jpg",
-    "data": "2026-12-14T17:22:28Z"
-  },
-  {
-    "titlu": "Drumarii au intervenit pe zeci de trasee naționale din cauza ghețușului",
-    "rezumat": "Circulația rutieră din Republica Moldova a fost afectată de polei pe mai multe tronsoane. Peste 60 de muncitori și zeci de utilaje au împrăștiat materiale antiderapante.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/c3d02d15b1c7d81c/ghetus-pe-mai-multe-trasee-nationale-drumarii-au-intervenit-pe-68-de-sectoare-de-drum.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026121419124/140846c9-9de0-40f4-9579-bf0fb85e0e44.jpg",
-    "data": "2026-12-14T17:22:28Z"
-  },
-  {
-    "titlu": "Parlamentul propune ca anul 2027 să fie dedicat lui Ion și Doinei Aldea-Teodorovici",
-    "rezumat": "Un nou proiect legislativ înregistrat în Parlament prevede ca anul 2027 să fie declarat oficial „Anul Ion și Doina Aldea - Teodorovici”.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/proiect-in-parlament-2027-va-fi-declarat-anul-ion-si-doina-aldea-teodorovici",
-    "imagine": "https://realitatea.md/wp-content/uploads/2024/04/Ion-aldea-teodorovici-1-e1797265931246.png",
-    "data": "2026-12-14T17:22:28Z"
-  },
-  {
-    "titlu": "Cât costă să mori în America: Afacerea din spatele serviciilor funerare",
-    "rezumat": "Costurile pentru înmormântare pot crește rapid în SUA, iar compararea prețurilor nu este deloc simplă. Jurnaliștii analizează piața serviciilor funerare și cheltuielile uriașe pe care le implică un deces.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/so-expensive-dying-2026-12",
-    "imagine": "https://i.insider.com/6b201e122c534153594966b1?width=1200&format=jpeg",
-    "data": "2026-12-14T17:22:28Z"
-  },
-  {
-    "titlu": "Comisia Europeană anticipează o perioadă de tranziție pentru noua Politică Agricolă",
-    "rezumat": "Negocierile pentru următorul buget UE au fost amânate, ceea ce face probabilă o perioadă de tranziție. Aceasta va fi necesară până la intrarea în vigoare a noii Politici Agricole Comune.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/comisia-europeana-se-asteapta-sa-urmeze-o-periaoda-de-tranzitie-pana-la-intrarea-in-vigoare-a-viitoarei-politici-agricole-comune-pac_1004778.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Christophe-Hansen.jpg",
-    "data": "2026-12-14T17:22:28Z"
-  },
-  {
-    "titlu": "Nigeria, a doua cea mai afectată țară din lume de conflicte armate",
-    "rezumat": "Statul african se confruntă cu un nivel ridicat de violență și conflicte sângeroase. Potrivit datelor, Nigeria ocupă locul al doilea la nivel global, după Ucraina, în privința instabilității cauzate de războaie.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/nigeria-a-doua-cea-mai-afectata-tara-de-conflicte-sangeroase-dupa-ucraina",
-    "imagine": "https://www.ziarulnational.md/getimages/860x471x2/large/6b20234fead21_nigeria-acled-tw.webp",
-    "data": "2026-12-14T17:22:28Z"
-  },
-  {
-    "titlu": "Maia Sandu l-a decorat pe oficialul european Gert Jan Koopman",
-    "rezumat": "Președinta Republicii Moldova i-a conferit „Ordinul de Onoare” lui Gert Jan Koopman, la finalul carieri sale în Comisia Europeană. Distincția a fost acordată pentru contribuția sa la parcursul european al țării.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/857e2eb6d4c29815/ordinul-de-onoare-pentru-un-oficial-european-maia-sandu-l-a-decorat-pe-gert-jan-koopman-la-final-de-cariera.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261214151220/a31721f6832504d413edb5848bf8d349ee80d3dbddcdde881839a4c0eb4055c7.png",
-    "data": "2026-12-14T17:22:28Z"
-  },
-  {
-    "titlu": "Gigi Becali cere o sumă uriașă pentru o perlă de la FCSB",
-    "rezumat": "Finanțatorul echipei FCSB a refuzat o propunere financiară consistentă pentru tânărul Ricardo Pădurariu. Patronul a stabilit însă suma exactă pentru care este dispus să îl vândă.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-intern/gigi-becali-poate-da-lovitura-15-milioane-de-euro-pentru-perla-fcsb.html",
-    "imagine": "https://www.sport.ro/img/2026/08/29/203736/gigi-becali-main.jpg?fm=jpg&q=80&fit=crop&crop=1060%2C596%2C0%2C20&w=1280",
-    "data": "2026-12-14T17:22:28Z"
-  },
-  {
-    "titlu": "Volodimir Zelenski critică întârzierile SUA în livrarea sistemelor de apărare",
-    "rezumat": "Liderul de la Kiev acuză Washingtonul că întârzie livrarea rachetelor pentru sistemele NASAMS și Patriot. Zelenski susține că explicațiile primite din partea americană sunt greu de acceptat.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/zelenski-se-plange-ca-sua-intarzie-si-livrarile-de-rachete-nasams-nu-doar-patriot-este-dificil-sa-luam-in-serios-explicatia-primita-4079333",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE0JTJGMzEyNjY5MF8zMTI2/NjkwX3ZvbG9kaW1pci16ZWxlbnNraS5q/cGcmdz0xMjAwJmg9NjMwJnpjPTEmaGFz/aD00YTJjNmQzYzYwN2JlYjQ1MTE0Y2ViODI3MDZmM2I0Nw==.thumb.jpg",
-    "data": "2026-12-14T17:22:28Z"
-  },
-  {
-    "titlu": "Sesizare la Procuratură privind achizițiile de gaze ale companiei Energocom",
-    "rezumat": "Reprezentanții Partidului Nostru au depus o plângere oficială la Procuratura Generală și CNA. Aceștia cer verificarea activității financiare a companiei Energocom pentru perioada 2021–2026.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/social/partidul-nostru-s-a-adresat-la-procuratura-generala-si-cna-cu-solicitarea-de-a-verifica-achizitiile-de-gaze-ale-energocom",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/f2697a4b91c3ec28ebc7aaace569da63.jpg",
-    "data": "2026-12-14T17:22:28Z"
-  },
-  {
-    "titlu": "Startup-ul Vay își extinde serviciul de mașini autonomie în noi orașe",
-    "rezumat": "Compania care oferă servicii de car-sharing cu vehicule conduse de la distanță își extinde operațiunile. După Las Vegas, startup-ul își duce flota fără șofer în orașul Austin.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Vay-x-Austin_1.jpg?resize=1200,800",
-    "data": "2026-12-14T17:22:28Z"
   }
 ]
