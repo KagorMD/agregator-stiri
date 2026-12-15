@@ -1,21 +1,120 @@
 [
   {
-    "titlu": "Creșterea neîncrederii în știință și legile naturii în rândul românilor",
-    "rezumat": "Tot mai multe teorii ale conspirației și informații false sunt promovate în spațiul public românesc. Fenomenul duce la o ignorare tot mai accentuată a dovezilor științifice și a legilor naturii.",
-    "sursa": "Știință & Tehnică",
-    "regiune": "RO",
-    "link": "https://stiintasitehnica.com/manifestul-stiinta-si-tehnica",
-    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2019/06/pamant-plat.jpg",
-    "data": "2026-12-15T13:02:26Z"
+    "titlu": "Planul UE de electrificare a parcurilor auto, blocat de statele membre",
+    "rezumat": "Legiuitorii europeni susțin tranziția către mașini electrice în companii, dar statele membre nu reușesc să cadă de acord asupra obiectivelor obligatorii. Diferențele de opinie privind subvențiile și avantajele fiscale blochează negocierile oficiale.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/15/eu-lawmakers-scrap-mandatory-national-targets-for-greening-company-cars",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/49/30/1200x675_cmsv2_65497f65-b243-5439-9934-1513b96b5b22-10034930.jpg",
+    "data": "2026-12-15T13:12:32Z"
   },
   {
-    "titlu": "Producătorii de telefoane folosesc memorii reciclate pentru reduceri de costuri",
-    "rezumat": "Companiile folosesc componente de memorie recondiționate pentru a reduce prețurile de producție. Până anul viitor, aceste piese ar putea ajunge în zeci de milioane de smartphone-uri ieftine.",
-    "sursa": "The Verge",
+    "titlu": "Explozii la o uzină din Serbia: autoritățile suspectează sabotajul",
+    "rezumat": "Directorul fabricii a invocat posibilitatea unui trăsnet sau a unui act de sabotaj după exploziile recente. Guvernul de la Belgrad a solicitat sprijinul Uniunii Europene pentru gestionarea situației.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/exploziile-de-la-uzina-din-serbia-directorul-invoca-un-trasnet-sau-sabotajul-iar-belgradul-cere-ajutorul-ue",
+    "imagine": "https://www.ziarulnational.md/getimages/1170x805x2/large/6b212e81d6326_stanoje-biocanin-blic.webp",
+    "data": "2026-12-15T13:12:32Z"
+  },
+  {
+    "titlu": "Wikipedia, presată de costuri imense pentru infrastructura serverelor",
+    "rezumat": "Fundația Wikimedia estimează cheltuieli de 13 milioane de dolari pentru întreținerea serverelor. Utilizarea tehnologiilor bazate pe inteligență artificială contribuie semnificativ la creșterea costurilor operaționale.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/wikipedia-se-confrunta-cu-o-factura-de-13-milioane-de-dolari-pentru-servere-inteligenta-artificiala-scumpeste-echipamentele-si-pune-presiune-pe-platforma",
+    "imagine": "https://playtech.ro/wp-content/uploads/2025/08/wikipedia.jpg",
+    "data": "2026-12-15T13:12:32Z"
+  },
+  {
+    "titlu": "Epuizată de succes: o tânără a câștigat 130.000 dolari din nouă surse",
+    "rezumat": "Mohuya Khan, o antreprenoare din New York, și-a diversificat veniturile prin nouă activități paralele. Aceasta recunoaște că stilul de viață intens i-a afectat sănătatea mentală.",
+    "sursa": "Business Insider",
     "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1056243/smartphone-makers-are-turning-to-recycled-ram-to-keep-costs-down",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/a5324410-f7a7-11f1-9d70-5f2b93998742.webp?quality=90&strip=all&crop=3.0477326968974,0,93.904534606205,100",
-    "data": "2026-12-15T13:02:26Z"
+    "link": "https://www.businessinsider.com/mohuya-khan-balances-nyc-hustle-with-nine-income-streams-2026-8",
+    "imagine": "https://i.insider.com/6a7cd207e3df4d0cbe68558e?width=1200&format=jpeg",
+    "data": "2026-12-15T13:12:32Z"
+  },
+  {
+    "titlu": "Kremlinul susține că ignoră criticile liderilor europeni la G20",
+    "rezumat": "Moscova a catalogat criticile la adresa lui Vladimir Putin drept previzibile. Rusia consideră că poziția liderilor europeni reflectă o respingere totală a dialogului cu statul rus.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/rusia/kremlinul-despre-criticile-la-adresa-lui-putin-in-timpul-summitului-g20-ne-asteptam-o-atitudine-de-respingere-totala-a-rusiei-4080641",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEwJTJGMzEyMDMwOV8zMTIw/MzA5X1ZsYWRpbWlyLVB1dGluLWxhLWNv/bmZlcmludGEtYW51YWxhLWRlLXByZXNh/Xy1Gb3RvLVByb2ZpbWVkaWEuanBnJnc9/MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9MTk4/Njc0ZTE2MTYzNTU2ODllMjM4YWIwYWMwN2JiMjY=.thumb.jpg",
+    "data": "2026-12-15T13:12:32Z"
+  },
+  {
+    "titlu": "Rezervele de stat trimit cărbune în penitenciare pentru încălzire",
+    "rezumat": "Autoritățile alocă două tone de cărbune din rezervele de stat pentru a preveni criza de încălzire în închisori. Decizia vine pe fondul dificultăților logistice întâmpinate de administrația penitenciarelor.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/probleme-cu-incalzirea-in-penitenciarele-din-tara-statul-scoate-carbune-din-rezervele-de-stat",
+    "imagine": "https://realitatea.md/wp-content/uploads/2025/06/sarma-inchisoare.jpg",
+    "data": "2026-12-15T13:12:32Z"
+  },
+  {
+    "titlu": "Călin Georgescu vorbește despre „iubirea care lipsește” în România",
+    "rezumat": "Aflat la Judecătoria Sectorului 1, Călin Georgescu a susținut că românii suferă din cauza sărăciei. Acesta a transmis mulțumiri lui George Simion în timp ce se confruntă cu acuzații de propagandă legionară.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/calin-georgescu-mesaj-despre-suferinta-romanilor-si-saracie-inainte-de-a-ajunge-la-tribunalul-ilfov-daca-ceva-lipseste-omului-in-tara-noastra-iubirea-lipseste-multumiri-transmise-lui-george-simi-23860201",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/10/8159487-mediafax_foto-mihai_pop_gmn.jpg",
+    "data": "2026-12-15T13:12:32Z"
+  },
+  {
+    "titlu": "Crimă în Vâlcea: un student militar, reținut pentru uciderea unei tinere",
+    "rezumat": "Un tânăr de 27 de ani, elev al unei școli militare, este suspectat de omor și tâlhărie. Victima, în vârstă de 21 de ani, a fost găsită fără suflare într-o locuință închiriată.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/crima-socanta-tanara-de-21-de-ani-ucisa-de-un-2579295.html",
+    "imagine": "https://cdn.adh.reperio.news/image-a/aed8160d-14a0-4625-80ca-06c767726810/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-15T13:12:32Z"
+  },
+  {
+    "titlu": "Acuzații de plagiat: CNEMU cere documentele ministrului Radu Marinescu",
+    "rezumat": "Comisia națională de etică s-a autosesizat în cazul ministrului Justiției și a solicitat documentele originale de la universitatea din Craiova. Președintele comisiei subliniază că verificările vizează strict procedurile academice.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/cazul-acuzatiilor-de-plagiat-la-adresa-ministrului-justitiei-radu-marinescu-comisia-nationala-cnemu-s-a-autosesizat-si-a-cerut-documentele-originale-de-la-comisia-de-etica-a-universitatii-din-craiov",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/01/Radu-Marinescu-gov-ro-e1768573753175.jpg",
+    "data": "2026-12-15T13:12:32Z"
+  },
+  {
+    "titlu": "Poliția elenă a destructurat o rețea de fraudă medicală de 2 milioane euro",
+    "rezumat": "Autoritățile din Grecia au reținut 25 de persoane suspectate de implicare într-o fraudă farmaceutică de amploare. În timpul raidurilor, polițiștii au confiscat vehicule de lux, bani lichizi și medicamente.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/15/greek-police-arrest-25-in-suspected-2-million-prescription-fraud-case",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/49/76/1200x675_cmsv2_8bfac5c5-5878-5bce-abb8-922c52d254d5-10034976.jpg",
+    "data": "2026-12-15T13:12:32Z"
+  },
+  {
+    "titlu": "Ultimele noutăți și tendințe din tehnologia aplicată în afaceri",
+    "rezumat": "Platforma BBC oferă actualizări constante despre evoluția tehnologică și impactul acesteia în mediul de business global. Secțiunea acoperă cele mai recente inovații și schimbări din domeniu.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/business/technology-of-business",
+    "imagine": "https://ichef.bbci.co.uk/images/ic/raw/p0pk35zn.jpg",
+    "data": "2026-12-15T13:12:32Z"
+  },
+  {
+    "titlu": "Guvernul propune pensii suplimentare din banii proveniți din privatizări",
+    "rezumat": "Cetățenii care contribuie la sistemul de asigurări sociale ar putea primi fonduri suplimentare pentru pensii. Sursa acestor bani ar fi dividendele companiilor de stat și vânzarea activelor publice.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92742/banii-din-privatizari-ar-putea-ajunge-in-conturile-cetatenilor-guvernul-propune-un-sistem-suplimentar-de-pensii",
+    "imagine": "https://storage.moldova1.md/images/eb516c93-be18-49bb-83c2-b4b3bfbf4f81.jpg",
+    "data": "2026-12-15T13:12:32Z"
+  },
+  {
+    "titlu": "TransOil, în incapacitate de plată conform ratingului Fitch",
+    "rezumat": "Agenția Fitch a retrogradat grupul TransOil la nivelul de incapacitate de plată limitată (RD). Măsura a fost luată după neplata unui cupon scadent și epuizarea rezervelor de lichidități.",
+    "sursa": "Mold-Street",
+    "regiune": "MD",
+    "link": "https://www.mold-street.com/noutate/grupul-transoil-a-ajuns-in-incapacitate-de-plata-limitata-fitch-a-retrogradat-grupul-la-nivelul-rd-dupa-neplata-unui-cupon-si-epuizarea-lichiditatilor",
+    "imagine": "https://www.mold-street.com/storage/mediu_gallery//1761809358.jpg",
+    "data": "2026-12-15T13:12:32Z"
   },
   {
     "titlu": "Alin Tișe cere demisia conducerii PNL în urma dezvăluirilor lui Lucian Bode",
@@ -6199,104 +6298,5 @@
     "link": "https://stirileprotv.ro/stiri/actualitate/anre-pregateste-o-schimbare-importanta-pentru-clientii-la-energie-furnizorii-vor-fi-obligati-sa-anunte-ofertele-mai-ieftine.html",
     "imagine": "https://stirileprotv.ro/img/2026/07/02/140647/factura-energie.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C562%2C0%2C0&watermark=og&w=1280",
     "data": "2026-12-14T19:52:28Z"
-  },
-  {
-    "titlu": "Noi reguli FCC pentru transparența produselor electronice vândute online",
-    "rezumat": "Începând cu 1 iunie, platformele de comerț electronic vor fi obligate să afișeze codul de identificare FCC pentru toate dispozitivele radio noi. Măsura vine din partea autorității americane pentru a asigura transparența la punctul de vânzare.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2261813920.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
-    "data": "2026-12-14T19:42:26Z"
-  },
-  {
-    "titlu": "Kelemen Hunor critică ideea PSD privind un referendum național",
-    "rezumat": "Liderul UDMR a respins propunerea PSD de a organiza un referendum național pentru schimbarea hărții administrative a României. Acesta a pus la îndoială legitimitatea și utilitatea unui astfel de demers guvernamental.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/politic/ce-o-sa-faca-guvernul-o-sa-mearga-cu-bastonul-kelemen-hunor-despre-referendumul-national-al-psd-23859886",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/05/8128905-mediafax_foto-alexandru_nechez-scaled.jpg",
-    "data": "2026-12-14T19:42:26Z"
-  },
-  {
-    "titlu": "Eșec pentru Genoa în Serie A: Atalanta câștigă cu 3-0",
-    "rezumat": "Atalanta Bergamo a învins categoric formația Genoa, patronată de Dan Șucu, în etapa a 15-a din campionatul Italiei. Partida s-a încheiat cu scorul de 3-0 în favoarea gazdelor.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/serie-a-infrangere-pentru-genoa-la-bergamo-0-3-cu-atalanta-1922403414222026122123055274",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23055274/1/serie-a-1.jpg?width=640",
-    "data": "2026-12-14T19:42:26Z"
-  },
-  {
-    "titlu": "Alexandru Flenchea: Chișinăul trebuie să preia inițiativa în reintegrare",
-    "rezumat": "Fostul vicepremier pentru Reintegrare susține că Moldova are nevoie de o nouă strategie față de regiunea transnistreană. Acesta consideră că autoritățile trebuie să acționeze proactiv, fără a aștepta disponibilitatea administrației de la Tiraspol.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92695/un-nou-lider-la-tiraspol-nu-inseamna-o-noua-etapa-in-reintegrare-flenchea-initiativa-trebuie-sa-vina-de-la-chisinau",
-    "imagine": "https://storage.moldova1.md/images/db16726e-08a2-485e-ae95-36b073f13ba1.jpg",
-    "data": "2026-12-14T19:42:26Z"
-  },
-  {
-    "titlu": "Europa se confruntă cu un val de sabotaje atribuite Rusiei",
-    "rezumat": "Mai multe incidente suspecte, de la incendii provocate la acte de vandalism, au fost raportate recent pe teritoriul european. Oficialii suspectează implicarea unor actori legați de serviciile rusești în aceste acțiuni ostile.",
-    "sursa": "Channel 4 News",
-    "regiune": "INT",
-    "link": "https://www.channel4.com/news/russias-hidden-war-on-the-west",
-    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/putin.jpg",
-    "data": "2026-12-14T19:42:26Z"
-  },
-  {
-    "titlu": "Analize ADN dezvăluie dieta surprinzătoare a vulturilor",
-    "rezumat": "Cercetările recente asupra vulturilor, bazate pe probe ADN, au scos la iveală detalii neașteptate despre obiceiurile lor alimentare. Printre prăzile identificate se numără și resturi de balenă.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/2026/12/dna-swabs-reveal-vultures-mysterious-eating-habits-and-whales-are-on-the-menu",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14192111/Picture1.jpg",
-    "data": "2026-12-14T19:42:26Z"
-  },
-  {
-    "titlu": "Vizită la laboratorul SEMA: testarea emisiilor pentru vehicule modificate",
-    "rezumat": "Laboratorul de emisii SEMA verifică acum și vehiculele electrice modificate pentru a evalua impactul asupra autonomiei acestora. Testele urmăresc conformitatea noilor componente cu standardele stricte din California.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/SEMAGarageEmissionsLab2.jpg",
-    "data": "2026-12-14T19:42:26Z"
-  },
-  {
-    "titlu": "„Bradul solidarității” la Moldexpo: cadouri pentru persoanele defavorizate",
-    "rezumat": "La Moldexpo a fost lansată o campanie caritabilă prin care vizitatorii pot dona cadouri pentru familiile aflate în dificultate. Inițiativa va rămâne deschisă publicului până pe 20 decembrie.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/bradul-solidaritatii-inaugurat-la-moldexpo-vizitatorii-sunt-invitati-sa-doneze-cadouri-ce-vor-fi-daruite-persoanelor-nevoiase",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797264515614-w1du8m9562.jpg",
-    "data": "2026-12-14T19:42:26Z"
-  },
-  {
-    "titlu": "România și Bulgaria plănuiesc construcția a trei noi poduri",
-    "rezumat": "Oficialii români și bulgari au discutat despre necesitatea extinderii infrastructurii transfrontaliere prin ridicarea a trei poduri noi peste Dunăre. Proiectul vizează fluidizarea traficului între cele două state.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/romania-si-bulgaria-vor-sa-construiasca-inca-trei-poduri-peste-dunare-discutia-lui-niculescu-cu-radev",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/pod-giurgiu-ruse.webp",
-    "data": "2026-12-14T19:42:26Z"
-  },
-  {
-    "titlu": "Bucuria lui Răzvan Lucescu după câștigarea Cupei Qatarului",
-    "rezumat": "Antrenorul român a celebrat entuziasmat cucerirea trofeului cu echipa sa, la finalul unui an dificil. Imaginile cu tehnicianul român au devenit rapid virale în presa sportivă.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/lucescu-ce-imagini-razvan-s-a-bucurat-ca-un-copil-la-finalul-unui-an-cumplit.html",
-    "imagine": "https://www.sport.ro/img/2026/12/14/192657/deschidere-lucescu-trofeu.jpg?fm=jpg&q=80&fit=crop&crop=4095%2C2304%2C0%2C0&w=1280",
-    "data": "2026-12-14T19:42:26Z"
-  },
-  {
-    "titlu": "Ionuț Sava preia conducerea Egis România din decembrie",
-    "rezumat": "Grupul Egis a anunțat numirea lui Ionuț Sava în funcția de director general al filialei din România. Acesta va prelua noul mandat începând cu data de 14 decembrie 2026.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/ionut-sava-este-noul-director-general-al-egis-romania_1004836.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Ionut-Sava.png",
-    "data": "2026-12-14T19:42:26Z"
   }
 ]
