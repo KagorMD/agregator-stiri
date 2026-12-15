@@ -1,5 +1,14 @@
 [
   {
+    "titlu": "Un judecător a respins cazul secretelor de stat intentat de Trump împotriva lui James Comey",
+    "rezumat": "Magistratul a anulat acuzațiile formulate de Donald Trump la adresa fostului director FBI James Comey. În timp ce Comey a denunțat o utilizare abuzivă a puterii, Trump a promis că va reintroduce acuzațiile.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2078eb51-1797290219.jpg?resize=1920%2C1440",
+    "data": "2026-12-15T00:02:20Z"
+  },
+  {
     "titlu": "Atacuri cibernetice masive exploatează o vulnerabilitate critică din Windows",
     "rezumat": "O breșă majoră de securitate din Windows, denumită NemesIIS, este folosită intens în atacuri informatice recente. Amenințarea a provocat un val de incidente cu un impact fără precedent.",
     "sursa": "Știință & Tehnică",
@@ -6288,15 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.news.ro/economic/consiliul-concurentei-a-autorizat-preluarea-mig-marketing-investment-group-ro-de-catre-bds-ro-sport-1922401514372026121323054294",
     "imagine": "https://i0.1616.ro/media/2/2701/33613/23054294/1/consiliul-concurentei.jpg?width=640",
-    "data": "2026-12-14T11:22:29Z"
-  },
-  {
-    "titlu": "Patru liceeni au câștigat competiția de tehnologie HACKSTAGE",
-    "rezumat": "Hackathonul dedicat industriei de entertainment a reunit 1.200 de participanți organizați în 368 de echipe. Concurenții au avut la dispoziție 24 de ore pentru a dezvolta proiecte inovatoare.",
-    "sursa": "Start-up.ro",
-    "regiune": "RO",
-    "link": "https://start-up.ro/patru-liceeni-au-castigat-hackstage-hackathon-dedicat-industriei-de-entertainment-din-romania",
-    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39551/image-39551-760x400-00-65.jpg?v=1797246829",
     "data": "2026-12-14T11:22:29Z"
   }
 ]
