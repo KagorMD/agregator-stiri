@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Despre platforma media The Verge și conținutul său tehnologic",
+    "rezumat": "Fondată în 2011, publicația oferă știri de ultimă oră, recenzii și investigații despre tehnologie. Conținutul este disponibil pe site, în format video și în podcasturi.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/verge-product-updates",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Verge-Homepage-Announcement-Post-1x1-1.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-15T19:22:30Z"
+  },
+  {
+    "titlu": "Cele mai frecvente regrete pe patul de moarte",
+    "rezumat": "O asistentă medicală americană cu o experiență vastă în îngrijirea paliativă dezvăluie ce regretă cel mai mult oamenii înainte de a muri. Mărturia sa oferă lecții valoroase despre fericire și succes.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/cel-mai-mare-regret-al-oamenilor-aflati-pe-patul-2578993.html",
+    "imagine": "https://cdn.adh.reperio.news/image-1/1b2c9237-2063-4de6-a825-3437dbea05f4/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-15T19:22:30Z"
+  },
+  {
+    "titlu": "Regulile pentru compensațiile la energie rămân neschimbate",
+    "rezumat": "Ministra Muncii, Natalia Plugaru, anunță că criteriile pentru acordarea compensațiilor nu se modifică în acest sezon rece. Noile valori de piață ale locuințelor nu vor influența sprijinul acordat cetățenilor până în martie.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/natalia-plugaru-criteriile-pentru-compensatiile-la-energie-raman-neschimbate-pana-in-martie",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/natalia-plugaru.png",
+    "data": "2026-12-15T19:22:30Z"
+  },
+  {
+    "titlu": "Platformă online de știri și evenimente din Republica Moldova",
+    "rezumat": "Portalul oferă acces rapid la cele mai noi informații din politica internă, economia globală și locală. De asemenea, cititorii pot urmări știri din viața mondeană, socială și sportivă.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/claudiu-nasui-prezinta-fondul-afirm-companiile-de-stat-intrun-portofoliu-comun-si-economii-pentru-cetateni",
+    "imagine": "https://www.ziarulnational.md/getimages/1024x575x2/large/6b2184339c252_IMG_6438.webp",
+    "data": "2026-12-15T19:22:30Z"
+  },
+  {
+    "titlu": "Donald Trump a găzduit liderii G20 la reședința din Mar-a-Lago",
+    "rezumat": "Președintele american a organizat o cină oficială pentru liderii mondiali ai G20 la domeniul său exclusiv din Florida. Evenimentul oferă o perspectivă rară asupra luxului din interiorul reședinței.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/see-inside-trump-mar-a-lago-estate-florida-2026-12",
+    "imagine": "https://i.insider.com/6b2163ee1d46fc6a7bdf824f?width=1200&format=jpeg",
+    "data": "2026-12-15T19:22:30Z"
+  },
+  {
+    "titlu": "Riscurile ascunse ale investițiilor masive în sectorul inteligenței artificiale",
+    "rezumat": "Investitorii români care achiziționează numeroase acțiuni și ETF-uri din tehnologie cad adesea în capcana iluziei diversificării. În realitate, expunerea lor financiară rămâne concentrată într-un singur domeniu riscant.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/capcana-falsei-diversificari-ce-riscuri-trec-cu-vederea-investitorii-romani-care-detin-actiuni-si-etf-uri-din-sectorul-ai-si-cum-le-pot-reduce_1005256.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/09/Radu-Padurean.jpg",
+    "data": "2026-12-15T19:22:30Z"
+  },
+  {
+    "titlu": "Licitație deschisă pentru o nouă șosea în nordul țării",
+    "rezumat": "Aproape 30 de kilometri de drum cu patru benzi vor fi construiți între Râșcani-Drochia și Bălți. Proiectul include pasaje ruterie, sensuri giratorii și infrastructură pietonală modernă.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/licitatie-lansata-pentru-constructia-a-circa-30-de-kilometri-de-drum-in-nordul-tarii",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797361096330-wip1agyni6s.jpg",
+    "data": "2026-12-15T19:22:30Z"
+  },
+  {
+    "titlu": "Țintă aeriană suspectă detectată în apropierea graniței cu Ucraina",
+    "rezumat": "Ministerul Apărării a emis mesaje RO-Alert în mai multe județe după detectarea unei ținte aeriene în Ucraina. Avioane F-16 ridicate de la sol au raportat un posibil balon meteorologic.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/update-mapn-tinta-aeriana-detectata-36-km-nord-sighetu-marmatiei-spatiul-aerian-ucrainean-mesaje-alert-judetele-maramures-bistrita-nasaud-cluj-alba-pilotii-aeronavele-f-16-au-raportat-posibil-balon-1922403715002026122023057567",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23057567/1/mapn1.jpg?width=640",
+    "data": "2026-12-15T19:22:30Z"
+  },
+  {
+    "titlu": "Apariția elegantă a Melaniei Trump la summitul G20",
+    "rezumat": "Melania Trump a atras atenția printr-o ținută luxoasă în cadrul unei recepții organizate pentru soțiile liderilor mondiali. Evenimentul a reunit figuri importante ale scenei internaționale.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/ed2c50a164c2d810/foto-melania-trump-intr-un-outfit-de-noua-mai-scump-decat-cel-al-primei-doamne-din-australia-jodie-haydon-la-g20-summit-cum-a-ales-sa-se-imbrace.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261215211216/8d9c5e143e0845c581e2b79418b3ae6362e548a1627e1361277643fa1279ad55.png",
+    "data": "2026-12-15T19:22:30Z"
+  },
+  {
+    "titlu": "Testul de sânge pentru depistarea cancerului, aprobat în SUA",
+    "rezumat": "Noua procedură oncologică se adresează adulților de peste 50 de ani fără suspicioni de cancer diagnosticate. Aprobarea a fost obținută prin cea mai riguroasă procedură premarket.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/premiera-in-oncologie-testul-galleri-pentru-cancer-dintr-o-picatura-de-sange-apro",
+    "imagine": "https://www.datocms-assets.com/43475/1797361708-testul-galleri-pentru-cancer.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-15T19:22:30Z"
+  },
+  {
+    "titlu": "Meteorologii anunță ger și ninsori de Sărbători",
+    "rezumat": "Vremea se va răci considerabil în România pe parcursul Crăciunului și al Revelionului. Prognoza indica temperaturi scăzute în Capitală și ninsori în zonele montane.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/gerul-revine-in-romania-de-craciun-si-revelion-21091698",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/shutterstock_1273237813-scaled.jpg",
+    "data": "2026-12-15T19:22:30Z"
+  },
+  {
+    "titlu": "Negocierile salariale dintre Volkswagen și sindicatul IG Metall au eșuat",
+    "rezumat": "Companiile și reprezentanții angajaților nu au ajuns la un acord salarial, crescând riscul unor greve. Următoarea rundă de discuții este programată pentru 7 ianuarie la Hanovra.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/volkswagen-ig-metall-pay-talks-fail-strike-risk-121526",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/volkswagen.jpg",
+    "data": "2026-12-15T19:22:30Z"
+  },
+  {
     "titlu": "Alertă aeriană în Transilvania: Avioane F-16 ridicate de la sol",
     "rezumat": "Autoritățile au emis un mesaj RO-Alert în județul Cluj din cauza unei posibile drone. Forțele Aeriene Române au intervenit prompt, ridicând avioane de luptă F-16 pentru monitorizarea situației.",
     "sursa": "Ziare.com",
@@ -6190,113 +6298,5 @@
     "link": "https://www.ziarulnational.md/putin-criticat-dupa-ce-a-inchis-conexiunea-in-prima-zi-a-summitului-g20-gazduit-de-trump",
     "imagine": "https://www.ziarulnational.md/getimages/752x427x2/large/6b21045709a2b_g20-miami.webp",
     "data": "2026-12-15T10:12:33Z"
-  },
-  {
-    "titlu": "Elena Lasconi vorbește despre culisele negocierilor politice pentru alegeri",
-    "rezumat": "Liderul politic dezvăluie detalii despre culisele politice din campania electorală și momentele de criză din trecut. Discuția aduce în prim-plan acuzații privind negocierile pentru șefia unor instituții-cheie.",
-    "sursa": "Recorder",
-    "regiune": "RO",
-    "link": "https://recorder.ro/outsider-politic-19-elena-lasconi-psd-a-cerut-sefia-sri-ca-sa-ma-sustina-in-turul-doi",
-    "imagine": "https://recorder.ro/wp-content/uploads/2026/12/outsider-politic-elena-lasconi.jpg",
-    "data": "2026-12-15T10:12:33Z"
-  },
-  {
-    "titlu": "Cancelarul german Friedrich Merz l-a confruntat direct pe Serghei Lavrov la G20",
-    "rezumat": "Liderul german i-a adresat o întrebare directă ministrului rus de Externe referitoare la pierderile umane din conflict. Schimbul de replici a avut loc în cadrul summitului G20 desfășurat în Florida.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/friedrich-merz-mesaj-pentru-ministrul-rus-de-externe-cati-soldati-rusi-vreti-sa-mai-sacrificati-pentru-acest-razboi",
-    "imagine": "https://www.datocms-assets.com/43475/1797329358-ap26348673851331.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-15T10:12:33Z"
-  },
-  {
-    "titlu": "Prețul motorinei scade începând de miercuri",
-    "rezumat": "ANRE a anunțat o ieftinire a motorinei cu 35 de bani pe litru. Prețul benzinei rămâne neschimbat la pompă.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/noi-preturi-la-pompa-motorina-mai-ieftina-cu-35-de-bani",
-    "imagine": "https://bani.md/wp-content/uploads/2022/06/preturi-carburanti-29-iunie-benzina-motorina.jpg",
-    "data": "2026-12-15T10:02:33Z"
-  },
-  {
-    "titlu": "Alertă în București: Avarie majoră în rețeaua de termoficare",
-    "rezumat": "ELCEN a raportat o pierdere bruscă de peste 300 de tone de apă pe oră în sistemul de termoficare. Autoritățile avertizează asupra riscului unei avarii majore.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/posibila-avarie-majora-in-reteaua-de-termoficare-din-bucuresti-elcen-anunta-pierderi-suplimentare-de-peste-300-de-tone-de-apa-pe-ora-21091161",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/928233783_29218669537784362_7268837641004026421_n.jpg",
-    "data": "2026-12-15T10:02:33Z"
-  },
-  {
-    "titlu": "Degradarea terenurilor, un pericol pentru securitatea alimentară",
-    "rezumat": "Un raport ONU subliniază necesitatea unei schimbări fundamentale în gestionarea terenurilor agricole. Experții avertizează că degradarea solului amenință stabilitatea alimentară și politică globală.",
-    "sursa": "Inside Climate News",
-    "regiune": "INT",
-    "link": "https://insideclimatenews.org/news/15122026/land-degradation-threatens-crops",
-    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1241608542.jpg",
-    "data": "2026-12-15T10:02:33Z"
-  },
-  {
-    "titlu": "Filmul „La Gradiva” intră în cinematografele din România",
-    "rezumat": "Nominalizat la Premiile Academiei Europene de Film, lungmetrajul „La Gradiva” va avea premiera în România pe 22 ianuarie 2027. Pelicula este considerată una dintre cele mai bune producții ale anului.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/entertainment/la-gradiva-unul-dintre-cele-mai-bune-filme-ale-anului-2026-se-vede-in-romania-video-1922403815472026121123056250",
-    "imagine": "https://i0.1616.ro/media/2/2701/33647/23056250/1/lagradiva-1920x1080-2.jpg?width=640",
-    "data": "2026-12-15T10:02:33Z"
-  },
-  {
-    "titlu": "Google actualizează Gemini Live cu noi funcții inteligente",
-    "rezumat": "Asistentul AI Gemini Live primește îmbunătățiri majore, incluzând suport pentru multitasking și interacțiuni vizuale prin cameră. Acum, aplicația poate rula eficient sarcini în fundal.",
-    "sursa": "Zona IT",
-    "regiune": "RO",
-    "link": "https://zonait.ro/google-live-multitasking",
-    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/videoframe_2-scaled.png",
-    "data": "2026-12-15T10:02:33Z"
-  },
-  {
-    "titlu": "Igor Dodon, invitat la un interviu despre criza politică",
-    "rezumat": "Liderul PSRM, Igor Dodon, a discutat despre proteste, scandalurile de corupție și recentele decizii privind cetățenia. Acesta a comentat, de asemenea, investigațiile internaționale care vizează situația politică din Republica Moldova.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/f17398a61d088b9b/uninterviu-cu-igor-dodon-despre-proteste-scandalul-de-coruptie-preturi-la-gaz-ostaticul-tofan-dosare-si-alegeri-ca-si-in-cazul-verisoarelor-butonul-s-a-apasat-din-afara-tarii.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261215111252/3f3e24d2379dbbf7777cbb328edb79b4bb4164813751df2eb5bb667147627ad8.jpg",
-    "data": "2026-12-15T10:02:33Z"
-  },
-  {
-    "titlu": "Accident feroviar în raionul Șoldănești",
-    "rezumat": "Un autoturism a fost lovit de o locomotivă pe tronsonul feroviar Rogojeni–Șoldănești. Incidentul a avut loc marți, 15 decembrie.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/foto-accident-feroviar-la-soldanesti-un-automobil-lovit-de-o-locomotiva",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797327071880-8t618p50z6.jpg",
-    "data": "2026-12-15T10:02:33Z"
-  },
-  {
-    "titlu": "Naționala Ungariei la handbal, susținută frenetic la Cluj",
-    "rezumat": "Echipa feminină de handbal a Ungariei se bucură de un sprijin masiv din partea fanilor la Cluj-Napoca. Atmosfera creată de suporterii maghiari a fost notată în timpul competiției.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/handbal/acesta-e-steagul-care-a-intors-stomacuri-la-cluj-ce-mesaj-au-afisat-ungurii-la-marea-victorie-cu-danemarca.html",
-    "imagine": "https://www.sport.ro/img/2026/12/04/060320/ungaria-muntenegru-ehf-euro-2026-4.jpg?fm=jpg&q=80&fit=crop&crop=7352%2C4136%2C0%2C0&w=1280",
-    "data": "2026-12-15T10:02:33Z"
-  },
-  {
-    "titlu": "Propunere: Valoarea tichetelor de masă ar putea crește la 100 de lei",
-    "rezumat": "Patronatele au solicitat majorarea valorii tichetelor de masă de la 75 la 100 de lei. Ministerul Finanțelor analizează propunerea în cadrul consultărilor colective.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/tichetele-de-masa-ar-putea-ajunge-la-100-de-lei-cine-cere-majorarea",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/masa.jpg",
-    "data": "2026-12-15T10:02:33Z"
-  },
-  {
-    "titlu": "Curtea Constituțională respinge anularea stagiului militar obligatoriu",
-    "rezumat": "Judecătorii constituționali au avizat negativ inițiativa de a elimina serviciul militar obligatoriu pe timp de pace. Instanța a argumentat că măsura ar slăbi capacitatea de apărare a țării.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92718/curtea-constitutionala-respinge-initiativa-de-eliminare-a-serviciului-militar-obligatoriu--apararea-patriei-este-o-datorie-sfanta-",
-    "imagine": "https://storage.moldova1.md/images/0c986130-f4ca-4de4-b24a-7d8a7a0357dd.jpg",
-    "data": "2026-12-15T10:02:33Z"
   }
 ]
