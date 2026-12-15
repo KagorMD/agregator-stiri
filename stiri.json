@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Sistemul de conducere asistată Tesla, autorizat la nivelul Uniunii Europene",
+    "rezumat": "Tehnologia de conducere asistată de la Tesla a primit undă verde pentru a fi utilizată pe drumurile publice din toate statele membre UE. Experții avertizează, însă, cu privire la riscurile de siguranță pe care le implică utilizarea acestui sistem.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/b19a46108ff1b86c/sistemul-controversat-de-conducere-asistata-al-tesla-aprobat-in-toata-uniunea-europeana-ce-riscuri-reclama-expertii.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261215191236/14eb5449c46c09d7defd205fc72206594c6e5c1a94c7146701aae39c50dc4af1.png",
+    "data": "2026-12-15T17:42:35Z"
+  },
+  {
+    "titlu": "Problematica cimitirelor clasificate eronat drept spații verzi",
+    "rezumat": "Autoritățile mențin o contradicție legislativă prin care cimitirele sunt considerate oficial spații verzi. Această încadrare birocratică este criticată pentru lipsa de corespondență cu realitatea din teren.",
+    "sursa": "Green Report",
+    "regiune": "RO",
+    "link": "https://green-report.ro/cimitirele-sunt-spatii-verzi-doar-pe-hartie-cum-perpetueaza-autoritatile-o-contradictie-legala",
+    "imagine": "https://green-report.ro/wp-content/uploads/2026/01/cimitero-kerepesi.jpg",
+    "data": "2026-12-15T17:42:35Z"
+  },
+  {
+    "titlu": "România primește aproape un miliard de euro prin programul european de securitate",
+    "rezumat": "Comisia Europeană a alocat peste 2,1 miliarde de euro României, Letoniei și Lituaniei prin mecanismul SAFE. Fondurile sunt destinate consolidării apărării pe flancul estic, într-un context de securitate tot mai tensionat.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/romania-letonia-lituania-primesc-plati-valoare-peste-2-1-miliarde-euro-cadrul-instrumentului-safe-romania-primit-aproape-995-milioane-euro-comisar-flancul-estic-confrunta-aproape-zilnic-presiuni-1922400215002026121823057312",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23057312/1/ce-adobe-stock-lef.jpg?width=640",
+    "data": "2026-12-15T17:42:35Z"
+  },
+  {
+    "titlu": "24 de state americane dau în judecată administrația Trump privind pariurile sportive",
+    "rezumat": "Procurorii generali din 24 de state au intentat un proces pentru a bloca reglementările care permit piețelor de predicții să faciliteze pariurile sportive. Aceștia susțin că autoritățile de reglementare nu pot modifica legea pentru a prelua controlul asupra acestui sector.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/polymarket.jpg",
+    "data": "2026-12-15T17:42:35Z"
+  },
+  {
+    "titlu": "Plângere penală împotriva senatorului Sorin Lavric pentru negarea Holocaustului",
+    "rezumat": "Deputatul PNL Alexandru Muraru a depus o plângere penală împotriva senatorului AUR Sorin Lavric. Acțiunea vine după declarațiile controversate ale parlamentarului despre Holocaust și Mișcarea Legionară.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/deputat-pnl-plangere-penala-sorin-lavric-holocaust-21091679",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/https___www-g4media-ro_wp-content_uploads_2026_12_7695426-mediafax_foto-justinel_stavaru-scaled-1.jpg",
+    "data": "2026-12-15T17:42:35Z"
+  },
+  {
+    "titlu": "Euro digital: va limita capacitatea cetățenilor de a-și cheltui banii?",
+    "rezumat": "Uniunea Europeană a agreat lansarea unui euro digital, promițând în același timp protejarea numerarului. Există însă temeri privind un control mai strict al autorităților asupra modului în care cetățenii își gestionează finanțele.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/15/will-the-digital-euro-limit-how-much-money-europeans-can-keep",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/77/35/1200x675_cmsv2_875214dc-488d-5e76-9345-b59b1cdc4f0c-10027735.jpg",
+    "data": "2026-12-15T17:42:35Z"
+  },
+  {
+    "titlu": "Europa Liberă România încheie șapte ani de investigații asupra banului public",
+    "rezumat": "După șapte ani de activitate, Europa Liberă România trece în arhivă bilanțul investigațiilor sale. Publicația s-a concentrat pe modul de gestionare a banilor publici și pe disfuncționalitățile instituțiilor statului.",
+    "sursa": "Europa Liberă România",
+    "regiune": "RO",
+    "link": "https://romania.europalibera.org/a/restul-e-arhiva-52-341-de-motive-sa-cititi-ce-ramane-dupa-europa-libera-romania/33713552.html",
+    "imagine": "https://gdb.rferl.org/beebbf3d-9a2e-493d-441a-08de3c92853e_w1200_h630.jpg",
+    "data": "2026-12-15T17:42:35Z"
+  },
+  {
+    "titlu": "Shayan Oveis Gharan a câștigat prestigioasa medalie Abacus",
+    "rezumat": "Matematicianul Shayan Oveis Gharan a fost distins cu medalia Abacus pentru contribuțiile sale inovatoare. Acesta a dezvoltat metode matematice avansate care cresc semnificativ eficiența algoritmilor moderni.",
+    "sursa": "Quanta Magazine",
+    "regiune": "INT",
+    "link": "https://www.quantamagazine.org/shayan-oveis-gharan-wins-2026-imu-abacus-medal-20260723",
+    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/07/Shayan-Gharan-crChona-Kasinger-V2-Social.jpg",
+    "data": "2026-12-15T17:42:35Z"
+  },
+  {
+    "titlu": "PNL a blocat majorările salariale netransparente în companiile de stat",
+    "rezumat": "Senatoarea Gabriela Horga a reușit eliminarea unor prevederi controversate din OUG 47/2026. Acestea ar fi permis PSD să aprobe angajări și creșteri salariale discreționare în companii de stat aflate în pierdere.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/angajari-stat/horga-prins-neacsu-masuri-introduse-furis-2053889",
+    "imagine": "https://s1.ziareromania.ro/?mmid=cc45c56b41e1078bfa",
+    "data": "2026-12-15T17:42:35Z"
+  },
+  {
+    "titlu": "Licitație lansată pentru construcția a 30 de kilometri de drum în nordul țării",
+    "rezumat": "Autoritățile au demarat licitația pentru un drum cu patru benzi care va conecta Râșcani-Drochia de Bălți. Proiectul include infrastructură complexă, precum pasaje rutiere și sensuri giratorii, pentru a facilita circulația în regiune.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/circa-30-de-kilometri-de-drum-vor-fi-construiti-in-nordul-tarii-and-a-lansat-licitatia",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/drum-constructie.jpg",
+    "data": "2026-12-15T17:42:35Z"
+  },
+  {
     "titlu": "Programul știrilor dimineții la CBS",
     "rezumat": "Errol Barnett prezintă știrile dimineții la CBS, difuzate în fiecare zi lucrătoare începând cu ora 07:00. Emisiunea este disponibilă gratuit pe platformele digitale și în aplicația oficială CBS News.",
     "sursa": "CBS News World",
@@ -6208,95 +6298,5 @@
     "link": "https://playtech.ro/2026/gta-6-poate-rula-jocuri-de-playstation-2-pe-un-televizor-din-joc-vice-city-stories-functioneaza-deja",
     "imagine": "https://playtech.ro/wp-content/uploads/2026/12/gta-6-playtech.jpg",
     "data": "2026-12-15T08:42:04Z"
-  },
-  {
-    "titlu": "Prognoza CFA România privind evoluția leului în fața euro",
-    "rezumat": "Sondajul realizat de CFA România arată că leul urmează să se deprecieze în următoarele șase și douăsprezece luni. Experții au analizat și tendințele viitoare ale inflației.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/ce-se-intampla-cu-leul-la-cursul-bnr-in-urmatoarele-sase-luni-si-12-luni-prognoza-cfa-romania_1004944.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/500-lei-534657686798.jpg",
-    "data": "2026-12-15T08:42:04Z"
-  },
-  {
-    "titlu": "Microbuz școlar răsturnat lângă Comrat: O minoră a fost rănită",
-    "rezumat": "Un microbuz care transporta 21 de copii s-a răsturnat în timpul deplasării spre Comrat. O fată a fost rănită, iar poliția investighează cauzele producerii accidentului rutier.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/incidente/un-microbuz-cu-21-de-copii-s-a-rasturnat-la-comrat-o-fata-a-fost-ranita",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/61568d7c7bc381f76fee3dc5fa42bc83.jpg",
-    "data": "2026-12-15T08:32:11Z"
-  },
-  {
-    "titlu": "Impact între două avioane pe aeroportul JFK din New York",
-    "rezumat": "Două aeronave aparținând companiilor El Al și Delta Air Lines s-au ciocnit la sol în timpul manevrelor. În urma incidentului, trei persoane au suferit răniri.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/doua-avioane-s-au-ciocnit-pe-aeroportul-jfk-din-new-york-trei-persoane-au-fost-ranite-4080073",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
-    "data": "2026-12-15T08:32:11Z"
-  },
-  {
-    "titlu": "Ce meserii sunt amenințate de inteligența artificială și care sunt sigure",
-    "rezumat": "Inteligența artificială transformă piața muncii, afectând puternic domenii precum contabilitatea, designul și administrația. În schimb, locurile de muncă bazate pe activități manuale sunt mai puțin expuse riscului de automatizare.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/15/which-jobs-are-most-at-risk-from-ai-and-which-are-safer",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/48/77/1200x675_cmsv2_3320bceb-e47e-5034-8642-8c03e8be209b-10034877.jpg",
-    "data": "2026-12-15T08:32:11Z"
-  },
-  {
-    "titlu": "Faraday Future renunță la producția auto și își vinde divizia EV",
-    "rezumat": "Compania Faraday Future se retrage definitiv din sectorul mașinilor electrice. Activele diviziei auto au fost scoase la vânzare, urmând ca firma să se concentreze pe robotica bazată pe inteligență artificială.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/auto/inca-un-producator-de-automobile-electrice-iese-de-pe-piata-faraday-future-isi-vinde-activele-19291423",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/profimedia-0748010902.jpg",
-    "data": "2026-12-15T08:32:11Z"
-  },
-  {
-    "titlu": "Schimb de amploare între Rusia și Ucraina",
-    "rezumat": "Rusia și Ucraina pregătesc un nou schimb de prizonieri și de trupuri ale militarilor căzuți pe front. Această procedură rămâne unul dintre puținele domenii de cooperare directă dintre cele două state de la izbucnirea conflictului.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/15/large-russia-ukraine-prisoner-swap-set-for-tuesday-and-wednesday-belarus-says",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/48/62/1200x675_cmsv2_670661f0-b537-5897-9588-05891733e98e-10034862.jpg",
-    "data": "2026-12-15T08:32:11Z"
-  },
-  {
-    "titlu": "Deficit major de TNT în Europa după explozia din Serbia",
-    "rezumat": "Europa se confruntă cu un deficit anual de 10.000 de tone de TNT. Situația este agravată de o explozie violentă produsă la o fabrică de profil din Serbia, în timp ce Rusia produce anual 50.000 de tone.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/extern/europa-are-un-deficit-anual-de-10000-de-tone-de-tnt-dupa-explozia-din-serbia-rusia-produce-50000-de-tone-675615.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F15%2F675615%2Ffotojet-14-3b6dece3.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-15T08:32:11Z"
-  },
-  {
-    "titlu": "Maia Sandu a retras cetățenia moldovenească pentru 41 de persoane",
-    "rezumat": "Președinta Republicii Moldova a semnat decretul prin care a retras cetățenia a 41 de persoane. Este vorba despre bărbați și femei care activează în structuri militare și de securitate nelegitime din regiunea transnistreană.",
-    "sursa": "Diez.md",
-    "regiune": "MD",
-    "link": "https://diez.md/2026/12/15/maia-sandu-a-retras-cetatenia-a-41-de-persoane-afiliate-regimului-de-la-tiraspol-lista-acestora",
-    "imagine": "https://diez.md/wp-content/uploads/2026/01/Maia-Sandu-1.jpg",
-    "data": "2026-12-15T08:32:11Z"
-  },
-  {
-    "titlu": "Zeci de persoane din structurile ilegale transnistrene, lăsate fără cetățenie",
-    "rezumat": "Șeful statului a lăsat fără cetățenia Republicii Moldova 41 de persoane afiliate regimului separatist de la Tiraspol. Decizia a fost luată în urma sesizărilor venite din partea Serviciului de Informații și Securitate.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/84928cd119deb8f6/ultima-ora-41-de-persoane-din-structurile-militare-ilegale-din-transnistria-lasate-fara-cetatenia-rm-de-maia-sandu-cine-a-ajuns-in-lista.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261215091252/760119e1dc0f41eb7e44380964a744a754169f0182629d4b7130d44684682dbb.jpg",
-    "data": "2026-12-15T08:32:11Z"
-  },
-  {
-    "titlu": "Primele ipoteze privind incendiul devastator de la depozitul din Chișinău",
-    "rezumat": "Pompierii investighează două posibile cauze pentru incendiul izbucnit la începutul lunii decembrie. Este vorba despre nerespectarea regulilor de utilizare a echipamentelor electrice și despre fumatul imprudent.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/pompierii-au-prezentat-primele-posibile-cauze-ale-incendiului-de-la-depozitul-din-chisinau-ce-ar-fi-declansat-focul---2774204.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/15/1797323123-10448fef-e7bc-46c7-9573-ec4c11fd2af4.webp",
-    "data": "2026-12-15T08:32:11Z"
   }
 ]
