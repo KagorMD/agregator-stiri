@@ -1,5 +1,131 @@
 [
   {
+    "titlu": "Companiile cu e-Factura primesc TVA integral înapoi",
+    "rezumat": "Guvernul oferă restituirea integrală a TVA-ului acumulat firmelor care folosesc sistemul e-Factura și aparatele de casă conectate electronic. Măsura are rolul de a spori lichiditățile agenților economici.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/companiile-care-folosesc-e-factura-pot-beneficia-de-restituirea-integrala-a-tva",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797351552549-fxd64qr3i3j.jpg",
+    "data": "2026-12-15T16:22:31Z"
+  },
+  {
+    "titlu": "Arestare pentru uciderea unui bucătar chinez în New York",
+    "rezumat": "Un adolescent de 17 ani a fost acuzat de crimă după ce l-a bătut mortal pe imigrantul chinez Jie Cai Liang într-un tren din New York. Imaginile surprinse de camerele de supraveghere arată conflictul dintre victimă și trei tineri.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/15/surveillance-video-shows-confrontation-before-chinese-chef-jie-cai-liangs-fatal-new-york-s",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/65/00/1200x675_cmsv2_8640aa78-e455-57ce-90a2-5133ee3b732e-10036500.jpg",
+    "data": "2026-12-15T16:22:31Z"
+  },
+  {
+    "titlu": "Curtea Constituțională analizează legalitatea interceptărilor",
+    "rezumat": "Magistrații constituționali dezbat patru sesizări privind legalitatea măsurilor speciale de investigație și a interceptărilor telefonice. Se urmărește stabilirea unor garanții clare pentru cetățeni împotriva eventualelor abuzuri ale anchetatorilor.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92763/interceptarile-si-filajul-in-atentia-curtii-constitutionale-ce-garantii-au-cetatenii-impotriva-abuzurilor",
+    "imagine": "https://storage.moldova1.md/images/1fbf42fa-19fb-4c2f-8273-b853c957c75b.jpg",
+    "data": "2026-12-15T16:22:31Z"
+  },
+  {
+    "titlu": "De la corporatie la școala de patiserie în Franța",
+    "rezumat": "La 33 de ani, o fostă angajată din industria tech a renunțat la carieră pentru a învăța arta patiseriei în Franța. Deși îi lipsește salariul generos de la fostul loc de muncă, ea spune că nu regretă deloc decizia.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/quit-corporate-america-moved-france-pastry-school-2026-12",
+    "imagine": "https://i.insider.com/6b1a9b01b54e5809c74e0ab7?width=1200&format=jpeg",
+    "data": "2026-12-15T16:22:31Z"
+  },
+  {
+    "titlu": "Probleme financiare la baza de odihnă a SIS",
+    "rezumat": "Baza de odihnă a Serviciului de Informații și Securitate situată în Koblevo se confruntă cu dificultăți majore în achitarea datoriilor acumulate. Conducerea instituției a solicitat sprijin financiar din partea Guvernului.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/baza-de-odihna-a-sis-din-koblevo-nu-isi-mai-poate-plati-datoriile-musteata-cere-guvernului-bani",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/04/SIS.jpg",
+    "data": "2026-12-15T16:22:31Z"
+  },
+  {
+    "titlu": "Furnizorii de energie, obligați să ofere prețuri mai mici",
+    "rezumat": "Autoritatea Națională de Reglementare în Domeniul Energiei propune ca furnizorii să informeze periodic clienții despre cele mai avantajoase oferte de pe piață. Măsura ar putea aduce economii importante la bugetul consumatorilor.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/anre-furnizori-energie-electrica-oferte-mai-avantajoase-clienti-21091612",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/https___www-gandul-ro_wp-content_uploads_2025_07_3-main-11-1280x731-1.webp",
+    "data": "2026-12-15T16:22:31Z"
+  },
+  {
+    "titlu": "România a învins Spania la Campionatul European de handbal",
+    "rezumat": "Naționala feminină de handbal a României s-a impus în fața Spaniei cu scorul de 32-30, la capătul unui meci disputat la Cluj-Napoca. Partida a contat pentru grupele principale ale Campionatului European.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/sport/romania-invinge-spania-la-campionatul-european-de-handbal-feminin-dupa-un-final-cu-emotii-la-cluj-napoca-23860391",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8178065-mediafax_foto-sorin_pana.jpg",
+    "data": "2026-12-15T16:22:31Z"
+  },
+  {
+    "titlu": "Republica Moldova și ONU pregătesc noul cadru de cooperare",
+    "rezumat": "Autoritățile de la Chișinău și reprezentanții ONU pun bazele strategiei comune de colaborare pentru perioada 2028-2032. Parteneriatul va viza dezvoltarea sustenabilă în diverse domenii de interes național.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/moldova-si-onu-pregatesc-cadrul-de-cooperare-pentru-20282032",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b21654c3ab4b_6b216082abc31_42d73edb-038d-43cd-aa7a-a12401f844c2_0.webp",
+    "data": "2026-12-15T16:22:31Z"
+  },
+  {
+    "titlu": "Serghei Lavrov, primit la reședința lui Donald Trump",
+    "rezumat": "Ministrul rus de Externe, absent din fotografia oficială a summitului G20, a fost fotografiat în compania unor oficiali americani apropiați lui Trump. Imaginile au fost folosite de Moscova pentru a ironiza presupusa izolare internațională a Rusiei.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/imaginile-cu-care-moscova-ironizeaza-izolarea-rusiei-lavrov-in-compania-lui-jd-vance-marco-rubio-si-elon-musk-la-resedinta-lui-trump-foto-video",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/Serghei-Lavrov-Marco-Rubio-JD-Vance-foto-Maria-Zaharova.jpg",
+    "data": "2026-12-15T16:22:31Z"
+  },
+  {
+    "titlu": "Sighiartău anticipează migrarea parlamentarilor liberali spre PSD",
+    "rezumat": "Deputatul PNL Robert Sighiartău susține că parlamentarii excluși din partid se vor alătura social-democraților. El a descris decizia de excludere drept o măsură defensivă adoptată de formațiune.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/sighiartau-crede-ca-parlamentarii-exclusi-din-grupul-liberal-vor-trece-la-psd-voturile-lor-sunt-deja-acolo-4081007",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
+    "data": "2026-12-15T16:22:31Z"
+  },
+  {
+    "titlu": "Regulatorul britanic cere deschiderea WhatsApp pentru alte platforme AI",
+    "rezumat": "Autoritatea pentru Concurență din Marea Britanie a decis că Meta trebuie să permită integrarea agenților de inteligență artificială concurenți pe WhatsApp. Solicitarea vine în contextul unei investigații în curs privind blocarea aplicației Instinct.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/02/whatsapp-iphone-icon.jpg?resize=1200,800",
+    "data": "2026-12-15T16:22:31Z"
+  },
+  {
+    "titlu": "Platforma de tranzacționare Public introduce funcții bazate pe AI",
+    "rezumat": "Compania Public lansează o nouă platformă Pro care include un asistent digital integrat. Acesta poate analiza acțiuni bursiere și poate genera instrumente personalizate pentru investitori.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PublicPro_Press_Image_2.png?quality=90&strip=all&crop=0%2C3.4815841800901%2C100%2C93.03683163982&w=1200",
+    "data": "2026-12-15T16:22:31Z"
+  },
+  {
+    "titlu": "Statele Unite vor vinde avioane F-35 Turciei",
+    "rezumat": "Președintele Donald Trump a anunțat că Statele Unite vor relua livrarea de avioane de vânătoare F-35 către Turcia. Ancara fusese exclusă din acest program militar începând din anul 2019.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets",
+    "imagine": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/15/c41d5c2b-190b-4e9b-aa47-391629c241c0/thumbnail/1200x630g2/b60ec68fc5077e7a7598d8efba66e951/ap26349095176393.jpg",
+    "data": "2026-12-15T16:22:31Z"
+  },
+  {
+    "titlu": "Arest preventiv pentru elevă după un atac asupra unei profesoare",
+    "rezumat": "O elevă de 19 ani din Sibiu a fost arestată preventiv sub acuzația de tentativă de omor calificat, după ce a încercat să dea foc unei profesoare. Procurorii au stabilit că fapta a fost premeditată.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/justitie/update-eleva-liceu-sibiu-turnat-spirt-capul-unei-profesoare-vrand-i-dea-foc-arestata-preventiv-procurorii-acuza-tentativa-omor-calificat-afirma-ar-premeditat-fapta-trecut-agresiva-1922405015002026121523057009",
+    "imagine": "https://i0.1616.ro/media/2/2701/33598/23057009/1/catuse-inquam-photos-virgil-simonescu.jpg?width=640",
+    "data": "2026-12-15T16:22:31Z"
+  },
+  {
     "titlu": "Programul meciurilor de la EHF EURO 2026, transmis în exclusivitate",
     "rezumat": "Campionatul European de handbal feminin din 2026 este difuzat exclusiv pe platforma VOYO. Astăzi se desfășoară mai multe partide importante din competiție.",
     "sursa": "Sport.ro",
@@ -6172,131 +6298,5 @@
     "link": "https://moldova1.md/p/92692/onu-numarul-victimelor-civile-din-ucraina-a-crescut-cu-76-in-ultimele-sase-luni",
     "imagine": "https://storage.moldova1.md/images/d89a89c8-762b-4100-96f9-3f799adf6e6f.jpg",
     "data": "2026-12-15T07:12:37Z"
-  },
-  {
-    "titlu": "Ce poate învăța inteligența artificială de la copiii cu cerințe speciale",
-    "rezumat": "Un profesor analizează modul în care comunicarea nonverbală a unui băiat de nouă ani poate oferi lecții valoroase pentru dezvoltarea inteligenței artificiale. Articolul subliniază importanța sensului care precede cuvântul în înțelegerea umană.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/ce-ar-putea-invata-inteligenta-artificiala-de-la-copiii-cu-cerinte-educationale-speciale-un-baiat-de-noua-ani-care-nu-vorbeste-si-sensul-care-vine-inaintea-cuvantului-op-ed-profesorul-valentin-igna",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2024/07/batch_Elev-Singur-Banca-Ore-Curs-Baiat-Spate-Back-Profesor-Tabla-Predare-Alone-taylor-flowe-4nKOEAQaTgA-unsplash.jpg",
-    "data": "2026-12-15T07:02:44Z"
-  },
-  {
-    "titlu": "File de istorie: Oprirea definitivă a centralei de la Cernobîl",
-    "rezumat": "Data de 15 decembrie marchează momente istorice importante, printre care victoria lui Ștefan cel Mare la Baia și închiderea definitivă a centralei nucleare de la Cernobîl. Trauma provocată de acest accident rămâne însă vie.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/cf09fc7600e2c81d/astazi-in-istorie-cernobil-isi-opreste-definitiv-reactoarele-dar-nu-si-trauma.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261214221256/729cb8ec86a4a43c0ea79d1ebabe2405eb5b55b26176c6e3bb8d2adbb0abc1d3.jpg",
-    "data": "2026-12-15T07:02:44Z"
-  },
-  {
-    "titlu": "Reuniune crucială la Bruxelles privind extinderea Uniunii Europene",
-    "rezumat": "Miniștrii afacerilor europene din cele 27 de state membre se reunesc la Bruxelles pentru a discuta despre extinderea UE. Evenimentul este marcat însă de aspecte birocratice și conferințe interguvernamentale cu Muntenegru și Albania.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92701/exclusiv-extinderea-ue-pe-pilot-automat-la-bruxelles--un-an-record-un-final-in-surdina",
-    "imagine": "https://storage.moldova1.md/images/e8ee1c7c-8251-4a40-a4d3-f9f05f046079.jpg",
-    "data": "2026-12-15T07:02:44Z"
-  },
-  {
-    "titlu": "Cantautorul Ducu Bertzi va fi înmormântat la Cimitirul Bellu",
-    "rezumat": "Cunoscutul cantautor Ducu Bertzi, care s-a stins din viață la sfârșitul săptămânii trecute, va fi condus pe ultimul drum marți. Ceremonia religioasă și înmormântarea vor avea loc la Cimitirul Bellu din Capitală.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/ducu-bertzi-condus-astazi-pe-ultimul-drum-cand-si-unde-vor-avea-loc-ceremonia-religioasa-si-inmormantarea.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/15/060839/ducu-bertzi.jpg?fm=jpg&q=80&fit=crop&crop=3500%2C1968%2C0%2C365&watermark=og&w=1280",
-    "data": "2026-12-15T07:02:44Z"
-  },
-  {
-    "titlu": "Vitalie Neagu este noul lider al regiunii transnistrene",
-    "rezumat": "Vicepremierul Vitalie Neagu a fost ales cu o majoritate covârșitoare la conducerea regiunii separatiste Transnistria. El este primul lider de la Tiraspol care deține cetățenie moldovenească, victoria sa confirmând influența continuă a holdingului Sheriff.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/vitalie-neagu-este-noul-lider-al-transnistriei-si-primul-care-detine-cetatenie-moldoveneasca-1922405615102026120823056003",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23056003/1/vitalie-neagu.jpg?width=640",
-    "data": "2026-12-15T07:02:44Z"
-  },
-  {
-    "titlu": "Român arestat în Italia după ce a furat șampanie de mii de euro",
-    "rezumat": "Un tânăr român în vârstă de 25 de ani a fost reținut la Torino pentru furt calificat. Acesta a furat zeci de sticle de șampanie premium din supermarketuri, prejudiciul total depășind mii de euro.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/cum-a-incercat-un-roman-sa-fuga-cu-19-sticle-de-2579137.html",
-    "imagine": "https://cdn.adh.reperio.news/image-3/3dd9d247-daff-48cf-af3f-246a309a2a28/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-15T07:02:44Z"
-  },
-  {
-    "titlu": "Alexandr Stoianoglo va depune miercuri jurământul ca membru al Guvernului",
-    "rezumat": "Noul bașcan al Găgăuziei, Alexandr Stoianoglo, va depune jurământul oficial în cadrul unei ceremonii organizate miercuri la sediul Președinției. Acesta își va prelua astfel atribuțiile de membru al Cabinetului de miniștri.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/alexandr-stoianoglo-va-depune-miercuri-juramantul-in-calitate-de-membru-al-guvernului",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797317539025-d9csxfts5rt.jpg",
-    "data": "2026-12-15T07:02:44Z"
-  },
-  {
-    "titlu": "Prognoza meteo pentru Crăciun, Revelion și începutul anului 2027",
-    "rezumat": "Meteorologii anunță temperaturi mai ridicate decât cele normale pentru această perioadă pe parcursul sărbătorilor de iarnă. În ultima săptămână a lunii decembrie sunt așteptate și cantități mai mari de precipitații la nivel național.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/meteo/cum-va-fi-vremea-de-revelion-si-in-primele-zile-din-2027-meteorologii-au-actualizat-prognoza-pentru-urmatoarele-patru-saptamani-4079925",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE1JTJGMzEyNzEwNl8zMTI3/MTA2X3Byb2ZpbWVkaWEtMDg5MDAyMTE5/My5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD03YzYwZmMwZDVlMTM5MTBjMzRkZWNlZDhhMmRkMGMwNA==.thumb.jpg",
-    "data": "2026-12-15T07:02:44Z"
-  },
-  {
-    "titlu": "Mii de moldoveni au pierdut compensațiile la energie din cauza mașinilor noi",
-    "rezumat": "Aproximativ două mii de solicitanți de ajutoare pentru energie au fost excluși din program deoarece dețin autovehicule fabricate în ultimii trei ani. Măsura vizează eficientizarea acordării sprijinului financiar pentru populație.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/social/in-moldova-circa-2-mii-de-solicitanti-nu-vor-primi-compensatii-pentru-energie-din-cauza-automobilelor-noi",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/455035287a864de054257665897fb970.jpg",
-    "data": "2026-12-15T07:02:44Z"
-  },
-  {
-    "titlu": "Alexandr Stoianoglo va depune jurământul ca Bașcan la Președinție",
-    "rezumat": "Noul Bașcan al Găgăuziei, Alexandr Stoianoglo, va depura jurământul miercuri, 16 decembrie, la sediul Președinției. La eveniment vor participa șefa statului, Maia Sandu, și premierul Vasile Tofan.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92702/alexandr-stoianoglo-va-fi-investit-oficial-in-functia-de-bascan-ceremonia-va-avea-loc-la-sediul-presedintiei",
-    "imagine": "https://storage.moldova1.md/images/14c701a7-3760-47a2-ab65-9334c41c7a08.jpg",
-    "data": "2026-12-15T06:52:09Z"
-  },
-  {
-    "titlu": "Petrecere de pomină în vestiarul celor de la Al-Sadd",
-    "rezumat": "Echipa Al-Sadd din Doha a sărbătorit cu entuziasm cucerirea cupei. Fostul jucător al Rapidului, în prezent secundul lui Răzvan Lucescu, a făcut spectacol în vestiarul arabilor.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/ce-nebunie-fostul-rapidist-secund-al-lui-razvan-lucescu-in-qatar-a-facut-show-in-vestiarul-arabilor.html",
-    "imagine": "https://www.sport.ro/img/2026/12/15/064610/deschidere-qatar.jpeg?fm=jpg&q=80&fit=crop&crop=1600%2C900%2C0%2C0&w=1280",
-    "data": "2026-12-15T06:52:09Z"
-  },
-  {
-    "titlu": "Spitalele din România vor publica indicatorii de performanță online",
-    "rezumat": "Toate unitățile sanitare din țară vor fi obligate să își facă publice datele privind activitatea medicală. Ministerul Sănătății le va pune la dispoziție o platformă dedicată în acest scop.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/anunturi/video-spitatele-din-romania-vor-fi-obligate-sa-si-publice-indicatorii-de-performanta-pe-internet-ministerul-sanatatii-le-va-pune-la-dispozitie-o-platforma-online-in-acest-sens-19291399",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/02/pacient-spital.jpg",
-    "data": "2026-12-15T06:52:09Z"
-  },
-  {
-    "titlu": "Banca Centrală Europeană pregătește un nou design pentru bancnotele euro",
-    "rezumat": "Bancnotele euro vor avea o nouă identitate vizuală, podurile și arcadele fiind înlocuite cu păsări și peisaje naturale. Noile modele au fost prezentate de BCE în urma unei consultări publice.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/euro-isi-schimba-infatisarea-cum-vor-arata-noile-bancnote-si-ce-se-va-intampla-cu-cele-vechi",
-    "imagine": "https://bani.md/wp-content/uploads/2022/01/100864-gbp-eur-euro-data-in-focus.jpg",
-    "data": "2026-12-15T06:52:09Z"
-  },
-  {
-    "titlu": "Guvernul a suplimentat bugetul Sănătății cu peste 488 de milioane de lei",
-    "rezumat": "Executivul a aprobat o hotărâre prin care bugetul Fondului național unic de asigurări sociale de sănătate este suplimentat pentru anul 2026. Suma alocată se ridică la aproape 489 de milioane de lei.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/bugetul-fondului-national-unic-de-asigurari-sociale-de-sanatate-suplimentat-cu-peste-488-de-milioane-de-lei_1004881.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/08/calculator-salarii.jpg",
-    "data": "2026-12-15T06:52:09Z"
   }
 ]
