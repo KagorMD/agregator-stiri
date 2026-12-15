@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Uniunea Europeană vrea să interzică utilizarea inteligenței artificiale la concedierea angajaților",
+    "rezumat": "Comisia Europeană propune interzicerea sistemelor de inteligență artificială folosite pentru sancționarea sau concedierea salariaților. De asemenea, pachetul legislativ include introducerea dreptului la deconectare pentru lucrătorii din statele membre.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25308635071849-1797372267.jpg?resize=1920%2C1440",
+    "data": "2026-12-15T23:52:06Z"
+  },
+  {
+    "titlu": "Cum combat Nigeria, RD Congo și Sierra Leone poluarea cu plastic",
+    "rezumat": "Trei state africane implementează măsuri noi pentru a reduce deșeurile de plastic și a proteja mediul înconjurător. Inițiativele locale vin în sprijinul conservării naturii și al dezvoltării durabile pe continent.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/how-three-african-countries-tackle-plastic-waste-focus-on-nigeria-drc-and-sierra-leone",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/14124534/DSC_0501.jpg",
+    "data": "2026-12-15T23:52:06Z"
+  },
+  {
+    "titlu": "Amazon avertizează că 5.000 de locuri de muncă din New York sunt în pericol",
+    "rezumat": "Compania susține că un proiect de lege susținut de Mamdani ar duce la pierderea a mii de joburi în domeniul livrărilor. Dacă inițiativa va fi adoptată, gigantul de e-commerce avertizează asupra unor consecințe economice majore.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/amazon-5-000-people-lose-jobs-mamdani-backed-bill-passes-2026-12",
+    "imagine": "https://i.insider.com/6b21cc6364802c1a54065005?width=1200&format=jpeg",
+    "data": "2026-12-15T23:52:06Z"
+  },
+  {
     "titlu": "Războiul din Ucraina și energia, în topul discuțiilor de la G20",
     "rezumat": "Situația din Ucraina a reprezentat o temă centrală la summitul G20. Liderii mondiali au dezbătut această criză, deși țara nu a participat oficial la reuniune.",
     "sursa": "Al Jazeera",
@@ -6270,33 +6297,6 @@
     "regiune": "INT",
     "link": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
     "imagine": "https://spectrum.ieee.org/media-library/two-large-industrial-buildings-with-flat-roofs-and-a-row-of-diesel-generators-running-the-length-of-one-of-the-buildings.jpg?id=68830549&width=1200&height=600&coordinates=0%2C168%2C0%2C169",
-    "data": "2026-12-15T12:22:17Z"
-  },
-  {
-    "titlu": "Patrice Evra critică dur actuala echipă Manchester United",
-    "rezumat": "Fostul fundaș francez s-a arătat scandalizat de situația actuală a clubului de pe Old Trafford. Acesta a lansat acuzații grave la adresa jucătorilor actuali.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/anglia/patrice-evra-face-praf-actuala-echipa-a-lui-manchester-united-se-mai-pot-uita-in-oglinda-nici-ghetele-nu-i-am-fi-lasat-sa-le-curete.html",
-    "imagine": "https://www.sport.ro/img/2026/12/15/113659/patrice-evra.jpg?fm=jpg&q=80&fit=crop&crop=6919%2C3891%2C0%2C130&w=1280",
-    "data": "2026-12-15T12:22:17Z"
-  },
-  {
-    "titlu": "România pregătește planuri majore pentru reconstrucția Ucrainei",
-    "rezumat": "Guvernul de la București își propune ca România să redevină principalul hub pentru proiectele economice de reconstrucție. Companiile românești sunt vizate să aibă un rol central.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/luca-niculescu-romania-trebuie-sa-fie-principalul-hub-pentru-reconstructia-ucrainei-ce-pregateste-guvernul-de-la-bucuresti",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797334829377-mfodfnrrlp.jpg",
-    "data": "2026-12-15T12:22:17Z"
-  },
-  {
-    "titlu": "Giovanni Van Bronckhorst a demisionat de la conducerea clubului Feyenoord",
-    "rezumat": "Antrenorul olandez a părăsit echipa din Rotterdam în plină criză sportivă. Decizia vine la doar cinci luni și jumătate de la revenirea sa pe bancă.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/la-cinci-luni-si-jumatate-de-la-revenire-giovanni-van-bronckhorst-si-a-dat-demisia-din-functia-de-antenor-al-echipei-feyenoord-1922401415272026121423056697",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23056697/1/giovanni.jpg?width=640",
     "data": "2026-12-15T12:22:17Z"
   }
 ]
