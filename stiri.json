@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Măsuri fiscale și salarii mai mari anunțate pentru 2027",
+    "rezumat": "Ministra Finanțelor a prezentat principalele măsuri pentru 2027, care includ majorări salariale în sectorul public și facilități fiscale. De asemenea, sunt prevăzute fonduri importante pentru investiții în infrastructură, sănătate și educație.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92736/-folosim-mai-eficient-fiecare-leu--salarii-majorate-facilitati-fiscale-si-investitii-in-2027",
+    "imagine": "https://storage.moldova1.md/images/317bb93c-e0ae-485f-a318-0c5dc625877e.jpg",
+    "data": "2026-12-15T12:42:24Z"
+  },
+  {
+    "titlu": "Tesla obține aprobarea UE pentru sistemul de conducere asistată",
+    "rezumat": "Statele membre ale Uniunii Europene au votat în favoarea implementării sistemului de conducere autonomă dezvoltat de Tesla. Anunțul a fost făcut chiar de către producătorul american de mașini electrice.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/fcd3f68140dba906/victorie-pentru-elon-musk-in-europa-ue-a-aprobat-sistemul-de-conducere-autonoma-al-tesla.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261215141228/9591f699-88df-4a7b-91af-a37af291c215.png",
+    "data": "2026-12-15T12:42:24Z"
+  },
+  {
+    "titlu": "Ministerul Apărării subliniază importanța serviciului militar obligatoriu",
+    "rezumat": "Reprezentanții Ministerului Apărării explică necesitatea introducerii armatei obligatorii prin prisma importanței de a avea cetățeni bine pregătiți pentru apărare. Această măsură este considerată crucială pentru securitatea națională.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/este-crucial-sa-avem-cetateni-pregatiti-ministerul-apararii-explica-de-ce-avem-nevoie-de-armata-obligatorie",
+    "imagine": "https://realitatea.md/wp-content/uploads/2024/05/ministerul-apararii-cover.jpg",
+    "data": "2026-12-15T12:42:24Z"
+  },
+  {
+    "titlu": "Șeful companiei Lettall a demisionat în urma acuzațiilor din SUA",
+    "rezumat": "Shuwei „Sam” Shao a renunțat la toate funcțiile de la Jiangsu Lettall Electronic la scurt timp după ce autoritățile americane i-au adus acuzații legate de cipuri Nvidia. El rămâne însă un acționar majoritar al companiei.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/lettall-chairman-shao-resigns-nvidia-chip-indictment-121526",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/nvidia.jpg",
+    "data": "2026-12-15T12:42:24Z"
+  },
+  {
+    "titlu": "Compania aeriană Fly Lili, trimisă în judecată pentru un prejudiciu uriaș",
+    "rezumat": "Firma care a transportat mercenari în Congo a fost trimisă în judecată alături de doi manageri pentru neplata contribuțiilor salariale. Prejudiciul adus statului este estimat la 13,4 milioane de lei.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/justitie/fly-lili-compania-care-a-transportat-mercenarii-lui-horatiu-potra-in-congo-trimisa-in-judecata-pentru-un-prejudiciu-de-134-milioane-de-lei-23860253",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/908041038_1013313461098061_6651729927751372532_n.png",
+    "data": "2026-12-15T12:42:24Z"
+  },
+  {
+    "titlu": "Medicii din ambulatoriu critică noile măsuri fiscale pentru 2027",
+    "rezumat": "Asociația Profesională a Medicilor de Ambulator avertizează că proiectul de ordonanță elimină creșterile salariale programate pentru începutul anului. Organizația solicită publicarea unei analize de impact și menținerea majorărilor.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/sanatate/meicii-din-ambulatorii-critica-proiectul-2579274.html",
+    "imagine": "https://cdn.adh.reperio.news/image-a/ad86a7b0-d595-4fdd-b6c6-ce8187ad1099/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-15T12:42:24Z"
+  },
+  {
+    "titlu": "PSG pregătește o ofertă de 70 de milioane de euro",
+    "rezumat": "Confruntat cu accidentările unor jucători cheie, clubul Paris Saint-Germain caută soluții offensive pentru perioada de transferuri din ianuarie. Conducerea este gata să investească sume importante pentru a întări lotul.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/psg-sparge-banca-parizienii-au-gasit-inlocuitor-pentru-khvicha-kvaratskhelia-si-desire-doue-4662037",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxNCUyRjMxMjY5MjBfMzEyNjkyMF9r/dmFyYS1kb3VlLnBuZyZ3PTEyMDAmaD02/MzAmemM9MSZoYXNoPTZmYjNmODQzYTY0M2UyMzg3YjFmZDMwYjdkMjEyNmI5.thumb.jpg",
+    "data": "2026-12-15T12:42:24Z"
+  },
+  {
+    "titlu": "Bătălia pentru supremație pe piața asistenților virtuali bazați pe inteligență artificială",
+    "rezumat": "Google Gemini intră în competiție alături de Meta Muse, OpenAI Dots și Instinct pentru a deveni asistentul AI preferat al utilizatorilor. Fiecare dintre aceste soluții vine cu avantaje și dezavantaje proprii pe piață.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/google-gemini-meta-muse-openai-dots-instinct-ai-agents-compared-2026-12",
+    "imagine": "https://i.insider.com/6b206b7b1d46fc6a7bdf800c?width=1200&format=jpeg",
+    "data": "2026-12-15T12:42:24Z"
+  },
+  {
+    "titlu": "Revista Știință & Tehnică continuă tradiția promovării inovației în România",
+    "rezumat": "Cu o istorie de peste șapte decenii, publicația aduce în atenția publicului teme de actualitate despre viitor și tehnologie. Inițiativa urmărește să pregătească societatea românească pentru provocările tehnologice viitoare.",
+    "sursa": "Știință & Tehnică",
+    "regiune": "RO",
+    "link": "https://stiintasitehnica.com/pregatim-romania-pentru-impactul-cu-viitorul",
+    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2024/05/st.jpg",
+    "data": "2026-12-15T12:42:24Z"
+  },
+  {
+    "titlu": "Snoop Dogg va produce o dramă dedicată industriei hip-hop",
+    "rezumat": "Cunoscutul artist Snoop Dogg a fost confirmat în rolul de producător executiv pentru lungmetrajul intitulat „Savage Lands”. Filmul va explora culisele și realitățile din lumea muzicii hip-hop.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/muzica-si-filme/snoop-dogg-produce-filmul-savage-lands-o-drama-despre-culisele-muzicii-hip-hop-19291418",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/snoop-dogg-1024x683-1.jpg",
+    "data": "2026-12-15T12:42:24Z"
+  },
+  {
     "titlu": "Șase suspecți, vizat într-un dosar de spălare a 100 de milioane de lei",
     "rezumat": "Procurorii au efectuat percheziții într-un dosar de spălare de bani care vizează șase persoane. Sumele uriașe tranzitate prin conturi externe au fost investite în bunuri imobile, autovehicule și afaceri în Republica Moldova.",
     "sursa": "ProTV Chișinău",
@@ -6208,95 +6298,5 @@
     "link": "https://www.economica.net/23-milioane-de-clienti-casnici-de-energie-electrica-vor-primi-scrisori-acasa-informare-pentru-cei-ramasi-in-serviciu-universal-urmeaza-reglementare-anre_1004820.html",
     "imagine": "https://www.economica.net/wp-content/uploads/2026/12/george-niculescu-anre.jpg",
     "data": "2026-12-14T19:12:21Z"
-  },
-  {
-    "titlu": "Scumpiri de aproape 50 la sută pentru gunoiul din Chișinău",
-    "rezumat": "Locuitorii din Chișinău ar putea plăti cu aproape 49% mai mult pentru serviciile de salubrizare. Autoritățile municipale propun majorarea tarifului lunar de la 17,50 lei la 26 de lei pe locuitor.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/360bb0d2e8b3a8ad/colectarea-deseurilor-in-chisinau-s-ar-putea-scumpi-cu-aproape-49-ce-tarif-propune-regia-autosalubritate.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261214201256/dd8f3eae-c556-4499-8ec7-436ccf63ae7a.jpg",
-    "data": "2026-12-14T19:12:21Z"
-  },
-  {
-    "titlu": "Atacuri armate sângeroase în provincia Colombiană Cauca",
-    "rezumat": "Cel puțin 13 persoane au fost ucise în urma unui atac armat comis în regiunea Cauca din Columbia. Președintele țării a acuzat grupuri înarmate că au deschis focul asupra oamenilor în zori.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b201da3b0a1-1797266851.jpg?resize=1920%2C1440",
-    "data": "2026-12-14T19:12:21Z"
-  },
-  {
-    "titlu": "Chirurgii subliniază rolul esențial al medicului în operațiile robotizate",
-    "rezumat": "Medicul primar Petru Petrișor precizează că roboții chirurgicali sunt controlați exclusiv de chirurgi, nu de inteligența artificială. Specialistul avertizează că lipsa de experiență a medicului poate transforma o astfel de intervenție într-un dezastru.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/dr-petru-petrisor-cel-putin-momentul-actual-inteligenta-artificiala-controleaza-niciun-robot-robotul-controlat-exclusiv-mine-chirurg-stiu-operez-stiu-fac-robotul-dezastru-1922400614112026122123055225",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23055225/1/dr-petru-petrisor-2.jpg?width=640",
-    "data": "2026-12-14T19:12:21Z"
-  },
-  {
-    "titlu": "Banca Centrală Europeană pregătită să lanseze noi bancnote",
-    "rezumat": "Banca Centrală Europeană a anunțat noul design pentru viitoarea generație de bancnote euro. Noile cupiuri vor avea un aspect inspirat din natură, ilustrând râuri, păsări și instituții europene.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/bdacb1ffdd28b856/euro-se-reinventeaza-cum-vor-arata-noile-bancnote-si-cat-timp-mai-pot-fi-folosite-cele-actuale.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261214201252/f1d9cf4a64aad10d9ecf113766fbf11718c1e1c04e4088158dbcc95abb7f3539.png",
-    "data": "2026-12-14T19:12:21Z"
-  },
-  {
-    "titlu": "Controverse politice privind comasarea județelor din Centrul țării",
-    "rezumat": "Liderul PSD Dragoș Benea critică dur propunerea UDMR de unire a județelor Covasna, Harghita și Mureș. Acesta susține că inițiativa are la bază criterii pur etnice și nu are o perspectivă clară de realizare.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/dragos-benea-critica-comasarea-judetelor-covasna-harghita-mures-21090738",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/899550207_1113441301473381_3953176571285677422_n-e1794573925595.jpg",
-    "data": "2026-12-14T19:12:21Z"
-  },
-  {
-    "titlu": "Ancheită într-un oraș din Oklahoma după un incident rutier",
-    "rezumat": "Imagini tulburătoare surprinse de camerele de corp ale polițiștilor în timpul unui control în trafic au stârnit controverse majore într-o comunitate rurală din Oklahoma.",
-    "sursa": "CBS News World",
-    "regiune": "INT",
-    "link": "https://www.cbsnews.com/news/body-cam-footage-traffic-stop-ends-oklahoma-town-police-force-resigning",
-    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/14/6a24def2-6f33-49b0-9fbb-7d0d1c0f676f/thumbnail/1200x630/7fe03c5c68e30d4e8edff4b1f1c461b9/cbsn-fusion-police-force-resigns-after-bodycam-footage-shows-70-year-old-pepper-sprayed-tased-at-traffic-stop-thumbnail.jpg",
-    "data": "2026-12-14T19:12:21Z"
-  },
-  {
-    "titlu": "Locuințele vechi din București depășesc prețurile celor noi",
-    "rezumat": "Apartamentele vechi din Capitală au ajuns la valori record, un imobil cu trei camere ajungând să coste până la 250.000 de euro. Cumpărătorii preferă în continuare zonele centrale și proximitatea față de stațiile de metrou.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/economic/apartamentele-vechi-mai-scumpe-decat-cele-noi-costa-si-250000-de-euro-unul-cu-trei-camere-675584.html",
-    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/14/xs3xfmmjS9v_3O.jpg",
-    "data": "2026-12-14T19:12:21Z"
-  },
-  {
-    "titlu": "Măsuri de sprijin pentru companiile energetice pe fondul crizelor",
-    "rezumat": "Comisia Națională de Management al Crizelor a aprobat facilități pentru sectorul energetic, incluzând plata întârziată a unor facturi fără penalități. De asemenea, noile capacități de producție vor beneficia de proceduri simplificate pentru conectarea la rețea.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/noi-facilitati-pentru-companiile-energetice-facturi-recalculate-si-termene-extinse-de-plata",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797274849980-qz3twka6se.jpg",
-    "data": "2026-12-14T19:12:21Z"
-  },
-  {
-    "titlu": "Fundașul Francesco Acerbi pune punct carierei de fotbalist",
-    "rezumat": "Fotbalistul italian Francesco Acerbi și-a anunțat retragerea din activitatea sportivă la vârsta de aproape 39 de ani. Decizia vine la scurt timp după ce clubul său a decis să nu îi mai prelungească înțelegerea.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/italia/chivu-nu-i-a-mai-prelungit-contractul-acum-si-a-anuntat-retragerea-din-fotbal-cum-l-a-numit-pe-roman.html",
-    "imagine": "https://www.sport.ro/img/2026/12/14/190533/francesco-acerbi-14.jpg?fm=jpg&q=80&fit=crop&crop=7579%2C4263%2C0%2C474&w=1280",
-    "data": "2026-12-14T19:12:21Z"
-  },
-  {
-    "titlu": "Angajații Hidroserv au declanșat greva japoneză și acuză conducerea Hidroelectrica",
-    "rezumat": "Sindicatul Național Hidroenergetica a anunțat că angajații SSH Hidroserv au intrat în grevă japoneză. Protestatarii aduc acuzații grave la adresa conducerii companiei mamă, Hidroelectrica.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/angajatii-hidroserv-intra-de-astazi-in-greva-japoneza-si-anunta-noi-forme-de-protest-pentru-zilele-urmatoare-sindicatul-salariatilor-aduce-acuze-grave-conducerii-hidroelectrica_1004817.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/hdr.png",
-    "data": "2026-12-14T19:02:18Z"
   }
 ]
