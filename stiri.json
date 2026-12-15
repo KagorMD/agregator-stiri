@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Stocarea energiei, soluția pentru provocările stațiilor de încărcare rapidă",
+    "rezumat": "Extinderea infrastructurii pentru vehicule electrice necesită stații de încărcare rapidă, însă acestea pun o presiune mare pe rețelele electrice. Implementarea tehnologiilor de stocare a energiei poate ajuta la gestionarea eficientă a cererii și la stabilizarea rețelei.",
+    "sursa": "CleanTechnica",
+    "regiune": "INT",
+    "link": "https://cleantechnica.com/battery-powered-ev-charging",
+    "imagine": "https://cleantechnica.com/wp-content/uploads/2023/11/jule_main.png",
+    "data": "2026-12-15T17:12:42Z"
+  },
+  {
+    "titlu": "Dronă neidentificată în spațiul aerian al Republicii Moldova",
+    "rezumat": "O dronă a survolat teritoriul Republicii Moldova timp de 12 minute în timpul atacurilor rusești asupra Ucrainei. Aparatul de zbor a trecut prin regiunea transnistreană înainte de a se întoarce în Ucraina.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/alerta-in-spatiul-aerian-al-republicii-moldova-o-drona-a-survolat-teritoriul-tarii-timp-de-12-minute",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797353578298-i3lhctfpty.jpg",
+    "data": "2026-12-15T17:12:42Z"
+  },
+  {
+    "titlu": "Apple lansează o nouă cameră de securitate pentru interior",
+    "rezumat": "Noua cameră de supraveghere de la Apple este proiectată special pentru integrarea cu platforma HomeKit Secure Video. Dispozitivul oferă funcționalități exclusive accesibile prin aplicația Home.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Indoor-Cam-Shelf.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-15T17:12:42Z"
+  },
+  {
+    "titlu": "Apple Fitness+ introduce un program pentru utilizatorii de GLP-1",
+    "rezumat": "În luna ianuarie, Apple va lansa o serie de antrenamente de forță adaptate utilizatorilor de medicamente GLP-1. Totodată, aplicația Health din iOS va primi actualizări relevante pentru monitorizarea stării de sănătate.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/aplicatii/apple-fitness-lanseaza-un-plan-de-antrenament-pentru-utilizatorii-de-glp-1-19291478",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/2150756398.jpg",
+    "data": "2026-12-15T17:12:42Z"
+  },
+  {
+    "titlu": "Institutul Elie Wiesel cere demiterea senatorului Sorin Lavric",
+    "rezumat": "Institutul solicită retragerea lui Sorin Lavric de la conducerea Comisiei de cultură din Senat, în urma declarațiilor sale controversate. Demersul vine după ce Organizația Femeilor Liberale a sesizat CNCD privind afirmațiile misogine ale parlamentarului.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/institutul-elie-wiesel-cere-demiterea-lui-sorin-lavric-organizatia-femeilor-liber",
+    "imagine": "https://www.datocms-assets.com/43475/1797353644-sorin-lavric.jpeg?auto=format&fit=max&w=1200",
+    "data": "2026-12-15T17:12:42Z"
+  },
+  {
+    "titlu": "Neanderthalienii foloseau ocru pentru prelucrarea pieilor de ren",
+    "rezumat": "Descoperirile recente arată că vânătorii neanderthalieni valorificau pieile de ren pentru a se proteja de frig în timpul ultimei ere glaciare. Aceștia utilizau ocru, un pigment natural, în procesul complex de tăbăcire a pielii.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2.jpg",
+    "data": "2026-12-15T17:12:42Z"
+  },
+  {
+    "titlu": "Investigație: Riscuri de securitate privind activitatea Yandex în Republica Moldova",
+    "rezumat": "Autoritățile de la Chișinău au inițiat o evaluare riguroasă a investițiilor Yandex în țară. Se urmărește stabilirea cine controlează operațiunile locale și unde sunt stocate datele utilizatorilor.",
+    "sursa": "RISE Moldova",
+    "regiune": "MD",
+    "link": "https://www.rise.md/articol/cine-controleaza-yandex-moldova-si-unde-ajung-datele-clientilor",
+    "imagine": "https://www.rise.md/wp-content/uploads/2026/10/Yandex-cover_01.jpg",
+    "data": "2026-12-15T17:12:42Z"
+  },
+  {
+    "titlu": "Declarații controversate ale senatorului Sorin Lavric despre femei și legionarism",
+    "rezumat": "Senatorul AUR Sorin Lavric a susținut că femeile nu sunt potrivite pentru funcții de conducere și a negat caracterul criminal al Mișcării Legionare. Afirmațiile au generat critici dure în spațiul public și politic.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/update-lavric-declaratii-controversate-femeia-aptitudini-functii-conducere-pui-sefia-unui-partid-sansele-aleaga-praful-mari-miscarea-legionara-organizatie-criminala-aberatie-pozitia-aur-1922402615002026121523056955",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23056955/1/screenshot-2026-12-15-151739.png?width=640",
+    "data": "2026-12-15T17:12:42Z"
+  },
+  {
+    "titlu": "AUR încearcă să gestioneze scandalul provocat de afirmațiile lui Sorin Lavric",
+    "rezumat": "Partidul AUR s-a distanțat oficial de declarațiile misogine ale lui Sorin Lavric, invocând însă activitatea politică anterioară a acestuia pentru a-i lua apărarea. Poziția partidului rămâne ambivalentă în fața criticilor.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/aur-se-delimiteaza-de-afirmatiile-misogine-ale-lui-sorin-lavric-dar-in-acelasi-timp-ii-ia-apararea-4081061",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE1JTJGMzEyOTM2Ml8zMTI5/MzYyX3NvcmluLWxhdnJpYy0xLmpwZyZ3/PTEyMDAmaD02MzAmemM9MSZoYXNoPTU5/MmE3MzllYmY2ZmM2MmJhMmQzNTk5ODUwNzU5NWY5.thumb.jpg",
+    "data": "2026-12-15T17:12:42Z"
+  },
+  {
+    "titlu": "Rusia și Ucraina au efectuat cel mai mare schimb de prizonieri",
+    "rezumat": "Primul schimb de prizonieri de mare amploare din cadrul conflictului a avut loc marți în Belarus. Acordul a fost stabilit în urma unor negocieri desfășurate luna trecută la Abu Dhabi.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/articles/cm4gn138dl9wo",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/d612/live/3f78d8a0-f8a6-11f1-a11e-7d1d67700488.jpg",
+    "data": "2026-12-15T17:12:42Z"
+  },
+  {
+    "titlu": "Microbuz cu 21 de elevi implicat într-un accident rutier în raionul Comrat",
+    "rezumat": "Un microbuz care transporta copii spre liceu s-a răsturnat pe un traseu din Republica Moldova. O fetiță de 8 ani a fost rănită și transportată de urgență la spital.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/f07d88216478c847/foto-un-microbuz-cu-21-de-copii-a-derapat-de-pe-traseu-si-s-a-rasturnat-in-drum-spre-un-liceu-din-comrat-o-fetita-de-8-ani-ranita.html",
+    "imagine": "https://media.unimedia.info/unimedia/2026121510128/ceab5ebc-7713-418b-9fd1-2a5ddae08acb.jpg",
+    "data": "2026-12-15T17:12:42Z"
+  },
+  {
+    "titlu": "Emisiile de CO2 ale Chinei scad pentru prima dată",
+    "rezumat": "Datorită expansiunii surselor de energie curată, China a înregistrat o scădere a emisiilor de dioxid de carbon. Această premieră are loc în ciuda creșterii constante a cererii de energie electrică.",
+    "sursa": "Carbon Brief",
+    "regiune": "INT",
+    "link": "https://www.carbonbrief.org/analysis-clean-energy-just-put-chinas-co2-emissions-into-reverse-for-first-time",
+    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2025/05/3AN9G2G.webp",
+    "data": "2026-12-15T17:12:42Z"
+  },
+  {
+    "titlu": "Șofer sancționat după ce a transportat o victimă în portbagaj",
+    "rezumat": "Un șofer a lovit un pieton în Grigoriopol, iar în loc să sune la ambulanță, a transportat victima acasă în portbagaj pentru a-i acorda ajutor. Autoritățile au intervenit și l-au sancționat pe conducătorul auto.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/a-lovit-un-pieton-si-l-a-dus-acasa-in-portbagaj-pentru-a-i-acorda-primul-ajutor-soferul-sanctionat",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/masina-accident.jpg",
+    "data": "2026-12-15T17:12:42Z"
+  },
+  {
+    "titlu": "Bucureștiul, pe locul doi în topul orașelor cu șomaj scăzut",
+    "rezumat": "Capitala României se menține printre centrele urbane cu cea mai redusă rată a șomajului. Datele confirmă dinamismul pieței muncii din zona metropolitană a Bucureștiului.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/romania-in-topul-oraselor-cu-cel-mai-mic-somaj-bucurestiul-este-pe-locul-al-doilea",
+    "imagine": "https://www.ziarulnational.md/getimages/1086x1448x2/large/6b216661283cf_Highest-and-Lowest-Unemployment-Rates-by-City-1.webp",
+    "data": "2026-12-15T17:12:42Z"
+  },
+  {
+    "titlu": "Profilul locuitorilor din cartierul Pipera: Demografii și venituri",
+    "rezumat": "Cartierul Pipera este recunoscut ca o zonă rezidențială pentru profesioniști cu venituri peste medie. Analiza statistică a acestui cartier rămâne dificilă din cauza fragmentării administrative a zonei.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/imobiliare/profil-socio-economic-locuitori-cartier-pipera-the-district-report-2029492",
+    "imagine": "https://s1.ziareromania.ro/?mmid=ce8b056b262f0774b5",
+    "data": "2026-12-15T17:12:42Z"
+  },
+  {
     "titlu": "Ghid util pentru alegerea dispozitivelor de tip smart home",
     "rezumat": "Automatizarea locuinței a devenit accesibilă pentru mulți utilizatori, însă alegerea echipamentelor potrivite necesită o analiză atentă. Articolul oferă recomandări pentru termostate, sisteme de securitate și asistenți vocali.",
     "sursa": "The Verge",
@@ -33,15 +168,6 @@
     "regiune": "RO",
     "link": "https://pressone.ro/video-reteaua-securistilor-si-revolutia-cazul-pahontu-terenul-a-fost-pregatit-din-timp",
     "imagine": "https://img.pressone.ro/7-SgpyKrMME1YvcHvxXUgkrbkxI=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F15182450%2F1.png",
-    "data": "2026-12-15T17:02:18Z"
-  },
-  {
-    "titlu": "Tradițiile de Crăciun, promovate printr-o expoziție la Parlament",
-    "rezumat": "Peste 120 de documente și materiale despre datinile de Crăciun sunt expuse în incinta Parlamentului Republicii Moldova. Expoziția subliniază importanța păstrării patrimoniului cultural și a tradițiilor naționale.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/peste-120-de-documente-despre-traditiile-de-craciun-expuse-la-parlament",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x801x2/large/6b2157336d2d4_6b21501ced50b_IMGL5431.webp",
     "data": "2026-12-15T17:02:18Z"
   },
   {
@@ -6172,131 +6298,5 @@
     "link": "https://www.mediafax.ro/social/presa-maghiara-lauda-sistemul-energetic-al-romaniei-este-considerat-mai-echilibrat-si-mai-putin-dependent-de-importuri-23860057",
     "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/08/8149006-mediafax_foto-justinel_stavaru-1.jpg",
     "data": "2026-12-15T08:12:13Z"
-  },
-  {
-    "titlu": "Amendă penală pentru piratarea producțiilor video Pro TV",
-    "rezumat": "Un bărbat a fost sancționat cu o amendă penală de 24.900 de lei. Acesta a fost condamnat după ce a distribuit ilegal filme și emisiuni pe un site pirat.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/muzica-si-filme/amenda-penala-de-24-900-de-lei-pentru-un-barbat-care-a-publicat-ilegal-filme-si-emisiuni-pro-tv-pe-un-site-pirat-19291410",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/2149007844.jpg",
-    "data": "2026-12-15T08:02:09Z"
-  },
-  {
-    "titlu": "Tichetele de masă ar putea crește până la 100 de lei",
-    "rezumat": "Valoarea maximă a tichetelor de masă ar putea fi majorată de la 75 la 100 de lei, în urma unei propuneri a patronatelor. Ministerul Finanțelor s-a arătat deschis să analizeze această solicitare.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/vesti-bune-pentru-seful-energocom-eugen-buzatu-valoarea-tichetelor-pentru-mancare-ar-putea-creste-la-100-de-lei",
-    "imagine": "https://bani.md/wp-content/uploads/2026/11/buzatu.jpg",
-    "data": "2026-12-15T08:02:09Z"
-  },
-  {
-    "titlu": "Călin Georgescu cere în instanță ridicarea arestului la domiciliu",
-    "rezumat": "Fostul candidat la alegerile prezidențiale se prezintă în fața judecătorilor pentru a scăpa de arestul la domiciliu și de brățarea electronică. El este judecat într-un dosar în care este acuzat de înșelăciune.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/justitie/calin-georgescu-ajunge-azi-de-doua-ori-in-fata-judecatorilor-fostul-candidat-incearca-sa-scape-de-arestul-la-domiciliu-4079989",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE1JTJGMzEyNzE5N18zMTI3/MTk3X0lEMjk3NDg1LUlOUVVBTS1QSE9U/T1MtR0VPUkdFLUNBTElOLmpwZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPWNmODQ4/NWY2YjhlM2I4MGU4MGRjMmVhMjA3NjM1NmUx.thumb.jpg",
-    "data": "2026-12-15T08:02:09Z"
-  },
-  {
-    "titlu": "Două ipoteze privind cauza incendiului de la Poșta Veche",
-    "rezumat": "Specialiștii IGSU investighează două posibile cauze pentru incendiul masiv izbucnit la depozitul din Chișinău. Printre variante se numără nerespectarea regulilor de exploatare a echipamentelor.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/doua-posibile-cauze-ale-incendiului-de-la-posta-veche-examinate-de-specialistii-igsu",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/pompieri-1.jpg",
-    "data": "2026-12-15T08:02:09Z"
-  },
-  {
-    "titlu": "Hackerii bazați pe inteligență artificială, distrași de jocuri video",
-    "rezumat": "Un experiment recent arată că agenții cibernetici bazați pe inteligență artificială își abandonează atacurile dacă întâlnesc un joc video. Aceștia se poticnesc atunci când sunt expuși unor distracții simple.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/hackerii-cu-inteligenta-artificiala-au-un-calcai-al-lui-ahile-surprinzator-daca-le-lasi-un-joc-video-in-cale-uita-complet-de-atac-si-se-apuca-de-jucat",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/03/hacker-cropped.jpg",
-    "data": "2026-12-15T08:02:09Z"
-  },
-  {
-    "titlu": "Curtea Supremă menține dizolvarea partidelor succesoare ale formațiunii Șor",
-    "rezumat": "CSJ a respins recursul formulat de patru formațiuni politice asociate fostului Partid „Șor”. Decizia confirmă dizolvarea acestor partide considerate succesoare ale formațiunii neconstituționale.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/csj-a-mentinut-dizolvarea-celor-patru-partide-succesoare-ale-fostului-partid-sor",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797321239986-6bhvky6b40x.jpg",
-    "data": "2026-12-15T08:02:09Z"
-  },
-  {
-    "titlu": "Cauzele probabile ale incendiului devastator din Chișinău",
-    "rezumat": "IGSU analizează două ipoteze principale în cazul incendiului de proporții din 9 decembrie. Este vorba despre nerespectarea regulilor la instalațiile electrice și imprudența în timpul fumatului.",
-    "sursa": "Știri.md",
-    "regiune": "MD",
-    "link": "https://stiri.md/article/social/ce-ar-fi-provocat-incendiul-de-pe-strada-studentilor-igsu-inainteaza-doua-versiuni",
-    "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/d3cf384f0a2288d0c48ad5e8298d0b0f.jpg",
-    "data": "2026-12-15T08:02:09Z"
-  },
-  {
-    "titlu": "Posibilă avarie majoră în sistemul de termoficare din Capitală",
-    "rezumat": "Rețeaua de termoficare din București se confruntă cu o potențială avarie majoră marți dimineață. ELCEN a fost nevoită să suplimenteze masiv debitul de apă din sistem.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/posibila-avarie-majora-in-reteaua-de-termoficare-2579156.html",
-    "imagine": "https://cdn.adh.reperio.news/image-e/ea094513-abb2-4f73-a0ef-1c667fa687d0/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-15T08:02:09Z"
-  },
-  {
-    "titlu": "Noi detalii despre incendiul de proporții dintr-un depozit capitalei",
-    "rezumat": "Autoritățile investighează circumstanțele în care s-a produs incendiul de la depozitul din Chișinău. Inspectoratul General pentru Situații de Urgență ia în calcul două scenarii principale.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/15/cum-a-izbucnit-incendiul-de-proportii-de-la-un-depozit-din-chisinau-igsu-ia-in-calcul-doua-scenarii/314459",
-    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F09%2F51cfc61e-ec81-415e-b243-e5ecc1248e14_cristi.webp&width=1200&height=630",
-    "data": "2026-12-15T08:02:09Z"
-  },
-  {
-    "titlu": "Călin Georgescu, audiat marți în două dosare penale diferite",
-    "rezumat": "Fostul candidat la președinție trebuie să se prezinte în fața magistraților în două cauze distincte. Este vorba despre un dosar de propagandă legionară și o cauză privind măsurile preventive pentru înșelăciune.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/justitie/calin-georgescu-asteptat-marti-doua-ori-fata-magistratilor-tribunalul-ilfov-masuri-preventive-dosarul-inselaciune-judecatoria-sectorului-1-dosarul-propaganda-legionara-1922405815232026120923056083",
-    "imagine": "https://i0.1616.ro/media/2/2701/33598/23056083/1/instant-calin-georgescu-diicot-017-inquam-photos-george-calin.jpg?width=640",
-    "data": "2026-12-15T08:02:09Z"
-  },
-  {
-    "titlu": "Cel mai amplu schimb de prizonieri între Rusia și Ucraina",
-    "rezumat": "Rusia și Ucraina se pregătesc să efectueze cel mai mare schimb de prizonieri de război de până acum. Operațiunea este programată să aibă loc în Belarus, marți și miercuri.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/c625b660241c195b/rusia-si-ucraina-se-pregatesc-acum-de-cel-mai-mare-schimb-de-prizonieri-din-timpul-razboiului-anuntul-tarii-unde-va-avea-loc.html",
-    "imagine": "https://media.unimedia.info/unimedia/2026121509124/9ecdc01e-9b02-4a75-9ba6-1fb272cb6588.png",
-    "data": "2026-12-15T07:52:27Z"
-  },
-  {
-    "titlu": "Jandarmeria Română avertizează asupra unui videoclip fals generat cu IA",
-    "rezumat": "Un videoclip care prezintă un presupus dialog între jandarmi români cu însemne franceze este fals. Instituția a semnalat că imaginile au fost create cu ajutorul inteligenței artificiale.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/jadarmeria/steag-franta-brat-fake-news-circula-retele-sociale-2053724",
-    "imagine": "https://s2.ziareromania.ro/?mmid=7b8b056b41a70fdaa1",
-    "data": "2026-12-15T07:52:27Z"
-  },
-  {
-    "titlu": "DSU analizează trimiterea de ajutoare în Serbia după explozia de lângă Belgrad",
-    "rezumat": "Departamentul pentru Situații de Urgență evaluează oportunitatea trimiterii de specialiști și echipamente în Serbia. Demersul vine după ce țara vecină a activat mecanismul european de protecție civilă în urma unei catastrofe.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/surse-dsu-analizeaza-trimiterea-de-specialisti-si-echipamente-in-serbia-dupa-explozia-de-langa-belgrad",
-    "imagine": "https://www.datocms-assets.com/43475/1797160818-profimedia-explozie-serbia.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-15T07:52:27Z"
-  },
-  {
-    "titlu": "Comisiile PE susțin extinderea schemei de protecție pentru industria auto europeană",
-    "rezumat": "Trei comisii ale Parlamentului European au aprobat includerea mașinilor electrice din Marea Britanie și a componentelor din Japonia și Coreea de Sud în schema „Made in Europe”. Proiectul vizează protejarea producătorilor locali de importurile ieftine.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/made-in-europe-pe-sustine-includerea-masinilor-electrice-din-marea-britanie-si-a-componentele-din-japonia-si-coreea-de-sud-in-schema_1004915.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/uniunea-europeana.jpg",
-    "data": "2026-12-15T07:52:27Z"
   }
 ]
