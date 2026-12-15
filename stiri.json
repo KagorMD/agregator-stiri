@@ -1,5 +1,131 @@
 [
   {
+    "titlu": "Ghid util pentru alegerea dispozitivelor de tip smart home",
+    "rezumat": "Automatizarea locuinței a devenit accesibilă pentru mulți utilizatori, însă alegerea echipamentelor potrivite necesită o analiză atentă. Articolul oferă recomandări pentru termostate, sisteme de securitate și asistenți vocali.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/smart-home-review",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B6927_e6db04.jpeg?quality=90&strip=all&crop=0%2C6.9923008450148%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-15T17:02:18Z"
+  },
+  {
+    "titlu": "Sesizări privind achiziția de sare tehnică pentru deszăpezirea drumurilor",
+    "rezumat": "Partidul Nostru a sesizat Procuratura și CNA cu privire la posibile nereguli în gestionarea Fondului rutier. Formațiunea invocă o diferență de preț de 9,5 milioane de lei la achiziția de sare pentru deszăpezire.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92765/sesizari-la-procuratura-si-cna-privind-achizitia-sarii-pentru-drumuri-and-explica-diferentele-de-pret",
+    "imagine": "https://storage.moldova1.md/images/3d8592b8-df75-40ad-90f3-f1dc84e97eb7.jpg",
+    "data": "2026-12-15T17:02:18Z"
+  },
+  {
+    "titlu": "Spațiul aerian al Republicii Moldova, survolat neautorizat de o dronă",
+    "rezumat": "Armata Națională a confirmat pătrunderea neautorizată a unei drone în spațiul aerian al Republicii Moldova. Incidentul a avut loc pe fondul atacurilor masive lansate de Rusia asupra Ucrainei.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/7023807a289eeb72/ultima-ora-o-drona-a-survolat-neautorizat-spatiul-aerian-al-republicii-moldova.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261215181256/938f6098-34de-45cb-9a87-496bc38d88b0.jpg",
+    "data": "2026-12-15T17:02:18Z"
+  },
+  {
+    "titlu": "Andrei Ursu analizează influența structurilor de forță după Revoluție",
+    "rezumat": "Andrei Ursu susține că influența rețelelor securiste a modelat discursul public și structurile de putere post-decembriste. Acesta critică modul în care subiectele sensibile sunt bagatelizate în spațiul media actual.",
+    "sursa": "PressOne",
+    "regiune": "RO",
+    "link": "https://pressone.ro/video-reteaua-securistilor-si-revolutia-cazul-pahontu-terenul-a-fost-pregatit-din-timp",
+    "imagine": "https://img.pressone.ro/7-SgpyKrMME1YvcHvxXUgkrbkxI=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F15182450%2F1.png",
+    "data": "2026-12-15T17:02:18Z"
+  },
+  {
+    "titlu": "Tradițiile de Crăciun, promovate printr-o expoziție la Parlament",
+    "rezumat": "Peste 120 de documente și materiale despre datinile de Crăciun sunt expuse în incinta Parlamentului Republicii Moldova. Expoziția subliniază importanța păstrării patrimoniului cultural și a tradițiilor naționale.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/peste-120-de-documente-despre-traditiile-de-craciun-expuse-la-parlament",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x801x2/large/6b2157336d2d4_6b21501ced50b_IMGL5431.webp",
+    "data": "2026-12-15T17:02:18Z"
+  },
+  {
+    "titlu": "Alertă aeriană în Moldova: Un vehicul fără pilot a pătruns din Ucraina",
+    "rezumat": "O dronă a încălcat spațiul aerian al Republicii Moldova, venind dinspre Ucraina. Autoritățile au emis o alertă în urma incidentului, monitorizând situația de securitate la frontieră.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/15/alerta-in-spatiul-aerian-al-republicii-moldova-un-obiect-de-zbor-fara-pilot-a-patruns-dinspre-ucraina/314512",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F10%2F15%2F4a29768d-4781-4340-ac33-ea15b986b9a5_cristi40.webp&width=1200&height=630",
+    "data": "2026-12-15T17:02:18Z"
+  },
+  {
+    "titlu": "UE și Israel vizează resetarea relațiilor diplomatice",
+    "rezumat": "Kaja Kallas a anunțat dorința noului guvern israelian de a schimba politica externă. Oficialii europeni și cei de la Tel Aviv caută să îmbunătățească cooperarea bilaterală.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2156df-1797347039.jpg?resize=1920%2C1440",
+    "data": "2026-12-15T17:02:18Z"
+  },
+  {
+    "titlu": "Riscurile și cadrul legal privind importul ilegal de deșeuri",
+    "rezumat": "Gestionarea importurilor ilegale de deșeuri reprezintă o provocare majoră pentru mediu. Publicația atrage atenția asupra legislației și normelor necesare pentru protejarea ecosistemelor.",
+    "sursa": "Green Report",
+    "regiune": "RO",
+    "link": "https://green-report.ro/infractiunile-de-import-ilegal-de-deseuri",
+    "imagine": "https://green-report.ro/wp-content/uploads/2025/11/Av.-otilia-Ghenici-2-scaled.jpg",
+    "data": "2026-12-15T17:02:18Z"
+  },
+  {
+    "titlu": "Vasile Stângă critică evoluția naționalei de handbal la Euro",
+    "rezumat": "După eliminarea României de la EHF EURO, Vasile Stângă a catalogat jocul echipei drept inconstant. Fostul sportiv a analizat prestația jucătorilor în urma partidei cu Spania.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/handbal/vasile-stanga-concluzie-dura-dupa-eliminarea-romaniei-de-la-ehf-euro-o-echipa-de-agonie-si-extaz.html",
+    "imagine": "https://www.sport.ro/img/2024/11/25/214428/vasile-stinga.jpeg?fm=jpg&q=80&fit=crop&crop=1280%2C720%2C0%2C0&w=1280",
+    "data": "2026-12-15T17:02:18Z"
+  },
+  {
+    "titlu": "Dronă militară străină a survolat mai multe localități din Moldova",
+    "rezumat": "Un aparat de zbor fără pilot a traversat teritoriul Republicii Moldova timp de 12 minute. Drona a intrat din regiunea Odesa și a survolat zona orașului Rîbnița înainte de a ieși din spațiul aerian național.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/o-drona-a-patruns-neautorizat-in-spatiul-aerian-al-republicii-moldova-aparatul-de-zbor-a-traversat-mai-multe-localitati-din-tara---2774256.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/15/1797353704-07417c3a-a393-4a59-ad82-8b1ee4ae40cc.webp",
+    "data": "2026-12-15T17:02:18Z"
+  },
+  {
+    "titlu": "Venus: Ce a transformat planeta într-un mediu ostil vieții",
+    "rezumat": "Oamenii de știință sugerează că Venus a avut condiții locuibile pentru aproximativ 300 de milioane de ani. Ulterior, schimbările climatice extreme au transformat planeta într-un infern imposibil de locuit.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/venus-ar-fi-putut-gazdui-viata-dar-a-avut-la-dispozitie-doar-300-de-milioane-de-ani-ce-a-transformat-planeta-intr-un-infern",
+    "imagine": "https://playtech.ro/wp-content/uploads/2024/07/venus.jpg",
+    "data": "2026-12-15T17:02:18Z"
+  },
+  {
+    "titlu": "BI Job Scout: Instrument pentru găsirea noilor oportunități de carieră",
+    "rezumat": "Platforma Business Insider oferă un serviciu specializat pentru căutarea joburilor potrivite. Utilizatorii pot accesa resurse pentru a identifica rolurile profesionale dorite.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/bi-job-scout",
+    "imagine": "https://www.businessinsider.com/public/assets/bi-job-scout/og-image.png",
+    "data": "2026-12-15T17:02:18Z"
+  },
+  {
+    "titlu": "Topul averilor parlamentarilor: Cine sunt cei mai înstăriți politicieni",
+    "rezumat": "O investigație jurnalistică scoate la iveală averile impresionante ale unor parlamentari. Documentul detaliază conturile bancare, împrumuturile și proprietățile deținute de aleșii poporului.",
+    "sursa": "Context.ro",
+    "regiune": "RO",
+    "link": "https://context.ro/info-sud-est-si-context-ro-publica-lista-parlamentarilor-care-detin-cei-mai-multi-bani-in-conturi-afla-in-material-cine-este-magistratul-devenit-milionar-doar-din-functii-publice-cine-l-a-imprumut",
+    "imagine": "https://context.ro/wp-content/uploads/2026/12/parlamentari-covers-1.png",
+    "data": "2026-12-15T17:02:18Z"
+  },
+  {
+    "titlu": "Liderii europeni abordează situația Ucrainei la summitul G20",
+    "rezumat": "Oficialii europeni au discutat despre Ucraina în cadrul unui dialog cu Vladimir Putin. Concomitent, Bruxelles-ul a votat revizuirea interdicției privind mașinile pe combustie, programată pentru 2035.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/15/europe-tonight-european-leaders-confront-putin-at-g20-as-kallas-seeks-israel-reset",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/13/96/1200x675_cmsv2_5a0143af-711b-55a8-90f9-fc9e429da2ef-10031396.jpg",
+    "data": "2026-12-15T17:02:18Z"
+  },
+  {
     "titlu": "Electrica a finalizat testele pentru parcul de stocare din Mureș",
     "rezumat": "Compania Electrica a finalizat testele tehnice pentru noul parc de stocare a energiei electrice din localitatea Fântânele, județul Mureș. Unitatea are o capacitate de aproape 70 MWh.",
     "sursa": "Economica.net",
@@ -6172,131 +6298,5 @@
     "link": "https://www.economica.net/made-in-europe-pe-sustine-includerea-masinilor-electrice-din-marea-britanie-si-a-componentele-din-japonia-si-coreea-de-sud-in-schema_1004915.html",
     "imagine": "https://www.economica.net/wp-content/uploads/2026/12/uniunea-europeana.jpg",
     "data": "2026-12-15T07:52:27Z"
-  },
-  {
-    "titlu": "Exporturi record de grâu pentru Republica Moldova, dar cu încasări mai mici",
-    "rezumat": "Republica Moldova a exportat un volum record de 940.300 de tone de grâu între iulie și noiembrie 2026. Cu toate acestea, valoarea încasărilor a fost afectată de prețurile mai scăzute de pe piață.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/moldova-bate-recordul-la-exportul-de-grau-dar-incaseaza-mai-putini-bani-decat-acum-cinci-ani-cine-domina-piata",
-    "imagine": "https://bani.md/wp-content/uploads/2026/04/griu.jpg",
-    "data": "2026-12-15T07:52:27Z"
-  },
-  {
-    "titlu": "Câte zile libere legale vor avea românii în anul 2027",
-    "rezumat": "Românii vor beneficia de 17 zile libere legale în cursul anului 2027. Cu toate acestea, aproape jumătate dintre aceste sărbători vor coincide cu zilele de weekend.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/cate-zile-libere-au-romanii-in-2027-calendarul-complet-al-sarbatorilor-legale-si-al-minivacantelor-21090935",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/02/zile-libere.jpg",
-    "data": "2026-12-15T07:52:27Z"
-  },
-  {
-    "titlu": "România întâlnește Spania în ultimul meci din grupa principală la EURO 2026",
-    "rezumat": "Reprezentativa de handbal feminin a României joacă împotriva Spaniei în ultimul meci din grupa principală a turneului EHF EURO 2026. Partida este transmisă în direct pe Pro Arena și VOYO.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/handbal/infruntam-spania-care-are-o-romanca-in-lot-si-alte-doua-handbaliste-din-liga-florilor.html",
-    "imagine": "https://www.sport.ro/img/2026/12/15/074416/erika-vladu-8.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C576%2C0%2C85&w=1280",
-    "data": "2026-12-15T07:52:27Z"
-  },
-  {
-    "titlu": "Maia Sandu a retras cetățenia moldovenească pentru 41 de persoane din structurile transnistrene",
-    "rezumat": "Președintele Republicii Moldova a semnat decretele de retragere a cetățeniei pentru 41 de persoane. Acestea fac parte din structuri militare și de securitate neautorizate din regiunea transnistreană.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/doc-41-de-persoane-din-structurile-militare-transnistrene-au-ramas-fara-cetatenia-r-moldova-decretul-semnat-de-maia-sandu",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797320641998-zzb03tccrlc.jpg",
-    "data": "2026-12-15T07:52:27Z"
-  },
-  {
-    "titlu": "Orașul portughez Oeiras salvează de la dispariție istoricul vin Carcavelos",
-    "rezumat": "Autoritățile locale din Oeiras au relansat producția celebrului vin Carcavelos printr-un amplu proiect de redresare a viilor. Investițiile recente garantează continuitatea acestei băuturi tradiționale pentru următoarele secole.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/15/carcavelos-wine-oeiras-revives-a-historic-portuguese-nectar-once-near-extinction",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/73/16/1200x675_cmsv2_23349d49-c925-52c1-81d8-a872187df3dd-10027316.jpg",
-    "data": "2026-12-15T07:52:27Z"
-  },
-  {
-    "titlu": "Idei simple și gustoase pentru cina din perioada postului",
-    "rezumat": "Meniul de seară în timpul postului poate fi variat cu preparate simple și fără ingrediente de origine animală. Printre recomandări se numără cartofii la airfryer, orezul cu ciuperci sau pastele cu sos de roșii.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/nu-mai-stii-ce-sa-pregatesti-la-cina-in-post-cateva-idei-simple-si-gustoase",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/oameni-la-masa.png",
-    "data": "2026-12-15T07:52:27Z"
-  },
-  {
-    "titlu": "Locuitorii din Chișinău ar putea plăti mai mult pentru salubritate",
-    "rezumat": "Regia „Autosalubritate” solicită majorarea tarifelor pentru colectarea și transportarea deșeurilor în capitală. Măsura este motivată prin creșterea costurilor operaționale și a inflației din ultimii ani.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/0316b7fd355e68ac/chisinauienii-ar-putea-plati-mai-mult-pentru-evacuarea-gunoiului-tariful-creste-cu-aproape-50.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261215091232/68b7ded0-4d3c-4859-88bd-83c557818a19.png",
-    "data": "2026-12-15T07:42:07Z"
-  },
-  {
-    "titlu": "Cum va fi vremea de Crăciun și în următoarele patru săptămâni",
-    "rezumat": "Administrația Națională de Meteorologie a publicat prognoza pentru intervalul 14 decembrie 2026 – 11 ianuarie 2027. Temperaturile vor fi, în general, mai ridicate decât mediile climatice specifice perioadei în cea mai mare parte a țării.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/meteo/prognoza-meteo-pentru-urmatoarele-patru-saptamani-cum-va-fi-vremea-in-saptamana-craciunului-23860024",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/09/termometru-temperatura-scaled.jpg",
-    "data": "2026-12-15T07:42:07Z"
-  },
-  {
-    "titlu": "Exporturile de floarea-soarelui din Republica Moldova încetinesc în acest sezon",
-    "rezumat": "Deși a înregistrat o recoltă record de un milion de tone, Republica Moldova raportează exporturi mai lente de floarea-soarelui. În perioada iulie-noiembrie, livrările externe au scăzut semnificativ, lăsând stocuri consistente în depozitele din țară.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/afacerea-de-276-miliarde-de-lei-cine-sunt-regii-exporturilor-de-rasarita-din-moldova",
-    "imagine": "https://bani.md/wp-content/uploads/2026/04/floarea.jpeg",
-    "data": "2026-12-15T07:42:07Z"
-  },
-  {
-    "titlu": "Liderii europeni l-au înfruntat pe Vladimir Putin la summitul G20",
-    "rezumat": "Oficialii europeni i-au cerut socoteală președintelui rus Vladimir Putin în legătură cu războiul din Ucraina. Evenimentul a avut loc în cadrul summitului G20 organizat în Florida de președintele american Donald Trump.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/15/europe-today-european-leaders-confront-putin-at-g20-summit",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/13/42/1200x675_cmsv2_42cdad52-4307-5bbf-8de7-f6bc29b8a96e-10031342.jpg",
-    "data": "2026-12-15T07:42:07Z"
-  },
-  {
-    "titlu": "OpenAI lansează Skydive, tehnologia care controlează computerul prin ChatGPT",
-    "rezumat": "Compania americană OpenAI a anunțat lansarea Skydive, o nouă funcție inovatoare destinată utilizatorilor de Mac. Aceasta permite asistentului AI ChatGPT să preia controlul asupra computerului.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/inteligenta-artificiala/video-openai-lanseaza-skydive-tehnologia-prin-care-chatgpt-poate-prelua-controlul-asupra-computerului-19291401",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/openai-skydive.png",
-    "data": "2026-12-15T07:42:07Z"
-  },
-  {
-    "titlu": "Evoluția producției industriale în octombrie 2026, conform datelor INS",
-    "rezumat": "Institutul Național de Statistică arată o creștere lunară de 1,1% a producției industriale în octombrie față de septembrie. Totuși, comparativ cu aceeași perioadă a anului trecut, s-a înregistrat o scădere notabilă.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/ins-productia-industriala-in-crestere-cu-1-11-in-octombrie-2026-fata-de-luna-septembrie-ca-serie-bruta-recul-de-peste-4-la-zece-luni-industria-prelucratoare-cele-mai-mari-scaderi-1922403515172026120923056082",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23056082/1/industrie-printare-3-d-bmw-germania.jpg?width=640",
-    "data": "2026-12-15T07:42:07Z"
-  },
-  {
-    "titlu": "Zi decisivă în instanță pentru Călin Georgescu și un martor-cheie",
-    "rezumat": "Călin Georgescu așteaptă decizia magistraților privind măsura arestului la domiciliu. Într-un dosar separat, un martor-cheie urmează să fie audiat în cadrul anchetei privind o presupusă propagandă legionară.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/zi-cu-miza-importanta-pentru-calin-georgescu-la-2579145.html",
-    "imagine": "https://cdn.adh.reperio.news/image-5/5f8e3d47-7eb4-4635-b666-05a136437ecd/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-15T07:42:07Z"
-  },
-  {
-    "titlu": "Friedrich Merz l-a interogat direct pe Serghei Lavrov privind războiul",
-    "rezumat": "Cancelarul german Friedrich Merz l-a interpelat ferm pe ministrul rus de Externe Serghei Lavrov la summitul G20. Oficialul german a criticat costul uman uriaș al conflictului din Ucraina.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/ue/friedrich-merz-il-confrunta-direct-pe-serghei-lavrov-pe-tema-razboiului-din-ucraina-cati-soldati-rusi-mai-vrei-sa-sacrifici-4079983",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE1JTJGMzEyNzE4MV8zMTI3/MTgxX21lcnotbGF2cm92LWcyMC5qcGcm/dz0xMjAwJmg9NjMwJnpjPTEmaGFzaD01/YzJiZTY2ODYwZDYwNjEyNDBmYmU0YmU3OWJlNTI0Ng==.thumb.jpg",
-    "data": "2026-12-15T07:42:07Z"
   }
 ]
