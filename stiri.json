@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Noi lideri numiți la Skydance pentru contabilitate și finanțe",
+    "rezumat": "Compania Skydance și-a desemnat noile conduceri pentru echipele de contabilitate și finanțe, în contextul fuziunii dintre Paramount și Warner Bros. Discovery. Un memoriu intern detaliază noua structură organizatorică și plecările recente din companie.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/skydance-memo-accounting-finance-controllership-internal-leadership-structure-paramount-wbd-2026-12",
+    "imagine": "https://i.insider.com/6b203b762c5341535949676a?width=1200&format=jpeg",
+    "data": "2026-12-15T11:52:14Z"
+  },
+  {
+    "titlu": "Pedepse mai aspre pentru agresorii cadrelor didactice",
+    "rezumat": "În urma tentativei de omor asupra unei profesoare din Sibiu, Ministerul Educației anunță un nou pachet legislativ pentru protecția cadrelor didactice. Se dorește creșterea sancțiunilor pentru elevii sau persoanele care hărțuiesc profesorii.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/ultima-ora-ministrul-educatiei-sorin-ionescu-dupa-tentativa-de-omor-cu-premeditare-a-unei-eleve-asupra-profesoarei-de-la-colegiul-national-gheorghe-lazar-din-sibiu-trebuie-sa-spor",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/10/Captura-de-ecran-din-2026-10-15-la-15.56.17.png",
+    "data": "2026-12-15T11:52:14Z"
+  },
+  {
+    "titlu": "Explozia de la uzina de armament din Serbia, posibil sabotaj",
+    "rezumat": "Directorul fabricii de armament Prva Iskra consideră că doar un trăsnet sau un sabotaj ar fi putut cauza explozia devastatoare. Incidentul s-a soldat cu cel puțin 14 morți și peste 1.700 de răniți, iar Belgradul a cerut sprijinul Uniunii Europene.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/serbia-directorul-uzinei-de-armament-doar-un-trasnet-sau-un-sabotaj-ar-fi-putut-provoca-dezastrul-belgradul-a-cerut-ajutorul-ue",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797334904301-w768jkiwgl.jpg",
+    "data": "2026-12-15T11:52:14Z"
+  },
+  {
+    "titlu": "Operațiunea secretă Meta: un milion de cărți scanate pentru AI",
+    "rezumat": "Documente judiciare arată că Meta a desfășurat o operațiune secretă pentru a achiziționa și scana rapid un milion de cărți. Scopul a fost obținerea de texte de calitate pentru antrenarea modelelor sale de inteligență artificială.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/planul-secret-prin-care-meta-a-vrut-sa-cumpere-un-milion-de-carti-in-doua-saptamani-le-taia-cotoarele-si-le-scana-pentru-a-si-antrena-ai-ul",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/06/Meta-AI-Google-limitare.jpg",
+    "data": "2026-12-15T11:52:14Z"
+  },
+  {
+    "titlu": "Cea mai amplă schimbare de brand din istoria Moldindconbank",
+    "rezumat": "Moldindconbank a lansat o nouă identitate vizuală sub denumirea Moldindcon Bank, însoțită de mesajul „Unim Generații”. Aceasta este cea mai mare transformare a instituției financiare în cei 35 de ani de activitate.",
+    "sursa": "Mold-Street",
+    "regiune": "MD",
+    "link": "https://www.mold-street.com/noutate/cea-mai-ampla-transformare-de-brand-din-istoria-moldindconbank-transformarea-a-inceput-cu-oamenii-nu-cu-logoul",
+    "imagine": "https://www.mold-street.com/storage/mediu_gallery//1797334867.jpg",
+    "data": "2026-12-15T11:52:14Z"
+  },
+  {
+    "titlu": "Schemă de spălare a banilor de peste 100 de milioane de lei",
+    "rezumat": "Poliția a efectuat percheziții într-un dosar de spălare a banilor în proporții deosebit de mari, vizând șase suspecți. Aceștia ar fi rulat fonduri prin firme offshore pentru a le investi ulterior în Republica Moldova.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/bani-plimbati-prin-conturi-din-mai-multe-tari-si-investiti-in-moldova-schema-de-peste-100-de-mln-de-lei-documentata",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/perchezitii-dosar.jpg",
+    "data": "2026-12-15T11:52:14Z"
+  },
+  {
+    "titlu": "Concert tradițional de colinde la Casa Radio din Chișinău",
+    "rezumat": "Capela Corală „Moldova” va susține un spectacol festiv de colinde și lucrări corale la Casa Radio. Evenimentul este dedicat sărbătorilor de iarnă, iar accesul publicului este liber.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92732/atmosfera-sarbatorilor-de-iarna-adusa-la-casa-radio-printr-un-concert-de-colinde",
+    "imagine": "https://storage.moldova1.md/images/b7759516-992c-4bda-a530-3c8b5e31f010.jpg",
+    "data": "2026-12-15T11:52:14Z"
+  },
+  {
+    "titlu": "Eleva din Sibiu care și-a atacat profesoara, reținută pentru omor calificat",
+    "rezumat": "Tânăra de 19 ani care a încercat să își incendieze profesoara de chimie la un colegiu din Sibiu a fost reținută de autorități. Aceasta urmează să fie audiată de procurori în cadrul anchetei penale.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/eleva-din-sibiu-care-a-incercat-sa-isi-incendieze-profesoara-retinuta-pentru-tentativa-de-omor-calificat-675649.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F15%2F675649%2Ffotojet-65-7d38bf4b.jpg",
+    "data": "2026-12-15T11:52:14Z"
+  },
+  {
+    "titlu": "Datoria publică a Moldovei se apropie de 45% din PIB",
+    "rezumat": "Ministerul Finanțelor mizează pe împrumuturi externe avantajoase pentru a acoperi bugetul din 2027. Ministra Victoria Belous dă asigurări că nivelul actual al datoriei nu reprezintă un pericol iminent pentru economie.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/datoria-moldovei-se-apropie-de-pragul-de-45-din-pib-belous-spune-ca-nu-exista-un-pericol-iminent",
+    "imagine": "https://bani.md/wp-content/uploads/2026/12/belous_v.jpg",
+    "data": "2026-12-15T11:52:14Z"
+  },
+  {
+    "titlu": "România își propune să fie hub-ul principal pentru reconstrucția Ucrainei",
+    "rezumat": "Guvernul pregătește un portofoliu de proiecte economice pentru a transforma România în centrul principal al reconstrucției Ucrainei. Oficialii subliniază că firmele românești trebuie să aibă un rol esențial în acest proces.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/economie/luca-niculescu-romania-trebuie-sa-fie-principalul-hub-pentru-reconstructia-ucrainei-ce-pregateste-guvernul-4080461",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE1JTJGMzEyODA0M18zMTI4/MDQzXzkzODM5MzkxNl8xMjE3NTM4NTIw/NzA1OTM5XzcwODI4MzE5MjY0NzI0NTU1/NDBfbi5qcGcmdz0xMjAwJmg9NjMwJnpj/PTEmaGFzaD01Mjc5YjU3ZDhhZDdmOGMzY2YxMjQ4NWQ4MjkzZjViOQ==.thumb.jpg",
+    "data": "2026-12-15T11:52:14Z"
+  },
+  {
+    "titlu": "Armata sudaneză a bombardat sediul paramilitarilor RSF din Nyala",
+    "rezumat": "Forțele armate din Sudan au lansat un atac aerian asupra cartierului general al grupării paramilitare RSF. O sursă militară raportează că cel puțin 150 de combatanți ai miliției și-au pierdut viața.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26344644846106-1797324628.jpg?resize=1920%2C1440",
+    "data": "2026-12-15T11:52:14Z"
+  },
+  {
+    "titlu": "Viitorul Europei, dezbătut de mii de tineri cercetători la Florența",
+    "rezumat": "Institutul Universitar European din Florența reunește circa 2.000 de cercetători din aproape 100 de țări. Centrul academic funcționează ca un incubator major de idei pentru viitorul continentului.",
+    "sursa": "PressOne",
+    "regiune": "RO",
+    "link": "https://pressone.ro/cum-e-reimaginata-europa-unita-in-inima-florentei",
+    "imagine": "https://img.pressone.ro/aieLDxa6CgK9phBHT7yEHpBiF28=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F10111306%2FEuropean-University-Institute.jpg",
+    "data": "2026-12-15T11:52:14Z"
+  },
+  {
     "titlu": "Horoscopul zilei și știri de ultimă oră",
     "rezumat": "Platforma oferă cele mai noi informații online din Republica Moldova. Sunt acoperite domenii precum politica, economia, viața socială, mondenă și sportul.",
     "sursa": "Ziarul Național",
@@ -6190,113 +6298,5 @@
     "link": "https://stiri.md/article/social/accident-mortal-in-raionul-sangerei-un-biciclist-de-76-de-ani-lovit-de-o-masina",
     "imagine": "https://i.simpalsmedia.com/thumbor/1200x630/top/i.simpalsmedia.com/point.md/news/900x900/6f43e5441bf16a1c6f5183bbde1bb681.jpg",
     "data": "2026-12-14T18:02:40Z"
-  },
-  {
-    "titlu": "Salariile restante ale angajaților de la Liberty Galați vor fi plătite în curând",
-    "rezumat": "Muncitorii de la combinatul siderurgic din Galați urmează să își primească drepturile financiare restante pentru perioada mai-septembrie. Fondul de garantare va asigura plata celor cinci salarii întârziate în cursul acestei săptămâni.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/social/angajatii-combinatului-siderurgic-liberty-galati-ar-urma-sa-primeasca-saptamana-aceasta-mai-multe-salarii-restante-4079409",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE0JTJGMzEyNjc1NV8zMTI2/NzU1X2FuZ2FqYXRpLWxpYmVydHktZ2Fs/YXRpLWlucXVhbS1tYXJpYW4tY2FsZXN0/cnUuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9MjFiOGIyNjBkNjg1YTc3MTMzYzg3MWM5M2QyNWUxNjg=.thumb.jpg",
-    "data": "2026-12-14T18:02:40Z"
-  },
-  {
-    "titlu": "Gigi Becali anunță noi transferuri spectaculoase la FCSB",
-    "rezumat": "După ce a perfectat deja patru mutări pentru perioada următoare de mercato, patronul FCSB susține că a ajuns la un acord pentru încă cel puțin trei jucători de valoare.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/dupa-cele-4-transferuri-gigi-becali-anunta-inca-3-achizitii-la-fcsb-m-am-inteles-cu-clubul-jucatori-de-mare-clasa.html",
-    "imagine": "https://www.sport.ro/img/2026/12/14/175636/gigi-becali.jpg?fm=jpg&q=80&fit=crop&crop=4879%2C2744%2C0%2C203&w=1280",
-    "data": "2026-12-14T18:02:40Z"
-  },
-  {
-    "titlu": "Comerțul din România generează o cotă uriașă din cifra de afaceri a economiei",
-    "rezumat": "Datele Eurostat arată că sectorul comercial produce peste 37% din cifra totală de afaceri a firmelor din România. Aceasta reprezintă a doua cea mai mare pondere înregistrată la nivelul Uniunii Europene.",
-    "sursa": "CursDeGuvernare",
-    "regiune": "RO",
-    "link": "https://cursdeguvernare.ro/comertul-genereaza-376-din-cifra-de-afaceri-a-economiei-de-afaceri-din-romania-al-doilea-cel-mai-ridicat-procent-din-ue-02-din-companiile-europene-produc-peste-50-din-cifra-totala-de-afaceri.html",
-    "imagine": "https://cdn.cursdeguvernare.ro/wp-content/uploads/2021/11/comert.jpg",
-    "data": "2026-12-14T18:02:40Z"
-  },
-  {
-    "titlu": "O vulnerabilitate de moderare pe Xbox a lăsat fără conturi mai mulți gameri",
-    "rezumat": "Mai mulți jucători au fost suspendați pe nedrept din cauza unui bug legat de realizările din jocul GTA VI. Microsoft a anunțat că a remediat deja această eroare a sistemului de moderare.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gta6.jpg",
-    "data": "2026-12-14T18:02:40Z"
-  },
-  {
-    "titlu": "Serghei Lavrov, prezență neconvențională la summitul G20 în locul lui Vladimir Putin",
-    "rezumat": "Șeful diplomației ruse a atras atenția la reuniunea la nivel înalt prin vestimentația sa casual. Ac Acesta a participat la eveniment îmbrăcat în tricou și blugi, reprezentând Moscova în absența președintelui rus.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/lavrov-a-venit-in-tricou-si-blugi-la-summitul-g20-in-locul-lui-putin",
-    "imagine": "https://www.ziarulnational.md/getimages/770x433x2/large/6b20154307546_lavrov-avion-g20.webp",
-    "data": "2026-12-14T18:02:40Z"
-  },
-  {
-    "titlu": "Infrastructura rutieră din Republica Moldova necesită investiții de miliarde",
-    "rezumat": "Autoritățile avertizează că reabilitarea completă a drumurilor din țară va costa zeci de miliarde de lei. Situația critică este cauzată de subfinanțarea cronică a lucrărilor de întreținere din trecut.",
-    "sursa": "Point.md",
-    "regiune": "MD",
-    "link": "https://point.md/ro/noutati/economic/republica-moldova-ar-putea-avea-nevoie-de-zeci-de-miliarde-de-lei-pentru-reabilitarea-drumurilor",
-    "imagine": "https://i.simpalsmedia.com/point.md/news/900x900/157244683c59a4840852e0e58c38572d.jpg",
-    "data": "2026-12-14T18:02:40Z"
-  },
-  {
-    "titlu": "Forumul de la Doha: Liderii lumii caută soluții pentru refacerea încrederii",
-    "rezumat": "Reprezentanți din 126 de țări s-au reunit la Doha pentru a discuta despre criza actuală a încrederii pe plan internațional. Participanții sunt îndemnați să transforme promisiunile diplomatice în acțiuni concrete în viitorul apropiat.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/14/can-trust-between-nations-be-rebuilt-leaders-seek-answers-in-doha",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/38/84/1200x675_cmsv2_19b9cd57-3def-5fda-89f1-cb4c921eb0f3-10023884.jpg",
-    "data": "2026-12-14T17:52:27Z"
-  },
-  {
-    "titlu": "Congresmeni americani investighează legăturile firmelor de AI cu companiile chineze",
-    "rezumat": "Doi congresmeni solicită explicații privind utilizarea datelor pentru antrenarea inteligenței artificiale. Aceștia vor să afle dacă firmele de profil colaborează cu clienți din China, ridicând semne de întrebare asupra siguranței tehnologiei.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/congress-letter-ai-training-data-chinese-companies-gottheimer-fong-2026-12",
-    "imagine": "https://i.insider.com/6b201fe12c534153594966c6?width=1200&format=jpeg",
-    "data": "2026-12-14T17:52:27Z"
-  },
-  {
-    "titlu": "Avertisment DNSC: Cum să faci cumpărături online în siguranță de sărbători",
-    "rezumat": "Directoratul Național de Securitate Cibernetică avertizează că simpla utilizare a unui antivirus nu oferă protecție completă în mediul online. Utilizatorii sunt sfătuiți să fie vigilenți pentru a-și proteja datele bancare și informațiile personale.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/avertisment-dnsc-in-sezonul-cumparaturilor-de-sarbatori-cum-ne-protejam-banii-si-datele-personale-de-hackeri.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/11/083403/gettyimages-hacker.jpg?fm=jpg&q=80&fit=crop&crop=592%2C334%2C0%2C25&watermark=og&w=1280",
-    "data": "2026-12-14T17:52:27Z"
-  },
-  {
-    "titlu": "Alexandru-Petrică Gîtman va reprezenta România la Campionatul Mondial de eFootball 2026",
-    "rezumat": "Jucătorul român, cunoscut sub pseudonimul „AlexTheReaper”, s-a calificat la IESF World Esports Championship 2026. Acesta se va întrece cu adversari internaționali într-un format competitiv unu-la-unu.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/romania-participa-la-campionatul-mondial-de-2579052.html",
-    "imagine": "https://cdn.adh.reperio.news/image-1/1aa64b6c-15c0-4241-9f8a-57ea2dc1e3e5/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0.156%252C0.098%252C0.791%252C0.39",
-    "data": "2026-12-14T17:52:27Z"
-  },
-  {
-    "titlu": "Rusia anunță o încetare temporară a atacurilor în Ucraina de sărbători",
-    "rezumat": "Moscova a transmis că va suspenda ostilitățile timp de șase zile, împărțite în trei intervale pentru Crăciunul catolic, Anul Nou și Crăciunul pe stil vechi. Decizia a fost comunicată oficial, potrivit agenției TASS.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/10e066cdce777a9d/rusii-anunta-sase-zile-de-armistitiu-in-ucraina-calendarul-comunicat-de-moscova-pentru-craciun-si-de-anul-nou.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261214181252/4dbe98b7789f65976632c25cd05d9a8c1c3de6eb2b311e8c1cd3bd802d9040c0.png",
-    "data": "2026-12-14T17:52:27Z"
-  },
-  {
-    "titlu": "EHF EURO 2026: Meciuri decisive în Grupa Principală 1",
-    "rezumat": "Competiția de handbal continuă cu etape cruciale în Grupa Principală 1, transmise în direct pe posturile din România. Miza partidelor este esențială pentru stabilirea clasamentului final în care este implicată și naționala României.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/handbal/ehf-euro-2026-norvegia-spania-si-ungaria-danemarca-in-direct-pe-voyo-rezultatele-care-o-ajuta-pe-romania.html",
-    "imagine": "https://www.sport.ro/img/2026/12/13/083150/minge-eh.webp?fm=jpg&q=80&fit=crop&crop=3000%2C1688%2C0%2C0&w=1280",
-    "data": "2026-12-14T17:52:27Z"
   }
 ]
