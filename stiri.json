@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Atacurile cibernetice bazate pe inteligență artificială prelungesc blocajele financiare",
+    "rezumat": "Panica sistemelor de pensii din SUA persistă după o pană de aproape două săptămâni. Experții avertizează că atacurile cibernetice susținute de inteligența artificială vor provoca întreruperi tot mai frecvente și de durată.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/why-cyberattack-disruptions-are-stretching-longer-principal-outage-2026-12",
+    "imagine": "https://i.insider.com/6b207e5f2c53415359496963?width=1200&format=jpeg",
+    "data": "2026-12-15T01:32:29Z"
+  },
+  {
+    "titlu": "Ce trebuie să știi despre valoarea biletului de trimitere în sistemul medical",
+    "rezumat": "Deși biletul de trimitere ar trebui să garanteze accesul gratuit la servicii decontate de Casa de Sănătate, obținerea efectivă a consultațiilor și analizelor rămâne o provocare pentru pacienți.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/sanatate/biletul-de-trimitere-nu-garanteaza-accesul-la-2578427.html",
+    "imagine": "https://cdn.adh.reperio.news/image-6/60d9fe37-76e2-462b-9ecf-cf4dade6933c/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-15T01:32:29Z"
+  },
+  {
     "titlu": "Startup-urile americane de AI își reduc colaborarea cu firmele din China",
     "rezumat": "Companiile Surge AI și Mercor își limitează vânzările de date de antrenament către firmele chineze de inteligență artificială. Decizia vine pe fondul îngrijorărilor legate de securitatea națională exprimate de Congresul SUA.",
     "sursa": "Business Insider",
@@ -6279,24 +6297,6 @@
     "regiune": "MD",
     "link": "https://unimedia.info/ro/news/ce9af57cdc796ada/video-18-imagini-cutremuratoare-de-la-accidentul-mortal-de-la-soldanesti-momentul-in-care-pompierii-descarcereaza-una-dintre-masini.html",
     "imagine": "https://media.unimedia.info/unimedia/20261214121216/78201bcf52dad8701abf2a8c8b4ad753d381b477c5595273ef2e00be93b78948.jpg",
-    "data": "2026-12-14T11:32:08Z"
-  },
-  {
-    "titlu": "Explozie tragică la o mină de cărbune din India",
-    "rezumat": "Echipele de salvare intervin în condiții dificile, marcate de gaze toxice și vizibilitate redusă. Cel puțin doi muncitori și-au pierdut viața, iar zeci de alți oameni sunt dați dispăruți.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/asia/india/india-west-bengal-coal-mine-explossion-workers-trapped-b3102200.html",
-    "imagine": "https://static.independent.co.uk/2026/12/14/10/2309243450..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-14T11:32:08Z"
-  },
-  {
-    "titlu": "Noi măsuri excepționale pregătite pentru economia din Transnistria",
-    "rezumat": "Autoritățile separatiste de la Tiraspol intenționează să reintroducă starea de urgență economică timp de 30 de zile. Proiectul de decret va fi dezbătut în cadrul unei ședințe extraordinare.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/tiraspolul-intentioneaza-sa-instituie-din-nou-starea-de-urgenta-in-economie",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797247284475-ctddv35ty3d.webp",
     "data": "2026-12-14T11:32:08Z"
   }
 ]
