@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Singurătatea afectează un adult din cinci, devenind o povară de Crăciun",
+    "rezumat": "Un studiu recent arată că 20% dintre adulții din Spania se confruntă cu singurătatea nedorită. Această problemă emoțională devine și mai accentuată în perioada sărbătorilor de iarnă.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/unul-din-cinci-adulti-din-spania-se-confrunta-cu-singuratatea-nedorita-21092755",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/profimedia-1160602302.jpg",
+    "data": "2026-12-16T19:52:07Z"
+  },
+  {
+    "titlu": "Ancheită în SUA privind presupusa relație amoroasă a șefului Nvidia",
+    "rezumat": "Procurorul general din New York, Letitia James, a deschis o investigație pentru a stabili ce știau membrii consiliului de administrație Nvidia despre viața personală a directorului general Jensen Huang.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1a537f-1796887423.jpg?resize=1920%2C1440",
+    "data": "2026-12-16T19:52:07Z"
+  },
+  {
+    "titlu": "Ștefan Baiaram a lămurit aspecte legate de viitorul său la Craiova",
+    "rezumat": "Fotbalistul Ștefan Baiaram a vorbit despre situația sa la echipă chiar înainte de partida importantă a Universității Craiova cu FC Copenhaga.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/conference-league/stefan-baiaram-si-a-lamurit-viitorul-chiar-inainte-de-universitatea-craiova-fc-copenhaga.html",
+    "imagine": "https://www.sport.ro/img/2026/12/16/193304/kairat-almaty-universitatea-craiova-uefa-conference-league-10122026-7.jpg?fm=jpg&q=80&fit=crop&crop=4432%2C2493%2C0%2C0&w=1280",
+    "data": "2026-12-16T19:52:07Z"
+  },
+  {
+    "titlu": "Jensen Huang a pierdut jumătate din averea sa colosală",
+    "rezumat": "Averea fondatorului Nvidia s-a înjumătățit considerabil. O analiză comparativă îl plasează acum în clasamentul celor mai bogați oameni din istoria Statelor Unite.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/richest-americans-in-history",
+    "imagine": "https://i.insider.com/6b22cedd64802c1a54065326?width=1200&format=jpeg",
+    "data": "2026-12-16T19:52:07Z"
+  },
+  {
+    "titlu": "Critici la adresa LG pentru optimizarea televizoarelor destinate testelor de laborator",
+    "rezumat": "Codul sursă al unor televizoare LG sugerează o performanță reglată special pentru recenziile publicate pe site-ul de specialitate RTINGS. Compania a oferit explicații în acest sens.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01.jpg",
+    "data": "2026-12-16T19:52:07Z"
+  },
+  {
+    "titlu": "Zelenski cere sprijinul liderilor europeni la Bruxelles după excluderea de la G20",
+    "rezumat": "Președintele ucrainean Volodimir Zelenski a mers la Bruxelles pentru discuții esențiale privind pachetul financiar de 45 de miliarde de euro, integrarea europeană și întărirea apărării antiaeriene.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/16/excluded-from-g20-zelenskyy-turns-to-european-allies-in-brussels",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/80/97/1200x675_cmsv2_3b09ad5e-8615-5309-a102-cbf3dda6b629-10038097.jpg",
+    "data": "2026-12-16T19:52:07Z"
+  },
+  {
+    "titlu": "Apel din partea CALM pentru amânarea reformei administrativ-teritoriale în Moldova",
+    "rezumat": "Congresul Autorităților Locale cere Parlamentului să oprească votarea reformei în forma actuală. Organizația avertizează asupra riscurilor majore pentru autonomia locală și parcursul european al țării.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/calm-cere-parlamentului-sa-amane-votarea-reformei-apl-si-avertizeaza-asupra-riscurilor",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797450365998-lc2dzofj2qr.jpg",
+    "data": "2026-12-16T19:52:07Z"
+  },
+  {
+    "titlu": "Cristian Bușoi explică trecerea la guvernul PSD și reacția lui Ilie Bolojan",
+    "rezumat": "Ministrul Energiei a demisionat din PNL, conform cerințelor partidului, pentru a prelua portofoliul în actualul guvern. El susține că va promova în continuare principii liberale.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/ministrul-busoi-spune-ca-in-guvernul-psd-va-urmari-sa-aplice-principiile-liberale-reactia-lui-bolojan-cand-i-a-anuntat-decizia-4083171",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE2JTJGMzEzMjMxMV8zMTMy/MzExX2NyaXN0aWFuLWJ1c29pLWNhcHR1/cmEucG5nJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9YTE5NDc0YjdlYmE2MmFjN2QzYzUzZDI1ZjA3NGNmMTE=.thumb.jpg",
+    "data": "2026-12-16T19:52:07Z"
+  },
+  {
+    "titlu": "Măsuri militare suplimentare de securitate implementate în Portul Constanța",
+    "rezumat": "Șeful Statului Major al Forțelor Navale a anunțat instalarea de sisteme avansate de supraveghere zi-noapte. Portul Constanța beneficiază acum și de tehnologii pentru detectarea dronelor subacvatice și sisteme de bruiaj.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/seful-statului-major-al-fortelor-navale-am-imbunatatit-masurile-de-securitate-pentru-portul-constanta-din-punct-de-vedere-militar-ce-masuri-au-fost-luate-1922404216512026122123060466",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23060466/1/panait1.png?width=640",
+    "data": "2026-12-16T19:52:07Z"
+  },
+  {
     "titlu": "Giganții tehnologici din SUA și China, dați în judecată de procurori",
     "rezumat": "Procurorii generali din patru state americane au dat în judecată nouă companii majore de inteligență artificială, printre care OpenAI, Google și Meta. Aceștia acuză companiile că dezvoltă tehnologii fără a garanta siguranța publică și controlul uman.",
     "sursa": "Deschide.md",
@@ -6217,86 +6298,5 @@
     "link": "https://playtech.ro/2026/nsa-ar-fi-intervenit-in-cercetarile-openai-si-anthropic-privind-spargerea-criptarii-informatii-esentiale-pentru-securitatea-internetului-tinute-departe-de-specialisti-timp-de-sase-saptamani",
     "imagine": "https://playtech.ro/wp-content/uploads/2026/11/IMG_7299.jpg",
     "data": "2026-12-16T09:12:12Z"
-  },
-  {
-    "titlu": "Tragedie la Bălți: o femeie a murit într-un incendiu de apartament",
-    "rezumat": "O femeie de 63 de ani și-a pierdut viața în urma unui incendiu izbucnit la etajul patru al unui bloc. Pompierii au reușit să evacueze 50 de locatari, printre care 15 copii.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92799/o-femeie-a-murit-intr-un-incendiu-izbucnit-intr-un-apartament-din-balti-salvatorii-au-evacuat-50-de-locatari",
-    "imagine": "https://storage.moldova1.md/images/9de62cc4-5509-4deb-b67d-a4443af63dd9.jpg",
-    "data": "2026-12-16T09:12:12Z"
-  },
-  {
-    "titlu": "Valeriu Lazăr a atacat sentința din dosarul Aeroportului",
-    "rezumat": "Fostul ministru al Economiei a contestat la Curtea de Apel condamnarea la cinci ani de închisoare cu suspendare. El solicită rejudecarea cazului și susține că este nevinovat.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/valeriu-lazar-a-contestat-sentinta-in-dosarul-concesionarii-aeroportului-solutia-legala-era-achitarea-mea",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/lazar.png",
-    "data": "2026-12-16T09:12:12Z"
-  },
-  {
-    "titlu": "Rețea de traficanți de droguri destructurată la Timișoara",
-    "rezumat": "Polițistii și procurorii DIICOT au reținut șapte suspecți într-un dosar de trafic de droguri. Două fete de 15 ani erau folosite pentru a livra substanțele interzise cu trotineta.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/copii-pusi-sa-livreze-droguri-cu-trotineta-in-timisoara-21092007",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/copii-pusi-sa-livreze-droguri-cu-trotineta-in-timisoara-retea-de-traficanti-destructurata-de-politisti-si-procurorii-diicot2-scaled.jpg",
-    "data": "2026-12-16T09:12:12Z"
-  },
-  {
-    "titlu": "Actualizări politice și sociale din Republica Moldova",
-    "rezumat": "Platformele de știri oferă cele mai recente informații despre evenimentele politice, economice și sociale din regiune. Sunt vizate decizii oficiale și noutăți de ultimă oră.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/maia-sandu-la-confirmat-pe-baskanul-gagauziei-alexandr-stoianoglo-in-guvern",
-    "imagine": "https://www.ziarulnational.md/getimages/800x600x2/large/6b22463b586e5_6b223f439386c_6.webp",
-    "data": "2026-12-16T09:12:12Z"
-  },
-  {
-    "titlu": "Arhiva digitală și relatări despre Revoluția din 1989",
-    "rezumat": "Portalurile de știri pun la dispoziția publicului materiale documentare, anchete și transmisiuni live despre evenimentele istorice din decembrie 1989. Sunt analizate momentele cheie ale căderii regimului comunist.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/cautare/revolutia-1989",
-    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
-    "data": "2026-12-16T09:12:12Z"
-  },
-  {
-    "titlu": "Contrabandă de amploare cu 70 de milioane de țigări",
-    "rezumat": "Autoritățile din România și Republica Moldova au efectuat 39 de percheziții într-un dosar de contrabandă. Țigările erau ascunse sub fructe și legume în camioane care veneau din Grecia.",
-    "sursa": "Mold-Street",
-    "regiune": "MD",
-    "link": "https://www.mold-street.com/noutate/circa-70-de-milioane-de-tigari-ascunse-sub-fructe-si-legume-acestea-urmau-sa-ajunga-in-grecia",
-    "imagine": "https://www.mold-street.com/storage/news_img/2024/08/26/news1_mediu.jpg",
-    "data": "2026-12-16T09:12:12Z"
-  },
-  {
-    "titlu": "România pregătește trecerea la criptografia post-cuantică",
-    "rezumat": "Ministerul de profil a anunțat elaborarea unui plan național pentru tranziția către o nouă etapă de securitate cibernetică. Măsura vizează protejarea infrastructurii digitale împotriva viitoarelor amenințări informatice.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/romania-pregateste-tranzitia-catre-criptografia-post-cuantica-medat_1005416.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/blockchain-67876545678.jpg",
-    "data": "2026-12-16T09:12:12Z"
-  },
-  {
-    "titlu": "Negocieri cruciale pentru stabilirea salariului minim din 2027",
-    "rezumat": "Guvernul, sindicatele și patronatele s-au reunit la Palatul Victoria pentru a stabili nivelul salariului minim brut. Sindicaliștii au înaintat două propuneri concrete pentru valoarea remunerației.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/economie/guvernul-sindicatele-si-patronatele-discuta-astazi-salariul-minim-din-2027-ce-variante-sunt-pe-masa-negocierilor-4081841",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE0JTJGMzEyNjU5OF8zMTI2/NTk4X2JhbmktbGVpLWdldHR5aW1hZ2Vz/LmpwZyZ3PTEyMDAmaD02MzAmemM9MSZo/YXNoPTM3MWVjM2Q0ODAyM2VkOTEwYjg2MDBlY2Y3YWVjMTBm.thumb.jpg",
-    "data": "2026-12-16T09:12:12Z"
-  },
-  {
-    "titlu": "Incendiu tragic la Bălți: O femeie a murit, iar 50 de locatari au fost evacuați",
-    "rezumat": "O femeie în vârstă de 63 de ani și-a pierdut viața în urma unui incendiu izbucnit într-un apartament din Bălți. Pompierii au intervenit prompt și au evacuat 50 de persoane din bloc, printre care și 15 copii, pentru a evita intoxicațiile cu fum.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/tragedie-la-balti-o-femeie-de-63-de-ani-a-murit-intr-un-incendiu-50-de-persoane-evacuate-din-bloc---2774289.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/16/1797410357-dd47cb76-3e0d-4a81-8c2d-8a215b54747b.webp",
-    "data": "2026-12-16T09:02:37Z"
   }
 ]
