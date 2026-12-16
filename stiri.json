@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Pericolele ascunse ale jucăriilor contrafăcute găsite în Portul Constanța",
+    "rezumat": "Vameșii din Portul Constanța Sud Agigea au verificat aproape 60.000 de jucării contrafăcute. Aceste produse pot conține substanțe toxice sau piese periculoase care prezintă risc de sufocare pentru copii.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/ce-pericole-ascund-jucariile-contrafacute-unele-contin-substante-toxice-si-piese-care-pot-provoca-sufocarea.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/16/160323/jucarii-2.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-16T18:52:26Z"
+  },
+  {
+    "titlu": "Apple reduce producția căștilor Vision Pro pe fondul stocurilor scăzute",
+    "rezumat": "Disponibilitatea căștilor Vision Pro este extrem de redusă în magazinele Apple din SUA. Doar câteva unități mai pot fi comandate online, livrările fiind amânate până în februarie.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/apple-vision-pro-winding-down-inventory-low-121626",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/apple-vision-pro.jpg",
+    "data": "2026-12-16T18:52:26Z"
+  },
+  {
+    "titlu": "Victorie clară pentru U BT Cluj împotriva formației Siauliai",
+    "rezumat": "Campioana U BT Cluj a învins-o pe teren propriu pe Siauliai cu scorul de 110-98, în etapa a zecea a grupei B din BKT EuroCup. Meciul s-a disputat în BT Arena, revenită la configurația pentru baschet după competiția de handbal.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/baschet-masculin-u-bt-cluj-siauliai-scor-110-98-in-grupa-b-a-bkt-eurocup-1922404716232026122023060410",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23060410/1/plavsic-umana-face.jpg?width=640",
+    "data": "2026-12-16T18:52:26Z"
+  },
+  {
+    "titlu": "Pentagonul evită să comenteze informațiile privind trupele din Guantanamo",
+    "rezumat": "Administrația Trump analizează posibilitatea trimiterii unui număr suplimentar de militari americani în Cuba. Aceștia ar urma să participe la diverse exerciții de antrenament.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b22d26d04-1797444205.jpg?resize=1920%2C1440",
+    "data": "2026-12-16T18:52:26Z"
+  },
+  {
+    "titlu": "Cum reușește o femeie să se bucure de sărbători fără stres",
+    "rezumat": "Pentru a evita epuizarea din perioada sărbătorilor, o femeie a decis să le dea sarcini clare invitaților săi înainte de sosire. Stabilirea unor limite sănătoase a ajutat-o să se bucure cu adevărat de timpul petrecut în familie.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/holiday-mental-load-family-expectations-setting-boundaries-2026-12",
+    "imagine": "https://i.insider.com/6b1812fed21ca442db6d14a0?width=1200&format=jpeg",
+    "data": "2026-12-16T18:52:26Z"
+  },
+  {
+    "titlu": "Horațiu Moldovan și-a reziliat contractul cu formația turcă Eyupspor",
+    "rezumat": "Portarul român în vârstă de 28 de ani nu mai este jucătorul clubului Eyupspor. Părțile au ajuns la un acord amiabil pentru încetarea înțelegerii contractuale.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/stranieri/out-horatiu-moldovan-si-a-reziliat-contractul-in-turcia-ce-urmeaza-pentru-portarul-roman.html",
+    "imagine": "https://www.sport.ro/img/2026/11/30/105012/horatiu-moldovan-11.jpg?fm=jpg&q=80&fit=crop&crop=3439%2C1932%2C0%2C77&w=1280",
+    "data": "2026-12-16T18:52:26Z"
+  },
+  {
+    "titlu": "Cereri numeroase pentru locuințe eficiente energetic în Republica Moldova",
+    "rezumat": "Peste 80 de persoane s-au înscris în programul pentru obținerea de granturi destinate construcției de locuințe eficiente energetic. Finanțarea este însă limitată la doar 22 de beneficiari, prioritate având familiile numeroase.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92865/peste-80-de-cereri-pentru-22-de-locuinte-eficiente-energetic-cine-va-avea-prioritate-la-obtinerea-granturilor-de-pana-la-60-000-de-euro",
+    "imagine": "https://storage.moldova1.md/images/b5eed4b2-1dfd-4c80-82cc-765f145e2fa0.jpg",
+    "data": "2026-12-16T18:52:26Z"
+  },
+  {
+    "titlu": "Rusia a folosit instrumente AI americane pentru recrutare în scopuri militare",
+    "rezumat": "Mai multe companii americane de tehnologie au descoperit că agenții de recrutare ruși au folosit instrumente de inteligență artificială și rețele sociale. Acestea au fost utilizate pentru a atrage cetățeni străini în războiul din Ucraina.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad.jpg",
+    "data": "2026-12-16T18:52:26Z"
+  },
+  {
+    "titlu": "Impactul financiar al superproducțiilor cinematografice asupra acțiunilor marilor studiouri",
+    "rezumat": "Lansarea simultană a filmelor „Avengers: Doomsday” și „Dune: Partea III” ar putea genera încasări uriașe în cinematografe. Totuși, analiștii avertizează că succesul de la box office nu garantează automat profituri pentru investitorii de la bursă.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/avengers-si-dune-pot-aduce-miliarde-la-box-office-ce-inseamna-insa-asta-pentru-investitori_1005717.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/08/Raul-Putilean.jpg",
+    "data": "2026-12-16T18:52:26Z"
+  },
+  {
+    "titlu": "O femeie din Cahul a pierdut o sumă mare prin înșelăciune",
+    "rezumat": "O locuitoare din Cahul în vârstă de 61 de ani a fost victimă a unei escrocherii sofisticate. Infractorii s-au dat drept polițiști și operatori economici, convingând-o să piardă peste 100.000 de lei.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/au-amenintat-o-cu-acuzatii-de-terorism-si-au-lasat-o-fara-bani-o-femeie-din-cahul-a-pierdut-peste-o-suta-de-mii-de-lei",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/07/bani-.jpg",
+    "data": "2026-12-16T18:52:26Z"
+  },
+  {
     "titlu": "Democrații din Camera Reprezentanților pregătesc o lege pentru inteligența artificială",
     "rezumat": "Democrații au publicat un document mult așteptat care ar putea sta la baza politicilor privind inteligența artificială pentru viitoarea majoritate. Proiectul a fost elaborat în mare parte în secret.",
     "sursa": "Business Insider",
@@ -6208,95 +6298,5 @@
     "link": "https://moldova1.md/p/92791/video--circa-70-de-milioane-de-tigari-de-contrabanda-ascunse-printre-fructe-si-legume-ancheta-de-amploare-in-r-moldova-si-romania",
     "imagine": "https://storage.moldova1.md/images/86f57624-b57f-4b55-8080-3b14b4958de3.jpg",
     "data": "2026-12-16T08:22:17Z"
-  },
-  {
-    "titlu": "Noul bașcan al Găgăuziei participă la ședința Guvernului",
-    "rezumat": "Alexandr Stoianoglo ia parte la ședința Executivului de la Chișinău. Prezența sa la întâlnire are loc la scurt timp după ceremonia oficială de învestire în funcție.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/politic/noul-bascan-al-autonomiei-gagauze-alexandr-stoianoglo-participa-la-sedinta-guvernului-republicii-moldova-video---2774285.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/16/1797408590-7e308b5e-9a63-4017-be1a-53acd53bf086.webp",
-    "data": "2026-12-16T08:22:17Z"
-  },
-  {
-    "titlu": "Prevederile „ordonanței-trenuleț” pentru anul 2027",
-    "rezumat": "Guvernul pregătește măsuri fiscale stricte pentru anul 2027. Printre acestea se numără înghețarea salariilor la stat, limitarea angajărilor și un control mai riguros al investițiilor.",
-    "sursa": "CursDeGuvernare",
-    "regiune": "RO",
-    "link": "https://cursdeguvernare.ro/document-ordonanta-trenulet-pentru-2027-salarii-inghetate-la-stat-angajari-limitate-investitii-trecute-printr-un-nou-filtru-principalele-prevederi.html",
-    "imagine": "https://cdn.cursdeguvernare.ro/wp-content/uploads/2026/10/sedinta-guvern-niculescu-1.jpg",
-    "data": "2026-12-16T08:22:17Z"
-  },
-  {
-    "titlu": "Avertismentul unui fondator de succes pentru tinerii antreprenori",
-    "rezumat": "Unul dintre cofondatorii platformei DoorDash susține că mediul ultraconcentrat din San Francisco poate dăuna dezvoltării unui startup. El recomandă detașarea periodică de această atmosferă sufocantă pentru a avea o perspectivă clară.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/doordash-cofounder-andy-fang-francisco-hive-mind-bad-for-startup-2026-12",
-    "imagine": "https://i.insider.com/6b22075e633baedd742517f1?width=1200&format=jpeg",
-    "data": "2026-12-16T08:22:17Z"
-  },
-  {
-    "titlu": "Măsuri esențiale din educație, blocate sau amânate din nou",
-    "rezumat": "O analiză recentă arată că mai multe reforme promise în domeniul educației și cercetării sunt amânate pentru al patrulea an consecutiv. Proiectul noii ordonanțe menține normele actuale și blochează o parte dintre obiectivele asumate.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/norma-didactica-de-20-de-ore-plata-cu-ora-taiata-si-numarul-crescut-de-elevi-la-clasa-raman-neschimbate-iar-educatia-incluziva-desfiintarea-inspectoratelor-si-alocarea-a-15-din-buget-pentru-educati",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/11/Sorin-Costreie-si-Sorin-Ionescu.jpg",
-    "data": "2026-12-16T08:22:17Z"
-  },
-  {
-    "titlu": "Horațiu Potra, audiat la Parchetul General în dosarul lui George Simion",
-    "rezumat": "Horațiu Potra s-a prezentat la Parchetul General pentru a fi audiat ca martor. Acesta este vizat într-un dosar în care liderul AUR, George Simion, este cercetat pentru instigare publică.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/horatiu-potra-audiat-la-parchetul-general-in-2579511.html",
-    "imagine": "https://cdn.adh.reperio.news/image-1/10f2d253-5f63-4516-ad7c-24005c0a86ed/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-16T08:22:17Z"
-  },
-  {
-    "titlu": "Nouă metodă de escrocherie online prin intermediul serviciilor Google",
-    "rezumat": "Specialiștii în securitate cibernetică avertizează asupra unei campanii de phishing în care atacatorii folosesc instrumente Google oficiale. Această tehnică sporește încrederea victimelor și face fraudele mult mai greu de detectat.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/kaspersky-avertizeaza-asupra-unei-noi-metode-de-frauda-prin-google-cum-sunt-folosite-rapoartele-pentru-a-pacali-victimele",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/03/og-image.jpg",
-    "data": "2026-12-16T08:22:17Z"
-  },
-  {
-    "titlu": "Pavel Postică, propus pentru un nou mandat la Comisia Electorală Centrală",
-    "rezumat": "Guvernul a aprobat numirea lui Pavel Postică în funcția de membru al CEC. Decizia a fost luată la propunerea Ministerului Afacerilor Interne în cadrul ședinței Executivului.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/pavel-postica-desemnat-de-executiv-pentru-un-nou-mandat-in-cadrul-cec",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797408928960-nfmpb3nskog.jpg",
-    "data": "2026-12-16T08:22:17Z"
-  },
-  {
-    "titlu": "Acțiunile Nvidia s-au prăbușit la jumătate din valoare",
-    "rezumat": "Acțiunile companiei Nvidia au înregistrat o nouă scădere, pierzând jumătate din valoarea de piață atinsă în octombrie. Directorul general Jensen Huang ar fi recunoscut mai multe relații extraconjugale în cadrul unei audieri confidențiale.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/71/51/1200x675_cmsv2_25c83463-e0d9-5474-902f-f0d3303db536-10037151.jpg",
-    "data": "2026-12-16T08:12:21Z"
-  },
-  {
-    "titlu": "Trei persoane suspectate de braconaj la fondul Secăreni",
-    "rezumat": "Polițiștii au depistat trei persoane pe fondul de vânătoare „Secăreni” având asupra lor arme de foc, o dronă și echipament de vedere nocturnă. Oamenii legii efectuează verificări pentru a stabili dacă echipamentele au fost folosite la braconaj.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/2964a15d8a107b54/posibil-caz-de-braconaj-la-fondul-de-vanatoare-secareni-trei-persoane-prinse-cu-arme-de-foc-drona-si-echipament-de-vedere-pe-timp-de-noapte.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261216091256/6be8e52c562981aca75c999f6681aba17fa57afe43c2a809623055a9b7e56b57.png",
-    "data": "2026-12-16T08:12:21Z"
-  },
-  {
-    "titlu": "Semnificația din spatele pieselor semnate de George Michael",
-    "rezumat": "O analiză a pieselor lui George Michael scoate la iveală mesaje profunde și întrebări existențiale. Creațiile artistului continuă să fascineze publicul prin profunzimea versurilor și contextul compoziției.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/dincolo-de-last-christmas-doamne-da-ne-timp-si-adevarul-din-praying-for-time",
-    "imagine": "https://www.datocms-assets.com/43475/1797405017-george-michael.png?auto=format&fit=max&w=1200",
-    "data": "2026-12-16T08:12:21Z"
   }
 ]
