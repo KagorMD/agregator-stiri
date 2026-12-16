@@ -1,12 +1,102 @@
 [
   {
-    "titlu": "Scrisoare surpriză pentru liderul Coreei de Sud din partea fiicei premierului italian",
-    "rezumat": "Președintele Coreei de Sud a primit un desen din partea fiicei premierului italian Giorgia Meloni. Oficialul sud-coreean a folosit acest moment pentru a promova strângerea relațiilor bilaterale.",
+    "titlu": "Critici la adresa lui Witkoff și Kushner privind conflictul din Ucraina",
+    "rezumat": "Witkoff și Kushner au fost criticați pentru refuzul de a recunoaște invazia Rusiei în Ucraina. Între timp, fostul președinte Donald Trump a făcut noi declarații cu privire la orașul Odesa.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/witkoff-si-kushner-criticati-pentru-refuzul-de-a-recunoaste-invazia-rusiei-trump-declaratii-despre-odesa",
+    "imagine": "https://www.ziarulnational.md/getimages/997x557x2/large/6b2247b7ee7fa_kushner-witkoff-cnn.webp",
+    "data": "2026-12-16T10:02:29Z"
+  },
+  {
+    "titlu": "Senatoarea Warren revizuiește pachetul ecologic de 2.000 de miliarde de dolari",
+    "rezumat": "Măsurile propuse urmăresc să utilizeze puterea de cumpărare a guvernului federal pentru a stimula cererea. Inițiativa vizează reducerea costurilor pentru energia curată și vehiculele electrice.",
+    "sursa": "Inside Climate News",
+    "regiune": "INT",
+    "link": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals",
+    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-2296771949.jpg",
+    "data": "2026-12-16T10:02:29Z"
+  },
+  {
+    "titlu": "Guvernul alocă fonduri pentru refacerea infrastructurii afectate de intemperii",
+    "rezumat": "Zeci de familii și mai multe autorități locale vor primi ajutoare financiare de la stat. Fondurile sunt destinate reparării locuințelor, drumurilor, podurilor și instituțiilor publice afectate de intemperii.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92806/guvernul-aloca-peste-16-milioane-de-lei-pentru-repararea-caselor-drumurilor-si-podurilor-afectate-de-intemperii",
+    "imagine": "https://storage.moldova1.md/images/09a1277f-4630-4d37-8e85-f56da34b8b79.jpg",
+    "data": "2026-12-16T10:02:29Z"
+  },
+  {
+    "titlu": "Produs comercializat de Auchan, retras de pe piață din cauza riscului de botulism",
+    "rezumat": "Autoritățile din Franța, România și Luxemburg au emis o alertă alimentară pentru un sortiment de tortilla. Produsul este suspectat de prezența bacteriei Clostridium botulinum, care poate provoca botulismul.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/o-lipie-vanduta-de-auchan-retrasa-din-cauza-riscului-de-botulism-se-verifica-daca-a-ajuns-si-in-moldova",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/lipie.png",
+    "data": "2026-12-16T10:02:29Z"
+  },
+  {
+    "titlu": "România și Polonia împart locul doi pe piața europeană B Corp",
+    "rezumat": "Cele două țări se situează pe poziția a doua în Europa în rândul piețelor emergente B Corp. Clasamentul este condus de Turcia, criteriul principal fiind numărul de companii certificate.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/romania-ocupa-impreuna-cu-polonia-locul-doi-intre-pietele-emergente-b-corp-din-europa",
+    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39571/image-39571-760x400-00-65.jpg?v=1797414995",
+    "data": "2026-12-16T10:02:29Z"
+  },
+  {
+    "titlu": "Guvernul susține prelungirea protecției pentru fermierii afectați de calamități",
+    "rezumat": "Moratoriul care îi protejează pe agricultori de executarea silită ar putea fi extins de la 12 la 18 luni. Măsura vine în sprijinul fermierilor loviți de calamitățile naturale din perioada 2024-2025.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/fermierii-afectati-de-calamitati-vor-avea-inca-sase-luni-de-protectie-fata-de-executarea-silita-guvernul-sustine-prelungirea-moratoriului---2774292.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/16/1797413589-bac69679-327d-4300-8ec0-f1ce5daea8ce.webp",
+    "data": "2026-12-16T10:02:29Z"
+  },
+  {
+    "titlu": "Omnia Capital pregătește investiții masive în energia verde din România",
+    "rezumat": "Grupul fondat de antreprenorul Giacomo Billi planifică investiții de 180 de milioane de euro pentru anul 2027. Compania și-a extins recent portofoliul prin achiziționarea a cinci parcuri fotovoltaice.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/omnia-capital-firma-lui-giacomo-billi-pregateste-investitii-de-180-de-milioane-de-euro-in-regenerabile-in-romania-in-2027-a-mai-cumparat-cinci-parcuri-fotovoltaice_1005428.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/03/giacomo-billi.jpg",
+    "data": "2026-12-16T10:02:29Z"
+  },
+  {
+    "titlu": "Cristina Dumitrescu preia conducerea Comisiei de Cultură din Senat",
+    "rezumat": "Parlamentara AUR a fost numită la șefia Comisiei de Cultură. Aceasta îl înlocuiește pe Sorin Lavric, retras în urma unor declarații controversate.",
     "sursa": "Euronews România",
     "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/premierul-italian-giorgia-meloni-mesaj-special-adresat-presedintelui-coreei-de-su",
-    "imagine": "https://www.datocms-assets.com/43475/1797408175-fotojet.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-16T09:52:04Z"
+    "link": "https://www.euronews.ro/articole/cine-este-cristina-dumitrescu-noua-sefa-a-comisie-de-cultura",
+    "imagine": "https://www.datocms-assets.com/43475/1797411971-cristina-dumitrescu.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-16T10:02:29Z"
+  },
+  {
+    "titlu": "Lapsus la Guvern: Purtătorul de cuvânt a încurcat numele premierului",
+    "rezumat": "În cadrul unui briefing oficial, purtătorul de cuvânt al Guvernului l-a menționat din greșeală pe Vasile Tarlev. Oficialul s-a corectat rapid, precizând că este vorba despre Vasile Tofan.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/19d1091dac82cbc5/stop-cadru-back-in-communism-ciorici-la-guvern-prim-ministrul-vasile-tarlev-a-decis-sa-asigure-interimatul-la-aparare-tofan-scuzati.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261216111252/0cf166d5c426a15d76366523840b9d28b4a487e401b815c7ab4d7756b857d282.png",
+    "data": "2026-12-16T10:02:29Z"
+  },
+  {
+    "titlu": "FCSB a anunțat oficial al doilea transfer din aceasta iarnă",
+    "rezumat": "Gruparea roș-albastră continuă campania de achiziții din fereastra de transferuri din iarnă. Clubul a prezentat cel mai nou jucător care se alătură lotului.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/fcsb-si-a-prezentat-al-doilea-transfer-al-ierii-sesarul-adevarat.html",
+    "imagine": "https://www.sport.ro/img/2026/12/16/094642/elias-hagen.jpg?fm=jpg&q=80&fit=crop&crop=1099%2C618%2C0%2C0&w=1280",
+    "data": "2026-12-16T10:02:29Z"
+  },
+  {
+    "titlu": "Eleva din Sibiu, anchetată pentru tentativă de omor, acuzată de agresiuni anterioare",
+    "rezumat": "Eleva de la Colegiul Național „Gheorghe Lazăr” din Sibiu, suspectată că și-ar fi atacat profesoara, ar mai fi fost vizată de acuzații de agresiune în trecut. Colegii au oferit detalii despre incidentul recent din unitatea de învățământ.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/eleva-din-sibiu-cercetata-pentru-tentativa-de-a-si-ucide-profesoara-ar-fi-fost-acuzata-si-acum-trei-ani-de-agresiune-in-scoala-colegi-povestesc-ce-s-a-intamplat-in-momentul-atacului-de-la-colegiul-s",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2023/04/dreamstime_m_102799241.jpg",
+    "data": "2026-12-16T10:02:29Z"
   },
   {
     "titlu": "Jared Kushner și Steve Witkoff au ajuns în Belarus pentru un schimb de prizonieri",
@@ -6208,95 +6298,5 @@
     "link": "https://www.news.ro/politic-intern/aur-spune-opiniile-personale-exprimate-sorin-lavric-reprezinta-pozitia-oficiala-partidului-consideram-femeile-barbatii-beneficieze-aceleasi-oportunitati-afirmare-profesionala-politica-1922403415042026121823057364",
     "imagine": "https://i0.1616.ro/media/2/2701/33605/23057364/1/poza-sigla-aur.jpg?width=640",
     "data": "2026-12-15T16:42:08Z"
-  },
-  {
-    "titlu": "România învinge Spania la EHF EURO 2026",
-    "rezumat": "Naționala de handbal feminin a României a încheiat turneul EHF EURO 2026 cu o victorie în fața Spaniei. Succesul le asigură tricolorelor o clasare finală în top 10 european.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/handbal/momentul-in-care-lorenei-ostase-mvp-ul-meciului-cu-spania-i-s-a-facut-pielea-de-gaina-la-ehf-euro-2026-ne-am-uitat-toate-la-ea.html",
-    "imagine": "https://www.sport.ro/img/2026/12/15/162838/ostase.png?fm=jpg&q=80&fit=crop&crop=1920%2C1080%2C0%2C0&w=1280",
-    "data": "2026-12-15T16:42:08Z"
-  },
-  {
-    "titlu": "Topul consolelor portabile de gaming pentru anul 2026",
-    "rezumat": "Piața dispozitivelor portabile continuă să evolueze, oferind soluții variate pentru pasionații de jocuri. Selecția include de la platforme PC miniaturizate până la dispozitive dedicate emulării.",
-    "sursa": "Engadget",
-    "regiune": "INT",
-    "link": "https://www.engadget.com/gaming/best-handheld-gaming-system-140018863.html",
-    "imagine": "https://www.engadget.com/engadget/best-handheld-gaming-system-140018863/334895b0-fe02-11f0-9c5d-7d55a45299a4.jpg",
-    "data": "2026-12-15T16:42:08Z"
-  },
-  {
-    "titlu": "Zelenski, vizită oficială la Paris pentru întărirea apărării antiaeriene",
-    "rezumat": "Președintele Ucrainei se află la Paris pentru a negocia consolidarea capacităților de apărare antiaeriană. Pe agenda discuțiilor se află și dezvoltarea proiectului strategic „Freyja”.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/zelenski-merge-la-paris-pentru-discutii-despre-apararea-antiaeriana-si-proiectul-freyja",
-    "imagine": "https://www.ziarulnational.md/getimages/1042x695x2/large/6b2158a44d1d2_zelenski-cu-macron-president.webp",
-    "data": "2026-12-15T16:42:08Z"
-  },
-  {
-    "titlu": "Povara dobânzilor: Republica Moldova alocă miliarde pentru datoria publică în 2027",
-    "rezumat": "Bugetul pentru 2027 prevede cheltuieli de peste 8 miliarde de lei pentru deservirea datoriei externe. Ministerul Finanțelor susține că finanțarea externă rămâne principala sursă pentru acoperirea deficitului bugetar.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92764/statul-va-plati-peste-8-miliarde-de-lei-pentru-dobanzi-in-2027-ministra-finantelor--nu-reprezinta-un-pericol-",
-    "imagine": "https://storage.moldova1.md/images/575e3b55-5071-47a4-8c48-7ffd558b6c30.jpg",
-    "data": "2026-12-15T16:42:08Z"
-  },
-  {
-    "titlu": "Muzeu inedit dedicat pisicilor, deschis lângă Bruxelles",
-    "rezumat": "Un nou muzeu din apropierea Bruxelles-ului explorează istoria felinelor. Exponatele cuprind o gamă variată, de la artefacte din Egiptul Antic până la fenomenul actual al meme-urilor de pe internet.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/un-muzeu-dedicat-pisicilor-le-urmareste-istoria-de-la-mumiile-egiptene-la-meme-urile-de-pe-internet",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/muzeu-pisici-catland.jpg",
-    "data": "2026-12-15T16:32:45Z"
-  },
-  {
-    "titlu": "Susținerea familiei, un pilon esențial pentru independența tinerilor",
-    "rezumat": "Independența adultă este construită pe fundația oferită de familie în anii de formare. Micile gesturi de încurajare din copilărie reprezintă, de fapt, o plasă de siguranță vitală pentru parcursul ulterior al fiecărui tânăr.",
-    "sursa": "PressOne",
-    "regiune": "RO",
-    "link": "https://pressone.ro/drumul-spre-independenta-incepe-acasa-cum-arata-sprijinul-unei-familii-dincolo-de-cadouri",
-    "imagine": "https://img.pressone.ro/pUuh47_QOC-RX7Qlh6TZtodv7GA=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F15153257%2Fdreamstime_m_102077772.jpg",
-    "data": "2026-12-15T16:32:45Z"
-  },
-  {
-    "titlu": "Programul preliminariilor Euro 2028: Moldova debutează acasă cu Gibraltar",
-    "rezumat": "UEFA a stabilit calendarul meciurilor pentru grupa L a preliminariilor Euro 2028. Naționala Moldovei va începe campania pe 26 martie 2027, pe teren propriu, împotriva selecționatei din Gibraltar.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/programul-meciurilor-nationalei-moldovei",
-    "imagine": "https://moldfootball.com/upfiles/info_line/72e13363886fdb1afc84460d62efe5a784910499.jpg",
-    "data": "2026-12-15T16:32:45Z"
-  },
-  {
-    "titlu": "Ministrul mediului din Panama critică „mafia petrolului” la COP31",
-    "rezumat": "Juan Carlos Navarro, ministrul mediului din Panama, a atras atenția comunității internaționale după ce a denunțat „mafia petrolului” în cadrul summitului climatic COP31. Poziția sa tranșantă a fost apreciată oficiali și observatori globali.",
-    "sursa": "Carbon Brief",
-    "regiune": "INT",
-    "link": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
-    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/12/3G5GA2A.jpg",
-    "data": "2026-12-15T16:32:45Z"
-  },
-  {
-    "titlu": "Friedrich Merz insistă pentru pace în Ucraina după summitul G20",
-    "rezumat": "Cancelarul german Friedrich Merz a declarat că va intensifica presiunile asupra Moscovei pentru a-l determina pe Vladimir Putin să negocieze. Declarația a fost făcută la încheierea summitului G20 desfășurat în Miami.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/g20-merz-promite-sa-creasca-presiunea-pentru-a-l-determina-pe-putin-sa-negocieze-pacea-in-ucraina",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797351772556-bp1vz2t9o2.jpg",
-    "data": "2026-12-15T16:32:45Z"
-  },
-  {
-    "titlu": "Planul SUA de a vinde terenuri publice stârnește îngrijorări",
-    "rezumat": "Departamentul de Interne al SUA intenționează să transfere terenuri publice către autoritățile locale și statale. Specialiștii avertizează că această măsură ar putea duce la dezvoltări imobiliare excesive și la diminuarea protecției habitatelor naturale.",
-    "sursa": "Yale Environment 360",
-    "regiune": "INT",
-    "link": "https://e360.yale.edu/features/public-lands-sale-interior-department",
-    "imagine": "https://yale-threesixty.transforms.svdcdn.com/production/Kaiparowits-Plateau_Getty-HEADER.jpg?w=1200&q=60&auto=format&fit=max&dm=1796287776&s=cbbe81e49a28d319a72ffd209a12db40",
-    "data": "2026-12-15T16:32:45Z"
   }
 ]
