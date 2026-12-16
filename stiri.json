@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Anchetă la Londra după scurgerea notei diplomatice despre Trump",
+    "rezumat": "Guvernul britanic a declanșat o investigație internă, în urma dezvăluirilor din presă privind o notă trimisă de ambasadorul de la Washington.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/articles/cmwy943w1dryo",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/dc7d/live/98d9c9f0-f8cd-11f1-9c22-6372077a69e0.jpg",
+    "data": "2026-12-16T00:12:25Z"
+  },
+  {
+    "titlu": "OpenAI cere Congresului SUA măsuri împotriva sprijinirii tehnologiei chineze",
+    "rezumat": "Reprezentanții OpenAI au trimis o scrisoare oficială în care avertizează că vânzările de date americane către China reprezintă un risc major la adresa securității naționale.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/openai-urged-congress-review-ai-data-sales-china-companies-2026-12",
+    "imagine": "https://i.insider.com/6b2066c91d46fc6a7bdf7fdd?width=1200&format=jpeg",
+    "data": "2026-12-16T00:12:25Z"
+  },
+  {
+    "titlu": "Atac cu rachetă balistică la Kiev: cel puțin patru morți",
+    "rezumat": "Un atac cu rachetă asupra capitalei Ucrainei s-a soldat cu cel puțin patru morți și trei răniți. Autoritățile au oferit detalii de ultimă oră despre incident.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/atac-cu-racheta-balistica-asupra-kievului-cel-putin-patru-morti-si-trei-raniti",
+    "imagine": "https://www.ziarulnational.md/getimages/860x637x2/large/6b21c9239179c_kiev-balistic-tw7.webp",
+    "data": "2026-12-16T00:12:25Z"
+  },
+  {
     "titlu": "Chipotle renunță la grătarele antiaderente după un scandal pe rețelele de socializare",
     "rezumat": "Lanțul de restaurante Chipotle a renunțat la grătarele antiaderente la doar două săptămâni după ce un utilizator de pe Reddit a semnalat îngrijorări legate de gustul preparatelor. Reclamația a generat un val de nemulțumiri pe platformele sociale, determinând compania să ia această măsură rapidă.",
     "sursa": "Business Insider",
@@ -6270,33 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast",
     "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2107e2-1797326818.jpg?resize=1920%2C1440",
-    "data": "2026-12-15T12:32:08Z"
-  },
-  {
-    "titlu": "Ioan Aurel Pop rupe tăcerea privind controversele legate de numele localității Bălvăniș",
-    "rezumat": "Fostul președinte al Academiei Române a comentat disputele politice din jurul denumirii localității harghitene. Acesta a susținut că poziția exprimată anterior nu a reprezentat o abatere de la normele academice.",
-    "sursa": "PressOne",
-    "regiune": "RO",
-    "link": "https://pressone.ro/balvanyos-sau-balvanis-raspunsul-fostului-presedinte-al-academiei-romane-ioan-aurel-pop-nu-poate-un-cetatean-exprima-o-opinie",
-    "imagine": "https://img.pressone.ro/XqwA-zUg2J7rGW4mSPVCa88egTs=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F09120137%2FID119479-INQUAM-PHOTOS-SABIN-CIRSTOVEANU.jpg",
-    "data": "2026-12-15T12:32:08Z"
-  },
-  {
-    "titlu": "Buletin informativ despre politicile energetice și climatice din Europa",
-    "rezumat": "Platforma oferă știri exclusive, analize și perspective detaliate privind tranziția verde și strategia energetică la nivel european. Materialele sunt destinate celor care urmăresc îndeaproape deciziile politice din domeniu.",
-    "sursa": "Politico Europe",
-    "regiune": "INT",
-    "link": "https://www.politico.eu/politico-pro-energie-klima-am-morgen-newsletter-trial",
-    "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/05/12/Vertical-Cover-EK.png",
-    "data": "2026-12-15T12:32:08Z"
-  },
-  {
-    "titlu": "Omagiu emoționant adus actorului Patrick Stewart în „Avengers: Doomsday”",
-    "rezumat": "Studiourile Marvel i-au adus un ultim omagiu regretatului actor înaintea lansării noului film. Artistul, care s-a stins din viață în octombrie, apare pentru ultima oară pe marile ecran în această producție.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/15/marvel-pays-touching-tribute-to-patrick-stewart-ahead-of-avengers-doomsday-release",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/61/69/1200x675_cmsv2_879ba629-8ca0-5fcd-aa76-824bc7d79756-10036169.jpg",
     "data": "2026-12-15T12:32:08Z"
   }
 ]
