@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Comisia Europeană a declanșat procedura de infringement împotriva României",
+    "rezumat": "Comisia Europeană a decis să inițieze o procedură de infringement împotriva României. Motivul vizat este legat de jurisprudența Înaltei Curți de Casație și Justiție.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/justitie/comisia-europeana-deschide-o-procedura-de-infringement-impotriva-romaniei-vizand-jurisprudenta-inaltei-curti-de-casatie-si-justitie-23860882",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/7568690-mediafax_foto-alexandru_dobre-scaled.jpg",
+    "data": "2026-12-16T12:52:04Z"
+  },
+  {
+    "titlu": "Lamine Yamal a devenit cel mai valoros fotbalist din lume",
+    "rezumat": "Atacantul Barcelonei, Lamine Yamal, a ajuns la o cotă de piață record de 250 de milioane de euro. Această evaluare îl plasează pe primul loc în clasamentul celor mai valoroși jucători la nivel mondial.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/lamine-yamal-intra-in-istorie-a-devenit-cel-mai-valoros-jucator-din-lume",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/yamal.png",
+    "data": "2026-12-16T12:52:04Z"
+  },
+  {
+    "titlu": "Un programator a folosit un agent AI pentru a obține o diplomă",
+    "rezumat": "Un dezvoltator software din Statele Unite a reușit să obțină o diplomă universitară fără să participe la cursuri. Acesta s-a folosit de un agent inteligent artificial pentru a promova examenele.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/cum-a-reusit-un-agent-ai-sa-pacaleasca-o-universitate-si-sa-obtina-o-diploma-in-locul-unui-student",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/um-a-reusit-un-agent-AI-sa-pacaleasca-o-universitate.png",
+    "data": "2026-12-16T12:52:04Z"
+  },
+  {
+    "titlu": "Veste excelentă pentru un club din Superliga după depunctare",
+    "rezumat": "Formația din Superliga a primit o veste nesperată din partea comisiilor sportive. Problemele financiare ale clubului par să fie aproape de o rezolvare definitivă.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/dupa-depunctare-clubul-din-superliga-a-primit-o-veste-nesperata-problemele-financiare-sunt-pe-cale-sa-devina-istorie.html",
+    "imagine": "https://www.sport.ro/img/2026/12/16/122019/petrolul-negocieri-2.jpeg?fm=jpg&q=80&fit=crop&crop=1512%2C849%2C0%2C157&w=1280",
+    "data": "2026-12-16T12:52:04Z"
+  },
+  {
+    "titlu": "Activele crypto ale familiei Trump s-au prăbușit dramatic anul acesta",
+    "rezumat": "Valoarea cumulată a tokenurilor WLFI, acțiunilor Trump Media și American Bitcoin a înregistrat o scădere masivă de 88%. Diminuarea portofoliului a ajuns la aproape 4 miliarde de dolari până la începutul lunii decembrie.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/trump-family-crypto-holdings-lose-4-billion-121626",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/donald-trump-crypto-bitcoin.jpg",
+    "data": "2026-12-16T12:52:04Z"
+  },
+  {
+    "titlu": "Premierul Vasile Tofan preia interimatul la Ministerul Apărării",
+    "rezumat": "În lipsa unei candidaturi pentru conducerea Ministerului Apărării, funcția va fi asigurată interimar de premierul Vasile Tofan. Atribuțiile executive vor fi preluate de secretarul de stat Vasile Plop.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/c4005b19f01f18c8/video-premierul-vasile-tofan-va-asigura-interimatul-functiei-de-ministru-al-apararii.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261216121220/253aa682-fa09-4fe6-b43a-943afecfc421.jpg",
+    "data": "2026-12-16T12:52:04Z"
+  },
+  {
+    "titlu": "Cercetătorii au creat o pâine mai sănătoasă folosind coji de fructe",
+    "rezumat": "O echipă de oameni de știință a demonstrat că extractul din coajă de pitaya poate fi integrat în rețeta de pâine. Această metodă crește activitatea antioxidantă și încetinește digestia amidonului.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/dragon-fruit-and-artisanal-bread.webp",
+    "data": "2026-12-16T12:52:04Z"
+  },
+  {
+    "titlu": "CSM critică dur eșalonarea pe 15 ani a banilor datorați magistraților",
+    "rezumat": "Consiliul Superior al Magistraturii respinge propunerea Ministerului Finanțelor de a plăti eșalonat drepturile salariale restante. Instituția subliniază că respectarea hotărârilor judecătorești nu reprezintă o opțiune bugetară.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/consiliul-superior-al-magistraturii/reactie-anunt-restante-salariale-magistrati-obligatie-2054064",
+    "imagine": "https://s2.ziareromania.ro/?mmid=c22df56aec32013dcb",
+    "data": "2026-12-16T12:52:04Z"
+  },
+  {
+    "titlu": "Arosa SC întâlnește Atletico Madrid în optimile Cupei Spaniei",
+    "rezumat": "Echipa din liga a patra spaniolă, Arosa SC, joacă împotriva celor de la Atletico Madrid în Cupa Spaniei. Meciul este transmis în direct pe canalele Digi Sport.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/arosa-sc-atletico-madrid-live-video-2200-dgs2-gruparea-din-liga-4-gata-sa-produca-o-noua-surpriza-in-cupa-spaniei-4665223",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxNiUyRjMxMzExMTFfMzEzMTExMV9w/cm9maW1lZGlhLTExNjAwNTMxODAuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/M2YxNTAyNmQxMjJmYjJlMGY3YmZmN2QwYmFhZmM0MmI=.thumb.jpg",
+    "data": "2026-12-16T12:52:04Z"
+  },
+  {
+    "titlu": "Noi tensiuni în Capitală privind o construcție nefinalizată din perioada sovietică",
+    "rezumat": "Expertul Ion Ștefăniță solicită intervenția premierului în cazul unui teren din spatele complexului Artico. Agentul economic a plătit milioane pentru superficia terenului, însă nu poate demara investițiile.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/337a1ef75a0ef88d/scandalul-de-langa-artico-stefanita-cere-repetat-implicarea-premierului-agentul-economic-a-platit-peste-3-mil-lei-pentru-superficia-terenului-dar-nu-poate-face-investitia.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261216141248/254bd7f2a10c136f7490a5581d039688819c92b5ef3039ca53acc62cac7aa8da.jpg",
+    "data": "2026-12-16T12:52:04Z"
+  },
+  {
+    "titlu": "Modificarea calculului concediilor aduce costuri uriașe pentru mediul de afaceri",
+    "rezumat": "Trecerea la calculul concediului pe bază de zile lucrătoare ar genera cheltuieli de peste un miliard de lei pentru patronate. Anunțul a fost făcut de președinta Confederației Naționale a Patronatului din Republica Moldova.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/guvernul-da-doua-zile-de-concediu-in-plus-patronii-primesc-o-factura-de-117-miliarde-de-lei",
+    "imagine": "https://bani.md/wp-content/uploads/2026/12/groza.jpg",
+    "data": "2026-12-16T12:52:04Z"
+  },
+  {
     "titlu": "Schimb de replici aprins la CSM privind evaluarea unui magistrat",
     "rezumat": "În cadrul ședinței CSM, membra Consiliului Livia Mitrofan și magistratul Vasile Nogai au avut un schimb de replici pe marginea raportului de reevaluare. În urma examinării, plenul a decis demiterea judecătorului de la Judecătoria Drochia.",
     "sursa": "UNIMEDIA",
@@ -6199,104 +6298,5 @@
     "link": "https://moldfootball.com/ru/news/ruslan-skrelia-o-zimbru-agro-i-pereezde",
     "imagine": "https://moldfootball.com/upfiles/info_line/c18c0f6e5af3e61a355e6b8f5e11d38121821782.jpg",
     "data": "2026-12-15T19:42:16Z"
-  },
-  {
-    "titlu": "Bluesky introduce butonul de editare pentru postări",
-    "rezumat": "Platforma Bluesky testează în mod oficial o funcție mult așteptată care permite modificarea postărilor. Aceasta este disponibilă momentan în fază beta, în secțiunea de setări a aplicației.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STK133_BLUESKY__C.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-15T19:32:28Z"
-  },
-  {
-    "titlu": "Procesul intentat de Trump postului BBC începe în ianuarie",
-    "rezumat": "Președintele SUA solicită despăgubiri de 10 miliarde de dolari în cadrul unui proces de defăimare. Acțiunea vizează un documentar despre evenimentele de la Capitoliu din 6 ianuarie 2021.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b217d44b39e-1797356868.jpg?resize=1920%2C1440",
-    "data": "2026-12-15T19:32:28Z"
-  },
-  {
-    "titlu": "Cozi la oficiile poștale pentru ridicarea compensațiilor energetice",
-    "rezumat": "Zeci de cetățeni s-au așezat la rând încă de dimineață pentru a intra în posesia banilor alocați pentru luna noiembrie. Peste 617.000 de familii beneficiază de acest ajutor din partea statului.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92778/cozi-la-posta-pentru-compensatiile-la-energie-ce-spun-beneficiarii-despre-ajutorul-primit",
-    "imagine": "https://storage.moldova1.md/images/2383c7a3-cab1-457c-b0cb-b21da1eedc7e.jpg",
-    "data": "2026-12-15T19:32:28Z"
-  },
-  {
-    "titlu": "Facilități fiscale pentru companiile care folosesc sistemul e-Factura",
-    "rezumat": "Firmele vor putea beneficia de restituirea integrală a TVA-ului acumulat, pragul anterior fiind de 70%. Măsura are rolul de a spori lichiditatea financiară a agenților economici.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/companiile-care-folosesc-e-factura-pot-beneficia-de-restituirea-integrala-a-tva",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/E-Factura-copy.webp",
-    "data": "2026-12-15T19:32:28Z"
-  },
-  {
-    "titlu": "Filmul regizat de Cristian Mungiu, pe lista scurtă la Oscar",
-    "rezumat": "Pelicula „Fjord”, propunerea României pentru premiile Academiei Americane de Film, a intrat în cursă la trei categorii majore. Este vorba despre cel mai bun film internațional, casting și imagine.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/fjord-filmul-lui-cristian-mungiu-pe-lista-scurta-la-oscar-2027-in-trei-categorii-cand-vor-fi-anuntate-nominalizarile.html",
-    "imagine": "https://stirileprotv.ro/img/2026/09/17/094030/fjord-05.jpg?fm=jpg&q=80&fit=crop&crop=2234%2C1257%2C746%2C0&watermark=og&w=1280",
-    "data": "2026-12-15T19:32:28Z"
-  },
-  {
-    "titlu": "Țintă aeriană detectată în Ucraina, aproape de granița României",
-    "rezumat": "Un obiect aerian a fost semnalat la 36 de kilometri nord de Sighetu Marmației, generând mesaje RO-Alert în mai multe județe. Piloții aeronavelor F-16 au raportat prezența unui posibil balon meteorologic.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/update-mapn-tinta-aeriana-detectata-36-km-nord-sighetu-marmatiei-spatiul-aerian-ucrainean-mesaje-alert-judetele-maramures-bistrita-nasaud-cluj-alba-sibiu-pilotii-aeronavele-f-16-au-raportat-posibil-1922403715002026122023057567",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23057567/1/mapn1.jpg?width=640",
-    "data": "2026-12-15T19:32:28Z"
-  },
-  {
-    "titlu": "Majoritatea cumpărătorilor se așteaptă la prețuri mai mari de sărbători",
-    "rezumat": "Un sondaj recent arată că o mare parte dintre consumatori anticipează scumpiri la cadouri. În același timp, tot mai mulți oameni intenționează să își mențină bugetul la același nivel ca anul trecut.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/holiday-shoppers-higher-gift-prices-inflation-cnbc-survey-121526",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2307784430.jpg",
-    "data": "2026-12-15T19:32:28Z"
-  },
-  {
-    "titlu": "George Simion susține că martorii din dosarul său sunt necunoscuți pentru el",
-    "rezumat": "Liderul AUR afirmă că procurorii i-au audiat pe Horațiu Potra și pe un influencer în cadrul investigației care îl vizează. Politicianul neagă orice legătură cu aceștia și acuză practici de poliție politică.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/george-simion-procurorii-i-au-chemat-pe-potra-si-pe-un-asa-zis-influencer-suveranist-pentru-marturii-in-cazul-meu-nu-ii-cunosc-4081229",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE1JTJGMzEyOTY5M18zMTI5/NjkzX2dlb3JnZS1zaW1pb24taW5xdWFt/LW1hbGluYS1ub3JvY2VhLmpwZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPWMyYTQ3/MDljYzRmYmVhNDE5MjE0NmJjOWI1OWVjNDI1.thumb.jpg",
-    "data": "2026-12-15T19:32:28Z"
-  },
-  {
-    "titlu": "Europa Liberă, în topul celor mai citate instituții media",
-    "rezumat": "Publicația s-a menținut constant în clasamentele realizate de companiile de monitorizare a presei din România. Rezultatele reflectă impactul și relevanța știrilor difuzate.",
-    "sursa": "Europa Liberă România",
-    "regiune": "RO",
-    "link": "https://romania.europalibera.org/a/stire-citari-presa-romaniaeuropa-libera/33710612.html",
-    "imagine": "https://gdb.rferl.org/2097323f-6c7c-4c70-3795-08de3be37656_tv_w1200_h630.jpg",
-    "data": "2026-12-15T19:32:28Z"
-  },
-  {
-    "titlu": "Alertă aeriană în mai multe județe din cauza unei ținte în Ucraina",
-    "rezumat": "Autoritățile au emis mesaje RO-Alert pentru populația din regiunile vizate și au recomandat măsuri de precauție. Obiectul a fost monitorizat în spațiul aerian ucrainean, în apropierea frontierei.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/stirile-zilei/alerta-de-drone-in-bistrita-nasaud-cluj-gorj-maramures-si-sibiu-autoritatile-au-emis-mesaj-ro-alert-tinta-aeriana-la-aproximativ-36-de-kilometri-nord-de-sighetu-marmatiei-23860482",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/captura-de-ecran-2026-11-07-183631.jpg",
-    "data": "2026-12-15T19:32:28Z"
-  },
-  {
-    "titlu": "Întreruperi programate de curent electric în mai multe localități",
-    "rezumat": "Furnizorul de energie va efectua lucrări de mentenanță și modernizare a rețelelor. Acțiunile sunt necesare pentru îmbunătățirea calității serviciilor oferite consumatorilor.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/abe40dbaa733c916/deconectari-masive-de-lumina-maine-in-moldova-lista-adreselor-care-nu-vor-avea-curent-electric.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261110191136/5753d1657016c7ef9dee8b9c9c8d8ed50ec14f56b81e8d3945863837c5ac110d.png",
-    "data": "2026-12-15T19:32:28Z"
   }
 ]
