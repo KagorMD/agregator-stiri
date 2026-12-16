@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Chipotle renunță la grătarele antiaderente după un scandal pe rețelele de socializare",
+    "rezumat": "Lanțul de restaurante Chipotle a renunțat la grătarele antiaderente la doar două săptămâni după ce un utilizator de pe Reddit a semnalat îngrijorări legate de gustul preparatelor. Reclamația a generat un val de nemulțumiri pe platformele sociale, determinând compania să ia această măsură rapidă.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/timeline-social-media-backlash-chipotle-nonstick-grills-reddit-x-2026-12",
+    "imagine": "https://i.insider.com/6b21c9d8633baedd74251795?width=1200&format=jpeg",
+    "data": "2026-12-16T00:02:14Z"
+  },
+  {
+    "titlu": "Senatorul Sorin Lavric demisionează de la șefia Comisiei de Cultură din Senat",
+    "rezumat": "Senatorul AUR Sorin Lavric a anunțat că va renunța la conducerea Comisiei pentru cultură și media a Senatului. Decizia vine în urma unui scandal stârnit de declarațiile sale controversate referitoare la femei și la Holocaust, el precizând că va susține o femeie pentru această funcție.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/sorin-lavric-anunta-ca-demisioneaza-si-ca-va-sustine-o-femeie-la-conducerea-comisiei-de-cultura-din-senat-dupa-scandalul-declaratiilor-controversate-despre-femei-si-holocaust-21091881",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/929768147_1685878143552273_2348152899127133740_n.jpg",
+    "data": "2026-12-16T00:02:14Z"
+  },
+  {
     "titlu": "Uniunea Europeană vrea să interzică utilizarea inteligenței artificiale la concedierea angajaților",
     "rezumat": "Comisia Europeană propune interzicerea sistemelor de inteligență artificială folosite pentru sancționarea sau concedierea salariaților. De asemenea, pachetul legislativ include introducerea dreptului la deconectare pentru lucrătorii din statele membre.",
     "sursa": "Al Jazeera",
@@ -6280,23 +6298,5 @@
     "link": "https://www.euronews.com/2026/12/15/marvel-pays-touching-tribute-to-patrick-stewart-ahead-of-avengers-doomsday-release",
     "imagine": "https://images.euronews.com/articles/stories/10/03/61/69/1200x675_cmsv2_879ba629-8ca0-5fcd-aa76-824bc7d79756-10036169.jpg",
     "data": "2026-12-15T12:32:08Z"
-  },
-  {
-    "titlu": "Motorina se ieftinește și se apropie de prețul benzinei",
-    "rezumat": "Prețurile carburanților se apropie tot mai mult, diferența fiind de doar 75 de bani pe litru. Un litru de benzină A95 va costa cel mult 28,21 lei, iar motorina va ajunge la 28,96 lei.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92733/motorina-continua-sa-se-ieftineasca-si-se-apropie-de-pretul-benzinei",
-    "imagine": "https://storage.moldova1.md/images/b233db9a-194a-4e40-b90a-4c5e45c27e1b.jpg",
-    "data": "2026-12-15T12:22:17Z"
-  },
-  {
-    "titlu": "Centru de date din SUA reduce consumul de AI",
-    "rezumat": "O unitate administrată de Nvidia și Emerald AI își diminuează consumul de energie atunci când rețeaua electrică este suprasolicitată. Măsura ajută la menținerea stabilității sistemului energetic.",
-    "sursa": "IEEE Spectrum",
-    "regiune": "INT",
-    "link": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-    "imagine": "https://spectrum.ieee.org/media-library/two-large-industrial-buildings-with-flat-roofs-and-a-row-of-diesel-generators-running-the-length-of-one-of-the-buildings.jpg?id=68830549&width=1200&height=600&coordinates=0%2C168%2C0%2C169",
-    "data": "2026-12-15T12:22:17Z"
   }
 ]
