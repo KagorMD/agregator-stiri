@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "LG va introduce LED-uri cyan pe televizoarele sale din 2027",
+    "rezumat": "Viitoarea generație de televizoare RGB LED de la LG, care va fi prezentată la CES, va include un LED cyan alături de cele roșii, verzi și albastre pentru iluminarea din spate.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-16T01:02:07Z"
+  },
+  {
+    "titlu": "Geoffrey Hinton avertizează că inteligența artificială amenință băncile",
+    "rezumat": "Cunoscutul pionier al inteligenței artificiale Geoffrey Hinton trage un semnal de alarmă privind riscurile pe care tehnologia le aduce asupra sistemului bancar. Din prudență, acesta și-a împărțit economiile în mod egal între trei instituții financiare diferite.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/parintele-inteligentei-artificiale-avertizeaza-2579313.html",
+    "imagine": "https://cdn.adh.reperio.news/image-b/bca840dd-3b6f-4238-8acd-867a32f6683c/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-16T01:02:07Z"
+  },
+  {
+    "titlu": "Startup-ul Halter ajunge la o evaluare de 5,3 miliarde de dolari",
+    "rezumat": "Deși investitorii au evitat sectorul tehnologiei agricole în ultimii ani, zgărzile inteligente pentru vite produse de compania Halter continuă să atragă fonduri masive. Astfel, evaluarea de piață a startup-ului a urcat la impresionanta sumă de 5,3 miliarde de dolari.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/04/Craig-Piggott_Halter-CEO.jpg?w=1200",
+    "data": "2026-12-16T01:02:07Z"
+  },
+  {
     "titlu": "Fost ministru spaniol de Interne, condamnat la 12 ani de închisoare pentru corupție",
     "rezumat": "Jorge Fernandez Diaz și fostul său adjunct au fost găsiți vinovați de divulgarea de secrete, mușamalizare și deturnare de fonduri publice. Decizia vine în urma unui răsunător dosar de corupție din Spania.",
     "sursa": "Al Jazeera",
@@ -6270,33 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.euronews.com/2026/12/15/montenegro-seeks-luxembourg-pact-to-allay-eu-fears-of-another-orban",
     "imagine": "https://images.euronews.com/articles/stories/10/03/59/57/1200x675_cmsv2_9e24304a-2f71-55d2-bda7-19fcb6c6752f-10035957.jpg",
-    "data": "2026-12-15T12:32:08Z"
-  },
-  {
-    "titlu": "Ghid complet pentru un stil de viață sănătos și nutriție",
-    "rezumat": "Platforma oferă sfaturi utile, rețete sănătoase și reportaje despre nutriție, sport și prevenirea diferitelor afecțiuni medicale. Materialele vin în sprijinul celor care își doresc un stil de viață echilibrat.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/magazin/stil-de-viata",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
-    "data": "2026-12-15T12:32:08Z"
-  },
-  {
-    "titlu": "Ministra Muncii, invitată la o emisiune de dezbateri despre compensații",
-    "rezumat": "Ministra Muncii și Protecției Sociale, Natalia Plugaru, este invitata din această seară a emisiunii „Rezoomat”. În cadrul ediției vor fi abordate subiecte de interes public, printre care și programul de compensații.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/ministra-muncii-si-protectiei-sociale-natalia-plugaru-este-invitata-emisiunii-rezoomat-4",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/photo_2026-12-15_12-16-53.jpg",
-    "data": "2026-12-15T12:32:08Z"
-  },
-  {
-    "titlu": "Avertisment privind riscul ca România să ajungă în categoria „junk”",
-    "rezumat": "După anunțul privind indexarea pensiilor cu 7,3% de la 1 ianuarie, au apărut primele semnale de alarmă din partea politicienilor. Se atrage atenția că economia României riscă să fie retrogradată la rangul de nerecomandată investițiilor.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/politic/nazare-vorbeste-de-o-retrogradare-la-junk-dupa-anuntul-de-majorare-a-pensiilor-675646.html",
-    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/15/1vWQlL3ExS2_3O.jpg",
     "data": "2026-12-15T12:32:08Z"
   }
 ]
