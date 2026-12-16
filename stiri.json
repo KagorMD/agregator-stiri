@@ -1,5 +1,50 @@
 [
   {
+    "titlu": "Cuba va grația peste 700 de deținuți înainte de Crăciun",
+    "rezumat": "Autoritățile cubaneze au decis grațierea a 709 de deținuți cu prilejul sărbătorilor de Crăciun. Decizia a fost comunicată oficial și Vaticanului.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/cuba-va-gratia-709-detinuti-inainte-de-craciun-1922405616002026120523058244",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23058244/1/cuba-terorist.jpg?width=640",
+    "data": "2026-12-16T04:02:05Z"
+  },
+  {
+    "titlu": "Cum poți folosi telefonul Android drept cameră web pentru laptop",
+    "rezumat": "Dacă camera laptopului are o calitate slabă, poți folosi cu succes telefonul tău Android ca alternativă. Această soluție îmbunătățește vizibil claritatea imaginii în apelurile video.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/nu-ai-nevoie-de-o-camera-web-pentru-laptop-telefonul-android-o-poate-inlocui",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/04/Xiaomi-17-Ultra.jpg",
+    "data": "2026-12-16T04:02:05Z"
+  },
+  {
+    "titlu": "Soldat american acuzat de pariuri ilegale pe raidul împotriva lui Maduro",
+    "rezumat": "Un militar american implicat în operațiunea din Venezuela este acuzat că a folosit informații confidențiale pentru a câștiga 400.000 de dolari din pariuri. Acesta neagă acuzațiile care i se aduc.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-15T172202Z_506118593_RC213PA5403J_RTRMADP_3_USA-VENEZUELA-GAMBLING-1797381681_26b2d9-1797390213.jpg?resize=1200%2C630&quality=80",
+    "data": "2026-12-16T04:02:05Z"
+  },
+  {
+    "titlu": "Hong Kong transformă iazurile de creveți în zone umede inteligente",
+    "rezumat": "Autoritățile din Hong Kong implementează un proiect inovator de conservare prin transformarea iazurilor tradiționale în zone umede. Această măsură are rolul de a reduce riscul inundațiilor în regiune.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/hong-kong-turns-traditional-shrimp-ponds-into-smart-wetlands-to-curb-flooding",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15105928/Caleb-Choi-Traditional-Water-Gate-Mai-Po-Alex-Howlett-scaled-e1797332681555.jpg",
+    "data": "2026-12-16T04:02:05Z"
+  },
+  {
+    "titlu": "De ce ajungem să privim animalele de companie ca pe propria familie",
+    "rezumat": "Prezența unui animal de companie ne ajută să trecem mai ușor peste singurătate și momente dificile. Psihologii explică legătura emoțională profundă care se creează între oameni și necuvântătoare.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/cand-animalul-de-companie-devine-membru-al-2578977.html",
+    "imagine": "https://cdn.adh.reperio.news/image-9/91686159-d71b-44a8-bd11-714a516b684e/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0%252C1%252C1",
+    "data": "2026-12-16T04:02:05Z"
+  },
+  {
     "titlu": "Fed anticipează noi majorări ale dobânzilor în 2027 din cauza AI",
     "rezumat": "Preşedintele Rezervei Federale din New York, John Williams, avertizează că dezvoltarea accelerată a inteligenţei artificiale va genera presiuni inflaţioniste persistente. Din acest motiv, banca centrală americană ar putea fi nevoită să crească din nou dobânzile în anul 2027.",
     "sursa": "News.ro",
@@ -6253,50 +6298,5 @@
     "link": "https://www.sport.ro/liga-1/cosmar-fara-sfarsit-pentru-cfr-cluj-cate-litigii-a-strans-la-fifa-in-mai-putin-de-o-saptamana.html",
     "imagine": "https://www.sport.ro/img/2026/12/15/123002/marius-sumudica-2.jpg?fm=jpg&q=80&fit=crop&crop=2560%2C1440%2C0%2C0&w=1280",
     "data": "2026-12-15T13:02:26Z"
-  },
-  {
-    "titlu": "Reacții internaționale împărțite privind eșecul summitului climatic COP31",
-    "rezumat": "Publicațiile internaționale au avut opinii divergente cu privire la rezultatele obținute la conferința COP31. Analiza reunește diversele puncte de vedere exprimate în presă.",
-    "sursa": "Carbon Brief",
-    "regiune": "INT",
-    "link": "https://www.carbonbrief.org/media-reaction-who-is-to-blame-for-cop31-failure",
-    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/11/media-reax-china.jpg",
-    "data": "2026-12-15T12:52:24Z"
-  },
-  {
-    "titlu": "Apple amână lansarea unor funcții pentru ceasurile inteligente",
-    "rezumat": "Noile opțiuni Siri Recap și Live Rewind, prezente în versiunea beta watchOS 27.3, nu vor fi activate deocamdată. Măsura vine în contextul unor suspiciuni legate de confidențialitatea utilizatorilor.",
-    "sursa": "Zona IT",
-    "regiune": "RO",
-    "link": "https://zonait.ro/apple-watch-siri-recap-live-rewind",
-    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/Apple-Watch-Series-12-close-up.jpg",
-    "data": "2026-12-15T12:52:24Z"
-  },
-  {
-    "titlu": "Uniunea Europeană pregătește schimbări majore privind legislația tutunului",
-    "rezumat": "UE analizează revizuirea normelor pentru produsele din tutun, în timp ce aproape un sfert dintre europeni continuă să fumeze. Experții subliniază că eficiența noilor reguli va depinde de abordarea diferențiată a produselor existente.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/europa-pregateste-revizuirea-legislatiei-privind-tutunul-ce-schimbari-sunt-analizate",
-    "imagine": "https://realitatea.md/wp-content/uploads/2025/12/cover-tigari.jpg",
-    "data": "2026-12-15T12:52:24Z"
-  },
-  {
-    "titlu": "Abordarea pas cu pas pentru proiecte complexe cu inteligență artificială",
-    "rezumat": "Un inginer OpenAI recomandă dezvoltarea treptată a proiectelor cu agenți AI și testarea lor continuă. Această metodă previne erorile majore care pot apărea în cazul unei singure implementări globale.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/openai-engineer-recommends-5-steps-coding-ai-agents-workflow-2026-12",
-    "imagine": "https://i.insider.com/6b2095df1d46fc6a7bdf8095?width=1200&format=jpeg",
-    "data": "2026-12-15T12:52:24Z"
-  },
-  {
-    "titlu": "Finlanda modifică Constituția pentru a extinde puterile serviciilor de informații",
-    "rezumat": "Amendamentul constituțional recent adoptat deschide calea pentru noi legi care le vor permite autorităților să adune informații direct din locuințe. Măsura extinde semnificativ competențele structurilor de securitate.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/15/finnish-lawmakers-amend-constitution-to-expand-powers-of-intelligence-services",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/62/07/1200x675_cmsv2_1e74af51-0045-5cb4-ad9c-bea021d23e73-10036207.jpg",
-    "data": "2026-12-15T12:52:24Z"
   }
 ]
