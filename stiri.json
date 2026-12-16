@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "OpenAI anunță o nouă premieră în domeniul matematicii avansate",
+    "rezumat": "Compania susține că un model de inteligență artificială a demonstrat celebra conjectură a lui Beal. Rezultatul așteaptă însă o confirmare independentă, pe fondul temerilor privind impactul asupra securității cibernetice.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/16/openai-claims-another-breakthrough-in-million-dollar-maths-challenge",
+    "imagine": "https://images.euronews.com/articles/stories/09/90/65/15/1200x675_cmsv2_d179fd7e-d8c4-55f3-99de-6ea42fcd5fa8-9906515.jpg",
+    "data": "2026-12-16T12:12:34Z"
+  },
+  {
+    "titlu": "Liderii din tech avertizează asupra unui an 2027 marcat de schimbări majore",
+    "rezumat": "Cofondatorul Anthropic, Jack Clark, anticipează evoluții importante în inteligența artificială pentru anul 2027. Elon Musk s-a arătat de acord cu această prognoză privind avansul tehnologic în știință și robotică.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/elon-musk-jack-clark-anthropic-cofounder-ai-2027-2026-12",
+    "imagine": "https://i.insider.com/6b22666a633baedd7425185a?width=1200&format=jpeg",
+    "data": "2026-12-16T12:12:34Z"
+  },
+  {
+    "titlu": "Alexandr Stoianoglo a depus jurământul de membru al Guvernului",
+    "rezumat": "Alexandr Stoianoglo a preluat oficial mandatul în Executiv. În cadrul declarațiilor sale, el a subliniat persistența influenței ruse în regiunea Găgăuzia.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/alexandr-stoianoglo-a-depus-juramantul-de-membru-al-guvernului-factorul-rusesc-exista-in-gagauzia",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x900x2/large/6b2271ed15285_sandu-stoiganoglo-jurmant.webp",
+    "data": "2026-12-16T12:12:34Z"
+  },
+  {
+    "titlu": "Defecțiune critică descoperită la mai multe serii de SSD-uri Micron",
+    "rezumat": "Milioane de unități de stocare din seriile Micron 5100, 5200, 5300 și 5400 se defectează după exact 65.535 de ore de funcționare. Această problemă apare în contextul în care compania s-a retras de pe piața de consum.",
+    "sursa": "Zona IT",
+    "regiune": "RO",
+    "link": "https://zonait.ro/ssd-micron-firmware-bug",
+    "imagine": "https://zonait.ro/wp-content/uploads/2025/05/Micron-Crucial-T710-PCIe-Gen5-NVMe-SSD-and-Crucial-X10-Portable-SSD.jpg",
+    "data": "2026-12-16T12:12:34Z"
+  },
+  {
+    "titlu": "Procedura de contestație pentru cetățenii nemulțumiți de nivelul compensațiilor",
+    "rezumat": "Persoanele care au primit compensații prea mici sau au fost respinse pot solicita reexaminarea dosarului. Ministerul Muncii pune la dispoziție explicații detaliate privind modul de calcul în contul personal al fiecărui beneficiar.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/compensatii-prea-mici-sau-refuzate-oamenii-pot-contesta-decizia-si-cere-recalcularea-dosarelor-ce-spune-ministrul-muncii-si-protectiei-sociale---2774303.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/16/1797422277-7c33a1c6-6130-4ae0-9e52-a011a4ac63c8.webp",
+    "data": "2026-12-16T12:12:34Z"
+  },
+  {
+    "titlu": "Primele imagini cu resturile rachetei folosite împotriva balonului din Mehedinți",
+    "rezumat": "Au fost descoperite fragmente dintr-un obiect zburător neidentificat în județul Mehedinți. Este vorba cel mai probabil despre tubul rachetei cu care avioanele F-16 au doborât balonul pătruns în spațiul aerian.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/primele-imagini-cu-presupusa-racheta-folosita-de-pilotii-f16-pentru-a-dobori-balonul-in-mehedinti-675811.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F16%2F675811%2Ffotojet-28-7ec18365.jpg&w=1200&h=630&c=1",
+    "data": "2026-12-16T12:12:34Z"
+  },
+  {
+    "titlu": "FIFA refuză o anchetă independentă privind planurile anulate pentru Cupa Mondială",
+    "rezumat": "Forul fotbalistic internațional a respins solicitările pentru o investigație externă. Decizia vizează un proiect de investiții de miliarde de dolari destinat Cupei Mondiale, care a fost între timp abandonat.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/fifa-respinge-o-ancheta-independenta-privind-planul-de-investitii-abandonat-1922400716502026121423059369",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23059369/1/fifa.jpg?width=640",
+    "data": "2026-12-16T12:12:34Z"
+  },
+  {
+    "titlu": "Reacție critică după majorarea tarifelor la energia electrică pentru 2027",
+    "rezumat": "Un senator PNL a criticat decizia ANRE de a scumpi serviciile de transport și distribuție a energiei începând din 2027. Acesta a atras atenția că orice scumpire se va reflecta direct în facturile plătite de populație.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/economie/energie/senator-pnl-dupa-ce-anre-a-majorat-tarifele-de-distributie-a-energiei-pentru-2027-orice-crestere-ajunge-automat-la-fiecare-roman-4082293",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE2JTJGMzEzMDg2NF8zMTMw/ODY0XzkzODU5MDA2Nl8xMTk5NjgxMjcy/NTkxMjA0XzIyODMwNzQyNTI3MDgwODk3/X24uanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9ODcwOGQ4YzYxOTA4OGE3MGIwMjAxYmIxMDQxMDdkNWI=.thumb.jpg",
+    "data": "2026-12-16T12:12:34Z"
+  },
+  {
+    "titlu": "România trimite echipe specializate CBRN în Serbia în urma unei explozii",
+    "rezumat": "Un contingent de 42 de specialiști români și 14 mijloace tehnice s-a deplasat în Serbia. Misiunea are rolul de a evalua riscurile chimice după deflagrația de la fabrica de explozibili din Barič.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/romania-trimite-42-de-specialisti-cbrn-in-serbia-dupa-explozia-de-la-o-fabrica-de-explozibili-misiunea-dureaza-cel-putin-sapte-zile-23860837",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/dsu-serbia.jpg",
+    "data": "2026-12-16T12:12:34Z"
+  },
+  {
+    "titlu": "Dezbateri privind extinderea procesului de vetting în Justiție",
+    "rezumat": "Reprezentanți ai puterii legislative și ai asociațiilor profesionale au analizat reformele din sistemul judiciar. Discuțiile s-au concentrat pe eficiența și viitorul evaluării integrității magistraților.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/extinderea-vetting-ului-in-dezbateri-deputatul-igor-chiriac-si-magistratul-victor-sandu-invitati-la-rezoomat",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/cover-realitatea-.jpg",
+    "data": "2026-12-16T12:12:34Z"
+  },
+  {
+    "titlu": "Volodimir Zelenski s-a întâlnit cu Emmanuel Macron la Paris",
+    "rezumat": "Președintele ucrainean a purtat discuții oficiale cu omologul său francez la Paris. Subiectul principal l-a constituit consolidarea capacităților de apărare antiaeriană și securitatea regională comună.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/video-zelenski-se-intalneste-cu-macron-la-paris-trebuie-sa-obtinem-rezultate-concrete-pentru-securitatea-noastra-comuna",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797422977385-oqeofvetiik.jpg",
+    "data": "2026-12-16T12:12:34Z"
+  },
+  {
     "titlu": "Trafic rutier blocat în Bălți pentru lucrări de asfaltare",
     "rezumat": "Primăria municipiului Bălți anunță sistarea circulației în zona intersecției străzilor Ștefan cel Mare și 31 August. Restricțiile sunt valabile în perioada 17–20 decembrie 2026, din cauza unor lucrări de reparație a carosabilului.",
     "sursa": "Realitatea.md",
@@ -6199,104 +6298,5 @@
     "link": "https://green-report.ro/65-metri-care-sufoca-delta-dunarii-cum-plateste-romania-pretul-razboiului-din-ucraina",
     "imagine": "https://green-report.ro/wp-content/uploads/2015/06/DSC2776b.jpg",
     "data": "2026-12-15T19:02:38Z"
-  },
-  {
-    "titlu": "Bugetul Republicii Moldova pentru 2027 prioritizează protecția socială în detrimentul investițiilor",
-    "rezumat": "Deși statul se împrumută extern la dobânzi mai avantajoase decât pe piața internă, resursele alocate dezvoltării rămân reduse. Fondurile sunt direcționate cu precădere spre sănătate, educație și protecție socială.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92774/mai-multi-bani-pentru-protectia-sociala-mai-putine-resurse-pentru-dezvoltare-economist--la-categoria-investitii-revine-o-cota-foarte-mica-",
-    "imagine": "https://storage.moldova1.md/images/4072b4ea-f0f8-4dd8-a9a2-b660215bd33a.jpg",
-    "data": "2026-12-15T19:02:38Z"
-  },
-  {
-    "titlu": "Meta lansează aplicația Muse pentru sistemul Windows",
-    "rezumat": "Compania Meta a lansat o aplicație dedicată Windows pentru agentul său bazat pe inteligență artificială, numit Muse. Utilizatorii pot descărca noul program direct din magazinul oficial Microsoft Store.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-    "data": "2026-12-15T18:52:16Z"
-  },
-  {
-    "titlu": "George Simion susține că a fost chemat la Parchet",
-    "rezumat": "Liderul AUR afirmă că Horațiu Potra și influencerul Norocel Baranga au fost citați de procurori pentru a face declarații împotriva sa. Anchetatorii instrumentează un dosar care vizează infracțiunea de instigare publică.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/george-simion-horatiu-potra-norocel-baranga-chemati-la-procurori-21091725",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/https___www-gandul-ro_wp-content_uploads_2025_09_profimedia-1021770091-1280x853-1.webp",
-    "data": "2026-12-15T18:52:16Z"
-  },
-  {
-    "titlu": "Noile tarife pentru salubritate au intrat în vigoare la Chișinău",
-    "rezumat": "Regia „Autosalubritate” a confirmat că noile tarife pentru colectarea și depozitarea deșeurilor sunt aplicate începând de luni. Locuitorii de la bloc achită 26 de lei de persoană lunar, în timp ce proprietarii de case plătesc 52 de lei.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/regia-autosalubritate-anunta-ca-noile-tarife-pentru-evacuarea-deseurilor-au-intrat-in-vigoare-de-luni",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797352564503-t91arr3twlj.jpg",
-    "data": "2026-12-15T18:52:16Z"
-  },
-  {
-    "titlu": "Costurile hardware pentru Wikipedia s-au triplat din cauza centrelor de date AI",
-    "rezumat": "Fundația Wikimedia întâmpină costuri operaționale mult mai mari pentru administrarea propriilor servere. Creșterea prețurilor este alimentată în mare măsură de dezvoltarea centrelor de date dedicate inteligenței artificiale.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server.jpeg",
-    "data": "2026-12-15T18:52:16Z"
-  },
-  {
-    "titlu": "Alertă aeriană și avioane F-16 ridicate în nordul României",
-    "rezumat": "Locuitorii din județele Maramureș, Bistrița-Năsăud și Cluj au primit mesaje RO-ALERT marți seara, în urma unei posibile incursiuni de drone. Două aeronave F-16 au fost mobilizate pentru a investiga situația din spațiul aerian.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/eveniment/alarma-aeriana-in-maramures-bistrita-nasaud-si-cluj-doua-avioane-f-16-au-fost-ridicate-de-la-sol-ce-au-descoperit-pilotii",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/08/hepta_8007029-scaled.jpg",
-    "data": "2026-12-15T18:52:16Z"
-  },
-  {
-    "titlu": "Igor Dodon: Premierul Tofan este un ostatic al partidului PAS",
-    "rezumat": "Liderul socialiștilor, Igor Dodon, susține că șeful Executivului nu poate schimba direcția actualei guvernări. În opinia sa, PAS l-ar fi folosit pe premier doar pentru a-și îmbunătăți imaginea publică.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/71ad6aaaf9f0e9bb/video-dodon-despre-premierul-tofan-el-este-ostaticul-pas-a-incercat-sa-demonstreze-ceva-dar-cu-partidul-acest-lucru-este-imposibil.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261215111252/95fce70b92b48d3e7092d77495ac0ca735a73ec20169bd0a14eb465c308e5748.jpg",
-    "data": "2026-12-15T18:52:16Z"
-  },
-  {
-    "titlu": "Europa vrea un program spațial propriu pentru a trimite oameni pe Lună",
-    "rezumat": "Miniștrii europeni din sectorul spațial au aprobat un plan pentru a reduce dependența de NASA și SpaceX. Proiectul, estimat la 10 miliarde de euro, își propune să trimită astronauți europeni în spațiu.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/ue/europa-a-votat-pentru-dezvoltarea-unui-program-spatial-independent-de-nasa-si-spacex-obiectivul-trimiterea-astronautilor-pe-luna-4081183",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE1JTJGMzEyOTYyOV8zMTI5/NjI5X2VzYS5qcGcmdz0xMjAwJmg9NjMw/JnpjPTEmaGFzaD0wYWFjMzE0YzcxMzQwODlhZTIyZTVkZmE3ZTdhNjQxZQ==.thumb.jpg",
-    "data": "2026-12-15T18:52:16Z"
-  },
-  {
-    "titlu": "Directorul general al Anthropic se implică direct în cercetarea biologică",
-    "rezumat": "Co-fondatorul Jack Clark a dezvăluit că Dario Amodei participă constant la ședințele dedicate științelor vieții. Compania dezvoltă în prezent instrumente avansate de inteligență artificială destinate cercetării medicale.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/anthropic-ceo-amodei-biology-life-sciences-meetings-121526",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/anthropic-dario-amodei-121026.jpg",
-    "data": "2026-12-15T18:52:16Z"
-  },
-  {
-    "titlu": "Mesaje RO-Alert de panică în Baia Mare din cauza unei posibile drone",
-    "rezumat": "Locuitorii din Baia Mare au primit marți seară avertizări prin sistemul RO-Alert privind o potențială amenințare aeriană. Primarul a confirmat că măsura a avut un caracter preventiv, fiind solicitată de Armata Română.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/drona-romania/panica-telefoanele-locuitorilor-baia-mare-2053907",
-    "imagine": "https://s1.ziareromania.ro/?mmid=c89fb56b41e605c2e0",
-    "data": "2026-12-15T18:52:16Z"
-  },
-  {
-    "titlu": "MApN: Țintă aeriană detectată în Ucraina și avioane F-16 ridicate la sol",
-    "rezumat": "Ministerul Apărării Naționale a anunțat detectarea unei ținte în apropierea graniței și a emis avertizări RO-Alert în trei județe. Piloții avioanelor F-16 trimise în misiune au raportat ulterior prezența unui posibil balon meteorologic.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/mapn-tinta-aeriana-detectata-36-kilometri-nord-sighetu-marmatiei-spatiul-aerian-ucrainean-mesaje-alert-transmise-judetele-maramures-bistrita-nasaud-cluj-pilotii-aeronavele-f-16-au-raportat-posibil-1922403715002026122023057567",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23057567/1/mapn1.jpg?width=640",
-    "data": "2026-12-15T18:52:16Z"
   }
 ]
