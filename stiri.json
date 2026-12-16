@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "SUA elimină statutul legal temporar pentru cetățenii din Sudan",
+    "rezumat": "Secretarul pentru Securitate Internă, Markwayne Mullin, apără decizia de a încheia programul TPS pentru Sudan. Măsura este luată în ciuda crizei umanitare profunde din această țară.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b22f25244561-1797452370.jpg?resize=1920%2C1440",
+    "data": "2026-12-16T23:02:24Z"
+  },
+  {
+    "titlu": "Meta lansează modelul video bazat pe inteligență artificială Muse Video 2",
+    "rezumat": "Noul model Meta poate genera, extinde și edita mai multe clipuri video dintr-un singur mesaj text. De asemenea, compania aduce noi efecte vizuale pe Instagram și actualizează chatul AI din WhatsApp.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057864/meta-says-its-new-muse-video-2-model-can-generate-and-edit-multiple-clips-from-one-prompt",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/meta-muse-video-2.jpg?quality=90&strip=all&crop=0.47125091552734%2C40.145542703368%2C99.528749084473%2C59.854457296632&w=1200",
+    "data": "2026-12-16T23:02:24Z"
+  },
+  {
     "titlu": "Pablo Hernandez de Cos preia conducerea Băncii Centrale Europene",
     "rezumat": "Liderii europeni l-au numit oficial pe economistul spaniol Pablo Hernandez de Cos la conducerea Băncii Centrale Europene. El o va înlocui în funcție pe Christine Lagarde, care va prelua conducerea Forumului Economic Mondial de la Davos.",
     "sursa": "News.ro",
@@ -6279,24 +6297,6 @@
     "regiune": "MD",
     "link": "https://moldova1.md/p/92814/romania-a-primit-aproape-un-miliard-de-euro-prin-programul-safe-r-moldova-partenera-a-bucurestiului-in-achizitiile-militare-comune",
     "imagine": "https://storage.moldova1.md/images/1e5efec0-c35d-4c08-b8bb-8d7baa8dfad9.jpg",
-    "data": "2026-12-16T11:02:23Z"
-  },
-  {
-    "titlu": "Gherasimov respinge informațiile privind opoziția unor state UE față de Moldova",
-    "rezumat": "Oficialul a calificat drept dezinformare știrile care susțineau că șapte state membre UE se opun negocierilor de aderare cu Republica Moldova. Acesta a negat categoric existența unui blocaj.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/16/tentativa-de-dezinformare-gherasimov-neaga-ca-sapte-state-ue-s-ar-opune-avansarii-negocierilor-cu-moldova/314550",
-    "imagine": "https://api.tv8.md/v2/jpeg?path=2025%2F10%2F30%2F3c4f00b2-e068-45b1-b66b-4299c27d6b9c_Emilia-2025-10-30T173846.777.webp&width=1200&height=630",
-    "data": "2026-12-16T11:02:23Z"
-  },
-  {
-    "titlu": "Încrederea aliaților în SUA, afectată de prestația lui Trump la G20",
-    "rezumat": "Analizele sugerează că acțiunile lui Donald Trump la summitul G20 subminează puterea americană la nivel global. Aliații ar putea privi acum Statele Unite ca pe o amenințare la adresa stabilității.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/trump-g20-putin-friend-ukraine-europe-allies-b3103665.html",
-    "imagine": "https://static.independent.co.uk/2026/12/16/09/2026-12-16T062547Z_1273316383_RC218PANJLK4_RTRMADP_3_G20-SUMMIT-CHINA.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
     "data": "2026-12-16T11:02:23Z"
   }
 ]
