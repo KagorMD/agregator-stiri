@@ -1,20 +1,101 @@
 [
   {
+    "titlu": "Revista presei: Violențe școlare, avertisment privind fascismul și nominalizare la Goya",
+    "rezumat": "Euronews România prezintă principalele subiecte ale momentului, de la problemele din sistemul de învățământ și avertismentele lansate de Institutul Elie Wiesel, până la succesul cinematografic al filmului Fjord.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/pe-scurt-violente-in-scoli-masuri-insuficiente-directorul-elie-wiesel-semnal-de-alarma-privind-fascismul-filmul-fjord-nominalizat-la-premiile-goya",
+    "imagine": "https://www.datocms-assets.com/43475/1797400433-copy-of-digest-poza-main-14.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-16T06:02:11Z"
+  },
+  {
+    "titlu": "Zelenski se declară gata să renunțe la putere pentru a opri războiul",
+    "rezumat": "Președintele ucrainean Volodimir Zelenski a afirmat că este pregătit să demisioneze și să renunțe la viitoarele alegeri dacă acest gest va contribui la încheierea conflictului armat cu Rusia.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/zelenski-spune-ca-este-gata-sa-renunte-la-functia-de-presedinte-daca-astfel-se-incheie-razboiul-cu-rusia-daca-pretul-sunt-eu-sunt-pregatit-de-ieri",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797400141545-a62qsb4wp9v.webp",
+    "data": "2026-12-16T06:02:11Z"
+  },
+  {
+    "titlu": "Scumpiri majore pentru serviciile de salubritate în municipiul Chișinău",
+    "rezumat": "Tarifele pentru colectarea și depozitarea deșeurilor în Chișinău au crescut cu aproximativ 50%. Noile prețuri au fost puse în aplicare începând de luni, 14 decembrie, conform Regiei Autosalubritate.",
+    "sursa": "Mold-Street",
+    "regiune": "MD",
+    "link": "https://www.mold-street.com/noutate/tarifele-pentru-evacuarea-si-depozitarea-deseurilor-municipale-din-chisinau-au-crescut-cu-circa-50",
+    "imagine": "https://www.mold-street.com/storage/news_img/2016/09/23/news2_mediu.jpg",
+    "data": "2026-12-16T06:02:11Z"
+  },
+  {
+    "titlu": "Curtea Constituțională dezbate recalcularea pensiilor și pedepsele pentru abuzuri asupra minorilor",
+    "rezumat": "CCR analizează aspecte cheie privind legea pensiilor și înăsprirea sancțiunilor pentru infracțiunile de abuz sexual asupra copiilor, deciziile fiind așteptate cu interes public.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/ccr-recalcularea-pensiilor-pedepse-abuzuri-sexuale-minori-21091661",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/https___www-gandul-ro_wp-content_uploads_2022_06_ccr-dsc_2023.webp",
+    "data": "2026-12-16T06:02:11Z"
+  },
+  {
+    "titlu": "Curtea Supremă din India cere raportul privind prăbușirea unui avion Air India",
+    "rezumat": "Instanța supremă a solicitat guvernului să depună raportul tehnic într-un plic sigilat pentru a analiza o eventuală publicare a acestuia. Experții în aviație și-exprima însă îngrijorarea cu privire la posibila încălcare a normelor internaționale.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/india/india-air-india-ahmedabad-crash-report-sealed-cover-b3103516.html",
+    "imagine": "https://static.independent.co.uk/2026/06/13/10/2280567194..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-16T06:02:11Z"
+  },
+  {
+    "titlu": "Implicarea lui Donald Trump în revenirea șefului Nvidia la conducere",
+    "rezumat": "Donald Trump susține că a intervenit direct pentru a-l readuce pe Jensen Huang la conducerea companiei Nvidia. Această mișcare vine pe fondul unei pierderi uriașe înregistrate pe bursă, de 2.900 de miliarde de dolari.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/business/donald-trump-afirma-ca-a-intervenit-pentru-revenirea-lui-jensen-huang-la-sefia-nvidia-pe-fondul-unei-pierderi-bursiere-de-2-900-de-miliarde-de-dolari-19291491",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2020/08/trump-donald_pxa.jpg",
+    "data": "2026-12-16T06:02:11Z"
+  },
+  {
+    "titlu": "Meta lansează aplicația nativă pentru agentul AI Muse pe Windows",
+    "rezumat": "Utilizatorii sistemului de operare Windows pot folosi acum agentul inteligent artificial Muse direct printr-o aplicație dedicată, lansată oficial de compania Meta.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/meta-lanseaza-o-aplicatie-de-windows-pentru-agentul-ai-muse-1922405016582026120723058406",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23058406/1/meta-muse.jpg?width=640",
+    "data": "2026-12-16T06:02:11Z"
+  },
+  {
+    "titlu": "Noi hoteluri de lux își deschid porțile la Londra până în 2027",
+    "rezumat": "Capitala britanică se pregătesc să întâmpine un nou val de turiști prin redeschiderea unor clădiri istorice restaurate și inaugurarea unor unități de cazare de lux.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/16/where-to-stay-in-london-in-2027-new-hotels-and-reopenings",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/88/44/1200x675_cmsv2_34dffd92-f31b-52b3-ae5d-eb0d034e4aab-10028844.jpg",
+    "data": "2026-12-16T06:02:11Z"
+  },
+  {
+    "titlu": "Tenorul Andrea Bocelli, criticat dur după un concert pentru Donald Trump",
+    "rezumat": "Andrea Bocelli a stârnit controverse în Italia după ce a cântat la dineul organizat de Donald Trump în cadrul summitului G20. Artistul a respins criticile, amintind că a cântat de-a lungul timpului pentru numeroși lideri mondiali.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/860932ffe72a8b9e/andrea-bocelli-criticat-pentru-recitalul-sustinut-la-dineul-lui-donald-trump-cum-raspunde-tenorul-italian-acuzatiilor.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261215221252/1d999991f204a048f9749ecef6afa85f49861b167e46ffd051612bc2f713ca8b.png",
+    "data": "2026-12-16T06:02:11Z"
+  },
+  {
+    "titlu": "De la manichiură la antreprenoriat: Povestea platformei digitale Laexa",
+    "rezumat": "După o carieră de două decenii ca tehnician de unghii, Alexandra Ion a lansat la începutul lui 2025 o platformă dedicată creatorilor de conținut pentru comercializarea produselor digitale.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/de-la-cursuri-de-manichiura-la-laexa-digital-un-marketplace-unde-creatorii-isi-pot-vinde-produsele-digitale",
+    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39563/image-39563-760x400-00-65.jpg?v=1797339349",
+    "data": "2026-12-16T06:02:11Z"
+  },
+  {
     "titlu": "Al alertă RO-Alert în 14 județe după apariția unor baloane meteo",
     "rezumat": "Patrusprezece județe au fost vizate de mesaje RO-Alert după ce două obiecte zburătoare, identificate probabil ca baloane meteo, au intrat pe teritoriul României. Autoritățile au monitorizat atent situația și au explicat detaliile intervenției.",
     "sursa": "Observator News",
     "regiune": "RO",
     "link": "https://observatornews.ro/eveniment/roalert-in-14-judete-dupa-intrarea-a-2-baloane-meteo-in-tara-filmul-operatiunii-si-ce-se-stie-despre-obiecte-675732.html",
     "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/16/0Hp0XkDO9CH_3O.jpg",
-    "data": "2026-12-16T05:52:06Z"
-  },
-  {
-    "titlu": "Strategia lui Vladimir Putin la G20 și riscurile pentru Europa",
-    "rezumat": "Discursurile de la summitul G20 au evidențiat amenințările nucleare și realitatea distorsionată promovată de liderul de la Kremlin. Sprijinul din partea lui Donald Trump amplifică riscurile de destabilizare a continentului european.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/voices/trump-putin-g20-ukraine-war-eu-nato-b3103514.html",
-    "imagine": "https://static.independent.co.uk/2026/12/15/08/download..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
     "data": "2026-12-16T05:52:06Z"
   },
   {
@@ -6217,86 +6298,5 @@
     "link": "https://www.euronews.com/2026/12/15/german-far-right-state-leader-ulrich-siegmund-fires-first-salvo-in-remigration-offensive",
     "imagine": "https://images.euronews.com/articles/stories/10/03/62/91/1200x675_cmsv2_cfc86c73-1168-50aa-a17b-9b9121aeea61-10036291.jpg",
     "data": "2026-12-15T13:52:22Z"
-  },
-  {
-    "titlu": "România înfruntă Spania la EHF EURO 2026, transmisiune în direct",
-    "rezumat": "Echipa feminină de handbal a României dispută ultimul meci din grupa principală a Campionatului European. Partida poate fi urmărită pe Pro Arena și VOYO.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/handbal/romania-spania-la-ehf-euro-2026-de-la-16-00-pe-pro-arena-si-voyo.html",
-    "imagine": "https://www.sport.ro/img/2026/12/15/062455/laslo-muntenegru-romania-ehf-euro-2026-14122026.jpeg?fm=jpg&q=80&fit=crop&crop=3674%2C2068%2C0%2C230&w=1280",
-    "data": "2026-12-15T13:52:22Z"
-  },
-  {
-    "titlu": "Apple a început asamblarea primelor unități Mac mini în SUA",
-    "rezumat": "Gigantul tehnologic a demarat producția internă la facilitatea din Houston. Noile unități asamblate în America vor ajunge la clienți începând de săptămâna viitoare.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/apple-mac-mini-houston-assembly-shipping-121526",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/Apple-Mac-mini-hero_big.jpg.large_2x.jpg",
-    "data": "2026-12-15T13:52:22Z"
-  },
-  {
-    "titlu": "Intoxicație cu monoxid de carbon pentru doi bătrâni din Taraclia",
-    "rezumat": "Un cuplu de pensionari din satul Albota de Sus a ajuns la spital după ce s-a intoxicat cu monoxid de carbon. Incidentul a fost provocat de o centrală termică pe gaz, în seara zilei de 14 decembrie.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/6480669ec7382a70/doi-pensionari-au-suferit-intoxicatie-cu-monoxid-de-carbon-in-urma-exploatarii-unei-centrale-de-incalzit-apa-pe-gaz.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261215151224/ccaeced4-7e7c-4a6a-b437-b33a390f5dd9.jpg",
-    "data": "2026-12-15T13:42:25Z"
-  },
-  {
-    "titlu": "Sistemul Tesla de conducere asistată, aprobat în UE",
-    "rezumat": "Versiunea îmbunătățită a sistemului de pilot automat de la Tesla a primit avizul pentru toate cele 27 de state membre ale Uniunii Europene. Tehnologia permite depășirea limitei de viteză cu până la 10%, însă șoferii trebuie să fie pregătiți să preia controlul în orice moment.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/15/tesla-gets-green-light-for-assisted-driving-in-all-27-eu-countries",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/62/60/1200x675_cmsv2_737489e7-c704-5ae9-999e-0cb64cbeae22-10036260.jpg",
-    "data": "2026-12-15T13:42:25Z"
-  },
-  {
-    "titlu": "Student militar din Sibiu, reținut pentru crimă și tâlhărie",
-    "rezumat": "Un elev al unei școli militare a fost reținut de procurori după ce ar fi ucis și jefuit o tânără de 21 de ani, în urmă cu mai bine de o lună, la Râmnicu Vâlcea. Suspectul neagă acuzațiile care i se aduc.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/un-student-militar-suspectat-ca-a-ucis-o-tanara-de-21-de-ani-si-a-talharit-o-ce-au-descoperit-anchetatorii.html",
-    "imagine": "https://stirileprotv.ro/img/2026/10/22/075537/politia-agerpres-14630748.jpeg?fm=jpg&q=80&fit=crop&crop=3740%2C2099%2C0%2C145&watermark=og&w=1280",
-    "data": "2026-12-15T13:42:25Z"
-  },
-  {
-    "titlu": "Creșteri pe Wall Street datorită rezultatelor financiare Oracle",
-    "rezumat": "Contractele futures pentru indicele Nasdaq 100 au crescut cu 0.9%, iar acțiunile Oracle s-au apreciat cu 4,40%. Această evoluție a venit pe fondul unor rezultate financiare care au calmat temerile investitorilor legate de cheltuielile masive în inteligența artificială.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/us-stock-futures-oracle-earnings-ai-spending-fears-121526",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/oracle.jpg",
-    "data": "2026-12-15T13:42:25Z"
-  },
-  {
-    "titlu": "Rețea internațională de contrabandă de țigări, destructurată de polițiști",
-    "rezumat": "Poliția de frontieră română, cu sprijinul Europol, a destructurat o grupare criminală organizată specializată în Trafic de țigări. La percheziții au fost vizate persoane din București și județele Dolj, Timiș și Hunedoara.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/eveniment/grup-infractional-specializat-traficul-ilegal-tigari-destructurat-politistii-frontiera-sprijinul-europol-grupul-format-romani-ucraineni-sarbi-bosniaci-moldoveni-au-gasit-anchetatorii-perchezitii-1922403315562026121523056965",
-    "imagine": "https://i0.1616.ro/media/2/2701/33631/23056965/1/tigarete.jpg?width=640",
-    "data": "2026-12-15T13:42:25Z"
-  },
-  {
-    "titlu": "Real Madrid va juca împotriva unei echipe din liga a patra",
-    "rezumat": "Real Madrid o va înfrunta pe Real Avila în șaisprezecimile Cupei Spaniei. Partida este programată joi seară și va fi transmisă în direct la televiziune.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/cum-arata-stadionul-de-liga-a-4-a-pe-care-va-juca-real-madrid-in-cupa-spaniei-4663193",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxNSUyRjMxMjg0NTRfMzEyODQ1NF9y/ZWFsLWF2aWxhLXN0YWRpb24uanBnJnc9/MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9MThh/ZWQ2ZmVlMzcwNTlhZTFkYzk5OTg0NzIzYjU1MGY=.thumb.jpg",
-    "data": "2026-12-15T13:42:25Z"
-  },
-  {
-    "titlu": "Ursula von der Leyen vizitează Serbia după exploziile devastatoare",
-    "rezumat": "Președinta Comisiei Europene va efectua o vizită în Serbia pentru a coordona sprijinul Uniunii Europene. Măsura vine în urma deflagrațiilor de la complexul industrial Prva Iskra, care s-au soldat cu numeroase victime.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92744/exploziile-din-serbia-ue-mobilizeaza-ajutor-iar-von-der-leyen-anunta-o-vizita",
-    "imagine": "https://storage.moldova1.md/images/dae62f67-01e0-4907-9456-37f9af51f736.jpg",
-    "data": "2026-12-15T13:42:25Z"
   }
 ]
