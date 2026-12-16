@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "Polonia investește 3,2 miliarde de lire în adăposturi antiatomice",
+    "rezumat": "Polonia demarează un program masiv de modernizare a adăposturilor, după ce infrastructura a fost neglijată timp de decenii de la finalul Războiului Rece.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/poland-bomb-shelter-drive-russia-attack-b3103830.html",
+    "imagine": "https://static.independent.co.uk/2026/12/16/13/2026-12-15T132344Z_816038175_RC2D8PAG204N_RTRMADP_3_POLAND-DEFENCE-SHELTERS.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-16T13:32:20Z"
+  },
+  {
+    "titlu": "Schimb de prizonieri între Rusia și Ucraina, mediat în Belarus",
+    "rezumat": "Rusia și Ucraina au efectuat un nou schimb de prizonieri și rămășițe ale militarilor căzuți, sub supravegherea emisarilor americani, într-una dintre puținele acțiuni de cooperare bilaterală.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/16/ukraine-russia-prisoner-exchange-ends-in-belarus-overseen-by-us-envoys",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/76/74/1200x675_cmsv2_679e5d99-5d9f-52ce-b429-79bb35c9fda7-10037674.jpg",
+    "data": "2026-12-16T13:32:20Z"
+  },
+  {
+    "titlu": "Meta limitează timpul de utilizare pentru adolescenți",
+    "rezumat": "Compania Meta introduce restricții pentru conturile minorilor, limitând timpul zilnic de navigare și accesul pe timp de noapte sau în timpul orelor de curs.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257903_ICE_child_safety_CVirginia_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-16T13:32:20Z"
+  },
+  {
+    "titlu": "Deficit critic de apă în Republica Moldova: 36 de miliarde de litri pierduți",
+    "rezumat": "Sistemele de transport al apei din Republica Moldova înregistrează pierderi masive, irosind anual 36 de miliarde de litri din resursele vitale ale țării.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/apa-moldovei-se-scurge-pe-drum-pierderi-de-36-de-miliarde-de-litri-intr-un-singur-an",
+    "imagine": "https://bani.md/wp-content/uploads/2026/07/apa-tarif.jpg",
+    "data": "2026-12-16T13:32:20Z"
+  },
+  {
+    "titlu": "Igor Dodon acuză autoritățile că ascund informații sub pretextul secretului de stat",
+    "rezumat": "Fostul președinte Igor Dodon susține că instituțiile statului ignoră interpelările deputaților, folosind secretul de stat ca scuză pentru lipsa de transparență.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/12dbf97589aad812/dodon-institutiile-statului-nu-ofera-informatii-deputatilor-si-invoca-secretul-de-stat-nu-ne-raspunde-nimeni-la-interpelari.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261216121236/fd29ea102deda0b902e00c011b813de420fabb17067d943c7ed7901b88063994.png",
+    "data": "2026-12-16T13:32:20Z"
+  },
+  {
+    "titlu": "Procedură de infringement împotriva României din cauza ÎCCJ",
+    "rezumat": "Comisia Europeană a lansat oficial procedura de infringement împotriva României, acuzând Înalta Curte de Casație și Justiție de nerespectarea dreptului european.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/comisia-europeana-a-declansat-procedura-de-infringement-impotriva-romaniei-iccj-acuzata-ca-incalca-dreptul-european.html",
+    "imagine": "https://stirileprotv.ro/img/2026/11/19/130124/comisia-europeana-getty.jpg?fm=jpg&q=80&fit=crop&crop=2121%2C1193%2C0%2C177&watermark=og&w=1280",
+    "data": "2026-12-16T13:32:20Z"
+  },
+  {
+    "titlu": "Guvernul prelungește moratoriul privind executarea silită a fermierilor",
+    "rezumat": "Agricultorii afectați de calamități naturale vor beneficia de încă șase luni de protecție împotriva executării silite, măsură susținută de Guvern până în iunie 2027.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92833/inca-sase-luni-de-ragaz-pentru-agricultorii-cu-datorii-guvernul-sustine-prelungirea-moratoriului-privind-executarea-silita",
+    "imagine": "https://storage.moldova1.md/images/d70cd6b0-ec63-43ec-885c-c4e1431bc971.jpg",
+    "data": "2026-12-16T13:32:20Z"
+  },
+  {
+    "titlu": "UE alocă un miliard de euro pentru dezvoltarea tehnologiilor militare în 2027",
+    "rezumat": "Comisia Europeană finanțează cercetarea în domeniul apărării, vizând consolidarea capacităților antiaeriene, producția de drone și susținerea startup-urilor de profil.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/tehnologie-militara/ue-aloca-un-miliard-de-euro-pentru-cercetarea-in-aparare-in-2027-aparare-antiaeriana-drone-si-sprijin-pentru-startup-uri-19291547",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/drona.jpg",
+    "data": "2026-12-16T13:32:20Z"
+  },
+  {
+    "titlu": "Alimentația nesănătoasă, factor determinant în 14% din decesele globale",
+    "rezumat": "Un studiu publicat în The Lancet arată că excesul de sare și carența de nutrienți din cereale și fructe contribuie la aproape unul din șapte decese la nivel mondial.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/aproape-unul-din-sapte-decese-la-nivel-mondial-asociat-cu-alimentatia-nesanatoasa-ce-greseli-facem-cel-mai-des",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/person-eating-unhealthy-fast-food-and-snacks-with-a-variety-of-junk-food-items-free-photo.jpg",
+    "data": "2026-12-16T13:32:20Z"
+  },
+  {
+    "titlu": "Autostrada Transilvania: 26 km noi deschiși circulației",
+    "rezumat": "Tronsonul Suplacu de Barcău – Chiribiş al Autostrăzii A3 a fost dat în folosință, marcând finalizarea unui proiect de infrastructură extrem de întârziat.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/ministrul-transporturilor-romania-castiga-astazi-26-km-autostrada-deschisa-circulatia-sectiunea-suplacu-barcau-chiribis-autostrazii-transilvania-a3-grindeanu-proiect-inceput-urma-peste-doua-decenii-1922402016322026121523059567",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23059567/1/screenshot-2026-12-16-152239.png?width=640",
+    "data": "2026-12-16T13:32:20Z"
+  },
+  {
+    "titlu": "Vaccinarea anti-COVID-19: randament economic uriaș",
+    "rezumat": "O analiză globală arată că fiecare dolar investit în vaccinarea anti-COVID-19 a generat un profit de 809 dolari, salvând vieți și menținând productivitatea economică.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261213035437.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/covid-19-vaccine-stacks-of-cash-money.webp",
+    "data": "2026-12-16T13:32:20Z"
+  },
+  {
+    "titlu": "Camera Reprezentanților a adoptat legea pentru protecția sportului universitar",
+    "rezumat": "Legea care limitează clauzele de reziliere pentru antrenori a trecut de votul Camerei și urmează să fie analizată de Senat.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/house-passes-college-sports-bill-coach-buyouts-senate-121626",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/college-sports-act.jpg",
+    "data": "2026-12-16T13:32:20Z"
+  },
+  {
+    "titlu": "Femeie de 65 de ani, păcălită prin metoda „Loverboy” cu 110.000 de euro",
+    "rezumat": "O pensionară din Sibiu a pierdut peste 110.000 de euro după ce a fost convinsă să trimită bani unui escroc care i-a câștigat încrederea prin identitate falsă.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/justitie/o-femeie-de-65-de-ani-inselata-cu-peste-110-000-de-euro-prin-metoda-loverboy-cum-au-incercat-escrocii-sa-obtina-si-mai-multi-bani-4082483",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE0JTJGMzEyNjI5Nl8zMTI2/Mjk2X3BvbGl0aWEtbWFzaW5hLW5vdS1p/bnNjcmlwdGlvbmF0YS5qcGcmdz0xMjAw/Jmg9NjMwJnpjPTEmaGFzaD0yNzEzMzZh/YWU0YmJlZjU0MmIyNDg5MGYzZjE5MjA2OA==.thumb.jpg",
+    "data": "2026-12-16T13:32:20Z"
+  },
+  {
+    "titlu": "Reabilitarea energetică a Institutului de Medicină Urgentă din Chișinău",
+    "rezumat": "Trei blocuri ale spitalului de urgență vor trece printr-un amplu proces de eficiență energetică, ce include izolarea termică și instalarea de panouri fotovoltaice.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/trei-blocuri-ale-institutului-de-medicina-urgenta-vor-fi-reabilitate-energetic-ce-lucrari-sunt-planificate---2774308.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/16/1797425900-11b254ea-4b9d-4d43-83c8-a67edf9c6c6f.webp",
+    "data": "2026-12-16T13:32:20Z"
+  },
+  {
+    "titlu": "Cristiano Ronaldo, condiție pentru prelungirea contractului cu Al-Nassr",
+    "rezumat": "Starul portughez se apropie de finalul înțelegerii cu Al-Nassr și a impus o condiție specifică pentru a continua activitatea la clubul saudit.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/cristiano-ronaldo-are-contractul-pe-masa-dar-a-pus-o-conditie-ca-sa-semneze-4665255",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTAl/MkYxMCUyRjMwMDU5NDRfMzAwNTk0NF9w/cm9maW1lZGlhLTExNDE4MjI3OTguanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/ZGU2MTY5ODVhNDBjMDk0MGE4YTVjOGU0ODkxZWIwOGY=.thumb.jpg",
+    "data": "2026-12-16T13:32:20Z"
+  },
+  {
     "titlu": "Kremlinul respinge existența unor acorduri privind navigația în Marea Neagră",
     "rezumat": "Moscova a negat miercuri existența unor înțelegeri preliminare referitoare la navigația sigură în Marea Neagră. Declarația vine după ce un astfel de punct a fost inclus în comunicatul summitului G20.",
     "sursa": "Deschide.md",
@@ -6163,140 +6298,5 @@
     "link": "https://moldfootball.com/ru/news/aleksandr-golban-do-28-let-esce-veril-ch",
     "imagine": "https://moldfootball.com/upfiles/info_line/93bf160a16e6d3cfd0e2f871572195df73433806.jpg",
     "data": "2026-12-15T20:32:27Z"
-  },
-  {
-    "titlu": "Reflecții despre libertate și valorile fundamentale în vremuri dificile",
-    "rezumat": "Articolul explorează semnificația profundă a libertății prin citate celebre și momente de cotitură. Libertatea rămâne un pilon esențial de care trebuie să ne amintim în momentele de criză.",
-    "sursa": "Europa Liberă România",
-    "regiune": "RO",
-    "link": "https://romania.europalibera.org/a/vom-muri-si-vom-fi-liberi-sau-dictionar-politic-10-cuvinte-invatate-in-vremuri-bune-de-tinut-minte-in-vremuri-grele/33713525.html",
-    "imagine": "https://gdb.rferl.org/41f05258-3c90-4bab-a97a-6b1521eb9def_cx10_cy5_cw88_w1200_h630.jpg",
-    "data": "2026-12-15T20:32:27Z"
-  },
-  {
-    "titlu": "Manchester City a deschis rapid scorul împotriva celor de la Bradford City",
-    "rezumat": "„Cetățenii” nu au lăsat nicio șansă adversarei din liga a treia în sferturile Cupei Ligii Angliei. O’Reilly a marcat un gol atipic încă din minutul 3 al partidei.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/nici-nu-i-au-lasat-sa-respire-in-ce-minut-a-deschis-manchester-city-scorul-contra-echipei-din-liga-a-3-a-4664125",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxNSUyRjMxMjk3NjVfMzEyOTc2NV9T/Y3JlZW5zaG90LTIwMjYtMTItMTUtMjIw/NzE3LnBuZyZ3PTEyMDAmaD02MzAmemM9/MSZoYXNoPTIwNzMxODg5Y2NmZTRiY2ViZjg3Nzc3MjU4MDU3OGQ3.thumb.jpg",
-    "data": "2026-12-15T20:32:27Z"
-  },
-  {
-    "titlu": "Sorin Grindeanu îi cere demisia lui Sorin Lavric de la șefia Comisiei de cultură",
-    "rezumat": "Liderul PSD, Sorin Grindeanu, îi solicită demisia lui Sorin Lavric în urma scandalului generat de declarațiile sale misogine. În caz contrar, social-democrații vor cere un nou vot pentru conducerea comisiei.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/grindeanu-cere-demisia-lui-lavric-de-la-sefia-comisiei-de-cultura-in-caz-contrar-psd-va-solicita-organizarea-unui-nou-vot-4081285",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjE0JTJGMzAxMzU5MF8zMDEz/NTkwX0lOU1RBTlRfUFNEX0dSSU5ERUFO/VV8wMDVJTlFVQU1fUGhvdG9zX09jdGF2/X0dhbmVhLmpwZyZ3PTEyMDAmaD02MzAm/emM9MSZoYXNoPTFiOWEyYzYwMjFiMmMyOWNlNWY2NDE5ZDJjMDA0ODA1.thumb.jpg",
-    "data": "2026-12-15T20:32:27Z"
-  },
-  {
-    "titlu": "Baronesa Louise Casey consideră că sistemul de asistență socială din Anglia este compromis",
-    "rezumat": "Sistemul englez de asistență socială este complet disfuncțional și necesită o reformă structurală profundă. Aceasta este concluzia principală prezentată marți de baronesa Louise Casey în raportul său.",
-    "sursa": "Channel 4 News",
-    "regiune": "INT",
-    "link": "https://www.channel4.com/news/casey-review-social-care-system-is-broken-and-needs-complete-overhaul",
-    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/social-care-thumb-3.png",
-    "data": "2026-12-15T20:32:27Z"
-  },
-  {
-    "titlu": "Panică la Ploiești după ce locuitorii au auzit bubuituri puternice",
-    "rezumat": "Mai multe zgomote puternice au creat panică marți seară printre locuitorii din Ploiești și din zonele adiacente. Inițial, au existat suspiciuni că sunetele ar proveni de la rafinăria Lukoil.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/bubuituri-puternice-ploiesti-aeronave-f-16-21091787",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/screenshot-2026-12-15-at-22-13-18-scaled.png",
-    "data": "2026-12-15T20:32:27Z"
-  },
-  {
-    "titlu": "Film spaniol în cursa pentru premiile Oscar 2027 la cinci categorii",
-    "rezumat": "Pelicula spaniolă „La bola negra” a trecut de prima etapă a Academiei Americane de Film. Succesul vine după ce producția a egalat un record istoric la premiile Goya.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/15/la-bola-negra-enters-2027-oscars-race-in-five-different-categories",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/67/74/1200x675_cmsv2_3996a0b7-f7bd-5933-a0d6-002b04247136-10036774.jpg",
-    "data": "2026-12-15T20:32:27Z"
-  },
-  {
-    "titlu": "Misterul bubuiturilor din Ploiești: Două avioane supersonice au creat panică",
-    "rezumat": "Zgomotele puternice auzite marți seară în Ploiești au fost provocate de două avioane supersonice F-16. Aeronavele au decolat de la Baza 86 Aeriană de la Fetești, conform clarificărilor oferite de autorități.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/eveniment/update-bubuituri-puternice-auzite-in-ploiesti-ce-spun-reprezentantii-isu-prahova-ce-ipoteze-ia-in-calcul-administratia-locala-anuntul-primarului-precizarile-mapn-si-ale-sefului-dsu-1922405515002026122123057748",
-    "imagine": "https://i0.1616.ro/media/2/2701/33631/23057748/1/f-16.jpg?width=640",
-    "data": "2026-12-15T20:32:27Z"
-  },
-  {
-    "titlu": "Maimuțele marmoset comunică pe rând, asemenea oamenilor",
-    "rezumat": "Un studiu recent privind comportamentul primatelor arată că marmosetele respectă rândul în timpul comunicării. Acest tip de interacțiune socială este extrem de similar cu dialogul uman.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/2026/12/marmosets-take-turns-when-communicating-just-like-humans",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/15201344/marmosets_Junker_photo4.jpg",
-    "data": "2026-12-15T20:32:27Z"
-  },
-  {
-    "titlu": "Regulile pentru inteligența artificială și pacea în Ucraina, pe agenda G20",
-    "rezumat": "Riscurile generate de dezvoltarea inteligenței artificiale și conflictul din Ucraina sunt principalele teme discutate la summitul G20. Experții subliniază necesitatea unei cooperări internaționale mai strânse și a unor reglementări clare în domeniu.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92780/riscurile-inteligentei-artificiale-si-pacea-in-ucraina-pe-agenda-g20-experta--pe-anumite-probleme-nu-avem-un-consens-",
-    "imagine": "https://storage.moldova1.md/images/dece748c-f7e7-4ea0-a741-d928a2bbfb57.jpg",
-    "data": "2026-12-15T20:22:28Z"
-  },
-  {
-    "titlu": "Alertă aeriană cu drone în zece județe din România",
-    "rezumat": "Autoritățile au emis un mesaj RO-Alert după ce o țintă aeriană a fost detectată în apropierea graniței, la nord de Sighetu Marmației. Populația din zece județe a fost avertizată și sfătuită să se adăpostească.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/stirile-zilei/alerta-de-drone-in-sapte-judete-autoritatile-au-emis-mesaj-ro-alert-tinta-aeriana-la-aproximativ-36-de-kilometri-nord-de-sighetu-marmatiei-23860482",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/captura-de-ecran-2026-11-07-183631.jpg",
-    "data": "2026-12-15T20:22:28Z"
-  },
-  {
-    "titlu": "Tariful pentru salubritate din Chișinău ar putea crește semnificativ",
-    "rezumat": "Locuitorii capitalei riscă să plătească cu aproape 50% mai mult pentru colectarea și transportarea deșeurilor. Regia „Autosalubritate” justifică scumpirea prin creșterea costurilor operaționale și a inflației.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/0316b7fd355e68ac/se-scumpeste-evacuarea-gunoiului-in-chisinau-tariful-ar-putea-creste-cu-aproape-50percent.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261215091232/68b7ded0-4d3c-4859-88bd-83c557818a19.png",
-    "data": "2026-12-15T20:22:28Z"
-  },
-  {
-    "titlu": "Platformele majore demască o rețea de recrutare cibernetică",
-    "rezumat": "Marile companii din domeniul tehnologiei au colaborat pentru a expune o operațiune rusească de recrutare online. Detaliile investigației au fost făcute publice recent.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/openai-anthropic-si-meta-dezvaluie-impreuna-o-operatiune-rusa-de-recrutare",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x603x2/large/6b2191050f98b_wikimedia.webp",
-    "data": "2026-12-15T20:22:28Z"
-  },
-  {
-    "titlu": "Comisarul european pentru comerț avertizează asupra măsurilor de retorsiune",
-    "rezumat": "Oficialul european a declarat că Bruxelles-ul este pregătit să riposteze în cazul unor atacuri comerciale. De asemenea, acesta a discutat despre relațiile cu China și perspectivele extinderii blocului comunitar.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/15/if-somebody-hits-us-were-prepared-eu-trade-chief-sefcovic-sharpens-elbows-in-new-episode-o",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/03/47/1200x675_cmsv2_917e50fe-91b1-5bcd-a772-d020ad692841-10030347.jpg",
-    "data": "2026-12-15T20:22:28Z"
-  },
-  {
-    "titlu": "Reacția lui Bourceanu după ce Gigi Becali a adus un nou mijlocaș la FCSB",
-    "rezumat": "Norvegianul Elias Hagen a ajuns la București pentru a semna contractul cu FCSB. Patronul clubului l-a comparat deja pe noul mijlocaș cu foști jucători importanți ai echipei.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/reactia-lui-bourceanu-cand-a-auzit-ca-gigi-becali-aduce-la-fcsb-un-mijlocas-mai-bun-decat-el.html",
-    "imagine": "https://www.sport.ro/img/2025/10/11/081311/bourceanu.jpg?fm=jpg&q=80&fit=crop&crop=821%2C461%2C0%2C0&w=1280",
-    "data": "2026-12-15T20:22:28Z"
-  },
-  {
-    "titlu": "MAI infirmă prăbușirea vreunei drone pe teritoriul României",
-    "rezumat": "Ministerul Afacerilor Interne a clarificat că nicio dronă nu s-a prăbușit în țară, în ciuda mesajelor RO-Alert emise în mai multe județe. Autoritățile au cerut populației să păstreze calmul.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/mai-dezminte-informatiile-despre-o-drona-prabusita-peste-o-casa-din-maramures-nu-exista-nicio-drona-cazuta-in-romania.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/15/194232/mesaj-mai.jpg?fm=jpg&q=80&fit=crop&crop=1903%2C1071%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-15T20:22:28Z"
   }
 ]
