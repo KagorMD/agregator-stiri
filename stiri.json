@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Zelenski: Rusia nu a reușit nicio ofensivă majoră pe front",
+    "rezumat": "Președintele ucrainean a declarat că trupele ruse nu au obținut succese pe front în 2026. El a criticat și încercările SUA de a proteja imaginea politică a liderului de la Kremlin.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/zelenski-nu-este-un-secret-ca-echipa-statelor-unite-incearca-sa-i-salveze-lui-putin-imaginea-politica-este-o-greseala-imensa",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797412238381-bre0rzljig7.jpg",
+    "data": "2026-12-16T09:12:12Z"
+  },
+  {
+    "titlu": "Intervenție misterioasă a NSA în cercetările OpenAI și Anthropic",
+    "rezumat": "Agenția Națională de Securitate din SUA ar fi blocat timp de șase săptămâni cercetări privind vulnerabilitățile criptării. Cazul ridică semne de întrebare privind securitatea digitală globală.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/nsa-ar-fi-intervenit-in-cercetarile-openai-si-anthropic-privind-spargerea-criptarii-informatii-esentiale-pentru-securitatea-internetului-tinute-departe-de-specialisti-timp-de-sase-saptamani",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/11/IMG_7299.jpg",
+    "data": "2026-12-16T09:12:12Z"
+  },
+  {
+    "titlu": "Tragedie la Bălți: o femeie a murit într-un incendiu de apartament",
+    "rezumat": "O femeie de 63 de ani și-a pierdut viața în urma unui incendiu izbucnit la etajul patru al unui bloc. Pompierii au reușit să evacueze 50 de locatari, printre care 15 copii.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92799/o-femeie-a-murit-intr-un-incendiu-izbucnit-intr-un-apartament-din-balti-salvatorii-au-evacuat-50-de-locatari",
+    "imagine": "https://storage.moldova1.md/images/9de62cc4-5509-4deb-b67d-a4443af63dd9.jpg",
+    "data": "2026-12-16T09:12:12Z"
+  },
+  {
+    "titlu": "Valeriu Lazăr a atacat sentința din dosarul Aeroportului",
+    "rezumat": "Fostul ministru al Economiei a contestat la Curtea de Apel condamnarea la cinci ani de închisoare cu suspendare. El solicită rejudecarea cazului și susține că este nevinovat.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/valeriu-lazar-a-contestat-sentinta-in-dosarul-concesionarii-aeroportului-solutia-legala-era-achitarea-mea",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/lazar.png",
+    "data": "2026-12-16T09:12:12Z"
+  },
+  {
+    "titlu": "Rețea de traficanți de droguri destructurată la Timișoara",
+    "rezumat": "Polițistii și procurorii DIICOT au reținut șapte suspecți într-un dosar de trafic de droguri. Două fete de 15 ani erau folosite pentru a livra substanțele interzise cu trotineta.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/copii-pusi-sa-livreze-droguri-cu-trotineta-in-timisoara-21092007",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/copii-pusi-sa-livreze-droguri-cu-trotineta-in-timisoara-retea-de-traficanti-destructurata-de-politisti-si-procurorii-diicot2-scaled.jpg",
+    "data": "2026-12-16T09:12:12Z"
+  },
+  {
+    "titlu": "Actualizări politice și sociale din Republica Moldova",
+    "rezumat": "Platformele de știri oferă cele mai recente informații despre evenimentele politice, economice și sociale din regiune. Sunt vizate decizii oficiale și noutăți de ultimă oră.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/maia-sandu-la-confirmat-pe-baskanul-gagauziei-alexandr-stoianoglo-in-guvern",
+    "imagine": "https://www.ziarulnational.md/getimages/800x600x2/large/6b22463b586e5_6b223f439386c_6.webp",
+    "data": "2026-12-16T09:12:12Z"
+  },
+  {
+    "titlu": "Arhiva digitală și relatări despre Revoluția din 1989",
+    "rezumat": "Portalurile de știri pun la dispoziția publicului materiale documentare, anchete și transmisiuni live despre evenimentele istorice din decembrie 1989. Sunt analizate momentele cheie ale căderii regimului comunist.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/cautare/revolutia-1989",
+    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
+    "data": "2026-12-16T09:12:12Z"
+  },
+  {
+    "titlu": "Contrabandă de amploare cu 70 de milioane de țigări",
+    "rezumat": "Autoritățile din România și Republica Moldova au efectuat 39 de percheziții într-un dosar de contrabandă. Țigările erau ascunse sub fructe și legume în camioane care veneau din Grecia.",
+    "sursa": "Mold-Street",
+    "regiune": "MD",
+    "link": "https://www.mold-street.com/noutate/circa-70-de-milioane-de-tigari-ascunse-sub-fructe-si-legume-acestea-urmau-sa-ajunga-in-grecia",
+    "imagine": "https://www.mold-street.com/storage/news_img/2024/08/26/news1_mediu.jpg",
+    "data": "2026-12-16T09:12:12Z"
+  },
+  {
+    "titlu": "România pregătește trecerea la criptografia post-cuantică",
+    "rezumat": "Ministerul de profil a anunțat elaborarea unui plan național pentru tranziția către o nouă etapă de securitate cibernetică. Măsura vizează protejarea infrastructurii digitale împotriva viitoarelor amenințări informatice.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/romania-pregateste-tranzitia-catre-criptografia-post-cuantica-medat_1005416.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/blockchain-67876545678.jpg",
+    "data": "2026-12-16T09:12:12Z"
+  },
+  {
+    "titlu": "Negocieri cruciale pentru stabilirea salariului minim din 2027",
+    "rezumat": "Guvernul, sindicatele și patronatele s-au reunit la Palatul Victoria pentru a stabili nivelul salariului minim brut. Sindicaliștii au înaintat două propuneri concrete pentru valoarea remunerației.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/economie/guvernul-sindicatele-si-patronatele-discuta-astazi-salariul-minim-din-2027-ce-variante-sunt-pe-masa-negocierilor-4081841",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE0JTJGMzEyNjU5OF8zMTI2/NTk4X2JhbmktbGVpLWdldHR5aW1hZ2Vz/LmpwZyZ3PTEyMDAmaD02MzAmemM9MSZo/YXNoPTM3MWVjM2Q0ODAyM2VkOTEwYjg2MDBlY2Y3YWVjMTBm.thumb.jpg",
+    "data": "2026-12-16T09:12:12Z"
+  },
+  {
     "titlu": "Incendiu tragic la Bălți: O femeie a murit, iar 50 de locatari au fost evacuați",
     "rezumat": "O femeie în vârstă de 63 de ani și-a pierdut viața în urma unui incendiu izbucnit într-un apartament din Bălți. Pompierii au intervenit prompt și au evacuat 50 de persoane din bloc, printre care și 15 copii, pentru a evita intoxicațiile cu fum.",
     "sursa": "ProTV Chișinău",
@@ -6208,95 +6298,5 @@
     "link": "https://moldova1.md/p/92762/judecatoare-din-italia-sanctionata-dupa-ce-a-folosit-chatgpt-pentru-redactarea-unor-hotarari",
     "imagine": "https://storage.moldova1.md/images/14402f43-a888-4d07-8aa6-09149962fbbe.jpg",
     "data": "2026-12-15T16:02:20Z"
-  },
-  {
-    "titlu": "Primarul Ciprian Ciucu solicită buget pentru finala Cupei UEFA 2028",
-    "rezumat": "Edilul Capitalei speră ca noul Guvern să aloce fondurile necesare pentru susținerea logistică a finalei Europa League, care va avea loc la București.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/ciucu-sper-ca-guvernul-niculescu-sa-acorde-bucurestiului-macar-acelasi-buget-pe-care-l-a-acordat-guvernul-bolojan-in-2028-vom-gazdui-finala-cupei-uefa-iar-evenimentul-trebuie-bine-sustinut-bugetar_1005159.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Ciucu.jpg",
-    "data": "2026-12-15T16:02:20Z"
-  },
-  {
-    "titlu": "Activitate seismică intensă în România în luna decembrie",
-    "rezumat": "România a fost zguduită de trei cutremure în ultimele ore, ridicând numărul total al seismelor înregistrate de la începutul lunii la 12.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/trei-cutremure-in-romania-in-mai-putin-de-patru-2579392.html",
-    "imagine": "https://cdn.adh.reperio.news/image-d/dc039641-03e4-4325-8db0-1c8d9d3221d5/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-15T16:02:20Z"
-  },
-  {
-    "titlu": "Afacerist moldovean căutat de Interpol, implicat în afaceri în România",
-    "rezumat": "Un om de afaceri din Republica Moldova, urmărit internațional de 14 ani, a început să preia companii strategice în România. Ancheta scoate la iveală legături surprinzătoare ale acestuia.",
-    "sursa": "RISE Moldova",
-    "regiune": "MD",
-    "link": "https://www.rise.md/articol/fugarul-moldovean-de-langa-ambasadorul-rus",
-    "imagine": "https://www.rise.md/wp-content/uploads/2026/11/tripadus_rise_zezvaz_16x9_2.jpg",
-    "data": "2026-12-15T15:52:12Z"
-  },
-  {
-    "titlu": "Inteligența artificială schimbă topul popularității limbajelor de programare",
-    "rezumat": "Python rămâne cel mai popular limbaj de programare, însă inteligența artificială transformă radical modul în care se scrie codul. Specialiștii analizează cum influențează AI viitorul dezvoltării software.",
-    "sursa": "IEEE Spectrum",
-    "regiune": "INT",
-    "link": "https://spectrum.ieee.org/top-programming-languages",
-    "imagine": "https://spectrum.ieee.org/media-library/image.jpg?id=61631330&width=1200&height=600&coordinates=0%2C236%2C0%2C384",
-    "data": "2026-12-15T15:52:12Z"
-  },
-  {
-    "titlu": "Moștenirea lui Jane Goodall continuă prin noi granturi pentru mediu",
-    "rezumat": "Fundația celebrului primatolog a anunțat lansarea unor noi granturi menite să sprijine proiectele de mediu și științele conservării naturii. Inițiativa urmărește să ducă mai departe misiunea de protejare a faunei.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/2026/12/jane-goodalls-legacy-lives-on-in-new-grants-through-her-foundation",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/13121306/Dr_Jane_Goodall_chimpanzee_Freud_Tanzania_Gombe_National_Park_by_Michael_Neugebauer.jpg",
-    "data": "2026-12-15T15:52:12Z"
-  },
-  {
-    "titlu": "Trafic blocat pe DN 1 după un accident grav la Făgăraș",
-    "rezumat": "Traficul rutier pe DN 1 a fost oprit complet la ieșirea din Făgăraș, după ce un pieton în vârstă de 81 de ani a fost lovit de un autoturism în timp ce traversa neregulamentar.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/eveniment/brasov-trafic-blocat-pe-dn-1-la-iesirea-din-fagaras-dupa-ce-un-batran-care-traversa-neregulamentar-a-fost-lovit-de-un-autoturism-1922403915502026121723057292",
-    "imagine": "https://i0.1616.ro/media/2/2701/33631/23057292/1/accident-dn-1-bv-15-dec-26.jpg?width=640",
-    "data": "2026-12-15T15:52:12Z"
-  },
-  {
-    "titlu": "Echipajul feminin de 8+1 al României, premiat la Gala ProSport",
-    "rezumat": "Canotorii români din barca de 8+1 feminin au fost recompensați pentru medaliile de aur obținute la campionatele mondiale și europene. Printre componentele echipajului se numără sportive de renume precum Ancuța Bodnar și Magdalena Rusu.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/echipajul-romaniei-de-81-feminin-premiat-la-gala-mari-sportivi-prosport-pentru-medaliile-de-aur-de-la-mondiale-si-europene-din-2026-21091581",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/whatsapp-image-2026-12-15-at-17-33-53.jpeg",
-    "data": "2026-12-15T15:52:12Z"
-  },
-  {
-    "titlu": "Schimb de amploare între Ucraina și Rusia: câte 500 de prizonieri eliberați",
-    "rezumat": "Rusia și Ucraina au efectuat un nou schimb masiv de prizonieri de război, fiecare parte eliberând câte 500 de oameni. Astfel de schimburi rămân printre puținele domenii de cooperare directă între cele două țări de la începutul conflictului.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/15/ukraine-and-russia-swap-500-pows-each-in-large-scale-exchange-zelenskyy-says",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/65/31/1200x675_cmsv2_bd2c76ec-c635-503c-870e-a140ad49a4d4-10036531.jpg",
-    "data": "2026-12-15T15:52:12Z"
-  },
-  {
-    "titlu": "Parcul Național Făgăraș: oportunități economice și temeri locale",
-    "rezumat": "Proiectul creării Parcului Național Făgăraș stârnește dezbateri aprinse între promisiunile unei dezvoltări economice durabile și îngrijorările comunităților locale legate de restricții.",
-    "sursa": "Green Report",
-    "regiune": "RO",
-    "link": "https://green-report.ro/parcul-national-fagaras-intre-promisiunea-prosperitatii-si-temerile-comunitatilor-locale",
-    "imagine": "https://green-report.ro/wp-content/uploads/2026/07/Dezbatere-Fagaras-Fest-ok.jpg",
-    "data": "2026-12-15T15:52:12Z"
-  },
-  {
-    "titlu": "Portalul Ziarului Bursa oferă știri economice în timp real",
-    "rezumat": "Platforma online asigură relatări riguroase și informații de primă mână din domeniul economic, financiar, politic și social. Cititorii au acces la actualizări permanente și la revista presei.",
-    "sursa": "Bursa.ro",
-    "regiune": "RO",
-    "link": "https://www.bursa.ro/ziar-prima-pagina/2026",
-    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
-    "data": "2026-12-15T15:52:12Z"
   }
 ]
