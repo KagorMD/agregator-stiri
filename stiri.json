@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Fost ministru spaniol de Interne, condamnat la 12 ani de închisoare pentru corupție",
+    "rezumat": "Jorge Fernandez Diaz și fostul său adjunct au fost găsiți vinovați de divulgarea de secrete, mușamalizare și deturnare de fonduri publice. Decizia vine în urma unui răsunător dosar de corupție din Spania.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b21beaab0-1797373610.jpg?resize=1920%2C1440",
+    "data": "2026-12-16T00:52:29Z"
+  },
+  {
+    "titlu": "Donald Trump a publicat o declarație despre G20 fără nicio referire la Ucraina",
+    "rezumat": "Fostul președinte american a lansat un comunicat amplu după summitul G20. Deși conflictele din Ucraina și Iran au fost intens dezbătute la reuniune, acestea lipsesc complet din textul oficial.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/trump-g20-declaration-iran-ukraine-war-putin-zelensky-b3103452.html",
+    "imagine": "https://static.independent.co.uk/2026/12/15/23/2026-12-15T232412Z_233088347_RC2F8PA0RSQV_RTRMADP_3_G20-SUMMIT.JPG?trim=2,0,2,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-16T00:52:29Z"
+  },
+  {
+    "titlu": "FC Zimbru riscă dispariția după o decizie nefavorabilă la Tribunalul de Arbitraj Sportiv",
+    "rezumat": "Clubul din Chișinău trebuie să plătească despăgubiri de peste un milion de euro în cazul fotbalistului Donny van Iperen. Conducerea a emis un comunicat oficial, avertizând că viitorul echipei este pus sub semnul întrebării.",
+    "sursa": "Moldfootball",
+    "regiune": "MD",
+    "link": "https://moldfootball.com/ru/news/zimbru-trebuie-sa-achite-peste-1-milion",
+    "imagine": "https://moldfootball.com/upfiles/info_line/c34b94bb35acde7ed0df9248338bc79d37797782.jpg",
+    "data": "2026-12-16T00:52:29Z"
+  },
+  {
+    "titlu": "Allstate confirmă că o pană informatică majoră a fost provocată de atacuri cibernetice",
+    "rezumat": "Gigantul din asigurări investighează amploarea incidentului generat de inteligența artificială. Compania susține că nu anticipează un impact financiar semnificativ asupra activității sale.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
+    "data": "2026-12-16T00:52:29Z"
+  },
+  {
     "titlu": "Naționala Moldovei și-a aflat adversarii din preliminariile Campionatului European 2028",
     "rezumat": "Tragerea la sorți pentru preliminariile EURO 2028 a avut loc la Belfast. Naționala Moldovei, aflată în a patra urnă valorică, a fost repartizată în Grupa L.",
     "sursa": "Moldfootball",
@@ -6261,42 +6297,6 @@
     "regiune": "RO",
     "link": "https://observatornews.ro/politic/nazare-vorbeste-de-o-retrogradare-la-junk-dupa-anuntul-de-majorare-a-pensiilor-675646.html",
     "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/15/1vWQlL3ExS2_3O.jpg",
-    "data": "2026-12-15T12:32:08Z"
-  },
-  {
-    "titlu": "Negocierile climatice de la Antalya s-au încheiat fără un pact final",
-    "rezumat": "Conferința ONU privind schimbările climatice, COP31, desfășurată în orașul turc Antalya, nu a reușit să ajungă la un consens pe marginea unui acord esențial. Principalele divergențe au vizat lipsa unor referințe clare privind mediul.",
-    "sursa": "Carbon Brief",
-    "regiune": "INT",
-    "link": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya",
-    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/11/55667096371_1d66b488dd_k.jpg",
-    "data": "2026-12-15T12:32:08Z"
-  },
-  {
-    "titlu": "Subiectele și baremul de la Matematică pentru simularea Evaluării Naționale 2027",
-    "rezumat": "Elevii de clasa a VIII-a din județul Timiș au susținut proba scrisă la Matematică în cadrul simulării Evaluării Naționale. Inspectoratul a făcut publice subiectele și baremul oficial de corectare.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/simulare-evaluarea-nationala-2027-subiectele-si-baremele-de-corectare-la-matematica-din-judetul-timis",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/Simulare-Matematica-EN-2027-Timis.png",
-    "data": "2026-12-15T12:32:08Z"
-  },
-  {
-    "titlu": "Premieră medicală în Spania: Transplant dublu de plămâni la un bebeluș",
-    "rezumat": "Medicii de la un spital din Madrid au reușit o intervenție chirurgicală istorică pe un suferind în vârstă de doar șase luni. Bebelușul a primit cu succes un dublu transplant pulmonar și respiră acum fără ajutor.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/premiera-medicala-mondiala-in-spania-un-bebelus-de-doar-sase-luni-a-primit-un-dublu-transplant-de-plamani-iar-acum-respira-singur",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/08/profimedia-0335984865.jpg",
-    "data": "2026-12-15T12:32:08Z"
-  },
-  {
-    "titlu": "Captură record de droguri sintetice descoperită în mașina unui cetățean ucrainean",
-    "rezumat": "O operațiune a poliției antidrog s-a soldat cu confiscarea a 21 de kilograme de droguri sintetice. Valoarea substanțelor interzise găsite în autoturismul oprit pentru control se ridică la peste 11 milioane de lei.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/5b8c6accfffe3894/video-captura-record-de-droguri-sintetice-in-moldova-sare-de-peste-11-milioane-de-lei-gasita-in-masina-unui-ucrainean-oprit-pentru-verificari.html",
-    "imagine": "https://media.unimedia.info/unimedia/2026121514128/a646612083c014fa3c8d5ff586aa8a1d5841f99919a8a40fa42da6a64ce4e6cf.png",
     "data": "2026-12-15T12:32:08Z"
   }
 ]
