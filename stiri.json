@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Anchetă privind compania Century și posibilele exporturi ilegale de cipuri Nvidia",
+    "rezumat": "Senatorul Mark Warner solicită explicații oficiale de la Departamentul Comerțului privind activitățile subsidiarelor deținute de compania Century. Ancheta vizează posibile nereguli legate de livrarea de cipuri Nvidia către destinații restricționate.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/warner-megaspeed-century-nvidia-chip-smuggling-probe-121626",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/sen-mark-warner.jpg",
+    "data": "2026-12-16T21:42:05Z"
+  },
+  {
+    "titlu": "Oferta de 1,5 miliarde de dolari lansată de AppLovin pentru Criteo",
+    "rezumat": "Compania AppLovin își demonstrează forța pe piața de publicitate digitală prin preluarea Criteo. Această mișcare vine într-un moment în care alte companii din sector întâmpină dificultăți în fața investitorilor de pe Wall Street.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/where-applovin-criteo-bid-leaves-adtech-market-2026-12",
+    "imagine": "https://i.insider.com/6b22bba364802c1a54065277?width=1200&format=jpeg",
+    "data": "2026-12-16T21:42:05Z"
+  },
+  {
+    "titlu": "Transferul lui Dennis Man la Lazio ar putea fi amânat",
+    "rezumat": "Deși se află în continuare pe lista clubului italian, internaționalul român nu reprezintă prima opțiune pentru mercato din iarnă. Lazio urmărește prioritar achiziționarea definitivă a unui alt fotbalist.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-extern/dennis-man-mai-asteapta-italienii-dezvaluie-care-este-prioritatea-numarul-1-pentru-lazio-in-iarna.html",
+    "imagine": "https://www.sport.ro/img/2025/06/01/112430/davide-frattesi.jpg?fm=jpg&q=80&fit=crop&crop=4200%2C2363%2C0%2C350&w=1280",
+    "data": "2026-12-16T21:42:05Z"
+  },
+  {
+    "titlu": "Avertismentul medicilor: Căderea excesivă a părului poate semnala probleme medicale",
+    "rezumat": "Specialiștii atrag atenția că pierderea părului nu este cauzată exclusiv de stres, ci poate indica deficiențe vitaminice sau afecțiuni endocrine. Un control medical de specialitate este recomandat pentru identificarea cauzei exacte.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/dr-pavelina-andrei-caderea-parului-poate-ascunde-carente-de-vitamine-sau-chiar-o-problema-endocrinologica-1922403516572026122323060708",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23060708/1/dr-pavelina-andrei-1.jpg?width=640",
+    "data": "2026-12-16T21:42:05Z"
+  },
+  {
+    "titlu": "Nicușor Dan participă la Bruxelles la reuniunea Consiliului European",
+    "rezumat": "Liderii statelor membre UE s-au reunit la Bruxelles pentru a discuta despre competitivitatea economică și sprijinul acordat Ucrainei. Președintele ucrainean Volodimir Zelenski a fost prezent pentru a cere în mod direct susținerea blocului comunitar.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-intalnire-cu-premierul-indiei-si-participare-la-consiliul-european-temele-discutate-la-bruxelles-4083275",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE2JTJGMzEzMjM3OF8zMTMy/Mzc4X25pY3Vzb3ItZGFuLW5hcmVuZHJh/LW1vZGktY29uc2lsaXVsLWV1cm9wZWFu/LTEuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9ODVlNzE4Y2UxNTUxODljNjRmMjZmYzMyZmFkNDBkZWY=.thumb.jpg",
+    "data": "2026-12-16T21:42:05Z"
+  },
+  {
+    "titlu": "Atletico Madrid s-a impus categoric în fața celor de la Arosa SC",
+    "rezumat": "Atletico Madrid a obținut o calificare facilă în Cupa Spaniei, învingând formația Arosa SC. Meciul a fost marcat de performanța remarcabilă a jucătorului Ortiz, care a marcat patru goluri în prima repriză.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/arosa-sc-atletico-madrid-0-4-dgs2-ortiz-hattrick-in-18-minute-cupa-spaniei-16-imi-4665223",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxNiUyRjMxMzIzNDFfMzEzMjM0MV9D/YXB0dXJhLWRlLWVjcmFuLTIwMjYtMTIt/MTYtMjIxNTQ0LnBuZyZ3PTEyMDAmaD02/MzAmemM9MSZoYXNoPWVmMmM3NWQ4ZWU2YmY2NjA1Y2ViMTE0MDM1ZWY4ODQ3.thumb.jpg",
+    "data": "2026-12-16T21:42:05Z"
+  },
+  {
     "titlu": "FIFA modifică Premiul pentru Pace în urma criticilor dure",
     "rezumat": "Decizia FIFA de a-l onora pe președintele SUA a stârnit controverse majore. Au apărut semne de întrebare privind criteriile de selecție și implicarea președintelui Gianni Infantino.",
     "sursa": "Euronews Business",
@@ -6244,59 +6298,5 @@
     "link": "https://www.gandul.ro/actualitate/motorina-s-a-ieftinit-dupa-majorarea-accizelor-21092131",
     "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/rasturnare-de-situatie-la-pompa-motorina-s-a-ieftinit-dupa-majorarea-accizelor-cat-costa-litrul-de-combustibil-in-statiile-de-alimentare-scaled.jpg",
     "data": "2026-12-16T10:42:26Z"
-  },
-  {
-    "titlu": "Volodimir Zelenski anunță că ar demisiona pentru oprirea războiului",
-    "rezumat": "Potrivit agenției Reuters, președintele ucrainean Volodimir Zelenski s-ar arătat dispus să renunțe la funcție dacă Rusia pune capăt conflictului armat.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/reuters-volodimir-zelenski-anunta-ca-ar-fi-dispus-sa-demisioneze-daca-rusia-inche",
-    "imagine": "https://www.datocms-assets.com/43475/1797410100-ap-zelenski.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-16T10:42:26Z"
-  },
-  {
-    "titlu": "Jumătate dintre cele mai bune companii aeriene din lume sunt europene",
-    "rezumat": "Un nou studiu realizat de AirHelp plasează cinci companii aeriene din Europa în topul celor zece la nivel mondial. Clasamentul ține cont de punctualitate, recenzii și rapiditatea despăgubirilor.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/16/the-10-best-airlines-in-the-world-for-2026-have-been-revealed-and-five-are-european",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/73/71/1200x675_cmsv2_df127662-6ad0-5431-bcf6-da960ca2ed8c-10037371.jpg",
-    "data": "2026-12-16T10:42:26Z"
-  },
-  {
-    "titlu": "Igor Dodik preia conducerea guvernului din Republica Srpska",
-    "rezumat": "Parlamentul din Republika Srpska l-a desemnat prim-ministru pe Igor Dodik. Decizia vine la scurt timp după succesul acestuia în alegerile generale.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2CE4YN__v3__HighRes__BosniaPoliticsSrpskaDodikIgor-1797416178.jpg?resize=1920%2C1440",
-    "data": "2026-12-16T10:42:26Z"
-  },
-  {
-    "titlu": "O Superlună spectaculoasă va putea fi admirată în Ajunul Crăciunului",
-    "rezumat": "În 2026, cerul va oferi un fenomen astronomic rar, cea mai mare și mai strălucitoare Superlună din ultimii nouă ani. Spectacolul va fi vizibil și pentru observatorii din România în noaptea de Ajun.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/cea-mai-mare-si-mai-stralucitoare-superluna-din-ultimii-aproape-noua-ani-apare-chiar-in-ajunul-craciunului-cand-si-cum-poti-vedea-fenomenul-din-romania",
-    "imagine": "https://playtech.ro/wp-content/uploads/2023/10/Ce-este-Luna-Albastra-si-cand-va-putea-fi-vazuta.-Fenomenul-are-loc-foarte-rar-1.jpg",
-    "data": "2026-12-16T10:32:12Z"
-  },
-  {
-    "titlu": "Un balon aerian, doborât cu o rachetă în județul Mehedinți",
-    "rezumat": "Unul dintre cele două baloane care au pătruns ilegal în spațiul aerian românesc a fost interceptat și doborât. Intervenția a avut loc în județul Mehedinți.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/eveniment/unul-dintre-cele-2baloane-care-au-patruns-in-romania-a-fost-doborat-cu-o-racheta-in-mehedinti-675781.html",
-    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/16/cKOrYsqfnY0_3O.jpg",
-    "data": "2026-12-16T10:32:12Z"
-  },
-  {
-    "titlu": "Vasile Tofan preia interimatul la Ministerul Apărării",
-    "rezumat": "Premierul Vasile Tofan va asigura conducerea interimară a Ministerului Apărării. Decizia rămâne valabilă până la desemnarea unui nou candidat pentru acest portofoliu.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/prim-ministrul-vasile-tofan-va-asigura-interimatul-functiei-de-ministru-al-apararii",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797415407050-6i7hcuat48.jpg",
-    "data": "2026-12-16T10:32:12Z"
   }
 ]
