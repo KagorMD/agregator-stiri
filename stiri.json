@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Prognoza meteo pentru 16 decembrie: Ger nocturn și polei în nord",
+    "rezumat": "Vremea va fi variabilă, cu cer noros și șanse reduse de precipitații noaptea. În jumătatea de nord a țării sunt așteptate ninsori slabe, polei și ghețuș pe drumuri.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/prognoza-meteo-pentru-16-decembrie-ger-noaptea-si-risc-de-polei-in-nordul-tarii",
+    "imagine": "https://realitatea.md/wp-content/uploads/2025/12/ger-frig.jpg",
+    "data": "2026-12-16T05:22:28Z"
+  },
+  {
+    "titlu": "Startup-ul de știință bazat pe inteligență artificială susținut de Jeff Dean vizează o evaluare de 22 miliarde de dolari",
+    "rezumat": "Fostul cercetător-șef de la Google a luat în calcul evaluări mult mai mari, de până la 50 de miliarde de dolari. Această evoluție vine în contextul în care interesul pentru piața de inteligență artificială a încetinit ușor.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/jeff-deans-discovery-loop-closing-in-on-22-billion-valuation-2026-12",
+    "imagine": "https://i.insider.com/6b2201a26a13df8526f54309?width=1200&format=jpeg",
+    "data": "2026-12-16T05:22:28Z"
+  },
+  {
+    "titlu": "Prințul Harry și Meghan Markle au publicat felicitarea de Crăciun alături de copii",
+    "rezumat": "Ducele și Ducesa de Sussex au distribuit un portret de familie realizat în locuința lor din Marea Britanie. Din imagine fac parte și copiii cuplului, Prințul Archie și Prințesa Lilibet.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/entertainment/printul-harry-si-meghan-au-prezentat-felicitarea-de-craciun-alaturi-de-archie-si-lilibet-1922401716102026120723058364",
+    "imagine": "https://i0.1616.ro/media/2/2701/33647/23058364/1/hzns86ww8aaeqjh.jpg?width=640",
+    "data": "2026-12-16T05:22:28Z"
+  },
+  {
+    "titlu": "Șoferii își pierd încrederea în sistemele moderne de asistență la volan",
+    "rezumat": "Sistemele electronice gândite pentru siguranța rutieră provoacă tot mai multă nemulțumire în rândul conducătorilor auto. Un studiu din Germania arată că aceste tehnologii sunt percepute mai degrabă ca deranjante decât utile.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/sci-tech/auto/soferii-au-tot-mai-putina-incredere-in-sistemele-de-asistenta-ale-masinilor-moderne-tehnologia-mai-mult-ii-deranjeaza-decat-ii-ajuta-4079981",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE1JTJGMzEyNzE4MF8zMTI3/MTgwX3Byb2ZpbWVkaWEtMTAxNTQ5Nzg5/OS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD01OWQ4MTRhMWQ2MzdkMmViNjQ2ZmMzMGQzNGMyZGFjMQ==.thumb.jpg",
+    "data": "2026-12-16T05:22:28Z"
+  },
+  {
+    "titlu": "Guvernul pregătește o contribuție suplimentară de 2% pentru companiile farmaceutice în 2027",
+    "rezumat": "Proiectul unui nou act normativ prevede introducerea unei taxe temporare de solidaritate pentru industria farmaceutică. Fondurile colectate ar urma să fie utilizate pentru decontarea medicamentelor.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/companiile-farmaceutice-ar-putea-plati-o-contributie-suplimentara-de-2-in-2027-banii-ar-urma-sa-sustina-decontarea-medicamentelor-23860577",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/farmacie-medicamente-scaled.jpg",
+    "data": "2026-12-16T05:22:28Z"
+  },
+  {
+    "titlu": "Evenimentele zilei de 16 decembrie: Ziua de naștere a lui Mihai Trăistariu și debutul Revoluției",
+    "rezumat": "Calendarul zilei marchează aniversarea artistului Mihai Trăistariu. Tot la această dată, în anul 1989, la Timișoara, începeau primele proteste care aveau să ducă la Revoluția Română.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/16-decembrie-calendarul-zilei-mihai-traistariu-revolutia-romana-timisoara-21091575",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/15dec.jpg",
+    "data": "2026-12-16T05:22:28Z"
+  },
+  {
     "titlu": "Cod galben de ceață densă și polei în mai multe județe",
     "rezumat": "Administrația Națională de Meteorologie a emis atenționări de cod galben pentru șapte județe din țară. Șoferii sunt avertizați că vizibilitatea poate scădea sub 50 de metri, iar precipitațiile mixte favorizează formarea poleiului.",
     "sursa": "Mediafax",
@@ -42,15 +96,6 @@
     "regiune": "INT",
     "link": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive",
     "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2159a0-1797347744.jpg?resize=1920%2C1440",
-    "data": "2026-12-16T05:12:31Z"
-  },
-  {
-    "titlu": "Tehnologia Bluetooth va permite transmiterea wireless a videoclipurilor",
-    "rezumat": "Noile îmbunătățiri ale standardului Bluetooth permit transferul de date la viteze crescute pentru streaming video. Primele teste au demonstrat reducerea cu succes a imaginilor la rezoluție HD, fiind pregătite și rezoluții superioare.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1056913/bluetooth-high-data-throughput-hdt-argenox-video-streaming",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bluetooth.jpg?quality=90&strip=all&crop=0%2C4.2022210090899%2C100%2C91.59555798182&w=1200",
     "data": "2026-12-16T05:12:31Z"
   },
   {
@@ -6253,50 +6298,5 @@
     "link": "https://www.ziarulnational.md/ministerul-educatiei-lanseaza-achizitia-pentru-79-de-loturi-de-manuale-scolare",
     "imagine": "https://www.ziarulnational.md/getimages/900x900x2/large/6b213e9201a01_958747892_1180640994463738_6786403202342103633_n.webp",
     "data": "2026-12-15T13:32:07Z"
-  },
-  {
-    "titlu": "Stare de urgență economică prelungită în regiunea transnistreană",
-    "rezumat": "Liderul separatist Vadim Krasnoselski a prelungit starea de urgență în economie pentru încă 30 de zile. Măsura a fost aprobată de la Tiraspol din cauza crizei economice persistente.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/stare-de-urgenta-in-economie-instituita-din-nou-in-regiunea-transnistreana",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797340372158-au8hg9t6vpm.jpg",
-    "data": "2026-12-15T13:22:05Z"
-  },
-  {
-    "titlu": "Fotbalistul moldovean Mihail Gherasimencov s-a calificat în finala MLS Cup",
-    "rezumat": "Internaționalul moldovean Mihail Gherasimencov a reușit o performanță notabilă. Acesta va evolua în marea finală a Cupei MLS.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/mihail-din-balti-moldoveanul-care-va-juca-in-finala-mls-cup.html",
-    "imagine": "https://www.sport.ro/img/2026/12/15/131449/gherasimencov-muller-gettyimages-2304443739.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C577%2C0%2C0&w=1280",
-    "data": "2026-12-15T13:22:05Z"
-  },
-  {
-    "titlu": "Ghiduri de călătorie pentru Australia și Pacific lansate de BBC",
-    "rezumat": "Platforma BBC Travel oferă publicului cele mai recente articole și ghiduri turistice. Aceste materiale sunt dedicate destinațiilor din Australia și regiunea Pacificului.",
-    "sursa": "BBC News",
-    "regiune": "INT",
-    "link": "https://www.bbc.com/travel/destinations/australia-and-pacific",
-    "imagine": "https://ichef.bbci.co.uk/images/ic/raw/p0pk35zn.jpg",
-    "data": "2026-12-15T13:22:05Z"
-  },
-  {
-    "titlu": "Cercetătorii italieni au creat un robot-câine pentru zone de dezastru",
-    "rezumat": "Institutul de Tehnologie din Italia dezvoltă robotul Kyon, conceput să acționeze în medii periculoase. Acesta poate naviga pe terenuri dificile și transporta provizii.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/15/meet-the-italian-robot-dog-with-two-arms-built-for-disaster-zones",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/51/49/1200x675_cmsv2_ff169c31-8a64-5840-a0e4-952b82905026-10035149.jpg",
-    "data": "2026-12-15T13:22:05Z"
-  },
-  {
-    "titlu": "Cristina Neagu va fi inclusă în Hall of Fame-ul European",
-    "rezumat": "Cea mai bună handbalistă a lumii de patru ori, Cristina Neagu, va intra în Hall of Fame-ul EHF. Anunțul a fost făcut oficial de Federația Română de Handbal.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/cristina-neagu-de-patru-ori-cea-mai-buna-handbalista-a-lumii-va-intra-in-ehf-hall-of-fame",
-    "imagine": "https://www.datocms-assets.com/43475/1797339918-cristina-neagu.jpeg?auto=format&fit=max&w=1200",
-    "data": "2026-12-15T13:22:05Z"
   }
 ]
