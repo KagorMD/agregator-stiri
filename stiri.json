@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Accident grav în Oradea: o fetiță de 6 ani este în comă",
+    "rezumat": "O fetiță de 6 ani și învățătoarea ei au fost lovite de o mașină pe o trecere de pietoni din Oradea. La volan se afla un șofer de 19 ani, iar autoritățile au deschis o anchetă.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/accident/oradea-fetita-coma-slovita-trecere-pietoni-2054214",
+    "imagine": "https://s2.ziareromania.ro/?mmid=f586156b34318d16a8",
+    "data": "2026-12-17T09:12:36Z"
+  },
+  {
+    "titlu": "Senatul din Filipine a votat punerea sub acuzare a vicepreședintei",
+    "rezumat": "Forțele de securitate din Manila au fost plasate în alertă maximă înaintea votului istoric. Decizia a generat proteste de amploare atât din partea susținătorilor, cât și a opozanților.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/southeast-asia/philippines-sara-duterte-impeached-guilty-verdict-b3104341.html",
+    "imagine": "https://static.independent.co.uk/2026/12/17/09/download..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-17T09:12:36Z"
+  },
+  {
+    "titlu": "Sportivul moldovean Renat Stavarachi, argint la karate în Italia",
+    "rezumat": "Reprezentantul Republicii Moldova a obținut medalia de argint la turneul internațional din Italia. Acesta s-a remarcat la categoria juniori, proba de kumite.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/moldoveanul-renat-stavarachi-a-cucerit-medalia-de-argint-la-turneul-international-de-karate-din-italia",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/renat-scaled.jpg",
+    "data": "2026-12-17T09:12:36Z"
+  },
+  {
+    "titlu": "Sorin Grindeanu propune indexarea alocațiilor cu rata inflației în 2027",
+    "rezumat": "Liderul PSD i-a cerut premierului ajustarea alocațiilor pentru copii în funcție de inflația estimată la 7,3%. Măsura ar urma să fie inclusă în viitorul buget.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/politic/grindeanu-cere-indexarea-alocatiilor-cu-rata-inflatiei-de-73-in-bugetul-pe-2027-675901.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F17%2F675901%2Ffotojet-30-8b07b9ea.jpg&w=1200&h=630&c=1",
+    "data": "2026-12-17T09:12:36Z"
+  },
+  {
+    "titlu": "Tensiuni majore în Parlament pe fondul reformei administrativ-teritoriale",
+    "rezumat": "Opoziția a blocat tribuna principală a Parlamentului în semn de protest față de noua reformă. Deputații nemulțumiți acuză guvernarea că pune în pericol dezvoltarea satelor.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/politic/tensiuni-la-sedinta-parlamentului-opozitia-a-blocat-tribuna-si-protesteaza-impotriva-reformei-administrativ-teritoriale-video---2774361.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/17/1797497800-d3eb91f6-cd5e-40d1-affe-fda911d62251.webp",
+    "data": "2026-12-17T09:12:36Z"
+  },
+  {
+    "titlu": "Autocamion cu grinzi metalice răsturnat în raionul Rezina",
+    "rezumat": "Un accident rutier a avut loc în apropierea localității Tahnăuți, după ce un camion s-a răsturnat. Șoferul a fost scos dintre fiare de echipele de intervenție și transportat la spital.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92894/un-autocamion-incarcat-cu-grinzi-metalice-s-a-rasturnat-in-raionul-rezina-soferul-a-fost-descarcerat",
+    "imagine": "https://storage.moldova1.md/images/340bf345-7445-40f7-9162-f56c68b91951.jpg",
+    "data": "2026-12-17T09:12:36Z"
+  },
+  {
+    "titlu": "Proteste și scandări în Parlament la legea privind amalgamarea",
+    "rezumat": "Ședința legislativului din Republica Moldova a fost marcată de momente tensionate și strigăte de „Rușine!”. Opoziția s-a opus vehement proiectului privind comasarea localităților.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/parlamentul-fierbe-opozitia-scandeaza-rusine-din-cauza-legii-amalgamarii-localitatilor",
+    "imagine": "https://bani.md/wp-content/uploads/2026/12/protest.jpg",
+    "data": "2026-12-17T09:12:36Z"
+  },
+  {
+    "titlu": "Natalia Mogol respinge acuzațiile privind drepturile de autor",
+    "rezumat": "Șefa interimară a AGEPI neagă orice implicare în blocarea fondurilor cuvenite titularilor de drepturi. Aceasta a respins pretențiile financiare formulate de mai multe asociații.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/natalia-mogol-respinge-acuzatiile-privind-prejudicierea-titularilor-de-drepturi-de-autor",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797498250230-zi93r1hmev.jpg",
+    "data": "2026-12-17T09:12:36Z"
+  },
+  {
+    "titlu": "Linia de mare viteză Madrid-Andaluzia a fost redeschidă parțial",
+    "rezumat": "Traficul feroviar a fost reluat după accidentul recent de la Urda, funcționând momentan la o capacitate redusă. Restul trenurilor vor reveni treptat pe traseu în următoarele luni.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/17/madrid-andalusia-high-speed-line-resumes-after-urda-crash-with-60-of-trains",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/85/29/1200x675_cmsv2_2768879c-8b34-508a-ad36-509c31a9cd4b-10038529.jpg",
+    "data": "2026-12-17T09:12:36Z"
+  },
+  {
+    "titlu": "GapMinder investește 3,5 milioane de dolari în startup-ul Prepia",
+    "rezumat": "Fondul regional de capital de risk conduce o rundă de finanțare pentru platforma educațională din Serbia. Aceasta oferă sprijin digital candidaților care se pregătesc pentru examene.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/gapminder-conduce-o-runda-de-3-5-mil-dolari-in-startup-ul-srabesc-de-edtech-prepia-care-ofera-candidatilor-la-examene-tutori-personalizati-bazati-pe-ai",
+    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39581/image-39581-760x400-00-65.jpg?v=1797498525",
+    "data": "2026-12-17T09:12:36Z"
+  },
+  {
+    "titlu": "Angajații CNAIR amenință cu greva generală de Sărbători",
+    "rezumat": "Lucrătorii de la drumuri iau în calcul oprirea activității în perioada Crăciunului și a Revelionului. Această acțiune ar putea afecta grav operațiunile de deszăpezire a șoselelor din țară.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/drumarii-au-intrat-in-greva-in-toata-tara-deszapezirea-soselelor-in-pericol-in-pragul-sarbatorilor-de-iarna-21092955",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/whatsapp-image-2026-12-17-at-10-55-56.jpeg",
+    "data": "2026-12-17T09:12:36Z"
+  },
+  {
+    "titlu": "Ultimele știri despre subiectul medicilor decedați în Vietnam",
+    "rezumat": "Portalul de știri oferă actualizări și reportaje detaliate despre evenimentele recente din Vietnam. Utilizatorii pot urmări transmisiuni live și analize pe această temă.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/cautare/medici-morti-vietnam",
+    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
+    "data": "2026-12-17T09:12:36Z"
+  },
+  {
     "titlu": "Interesul europenilor pentru călătorii crește, în special pentru escapade scurte",
     "rezumat": "Un sondaj recent arată o dorință tot mai mare a europenilor de a călători în 2027. Turiștii britanici sunt în fruntea listei pentru sejururile scurte.",
     "sursa": "Euronews Business",
@@ -6190,113 +6298,5 @@
     "link": "https://realitatea.md/doar-11-dintre-adaposturile-din-moldova-corespund-cerintelor-tehnice-cat-de-pregatite-sunt-in-caz-de-criza",
     "imagine": "https://realitatea.md/wp-content/uploads/2026/11/cover-adapost.jpg",
     "data": "2026-12-16T15:22:10Z"
-  },
-  {
-    "titlu": "Bătaie pe Autostrada A3 în urma unei neînțelegeri în trafic",
-    "rezumat": "Doi șoferi s-au luat la bătaie chiar pe autostrada București-Ploiești după o manevră controversată. Conflictul a fost surprins integral de camera de bord a unui alt participant la trafic.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/o-banala-neintelegere-in-trafic-a-degenerat-intr-o-2579670.html",
-    "imagine": "https://cdn.adh.reperio.news/image-e/eb1e5a9b-fe3c-4c44-af1d-c2df6770a106/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-16T15:22:10Z"
-  },
-  {
-    "titlu": "Evoluția salariului minim până în 2027",
-    "rezumat": "Articolul analizează perspectivele și modificările așteptate privind nivelul salariului minim în România pentru anii următori. Sunt prezentate informații de actualitate pentru angajați și angajatori.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/cautare/salariu-minim-2027",
-    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
-    "data": "2026-12-16T15:22:10Z"
-  },
-  {
-    "titlu": "Curriculum nou pentru rezidenții medicali din seria noiembrie 2026",
-    "rezumat": "Ministerul a oficializat noile programe de pregătire pentru 11 specialități medicale, inclusiv Neurochirurgie și Oftalmologie. Rezidenții vizați pot descărca deja noile documente curriculare.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/oficial-rezidentii-din-seria-noiembrie-2026-vor-urma-curriculumuri-noi-in-11-specialitati-medicale-printre-care-chirurgie-generala-neurochirurgie-pneumologie-oftalmologie-descarca-programele-de",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2024/12/dreamstime_m_48993884.jpg",
-    "data": "2026-12-16T15:22:10Z"
-  },
-  {
-    "titlu": "Regizorul rus Andrei Zviaghințev a primit cetățenia Republicii Moldova",
-    "rezumat": "Președinta Maia Sandu i-a acordat cetățenia Republicii Moldova cineastului rus Andrei Zviaghințev. Șefa statului a subliniat că acesta va putea crea liber într-o țară care îi apreciază valoarea.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/0f23a39ee8e45bbb/maia-sandu-i-a-oferit-cetatenia-unui-celebru-regizor-rus-premiat-la-cannes-si-declarat-agent-strain-de-moscova-moldova-m-a-primit-impreuna-cu-familia-mea.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261216161252/2c521181fd6a97fa902d9e6e6d665e5ebc4797743cbf2cfea83fc216d37c31cf.jpg",
-    "data": "2026-12-16T15:12:28Z"
-  },
-  {
-    "titlu": "BNS acționează Guvernul în justiție pe tema salariului minim",
-    "rezumat": "Blocul Național Sindical a formulat o plângere prealabilă împotriva Executivului. Organizația solicită respectarea imediată a obligațiilor legale privind stabilirea salariului minim.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/plangere-impotriva-guvernului-pe-tema-salariului-minim-din-2027-bns-cere-indeplinirea-de-indata-a-obligatiei-legale-23860961",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2025/08/pexels-jakubzerdzicki-27641079-1-scaled-e1797430369494.jpg",
-    "data": "2026-12-16T15:12:28Z"
-  },
-  {
-    "titlu": "Contingentul de lucrători străini din România ar putea scădea",
-    "rezumat": "Numărul muncitorilor din afara Uniunii Europene admiși pe piața muncii din România anul viitor a fost stabilit la 80.000. Această cifră este în scădere față de plafonul de 90.000 înregistrat în acest an.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/economie/contingentul-de-lucratori-straini-pentru-2027-ar-urma-sa-scada-la-80-000-de-persoane-in-ce-conditii-ar-putea-fi-suplimentat-4082691",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMCUyRjIzJTJGMjQwMjY3NV8yNDAy/Njc1X011bmNpdG9yaS1zdHJhaW5pLWlu/LVJvbWFuaWFfLUZvdG8tR2V0dHktSW1h/Z2VzLmpwZyZ3PTEyMDAmaD02MzAmemM9/MSZoYXNoPWIzMDYyYjhjNWU0MmQ3YWE4MmEzOWE4MTI4MzczNzE1.thumb.jpg",
-    "data": "2026-12-16T15:12:28Z"
-  },
-  {
-    "titlu": "Mihai Rotaru a făcut dezvăluiri despre bugetul Universității Craiova",
-    "rezumat": "Finanțatorul oltenilor a vorbit deschis despre sumele investite la club. Potrivit declarațiilor sale, echipa dispune de resurse financiare importante pentru obiectivele sale.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-intern/a-vazut-bugetul-universitatii-craiova-si-nu-s-a-ferit-de-cuvinte-poate-ajunge-in-champions-league.html",
-    "imagine": "https://www.sport.ro/img/2025/12/10/181614/mihai-rotaru-1.png?fm=jpg&q=80&fit=crop&crop=1200%2C674%2C0%2C0&w=1280",
-    "data": "2026-12-16T15:12:28Z"
-  },
-  {
-    "titlu": "Marea Britanie investighează scurgerea unui raport despre relația Trump-Putin",
-    "rezumat": "Guvernul britanic a deschis o anchetă oficială după publicarea unor fragmente dintr-un raport diplomatic secret. Documentul viza legătura dintre liderul de la Casa Albă și cel de la Kremlin.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92845/londra-ancheteaza-divulgarea-unui-raport-diplomatic-confidential-privind-relatia-dintre-trump-si-putin",
-    "imagine": "https://storage.moldova1.md/images/794611ac-1b27-4b8d-a39d-36f49df5b5f7.jpg",
-    "data": "2026-12-16T15:12:28Z"
-  },
-  {
-    "titlu": "Curtea Supremă preia contestația lui Trump în procesul Carroll",
-    "rezumat": "Instanța supremă din SUA a acceptat solicitarea Departamentului de Justiție în cazul verdictului de 83 de milioane de dolari. Totuși, judecătorii au lăsat deocamdată de oparte chestiunea imunității prezidențiale.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/supreme-court-trump-carroll-defamation-appeal-121626",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/usa-supreme-court.jpg",
-    "data": "2026-12-16T15:12:28Z"
-  },
-  {
-    "titlu": "Cele mai căutate universități de absolvenții de liceu în 2026",
-    "rezumat": "Aproape șapte din zece absolvenți de liceu au ales să studieze la universitățile din țară. Cele mai solicitate instituții de învățământ superior au fost ASEM, USMF și UTM.",
-    "sursa": "Diez.md",
-    "regiune": "MD",
-    "link": "https://diez.md/2026/12/16/asem-usmf-si-utm-in-topul-celor-mai-solicitate-institutii-la-admiterea-din-2026-care-au-fost-cele-mai-populare-specialitati",
-    "imagine": "https://diez.md/wp-content/uploads/2026/06/studenti-1536x864-2.jpg",
-    "data": "2026-12-16T15:12:28Z"
-  },
-  {
-    "titlu": "Cum s-a schimbat cota de piață a fotbaliștilor din Superligă",
-    "rezumat": "Platforma Transfermarkt a publicat actualizările privind cotele de piață ale jucătorilor din campionatul intern. Analiza arată cine sunt fotbaliștii a căror valoare a crescut sau a scăzut cel mai mult.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/kto-bolise-vseh-pribavil-i-poterial-v-ce",
-    "imagine": "https://moldfootball.com/upfiles/info_line/c12248194e30fa6520e0d40ab36be97323355192.png",
-    "data": "2026-12-16T15:12:28Z"
-  },
-  {
-    "titlu": "Claudiu Năsui a discutat cu reprezentanții KfW despre finanțarea IMM-urilor",
-    "rezumat": "Oficialii au analizat oportunitățile de extindere a fondurilor destinate întreprinderilor mici și mijlocii. Discuțiile s-au concentrat pe sprijinul financiar acordat mediului de afaceri.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/claudiu-nasui-a-discutat-cu-kfw-despre-extinderea-finantarii-pentru-immuri",
-    "imagine": "https://www.ziarulnational.md/getimages/1024x1024x2/large/6b229d687c654_339275432_1630142930835066_4288133290138656390_n.webp",
-    "data": "2026-12-16T15:12:28Z"
   }
 ]
