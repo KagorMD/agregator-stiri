@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Newsweek dă în judecată OpenAI pentru încălcarea drepturilor de autor",
+    "rezumat": "Publicația Newsweek s-a alăturat valului de procese intentate împotriva OpenAI. Compania este acuzată că a folosit articole protejate pentru a antrena modelele de inteligență artificială.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP10050512031-1797539732.jpg?resize=1920%2C1440",
+    "data": "2026-12-17T22:02:11Z"
+  },
+  {
+    "titlu": "Consiliul Municipal New York a aprobat o lege pentru rețelele de livrare",
+    "rezumat": "Proiectul de lege a fost adoptat cu o largă majoritate și a fost trimis primarului spre promulgare sau veto. Măsura vizează activitatea gigantului Amazon și modul în care își organizează livrările.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/nyc-council-passes-delivery-protection-act-amazon-121726",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2297099072.jpg",
+    "data": "2026-12-17T22:02:11Z"
+  },
+  {
+    "titlu": "Actualizări economice și financiare de ultimă oră pe Bursa.ro",
+    "rezumat": "Platforma ofera informații actualizate în timp real din domenii precum economia, finanțele, politica și tehnologia. Cititorii au acces la relatări riguroase și la o revistă a presei actualizată constant.",
+    "sursa": "Bursa.ro",
+    "regiune": "RO",
+    "link": "https://www.bursa.ro/ziar/2026-12-18",
+    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
+    "data": "2026-12-17T22:02:11Z"
+  },
+  {
+    "titlu": "Universitatea Craiova a fost învinsă de FC Copenhaga în Conference League",
+    "rezumat": "Gruparea din Bănie a pierdut meciul de pe teren propriu cu scorul de 0-3 în fața danezilor. În ciuda acestui eșec în ultima etapă, echipa merge mai departe în faza următoare a competiției.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/conference-league-universitatea-craiova-fc-copenhaga-0-3-campioana-merge-in-play-off-1922405817262026122323064643",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23064643/1/conference-league.jpg?width=640",
+    "data": "2026-12-17T22:02:11Z"
+  },
+  {
+    "titlu": "Google adaugă un nou mediu pentru rularea aplicațiilor Linux",
+    "rezumat": "Noua funcție le permite utilizatorilor să ruleze aplicații Linux direct pe dispozitive alături de cele de Android. Sistemul oferă o integrare nativă cu ferestrele desktop și aplicația de fișiere.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-17T22:02:11Z"
+  },
+  {
+    "titlu": "Universitatea Craiova își află adversarii din play-off-ul Conference League",
+    "rezumat": "Gruparea olteană cunoaște acum posibilele echipe împotriva cărora va joca în continuare. Calificarea în play-off aduce noi provocări europene pentru echipa românească.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/conference-league/universitatea-craiova-isi-cunoaste-adversarele-in-conference-league-meci-de-foc-in-play-off.html",
+    "imagine": "https://www.sport.ro/img/2026/12/17/215341/universitatea-craiova-fc-copenhaga-uefa-conference-league-17122026-3.jpg?fm=jpg&q=80&fit=crop&crop=6571%2C3697%2C0%2C308&w=1280",
+    "data": "2026-12-17T22:02:11Z"
+  },
+  {
     "titlu": "Rata migrației în SUA a atins cel mai scăzut nivel din ultimele șapte decenii",
     "rezumat": "Analiștii avertizează asupra riscurilor pe termen lung pentru piața muncii din SUA. Scăderea istorică a migrației vine pe fondul măsurilor stricte de deportare.",
     "sursa": "Al Jazeera",
@@ -6243,60 +6297,6 @@
     "regiune": "MD",
     "link": "https://bani.md/bugetul-guvernului-risca-sa-puna-gaz-pe-focul-scumpirilor-avertismentul-bancii-nationale",
     "imagine": "https://bani.md/wp-content/uploads/2022/05/scumpiri.png",
-    "data": "2026-12-17T11:02:11Z"
-  },
-  {
-    "titlu": "India vede oportunități majore pentru exporturile UE pe piața sa",
-    "rezumat": "Ministrul indian al Comerțului a declarat că populația tânără și puterea de cumpărare în creștere transformă India într-o piață ideală pentru produsele europene. Această deschidere vine în urma acordului comercial semnat recent.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/17/eu-will-struggle-to-compete-on-cars-indias-trade-minister-says",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/85/74/1200x675_cmsv2_93cab185-c556-5c3a-b88a-32ce78e5b31e-10038574.jpg",
-    "data": "2026-12-17T11:02:11Z"
-  },
-  {
-    "titlu": "Nicușor Dan a abordat problema creșterilor salariale la Bruxelles",
-    "rezumat": "Președintele Nicușor Dan a discutat la Bruxelles despre solicitările salariale ale angajaților. Declorările au fost făcute în contextul negocierilor actuale pentru bugetul de stat.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/ce-se-intampla-cu-majorarile-salariale-in-2027-ce-spune-nicusor-dan-21093072",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/nicusor-dan1-e1796642409902.jpg",
-    "data": "2026-12-17T11:02:11Z"
-  },
-  {
-    "titlu": "Parchetul European a percheziționat sediul partidului Vox din Spania",
-    "rezumat": "Procurorii europeni au efectuat percheziții la sediul formațiunii Vox din Madrid. Investigația vizează posibile fraude cu fonduri europene și deturnare de fonduri publice.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/ue-oficiul-laurei-k%C3%B6vesi-perchezitioneaza-birourile-extremei-drepte-spaniole-vox-intr-o-ancheta-de-frauda-cu-bani-europeni/33922626.html",
-    "imagine": "https://gdb.rferl.org/C795C8B4-F910-49A9-9218-E315AB750652.jpg",
-    "data": "2026-12-17T11:02:11Z"
-  },
-  {
-    "titlu": "Reacția impresarului după oferta uriașă pentru Ricardo Pădurariu",
-    "rezumat": "Agentul fotbalistului Ricardo Pădurariu a confirmat interesul din partea unui club important pentru un transfer estimat la 7 milioane de euro. Jucătorul este urmărit de echipe de top din străinătate.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/agentul-lui-ricardo-padurariu-a-rupt-tacerea-despre-oferta-de-7-milioane-de-euro-este-un-club-foarte-mare.html",
-    "imagine": "https://www.sport.ro/img/2026/11/07/094341/ricardo-padurariu.jpg?fm=jpg&q=80&fit=crop&crop=7033%2C3950%2C0%2C137&w=1280",
-    "data": "2026-12-17T11:02:11Z"
-  },
-  {
-    "titlu": "Avertisment pentru investitorii bursieri în fața riscurilor majore din 2027",
-    "rezumat": "Analiștii financiari avertizează asupra riscurilor ridicate de la bursă din cauza evaluărilor mari și a randamentelor obligațiunilor. O atenție deosebită este acordată expunerii excesive pe sectorul inteligenței artificiale.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/stock-market-crash-risks-looming-sp500-interest-rates-ai-trade-2026-12",
-    "imagine": "https://i.insider.com/6b22a69b64802c1a540651ae?width=1200&format=jpeg",
-    "data": "2026-12-17T11:02:11Z"
-  },
-  {
-    "titlu": "Radiografia politică a liderilor locali: Cazul lui Marilen Pirtea",
-    "rezumat": "Un nou profil din seria dedicată șefilor filialelor partidului analizează parcursul lui Marilen Pirtea. Acesta este rectorul Universității de Vest din Timișoara și parlamentar PNL aflat la al treilea mandat.",
-    "sursa": "Context.ro",
-    "regiune": "RO",
-    "link": "https://context.ro/experiment-jurnalistic-comunitatea-context-ro-documenteaza-cine-sunt-sefii-locali-ai-partidelor-profil-de-politician-marilen-gabriel-pirtea-seful-pnl-timis",
-    "imagine": "https://context.ro/wp-content/uploads/2026/12/ID281442-INQUAM-PHOTOS-CORNEL-PUTAN.jpg",
     "data": "2026-12-17T11:02:11Z"
   }
 ]
