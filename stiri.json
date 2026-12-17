@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Netflix va transmite Campionatul Mondial de Fotbal din 2030 și 2034",
+    "rezumat": "Platforma de streaming a obținut drepturile exclusive de difuzare în limba engleză și spaniolă în SUA pentru turneele finale din 2030 și 2034.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&strip=all&crop=0%2C11.965358362453%2C100%2C76.069283275094&w=1200",
+    "data": "2026-12-17T23:22:12Z"
+  },
+  {
+    "titlu": "Howard Lutnick, audiat în Senat privind controalele la exportul de cipuri",
+    "rezumat": "Secretarul Comerțului din SUA și-a apărut gestionarea controalelor privind exportul de cipuri către Nvidia în fața legislatorilor americani.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/howard-lutnick-senate-hearing-reactions-nvidia-china-smart-people-say-2026-12",
+    "imagine": "https://i.insider.com/6b244e13b3ef25437ed25749?width=1200&format=jpeg",
+    "data": "2026-12-17T23:22:12Z"
+  },
+  {
     "titlu": "Tudor Băluță, după eșecul cu Copenhaga: „Puteam mai mult”",
     "rezumat": "Mijlocașul Universității Craiova consideră că detaliile au făcut diferența în meciul pierdut cu FC Copenhaga, scor 0-3. Jucătorul speră ca echipa să învețe din această înfrângere și să affronteze play-off-ul cu mai multă încredere.",
     "sursa": "News.ro",
@@ -6279,24 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.mediafax.ro/meteo/vortexul-polar-da-semne-de-slabire-iarna-ar-putea-lua-o-alta-turnura-in-europa-ce-inseamna-pentru-romania-23861519",
     "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8098238-mediafax_foto-alexandru_dobre-scaled.jpg",
-    "data": "2026-12-17T11:22:28Z"
-  },
-  {
-    "titlu": "Percheziții la vama Sculeni într-un dosar de corupție",
-    "rezumat": "Mai mulți funcționari vamali și transportatori sunt vizați de anchetatori. Persoanele în cauză sunt cercetate pentru pretinse fapte de corupție.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/17/perchezitii-la-postul-vamal-sculeni-functionari-si-transportatori-cercetati-pentru-pretinse-fapte-de-coruptie/314630",
-    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F17%2Fd9b2513a-3e04-459b-92b4-951a8b76e3fb_sculeni2.webp&width=1200&height=630",
-    "data": "2026-12-17T11:22:28Z"
-  },
-  {
-    "titlu": "Ședință importantă a Consiliului Superior al Procurorilor",
-    "rezumat": "Membrii CSP s-au reunit pentru a analiza raportul de evaluare a procuroarei Lilia Pacișina. De asemenea, pe agendă s-au aflat mai multe contestații depuse împotriva unor decizii disciplinare.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/5f8c450f62ef585a/video-sedinta-la-csp-noua-contestatii-disciplinare-si-un-raport-de-evaluare-examinate-de-plen-deciziile-aprobate.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261217081212/a8ed5c8075f102cca31c3f1bd75322e3beb31826cfdae4819dabbe4d5037cedc.jpg",
     "data": "2026-12-17T11:22:28Z"
   }
 ]
