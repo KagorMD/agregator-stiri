@@ -1,20 +1,83 @@
 [
   {
+    "titlu": "Secretul succesului pentru startup-ul de video bazat pe inteligență artificială",
+    "rezumat": "Co-fondatorul Higgsfield explică factorii care determină creșterea rapidă a companiei. Startup-ul mizează pe strategii inovatoare pentru a rămâne în fața concurenței pe piața video generată de AI.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/01/Higgsfield-AI-generated-image-of-woman-with-lightening-eyes.png?resize=1200,760",
+    "data": "2026-12-17T05:12:46Z"
+  },
+  {
+    "titlu": "Fost pușcaș marin extrădat în SUA pentru antrenarea unor piloți chinezi",
+    "rezumat": "Daniel Duggan a fost transferat în Statele Unite, după ce a contestat timp de patru ani extrădarea în Australia. El se confruntă cu acuzații legate de instruirea unor piloți militari din China.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261217__E2R86ZQ__v1__HighRes__FilesAustraliaUsChinaDefence-1797472741.jpg?resize=1920%2C1440",
+    "data": "2026-12-17T05:12:46Z"
+  },
+  {
+    "titlu": "Mărturii despre primele zile ale Revoluției din 1989",
+    "rezumat": "Istoricii Stelian Tănase și Adrian Cioroianu au analizat evenimentele de la începutul Revoluției române. Ei au subliniat că Nicolae Ceaușescu era conștient de tensiunile din acea perioadă.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/istoricii-stelian-tanase-si-adrian-cioroianu-despre-primele-zile-ale-revolutiei-din-89-ceausescu-stia-ca-o-sa-urmeze-ceva-4083367",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE3JTJGMzEzMjQzMl8zMTMy/NDMyX3Jldm9sdXRpZS5wbmcmdz0xMjAw/Jmg9NjMwJnpjPTEmaGFzaD02N2VmMmFm/N2FlNWFhN2Y0NDVjMjYyZDVjY2NiZjI3Zg==.thumb.jpg",
+    "data": "2026-12-17T05:12:46Z"
+  },
+  {
+    "titlu": "Vreme mohorâtă de iarnă cu ploi slabe și temperaturi de cel mult 5 grade",
+    "rezumat": "Meteorologii anunță o zi de iarnă cu cer acoperit și precipitații slabe în prima parte a intervalului. Temperaturile maxime se vor menține pozitive, atingând cel mult 5 grade Celsius.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/7642012b508cb817/zi-mohorata-de-iarna-meteorologii-anunta-ploi-slabe-si-cel-mult-cinci-grade.html",
+    "imagine": "https://media.unimedia.info/unimedia/20230724190756/97e3f6d7799e676faa3c53a3e06356969eda72d181ae2d687036d5ae9a4d78da.jpg",
+    "data": "2026-12-17T05:12:46Z"
+  },
+  {
+    "titlu": "Adolescent identificat după ce a generat imagini false cu o rafinărie din Ploiești",
+    "rezumat": "Un minor a fost identificat de autorități după ce a folosit inteligența artificială pentru a crea imagini false. Fotografiile înfățișau în mod nerealist o rafinărie lovită din Ploiești.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/un-adolescent-a-creat-cu-ai-imagini-false-cu-o-rafinarie-din-ploiesti-lovita",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/04/rafinarie-1.jpg",
+    "data": "2026-12-17T05:12:46Z"
+  },
+  {
+    "titlu": "O nouă operă semnată de Banksy a apărut în Țara Galilor",
+    "rezumat": "Celebrul artist de graffiti Banksy a dezvăluit o nouă pictură murală în orașul Newport. Noua lucrare a fost realizată pe peretele exterior al unui magazin local.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/cultura-media/un-mural-al-lui-banksy-a-aparut-in-newport-pe-peretele-lateral-al-unui-magazin-de-tigari-electronice-1922400417452026120723061144",
+    "imagine": "https://i0.1616.ro/media/2/2701/33658/23061144/1/the-office-party.jpg?width=640",
+    "data": "2026-12-17T05:12:46Z"
+  },
+  {
+    "titlu": "Schimb de prizonieri între Ucraina și Rusia, mediat în Belarus",
+    "rezumat": "Ucraina și Rusia au efectuat un schimb de sute de prizonieri pe teritoriul Belarusului. Operațiunea s-a desfășurat sub supravegherea unor emisari americani.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/ucraina-si-rusia-au-schimbat-sute-de-prizonieri-in-belarus-sub-supravegherea-emisarilor-americani",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b2360ec370c1_prizonieri-razboi-ucraina-rusia.webp",
+    "data": "2026-12-17T05:12:46Z"
+  },
+  {
+    "titlu": "ASUS lansează în Europa un laptop de 16 inch cu autonomie de 30 de ore",
+    "rezumat": "Noul model ASUS Vivobook S16 promite o autonomie impresionantă de până la 30 de ore. Dispozitivul este disponibil pe piața europeană cu prețuri începând de la 549 de euro.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/asus-aduce-in-europa-un-laptop-de-16-inchi-care-promite-pana-la-30-de-ore-de-autonomie-noul-vivobook-s16-are-preturi-care-pornesc-de-la-549-de-euro",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/ASUS_Vivobook_S16.jpg",
+    "data": "2026-12-17T05:12:46Z"
+  },
+  {
     "titlu": "Coreea de Sud lansează un asistent AI gratuit pentru toți cetățenii",
     "rezumat": "Guvernul din Coreea de Sud oferă populației acces gratuit la agenți inteligenți capabili să efectueze apeluri și să rezerve bilete de tren. Această inițiativă reprezintă o alternativă locală la platforme populare precum ChatGPT.",
     "sursa": "Al Jazeera",
     "regiune": "INT",
     "link": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt",
     "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-14T063709Z_1191508449_RC2H7PAH2M0H_RTRMADP_3_SOUTHKOREA-AI-1797478088.jpg?resize=1920%2C1440",
-    "data": "2026-12-17T05:02:10Z"
-  },
-  {
-    "titlu": "Sondaj în Rusia privind posibila utilizare a armelor nucleare în Ucraina",
-    "rezumat": "Principalul institut de sondare din Rusia, controlat de stat, a început să chestioneze cetățenii despre eventuala folosire a armamentului nuclear împotriva Ucrainei. Demersul reflectă noile tactici de evaluare a opiniei publice promovate de Kremlin.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/7c9f0911297e8846/rusii-intrebati-daca-sunt-de-acord-cu-folosirea-armelor-nucleare-impotriva-ucrainei-ce-urmareste-kremlinul.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261216201228/a7f07644e4dd742d8b3b25b895ccce4780accc77a3a735015672bc6fb54fa828.png",
     "data": "2026-12-17T05:02:10Z"
   },
   {
@@ -42,15 +105,6 @@
     "regiune": "INT",
     "link": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-",
     "imagine": "https://images.euronews.com/articles/stories/10/03/83/43/1200x675_cmsv2_f447dba3-7fc4-5545-ad74-441d9f314919-10038343.jpg",
-    "data": "2026-12-17T05:02:10Z"
-  },
-  {
-    "titlu": "Uniunea Europeană și India au semnat un nou acord de liber schimb",
-    "rezumat": "UE și India au încheiat un tratat comercial menit să deschidă o piață de aproape două miliarde de oameni. Înțelegerea urmărește reducerea dependenței economice față de Statele Unite și China.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/uniunea-europeana-si-india-au-semnat-un-acord-de-liber-schimb-1922404917582026120623061104",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23061104/1/narendra-modi.jpg?width=640",
     "data": "2026-12-17T05:02:10Z"
   },
   {
@@ -6244,59 +6298,5 @@
     "link": "https://stirileprotv.ro/stiri/actualitate/rutele-celor-doua-baloane-care-au-zburat-timp-de-mai-bine-de-patru-ore-deasupra-romaniei.html",
     "imagine": "https://stirileprotv.ro/img/2026/12/16/115123/infografic.jpg?fm=jpg&q=80&fit=crop&crop=782%2C438%2C0%2C107&watermark=og&w=1280",
     "data": "2026-12-16T12:02:23Z"
-  },
-  {
-    "titlu": "Noi descoperiri despre fenomenele ascunse din interiorul fulgerelor",
-    "rezumat": "Imagini rare surprinse în spectrul ultraviolet scot la iveală aspecte necunoscute până acum despre descărcările electrice. Aceste înregistrări schimbă înțelegerea actuală a modului în care se formează fulgerele.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/un-fenomen-necunoscut-pana-acum-schimba-ceea-ce-stim-despre-fulgere-ce-se-intampla-in-interiorul-descarcarilor-electrice",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/descoperire-fulgere.jpg",
-    "data": "2026-12-16T12:02:23Z"
-  },
-  {
-    "titlu": "Guvernul propune două variante pentru plata restanțelor magistraților",
-    "rezumat": "Ministerul Finanțelor vrea să achite cele 21 de miliarde de lei datorate sistemului judiciar fie eșalonat pe 15 ani cu dobândă, fie jumătate din sumă în patru ani, cu condiția renunțării la restul banilor.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/restante-magistrati/ministerul-finantelor-plata-21-miliarde-lei-intreaga-suma-partial-2054047",
-    "imagine": "https://s2.ziareromania.ro/?mmid=46a5d56b3fe9823d2d",
-    "data": "2026-12-16T12:02:23Z"
-  },
-  {
-    "titlu": "Premierul Indiei sosește la Bruxelles pentru un acord comercial",
-    "rezumat": "Narendra Modi a ajuns la Bruxelles pentru a semna un acord de liber schimb istoric între India și Uniunea Europeană. Oficialii descriu înțelegerea drept o oportunitate avantajoasă pentru ambele părți.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/16/former-indian-fm-eu-india-trade-deal-a-win-win-for-both-sides",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/68/98/1200x675_cmsv2_8bce178e-510d-5e43-b9b0-094a20ae3e74-10036898.jpg",
-    "data": "2026-12-16T12:02:23Z"
-  },
-  {
-    "titlu": "Lansarea apelului de finanțare pentru construcția de creșe",
-    "rezumat": "A fost lansat noul apel de proiecte destinat dezvoltării infrastructurii pentru creșe. Inițiativa oferă finanțări nerambursabile de până la 10 milioane de lei per proiect.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/lansat-apelul-pentru-crese-din-2027-proiectele-pot-primi-finantare-de-pana-la-10-milioane-de-lei",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x799x2/large/6b22656587bb7_0_DSC_0667-1647x_.webp",
-    "data": "2026-12-16T12:02:23Z"
-  },
-  {
-    "titlu": "România trimite specialiști în Serbia după explozia de la fabrică",
-    "rezumat": "Un echipaj format din 42 de specialiști români în intervenții CBRN a plecat spre Serbia pentru a evalua riscurile de contaminare. Misiunea vine în urma exploziei violente produse la o fabrică de așezări și materiale explozive.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/romania-trimite-42-de-specialisti-in-serbia-dupa-2579599.html",
-    "imagine": "https://cdn.adh.reperio.news/image-0/0459eda2-bb78-421b-85f8-46455b83a824/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-16T12:02:23Z"
-  },
-  {
-    "titlu": "România, lider european la rata deceselor în accidente feroviare",
-    "rezumat": "Conform datelor Eurostat, România ocupă primul loc în Uniunea Europeană la numărul de decese înregistrate pe căile ferate. În anul 2025, 71 de persoane și-au pierdut viața în astfel de incidente.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/romania-primul-loc-in-ue-rata-deceselor-in-accidente-feroviare-21092191",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/bilant-alarmant-pe-caile-ferate-din-romania-tara-se-afla-pe-primul-loc-in-uniunea-europeana-la-rata-deceselor-in-accidente-feroviare-71-de-persoane-au-decedat-in-2025-scaled.jpg",
-    "data": "2026-12-16T11:52:30Z"
   }
 ]
