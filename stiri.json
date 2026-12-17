@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Andy Burnham propune înlocuirea Camerei Lorzilor cu un senat ales",
+    "rezumat": "Premierul britanic Andy Burnham a anunțat un plan pe zece ani pentru descentralizarea puterii în Marea Britanie. Proiectul vizează transformarea Camerei Lorzilor într-un senat ales, care să reprezinte mai bine regiunile și comunitățile locale.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b23e412-1797514258.jpg?resize=1920%2C1440",
+    "data": "2026-12-17T14:52:22Z"
+  },
+  {
+    "titlu": "Indicii bursieri Nasdaq și S&P 500 cresc susținute de sectorul tech",
+    "rezumat": "Acțiunile companiilor din sectorul tehnologiei, precum Nvidia și Tesla, au impulsionat creșterea indicilor Nasdaq și S&P 500. Entuziasmul investitorilor vine în contextul așteptărilor privind raportul financiar al producătorului de cipuri Micron.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/nasdaq-jumps-second-day-nvidia-tesla-tech-rebound-121726",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2298121432.jpg",
+    "data": "2026-12-17T14:52:22Z"
+  },
+  {
+    "titlu": "Dennis Man, dificultăți în a-și păstra locul la PSV Eindhoven",
+    "rezumat": "După un sezon precedent în care a contribuit la câștigarea titlului în Eredivisie, Dennis Man primește mult mai puține șanse la PSV Eindhoven. Fotbalistul în vârstă de 28 de ani traversează o perioadă dificilă sub comanda lui Peter Bosz.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-extern/rasturnare-de-situatie-in-cazul-lui-dennis-man.html",
+    "imagine": "https://www.sport.ro/img/2026/12/17/142618/imago1080820194h.jpg?fm=jpg&q=80&fit=crop&crop=5906%2C3324%2C0%2C0&w=1280",
+    "data": "2026-12-17T14:52:22Z"
+  },
+  {
+    "titlu": "Vasile Tofan: Irigațiile pot spori semnificativ productivitatea agricolă",
+    "rezumat": "Expertul Vasile Tofan susține că modernizarea sistemelor de irigații este esențială pentru agricultură. Implementarea acestora ar putea duce la dublarea sau chiar triplarea randamentului producției agricole.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/vasile-tofan-irigatiile-pot-dubla-si-tripla-productivitatea-agricola",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b23ec2936e26_6b23e0619f40c_DSC_1602-2_0.webp",
+    "data": "2026-12-17T14:52:22Z"
+  },
+  {
+    "titlu": "Reforma constituțională a premierului britanic: Senatul va înlocui Camera Lorzilor",
+    "rezumat": "Premierul Andy Burnham a anunțat oficial planurile de a desființa Camera Lorzilor. În locul acesteia, urmează să fie creat un senat cu membri aleși, reprezentând diversitatea regională și națională a Marii Britanii.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/17/uk-pm-andy-burnham-plans-to-abolish-house-of-lords-for-elected-senate",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/92/17/1200x675_cmsv2_fe824d1d-19b1-570e-8055-5cad7ac73cbe-10039217.jpg",
+    "data": "2026-12-17T14:52:22Z"
+  },
+  {
+    "titlu": "Provocările adaptării la viața în mediul rural francez după 40 de ani",
+    "rezumat": "Un fost rezident olandez relatează experiența mutării sale în mediul rural francez după vârsta de 40 de ani. Deși viața aici reprezintă un vis împlinit, procesul de adaptare la noul stil de viață a fost unul complex.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/moving-to-french-countryside-adjustment-challenges-lifestyle-changes-2026-12",
+    "imagine": "https://i.insider.com/6b216a4d2c53415359496b96?width=1200&format=jpeg",
+    "data": "2026-12-17T14:52:22Z"
+  },
+  {
+    "titlu": "Planul Roșu de intervenție activat în Giurgiu după un accident grav",
+    "rezumat": "Autoritățile din Giurgiu au intervenit cu forțe sporite în urma unui accident rutier produs pe DJ 601. Evenimentul a implicat șapte victime, necesitând mobilizarea mai multor ambulanțe și autospeciale pentru descarcerare.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/plan-rosu-interventie/accident-giurgiu-2054322",
+    "imagine": "https://s2.ziareromania.ro/?mmid=f79b256b426c8f5747",
+    "data": "2026-12-17T14:52:22Z"
+  },
+  {
+    "titlu": "Nicușor Dan reconfirmă sprijinul României pentru parcursul european al Moldovei și Ucrainei",
+    "rezumat": "În cadrul Consiliului European de la Bruxelles, Nicușor Dan a reiterat susținerea fermă a României pentru aderarea Republicii Moldova și a Ucrainei la UE. Oficialul a salutat progresele înregistrate recent în negocierile pentru integrare.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/politic/nicusor-dan-reafirma-sprijinul-romaniei-pentru-aderarea-republicii-moldova-si-ucrainei-la-ue-o-noua-borna-in-parcursul-european-al-celor-doua-state---2774391.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/17/1797518818-afc21e33-2235-4be0-91cf-84817bdc42e1.webp",
+    "data": "2026-12-17T14:52:22Z"
+  },
+  {
+    "titlu": "Accident rutier grav lângă Bolintin-Deal: Plan Roșu activat",
+    "rezumat": "Șapte persoane au fost rănite într-un accident între două mașini pe DJ 601. Din cauza numărului mare de victime, autoritățile au declanșat Planul Roșu de Intervenție, o victimă fiind găsită în stare de inconștiență.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/giurgiu-sapte-raniti-in-urma-unui-accident-rutier-in-apropiere-de-bolintin-dealu-a-fost-activat-planul-rosu-de-interventie-1922403517002026121623063141",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23063141/1/giurgiu.jpg?width=640",
+    "data": "2026-12-17T14:52:22Z"
+  },
+  {
+    "titlu": "Tânăr prins după ce a alimentat fără să plătească și a condus sub influența drogurilor",
+    "rezumat": "Un tânăr de 18 ani din București a fost reținut după ce a fugit dintr-o benzinărie fără a achita contravaloarea combustibilului. Polițiștii au descoperit ulterior că acesta nu deținea permis de conducere și se afla sub influența substanțelor interzise.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/un-tanar-a-alimentat-masina-si-a-fugit-fara-sa-plateasca-in-bucuresti-ce-au-descoperit-politistii-dupa-o-urmarire-in-trafic.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/17/144026/vlcsnap-2026-12-17-16h39m36s159.png?fm=jpg&q=80&fit=crop&crop=1024%2C576%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-17T14:52:22Z"
+  },
+  {
+    "titlu": "Infrastructură: Încă 10 kilometri din Autostrada Bucureștiului A0 se deschid luni",
+    "rezumat": "CNAIR va deschide traficul rutier pe un nou tronson de 10 kilometri din Autostrada Bucureștiului (A0) pe data de 21 decembrie. Anunțul a fost făcut de directorul general al companiei, Cristian Pistol.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/autostrada-bucurestiului-a0-152_1006072.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/a0_pistol1.jpg",
+    "data": "2026-12-17T14:52:22Z"
+  },
+  {
     "titlu": "Congresul SUA încearcă publicarea dosarelor Epstein în plină opoziție a lui Trump",
     "rezumat": "Parlamentarii americani fac eforturi susținute pentru a obliga autoritățile să desecretizeze noi documente în cazul infractorului sexual Jeffrey Epstein. Inițiativa întâmpină însă opoziția vehementă a lui Donald Trump.",
     "sursa": "BBC News",
@@ -6199,104 +6298,5 @@
     "link": "https://www.businessinsider.com/amazon-nyc-delivery-protection-act-andy-jassy-zohran-mamdani-2026-12",
     "imagine": "https://i.insider.com/6b2335ad332880fa2c3ad64c?width=1200&format=jpeg",
     "data": "2026-12-17T02:32:24Z"
-  },
-  {
-    "titlu": "Pablo Hernández de Cos preia conducerea Băncii Centrale Europene",
-    "rezumat": "Fostul guvernator al Băncii Spaniei a fost numit oficial în fruntea BCE, urmând să o succeadă pe Christine Lagarde la conducerea instituției monetare europene.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/pablo-hernndez-de-cos-numit-oficial-la-conducerea-bce-in-locul-christinei-lagarde",
-    "imagine": "https://www.ziarulnational.md/getimages/860x570x2/large/6b2336bcc7f8b_pablo-hernandez-de-cos-afp1.webp",
-    "data": "2026-12-17T02:12:25Z"
-  },
-  {
-    "titlu": "Motivele pentru care medicii au evitat terapia hormonală de menopauză",
-    "rezumat": "Un studiu publicat în 2002 a determinat milioane de femei să renunțe la terapia de substituție hormonală, fiind asociată în mod eronat cu riscuri majore pentru sănătate timp de peste două decenii.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/de-ce-doctorii-refuza-femeilor-tratamentul-2579658.html",
-    "imagine": "https://cdn.adh.reperio.news/image-c/c1d738ac-ae5e-4045-97a7-e1f24a9398a1/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-17T02:12:25Z"
-  },
-  {
-    "titlu": "Fondul de investiții Ribbit Capital vrea să strângă 1,5 miliarde de dolari",
-    "rezumat": "Compania de capital de risc Ribbit Capital pregătește lansarea a trei noi fonduri de investiții. Fiecare dintre acestea are ca obiectiv atragerea sumei de 500 de milioane de dolari.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2018/09/fullsizeoutput_5.jpeg?resize=1200,1108",
-    "data": "2026-12-17T01:42:37Z"
-  },
-  {
-    "titlu": "Argentina suspendă alegerile primare din 2027",
-    "rezumat": "Decizia de suspendare a alegerilor primare ar putea să-i crească șansele de realegere președintelui Javier Milei. Criticii susțin că măsura îl va proteja de eventuale nemulțumiri majore înainte de scrutinul general din luna octombrie.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b23290fcf603-1797466383.jpg?resize=1200%2C675",
-    "data": "2026-12-17T01:42:37Z"
-  },
-  {
-    "titlu": "Google lansează primul său model avansat de securitate cibernetică",
-    "rezumat": "Google a prezentat un nou model de inteligență artificială dedicat securității cibernetice. Compania susține că tehnologia a fost deja folosită cu succes pentru descoperirea unor vulnerabilități critice.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024",
-    "data": "2026-12-17T01:32:22Z"
-  },
-  {
-    "titlu": "Tesla face primii pași pentru a lansa taxiuri autonome în California",
-    "rezumat": "Compania a depus o cerere pentru obținerea unei autorizații de testare fără șofer. Aceasta reprezintă a doua etapă dintr-un proces administrativ amplu pentru lansarea unui serviciu comercial de robotaxiuri în statul american.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/04/tesla-getty.jpg?resize=1200,801",
-    "data": "2026-12-17T01:22:08Z"
-  },
-  {
-    "titlu": "Ce salarii va oferi SpaceX la noul centru de date din Texas",
-    "rezumat": "SpaceX a făcut publice estimările salariale pentru angajații cu ora și cu salariu fix. Proiectul face parte dintr-o investiție masivă de 24 de miliarde de dolari într-un centru de date pentru inteligență artificială în Starbase.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/spacex-pay-workers-ai-data-center-starbase-texas-hourly-salary-2026-12",
-    "imagine": "https://i.insider.com/6b233534332880fa2c3ad648?width=1200&format=jpeg",
-    "data": "2026-12-17T01:22:08Z"
-  },
-  {
-    "titlu": "Fum de toamnă pe piața imobiliară",
-    "rezumat": "Foști cercetători de la OpenAI și Anthropic susțin, în declarații sub jurământ, că cele două companii au redus standardele de siguranță pentru a face față concurenței acerbe de pe piață. Presiunile comerciale și stimulentele financiare ridică semne de întrebare serioase cu privire la capacitatea industriei de auto-reglementare.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
-    "data": "2026-12-17T01:12:22Z"
-  },
-  {
-    "titlu": "Prețul vinului fiert din târgurile de Crăciun stârnește nemulțumiri",
-    "rezumat": "Prețurile paharului cu vin fiert din târgurile de Crăciun din țară sunt considerate prea mari de către vizitatori. Mulți preferă să consume acasă produse cumpărate din magazin, mai ieftine și cu origine sigură.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/cat-costa-un-pahar-cu-vin-fiert-in-targurile-de-2579614.html",
-    "imagine": "https://cdn.adh.reperio.news/image-c/c936523f-ae64-4633-9918-ced9e52fd8df/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-17T01:02:11Z"
-  },
-  {
-    "titlu": "Curtea Supremă a SUA va analiza legea privind încărcătoarele de arme din New Jersey",
-    "rezumat": "Judecătorii Curții Supreme au acceptat să revizuiască limita de zece cartușe pentru încărcătoarele de arme. Decizia vine după ce o curte de apel a respins această restricție.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b23157a-1797461370.jpg?resize=1920%2C1440",
-    "data": "2026-12-17T00:52:24Z"
-  },
-  {
-    "titlu": "Petrolier scufundat și patru marinari dispăruți în urma unui atac",
-    "rezumat": "O navă petrolieră a fost scufundată în apropierea coastelor statului Djibouti, provocând dispariția a patru membri ai echipajului. Agenția britanică de siguranță maritimă a raportat mai multe victime, fără a indica însă autorii atacului.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26310617839351-1797460249.jpg?resize=1920%2C1440",
-    "data": "2026-12-17T00:22:20Z"
   }
 ]
