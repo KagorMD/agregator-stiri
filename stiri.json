@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Bilanțul pădurilor tropicale în anul 2026",
+    "rezumat": "Publicația Mongabay prezintă cele mai importante noutăți din domeniul științei mediului și al conservării naturii, analizând situația pădurilor tropicale pe parcursul anului.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/the-year-in-rainforests-2026",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17030621/colombia_260722092819_0180z.jpg",
+    "data": "2026-12-17T03:22:24Z"
+  },
+  {
+    "titlu": "Un venezuelean împușcat de ICE scapă de închisoare, dar riscă deportarea",
+    "rezumat": "Un șofer de livrări împușcat de agenții de imigrări din SUA a fost condamnat la timpul deja petrecut în detenție. Avocații săi se așteaptă ca acesta să fie transferat iminent în custodia autorităților de imigrație pentru a fi deportat.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b232dc2b9625-1797467586.jpg?resize=1920%2C1440",
+    "data": "2026-12-17T03:22:24Z"
+  },
+  {
+    "titlu": "Pablo Hernandez de Cos preia conducerea Băncii Centrale Europene",
+    "rezumat": "Liderii europeni l-au numit oficial pe economistul spaniol în fruntea BCE. Acesta își va începe mandatul în februarie 2027, succedând-o pe Christine Lagarde.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/pablo-hernandez-de-cos-a-fost-numit-oficial-la-sefia-bce-mandatul-incepe-din-februarie-2027_1005757.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/Hernandez-de-Cos.jpg",
+    "data": "2026-12-17T03:22:24Z"
+  },
+  {
     "titlu": "Liderii UE reafirmă sprijinul pentru Ucraina după absența lui Zelenski de la G20",
     "rezumat": "Liderii europeni s-au reunit într-un summit pentru a-și reitera susținerea față de Ucraina. Președintele Volodimir Zelenski a participat la discuții, după ce a lipsit de la recentele reuniuni la nivel înalt.",
     "sursa": "Economica.net",
@@ -6270,33 +6297,6 @@
     "regiune": "MD",
     "link": "https://realitatea.md/scandal-in-romania-un-senator-a-demisionat-la-o-saptamana-de-la-numire-dupa-declaratii-misogine-si-antisemite",
     "imagine": "https://realitatea.md/wp-content/uploads/2026/12/sorin-lavric.jpg",
-    "data": "2026-12-16T11:32:18Z"
-  },
-  {
-    "titlu": "Manchester City s-a calificat en-fanfare în semifinalele Cupei Ligii Angliei",
-    "rezumat": "Deținătoarea trofeului a învins categoric formația Bradford City cu scorul de 5-0. Echipa antrenată de Enzo Maresco a dominat meciul, demonstrând superioritatea în fața adversarei de ligă inferioară.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92816/manchester-city-continua-lupta-pentru-cupa-ligii-angliei--citadinii-s-au-calificat-in-semifinalele-competitiei",
-    "imagine": "https://storage.moldova1.md/images/1d9b6b44-be01-49e1-b397-a4c93ea08484.jpg",
-    "data": "2026-12-16T11:32:18Z"
-  },
-  {
-    "titlu": "Alertă alimentară: Suspiciune de contaminare cu botulism la un produs Auchan",
-    "rezumat": "Lanțul de magazine Auchan a emis o avertizare după descoperirea unei posibile prezențe a bacteriei Clostridium botulinum într-un produs comercializat. Clienții sunt sfătuiți să nu consume alimentul vizat.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/suspiciune-de-contaminare-cu-bacteria-care-2579580.html",
-    "imagine": "https://cdn.adh.reperio.news/image-e/e5cf292d-b26b-4440-9092-73a6bf2df37c/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-16T11:32:18Z"
-  },
-  {
-    "titlu": "Explozie violentă în Odesa: Un autoturism BMW a fost aruncat în aer",
-    "rezumat": "O deflagrație puternică a avut loc într-un cartier rezidențial din orașul ucrainean Odesa. Imaginile surprinse la fața locului arată autoturismul distrus complet de suflul exploziei.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/a5dfe2a370178a4b/video-un-bmw-a-sarit-in-aer-intr-un-cartier-rezidential-din-odesa-imaginile-surprinse-de-martori.html",
-    "imagine": "https://media.unimedia.info/unimedia/2026121613128/caaba62fd7a573fe9d3c7fa0810055f45c2062ad7c8a49bb152c383cc7f7c6ef.png",
     "data": "2026-12-16T11:32:18Z"
   }
 ]
