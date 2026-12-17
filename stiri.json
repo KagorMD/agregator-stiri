@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Coreea de Sud lansează un asistent AI gratuit pentru toți cetățenii",
+    "rezumat": "Guvernul din Coreea de Sud oferă populației acces gratuit la agenți inteligenți capabili să efectueze apeluri și să rezerve bilete de tren. Această inițiativă reprezintă o alternativă locală la platforme populare precum ChatGPT.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-14T063709Z_1191508449_RC2H7PAH2M0H_RTRMADP_3_SOUTHKOREA-AI-1797478088.jpg?resize=1920%2C1440",
+    "data": "2026-12-17T05:02:10Z"
+  },
+  {
+    "titlu": "Sondaj în Rusia privind posibila utilizare a armelor nucleare în Ucraina",
+    "rezumat": "Principalul institut de sondare din Rusia, controlat de stat, a început să chestioneze cetățenii despre eventuala folosire a armamentului nuclear împotriva Ucrainei. Demersul reflectă noile tactici de evaluare a opiniei publice promovate de Kremlin.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/7c9f0911297e8846/rusii-intrebati-daca-sunt-de-acord-cu-folosirea-armelor-nucleare-impotriva-ucrainei-ce-urmareste-kremlinul.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261216201228/a7f07644e4dd742d8b3b25b895ccce4780accc77a3a735015672bc6fb54fa828.png",
+    "data": "2026-12-17T05:02:10Z"
+  },
+  {
+    "titlu": "Madridul întâmpină Crăciunul cu o scenă monumentală a Nașterii Domnului",
+    "rezumat": "Parcul Retiro din Madrid găzduiește o impresionantă expoziție de Crăciun realizată de artistul José Luis Mayo. Ansamblul include 152 de figurine detaliate care ilustrează momente cheie din Nașterea Mântuitorului.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/17/madrid-celebrates-christmas-with-monumental-nativity-by-jose-luis-mayo-in-retiro-park",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/48/61/1200x675_cmsv2_cc0bb7d5-f4fe-5a03-a1da-57e5da59ce1f-10034861.jpg",
+    "data": "2026-12-17T05:02:10Z"
+  },
+  {
+    "titlu": "Cum poți folosi tehnologia NFC pentru automatizarea acțiunilor pe telefon",
+    "rezumat": "Utilizarea etichetelor NFC poate simplifica sarcinile zilnice pe smartphone prin crearea de comenzi rapide pentru diverse acțiuni. De asemenea, utilizatorii trebuie să fie atenți la datele ascunse care pot exista în fișierele PDF.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/cum-folosesti-nfc-ul-telefonului-pentru-a-automatiza-actiuni",
+    "imagine": "https://playtech.ro/wp-content/uploads/2023/09/cum-copiezi-text-fisier-pdf.jpg",
+    "data": "2026-12-17T05:02:10Z"
+  },
+  {
+    "titlu": "ONU eșuează din nou în alegerea viitorului secretar general",
+    "rezumat": "Consiliul de Securitate al ONU nu a reușit să ajungă la un consens privind succesorul lui Antonio Guterres, înregistrat fiind al unsprezecelea eșec. Pentru a fi ales, un candidat are nevoie de cel puțin nouă voturi favorabile și nicio opoziție din partea membrilor permanenți.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/83/43/1200x675_cmsv2_f447dba3-7fc4-5545-ad74-441d9f314919-10038343.jpg",
+    "data": "2026-12-17T05:02:10Z"
+  },
+  {
+    "titlu": "Uniunea Europeană și India au semnat un nou acord de liber schimb",
+    "rezumat": "UE și India au încheiat un tratat comercial menit să deschidă o piață de aproape două miliarde de oameni. Înțelegerea urmărește reducerea dependenței economice față de Statele Unite și China.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/uniunea-europeana-si-india-au-semnat-un-acord-de-liber-schimb-1922404917582026120623061104",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23061104/1/narendra-modi.jpg?width=640",
+    "data": "2026-12-17T05:02:10Z"
+  },
+  {
+    "titlu": "Pașii de urmat dacă ai primit o factură uriașă la energie",
+    "rezumat": "Consumatorii care se confruntă cu facturi la energie disproporționate față de consumul real au la dispoziție căi legale de contestație. În anumite situații, abonații nu sunt obligați să achite sumele în litigiu până la clarificarea situației.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/social/ai-primit-o-factura-prea-mare-la-curent-sau-gaze-cum-o-contesti-si-cand-nu-esti-obligat-sa-o-platesti-4082343",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE2JTJGMzEzMTAxMl8zMTMx/MDEyX0ZhY3R1cmktbWFyaS1sYS1lbmVy/Z2llLWVsZWN0cmljYS1zaS1nYXplLW5h/dHVyYWxlXy1TdXJzYS1Gb3RvLUdldHR5/LUltYWdlcy5qcGcmdz0xMjAwJmg9NjMw/JnpjPTEmaGFzaD04ODQyZTQ1NWNiY2QxNTAzYzE1MDg5ZjhiZGFiMDA3Mw==.thumb.jpg",
+    "data": "2026-12-17T05:02:10Z"
+  },
+  {
     "titlu": "Vicepreședinta Filipinelor, Sara Duterte, riscă un verdict crucial pentru carieră",
     "rezumat": "Sara Duterte este acuzată de îmbogățire nejustificată. O eventuală condamnare i-ar putea compromite definitiv ambițiile prezidențiale.",
     "sursa": "Al Jazeera",
@@ -6234,69 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.gandul.ro/actualitate/romania-primul-loc-in-ue-rata-deceselor-in-accidente-feroviare-21092191",
     "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/bilant-alarmant-pe-caile-ferate-din-romania-tara-se-afla-pe-primul-loc-in-uniunea-europeana-la-rata-deceselor-in-accidente-feroviare-71-de-persoane-au-decedat-in-2025-scaled.jpg",
-    "data": "2026-12-16T11:52:30Z"
-  },
-  {
-    "titlu": "Mini proiector LED la preț redus, disponibil în magazinele Kaufland",
-    "rezumat": "Kaufland scoate la vânzare un mini proiector marca Denver, ideal pentru vizionarea filmelor. Oferta este valabilă în perioada 16-22 decembrie 2026.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/anunturi/kaufland-vinde-un-mini-proiector-led-la-249-de-lei-perfect-pentru-serile-de-film-de-craciun-19291528",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/woman-enjoying-movie-night-at-home-2026-09-24-10-29-57-utc-scaled.jpg",
-    "data": "2026-12-16T11:52:30Z"
-  },
-  {
-    "titlu": "Partidul Oamenilor Tineri, sancționat cu amenzi record de către AEP",
-    "rezumat": "Autoritatea Electorală Permanentă a aplicat amenzi în valoare de 215.000 de lei formațiunii politice POT. Decizia vine în urma unor nereguli constatate în urma controalelor privind finanțarea partidului.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/pot-a-primit-amenzi-istorice-pentru-ce-a-cheltuit-partidul-anei-maria-gavrila-milioane-din-banii-romanilor-tutuianu-a-facut-anuntul-4082303",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
-    "data": "2026-12-16T11:52:30Z"
-  },
-  {
-    "titlu": "Critici la adresa SUA pentru primirea lui Putin la summitul G20",
-    "rezumat": "Tymofiy Mylovanov, președintele Kyiv School of Economics, a criticat Washingtonul pentru deschiderea arătată față de Vladimir Putin. Acesta susține că gestul oferă legitimitate unui criminal de război în plin conflict din Ucraina.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/16/us-is-giving-a-stage-to-a-war-criminal-kyiv-school-of-economics-president-says",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/69/99/1200x675_cmsv2_029c7bbf-9993-5238-bb42-829ea1974d3b-10036999.jpg",
-    "data": "2026-12-16T11:52:30Z"
-  },
-  {
-    "titlu": "Finanțări de până la 10 milioane lei pentru noi grupe de creșă",
-    "rezumat": "Primăriile din 114 localități pot accesa fonduri pentru crearea și modernizarea infrastructurii de creșe și grădinițe. Programul național dedicat sprijinirii părinților angajați a lansat un nou apel de proiecte pe 16 decembrie.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/un-nou-apel-de-finantare-pentru-crese-primariile-pot-obtine-pana-la-zece-milioane-de-lei",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/OP1_0208-scaled-1.jpg",
-    "data": "2026-12-16T11:52:30Z"
-  },
-  {
-    "titlu": "Senatoarea AUR Cristina Dumitrescu preia Comisia de cultură din Senat",
-    "rezumat": "Cristina Dumitrescu a fost numită la conducerea Comisiei pentru cultură și media, înlocuindu-l pe Sorin Lavric. Aceasta deține o pregătire academică în filosofie și jurnalism, având anterior o carieră în media și învățământ.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/cine-este-senatoarea-aur-cristina-dumitrescu-noua-presedinta-a-comisiei-de-cultura-din-senat-numita-in-locul-lui-sorin-lavric-licentiata-in-filosofie-si-jurnalism-doctor-in-stiintele-comunicarii",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/cristina-dumitrescu-aur-presedinte-comisia-cultura-fb-.jpg",
-    "data": "2026-12-16T11:52:30Z"
-  },
-  {
-    "titlu": "Fonduri suplimentare de aproape 6 milioane de lei pentru Bursa din Moldova",
-    "rezumat": "Statul a alocat o finanțare suplimentară de 5,9 milioane de lei pentru susținerea Bursei Internaționale a Moldovei. Măsura vizează dezvoltarea infrastructurii economice la nivel național.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/statul-aloca-inca-59-milioane-de-lei-pentru-bursa-internationala-a-moldovei",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x675x2/large/6b226749bbfff_title_card.webp",
-    "data": "2026-12-16T11:52:30Z"
-  },
-  {
-    "titlu": "BNM și Banca Greciei consolidează cooperarea pentru integrarea financiară",
-    "rezumat": "Guvernatoarea Anca Dragu a discutat cu ambasadorul Greciei despre reformele necesare alinierii sectorului financiar din Republica Moldova la standardele europene. Discuțiile au vizat aprofundarea colaborării între cele două instituții bancare.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/reformele-si-alinierea-la-standardele-ue-pe-agenda-discutiilor-guvernatoarei-bnm-cu-ambasadorul-greciei",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797421619990-v06td6qq3o.jpg",
     "data": "2026-12-16T11:52:30Z"
   }
 ]
