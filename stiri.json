@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Summitul pentru bugetul UE a fost amânat pentru 21 ianuarie",
+    "rezumat": "Liderii celor 27 de state membre se vor reuni pe 21 ianuarie pentru a finaliza negocierile privind bugetul european pentru perioada 2028-2034. Decizia vine în contextul pregătirilor pentru alegerile prezidențiale din Franța.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/summitul-privind-bugetul-ue-a-fost-amanat-pentru-21-ianuarie_1005767.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/06/uniunea-europeana.jpg",
+    "data": "2026-12-17T03:42:28Z"
+  },
+  {
+    "titlu": "BBC va fi finanțat de toate gospodăriile din Marea Britanie printr-o taxă redusă",
+    "rezumat": "Noua taxă națională media va costa 150 de lire sterline, înlocuind vechea taxă de 180 de lire. Aceasta va fi plătită de toate gospodăriile din Regatul Unit.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26350533777800-1-1797468886_086b4a-1797472830.jpg?resize=1200%2C630&quality=80",
+    "data": "2026-12-17T03:42:28Z"
+  },
+  {
+    "titlu": "Lăsarea naturii să se regenereze ajută păsările în pădurile exploatate din Borneo",
+    "rezumat": "Un studiu recent arată că abandonarea intervențiilor umane în pădurile din Borneo poate aduce beneficii majore populațiilor de păsări. Cercetarea subliniază importanța lăsării naturii să se refuze singură după defrișări.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16132235/rhinoceros_hornbill_daniel_field-scaled.jpg",
+    "data": "2026-12-17T03:42:28Z"
+  },
+  {
     "titlu": "Cipuri Nvidia de 200 de milioane de dolari, recuperate în California",
     "rezumat": "Poliția din California a recuperat cipuri Nvidia în valoare de peste 200 de milioane de dolari, ascunse în două camioane furate. Descoperirea vine în timp ce compania americană este vizată de investigații privind distribuția procesoarelor sale de inteligență artificială.",
     "sursa": "News.ro",
@@ -6271,32 +6298,5 @@
     "link": "https://www.euronews.com/2026/12/16/polands-finance-ministry-warns-adopting-euro-could-disrupt-economy",
     "imagine": "https://images.euronews.com/articles/stories/10/03/73/43/1200x675_cmsv2_4153b4c9-ff0b-5c5f-b8bd-c31a254f92b1-10037343.jpg",
     "data": "2026-12-16T11:42:06Z"
-  },
-  {
-    "titlu": "De ce infrastructura esențială a devenit ținta principală a hackerilor",
-    "rezumat": "Atacurile cibernetice asupra serviciilor esențiale, precum spitalele și rețelele de aprovizionare, sunt tot mai frecvente. Experții în securitate avertizează că Europa trebuie să își îmbunătățească urgent măsurile de apărare digitală.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/16/its-easy-and-it-hurts-why-hackers-are-targeting-europes-essential-services",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/69/03/1200x675_cmsv2_4ef31c08-e05f-5781-9454-6f1af2ed267c-10036903.jpg",
-    "data": "2026-12-16T11:42:06Z"
-  },
-  {
-    "titlu": "Magistrații români, la un an de la consultările cu Președintele: „Ne simțim abandonați”",
-    "rezumat": "La un an de la discuțiile cu șeful statului, reprezentanții sistemului judiciar declară că așteptările lor nu au fost îndeplinite. Aceștia se declară trădați de lipsa reformelor concrete în justiție.",
-    "sursa": "Recorder",
-    "regiune": "RO",
-    "link": "https://recorder.ro/video-un-an-de-la-intalnirea-presedintelui-cu-magistratii-ne-simtim-tradati-si-abandonati",
-    "imagine": "https://recorder.ro/wp-content/uploads/2026/12/Magistrati-la-un-an-de-la-intalnirea-cu-Nicusor-Dan.jpg",
-    "data": "2026-12-16T11:32:18Z"
-  },
-  {
-    "titlu": "Perturbările semnalelor GPS: O amenințare invizibilă pentru aviație și transportul naval",
-    "rezumat": "Interferențele frecvente asupra sistemelor de navigație prin satelit creează riscuri majore pentru siguranța zborurilor și a navelor. Fenomenul a devenit o preocupare globală în contextul securității transporturilor.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/frontul-invizibil-din-cerul-europei-cum-perturbarea-semnalelor-gps-afecteaza-avioanele-si-navele",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x675x2/large/1871aa20ae89cc7e73a431ce8d1b7b86.webp",
-    "data": "2026-12-16T11:32:18Z"
   }
 ]
