@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Incident tensionat între Cristiano Ronaldo și un fan minor",
+    "rezumat": "Cristiano Ronaldo, aflat în căutarea golului 1.000 din carieră, a fost implicat într-un conflict cu un copil înainte de ultimul meci al echipei Al Nassr.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-extern/ronaldo-in-mijlocul-unui-scandal-de-proportii-ce-i-a-putut-spune-unui-copil-m-a-batjocorit-si-hartuit.html",
+    "imagine": "https://www.sport.ro/img/2026/12/17/084208/ronaldo.jpg?fm=jpg&q=80&fit=crop&crop=2560%2C1440%2C0%2C0&w=1280",
+    "data": "2026-12-17T11:42:15Z"
+  },
+  {
+    "titlu": "Prognoză meteo: Crăciun cu zăpadă în mai multe regiuni din Europa",
+    "rezumat": "Meteorologii anunță posibile ninsori în zone din Elveția, Germania, Austria și Polonia pentru Crăciunul din 2026. Aceste prognoze contrazic tendința de încălzire a ultimilor ani.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/craciun-cu-zapada-in-europa-orasele-in-care-meteorologii-anunta-ninsori",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/zapada-1.jpg",
+    "data": "2026-12-17T11:42:15Z"
+  },
+  {
+    "titlu": "Alocațiile pentru copii ar putea crește din 2027",
+    "rezumat": "Liderul PSD, Sorin Grindeanu, propune o majorare de 7,3% a alocațiilor pentru copii începând cu anul 2027. Măsura ar urma să includă și copiii din Republica Moldova care dețin cetățenie română.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/copiii-cu-cetatenie-romana-ar-putea-primi-alocatii-mai-mari-propunerea-a-ajuns-la-premier",
+    "imagine": "https://bani.md/wp-content/uploads/2026/12/alocatii-copii-Romania.jpg",
+    "data": "2026-12-17T11:42:15Z"
+  },
+  {
+    "titlu": "Alertă cibernetică: Malware-ul RandReaper șterge datele de pe calculatoare",
+    "rezumat": "Un virus informatic periculos, denumit RandReaper, vizează sistemele Windows. Acesta șterge complet datele utilizatorilor în timp ce rulează, mascând procesul sub o activitate aparent banală.",
+    "sursa": "Zona IT",
+    "regiune": "RO",
+    "link": "https://zonait.ro/windows-chkdsk-randreaper-pc",
+    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/Windows-CHKDSK.jpg",
+    "data": "2026-12-17T11:42:15Z"
+  },
+  {
+    "titlu": "Maib lansează campania „Tu conduci sărbătorile”",
+    "rezumat": "Banca maib a lansat o nouă campanie de Crăciun dedicată promovării tradițiilor culturale și a identității naționale din Republica Moldova.",
+    "sursa": "Mold-Street",
+    "regiune": "MD",
+    "link": "https://www.mold-street.com/noutate/maib-lanseaza-campania-de-brand-de-craciun-tu-conduci-sarbatorile-o-invitatie-de-a-redescoperi-patrimoniul-cultural-al-moldovei-prin-traditiile-sale",
+    "imagine": "https://www.mold-street.com/storage/mediu_gallery//1797502570.jpg",
+    "data": "2026-12-17T11:42:15Z"
+  },
+  {
+    "titlu": "Incendiu la un hotel din Craiova: Zeci de copii evacuați de urgență",
+    "rezumat": "Un grup de 40 de copii din București a fost evacuat în toiul nopții dintr-un hotel din Craiova, după izbucnirea unui incendiu. Aceștia se aflau în oraș pentru a vizita Târgul de Crăciun.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/zeci-de-copii-si-doi-profesori-au-iesit-in-miezul-noptii-din-hotelul-din-craiova-care-a-luat-foc-unde-a-pornit-incendiul.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/17/113903/vlcsnap-2026-12-17-13h38m39s571.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-17T11:42:15Z"
+  },
+  {
+    "titlu": "Facturi mai mari la energie pentru români din 2027",
+    "rezumat": "Românii ar putea plăti facturi mai mari la electricitate începând cu 1 ianuarie 2027. Scumpirea ar putea afecta inclusiv clienții care au încheiate contracte cu preț fix.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/se-scumpeste-curentul-de-la-1-ianuarie-2027-de-ce-vor-plati-mai-mult-romanii-chia",
+    "imagine": "https://www.datocms-assets.com/43475/1797497259-pexels-riki-risnandar-2265311-3946163.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-17T11:42:15Z"
+  },
+  {
+    "titlu": "Șapte cadavre găsite în gropi comune la granița dintre SUA și Mexic",
+    "rezumat": "Mai multe mame care își căutau rudele dispărute au descoperit șapte corpuri neînsuflețite în zone controlate de cartelurile drogurilor. Regiunea de graniță rămâne un punct periculos, marcat de conflicte între grupări criminale.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/news/bodies-found-suspected-cartel-graves-near-us-border-mexico",
+    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/17/779d5ccf-2a66-443e-bffb-3e763bd91792/thumbnail/1200x630/4b025f82ad0080c9c665a21ccb877076/gettyimages-2205613984.jpg",
+    "data": "2026-12-17T11:42:15Z"
+  },
+  {
+    "titlu": "Republica Moldova începe negocierile pentru ultimele capitole de aderare la UE",
+    "rezumat": "Uniunea Europeană a decis deschiderea negocierilor pentru ultimele două grupuri de capitole cu Republica Moldova. Astfel, țara va purta discuții pe toate cele 33 de capitole necesare integrării.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/1bed412da266f9f7/ue-a-deschis-negocierile-pe-ultimele-doua-grupuri-de-capitole-cu-republica-moldova-anuntul-maiei-sandu.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261217121216/7b8d6b43-fd7a-4207-8c78-d5fe97425f81.png",
+    "data": "2026-12-17T11:42:15Z"
+  },
+  {
+    "titlu": "TikTok amendată cu aproape 2 miliarde de euro de Comisia Europeană",
+    "rezumat": "Comisia Europeană a sancționat platforma TikTok pentru utilizarea unor funcții care creează dependență, precum derularea infinită. Compania este obligată să elimine aceste mecanisme din aplicațiile sale în UE.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/tiktok-a-fost-amendata-cu-19-miliarde-de-euro-de-ue-comisia-europeana-cere-platformei-sa-elimine-functiile-care-creeaza-dependenta-4084355",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMCUyRjAzJTJGMjM4MzY2M18yMzgz/NjYzX3Byb2ZpbWVkaWEtMDk5Njk2MDAx/MC5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1kOGJiYTZjMjc4MThjYWI0YmE5ZWMxMjkyN2JkNmNiMQ==.thumb.jpg",
+    "data": "2026-12-17T11:42:15Z"
+  },
+  {
+    "titlu": "Percheziții la Vama Sculeni într-un dosar de corupție",
+    "rezumat": "Procurorii și CNA efectuează 23 de percheziții la Vama Sculeni. Funcționari vamali și transportatori sunt vizați într-un dosar privind introducerea ilegală a unor bunuri din România în Republica Moldova.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/schema-de-coruptie-la-vama-sculeni-23-de-perchezitii-desfasurate-de-pa-si-cna---2774378.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/17/1797506881-6af8b146-bbb2-4ea7-9927-47470790a097.webp",
+    "data": "2026-12-17T11:42:15Z"
+  },
+  {
     "titlu": "Undă verde pentru ultimele capitole de negociere cu Republica Moldova",
     "rezumat": "Președinta Maia Sandu și premierul Vasile Tofan au salutat decizia statelor UE de a deschide negocierile pe ultimele două grupuri de capitole. Aceasta reprezintă un pas decisiv în parcursul european al țării.",
     "sursa": "Jurnal.md",
@@ -6199,104 +6298,5 @@
     "link": "https://unimedia.info/ro/news/bc51cd2aa60318c9/video-spre-aeroport-cu-girofar-si-in-catuse-un-israelian-de-20-de-ani-cautat-prin-interpol-pentru-omor-extradat-din-moldova.html",
     "imagine": "https://media.unimedia.info/unimedia/20261216191256/3ef938cb-4ded-45a2-97d8-0f15f9841f07.png",
     "data": "2026-12-16T18:22:50Z"
-  },
-  {
-    "titlu": "Tânăr de 20 de ani urmărit internațional pentru omor, extrădat în Israel",
-    "rezumat": "Un cetățean israelian căutat prin intermediul Interpol a fost extrădat din Republica Moldova. Suspectul era vizat de un mandat de arestare emis de autoritățile din țara sa.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/un-tanar-de-20-de-ani-cautat-pentru-implicare-intr-un-omor-extradat-din-moldova-in-israel",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/cetatean-extradat-Israel.png",
-    "data": "2026-12-16T18:22:50Z"
-  },
-  {
-    "titlu": "Armata israeliană a lovit din greșeală o clădire ONU în Siria",
-    "rezumat": "Un sediu al Națiunilor Unite din sudul Siriei a fost lovit accidental de tiruri de artilerie israeliene. În urma incidentului, doi militari ONU și-au pierdut viața, iar armata israeliană a deschis o anchetă.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/armata-israeliana-anunta-ca-a-lovit-accidental-o-cladire-a-natiunilor-unite-in-siria-doi-militari-onu-au-fost-ucisi-4082967",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYwMSUyRjI5JTJGMTg5MTMzN18xODkx/MzM3X2FybWF0YS1pc3JhZWxpYW5hLmpw/ZyZ3PTEyMDAmaD02MzAmemM9MSZoYXNo/PWNhYWU1Y2ZiZmI2NGI1MzhmM2RlM2YwZGQ2ZDEzZjMz.thumb.jpg",
-    "data": "2026-12-16T18:12:34Z"
-  },
-  {
-    "titlu": "Oamenii de știință caută primele exoluni în Nebuloasa Orion",
-    "rezumat": "Teoriile actuale privind formarea planetelor sugerează că sateliții naturali ar trebui să fie comuni în univers. Primele exoluni ar putea fi descoperite în curând în Nebuloasa Orion.",
-    "sursa": "Știință & Tehnică",
-    "regiune": "RO",
-    "link": "https://stiintasitehnica.com/primele-exoluni-ar-putea-fi-descoperite-in-nebuloasa-orion",
-    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/image-1000x648-1.jpeg",
-    "data": "2026-12-16T18:12:34Z"
-  },
-  {
-    "titlu": "Google va permite școlilor să dezactiveze inteligența artificială în căutări",
-    "rezumat": "În urma unui acord de un miliard de dolari cu Comisia Federală pentru Comerț, Google le va oferi școlilor posibilitatea de a opri funcțiile AI. Compania susținea anterior că sistemele sunt prea integrate pentru a fi separate.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800",
-    "data": "2026-12-16T18:12:34Z"
-  },
-  {
-    "titlu": "Utilaje de deszăpezire mobilizate pe drumurile naționale din țară",
-    "rezumat": "Zeci de utilaje și muncitori au intervenit pe zeci de trasee naționale pentru a combate lunecușul. S-a acționat cu material antiderapant și sare tehnică pentru a asigura condiții bune de circulație.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/circulatie-in-conditii-de-iarna-pe-drumurile-nationale-41-de-utilaje-mobilizate-in-teren",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/drumari-lunecus-3.jpg",
-    "data": "2026-12-16T18:12:34Z"
-  },
-  {
-    "titlu": "Dispute privind salariul minim pentru anul 2027",
-    "rezumat": "Sindicatele cer un salariu minim de 4.695 de lei, în timp ce patronatele se opun majorării de la 1 ianuarie. Guvernul anunță că va prelungi facilitățile fiscale pentru a proteja veniturile nete ale angajaților.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/salariul-minim-in-2027-sindicatele-cer-4695-de-lei-patronatele-se-opun-majorarii",
-    "imagine": "https://www.datocms-assets.com/43475/1792525159-luca-niculescu-la-guvern.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-16T18:12:34Z"
-  },
-  {
-    "titlu": "Emmanuel Macron critică absența Ucrainei din declarația summitului G20",
-    "rezumat": "Președintele Franței și-a exprimat regretul că declarația comună adoptată în cadrul summitului G20 din Florida nu conține nicio mențiune referitoare la Ucraina.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/macron-regreta-ca-declaratia-comuna-a-summitului-g20-din-florida-nu-mentioneaza-ucraina",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x1660x2/large/6b22c646b9cfe_wikimedia.webp",
-    "data": "2026-12-16T18:12:34Z"
-  },
-  {
-    "titlu": "Eroare administrativă la Universitatea din București privind taxele studenților",
-    "rezumat": "Studenții din anul I au fost puși să semneze acte adiționale care majorau taxele cu 2.500 de lei. Rectorul instituției a explicat ulterior că situația a fost cauzată de o eroare în contracte.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/educatie/studentii-universitatii-din-bucuresti-pusi-sa-2579725.html",
-    "imagine": "https://cdn.adh.reperio.news/image-d/de58a190-34e0-40cb-89b5-ce2b1f95fb73/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-16T18:12:34Z"
-  },
-  {
-    "titlu": "Doliu în lumea artistică: Pictorul și fotograful Tudor Predescu a încetat din viață",
-    "rezumat": "Artistul Tudor Predescu s-a stins din viață la vârsta de 55 de ani. Premierul Luca Niculescu și numeroase alte personalități i-au adus omagii publice.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/pictorul-si-fotograful-tudor-predescu-a-murit-la-55-de-ani-21092686",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/ceva-de-doliu-jpg-1.jpeg",
-    "data": "2026-12-16T18:12:34Z"
-  },
-  {
-    "titlu": "Oazu Nantoi susține că statutul autonomiei găgăuze trebuie reformat profund",
-    "rezumat": "Relațiile dintre Chișinău și Comrat nu trebuie să depindă de conducerea regională, afirmă Oazu Nantoi. Acesta susține că este nevoie de o delimitare clară a competențelor între autoritățile centrale și cele locale.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92862/oazu-nantoi-autonomia-gagauza-trebuie-regandita-din-temelie-relatiile-dintre-chisinau-si-comrat-nu-trebuie-sa-depinda-de-persoana-bascanului",
-    "imagine": "https://storage.moldova1.md/images/db1dbc3b-9b8d-4c88-91cb-4c1acd6519f1.jpg",
-    "data": "2026-12-16T18:12:34Z"
-  },
-  {
-    "titlu": "Povestea sci-fi captivantă semnată de Chris Beckett",
-    "rezumat": "Un obiect frumos, dar periculos se îndreaptă spre Pământ în noua scriere a autorului premiat Chris Beckett. Aceasta face parte din viitoarea antologie literară intitulată Firmament.",
-    "sursa": "New Scientist",
-    "regiune": "INT",
-    "link": "https://www.newscientist.com/article/2604198-falling-by-chris-beckett-read-this-unsettlingly-brilliant-science-fiction-story",
-    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324234280.jpg",
-    "data": "2026-12-16T18:02:49Z"
   }
 ]
