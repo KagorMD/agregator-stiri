@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Idei de cadouri tech pentru Crăciun",
+    "rezumat": "Ghidul de cadouri aduce recomandări de gadgeturi precum căști, camere și tablete pentru cei dragi. Este o selecție utilă pentru alegerea darului perfect în acest sezon.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/ghidul-technolust-pentru-cadouri-de-craciun-casti-camere-si-tablete",
+    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39537/image-39537-760x400-00-65.jpg?v=1797492417",
+    "data": "2026-12-17T07:32:20Z"
+  },
+  {
+    "titlu": "Google va plăti un miliard de dolari și oferă opțiunea dezactivării AI",
+    "rezumat": "Alphabet a acceptat să plătească un miliard de dolari în SUA. În urma înțelegerii, școlile și părinții vor putea folosi căutarea Google fără funcțiile de inteligență artificială.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/scolile-si-parintii-vor-putea-dezactiva-functiile-de-inteligenta-artificiala-ale",
+    "imagine": "https://www.datocms-assets.com/43475/1797488322-profimedia-1153429882.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-17T07:32:20Z"
+  },
+  {
+    "titlu": "Google lansează Titanium, noul model AI pentru securitate cibernetică",
+    "rezumat": "Noul sistem inteligent dezvoltat de Google a depistat deja peste o sută de vulnerabilități în doar 48 de ore. Momentan, tehnologia este accesibilă doar unui cerc restrâns de parteneri.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/google-lanseaza-titanium-primul-sau-model-ai-specializat-in-securitate-cibernetica-a-descoperit-deja-peste-100-de-vulnerabilitati-in-doar-48-de-ore",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/03/og-image.jpg",
+    "data": "2026-12-17T07:32:20Z"
+  },
+  {
+    "titlu": "Trump a respins legea privind desecretizarea dosarelor lui Epstein",
+    "rezumat": "Parlamentarii din partidul președintelui se pregătesc să anuleze această decizie. Aceasta ar putea fi prima înfrângere legislativă a liderului de la Casa Albă de la revenirea în funcție.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/17/trump-vetoes-bill-forcing-release-of-more-epstein-files",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/84/46/1200x675_cmsv2_8c0f0aad-a6b4-576b-a239-d32eeec290c8-10038446.jpg",
+    "data": "2026-12-17T07:32:20Z"
+  },
+  {
+    "titlu": "Ședință foto inedită cu Florinel Coman în haine tradiționale",
+    "rezumat": "Atacantul român a participat la un eveniment special alături de clubul Al-Gharafa. Jucătorul s-a lăsat fotografiat purtând ținută specifică și o sabie, imaginile devenind rapid populare.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/stranieri/show-coman-s-a-imbracat-ca-un-arab-si-a-luat-sabia-in-mana-explicatia-unei-sesiuni-foto-spectaculoase.html",
+    "imagine": "https://www.sport.ro/img/2026/12/17/072240/florinel-coman-1.png?fm=jpg&q=80&fit=crop&crop=558%2C314%2C0%2C0&w=1280",
+    "data": "2026-12-17T07:32:20Z"
+  },
+  {
+    "titlu": "Intervenții pe șosele din cauza cetții dense și a poleiului",
+    "rezumat": "Ceața și precipitațiile au creat probleme pe mai multe drumuri naționale. Administratorii au acționat peste noapte cu materiale antiderapante pentru a preveni accidentele cauzate de polei.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/ceata-pe-drumurile-nationale-drumarii-au-intervenit-pentru-prevenirea-lunecusului",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/drumari-ceata.jpg",
+    "data": "2026-12-17T07:32:20Z"
+  },
+  {
+    "titlu": "Studiu privind reforma: orașe din Sibiu cu activitate de comună",
+    "rezumat": "O analiză recentă privind reforma administrativă arată că anumite orașe din județul Sibiu au o dinamică economică și administrativă similară unor comune.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/studiu-privind-reforma-administrativa-judetul-sibiu-are-orase-care-functioneaza-ca-niste-comune-despre-ce-localitati-este-vorba-21092879",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/impozitul-pe-cladiri-la-sibiu-ajunge-de-5-ori-mai-scump-suma-influentata-de-11-criterii-cine-risca-sa-plateasca-mai-mult-scaled.jpg",
+    "data": "2026-12-17T07:32:20Z"
+  },
+  {
+    "titlu": "Provocări politice și acorduri comerciale majore în Uniunea Europeană",
+    "rezumat": "Un buletin informativ din Parlamentul European analizează tensiunile politice din anul precedent. De asemenea, sunt prezentate perspectivele și estimările pentru viitorul politicii comunitare.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/17/mother-of-all-trade-deals-father-of-all-political-headaches",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/84/50/1200x675_cmsv2_bf4dbe47-0cd2-5fcc-8e57-2dbefef5e756-10038450.jpg",
+    "data": "2026-12-17T07:32:20Z"
+  },
+  {
     "titlu": "Amenzi de peste 800.000 de lei aplicate pentru afaceri ilegale",
     "rezumat": "Serviciul Fiscal de Stat a sancționat 490 de persoane fizice pentru activități economice nedeclarate, de la comerț online până la servicii de taxi. În urma neregulilor descoperite într-o lună, autoritățile au aplicat amenzi în valoare totală de 821.500 de lei.",
     "sursa": "Bani.md",
@@ -6226,77 +6298,5 @@
     "link": "https://www.euronews.com/2026/12/16/londons-iconic-bt-tower-is-set-to-reopen-as-a-hotel-with-a-revolving-observation-deck",
     "imagine": "https://images.euronews.com/articles/stories/10/03/75/60/1200x675_cmsv2_a0f27d44-c034-5d65-b6c1-1c19c02bc07f-10037560.jpg",
     "data": "2026-12-16T13:42:23Z"
-  },
-  {
-    "titlu": "MEC a consultat peste 1.250 de profesori privind elevii",
-    "rezumat": "Ministerul Educației și Cercetării a inițiat consultări cu cadre didactice și directori pentru evaluarea competențelor elevilor în perioada 2027-2031.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/peste-1250-de-profesori-si-directori-consultati-de-mec-privind-competentele-elevilor-pentru-20272031",
-    "imagine": "https://www.ziarulnational.md/getimages/900x900x2/large/6b2281fbca859_957156188_1161768426451127_1018708117901190518_n.webp",
-    "data": "2026-12-16T13:42:23Z"
-  },
-  {
-    "titlu": "România riscă procedură de infringement din cauza ICCJ",
-    "rezumat": "Comisia Europeană a făcut primul pas pentru declanșarea unei proceduri de infringement împotriva României. Motivul ține de nerespectarea regulilor privind prescrierea faptelor de către Înalta Curte.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/justitie/comisia-europeana-deschide-o-procedura-de-infringement-impotriva-romaniei-vizand-jurisprudenta-iccj-675828.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F16%2F675828%2Flia-savonea-3e7decee.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-16T13:42:23Z"
-  },
-  {
-    "titlu": "Un apropiat al regelui Henric al VIII-lea a salvat o carte interzisă",
-    "rezumat": "Cercetătorii au descoperit că Sir John Gage a protejat în secret un manuscris catolic considerat periculos. Cele șase pagini regăsite oferă detalii despre eforturile clandestine de conservare religioasă.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/manuscript-keep-fragment-sir-john-gage.webp",
-    "data": "2026-12-16T13:42:23Z"
-  },
-  {
-    "titlu": "CCR a respins sesizarea lui Nicușor Dan pe legea decarbonizării",
-    "rezumat": "Magistrații Curții Constituționale au respins contestația depusă de Nicușor Dan. Decizia este esențială pentru viitorul centralelor pe cărbune din țară.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/ccr-respinge-sesizarea-nicusor-dan-legea-decarbonizarii-centrale-carbune-21092306",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/nicusor-dan-ccr-scaled.jpg",
-    "data": "2026-12-16T13:42:23Z"
-  },
-  {
-    "titlu": "Militari și securiști transnistreni au pierdut cetățenia moldovenească",
-    "rezumat": "Președinta Maia Sandu a semnat decrete prin care mai multe persoane au fost lipsite de cetățenia Republicii Moldova. Printre acestea se află angajați ai structurilor de la Tiraspol și militari ruși.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/cine-sunt-militarii-si-securistii-transnistreni-lipsiti-de-cetatenia-republicii-moldova/33922090.html",
-    "imagine": "https://gdb.rferl.org/6876DD56-B3C8-43DF-8B72-4DE0071ABEDA.jpg",
-    "data": "2026-12-16T13:42:23Z"
-  },
-  {
-    "titlu": "Tommy Robinson, condamnat cu suspendare pentru hărțuire",
-    "rezumat": "Activistul anti-imigrație a fost penalizat după ce a angajat investigatori privați pentru a afla adresele unor jurnaliști. Ancheta a pornit în urma unui articol de presă despre vacanța sa.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/16/uk-far-right-activist-tommy-robinson-given-suspended-jail-term-for-harassing-journalists",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/76/91/1200x675_cmsv2_b10049fc-ac2d-574e-8a23-0314fc36a9ba-10037691.jpg",
-    "data": "2026-12-16T13:42:23Z"
-  },
-  {
-    "titlu": "Platforma eAWB introduce comenzi de colete prin ChatGPT și Claude",
-    "rezumat": "Serviciul de curierat eAWB permite clienților să expedieze colete național și internațional direct din asistențiiAI. Noua funcționalitate integrează modele precum ChatGPT, Claude și Grok.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/colete-expediate-direct-din-ai-eawb-lanseaza-integrarea-cu-chatgpt-si-claude_1005561.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/eawb-mood.png",
-    "data": "2026-12-16T13:42:23Z"
-  },
-  {
-    "titlu": "Polonia investește 3,2 miliarde de lire în adăposturi antiatomice",
-    "rezumat": "Polonia demarează un program masiv de modernizare a adăposturilor, după ce infrastructura a fost neglijată timp de decenii de la finalul Războiului Rece.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/poland-bomb-shelter-drive-russia-attack-b3103830.html",
-    "imagine": "https://static.independent.co.uk/2026/12/16/13/2026-12-15T132344Z_816038175_RC2D8PAG204N_RTRMADP_3_POLAND-DEFENCE-SHELTERS.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-16T13:32:20Z"
   }
 ]
