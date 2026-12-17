@@ -1,5 +1,131 @@
 [
   {
+    "titlu": "Locuitorii din Motru și elevii îndură frigul pentru al doilea an consecutiv",
+    "rezumat": "Mii de oameni din Motru rămân fără căldură și apă caldă pentru a doua iarnă la rând, după ce uzina termică a fost închisă. Din acest motiv, toate școlile din oraș desfășoară cursurile în regim online.",
+    "sursa": "PressOne",
+    "regiune": "RO",
+    "link": "https://pressone.ro/frig-in-case-frig-si-in-scoli-situatia-de-la-motru-semnalata-de-pressone-persista-este-a-doua-iarna-in-care-locuitorii-nu-au-apa-calda-si-caldura-iar-elevii-invata-online",
+    "imagine": "https://img.pressone.ro/KlQNe0rAkNrz_1fU-QbLLP_E7v8=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F17141650%2Fuzina-motru.png",
+    "data": "2026-12-17T12:52:31Z"
+  },
+  {
+    "titlu": "Banca Angliei menține dobânda cheie la 4% într-o decizie neașteptată",
+    "rezumat": "Instituția financiară a evitat o nouă majorare, contrar așteptărilor pieței. Scăderea prețurilor la petrol și gaze a temperat îngrijorările legate de inflație.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/88/67/1200x675_cmsv2_2f4f7770-7e11-56f9-9f63-e81aa6a5e954-10038867.jpg",
+    "data": "2026-12-17T12:52:31Z"
+  },
+  {
+    "titlu": "Suspecții în cazul fotbalistului român ucis la Milano au fost reținuți",
+    "rezumat": "Poliția italiană i-a prins pe vinovații de moartea tânărului de origine română, crescut de AC Milan. Tragedia s-a petrecut în Zona Solari din Milano.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-extern/politia-a-arestat-vinovatii-in-cazul-romanului-crescut-de-ac-milan-si-ucis-cu-lovituri-de-cutit-in-italia.html",
+    "imagine": "https://www.sport.ro/img/2026/12/17/124236/riccardo-argint.png?fm=jpg&q=80&fit=crop&crop=1574%2C885%2C0%2C98&w=1280",
+    "data": "2026-12-17T12:52:31Z"
+  },
+  {
+    "titlu": "Acțiunile Nvidia se prăbușesc pe bursă în ciuda sprijinului acordat de Trump",
+    "rezumat": "Revenirea lui Jensen Huang la conducerea companiei nu a reușit să calmeze investitorii. Titlurile au scăzut sub nivelul înregistrat după demisia sa anterioară.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/nvidia-se-prabuseste-la-bursa-in-ciuda-interventiei-lui-donald-trump-actiunile-au-ajuns-sub-nivelul-inregistrat-dupa-demisia-lui-jensen-huang",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/11/jensen-huang-nvidia-1.jpg",
+    "data": "2026-12-17T12:52:31Z"
+  },
+  {
+    "titlu": "Franța vrea să elimine „datoria conjugală” din legislația privind divorțul",
+    "rezumat": "Decizia vine în urma unei hotărâri luate de Curtea Europeană a Drepturilor Omului împotriva Franței. Camera inferioară a parlamentului francez a aprobat deja măsura în unanimitate.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/17/end-of-conjugal-duty-france-says-marriage-is-not-a-licence-to-use-a-spouses-body",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/84/31/1200x675_cmsv2_3e6f9874-8bf9-5f3e-b1d5-ddd9d82c064d-10038431.jpg",
+    "data": "2026-12-17T12:52:31Z"
+  },
+  {
+    "titlu": "Republica Moldova va cumpăra sisteme antiaeriene finanțate de Uniunea Europeană",
+    "rezumat": "Ministerul Apărării de la Chișinău a semnat un contract cu compania suedeză SAAB pentru achiziția de sisteme antiaeriene cu rază scurtă de acțiune. Proiectul are o valoare totală de 29 de milioane de euro.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/r-moldova-va-achizitiona-sisteme-de-aparare-antiaeriana-finantarea-asigurata-de-ue",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797511449323-620kohane4v.jpg",
+    "data": "2026-12-17T12:52:31Z"
+  },
+  {
+    "titlu": "Lukașenko îi îndeamnă pe americani să discute cu Putin despre cerealele ucrainene",
+    "rezumat": "Președintele Belarusului susține că SUA ar trebui să obțină acordul liderului de la Kremlin pentru tranzitul cerealelor prin țara sa. Propunerea vizează facilitarea exporturilor agricole din Ucraina.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/mesajul-lui-lukasenko-pentru-sua-intrebati-l-pe-putin-daca-vreti-ca-ucraina-sa-exporte-cereale-prin-belarus-4084491",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYwOSUyRjEwJTJGMjA3MjEzNV8yMDcy/MTM1X0FsZXhhbmRyLUx1a2FzZW5rby1w/cm9maW1lZGlhLTA3NjI0OTg4NjkucG5n/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/ZWNiMDI2YTMxYjI1ZmUwZjRiMTA1Y2ExZjU5NDVhMWE=.thumb.jpg",
+    "data": "2026-12-17T12:52:31Z"
+  },
+  {
+    "titlu": "Zelenski îl critică pe Trump și propune o întâlnire trilaterală",
+    "rezumat": "Liderul de la Kiev consideră că politica fostului președinte american avantajează interesele Moscovei. În acest context, el cere organizarea unei întrevederi în trei pentru detensionarea situației.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/zelenski-il-acuza-pe-trump-ca-favorizeaza-pozitia-lui-putin-si-propune-o-intalnire-in-trei",
+    "imagine": "https://www.ziarulnational.md/getimages/927x527x2/large/6b23c36bcf768_zelenski-interviu-bfmtv.webp",
+    "data": "2026-12-17T12:52:31Z"
+  },
+  {
+    "titlu": "Percheziții ale CNA la postul vamal Sculeni într-un nou dosar de corupție",
+    "rezumat": "Ofițerii anticorupție din Republica Moldova au efectuat descinderi la Vama Sculeni. Ancheta vizează fapte de corupție pasivă și activă.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/un-nou-dosar-de-coruptie-in-moldova-cna-confirma-perchezitiile-de-la-postul-vamal-sculeni",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/07/cover-cna.jpg",
+    "data": "2026-12-17T12:52:31Z"
+  },
+  {
+    "titlu": "Artistul Banksy a revendicat o nouă pictură murală în Țara Galilor",
+    "rezumat": "Lucrarea, intitulată „The Office Party”, înfățișează un balon galben care se lovește de stâlpi de înaltă tensiune. Pictura a apărut pe zidul unui magazin din localitatea Newport.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/17/british-artist-banksy-claims-new-welsh-mural-titled-the-office-party",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/88/71/1200x675_cmsv2_dbb448a7-92f6-543e-87f5-9d53dccc3fa5-10038871.jpg",
+    "data": "2026-12-17T12:52:31Z"
+  },
+  {
+    "titlu": "Senatul SUA a aprobat interzicerea mașinilor chinezești până în 2042",
+    "rezumat": "Camera superioară a Congresului American a votat un act normativ strict privind autovehiculele din China. Măsura blochează importul, fabricarea și vânzarea acestora pe teritoriul SUA pentru următoarele decenii.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/05c832ce353dca40/primul-stat-care-interzice-masinile-chinezesti-pana-in-anul-2042-ce-prevede-proiectul-adoptat-de-senat.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261217141248/2f44774f472da6aa4b74941c42ef04adf652edfa15d0ea184fcec012cf028965.png",
+    "data": "2026-12-17T12:52:31Z"
+  },
+  {
+    "titlu": "Jimmy Kimmel și-a prelungit contractul cu ABC, dar acceptă reduceri salariale",
+    "rezumat": "Noua înțelegere pe un an pune capăt speculațiilor privind viitorul emisiunii sale de noapte. Decizia vine pe fondul măsurilor de economisire luate de Disney și al scăderii veniturilor din publicitate.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/jimmy-kimmel-abc-contract-renewal-pay-budget-cuts-121726",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/Jimmy-Kimmel-121726.jpg",
+    "data": "2026-12-17T12:52:31Z"
+  },
+  {
+    "titlu": "Scandal în Justiție: CSM a respins eșalonarea plăților fără consultarea conducerii",
+    "rezumat": "Ministrul Justiției și un judecător din conducerea CSM afirmă că nu au fost consultați în legătură cu decizia privind restanțele salariale. Poziția oficială a fost adoptată fără acordul întregului plen.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/restante-salariale-magistrati/comunicat-csm-fara-consultare-intreaga-conducere-2054288",
+    "imagine": "https://s2.ziareromania.ro/?mmid=a142256af24c0578fe",
+    "data": "2026-12-17T12:52:31Z"
+  },
+  {
+    "titlu": "Pasagerii companiilor aeriene pot afla dinainte dacă zborul are conexiune Starlink",
+    "rezumat": "United Airlines a introdus o funcție care afișează probabilitatea ca aeronava să aibă internet prin satelit în momentul rezervării. Compania avertizează însă că sunt posibile schimbări de ultim moment ale avioanelor.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/how-to-find-out-if-flight-has-starlink-getting-easier-2026-12",
+    "imagine": "https://i.insider.com/6b23c24a4ded2f4fadf42e1a?width=1200&format=jpeg",
+    "data": "2026-12-17T12:52:31Z"
+  },
+  {
     "titlu": "Republica Moldova deschide ultimele două clustere de aderare la UE",
     "rezumat": "Republica Moldova va demara negocierile oficiale pe ultimele două clustere de integrare europeană. Anunțul a fost făcut de vicepremierul Cristina Gherasimov, după acordul unanim al celor 27 de state membre.",
     "sursa": "Mold-Street",
@@ -6172,131 +6298,5 @@
     "link": "https://deschide.md/calm-cere-parlamentului-sa-amane-votarea-reformei-apl-si-avertizeaza-asupra-riscurilor",
     "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797450365998-lc2dzofj2qr.jpg",
     "data": "2026-12-16T19:52:07Z"
-  },
-  {
-    "titlu": "Măsuri militare suplimentare de securitate implementate în Portul Constanța",
-    "rezumat": "Șeful Statului Major al Forțelor Navale a anunțat instalarea de sisteme avansate de supraveghere zi-noapte. Portul Constanța beneficiază acum și de tehnologii pentru detectarea dronelor subacvatice și sisteme de bruiaj.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/seful-statului-major-al-fortelor-navale-am-imbunatatit-masurile-de-securitate-pentru-portul-constanta-din-punct-de-vedere-militar-ce-masuri-au-fost-luate-1922404216512026122123060466",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23060466/1/panait1.png?width=640",
-    "data": "2026-12-16T19:52:07Z"
-  },
-  {
-    "titlu": "Giganții tehnologici din SUA și China, dați în judecată de procurori",
-    "rezumat": "Procurorii generali din patru state americane au dat în judecată nouă companii majore de inteligență artificială, printre care OpenAI, Google și Meta. Aceștia acuză companiile că dezvoltă tehnologii fără a garanta siguranța publică și controlul uman.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/openai-google-si-alti-giganti-ai-inteligentei-artificiale-dati-in-judecata-in-sua-joaca-ruleta-ruseasca-cu-vietile-noastre",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797449707200-k198d25qhoo.jpg",
-    "data": "2026-12-16T19:42:13Z"
-  },
-  {
-    "titlu": "Dennis Man ar putea pleca de la PSV Eindhoven în Serie A",
-    "rezumat": "Atacantul român Dennis Man este dorit în campionatul Italiei, fiind propus la clubul Lazio pentru perioada de transferuri din această iarnă. Jucătorul legitimat la PSV Eindhoven a fost recent ținta unor critice dure în presa din Olanda.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/stranieri/dennis-man-desfiintat-in-olanda-un-jucator-inutil-de-la-psv-e-propus-in-serie-a.html",
-    "imagine": "https://www.sport.ro/img/2026/09/27/201645/dennis-man-15.jpg?fm=jpg&q=80&fit=crop&crop=4200%2C2363%2C0%2C350&w=1280",
-    "data": "2026-12-16T19:42:13Z"
-  },
-  {
-    "titlu": "Vitali Neagu preia conducerea regiunii separatiste Transnistria",
-    "rezumat": "În urma unui scrutin nerecunoscut internațional, Vadim Krasnoselski a fost înlocuit după un deceniu în fruntea regiunii transnistrene. Noul lider, Vitali Neagu, este primul conducător separatist care deține cetățenie moldovenească.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/politic/tiraspolul-isi-schimba-liderul-cine-este-vitali-neagu-joi-in-profunzime---2774337.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/16/1797449730-e9c02352-ed6e-4004-8ad1-8128e01fc4bc.webp",
-    "data": "2026-12-16T19:42:13Z"
-  },
-  {
-    "titlu": "Cum poate apăra România litoralul românesc învățând din războiul din Ucraina",
-    "rezumat": "Șeful Statului Major al Forțelor Navale, viceamiralul Mihai Panait, a analizat lecțiile desprinse din atacurile rusești asupra porturilor ucrainene de la Dunăre. Oficialul a explicat măsurile necesare pentru securizarea zonei costiere a României.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/lectiile-invatate-de-romania-din-razboiul-din-ucraina-seful-fortelor-navale-dezvaluie-cum-poate-fi-aparat-litoralul.html",
-    "imagine": "https://stirileprotv.ro/img/2025/11/02/220000/62588292.jpg?fm=jpg&q=80&fit=crop&crop=1280%2C721%2C0%2C107&watermark=og&w=1280",
-    "data": "2026-12-16T19:42:13Z"
-  },
-  {
-    "titlu": "Vreme de primăvară de Crăciun: Temperaturi de până la 12 grade",
-    "rezumat": "Meteorologii anunță o vreme neobișnuit de caldă pentru luna decembrie, cu temperaturi maxime care vor ajunge la 12 grade Celsius. De sărbători nu va ninge, iar specialiștii avertizează asupra efectelor pe care aceste anomalii termice le au asupra naturii.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92873/temperaturi-mai-ridicate-decat-valorile-obisnuite-pentru-luna-decembrie-vor-fi-pana-la-12-grade-celsius",
-    "imagine": "https://storage.moldova1.md/images/e4e5c328-028c-47dc-806c-8d0a760a6bed.jpg",
-    "data": "2026-12-16T19:42:13Z"
-  },
-  {
-    "titlu": "Moștenirea liderului indigen Raoni, apărătorul Amazonului",
-    "rezumat": "Un omagiu adus liderului ecologist și apărătorului îndârjit al pădurii Amazoniene, șeful Raoni. Articolul reflectă activitatea sa de o viață pentru conservarea mediului și protejarea naturii.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/2026/12/in-the-words-of-chief-raoni-who-passed-away-in-2026",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2020/12/28170957/Raoni-presidindo-os-debates.jpg",
-    "data": "2026-12-16T19:42:13Z"
-  },
-  {
-    "titlu": "Poliția americană a recuperat cipuri Nvidia furate în valoare de 200 de milioane de dolari",
-    "rezumat": "Departamentul de Poliție din Fontana a anunțat recuperarea unui transport uriaș de cipuri Nvidia furate. Valoarea totală a componentelor electronice recuperate se ridică la peste 200 de milioane de dolari.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/nvidia-chips-california-200-million-arrest-2026-12",
-    "imagine": "https://i.insider.com/6b22e0c14ded2f4fadf42b94?width=1200&format=jpeg",
-    "data": "2026-12-16T19:42:13Z"
-  },
-  {
-    "titlu": "Marina militară a României și-a refăcut stocul de mine marine",
-    "rezumat": "Viceamiralul Mihai Panait a declarat că România a învățat din atacurile de la Dunăre și și-a refăcut stocul de mine marine. Acestea pot fi utilizate eficient pentru apărarea litoralului împotriva unei eventuale debarcări inamice.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/seful-statului-major-fortelor-navale-lectiile-dupa-atacurile-rusesti-asupra-porturilor-ucrainene-dunare-prima-e-utilizarea-minelor-marine-impotriva-unei-debarcari-masura-punem-practica-astfel-plan-1922401016582026122123060409",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23060409/1/panait.png?width=640",
-    "data": "2026-12-16T19:42:13Z"
-  },
-  {
-    "titlu": "Ministrul Justiției răspunde Comisiei Europene privind problema prescripției",
-    "rezumat": "Ministrul Justiției, Radu Marinescu, a anunțat că România va trimite Comisiei Europene un răspuns oficial referitor la criticile privind prescripția răspunderii penale. El a explicat impactul deciziilor Curții Constituționale asupra practicii instanțelor.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/justitie/ministrul-justitiei-raspunde-criticilor-comisiei-europene-cum-explica-radu-marinescu-problema-prescriptiei-4083175",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwOCUyRjMwJTJGMjMzOTA5M18yMzM5/MDkzX0lEMjk1MzIxX0lOUVVBTV9QaG90/b3NfT2N0YXZfR2FuZWEuanBnJnc9MTIw/MCZoPTYzMCZ6Yz0xJmhhc2g9ODBiMTBh/MTU2NWZlNDZjZjgwYmMwOGMzZDUyYWI1ZTk=.thumb.jpg",
-    "data": "2026-12-16T19:42:13Z"
-  },
-  {
-    "titlu": "Explozia din Serbia, legată de un export de armament pentru Ucraina",
-    "rezumat": "Deflagrația produsă în decembrie la o fabrică de muniții din Serbia a precedat un export planificat către un producător ceh care aprovizionează Ucraina. Detaliile apar într-un document intern al autorităților de la Belgrad.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92870/explozia-mortala-de-la-fabrica-de-munitii-din-serbia-a-avut-loc-inaintea-unui-export-catre-un-producator-de-armament-care-aprovizioneaza-ucraina",
-    "imagine": "https://storage.moldova1.md/images/c107efa8-244c-4505-b399-bdd4f9a65d24.jpg",
-    "data": "2026-12-16T19:32:39Z"
-  },
-  {
-    "titlu": "Ciprian Marica, analiză despre situația unui tricolor: „Ai nevoie de o asemenea echipă”",
-    "rezumat": "Fostul internațional român a comentat parcursul actual al unui jucător al echipei naționale în cadrul unei emisiuni sportive. Ac Acesta a subliniat importanța susținerii venite din partea clubului pentru dezvoltarea unui fotbalist.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/stranieri/marica-a-vazut-ce-se-intampla-cu-un-tricolor-si-a-dat-verdictul-pe-el-il-sustine-clubul-ai-nevoie-de-o-asa-echipa-in-cariera.html",
-    "imagine": "https://www.sport.ro/img/2026/09/12/062450/marica-2.png?fm=jpg&q=80&fit=crop&crop=1920%2C1080%2C0%2C0&w=1280",
-    "data": "2026-12-16T19:32:39Z"
-  },
-  {
-    "titlu": "Ministrul Energiei explică evoluția prețurilor la carburanți pentru 2027",
-    "rezumat": "Ministrul Cristian Bușoi a declarat că redeschiderea rafinăriei Petrotel sprijină securitatea energetică a României. Totuși, prețurile la pompă vor depinde în continuare de cotațiile internaționale ale petrolului și de contextul geopolitic.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/economic/ce-se-va-intampla-cu-pretul-carburantilor-de-la-1-ianuarie-2027-ministrul-energiei-explica-factorii-care-ar-putea-influenta-piata-23861168",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8148912-mediafax_foto-emanuel_titus_iliesi.jpg",
-    "data": "2026-12-16T19:32:39Z"
-  },
-  {
-    "titlu": "PSG a câștigat Cupa Intercontinentală după o victorie clară",
-    "rezumat": "Gruparea pariziană și-a adjudecat un nou trofeu internațional la finalul anului 2026, impunându-se în fața celor de la Mamelodi Sundowns. Meciul decisiv s-a disputat în Qatar, care a găzduit turneul pentru al treilea an consecutiv.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/16/psg-beat-mamelodi-sundowns-2-0-in-qatar-to-retain-fifa-intercontinental-cup-title",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/80/81/1200x675_cmsv2_2fc214e7-34b2-5ccc-afb8-d7c74a200334-10038081.jpg",
-    "data": "2026-12-16T19:32:39Z"
   }
 ]
