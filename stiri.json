@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Șeful Mercor explică situația proiectelor oprite după incidentul de securitate",
+    "rezumat": "Directorul executiv al companiei Mercor a comentat acuzațiile privind operațiunile din China. Reacția vine după ce un cont anonim și-a retras acuzațiile inițiale.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800",
+    "data": "2026-12-17T22:12:27Z"
+  },
+  {
+    "titlu": "Legea care blochează vânzarea acțiunilor statului a ajuns la CCR",
+    "rezumat": "Actul normativ care interzice vânzarea participațiilor statului în companii și bănci până în 2027 este analizat de Curtea Constituțională. Măsura stârnește controverse privind intervenția statului în economie.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/legea-care-blocheaza-vanzarea-actiunilor-statului-2579722.html",
+    "imagine": "https://cdn.adh.reperio.news/image-e/edc5367d-87e5-4dc9-b24c-34c3c20eef24/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-17T22:12:27Z"
+  },
+  {
+    "titlu": "Universitatea Craiova, învinsă de FC Copenhaga în Conference League",
+    "rezumat": "Formația din Bănie a pierdut confruntarea cu danezii de la FC Copenhaga. În urma acestui rezultat, oltenii vor evolua în play-off-ul pentru optimile competiției.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/conference-league/leii-danezi-au-facut-prapad-la-craiova-calificare-cu-gust-amar-pentru-olteni.html",
+    "imagine": "https://www.sport.ro/img/2026/12/17/214444/universitatea-craiova-fc-copenhaga-uefa-conference-league-17122026.jpg?fm=jpg&q=80&fit=crop&crop=4925%2C2771%2C0%2C346&w=1280",
+    "data": "2026-12-17T22:12:27Z"
+  },
+  {
+    "titlu": "Secretarul Comerțului din SUA, audiat în Senat pe tema exporturilor",
+    "rezumat": "Howard Lutnick a depus mărturie în fața Comisiei Bancare a Senatului american. Audierea a vizat politica de control al exporturilor în urma scandalului Nvidia.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+    "data": "2026-12-17T22:12:27Z"
+  },
+  {
+    "titlu": "Universitatea Craiova ratează calificarea directă în optimile Conference League",
+    "rezumat": "Gruparea craioveană a fost învinsă pe teren propriu de FC Copenhaga în ultima etapă a grupei. Oltenii își vor continua parcursul european în faza de play-off.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/sport/universitatea-craiova-play-off-conference-league-copenhaga-23861972",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/universitatea-craiova-fc-copenhaga-scaled.jpg",
+    "data": "2026-12-17T22:12:27Z"
+  },
+  {
+    "titlu": "AS Monaco a câștigat grupa de Conference League după un succes categoric",
+    "rezumat": "Echipa franceză s-a impus cu scorul de 6-0 în fața formației Lincoln Red Imps din Gibraltar. Această victorie i-a asigurat primul loc în grupa unică a competiției.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/conference-league-as-monaco-a-castigat-grupa-unica-dupa-6-0-cu-lincoln-red-imps-1922400718502026120023064688",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23064688/1/conference-league-2.jpg?width=640",
+    "data": "2026-12-17T22:12:27Z"
+  },
+  {
     "titlu": "Newsweek dă în judecată OpenAI pentru încălcarea drepturilor de autor",
     "rezumat": "Publicația Newsweek s-a alăturat valului de procese intentate împotriva OpenAI. Compania este acuzată că a folosit articole protejate pentru a antrena modelele de inteligență artificială.",
     "sursa": "Al Jazeera",
@@ -6244,59 +6298,5 @@
     "link": "https://www.euronews.com/2026/12/17/christmas-market-security-not-a-matter-of-right-or-left-says-mep",
     "imagine": "https://images.euronews.com/articles/stories/10/03/83/92/1200x675_cmsv2_8f167f46-07b5-5a29-8c54-f97f59659966-10038392.jpg",
     "data": "2026-12-17T11:12:21Z"
-  },
-  {
-    "titlu": "Prognoză meteo optimistă pentru sărbătorile de iarnă în Europa",
-    "rezumat": "Mai multe regiuni din Germania și Austria ar putea beneficia de un peisaj alb de Crăciun. Meteorologii analizează șansele de ninsoare pentru diverse orașe europene în perioada următoare.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/unde-va-ninge-de-craciun-in-europa-germania-si-austria-printre-tarile-care-ar-put",
-    "imagine": "https://www.datocms-assets.com/43475/1797502321-idat-wawel-7672097.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-17T11:12:21Z"
-  },
-  {
-    "titlu": "Avertisment privind o ordonanță controversată privind datoriile companiilor",
-    "rezumat": "Raluca Turcan solicită public suspendarea unui act normativ care ar permite stingerea datoriilor prin active. Deputatul liberal acuză formațiunea politică PSD de pregătirea unui nou mecanism financiar păgubos.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/turcan-psd-pregateste-tun-financiar-permita-companiilor-au-beneficiat-credite-miliarde-lei-isi-stinga-datoriile-cedarea-unor-active-catre-stat-ii-cer-public-premierului-luca-niculescu-opreasca-1922405417502026121223062316",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23062316/1/780160806-2122581305355825-7766442381217718303-n.jpg?width=640",
-    "data": "2026-12-17T11:12:21Z"
-  },
-  {
-    "titlu": "Fonduri europene substanțiale pentru tehnologii militare anti-dronă",
-    "rezumat": "Comisia Europeană finanțează dezvoltarea de arme laser dedicate combaterii amenințărilor aeriene. Bugetul alocat prin programul european se ridică la zeci de milioane de euro.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/tehnologie-militara/ue-va-aloca-40-de-milioane-de-euro-pentru-dezvoltarea-unor-arme-laser-europene-destinate-combaterii-dronelor-19291589",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/elicopter-militar-arma-laser-energie-dirijata_prf.jpg",
-    "data": "2026-12-17T11:12:21Z"
-  },
-  {
-    "titlu": "Producătorii de telefoane ar putea folosi memorii RAM reciclate",
-    "rezumat": "Criza memoriilor RAM ar putea obliga producătorii de dispozitive mobile să recupereze componente din telefoane vechi. Măsura ar putea fi aplicată pe scară largă până în 2027.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/peste-50-de-milioane-de-telefoane-ar-putea-avea-ram-recuperat-din-dispozitive-vechi-in-2027-de-ce-recurg-producatorii-la-aceasta-solutie",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/02/Scumpire-telefoane-mobile.jpg",
-    "data": "2026-12-17T11:02:11Z"
-  },
-  {
-    "titlu": "Reguli stricte pentru deținerea de specii exotice în Republica Moldova",
-    "rezumat": "Autoritățile introduc noi reglementări privind speciile de animale absente din fauna locală. Este vizată obligativitatea obținerii unor permise speciale pentru deținerea acestora.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/permis-obligatoriu-pentru-pestii-exotici-si-speciile-absente-din-fauna-locala",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b23b3f172454_6b23acce48e5c_R3_18227.webp",
-    "data": "2026-12-17T11:02:11Z"
-  },
-  {
-    "titlu": "Banca Națională avertizează asupra unor noi riscuri inflaționiste",
-    "rezumat": "Scumpirile din Republica Moldova ar putea depăși estimările inițiale ale Băncii Naționale până în 2027. Politica bugetară a Guvernului riscă să amplifice presiunile inflaționiste.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/bugetul-guvernului-risca-sa-puna-gaz-pe-focul-scumpirilor-avertismentul-bancii-nationale",
-    "imagine": "https://bani.md/wp-content/uploads/2022/05/scumpiri.png",
-    "data": "2026-12-17T11:02:11Z"
   }
 ]
