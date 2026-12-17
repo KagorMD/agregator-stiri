@@ -1,5 +1,140 @@
 [
   {
+    "titlu": "București: Trei falși polițiști au jefuit doi cetățeni străini",
+    "rezumat": "Trei bărbați cu vârste între 55 și 68 de ani au fost reținuți după ce s-au dat drept polițiști și au furat bani de la doi turiști străini, folosind metoda „Maradona”.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/3-barbati-din-bucuresti-au-folosit-metoda-maradona-sau-dat-drept-politisti-si-au-jefuit-2-cetateni-straini-675924.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/17/nbQxONmOYdH_3O.jpg",
+    "data": "2026-12-17T12:11:59Z"
+  },
+  {
+    "titlu": "Posturile TV din Republica Moldova, accesibile în regiunea transnistreană",
+    "rezumat": "Locuitorii din stânga Nistrului au acum acces liber la televiziunile din Republica Moldova. Măsura a fost realizată cu sprijinul Misiunii OSCE pentru a spori încrederea între cele două maluri.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/posturile-tv-moldovenesti-disponibile-in-regiunea-transnistreana",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797509340142-rpyht2okqi.jpeg",
+    "data": "2026-12-17T12:11:59Z"
+  },
+  {
+    "titlu": "Sistemul bancar din Moldova are mai puține credite depreciate decât România",
+    "rezumat": "Republica Moldova înregistrează o pondere a creditelor depreciate semnificativ mai mică decât cea din mai multe țări UE. Banca Națională explică însă că acest lucru poate fi influențat de diferențele metodologice de raportare.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/surpriza-in-sectorul-bancar-moldova-are-o-pondere-a-creditelor-depreciate-de-aproape-trei-ori-mai-mica-decat-romania",
+    "imagine": "https://bani.md/wp-content/uploads/2023/01/banci-simbol-e1675087516273.jpg",
+    "data": "2026-12-17T12:11:59Z"
+  },
+  {
+    "titlu": "Trei autoturisme, incendiate intenționat pe o stradă din Tecuci",
+    "rezumat": "Pompierii au intervenit în noaptea de miercuri spre joi pentru a stinge flăcările care au cuprins trei mașini parcate în Tecuci. Autoritățile suspectează o acțiune intenționată.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/trei-masini-au-fost-incendiate-in-tecuci-focul-ar-fi-fost-pus-intentionat.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/17/112440/incneidu.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-17T12:11:59Z"
+  },
+  {
+    "titlu": "Parlamentul de la Chișinău a aprobat noua reformă teritorială",
+    "rezumat": "Deputații moldoveni au votat proiectul de reorganizare administrativ-teritorială a țării. Prin această reformă, numărul primăriilor va fi redus la 275.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/noua-reforma-administrativ-teritoriala-a-republicii-moldova-votata-de-parlamentul",
+    "imagine": "https://www.datocms-assets.com/43475/1790931762-moldova-impartita.png?auto=format&fit=max&w=1200",
+    "data": "2026-12-17T12:11:59Z"
+  },
+  {
+    "titlu": "Facilități fiscale aprobate în primă lectură pentru transportul din UE",
+    "rezumat": "Parlamentul a votat în primă lectură măsuri de sprijin fiscal pentru mijloacele de transport introduse temporar din Uniunea Europeană.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/parlamentul-aproba-in-prima-lectura-facilitati-fiscale-pentru-transporturile-introduse-temporar-din-ue",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b23c1f287cb3_6b23b3d62934a_R3_28203.webp",
+    "data": "2026-12-17T12:11:59Z"
+  },
+  {
+    "titlu": "Ce trebuie să știi despre popularitatea modelelor AI deschise",
+    "rezumat": "Specialiștii explică tendințele actuale din jurul modelelor de inteligență artificială cu sursă deschisă. Aceștia subliniază că acestea nu funcționează exact la fel ca software-ul open source tradițional.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026.jpg",
+    "data": "2026-12-17T12:11:59Z"
+  },
+  {
+    "titlu": "Noi funcționalități pentru șoferi lansate în aplicația guvernamentală EVO",
+    "rezumat": "Șoferii pot verifica direct în aplicația EVO amenzile surprinse de camerele de supraveghere a traficului și pot indica cine a fost la volan. De asemenea, platforma calculează automat și permite achitarea taxei de drum.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92911/noi-servicii-in-aplicatia-evo-soferii-pot-verifica-rapoartele-video-privind-incalcarile-rutiere-si-achita-taxa-de-drum",
+    "imagine": "https://storage.moldova1.md/images/a187ea40-6f59-4e18-bd8c-ed9e90d93e69.jpg",
+    "data": "2026-12-17T12:11:59Z"
+  },
+  {
+    "titlu": "Cinci rețineri în Japonia după moartea unui ofițer bătut cu sabia",
+    "rezumat": "Autoritățile din Japonia au reținut cinci persoane în urma decesului unui ofițer în timpul unui antrenament neautorizat. Ministerul Apărării este în centrul unei anchete privind aceste incidente.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/japan/japan-officers-arrested-mountain-training-matsumoto-b3104411.html",
+    "imagine": "https://static.independent.co.uk/2026/12/17/09/2308717803..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-17T12:11:59Z"
+  },
+  {
+    "titlu": "Kazahstanul promite livrări sigure de energie către statele G20",
+    "rezumat": "Președintele kazah și-a reafirmat rolul țării de furnizor energetic strategic. Acesta a pledat pentru întărirea cooperării internaționale și a subliniat importanța rutei de transport TRIPP.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/17/kazakhstan-pledges-reliable-energy-supplies-to-g20-countries",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/47/63/1200x675_cmsv2_d3270b44-d0bd-5b5c-a7cd-043b77ff1b30-10034763.jpg",
+    "data": "2026-12-17T12:11:59Z"
+  },
+  {
+    "titlu": "Jurnalistul Apostolos Staikos a lansat o carte despre criza migranților",
+    "rezumat": "Un reporter Euronews a transformat relatările sale TV despre criza refugiaților din Grecia într-o carte emoționantă. Volumul adună povești umane culese din mijlocul evenimentelor.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/17/a-write-to-live-euronews-reporter-apostolos-staikos-pens-book-on-effects-of-greeces-migran",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/71/04/1200x675_cmsv2_2e99d0be-6893-57af-902f-69fab5ce7880-10037104.jpg",
+    "data": "2026-12-17T12:11:59Z"
+  },
+  {
+    "titlu": "Fostul deputat Constantin Țuțu, dus sub escortă la cabinetul stomatologic",
+    "rezumat": "Fostul parlamentar Constantin Țuțu, condamnat la opt ani de închisoare pentru trafic de influență, a fost transportat sub pază strictă la dentist. Deplasarea s-a făcut din motive medicale.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/0627db20dcd32a05/video-fostul-deputat-constantin-tutu-condamnat-la-opt-ani-de-inchisoare-a-fost-adus-sub-escorta-la-dentist.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261217131236/f257738c-79f6-47eb-ace6-21de351e318a.jpg",
+    "data": "2026-12-17T12:11:59Z"
+  },
+  {
+    "titlu": "Uniunea Europeană a adoptat cel de-al 22-lea pachet de sancțiuni contra Rusiei",
+    "rezumat": "Noile măsuri europene vizează sectoarele financiar și energetic ale Rusiei, precum și platformele de criptomonede. De asemenea, pachetul include interdicții pentru sportivii ruși și persoane implicate în conflict.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/externe/ue-a-adoptat-al-22-lea-pachet-de-sanctiuni-impotriva-rusiei-ce-masuri-vizeaza-moscova-23861575",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/8173691-hepta_mediafax_foto-abacapress_hepta.jpg",
+    "data": "2026-12-17T12:11:59Z"
+  },
+  {
+    "titlu": "Adrian Caragea: „Dinamo a fost o unică experiență pentru mine”",
+    "rezumat": "Fostul campion al Italiei cu Sassuolo Primavera vorbește despre provocările carierei sale. Atacantul de la PAOK Salonic recunoaște că și-ar fi dorit mai mult sprijin din partea clubului român.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/stranieri/adrian-caragea-acum-fotbalist-la-paok-salonic-si-student-dinamo-o-experienta-unica-dar-mi-as-fi-dorit-sprijinul-clubului.html",
+    "imagine": "https://www.sport.ro/img/2026/12/17/112830/caragea-paok-1.jpeg?fm=jpg&q=80&fit=crop&crop=1071%2C601%2C0%2C22&w=1280",
+    "data": "2026-12-17T12:11:59Z"
+  },
+  {
+    "titlu": "Hotelurile din SUA care impresionează cu decoruri spectaculoase de Crăciun",
+    "rezumat": "Mai multe unități hoteliere din Statele Unite își întâmpină oaspeții cu sculpturi gigantice din gheață și patinoar propriu. Aceste locații investesc masiv în atmosfera de sărbătoare pentru sezonul de iarnă.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/us-hotels-with-grandiose-christmas-displays-decoartions-holidays-2026-12",
+    "imagine": "https://i.insider.com/675897e152dd0818d1a64bb6?width=1200&format=jpeg",
+    "data": "2026-12-17T12:11:59Z"
+  },
+  {
     "titlu": "Meta limitează timpul petrecut de adolescenți pe rețelele sociale",
     "rezumat": "Platformele Facebook și Instagram introduc o limită zilnică de două ore pentru adolescenți. De asemenea, accesul la aplicații va fi blocat pe timpul nopții pentru a preveni utilizarea excesivă.",
     "sursa": "Playtech",
@@ -6163,140 +6298,5 @@
     "link": "https://www.news.ro/sport/baschet-masculin-u-bt-cluj-siauliai-scor-110-98-in-grupa-b-a-bkt-eurocup-1922404716232026122023060410",
     "imagine": "https://i0.1616.ro/media/2/2701/33670/23060410/1/plavsic-umana-face.jpg?width=640",
     "data": "2026-12-16T18:52:26Z"
-  },
-  {
-    "titlu": "Pentagonul evită să comenteze informațiile privind trupele din Guantanamo",
-    "rezumat": "Administrația Trump analizează posibilitatea trimiterii unui număr suplimentar de militari americani în Cuba. Aceștia ar urma să participe la diverse exerciții de antrenament.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b22d26d04-1797444205.jpg?resize=1920%2C1440",
-    "data": "2026-12-16T18:52:26Z"
-  },
-  {
-    "titlu": "Cum reușește o femeie să se bucure de sărbători fără stres",
-    "rezumat": "Pentru a evita epuizarea din perioada sărbătorilor, o femeie a decis să le dea sarcini clare invitaților săi înainte de sosire. Stabilirea unor limite sănătoase a ajutat-o să se bucure cu adevărat de timpul petrecut în familie.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/holiday-mental-load-family-expectations-setting-boundaries-2026-12",
-    "imagine": "https://i.insider.com/6b1812fed21ca442db6d14a0?width=1200&format=jpeg",
-    "data": "2026-12-16T18:52:26Z"
-  },
-  {
-    "titlu": "Horațiu Moldovan și-a reziliat contractul cu formația turcă Eyupspor",
-    "rezumat": "Portarul român în vârstă de 28 de ani nu mai este jucătorul clubului Eyupspor. Părțile au ajuns la un acord amiabil pentru încetarea înțelegerii contractuale.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/stranieri/out-horatiu-moldovan-si-a-reziliat-contractul-in-turcia-ce-urmeaza-pentru-portarul-roman.html",
-    "imagine": "https://www.sport.ro/img/2026/11/30/105012/horatiu-moldovan-11.jpg?fm=jpg&q=80&fit=crop&crop=3439%2C1932%2C0%2C77&w=1280",
-    "data": "2026-12-16T18:52:26Z"
-  },
-  {
-    "titlu": "Cereri numeroase pentru locuințe eficiente energetic în Republica Moldova",
-    "rezumat": "Peste 80 de persoane s-au înscris în programul pentru obținerea de granturi destinate construcției de locuințe eficiente energetic. Finanțarea este însă limitată la doar 22 de beneficiari, prioritate având familiile numeroase.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92865/peste-80-de-cereri-pentru-22-de-locuinte-eficiente-energetic-cine-va-avea-prioritate-la-obtinerea-granturilor-de-pana-la-60-000-de-euro",
-    "imagine": "https://storage.moldova1.md/images/b5eed4b2-1dfd-4c80-82cc-765f145e2fa0.jpg",
-    "data": "2026-12-16T18:52:26Z"
-  },
-  {
-    "titlu": "Rusia a folosit instrumente AI americane pentru recrutare în scopuri militare",
-    "rezumat": "Mai multe companii americane de tehnologie au descoperit că agenții de recrutare ruși au folosit instrumente de inteligență artificială și rețele sociale. Acestea au fost utilizate pentru a atrage cetățeni străini în războiul din Ucraina.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad.jpg",
-    "data": "2026-12-16T18:52:26Z"
-  },
-  {
-    "titlu": "Impactul financiar al superproducțiilor cinematografice asupra acțiunilor marilor studiouri",
-    "rezumat": "Lansarea simultană a filmelor „Avengers: Doomsday” și „Dune: Partea III” ar putea genera încasări uriașe în cinematografe. Totuși, analiștii avertizează că succesul de la box office nu garantează automat profituri pentru investitorii de la bursă.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/avengers-si-dune-pot-aduce-miliarde-la-box-office-ce-inseamna-insa-asta-pentru-investitori_1005717.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/08/Raul-Putilean.jpg",
-    "data": "2026-12-16T18:52:26Z"
-  },
-  {
-    "titlu": "O femeie din Cahul a pierdut o sumă mare prin înșelăciune",
-    "rezumat": "O locuitoare din Cahul în vârstă de 61 de ani a fost victimă a unei escrocherii sofisticate. Infractorii s-au dat drept polițiști și operatori economici, convingând-o să piardă peste 100.000 de lei.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/au-amenintat-o-cu-acuzatii-de-terorism-si-au-lasat-o-fara-bani-o-femeie-din-cahul-a-pierdut-peste-o-suta-de-mii-de-lei",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/07/bani-.jpg",
-    "data": "2026-12-16T18:52:26Z"
-  },
-  {
-    "titlu": "Democrații din Camera Reprezentanților pregătesc o lege pentru inteligența artificială",
-    "rezumat": "Democrații au publicat un document mult așteptat care ar putea sta la baza politicilor privind inteligența artificială pentru viitoarea majoritate. Proiectul a fost elaborat în mare parte în secret.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/house-democrats-release-their-ai-bill-of-rights-2026-12",
-    "imagine": "https://i.insider.com/6b22d707633baedd74251ad2?width=1200&format=jpeg",
-    "data": "2026-12-16T18:42:28Z"
-  },
-  {
-    "titlu": "Patru state americane dau în judecată giganții din domeniul inteligenței artificiale",
-    "rezumat": "Procurorii generali din patru state americane au dat în judecată mari companii de AI din SUA și China. Aceștia cer ca modelele de inteligență artificială să fie validate de examinatori independenți.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/patru-state-americane-actioneaza-in-comun-in-justitie-companiile-mari-de-inteligenta-artificiala-care-joaca-ruleta-ruseasca-cu-viata-fiecaruia-dintre-rezidentii-statelor-noastre_1005713.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/08/ai-om-inteligenta-artificiala-viitor-man-versus-machine-53465.jpg",
-    "data": "2026-12-16T18:42:28Z"
-  },
-  {
-    "titlu": "Meta introduce funcția Muse pe ochelarii inteligenți în SUA",
-    "rezumat": "Meta lansează asistentul Muse pe ochelarii săi inteligenți, fiind disponibil în fază de testare pentru utilizatorii din Statele Unite.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-16T18:42:28Z"
-  },
-  {
-    "titlu": "Detalii de la cina privată dintre Donald Trump și Xi Jinping",
-    "rezumat": "Beijingul susține că Donald Trump s-ar fi arătat deschis la exporturi mai mari de semiconductori spre China. În cadrul cinei din Florida au fost discutate și aspecte legate de Taiwan.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/2ed49d48feb8a94a/ce-ar-fi-negociat-donald-trump-cu-xi-jinping-la-o-cina-privata-taiwan-si-exporturile-de-cipuri-in-centrul-discutiilor.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261216201224/eebb98c1-21f8-4e18-b8e4-d0dbadeca67a.png",
-    "data": "2026-12-16T18:42:28Z"
-  },
-  {
-    "titlu": "Sysco finalizează preluarea Restaurant Depot după blocajul de la FTC",
-    "rezumat": "Sysco a finalizat tranzacția prin care preia 172 de magazine en-gros. Compania estimează economii anuale de 250 de milioane de dolari.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/sysco-restaurant-depot-deal-ftc-deadlock-121626",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/sysco.jpg",
-    "data": "2026-12-16T18:42:28Z"
-  },
-  {
-    "titlu": "MApN explică zgomotele puternice auzite recent la Ploiești",
-    "rezumat": "Ministerul Apărării a explicat că zgomotele au fost provocate de avioane F-16 care au zburat cu viteză supersonică. Zborurile de acest tip sunt necesare atunci când timpul de reacție este esențial.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/mapn-explica-ii-in-cazul-bubuiturilor-auzite-la-ploiesti-zborul-supersonic-e-necesar-cand-timpul-de-reac-ie-e-esen-ial.html",
-    "imagine": "https://stirileprotv.ro/img/2025/05/21/210000/62545976.jpg?fm=jpg&q=80&fit=crop&crop=2048%2C1152%2C0%2C43&watermark=og&w=1280",
-    "data": "2026-12-16T18:42:28Z"
-  },
-  {
-    "titlu": "Cerințele pentru viitorul ministru al Apărării, enunțate de Ciorici",
-    "rezumat": "Un viitor ministru al Apărării trebuie să împărtășească valorile asumate de Guvern. Declarația a fost făcută de Ciorici cu privire la profilul noului ministru.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/sa-impartaseasca-valorile-guvernului-ciorici-spune-ce-calitati-trebuie-sa-aiba-viitorul-ministrul-al-apararii",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/ciorici-ministerul-apararii.png",
-    "data": "2026-12-16T18:42:28Z"
-  },
-  {
-    "titlu": "Guvernul pregătește asumarea răspunderii pe bugetul din 2027",
-    "rezumat": "Executivul intenționează să își angajeze răspunderea în Parlament pentru bugetul de stat pe anul 2027. Evenimentul ar urma să aibă loc înaintea Crăciunului, cel mai probabil pe 22 decembrie.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/economie/guvernul-vrea-sa-si-asume-raspunderea-pentru-bugetul-pe-2027-inainte-de-craciun-surse",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/Luca-la-Guvern.jpeg",
-    "data": "2026-12-16T18:42:28Z"
   }
 ]
