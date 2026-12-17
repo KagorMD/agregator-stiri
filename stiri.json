@@ -1,20 +1,137 @@
 [
   {
+    "titlu": "Platforma Crux atrage 100 de milioane dolari pentru energia necesară AI",
+    "rezumat": "Compania Crux a obținut o finanțare de 100 de milioane de dolari pentru a sprijini infrastructura energetică. Investiția vine pe fondul creșterii masive a cererii de electricitate cauzată de dezvoltarea inteligenței artificiale.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Allen-Kramer-and-Alfred-Johnson-Crux-cofounders.jpeg?resize=1200,1012",
+    "data": "2026-12-17T16:22:15Z"
+  },
+  {
+    "titlu": "Vicepreședinta Filipinelor, destituită în urma unui proces de suspendare",
+    "rezumat": "Senatul din Filipine a votat condamnarea Sarei Duterte în cadrul procedurii de impeachment. Vicepreședinta a fost găsită vinovată de acumularea de averi nejustificate.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/articles/ck9d77qdlw15o",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/26b7/live/b3cd85f0-fa29-11f1-89f2-4ff09550d950.jpg",
+    "data": "2026-12-17T16:22:15Z"
+  },
+  {
+    "titlu": "Deschiderea clusterelor de negocieri cu UE, un succes pentru Republica Moldova",
+    "rezumat": "Experții salută lansarea tuturor clusterelor de negocieri cu Uniunea Europeană ca pe un succes diplomatic major. Autoritățile sunt însă avertizate că succesul depinde de capacitatea reală de a aplica legislația europeană.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92934/expert-despre-decizia-de-a-deschide-toate-clusterele-de-negocieri-cu-ue--un-succes-politic-si-diplomatic-foarte-mare-ne-da-motive-sa-fim-optimisti-",
+    "imagine": "https://storage.moldova1.md/images/8d95845d-3279-4cfb-9fb4-7964c2d16f6d.jpg",
+    "data": "2026-12-17T16:22:15Z"
+  },
+  {
+    "titlu": "SRI a dejucat noi tentative de sabotaj rusesc în România",
+    "rezumat": "Autoritățile române au oprit planurile de sabotaj coordonate de Rusia, care vizau obiective sensibile din industria de apărare și infrastructură. Operațiunile au fost contracarate eficient de serviciile de securitate.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/noi-tentative-de-sabotaj-coordonate-din-rusia-dejucate-tinte-din-industria-de-aparare-si-energie-675995.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F17%2F675995%2Fsri-528e9571.jpg&w=1200&h=630&c=1",
+    "data": "2026-12-17T16:22:15Z"
+  },
+  {
+    "titlu": "Avertisment privind scumpirile masive la energie din 2028 prin sistemul ETS2",
+    "rezumat": "Ministrul Natalia Intotero a atras atenția asupra impactului economic al noului sistem european de certificate de emisii. Implementarea acestuia ar putea genera creșteri semnificative ale prețurilor la gaze, energie electrică și combustibil.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/natalia-intotero-avertizeaza-ca-aplicarea-ets2-ar-putea-scumpi-energia-cu-60-gazele-cu-30-si-carburantii-cu-cel-putin-150-lei-din-2028-23861766",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8173245-mediafax_foto-alexandru_dobre.jpg",
+    "data": "2026-12-17T16:22:15Z"
+  },
+  {
+    "titlu": "UE aprobă al 22-lea pachet de sancțiuni împotriva Rusiei",
+    "rezumat": "Uniunea Europeană a extins restricțiile comerciale și financiare la adresa Federației Ruse. Noile măsuri vizează tranzacțiile bancare, exporturile de produse cu dublă utilizare și piața criptomonedelor.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/ue-a-adoptat-al-22-lea-pachet-de-sanctiuni-financiare-si-comerciale-impotriva-rusiei",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/10/UE.jpg",
+    "data": "2026-12-17T16:22:15Z"
+  },
+  {
+    "titlu": "Investigație: Fonduri europene pentru mediu, gestionate de firme cu probleme",
+    "rezumat": "O investigație arată că o parte semnificativă din bugetul UE pentru modernizarea industrială este direcționată către proiecte riscante. Contractele sunt adesea realizate de consultanți cu probleme de integritate și conexiuni politice.",
+    "sursa": "Context.ro",
+    "regiune": "RO",
+    "link": "https://context.ro/proiectele-elcen-finantate-cu-milioane-de-euro-din-fondul-de-modernizare-realizate-cu-consultanti-suspectati-de-coruptie-si-cu-conexiuni-politice",
+    "imagine": "https://context.ro/wp-content/uploads/2026/12/ID238687-INQUAM-PHOTOS-GYOZO-BAGHIU.jpg",
+    "data": "2026-12-17T16:22:15Z"
+  },
+  {
+    "titlu": "Populația SUA a stagnat în 2026 din cauza migrației scăzute",
+    "rezumat": "Datele oficiale indică o creștere demografică aproape inexistentă în SUA pe parcursul anului 2026. Nivelul migrației internaționale a atins un minim istoric, ducând la scăderea populației în mai multe state.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/us-population-small-growth-historic-immigration-low-negative-2026-12",
+    "imagine": "https://i.insider.com/6b23dd23bcb528b2c13f7b17?width=1200&format=jpeg",
+    "data": "2026-12-17T16:22:15Z"
+  },
+  {
+    "titlu": "Recrutări prin Telegram pentru sabotarea unor obiective strategice din România",
+    "rezumat": "Autoritățile române au avertizat asupra unor acțiuni ostile coordonate de Rusia pe teritoriul țării. Persoane vulnerabile financiar sunt recrutate pentru a executa acte de sabotaj asupra infrastructurii critice.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/tentative-de-sabotaj-ale-rusiei-la-obiective-strategice-din-romania-cetateni-stra",
+    "imagine": "https://www.datocms-assets.com/43475/1797523508-16900150478531978656.jpeg?auto=format&fit=max&w=1200",
+    "data": "2026-12-17T16:22:15Z"
+  },
+  {
+    "titlu": "Rory Stewart: Europa trebuie să reducă dependența de SUA și China",
+    "rezumat": "Fostul ministru britanic Rory Stewart susține că Europa riscă să fie blocată într-o poziție de vulnerabilitate. Acesta îndeamnă statele europene să își construiască propriile alternative economice și politice.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/17/europe-must-break-reliance-on-us-and-china-rory-stewart-warns",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/83/72/1200x675_cmsv2_07103007-5136-5f68-9868-eaf92dea8c8a-10028372.jpg",
+    "data": "2026-12-17T16:22:15Z"
+  },
+  {
+    "titlu": "Maia Sandu salută deschiderea negocierilor pe ultimele grupuri de capitole",
+    "rezumat": "Președinta Maia Sandu a reacționat pozitiv la avansarea negocierilor de aderare a Republicii Moldova la Uniunea Europeană. Procesul marchează o etapă crucială în integrarea europeană a țării.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/maia-sandu-saluta-deschiderea-negocierilor-cu-ue-pe-ultimele-doua-grupuri-de-capitole",
+    "imagine": "https://www.ziarulnational.md/getimages/800x536x2/large/6b240844ad1a6_6b23fa441241f_1-1.webp",
+    "data": "2026-12-17T16:22:15Z"
+  },
+  {
+    "titlu": "UPS comandă 20 de avioane cargo de la Boeing",
+    "rezumat": "Compania UPS și-a extins flota aeriană prin achiziționarea a 20 de aeronave cargo model 777. Contractul include și o opțiune pentru achiziția a încă opt unități din noua variantă a avionului.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/ups-boeing-777-freighters-order-air-cargo-121726",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/12-15-26-Boeing-UPS-777F-and-777-8F.jpg",
+    "data": "2026-12-17T16:22:15Z"
+  },
+  {
+    "titlu": "Tentative de sabotaj rusesc la Baza Mihail Kogălniceanu",
+    "rezumat": "MApN a documentat încercări de sabotaj rusesc asupra unor ținte strategice, inclusiv Baza Aeriană Mihail Kogălniceanu. Recrutările pentru aceste misiuni ilicite au fost realizate prin Telegram, cu plăți în criptomonede.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/mapn-tentative-de-sabotaj-coordonate-din-federatia-rusa-inclusiv-asupra-bazei-mihail-kogalniceanu-recrutari-prin-telegram-plati-in-criptomonede-si-misiuni-de-incendiere-a-unor-obiective-1922405717002026121723063445",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23063445/1/mapn1.jpg?width=640",
+    "data": "2026-12-17T16:22:15Z"
+  },
+  {
+    "titlu": "Șofer surprins făcând drifturi în Capitală, sub ochii polițiștilor",
+    "rezumat": "Un tânăr de 22 de ani este cercetat de poliție după ce a fost filmat efectuând manevre periculoase pe strada Calea Ieșilor. Șoferul riscă acum suspendarea dreptului de a conduce.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/616bc0f6fa1d0bc5/video-drifturi-in-miez-de-noapte-pe-calea-iesilor-un-sofer-risca-sa-ramana-fara-permis-dupa-ce-a-efectuat-manevrele-chiar-sub-ochii-politistilor.html",
+    "imagine": "https://media.unimedia.info/unimedia/2026121718128/782b1a0c5ddac5b4273469c6149e38445615e72953c5342c83ffafd4452d95d5.jpg",
+    "data": "2026-12-17T16:22:15Z"
+  },
+  {
     "titlu": "Noile programe pentru examenul de Definitivat 2027, publicate în Monitorul Oficial",
     "rezumat": "Ministerul Educației a publicat noile programe pentru examenul național de definitivare în învățământ din 2027. Aceasta este ultima sesiune organizată în formula actuală, profesorii debutanți având deja la dispoziție documentele oficiale.",
     "sursa": "Edupedu",
     "regiune": "RO",
     "link": "https://www.edupedu.ro/oficial-programele-pentru-definitivat-2027-au-fost-modificate-ce-au-de-pregatit-profesorii-debutanti-descarca-documentele",
     "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/captura-ordin.jpg",
-    "data": "2026-12-17T16:12:22Z"
-  },
-  {
-    "titlu": "Uniunea Europeană anticipează o nouă eră în parteneriatul strategic cu statele din Golf",
-    "rezumat": "Emisarul special al UE pentru Golf a subliniat că Qatarul și celelalte state din regiune își doresc o cooperare strânsă cu Europa. Obiectivul comun este gestionarea eficientă a crizelor globale și a rivalităților geopolitice actuale.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/17/eus-gulf-envoy-foresees-a-new-era-for-strategic-eu-gulf-alliance",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/41/67/1200x675_cmsv2_4aa269f2-2706-57f8-ab5f-00a717206919-10024167.jpg",
     "data": "2026-12-17T16:12:22Z"
   },
   {
@@ -6181,122 +6298,5 @@
     "link": "https://protv.md/ucraina/zelenski-il-acuza-pe-trump-ca-nu-urmareste-cu-adevarat-pacea-in-ucraina---2774345.html",
     "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/17/1797488402-58531496-65c6-473f-9ed6-d7499491b1b4.webp",
     "data": "2026-12-17T06:32:11Z"
-  },
-  {
-    "titlu": "Misterul baloanelor care au alarmat spațiul aerian românesc",
-    "rezumat": "Administrația Națională de Meteorologie a confirmat că nu a lansat cele două baloane care au traversat județele Maramureș și Suceava. Autoritățile analizează traseul obiectelor care au pus în alertă apărarea aeriană.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/baloanele-care-au-pus-in-alerta-apararea-aeriana-a-romaniei-nu-apartin-anm-ce-ara",
-    "imagine": "https://www.datocms-assets.com/43475/1797433399-harta-traseu-baloane-meteo.jpeg?auto=format&fit=max&w=1200",
-    "data": "2026-12-17T06:32:11Z"
-  },
-  {
-    "titlu": "Cum reușesc berzele albe din Europa să supraviețuiască în mediul modern",
-    "rezumat": "În timp ce multe păsări specifice pajiștilor, precum nagâțul, aproape au dispărut din cauza agriculturii industriale, berza albă reușește să se adapteze cu succes pe terenurile transformate de oameni.",
-    "sursa": "Yale Environment 360",
-    "regiune": "INT",
-    "link": "https://e360.yale.edu/features/europe-lapwings-storks-agriculture",
-    "imagine": "https://yale-threesixty.transforms.svdcdn.com/production/White-Storks_Getty-HEADER.jpg?w=1200&q=60&auto=format&fit=max&dm=1797459886&s=75c50aab746bc0be63f090e6271e2976",
-    "data": "2026-12-17T06:32:11Z"
-  },
-  {
-    "titlu": "Bruxelles-ul susține deschiderea tuturor capitolelor de negociere pentru Moldova",
-    "rezumat": "Președintele Consiliului European, António Costa, a anunțat că UE vrea deschiderea tuturor grupurilor de negociere pentru Republica Moldova. Decizia vine în urma progreselor importante înregistrate în procesul de extindere.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/semnal-clar-de-la-bruxelles-ue-vrea-toate-clusterele-de-negociere-deschise-pentru-moldova-pana-la-sfarsitul-anului",
-    "imagine": "https://realitatea.md/wp-content/uploads/2024/10/COVER-ADERARE-UE.jpg",
-    "data": "2026-12-17T06:32:11Z"
-  },
-  {
-    "titlu": "Google va plăti un miliard de dolari și va elimina funcțiile AI pentru școli",
-    "rezumat": "Google a încheiat un acord în SUA prin care va plăti un miliard de dolari pentru a soluționa acuzațiile Comisiei Federale pentru Comerț. În plus, compania va permite școlilor și părinților să dezactiveze funcțiile de inteligență artificială.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/google-va-plati-un-miliard-de-dolari-in-sua-si-va-permite-scolilor-si-parintilor-sa-dezactiveze-functiile-ai-ale-motorului-de-cautare-1922402417002026120823060595",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23060595/1/google-hq-2.png?width=640",
-    "data": "2026-12-17T06:32:11Z"
-  },
-  {
-    "titlu": "Orașul din Italia transformat în hotel: o locuință din 28 este destinată turiștilor",
-    "rezumat": "Un oraș italian se confruntă cu un fenomen masiv de turism, o mare parte dintre locuințe fiind introduse în circuitul de cazare. Această situație schimbă radical viața cotidiană a localnicilor.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/orasul-hotel-turistii-au-invadat-un-oras-1-din-28-de-locuinte-din-comunitate-a-fost-introdusa-in-circuitul-turistic-23861305",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/07/cladire-milano.jpg",
-    "data": "2026-12-17T06:32:11Z"
-  },
-  {
-    "titlu": "Alimentația nesănătoasă, legată de 14% din decesele globale",
-    "rezumat": "Aproape 14% dintre decesele înregistrate la nivel global în 2023 au fost asociate cu o dietă precară. Principalii factori de risc au fost consumul insuficient de fructe și cereale integrale, alături de excesul de sare.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/17/too-much-salt-and-too-little-fruit-poor-diets-pose-an-increased-health-risk-worldwide",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/79/99/1200x675_cmsv2_95937b1e-74c7-59fa-868e-6363f8501b50-10037999.jpg",
-    "data": "2026-12-17T06:22:05Z"
-  },
-  {
-    "titlu": "Proces împotriva marilor companii de inteligență artificială în SUA",
-    "rezumat": "Procurorii generali din patru state americane au dat în judecată giganții din domeniul inteligenței artificiale. Aceștia acuză companiile că dezvoltă sisteme avansate fără a asigura standarde adecvate de siguranță.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/sua-patru-state-dau-in-judecata-openai-anthropic-meta-spacex-si-google-invocand-riscurile-generate-de-inteligenta-artificiala_1005771.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/01/inteligenta-artificiala-AI.jpg",
-    "data": "2026-12-17T06:22:05Z"
-  },
-  {
-    "titlu": "Sprijin financiar de 45 de miliarde de euro pentru Ucraina",
-    "rezumat": "Liderii europeni au decis accelerarea negocierilor de aderare pentru Ucraina și acordarea unui pachet financiar de 45 de miliarde de euro pentru anul 2027. De asemenea, au fost anunțate noi sancțiuni împotriva Rusiei.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/ucraina-un-nou-pas-spre-aderarea-la-uniunea-europeana-ursula-von-der-leyen-anunta-un-sprijin-financiar-de-45-de-miliarde-de-euro-pentru-kiev-21092852",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/09/2-7759013-mediafax-foto-abacapress-hepta-1-scaled.jpg",
-    "data": "2026-12-17T06:22:05Z"
-  },
-  {
-    "titlu": "Liderii UE reafirmă sprijinul pentru Volodimir Zelenski",
-    "rezumat": "Liderii europeni s-au reunit într-un summit la Bruxelles pentru a-și arăta susținerea față de Volodimir Zelenski. Președintele ucrainean a participat la eveniment după ce a lipsit de la recenta reuniune G20 din SUA.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/video-ue-isi-arata-sprijinul-fata-de-zelenski-criticat-dur-la-g20",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797486813164-dygr7mgo7d.jpg",
-    "data": "2026-12-17T06:22:05Z"
-  },
-  {
-    "titlu": "Cristiano Ronaldo, în mijlocul unui nou scandal în Arabia Saudită",
-    "rezumat": "Atacantul portughez Cristiano Ronaldo a stârnit controverse înainte de meciul dintre Al-Fayha și Al-Nassr. Incidentul a atras critici dure din partea opiniei publice la adresa fotbalistului.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/scandal-urias-ronaldo-a-batjocorit-un-pusti-care-munceste-sa-si-intretina-familia-ce-om-dezgustator-4666445",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxNyUyRjMxMzI0ODRfMzEzMjQ4NF9X/aGF0c0FwcC1JbWFnZS0yMDI2LTEyLTE3/LWF0LTA4XzEwXzQ1LmpwZWcmdz0xMjAw/Jmg9NjMwJnpjPTEmaGFzaD1jYWY3ZGU2/YjZiMTc4NDYyNDdhMTNmZDg0YTk1MThmNA==.thumb.jpg",
-    "data": "2026-12-17T06:22:05Z"
-  },
-  {
-    "titlu": "Horoscopul zilei: Alegeri importante pentru Săgetători",
-    "rezumat": "Nativii din zodia Săgetător se confruntă cu o decizie care necesită prudență și analiză riguroasă. Sezonul actual aduce oportunități și provocări pentru mai multe semne zodiacale.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/78b120319260aaa3/taurii-deschid-noi-orizonturi-iar-pestii-atrag-oportunitati-valoroase-afla-ce-ti-prezic-astrele.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261216221244/48fb70ef92ceeaebd68fb4662599b60267e7f539edfae8f3cc5658294996cd70.png",
-    "data": "2026-12-17T06:22:05Z"
-  },
-  {
-    "titlu": "Cele mai spectaculoase târguri de Crăciun din Europa",
-    "rezumat": "Orașele europene s-au transformat în destinații de poveste datorită iluminatului festiv și piețelor de Crăciun. Târgul din Craiova ocupă primul loc în clasamentul european pentru sezonul 2026–2027.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/lumini-decoruri-spectaculoase-si-atmosfera-de-poveste-unde-se-afla-cele-mai-frumoase-targuri-de-craciun",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/targ-1.jpg",
-    "data": "2026-12-17T06:22:05Z"
-  },
-  {
-    "titlu": "37 de ani de la represiunea sângeroasă din Timișoara",
-    "rezumat": "Documentele judiciare scot la lumină ordinele date de Nicolae Ceaușescu pe 17 decembrie 1989 pentru zdrobirea protestelor. Bilanțul represiunii a inclus zeci de morți și răniți, urmați de operațiunea secretă de acoperire.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/revolutie-1989/17-decembrie-nicolae-ceausescu-ordonat-ucidere-revolutionari-timisoara-2054182",
-    "imagine": "https://s1.ziareromania.ro/?mmid=5bfce56a6b0e879e24",
-    "data": "2026-12-17T06:22:05Z"
   }
 ]
