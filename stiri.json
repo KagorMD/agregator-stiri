@@ -1,12 +1,111 @@
 [
   {
-    "titlu": "Bosch și Microsoft aduc inteligența artificială avansată în autovehicule",
-    "rezumat": "Cele două companii își extind parteneriatul și lansează asistentul bazat pe inteligență artificială Bosch Ally.Cockpit. Noua tehnologie va fi prezentată oficial la CES 2027.",
-    "sursa": "Economica.net",
+    "titlu": "Producătorii de microcipuri testează tehnologia cu circuite pe ambele fețe",
+    "rezumat": "Cercetătorii propun utilizarea tehnologiei CMOS cu două fețe și a memoriei amplasate pe partea din spate a cipului. Aceste inovații vin să îmbunătățească performanța și eficiența viitoarelor procesoare.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
+    "imagine": "https://spectrum.ieee.org/media-library/a-dual-sided-complementary-metal-oxide-semiconductor.jpg?id=68952175&width=1200&height=600&coordinates=0%2C177%2C0%2C423",
+    "data": "2026-12-17T19:32:14Z"
+  },
+  {
+    "titlu": "Comisia Europeană oferă Serbiei un sprijin financiar de 60 de milioane de euro",
+    "rezumat": "Șefa Executivului UE a anunțat un pachet de redresare pentru Serbia, în urma tragicului accident dintr-o fabrică. Aceasta este prima sa vizită în țară de la tulburările politice din octombrie.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/17/eu-offers-serbia-60-million-in-emergency-support-after-explosives-factory-disaster",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/98/14/1200x675_cmsv2_408a9d87-e8f9-5c4d-b334-fb1e643cb94a-10039814.jpg",
+    "data": "2026-12-17T19:32:14Z"
+  },
+  {
+    "titlu": "Zeci de morți într-o explozie minieră în India",
+    "rezumat": "Cel puțin 33 de persoane și-au pierdut viața în urma unei deflagrații produse într-o mină de cărbune din apropierea orașului Asansol. Echipele de intervenție continuă operațiunile de căutare a supraviețuitorilor blocați în subteran.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92952/india-peste-30-de-oameni-au-decedat-in-urma-unei-explozii-intr-o-mina-echipele-de-salvare-cauta-supravietuitori",
+    "imagine": "https://storage.moldova1.md/images/74217905-7749-4e43-bbe4-1cb77cadc197.jpg",
+    "data": "2026-12-17T19:32:14Z"
+  },
+  {
+    "titlu": "Schimbare de fațadă sau de politică la Tiraspol?",
+    "rezumat": "Înlocuirea lui Vadim Krasnoselski cu Vitali Neagu la conducerea regiunii transnistrene nu garantează o schimbarea reală a direcției politice. Experții ridică semne de întrebare din cauza legăturilor noului lider cu holdingul Sheriff.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/politic/vitali-neagu-o-noua-fata-pentru-vechiul-sistem-de-la-tiraspol-alexandru-flenchea-la-in-profunzime-se-schimba-doar-poza-de-profil---2774412.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/17/1797535777-82edac92-d62a-4e22-b20a-5b4f592d2336.webp",
+    "data": "2026-12-17T19:32:14Z"
+  },
+  {
+    "titlu": "Kremlinul confirmă armistițiul de sărbători în Marea Neagră",
+    "rezumat": "Guvernul rus a anunțat că încetarea focului convenită pentru perioada Crăciunului și a Anului Nou se va aplica și în apele Mării Negre. Măsura vizează reducerea tensiunilor pe durata sărbătorilor de iarnă.",
+    "sursa": "Digi24",
     "regiune": "RO",
-    "link": "https://www.economica.net/de-la-voce-la-miscare-bosch-si-microsoft-isi-extind-colaborarea-pentru-a-aduce-inteligenta-artificiala-mai-profund-in-vehicule-ai-ul-comun-pentru-cockpit-debuteaza-la-ces-2027_1006144.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/bosch_2026_ally-cockpit_email_en_img_w1280.jpg",
-    "data": "2026-12-17T19:22:33Z"
+    "link": "https://www.digi24.ro/stiri/externe/rusia/kremlinul-confirma-ca-armistitiul-de-sarbatori-se-aplica-si-in-marea-neagra-4085195",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE3JTJGMzEzNDY5MF8zMTM0/NjkwX0RtaXRyaS1QZXNrb3YtcHJvZmlt/ZWRpYS0xLmpwZyZ3PTEyMDAmaD02MzAm/emM9MSZoYXNoPTllMjE0ZWU4MmYyYjBkODFlOTk0Y2UyNzM1ZjkzMzFl.thumb.jpg",
+    "data": "2026-12-17T19:32:14Z"
+  },
+  {
+    "titlu": "Camera Reprezentanților din SUA a aprobat interzicerea mașinilor chinezești",
+    "rezumat": "Legislația permite autorităților americane să prelungească la nesfârșit interdicția privind importul de autovehicule din China. Măsura a fost adoptată din motive de securitate națională și trimisă spre promulgare.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26326197229579-1797473613.jpg?resize=1920%2C1440",
+    "data": "2026-12-17T19:32:14Z"
+  },
+  {
+    "titlu": "Autocar cu turiști surprins pe Transalpina în afara orelor permise",
+    "rezumat": "Un șofer a fost oprit de autorități după ce a intrat cu un autocar pe un sector interzis din Transalpina, invocând lipsa de informare privind restricțiile de iarnă. Cazul a fost sesizat Poliției pentru luarea măsurilor legale.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/autocar-care-transporta-turisti-filmat-pe-transalpina-la-o-ora-la-care-accesul-este-interzis-soferul-a-motivat-ca-nu-stia-despre-restrictii-video-1922402317462026122123064004",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23064004/1/autocar-transalpina.jpg?width=640",
+    "data": "2026-12-17T19:32:14Z"
+  },
+  {
+    "titlu": "Jurnalist rus antirăzboi, reținut de autorități la Chișinău",
+    "rezumat": "Timofei Iliușin, un jurnalist refugiat din Rusia în 2022 din cauza persecuțiilor, a fost reținut în capitala Republicii Moldova. Acesta se află în prezent într-un centru de plasament temporar pentru străini.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/mi-s-a-promis-ca-nu-voi-fi-trimis-in-rusia-jurnalistul-antirazboi-timofei-iliusin-retinut-la-chisinau",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/1-4.jpg",
+    "data": "2026-12-17T19:32:14Z"
+  },
+  {
+    "titlu": "Creșteri semnificative pe bursă datorită companiilor din domeniul inteligenței artificiale",
+    "rezumat": "Indicele Nasdaq 100 a urcat cu peste 4% pe fondul revirimentului investitorilor spre acțiunile din sectorul AI. Piețele financiare speră să recupereze pierderile recente printr-o creștere specifică sfârșitului de an.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/ai-stocks-santa-claus-rally-earnings-nvda-stock-2026-12",
+    "imagine": "https://i.insider.com/6b242a3e90e9e288ffb0c888?width=1200&format=jpeg",
+    "data": "2026-12-17T19:32:14Z"
+  },
+  {
+    "titlu": "Vladimir Putin își laudă arsenalul, în timp ce Moscova critică NATO",
+    "rezumat": "Liderul de la Kremlin a evidențiat capabilitățile militare ale Rusiei, în timp ce oficialii ruși acuză Alianța Nord-Atlantică de pregătiri pentru un conflict pe termen lung. Declorările vin pe fondul tensiunilor geopolitice actuale.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/putin-lauda-arsenalul-rusiei-iar-belousov-acuza-nato-de-pregatiri-pentru-un-razboi-pana-in-2030",
+    "imagine": "https://www.ziarulnational.md/getimages/860x485x2/large/6b2433e258149_putin-nato-tw2.webp",
+    "data": "2026-12-17T19:32:14Z"
+  },
+  {
+    "titlu": "Putin susține că Rusia nu intenționează să atace statele NATO",
+    "rezumat": "Președintele rus a respins acuzațiile privind planurile de invadare a unor țări europene, calificându-le drept provocări. El a reiterat că Moscova nu are niciun interes să intre în conflict cu statele membre ale alianței.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/a14e6d1305a7a9cf/video-putin-acuza-nato-ca-provoaca-rusia-dar-exclude-invazia-unei-alte-tari-europene-de-ce-sa-ne-ocupam-noi-de-problemele-lor.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261217211216/b1c6ac38585b1bde674be8c685121f0c4c02b4aeb4d5c86e5bd28ee13933a40d.jpg",
+    "data": "2026-12-17T19:32:14Z"
+  },
+  {
+    "titlu": "FBI oferă o recompensă uriașă pentru un lider al cartelului mexican",
+    "rezumat": "Autoritățele americane pun la bătaie 10 milioane de dolari pentru informații despre un presupus șef de cartel. Acesta este acuzat că a condus o escrocherie imobiliară care a vizat cetățeni americani pentru a finanța gruparea infracțională.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/news/fbi-10-million-reward-cartel-boss-timeshare-scam-americans",
+    "imagine": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/52c3d031-7dd5-4cd9-9f9e-4db55c237dc3/thumbnail/1200x630g8/8469757301deb9d1d725cb25bc2cf191/cartel-boss-most-wanted.jpg",
+    "data": "2026-12-17T19:32:14Z"
   },
   {
     "titlu": "Incendiu violent la un depozit de mase plastice lângă Timișoara",
@@ -6199,104 +6298,5 @@
     "link": "https://www.mediafax.ro/politic/grindeanu-propune-majorarea-alocatiilor-pentru-copii-cu-73-in-2027-discutii-cu-premierul-luca-niculescu-23861366",
     "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8175221-mediafax_foto-emanuel_titus_iliesi-1-1-scaled.jpg",
     "data": "2026-12-17T09:32:34Z"
-  },
-  {
-    "titlu": "Modificări de prețuri la utilități pentru locuitorii din orașul Vulcănești",
-    "rezumat": "Tariful pentru apa potabilă scade la Vulcănești, însă costul pentru serviciile de canalizare va crește. Noile prețuri au fost stabilite oficial de ANRE.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/locuitorii-din-vulcanesti-vor-achita-mai-putin-pentru-apa-potabila-si-mai-mult-pentru-canalizare",
-    "imagine": "https://realitatea.md/wp-content/uploads/2025/09/apa-robinet.jpg",
-    "data": "2026-12-17T09:32:34Z"
-  },
-  {
-    "titlu": "Doi cetățeni străini, lăsați fără economii în Capitală prin „metoda Maradona”",
-    "rezumat": "Poliția din București a destructurat o grupare specializată în înșelăciuni care acționa în Sectorul 1. Un nepalez și un indian au căzut victime acestei variante moderne de jaf.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/metoda-maradona-update-in-2026-cum-functioneaza-hotia-pe-strainii-din-bucuresti.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/17/091406/vlcsnap-2026-12-17-11h12m32s703.png?fm=jpg&q=80&fit=crop&crop=1444%2C811%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-17T09:32:34Z"
-  },
-  {
-    "titlu": "Poliția spaniolă a destructurat o rețea care trafica cocaină ascunsă în ceapă artificială",
-    "rezumat": "O grupare criminală internațională a fost anihilată după ce a introdus droguri în Spania folosind replici realiste de ceapă. Marfa a fost transportată prin Portul Barcelona alături de tone de ceapă reală.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/17/cocaine-hidden-in-fake-onions-spanish-police-bust-international-drug-ring",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/86/68/1200x675_cmsv2_8ff0d968-a1d3-5119-babf-0e76e6b1ff84-10038668.jpg",
-    "data": "2026-12-17T09:32:34Z"
-  },
-  {
-    "titlu": "Acord comercial istoric între India și Uniunea Europeană",
-    "rezumat": "Premierul indian s-a aflat la Bruxelles după semnarea unui amplu acord de liber schimb între India și Uniunea Europeană. Șeful comerțului din India a subliniat că țara aduce pe piață o populație de un miliard de consumatori.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/17/we-bring-a-market-of-one-billion-people-indias-trade-chief-goyal-says",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/86/67/1200x675_cmsv2_c63f315c-612d-524a-b3c3-b743ccca1ba2-10038667.jpg",
-    "data": "2026-12-17T09:22:25Z"
-  },
-  {
-    "titlu": "Google cere obligatoriu autentificarea pentru căutări pe web",
-    "rezumat": "Google a început să condiționeze afișarea rezultatelor din motorul de căutare de autentificarea prealabilă în contul de utilizator. Astfel, navigarea complet anonimă pe platformă nu mai este posibilă în același mod.",
-    "sursa": "Zona IT",
-    "regiune": "RO",
-    "link": "https://zonait.ro/google-search-login",
-    "imagine": "https://zonait.ro/wp-content/uploads/2025/01/google-search.jpg",
-    "data": "2026-12-17T09:22:25Z"
-  },
-  {
-    "titlu": "Opoziția contestă dur reforma administrativ-teritorială adoptată de Parlament",
-    "rezumat": "Deputații din opoziție critică vehement noua reformă administrativ-teritorială votată de Parlament. Aceștia au organizat un briefing și proteste, considerând că modificările aduc atingere democrației locale.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/politic/deputatii-din-opozitie-contesta-reforma-administrativ-teritoriala-adoptata-de-parlament---2774363.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/17/1797498518-ebd74c6c-47cc-45d9-aee0-8b0c64590493.webp",
-    "data": "2026-12-17T09:22:25Z"
-  },
-  {
-    "titlu": "Paris Saint-Germain a câștigat Cupa Intercontinentală FIFA",
-    "rezumat": "Gruparea franceză Paris Saint-Germain și-a adjudecat Cupa Intercontinentală FIFA pentru al doilea an la rând. În finala competiției, echipa s-a impus cu scorul de 2-0 în fața formației Mamelodi Sundowns din Africa de Sud.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92893/paris-saint-germain-a-cucerit-cupa-intercontinentala-fifa",
-    "imagine": "https://storage.moldova1.md/images/09dd368b-6bf9-42c0-86b6-52bd035aa900.jpg",
-    "data": "2026-12-17T09:22:25Z"
-  },
-  {
-    "titlu": "Etapă decisivă finalizată pentru proiectul Neptun Deep",
-    "rezumat": "OMV Petrom și Romgaz au încheiat forajul celor zece sonde de producție pentru proiectul Neptun Deep din Marea Neagră. Urmează etapele de interconectare a sondelor, probele tehnice și, ulterior, începerea extracției de gaze.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/faza-cruciala-pentru-proiectul-neptun-deep-din-marea-neagra-toate-cele-zece-sonde-de-productie-au-fost-forate-urmeaza-sa-fie-legate-si-apoi-incep-testele-si-productia-de-gaze_1005841.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/07/Neptun-Alpha-Offshore-Platform-Installation.jpeg",
-    "data": "2026-12-17T09:22:25Z"
-  },
-  {
-    "titlu": "Sindicatele din învățământ acuză Guvernul că neglijează educația în bugetul viitor",
-    "rezumat": "Federația Sindicatelor Libere din Învățământ și Federația „Spiru Haret” contestă măsurile fiscal-bugetare pregătite pentru anul 2027. Sindicaliștii susțin că sectorul educațional este din nou dezavantajat prin noile reglementări.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/educatie/sindicalistii-din-invatamant-reclama-ca-educatia-este-din-nou-sacrificata-de-catre-guvern-in-bugetul-pentru-2027-4083845",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOSUyRjE0JTJGMjk1NzgyOF8yOTU3/ODI4X3Njb2FsYS1lbGV2aS1pbnF1YW0t/b2N0YXYtZ2FuZWEuanBnJnc9MTIwMCZo/PTYzMCZ6Yz0xJmhhc2g9OWExN2NhNjBhYjY5ODhjZTNkZDQyNTcxYjllZjE1ODY=.thumb.jpg",
-    "data": "2026-12-17T09:22:25Z"
-  },
-  {
-    "titlu": "Scandal în Parlament la votul pentru reforma administrativă",
-    "rezumat": "Proiectul privind reforma administrativă a fost aprobat în legislativ într-o atmosferă tensionată. Deputații din opoziție au scandat lozinci critice și au părăsit ședința în semn de protest.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/reforma-administrativa-votata-cu-scandal-in-parlament-opozitia-a-a-strigat-jos-tradatorii-si-a-parasit-sedinta",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/Captura-de-ecran-din-2026-12-17-la-11.18.45.png",
-    "data": "2026-12-17T09:22:25Z"
-  },
-  {
-    "titlu": "Salariul minim ar putea crește la 4.600 de lei din iulie",
-    "rezumat": "Liderul PSD Sorin Grindeanu a anunțat că salariul minim brut va crește la 4.600 de lei începând cu 1 iulie 2027. De asemenea, acesta a propus premierului corelarea alocațiilor pentru copii cu rata inflației de 7,3%.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/liderul-psd-sorin-grindeanu-anunta-majorarea-salariului-minim-brut-la-4-600-de-lei-de-la-1-iulie-2027-si-propune-indexarea-alocatiilor-copiilor-cu-rata-inflatiei-de-73",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2019/05/Sorin-Grindeanu-gov.ro_.jpg",
-    "data": "2026-12-17T09:22:25Z"
   }
 ]
