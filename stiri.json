@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Accident grav în Bacău: Un autocar a intrat într-un sens giratoriu",
+    "rezumat": "Un autocar cu 22 de pasageri la bord a lovit un sens giratoriu la ieșirea din Bacău. Șoferul a rămas încarcerat, iar alți cinci pasageri au primit îngrijiri medicale la fața locului.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/accident-rutier/autocar-zeci-persoane-lovit-sens-giratoriu-2054389",
+    "imagine": "https://s2.ziareromania.ro/?mmid=84def56b42818ee7e1",
+    "data": "2026-12-17T20:42:35Z"
+  },
+  {
+    "titlu": "Amnesty International acuză armata SUA de posibile încălcări ale legilor războiului",
+    "rezumat": "Un raport publicat de Amnesty International arată că personalul militar american a fost mutat din bazele militare în hoteluri din regiunea Golfului. Organizația investighează posibile încălcări ale normelor internaționale.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20260301__99ER6NZ__v1__HighRes__BahrainUsIsraelIranConflict-1797535453.jpg?resize=1920%2C1440",
+    "data": "2026-12-17T20:42:35Z"
+  },
+  {
+    "titlu": "Opoziție puternică față de taxa de 150 de lire pentru finanțarea BBC",
+    "rezumat": "Un sondaj exclusiv arată că aproape jumătate dintre cetățeni se opun introducerii unei taxe obligatorii de 150 de lire per gospodărie. Măsura face parte dintr-un plan guvernamental pe 10 ani menit să susțină viitorul postului public.",
+    "sursa": "Channel 4 News",
+    "regiune": "INT",
+    "link": "https://www.channel4.com/news/nearly-50-oppose-government-150-bbc-fee-on-households-exclusive-poll",
+    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/polling-thumb-2.png",
+    "data": "2026-12-17T20:42:35Z"
+  },
+  {
+    "titlu": "Tensiuni la Washington privind exportul de cipuri Nvidia către China",
+    "rezumat": "Secretarul pentru Comerț a fost chestionat de senatori din ambele partide cu privire la lacunele din legislația privind exportul de tehnologie. Casa Albă i-a oferit sprijinul în ciuda criticilor primite.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/lutnick-bessent-nvidia-export-controls-senate-hearing-121726",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/howard-lutnick-december-2026.jpg",
+    "data": "2026-12-17T20:42:35Z"
+  },
+  {
+    "titlu": "Românii au bătut un nou record la cererile de eșalonare a creditelor",
+    "rezumat": "Scăderea puterii de cumpărare și inflația au determinat un număr record de debitori să ceară sprijin la CSALB. Până la finalul lunii noiembrie 2026, cererile de renegociere a creditelor au depășit pragul de 4.000.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/record-numarul-cererilor-de-esalonare-a-creditelor-depuse-de-romani-la-csalb-a-depasit-4-000-pana-la-finalul-lunii-noiembrie-2026-peste-varful-inregistrat-in-2024_1004048.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/05/faliment_65381700.jpg",
+    "data": "2026-12-17T20:42:35Z"
+  },
+  {
+    "titlu": "Avertisment privind riscul intoxicațiilor alimentare în prag de sărbători",
+    "rezumat": "Autoritățile avertizează că produsele alimentare necorespunzătoare pot transforma mesele festive în urgențe medicale. Consumatorii sunt sfătuiți să verifice cu atenție calitatea și termenul de valabilitate al alimentelor.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92951/preturi-aparent-mai-mici-riscuri-pentru-sanatate-avertisment-inaintea-sarbatorilor",
+    "imagine": "https://storage.moldova1.md/images/e70af7c7-4b15-4199-9f53-bbc78a017797.jpg",
+    "data": "2026-12-17T20:42:35Z"
+  },
+  {
+    "titlu": "Șofer de BMW oprit de un gard viu pe strada Columna",
+    "rezumat": "Un autoturism BMW a ieșit de pe carosabil și s-a oprit direct într-un tufiș pe o stradă din centrul Chișinăului. În urma coliziunii, mașina a suferit avarii și i s-au declanșat airbagurile.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/e2344f8cbd706b19/video-a-parcat-direct-intr-o-tuia-pe-strada-columna-un-bmw-a-iesit-de-pe-carosabil-si-a-ajuns-pe-trotuar.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261217221228/497457afff7f79e0e75f57ebc05661e9440183f1b4c5e587f84f62f865c8a9b1.png",
+    "data": "2026-12-17T20:42:35Z"
+  },
+  {
+    "titlu": "Bucureștiul pregătește o aplicație mobilă unică pentru servicii publice",
+    "rezumat": "Primăria Capitalei lansează o platformă digitală gratuită dedicată cetățenilor și turiștilor. Aceasta va integra plata parcărilor, planificarea traseelor, transmiterea de sesizări și cumpărarea de bilete pentru diverse evenimente.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/social/bucurestiul-va-avea-o-aplicatie-unica-pentru-parcari-transport-sesizari-si-evenimente-sportive-si-culturale-4085249",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMiUyRjE5JTJGMjUwNTEwNl8yNTA1/MTA2X3Byb2ZpbWVkaWEtMDAwNjIyOTIw/OC5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD03OTM1NGJiNWRlMzY5NzNjMWIxZTQ0ODU1NjIyNDc3Ng==.thumb.jpg",
+    "data": "2026-12-17T20:42:35Z"
+  },
+  {
     "titlu": "RO Wallet se lansează în 2027: ce date vor fi accesibile",
     "rezumat": "Aplicația RO Wallet va deveni disponibilă din 14 ianuarie 2027, oferind românilor posibilitatea de a-și ține toate actele pe telefon. Ministerul Afacerilor Interne a clarificat ce informații vor fi vizibile pentru autorități și ce date vor rămâne strict pe dispozitiv.",
     "sursa": "Economica.net",
@@ -6226,77 +6298,5 @@
     "link": "https://www.bbc.com/news/videos/cv0l33067j22o",
     "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/0ba5/live/a2b803d0-f9ed-11f1-857b-116d6e26972c.jpg",
     "data": "2026-12-17T10:23:03Z"
-  },
-  {
-    "titlu": "Sindicatele din Educație amenință cu proteste din cauza ordonanței-trenuleț",
-    "rezumat": "Federațiile sindicale din învățământ se opun proiectului de ordonanță fiscal-bugetară pentru anul 2027. Reprezentanții profesorilor susțin că sectorul educațional este din nou dezavantajat de măsura guvernamentală.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/sindicatele-din-educatie-ameninta-cu-proteste-din-cauza-ordonan-ei-trenule-suntem-din-nou-sacrificati.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/17/095458/federatia-sindicatelor-libere-din-invatamant-inquam-photos-george-calin.jpg?fm=jpg&q=80&fit=crop&crop=8031%2C4522%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-17T10:23:03Z"
-  },
-  {
-    "titlu": "Final de etapă pentru startup-urile din programul MVP Accelerator",
-    "rezumat": "Rubik Hub a marcat încheierea celei mai recente ediții a programului MVP Accelerator prin organizarea unui eveniment Demo Day. Startup-urile participante și-au prezentat evoluția după perioada de accelerare.",
-    "sursa": "Start-up.ro",
-    "regiune": "RO",
-    "link": "https://start-up.ro/rubik-hub-mvp-accelerator-care-sunt-startup-urile-care-au-castigat-la-demo-day",
-    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39580/image-39580-760x400-00-65.jpg?v=1797498420",
-    "data": "2026-12-17T10:12:01Z"
-  },
-  {
-    "titlu": "Polițist din Covasna, implicat într-un accident după ce a condus băut",
-    "rezumat": "Un polițist aflat în timpul liber a intrat cu mașina într-un stâlp de iluminat în Sfântu Gheorghe. IPJ Covasna a demarat o anchetă disciplinară în urma acestui incident.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/politist-beat-volan/accident-stalp-cercetare-disciplinara-ipj-covasna-2054238",
-    "imagine": "https://s1.ziareromania.ro/?mmid=418fb56b425003eda5",
-    "data": "2026-12-17T10:12:01Z"
-  },
-  {
-    "titlu": "Nicușor Dan susține intervenția Armatei privind obiectele zburătoare detectate",
-    "rezumat": "Președintele Nicușor Dan a afirmat, de la Bruxelles, că Armata Română a gestionat corect situația intrării unor baloane în spațiul aerian al țării. Acesta a făcut declarația după participarea la Consiliul European.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/politic/nicusor-dan-despre-baloanele-care-au-intrat-in-spatiul-aerian-al-romaniei-armata-a-procedat-corect-675908.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F17%2F675908%2Ffotojet-2026-12-17t114018-729-a4eaebd6.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-17T10:12:01Z"
-  },
-  {
-    "titlu": "Republica Moldova începe ultimele negocieri pentru aderarea la UE",
-    "rezumat": "Autoritățile de la Chișinău deschid vineri ultimele două clustere de negociere cu Uniunea Europeană. Maia Sandu a subliniat că procesul de integrare va necesita eforturi susținute până în 2027.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92901/r-moldova-va-deschide-ultimele-doua-clustere-de-negociere-cu-ue-maia-sandu--in-2027-avem-si-mai-mult-de-lucru-",
-    "imagine": "https://storage.moldova1.md/images/64e40fe0-4f89-4d4d-a74a-abb47b1bd94e.jpg",
-    "data": "2026-12-17T10:12:01Z"
-  },
-  {
-    "titlu": "Casio Edifice lansează ediții bicolore cu design rafinat",
-    "rezumat": "Producătorul japonez Casio a adus îmbunătățiri gamei de cronografe Edifice. Noile modele bicolore oferă un aspect premium unei colecții apreciate pentru fiabilitate.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/ceasuri-analog/casio-reinventeaza-un-cronograf-clasic-din-gama-edifice-editii-bicolore-cu-aspect-de-lux-19291624",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/Casio-EFR-539.jpg",
-    "data": "2026-12-17T10:12:01Z"
-  },
-  {
-    "titlu": "Ieftiniri la carburanți: Prețul motorinei se apropie de cel al benzinei",
-    "rezumat": "ANRE a anunțat o nouă scădere a prețurilor la pompă în Moldova. Motorina și benzina A95 s-au ieftinit, noile tarife maxime fiind aplicate de vineri.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/motorina-costa-aproape-cat-benzina-anre-a-stabilit-noile-preturi-la-carburanti",
-    "imagine": "https://bani.md/wp-content/uploads/2022/10/benzina-motorina-.jpg",
-    "data": "2026-12-17T10:12:01Z"
-  },
-  {
-    "titlu": "Banca Națională a Moldovei păstrează rata de bază la 11%",
-    "rezumat": "Comitetul executiv al BNM a decis menținerea ratei de politică monetară la nivelul actual. Decizia vine în contextul unei inflații ridicate, care depășește pragul de 11%.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/bnm-nu-modifica-rata-de-baza-in-pofida-inflatiei-de-peste-11",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797502095456-pde7zpea1lc.jpg",
-    "data": "2026-12-17T10:12:01Z"
   }
 ]
