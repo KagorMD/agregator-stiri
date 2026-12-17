@@ -1,5 +1,131 @@
 [
   {
+    "titlu": "De ce au votat localnicii din Ecuador pentru exploatarea petrolului",
+    "rezumat": "Un grup de indigeni din parcul național Yasuní din Ecuador a susținut continuarea extracției de petrol. Decizia a stârnit dezbateri aprinse între interesele economice locale și protecția mediului înconjurător.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/why-some-indigenous-people-voted-to-keep-oil-flowing-in-ecuadors-yasuni",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2019/07/05122518/019_Yasuni_KB_web.jpg",
+    "data": "2026-12-17T14:22:22Z"
+  },
+  {
+    "titlu": "Condamnare dură pentru fiica omului de afaceri ucis la Arad",
+    "rezumat": "Curtea de Apel Timișoara a pronunțat joi sentințe grele în dosarul asasinării omului de afaceri Ioan Crișan. Fiica victimelor a primit o condamnare de aproape 30 de ani de închisoare.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/asasinatul-cu-bomba-de-la-arad-fiica-omului-de-afaceri-ucis-in-2021-condamnata-la",
+    "imagine": "https://www.datocms-assets.com/43475/1797517014-laura-dronca-agerpres.jpeg?auto=format&fit=max&w=1200",
+    "data": "2026-12-17T14:22:22Z"
+  },
+  {
+    "titlu": "Meta introduce limite de timp pentru adolescenți pe rețelele sociale",
+    "rezumat": "Facebook și Instagram implementează noi reguli pentru tineri, incluzând notificări de pauză și o limită zilnică de două ore. Măsurile vin în urma unor înțelegeri legale încheiate în Statele Unite.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/17/meta-rolls-out-teen-screen-time-limits-after-us-legal-settlements",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/92/18/1200x675_cmsv2_f5c12ed5-f1bd-502a-92c3-b47398dd35a1-10039218.jpg",
+    "data": "2026-12-17T14:22:22Z"
+  },
+  {
+    "titlu": "Parcurile eoliene offshore modifică radical relieful Mării Nordului",
+    "rezumat": "Fermele eoliene marine redistribuie anual milioane de tone de nămol și carbon pe fundul oceanului. Oamenii de știință avertizează că aceste schimbări pot afecta grav ecosistemele marine și stabilitatea costieră.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/offshore-wind-farm-in-north-sea.webp",
+    "data": "2026-12-17T14:22:22Z"
+  },
+  {
+    "titlu": "Muntenegru va evita limba croată în traducerile legislației UE",
+    "rezumat": "Pentru a evita controversele politice, Muntenegru ar putea folosi temporar limba engleză în loc de croată pentru traducerea miilor de pagini de legislație europeană necesare aderării.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/17/the-language-barrier-montenegro-wont-turn-to-croatian-to-solve-its-translation-challenge",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/90/79/1200x675_cmsv2_8a671cf4-0801-5601-bb4a-f10b66787055-10039079.jpg",
+    "data": "2026-12-17T14:22:22Z"
+  },
+  {
+    "titlu": "Răzvan Marin vorbește despre salariul său uriaș la AEK Atena",
+    "rezumat": "Internaționalul român a recunoscut că nicio echipă din SuperLiga României nu și-ar putea permite în prezent să îi achite remunerația. Fotbalistul evoluează în prezent în Grecia.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/stranieri/ce-salariu-are-razvan-marin-la-aek-atena.html",
+    "imagine": "https://www.sport.ro/img/2026/11/25/070239/razvan-marin.jpg?fm=jpg&q=80&fit=crop&crop=2141%2C1203%2C0%2C41&w=1280",
+    "data": "2026-12-17T14:22:22Z"
+  },
+  {
+    "titlu": "Cererile de ajutor de șomaj în SUA au atins un minim istoric",
+    "rezumat": "Numărul solicitărilor inițiale a scăzut la cel mai mic nivel din ultimii 57 de ani, ajungând la 181.000. Economiștii avertizează însă că datele ar putea fi denaturate de atacuri cibernetice recente.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/us-jobless-claims-57-year-low-cyberattacks-121726",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/Job%20fair.jpg",
+    "data": "2026-12-17T14:22:22Z"
+  },
+  {
+    "titlu": "Armata Națională din Republica Moldova va avea sistem antiaerian",
+    "rezumat": "Chișinăul va achiziționa primul său sistem de apărare antiaeriană cu rază scurtă de acțiune cu sprijinul Uniunii Europene. Contractul a fost semnat cu compania suedeză SAAB pentru a proteja infrastructura critică.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92925/armata-nationala-va-primi-primul-sistem-de-aparare-antiaeriana-ue-aloca-29-de-milioane-de-euro",
+    "imagine": "https://storage.moldova1.md/images/7c5f94e1-d394-4d41-870f-99455d21b338.jpg",
+    "data": "2026-12-17T14:22:22Z"
+  },
+  {
+    "titlu": "Explicații oficiale despre baloanele meteorologice care au alarmat România",
+    "rezumat": "Ministerul Apărării a oferit clarificări după ce două baloane meteorologice au pus în alertă autoritățile din 14 județe. Incidentul a generat reacții publice privind securitatea spațiului aerian.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/interviurile-lui-marius-pancu/de-ce-am-spart-zidul-sonic-deasupra-ploiestiului-gen-mindrescu-despre-operatiunea-de-dobrare-a-baoanelor-675895.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/17/GFUdd3udx33_3O.jpg",
+    "data": "2026-12-17T14:22:22Z"
+  },
+  {
+    "titlu": "Autoritățile din Republica Moldova preiau bune practici agricole din Polonia",
+    "rezumat": "Instituțiile de la Chișinău colaborează cu experți polonezi pentru a alinia procesatorii agroalimentari locali la standardele Uniunii Europene. Scopul este modernizarea sectorului și facilitarea exporturilor.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/maia-si-ansa-invata-din-experienta-poloniei-cum-sa-adapteze-procesatorii-agroalimentari-la-standardele-ue",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x891x2/large/6b23ee7194493_Screenshot_2026-12-17_114109.webp",
+    "data": "2026-12-17T14:22:22Z"
+  },
+  {
+    "titlu": "Reacția PAS după plecarea consilierului municipal Igor Boldescu",
+    "rezumat": "Partidul Acțiune și Solidaritate a luat act de decizia lui Igor Boldescu de a părăsi formațiunea politică după zece ani. Conducerea partidului a menționat că îi respectă alegerea făcută.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/bee15d0b3d9288af/cum-comenteaza-pas-plecarea-consilierului-municipal-igor-boldescu-din-partid.html",
+    "imagine": "https://media.unimedia.info/unimedia/2026121716120/4be4c958ba678afe0ec4ed2256e6284ff820512c98d4cc22a1b39040e8344f3a.png",
+    "data": "2026-12-17T14:22:22Z"
+  },
+  {
+    "titlu": "Emisarul lui Trump evită cererile de eliberare pentru americanii din Rusia",
+    "rezumat": "Apropiații lui Donald Trump argumentează că exercitarea de presiuni asupra lui Vladimir Putin ar putea compromite negocierile de pace pentru Ucraina. Această abordare lasă însă de izbeliște cetățenii americani încarcerați.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/emisarul-lui-trump-refuza-sa-ceara-eliberarea-americanilor-inchisi-in-rusia-ca-sa-nu-l-supere-pe-putin-doi-jurnalisti-incarcerati",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797516666013-89zcogl1som.jpg",
+    "data": "2026-12-17T14:22:22Z"
+  },
+  {
+    "titlu": "Sindicatul Solidaritatea amenință cu greve dacă salariile vor fi înghețate",
+    "rezumat": "Federația sindicală cere eliminarea prevederilor privind înghețarea salariilor și a sporurilor din proiectul pentru 2027. Reprezentanții angajaților cer majorări raportate cel puțin la rata inflației.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/federa-ia-solidaritatea-cere-eliminarea-inghe-arii-salariilor-in-2027-sindicalistii-amenin-a-cu-procese-si-proteste.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/17/095458/federatia-sindicatelor-libere-din-invatamant-inquam-photos-george-calin.jpg?fm=jpg&q=80&fit=crop&crop=8031%2C4520%2C0%2C502&watermark=og&w=1280",
+    "data": "2026-12-17T14:22:22Z"
+  },
+  {
+    "titlu": "Trafic paralizat în București din cauza numeroaselor șantiere deschise",
+    "rezumat": "Capitala se confruntă cu blocaje majore în trafic din cauza lucrărilor simultane de infrastructură. Șoferii sunt sfătuiți să evite zonele cele mai aglomerate din oraș.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/infernul-din-nordul-capitalei-santierele-din-oras-au-dus-la-haos-in-trafic-in-zona-pipera-iar-strazile-s-au-transformat-in-adevarate-parcari-21093332",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/colaj-aglomeratie-jpg.jpeg",
+    "data": "2026-12-17T14:22:22Z"
+  },
+  {
     "titlu": "Elveția revine în programul european Erasmus+ începând din 2027",
     "rezumat": "Parlamentul elvețian a decis reînscrierea țării în programul de mobilitate Erasmus+ începând cu anul 2027. Comisia Europeană a salutat această inițiativă, care facilitează din nou schimburile academice și culturale.",
     "sursa": "Edupedu",
@@ -6172,131 +6298,5 @@
     "link": "https://news.mongabay.com/2026/12/peru-rebrands-amazon-waterway-controversial-dredging",
     "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16173631/01-Banner-waterway-Amazon-Copia.jpg",
     "data": "2026-12-16T22:32:32Z"
-  },
-  {
-    "titlu": "Imagini false cu o rafinărie incendiată, generate cu AI de un minor",
-    "rezumat": "Ministrul Apărării a anunțat că un minor sub 18 ani a fost identificat după ce a generat și distribuit imagini false cu ajutorul inteligenței artificiale. Acestea arătau o rafinărie din zona Ploieștiului cuprinsă de fum, creând impresia unui atac.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/radu-oprea-afirma-tanar-realizat-imagini-parea-rafinarie-zona-ploiestiului-lovita-acolo-iese-fum-chestiune-realizata-inteligenta-artificiala-tanar-undeva-pana-18-ani-identificat-1922400817332026120023060785",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23060785/2/screenshot-2025-03-12-154352.png?width=640",
-    "data": "2026-12-16T22:22:21Z"
-  },
-  {
-    "titlu": "Violența domestică extremă: De ce nu reușesc victimele să plece",
-    "rezumat": "Valul de crime recente scoate în evidență vulnerabilitatea victimelor violenței domestice din România. Specialiștii subliniază că măsurile de protecție ale statului rămân adesea insuficiente în fața agresorilor.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/de-ce-ramane-victima-aproape-de-calau-o-sa-te-2579407.html",
-    "imagine": "https://cdn.adh.reperio.news/image-7/76455b93-dfd8-461e-9cb9-561f52dcbc46/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0.098%252C1%252C0.715",
-    "data": "2026-12-16T22:12:34Z"
-  },
-  {
-    "titlu": "Semnele care trădează cancerul de piele și importanța controlului medical",
-    "rezumat": "Medicii dermatologi avertizează că o aluniță care își schimbă forma și dimensiunea trebuie investigată urgent. Depistat în stadii incipiente, cancerul de piele poate fi vindecat complet prin simpla excizie.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/dr-pavelina-andrei-cancerul-de-piele-descoperit-la-timp-se-vindeca-prin-excizia-leziunii-pacientul-trebuie-apoi-sa-faca-periodic-controale-1922400517472026120023060811",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23060811/1/dr-pavelina-andrei-4.jpg?width=640",
-    "data": "2026-12-16T22:12:34Z"
-  },
-  {
-    "titlu": "Atac armat israelian în Siria: Doi militari ONU uciși din greșeală",
-    "rezumat": "Armata israeliană a lovit accidental o clădire a Organizației Națiunilor Unite din sudul Siriei. Incidentul s-a soldat cu moartea a doi militari nepalezi și rănirea altor 16.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/israelul-a-bombardat-accidental-o-cladire-a-onu-din-siria-doi-militari-ai-natiunilor-unite-au-fost-ucisi",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/israel-2.webp",
-    "data": "2026-12-16T22:12:34Z"
-  },
-  {
-    "titlu": "Debut la 18 ani pentru mijlocașul român Ștefan Amarandei la Sampdoria",
-    "rezumat": "Tânărul fotbalist român a debutat în Serie B pentru Sampdoria, evoluând în ultimele minute ale partidei pierdute în fața celor de la Cremonese.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/stranieri/stefan-amarandei-a-debutat-la-18-ani-la-sampdoria-cum-s-a-descurcat-mijlocasul-roman-buone-qualita.html",
-    "imagine": "https://www.sport.ro/img/2026/11/30/074159/amarandei-stefan-sampdoria.jpg?fm=jpg&q=80&fit=crop&crop=1440%2C809%2C0%2C0&w=1280",
-    "data": "2026-12-16T22:12:34Z"
-  },
-  {
-    "titlu": "Surpriză uriașă în Cupa Spaniei: O formație de ligă terță a eliminat Osasuna",
-    "rezumat": "Rayo Majadahonda a reușit o calificare istorică în optimile de finală ale Cupei Spaniei. Echipa din liga a treia a învins formația din La Liga cu scorul de 2-1.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/surpriza-in-cupa-spaniei-locul-19-din-liga-a-3-a-s-a-calificat-in-optimi-dupa-ce-a-trecut-de-o-echipa-din-la-liga-4666327",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxNyUyRjMxMzI0MjFfMzEzMjQyMV9y/YXlvLW1hamFkYWhvbmRhLmpwZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPWM5YzVh/N2IzNGIwMDIwNjYxMzE0NDc4MTJjMWRjNmI0.thumb.jpg",
-    "data": "2026-12-16T22:12:34Z"
-  },
-  {
-    "titlu": "Atletico Madrid s-a calificat în Cupa Spaniei după un 5-0 categoric",
-    "rezumat": "Atletico Madrid s-a impus cu 5-0 în deplasarea cu Arosa SC, formație din liga a patra. Arnau Ortiz a fost eroul partidei din Cupa Spaniei, marcând un „poker” în doar 24 de minute.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/arosa-sc-atletico-madrid-0-5-festival-ortiz-poker-in-24-de-minute-cupa-spaniei-16-imi-4665223",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxNiUyRjMxMzI0MDlfMzEzMjQwOV9h/cm9zYS1hdGxldGljby5qcGcmdz0xMjAw/Jmg9NjMwJnpjPTEmaGFzaD05NTJlMmM5/MmFkMDAxZDdhYTBkMGVjMDg1NzdmYzc0NQ==.thumb.jpg",
-    "data": "2026-12-16T22:02:12Z"
-  },
-  {
-    "titlu": "Google a acceptat o plată de un miliard de dolari în SUA",
-    "rezumat": "Autoritățile de reglementare din SUA au salutat acordul cu Google privind utilizarea inteligenței artificiale în școli. Înțelegerea este considerată o victorie importantă pentru controlul parental asupra noilor tehnologii.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b22fafe-1797454590.jpg?resize=1920%2C1440",
-    "data": "2026-12-16T22:02:12Z"
-  },
-  {
-    "titlu": "Actualizări economice și financiare de la Bursa.ro",
-    "rezumat": "Platforma oferă știri de ultimă oră și relatări riguroase din domeniul economic, financiar, politic și tehnologic. Publicația asigură o actualizare în timp real a informațiilor pentru cititori.",
-    "sursa": "Bursa.ro",
-    "regiune": "RO",
-    "link": "https://www.bursa.ro/ziar/2026-12-17",
-    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
-    "data": "2026-12-16T22:02:12Z"
-  },
-  {
-    "titlu": "Meci decisive la Campionatul European de Handbal Feminin 2026",
-    "rezumat": "Competiția EHF EURO 2026 își stabilește ultima semifinalistă în urma unor meciuri urmărite exclusiv pe platforma VOYO. Printre duelurile importante se numără confruntările din faza superioară a turneului.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/handbal/ehf-euro-2026-i-aflam-ultima-semifinalista-croatia-franta-olanda-germania-si-polonia-suedia-de-la-16-30-pe-voyo-si-voyo-sport-1.html",
-    "imagine": "https://www.sport.ro/img/2026/12/16/094537/franta-suedia-imago1087231583h.jpg?fm=jpg&q=80&fit=crop&crop=4000%2C2250%2C0%2C83&w=1280",
-    "data": "2026-12-16T22:02:12Z"
-  },
-  {
-    "titlu": "Incendiu violent la un hotel din Craiova",
-    "rezumat": "Un incendiu a izbucnit la etajul și acoperișul Hotelului Euphoria din Craiova, generând degajări masive de fum. Aproximativ 40 de persoane s-au autoevacuat, iar forțele de intervenție au fost suplimentate.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/incendiu-la-hotelul-euphoria-din-craiova-focul-se-manifesta-la-etajul-si-la-acoperisul-cladirii-fiind-degajari-de-fum-circa-40-de-persoane-au-iesit-din-imobil-1922405716222026122323060793",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23060793/1/pompieri-smurd.jpg?width=640",
-    "data": "2026-12-16T22:02:12Z"
-  },
-  {
-    "titlu": "Donald Trump, criticat după ce a adormit la summitul G20",
-    "rezumat": "Un congresman democrat i-a cerut public lui Donald Trump să nu mai adoarmă în timpul reuniunilor oficiale. Solicitarea vine după ce imagini video în care președintele părea să ațipească au devenit virale.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/trump-a-fost-implorat-sa-nu-mai-doarma-in-public-dupa-ce-videoclipurile-in-care-a-atipit-la-summitul-g20-au-devenit-virale-4083301",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE2JTJGMzEzMjQxMF8zMTMy/NDEwX1RydW1wLWF0aXBpdC1sYS1HMjBf/LUZvdG8tUHJvZmltZWRpYS5qcGcmdz0x/MjAwJmg9NjMwJnpjPTEmaGFzaD05NjQx/N2M4NzRkZDkxNzc3NTk2NjMyNWNmNmE3MDhiYw==.thumb.jpg",
-    "data": "2026-12-16T22:02:12Z"
-  },
-  {
-    "titlu": "România a încheiat Campionatul European de handbal feminin pe locul 8",
-    "rezumat": "Reprezentativa României s-a clasat pe locul 8 la Campionatul European de handbal feminin din 2026. Miercuri s-au stabilit și cele două meciuri din semifinalele competiției.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/sport/romania-locul-8-european-handbal-feminin-2026-semifinale-23861248",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/romania-ehf-euro-2026-3-scaled.jpg",
-    "data": "2026-12-16T21:52:09Z"
-  },
-  {
-    "titlu": "Atletico Madrid s-a impus categoric în fața celor de la Arosa SC",
-    "rezumat": "Atletico Madrid a învins-o pe Arosa SC în șaisprezecimile Cupei Spaniei. Jucătorul Ortiz a marcat un „poker” de goluri în doar 24 de minute.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/arosa-sc-atletico-madrid-0-5-dgs2-festival-ortiz-poker-in-24-de-minute-cupa-spaniei-16-imi-4665223",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxNiUyRjMxMzI0MDlfMzEzMjQwOV9h/cm9zYS1hdGxldGljby5qcGcmdz0xMjAw/Jmg9NjMwJnpjPTEmaGFzaD05NTJlMmM5/MmFkMDAxZDdhYTBkMGVjMDg1NzdmYzc0NQ==.thumb.jpg",
-    "data": "2026-12-16T21:52:09Z"
   }
 ]
