@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Testarea bicicletei electrice Gazelle C380+",
+    "rezumat": "Jurnaliștii analizează dacă performanțele unei biciclete urbane clasice justifică integrarea unui motor electric mai puternic.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_2111.jpeg",
+    "data": "2026-12-17T18:02:35Z"
+  },
+  {
+    "titlu": "Reforma administrativă votată cu scandal în Parlamentul de la Chișinău",
+    "rezumat": "Proiectul de reformă administrativ-teritorială a fost adoptat în a doua lectură cu 54 de voturi. Opoziția a blocat tribuna și a acuzat puterea că vrea să distrugă satele.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/jurnale-de-stiri/stirile-pro-tv-de-la-ora-20-00-cu-daniela-andreev-17-12-2026---2774408.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/17/1797530124-8e0f8437-2703-4a09-a031-db75c4f4e482.webp",
+    "data": "2026-12-17T18:02:35Z"
+  },
+  {
+    "titlu": "Detalii neștiute despre handbalista Andreea Popa",
+    "rezumat": "Sportiva are o trăsătură fizică rară, doar un procent foarte mic din populație având ochi ca ai ei. Între timp, Campionatul European de handbal feminin poate fi urmărit în exclusivitate pe platforma VOYO.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/handbal/povestea-de-viata-inedita-a-handbalistei-andreea-popa-doar-1-dintre-oameni-au-ochi-ca-ai-ei.html",
+    "imagine": "https://www.sport.ro/img/2026/12/17/171224/vlcsnap-2026-12-17-18h56m17s095.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
+    "data": "2026-12-17T18:02:35Z"
+  },
+  {
+    "titlu": "Negocieri pentru prelungirea transportului fără autorizații în UE",
+    "rezumat": "Republica Moldova și Uniunea Europeană poartă discuții pentru a prelungi acordul privind transportul rutier de mărfuri până în martie 2029. Astfel, transportatorii moldoveni ar putea continua cursele europene fără a avea nevoie de autorizații.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/curse-fara-autorizatii-in-ue-pana-in-2029-republica-moldova-negociaza-prelungirea-acordului",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/3f99f577a5a4cf8e6896815cfe3a6f40_XL.jpg",
+    "data": "2026-12-17T18:02:35Z"
+  },
+  {
+    "titlu": "Kremlinul impune o condiție pentru armistițiul din Marea Neagră",
+    "rezumat": "Purtătorul de cuvânt Dmitri Peskov a anunțat că armistițiile de sărbători vor include și Marea Neagră, cu condiția ca Ucraina să nu efectueze atacuri în această zonă.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/b7ece67c23c5db50/rasturnare-de-situatie-privind-armistitiul-anuntat-de-rusia-kremlinul-spune-acum-ca-va-cuprinde-si-marea-neagra-cu-o-conditie-pentru-ucraina.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261217191252/ac4ac1b331cf61980371598fc68ee3422a22878b40a5911fa0451f90a4b9132a.png",
+    "data": "2026-12-17T18:02:35Z"
+  },
+  {
+    "titlu": "Proces intentat unei companii miniere chineze în Zambia",
+    "rezumat": "Locuitorii unui sat din Zambia au dat în judecată o companie minieră chineză, confruntându-se ulterior cu o campanie de intimidare.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/zambian-villagers-took-a-chinese-mining-company-to-court-a-campaign-of-intimidation-followed",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16144423/Image-6-PHOTO-2026-08-11-14-19-24.jpg",
+    "data": "2026-12-17T18:02:35Z"
+  },
+  {
+    "titlu": "Bursa de Valori București a închis pe verde",
+    "rezumat": "Ședința de tranzacționare de joi s-a încheiat în creștere la BVB. Valoarea totală a tranzacțiilor efectuate s-a apropiat de 107 milioane de lei.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/bvb-a-inchis-in-crestere-sedinta-de-tranzactionare-de-joi-rulajul-s-a-apropait-de-107-milioane-de-lei_1006122.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/bvb7-630x420-1.jpg",
+    "data": "2026-12-17T18:02:35Z"
+  },
+  {
+    "titlu": "Bugetul pe 2027 ar putea fi aprobat săptămâna viitoare",
+    "rezumat": "Liderul PSD Sorin Grindeanu susține că viitorul buget de stat ar putea primi aprobat săptămâna viitoare. Acesta ar urma să includă și o eventuală creștere a alocațiilor pentru copii.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/eventuala-crestere-a-alocatiilor-pentru-copii-ar-urma-sa-fie-cuprinsa-in-bugetul-pe-2027-care-ar-putea-fi-aprobat-saptamana-viitoare-sustine-liderul-psd-sorin-grindeanu",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/07/dreamstime_s_197991779.jpg",
+    "data": "2026-12-17T18:02:35Z"
+  },
+  {
+    "titlu": "Ultimele noutăți privind pragul salariului minim",
+    "rezumat": "Platforma de știri oferă actualizări zilnice, analize și reportaje despre evoluția salariului minim și principalele evenimente economice.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/cautare/salariu-minim-4600",
+    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
+    "data": "2026-12-17T18:02:35Z"
+  },
+  {
+    "titlu": "Planul decenal pentru climă anunțat în Regatul Unit",
+    "rezumat": "Premierul britanic Andy Burnham a prezentat o nouă strategie pe zece ani axată pe securitatea națională, tranziția energetică și protecția mediului.",
+    "sursa": "Carbon Brief",
+    "regiune": "INT",
+    "link": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/12/3GC1HM1.jpg",
+    "data": "2026-12-17T18:02:35Z"
+  },
+  {
+    "titlu": "Modificări propuse pentru sistemul de mesaje RO-ALERT",
+    "rezumat": "Senatorul Nicoleta Pauliuc propune schimbarea legislației privind alertele extreme. Sistemul ar putea fi optimizat prin introducerea unor praguri de pericol, semnale sonore diferențiate și mesaje de încetare.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/nicoleta-pauliuc-modificarea-legii-ro-alert-21093627",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/nicoleata-pauliuc-si-ro-alert.jpg",
+    "data": "2026-12-17T18:02:35Z"
+  },
+  {
     "titlu": "Prefectul județului Ilfov, Simona Neculae, și-a dat demisia",
     "rezumat": "Simona Neculae a demisionat din funcția de prefect al județului Ilfov din motive personale. Documentul a fost înregistrat oficial la Ministerul Afacerilor Interne.",
     "sursa": "News.ro",
@@ -6199,104 +6298,5 @@
     "link": "https://www.gandul.ro/actualitate/toni-neacsu-cere-incriminarea-penala-a-incalcarii-constitutiei-de-catre-guvernul-romaniei-am-in-vedere-in-primul-rand-ministrii-21092909",
     "imagine": "https://www.gandul.ro/wp-content/uploads/2026/01/https___www-gandul-ro__wp-content_uploads_2025_12_toni-neacsu-1.webp",
     "data": "2026-12-17T08:12:07Z"
-  },
-  {
-    "titlu": "De ce este programul clasic de la ora 9 o provocare pentru persoanele cu ADHD",
-    "rezumat": "Dificultățile legate de programul fix de muncă nu țin de lipsa disciplinei, ci de ritmul biologic. Până la 78% dintre adulții cu ADHD se confruntă cu dereglări ale ritmului circadian.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/programul-clasic-de-munca-o-provocare-pentru-persoanele-cu-adhd-explicatia-specialistilor",
-    "imagine": "https://realitatea.md/wp-content/uploads/2024/10/Oameni.jpg",
-    "data": "2026-12-17T08:12:07Z"
-  },
-  {
-    "titlu": "Poate Europa să certifice la scară largă inteligența artificială industrială?",
-    "rezumat": "Uniunea Europeană vrea să implementeze roboți bazați pe inteligență artificială în industrie, însă normele de siguranță întârzie. Specialiștii se întreabă dacă metodele de testare vor ține pasul cu ambițiile tehnologice.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/17/europe-wants-to-scale-ai-deployment-in-factories-but-is-its-certification-infrastructure-r",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/51/64/1200x675_cmsv2_9cf009d3-3fcc-5731-868d-fcbce5ad79fd-10035164.jpg",
-    "data": "2026-12-17T08:12:07Z"
-  },
-  {
-    "titlu": "Autoritățile prelevează probe după incendiul puternic de la depozitele din Chișinău",
-    "rezumat": "În urma incendiului care a distrus un depozit cu pesticide și combustibil, specialiștii analizează probe de aer și sol. Impactul ecologic al dezastrului este încă evaluat de către autorități.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/probe-de-aer-si-sol-prelevate-dupa-incendiul-de-la-depozitele-din-chisinau-ce-substante-erau-pastrate-in-cladire-galerie-foto---2774357.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/17/1797494117-a10df6b2-af42-47c1-8c17-54cc51449d76.webp",
-    "data": "2026-12-17T08:12:07Z"
-  },
-  {
-    "titlu": "Cele mai căutate destinații insulare pentru anul 2027 includ zece locații din Europa",
-    "rezumat": "Un nou clasament al insulelor cu cel mai mare interes turistic pune accent pe destinațiile europene. Printre acestea se numără insule din Marea Egee și regiuni mai liniștite din Italia.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/17/the-top-25-trending-island-destinations-for-2027-and-10-are-in-europe",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/85/16/1200x675_cmsv2_aa4a5d42-7d6c-571f-9810-d4f8641b76ac-10038516.jpg",
-    "data": "2026-12-17T08:12:07Z"
-  },
-  {
-    "titlu": "Trafic blocat pe DN 7 după răsturnarea unei cisterne încărcate cu etanol",
-    "rezumat": "Circulația rutieră între Pitești și Râmnicu Vâlcea a fost complet blocată în urma unui accident. O autocisternă s-a răsturnat pe carosabil, iar poliția estimează reluarea traficului la prânz.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/circulatie-blocata-dn7/cisterna-rasturnata-etanol-2054201",
-    "imagine": "https://s1.ziareromania.ro/?mmid=4284c56a5570088c65",
-    "data": "2026-12-17T08:12:07Z"
-  },
-  {
-    "titlu": "Expoziția „Picasso en visite” de la Timișoara a adunat peste 22.000 de vizitatori",
-    "rezumat": "Evenimentul cultural a atras zeci de mii de vizitatori în primele trei luni de la deschidere. Publicul mai are timp la dispoziție până în ianuarie 2027 pentru a vizita expoziția.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/cultura-media/picasso-en-visite-de-la-timisoara-a-atras-mai-mult-de-22-000-de-vizitatori-expozitia-deschisa-pana-in-17-ianuarie-2027-1922400317472026121023061648",
-    "imagine": "https://i0.1616.ro/media/2/2701/33658/23061648/1/post-ultima-luna-picasso.jpg?width=640",
-    "data": "2026-12-17T08:12:07Z"
-  },
-  {
-    "titlu": "Sebastian Stan îl va interpreta pe Volodimir Zelenski într-un film biografic",
-    "rezumat": "Actorul de origine română Sebastian Stan a fost ales să joace rolul președintelui ucrainean Volodimir Zelenski într-o nouă producție de la Hollywood. Filmul va explora viața liderului de la Kiev în contextul actualelor provocări geopolitice.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/sebastian-stan-il-va-interpreta-pe-volodimir-zelenski-intr-un-film-despre-viata-presedintelui-ucrainean-cine-regizeaza-productia",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/sebastian-stan-va-juca-rolul-lui-volodimir-zelenski-intr-un-nou-film-biografic.jpg",
-    "data": "2026-12-17T08:02:20Z"
-  },
-  {
-    "titlu": "Experții avertizează: Inteligența Artificială ar putea provoca o catastrofă iminentă",
-    "rezumat": "Lideri mondiali și specialiști din industria tehnologică atrag atenția asupra riscurilor majore asociate inteligenței artificiale. Aceștia avertizează că un eveniment catastrofal ar putea avea loc mult mai devreme decât se anticipa.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/avertismentul-unor-lideri-mondiali-o-catastrofa-s-ar-putea-produce-in-cateva-luni-sau-chiar-mai-repede-23861337",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/summit-g20-miami-scaled.jpg",
-    "data": "2026-12-17T08:02:20Z"
-  },
-  {
-    "titlu": "Industria din Republica Moldova devansează giganți precum China pe piețele europene",
-    "rezumat": "Contrar percepției generale, fabricile din Republica Moldova au devenit lideri pe mai multe nișe industriale europene. În 2025, exporturile moldovenești au reușit să depășească performanțele unor economii consacrate, precum China sau Turcia.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/mica-moldova-invinge-dragonul-chinez-industria-declarata-moarta-domina-13-nise-ale-importurilor-europene",
-    "imagine": "https://bani.md/wp-content/uploads/2022/10/export-spre-UE.jpg",
-    "data": "2026-12-17T08:02:20Z"
-  },
-  {
-    "titlu": "Accident rutier în raionul Rezina: Un autocamion s-a răsturnat",
-    "rezumat": "Un șofer a fost transportat la spital după ce autocamionul pe care îl conducea s-a răsturnat pe traseul R20, în apropierea satului Tahnăuți. Echipele de intervenție au ajuns la fața locului pentru a acorda primul ajutor.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/foto-accident-grav-in-rezina-un-autocamion-s-a-rasturnat-soferul-transportat-la-spital",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797494227402-z6tdv9mb2dn.jpg",
-    "data": "2026-12-17T08:02:20Z"
-  },
-  {
-    "titlu": "UE vizează finalizarea negocierilor de aderare cu Moldova și Ucraina până în 2026",
-    "rezumat": "Președintele Consiliului European, António Costa, a confirmat că Uniunea Europeană urmărește deschiderea tuturor clusterelor de negociere cu R. Moldova și Ucraina până la finalul anului 2026.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/politic/antonio-costa-ue-isi-propune-sa-deschida-toate-clusterele-de-negociere-pentru-aderarea-moldovei-si-ucrainei-pana-la-sfarsitul-anului-2026---2774351.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/17/1797492019-cbb7824c-2cc8-4438-a5ee-887174c0b309.webp",
-    "data": "2026-12-17T08:02:20Z"
   }
 ]
