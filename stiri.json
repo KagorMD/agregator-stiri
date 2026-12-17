@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Tesla face primii pași pentru a lansa taxiuri autonome în California",
+    "rezumat": "Compania a depus o cerere pentru obținerea unei autorizații de testare fără șofer. Aceasta reprezintă a doua etapă dintr-un proces administrativ amplu pentru lansarea unui serviciu comercial de robotaxiuri în statul american.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/04/tesla-getty.jpg?resize=1200,801",
+    "data": "2026-12-17T01:22:08Z"
+  },
+  {
+    "titlu": "Ce salarii va oferi SpaceX la noul centru de date din Texas",
+    "rezumat": "SpaceX a făcut publice estimările salariale pentru angajații cu ora și cu salariu fix. Proiectul face parte dintr-o investiție masivă de 24 de miliarde de dolari într-un centru de date pentru inteligență artificială în Starbase.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/spacex-pay-workers-ai-data-center-starbase-texas-hourly-salary-2026-12",
+    "imagine": "https://i.insider.com/6b233534332880fa2c3ad648?width=1200&format=jpeg",
+    "data": "2026-12-17T01:22:08Z"
+  },
+  {
     "titlu": "Fum de toamnă pe piața imobiliară",
     "rezumat": "Foști cercetători de la OpenAI și Anthropic susțin, în declarații sub jurământ, că cele două companii au redus standardele de siguranță pentru a face față concurenței acerbe de pe piață. Presiunile comerciale și stimulentele financiare ridică semne de întrebare serioase cu privire la capacitatea industriei de auto-reglementare.",
     "sursa": "TechCrunch",
@@ -6279,24 +6297,6 @@
     "regiune": "MD",
     "link": "https://deschide.md/tot-mai-multi-copii-din-chisinau-ajung-la-medic-din-cauza-tigarilor-electronice-36-de-cazuri-doar-intr-un-sector",
     "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797419559157-95if5wxdiy5.jpg",
-    "data": "2026-12-16T11:22:14Z"
-  },
-  {
-    "titlu": "Mașinile electrice depășesc pentru prima dată vânzările de modele pe benzină în UE",
-    "rezumat": "Înmatriculările de autoturisme electrice au marcat o premieră istorică pe piața Uniunii Europene. Acestea au depășit volumul mașinilor pe benzină pe parcursul unui an întreg, conform datelor publicate de Ember.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/auto/inmatricularile-de-masini-electrice-din-ue-le-depasesc-pentru-prima-pe-cele-ale-masinilor-pe-benzina-19291504",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/17735.jpg",
-    "data": "2026-12-16T11:22:14Z"
-  },
-  {
-    "titlu": "Intervenție contrascronometru pentru salvarea unor muncitori blocați într-o mină din India",
-    "rezumat": "O explozie produsă într-o mină de cărbune din statul West Bengal s-a soldat cu moartea a cel puțin 18 oameni. Salvatorii întâmpină dificultăți majore în încercarea de a ajunge la ceilalți angajați rămași blocați.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/asia/india/india-coal-mine-explosion-deaths-b3103724.html",
-    "imagine": "https://static.independent.co.uk/2026/12/16/11/2309497086..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
     "data": "2026-12-16T11:22:14Z"
   }
 ]
