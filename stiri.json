@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Tibi Curt este noul președinte al clubului Farul Constanța",
+    "rezumat": "Gică Popescu a demisionat din funcția de președinte al clubului Farul. În locul său a fost numit Tibi Curt.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/ioan-ovidiu-sabau-a-facut-anuntul-despre-alibec-in-ziua-in-care-s-a-schimbat-presedintele-la-farul.html",
+    "imagine": "https://www.sport.ro/img/2026/12/17/171013/imago1082406113h.jpg?fm=jpg&q=80&fit=crop&crop=5180%2C2911%2C0%2C0&w=1280",
+    "data": "2026-12-17T18:32:24Z"
+  },
+  {
+    "titlu": "Motivul pentru care biletele la filmele IMAX sunt atât de scumpe",
+    "rezumat": "Biletele pentru formatul IMAX costă cu aproximativ 60% mai mult decât cele standard în Statele Unite. O incursiune în culisele companiei explică diferența uriașă de preț.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/the-real-reason-imax-movies-are-so-expensive-2026-12",
+    "imagine": "https://i.insider.com/6b23fe8d4ded2f4fadf42f17?width=1200&format=jpeg",
+    "data": "2026-12-17T18:32:24Z"
+  },
+  {
+    "titlu": "Probleme majore de înțelegere a textului la elevii din Republica Moldova",
+    "rezumat": "Mai mult de jumătate dintre elevii moldoveni de 15 ani nu ating nivelul minim de competență la lectură. Specialiștii avertizează că mulți citesc mecanic, fără să poată analiza informația.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92944/-mai-mult-de-fiecare-al-doilea-copil-citeste-si-nu-intelege--profesoara-de-romana-despre-rezultatele-pisa-si-planul-ministerului-educatiei",
+    "imagine": "https://storage.moldova1.md/images/0a0b41bc-6eb7-4175-8806-50c3992a291a.jpg",
+    "data": "2026-12-17T18:32:24Z"
+  },
+  {
+    "titlu": "Nvidia, audiată anul viitor în Congresul SUA privind traficul de cipuri",
+    "rezumat": "Parlamentarii americani cer explicații suplimentare de la conducerea Nvidia. Ancheta vizează presupuse exporturi ilegale de cipuri AI către China.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+    "data": "2026-12-17T18:32:24Z"
+  },
+  {
+    "titlu": "Guvernul reduce peste o mie de posturi în administrația centrală",
+    "rezumat": "Aproximativ 1.050 de funcții din administrația publică centrală vor fi eliminate. Premierul Vasile Tofan a anunțat și primele comasări de agenții de stat.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/guvernul-reduce-circa-1050-de-functii-in-administratia-publica-centrala-tofan-anunta-si-comasarea-primelor-agentii",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797532010819-i2qwv68hldj.jpeg",
+    "data": "2026-12-17T18:32:24Z"
+  },
+  {
+    "titlu": "Un turist britanic își caută salvatorul după atacul armat din Polonia",
+    "rezumat": "Harry Marchant, supraviețuitor al atacului armat din noiembrie de la Cracovia, vrea să dea de urmele polonezului care i-a salvat viața. Britanicul speră să îl găsească înainte de Crăciun pentru a-i mulțumi.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/o-dorinta-de-craciun-britanicul-supravietuitor-al-atacului-armat-de-la-cracovia-il-cauta-pe-polonezul-care-i-a-salvat-viata-4085095",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE3JTJGMzEzNDU3MF8zMTM0/NTcwX0hhcnJ5LU1hcmNoYW50Xy1Gb3Rv/LVByb2ZpbWVkaWEuanBnJnc9MTIwMCZo/PTYzMCZ6Yz0xJmhhc2g9ZWNmNTZlOTEwMjAwNWYwZGQ0YjExZWI0MmVjZjIyZjM=.thumb.jpg",
+    "data": "2026-12-17T18:32:24Z"
+  },
+  {
     "titlu": "JPMorgan avertizează asupra piețelor și recomandă 10 acțiuni tech",
     "rezumat": "Banca JPMorgan estimează un an dificil pentru piețele financiare în 2027, din cauza contextului macroeconomic. Totuși, analiștii au publicat o listă cu cele mai attractive acțiuni din sectorul tehnologic pentru perioada următoare.",
     "sursa": "Business Insider",
@@ -6244,59 +6298,5 @@
     "link": "https://www.euronews.ro/articole/prea-multa-sare-si-prea-putine-fructe-alimentatia-dezechilibrata-provoaca-milioan",
     "imagine": "https://www.datocms-assets.com/43475/1703579331-diete-dupa-sarbatori-pixabay.jpg?auto=format&fit=max&w=1200",
     "data": "2026-12-17T08:42:14Z"
-  },
-  {
-    "titlu": "Comparație dură a prețurilor la combustibil pentru transportatori",
-    "rezumat": "Companiile de transport care merg spre Turcia pot face economii importante alimentând în Republica Moldova. Prețurile la motorină din Chișinău sunt semnificativ mai mici decât în țările din regiune.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/romania-ii-jupoaie-pe-transportatori-la-pompa-motorina-din-moldova-cu-25-mai-ieftina",
-    "imagine": "https://bani.md/wp-content/uploads/2024/06/motorina.jpg",
-    "data": "2026-12-17T08:42:14Z"
-  },
-  {
-    "titlu": "Dominic Fritz: Libertatea din România nu trebuie uitată",
-    "rezumat": "Liderul USR a transmis un mesaj la împlinirea a 37 de ani de la izbucnirea Revoluției la Timișoara. El a subliniat că este datoria tuturor să apere valorile democratice câștigate atunci.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/politic/dominic-fritz-la-37-de-ani-de-la-revolutie-e-de-datoria-noastra-sa-luptam-sa-nu-ne-mai-intoarcem-vreodata-la-acele-vremuri-23861368",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8013700-mediafax_foto-emanuel_titus_iliesi-scaled.jpg",
-    "data": "2026-12-17T08:42:14Z"
-  },
-  {
-    "titlu": "O româncă din Spania, găsită ucigașă și ascunsă în frigider",
-    "rezumat": "O femeie de 40 de ani a fost descoperită moartă într-un apartament de lângă Barcelona. Partenerul ei a fost reținut de poliție, cazul fiind anchetat drept violență de gen.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/o-romanca-mama-a-doua-fete-a-fost-gasita-moarta-2579818.html",
-    "imagine": "https://cdn.adh.reperio.news/image-3/381251f9-20e2-41d9-8725-9e03bc4dc871/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-17T08:42:14Z"
-  },
-  {
-    "titlu": "Minorii ucraineni, folosiți de Rusia pentru a otrăvi militari",
-    "rezumat": "Poliția raportează că aproximativ 60 de soldați ucraineni au căzut victimă unor astfel de atacuri. Printre suspecții implicați în recrutarea tinerilor se numără și minori.",
-    "sursa": "BBC News",
-    "regiune": "INT",
-    "link": "https://www.bbc.com/news/articles/ck86824g8351o",
-    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/e43b/live/d2a7a930-f9eb-11f1-83aa-1be806eb3ef7.jpg",
-    "data": "2026-12-17T08:42:14Z"
-  },
-  {
-    "titlu": "Ministerul Muncii investește 700.000 de euro într-o platformă IT",
-    "rezumat": "Ministerul Muncii a lansat o licitație publică pentru crearea unui sistem informatic destinat economiei sociale. Valoarea estimată a contractului se ridică la aproximativ 700.000 de euro.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/business/ministerul-muncii-cauta-firme-it-pentru-o-platforma-de-700-000-de-euro-sistemul-dedicat-economiei-sociale-19291592",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/dezvoltator-software-tastatura-mouse-monitor-cod-scaled.jpg",
-    "data": "2026-12-17T08:32:23Z"
-  },
-  {
-    "titlu": "Zece școli din Republica Moldova, modernizate cu sprijin financiar din Japonia",
-    "rezumat": "Mai multe instituții de învățământ au fost dotate cu echipamente moderne pentru laboratoare, mobilier nou și cărți. Investiția totală, susținută de Japonia, depășește două milioane de lei.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92887/zece-scoli-din-r-moldova-dotate-cu-echipamente-moderne-si-mobilier-japonia-a-investit-peste-doua-milioane-de-lei",
-    "imagine": "https://storage.moldova1.md/images/70fdf11d-63a8-425e-ba19-61eaf6fbafd1.jpg",
-    "data": "2026-12-17T08:32:23Z"
   }
 ]
