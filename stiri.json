@@ -1,5 +1,131 @@
 [
   {
+    "titlu": "Nicușor Dan susține intervenția Armatei în cazul baloanelor străine",
+    "rezumat": "Primarul Capitalei a afirmat că Armata Română a acționat corect în cazul pătrunderii baloanelor în spațiul aerian național. Decizia a fost luată pentru a evita riscuri inutile pentru populație.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/nicusor-dan-despre-baloanele-care-au-intrat-in-spatiul-aerian-al-romaniei-armata",
+    "imagine": "https://www.datocms-assets.com/43475/1797501957-nicusor-dan.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-17T10:32:16Z"
+  },
+  {
+    "titlu": "Cum să reacționezi după un atac cibernetic și furtul datelor personale",
+    "rezumat": "În contextul atacurilor cibernetice tot mai frecvente, utilizatorii trebuie să știe ce pași să urmeze pentru a-și securiza informațiile. Protecția datelor personale a devenit o prioritate critică în mediul online.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/datele-tale-au-fost-furate-intrun-atac-cibernetic-ce-trebuie-sa-faci",
+    "imagine": "https://www.ziarulnational.md/getimages/1024x576x2/large/6b23b67924b1a_0088c6e0-f95b-11f1-b36e-f5b06db2f034.webp",
+    "data": "2026-12-17T10:32:16Z"
+  },
+  {
+    "titlu": "OpenAI și alți giganți tech, dați în judecată pentru riscurile IA",
+    "rezumat": "Mai multe state americane au acționat în instanță companiile care dezvoltă inteligență artificială, comparând riscurile acesteia cu cele nucleare. Acuzațiile vizează neglijența tehnologică și pericolele pentru siguranța cetățenilor.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/inteligenta-artificiala-comparata-cu-armele-nucleare-patru-state-americane-dau-in-judecata-openai-google-meta-si-alti-giganti-tech-joaca-ruleta-ruseasca-cu-vietile-oamenilor",
+    "imagine": "https://playtech.ro/wp-content/uploads/2024/01/Ziua-in-care-rusii-au-detonat-o-bomba-nucleara-ca-sa-stinga-un-incendiu.-De-ce-au-luat-aceasta-decizie-radicala.jpg",
+    "data": "2026-12-17T10:32:16Z"
+  },
+  {
+    "titlu": "Franța omagiază o supraviețuitoare a Holocaustului, în ciuda protestelor politice",
+    "rezumat": "Franța a organizat o ceremonie de onorare a unei supraviețuitoare a Holocaustului în vârstă de 101 ani. Evenimentul a avut loc în pofida opoziției exprimate de partidul Reuniunea Națională față de prezența familiei.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/17/france-pays-tribute-to-holocaust-survivor-ginette-kolinka-as-national-rally-ignores-family",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/86/82/1200x675_cmsv2_9e2118fa-6c03-5ae1-b6d8-335082b0bd72-10038682.jpg",
+    "data": "2026-12-17T10:32:16Z"
+  },
+  {
+    "titlu": "Arhipelagul Kinmen: de la zonă de conflict la destinație turistică",
+    "rezumat": "Insulele Kinmen din Taiwan, fost front în războiul civil chinez, atrag acum numeroși turiști. Regiunea rămâne însă un punct tensionat din cauza proximității față de China.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/east-asia/why-taiwan-controls-kinmen-islands-b3104407.html",
+    "imagine": "https://static.independent.co.uk/2026/06/10/05/2277599831..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-17T10:32:16Z"
+  },
+  {
+    "titlu": "Prețul petrolului crește pe fondul atacurilor asupra navelor comerciale",
+    "rezumat": "Cotațiile țițeiului au crescut pentru a doua zi consecutiv, din cauza atacurilor asupra navelor din Orientul Mijlociu. Instabilitatea din zonă alimentează temerile privind perturbarea lanțurilor de aprovizionare.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/17/oil-prices-climb-for-second-day-as-tanker-attacks-fuel-supply-fears",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/86/95/1200x675_cmsv2_fe385ab6-fe5f-563d-afc6-0f95987e9c95-10038695.jpg",
+    "data": "2026-12-17T10:32:16Z"
+  },
+  {
+    "titlu": "Ultimele detalii despre Dinamo înaintea derby-ului mult așteptat",
+    "rezumat": "Emisiunea „Exclusiv Dinamo” aduce noutăți din interiorul clubului cu puțin timp înainte de derby. Jurnaliștii analizează situația echipei și atmosfera din vestiar.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/exclusiv-dinamo-azi-de-la-1645-circ-inainte-de-ultimul-derby-toate-detaliile-de-la-echipa-21093061",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/landscape-site-dinamo-exclusiv-invitat-1-1.jpg",
+    "data": "2026-12-17T10:32:16Z"
+  },
+  {
+    "titlu": "Reforma administrativă a Moldovei, aproape de votul final în Parlament",
+    "rezumat": "Deputații urmează să examineze reforma administrativ-teritorială în a doua lectură. Deși Congresul Autorităților Locale cere amânarea, fracțiunea PAS susține continuarea procesului legislativ.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/video-parlamentul-va-examina-reforma-administrativ-teritoriala-in-lectura-a-doua-ce-a-declarat-marcel-spatari",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/11/sat.jpg",
+    "data": "2026-12-17T10:32:16Z"
+  },
+  {
+    "titlu": "Zelenski propune țări neutre pentru negocieri de pace cu Putin",
+    "rezumat": "Președintele ucrainean exclude Moscova ca loc de dialog și propune state neutre precum Elveția, Arabia Saudită sau Turcia. Acesta caută soluții diplomatice pentru a pune capăt războiului.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/zelenski-ii-raspunde-lui-putin-ca-nu-va-merge-la-moscova-si-ii-da-o-alternativa-pentru-un-summit-care-sa-incheie-razboiul-de-ce-nu",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797501006486-43z9exxc84u.webp",
+    "data": "2026-12-17T10:32:16Z"
+  },
+  {
+    "titlu": "Strategia investițională a României pentru anii viitori, anunțată oficial",
+    "rezumat": "A fost lansat un plan strategic național menit să eficientizeze investițiile viitoare. Accentul cade pe integrarea fondurilor europene cu resursele bugetare naționale.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/economic/presedintele-nicusor-dan-anunta-strategia-de-tara-privind-investitiile-din-urmatorii-ani-23861448",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2025/07/8059015-mediafax_foto-alexandru_dobre-scaled.jpg",
+    "data": "2026-12-17T10:32:16Z"
+  },
+  {
+    "titlu": "Republica Moldova deschide ultimele clustere de negociere cu UE",
+    "rezumat": "Autoritățile de la Chișinău au anunțat deschiderea ultimelor două clustere necesare pentru aderarea la Uniunea Europeană. Procesul marchează un pas decisiv în agenda de integrare europeană.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92901/r-moldova-va-deschide-pe-18-decembrie-ultimele-doua-clustere-de-negociere-cu-ue-maia-sandu--in-2027-avem-si-mai-mult-de-lucru-",
+    "imagine": "https://storage.moldova1.md/images/5068760c-d97f-49ef-ac79-91c4921cd415.jpg",
+    "data": "2026-12-17T10:32:16Z"
+  },
+  {
+    "titlu": "Moment istoric: Moldova finalizează deschiderea clusterelor de negociere",
+    "rezumat": "Pe 18 decembrie 2026, Republica Moldova va deschide oficial ultimele două domenii de negociere cu UE. Evenimentul este considerat un punct de cotitură în parcursul european al țării.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/17/zi-istorica-pentru-moldova-ue-va-deschide-ultimele-doua-clustere-de-negocieri-pe-18-decembrie-2026/314626",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F05%2F09%2F94d5484f-a23f-4df9-a764-1e2d83471a68_fotogeneratdeIAUEMoldovaEuropa4.webp&width=1200&height=630",
+    "data": "2026-12-17T10:32:16Z"
+  },
+  {
+    "titlu": "Dezvăluiri în Italia privind situația lui Dennis Man la PSV",
+    "rezumat": "Decizia antrenorului de la PSV Eindhoven de a-l ține pe Dennis Man pe bancă a provocat reacții intense. Presa internațională analizează contextul acestei alegeri tehnice.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/stranieri/dezvaluire-uriasa-in-italia-dupa-ce-decizia-lui-bosz-in-legatura-cu-dennis-man-a-starnit-furia-olandezilor.html",
+    "imagine": "https://www.sport.ro/img/2026/12/17/100903/dennis-man-1.jpg?fm=jpg&q=80&fit=crop&crop=5284%2C2973%2C0%2C110&w=1280",
+    "data": "2026-12-17T10:32:16Z"
+  },
+  {
+    "titlu": "Samsung investește masiv în producția de cipuri în SUA",
+    "rezumat": "Gigantul sud-coreean Samsung a anunțat o investiție record de 123,6 miliarde de euro în SUA. Decizia vine pe fondul cererii uriașe pentru tehnologii bazate pe inteligență artificială.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/17/samsung-increases-us-chipmaking-investment-to-1236bn",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/85/73/1200x675_cmsv2_c018cd22-0c03-52a9-859c-48d9b53cdae4-10038573.jpg",
+    "data": "2026-12-17T10:32:16Z"
+  },
+  {
     "titlu": "Maib lansează campania de iarnă dedicată tradițiilor moldovenești",
     "rezumat": "Banca maib a dat startul campaniei de brand pentru sărbătorile de iarnă. Inițiativa își propune să reamintească publicului de frumusețea și bogăția patrimoniului cultural local.",
     "sursa": "Mold-Street",
@@ -6172,131 +6298,5 @@
     "link": "https://www.euronews.ro/articole/avertisment-din-partea-economistilor-privind-ordonanta-trenulet-noi-n-am-vazut-in",
     "imagine": "https://www.datocms-assets.com/43475/1793028191-bani-aparat-numarat.jpg?auto=format&fit=max&w=1200",
     "data": "2026-12-16T16:52:25Z"
-  },
-  {
-    "titlu": "Republica Moldova a pierdut zeci de miliarde de litri de apă în rețele",
-    "rezumat": "Republica Moldova se confruntă cu pierderi masive de apă potabilă în procesul de transport. În anul 2025, volumul pierdut în rețele a ajuns la 36 de miliarde de litri.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/moldova-pierde-36-de-miliarde-de-litri-de-apa-intr-un-an-cata-apa-se-scurge-din-retele",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/10/apa.jpg",
-    "data": "2026-12-16T16:52:25Z"
-  },
-  {
-    "titlu": "Primarul de Bălți, amendat pentru neexecutarea unei decizii judecătorești",
-    "rezumat": "Alexandr Petkov a primit o amendă de 5.000 de lei. Sancțiunea a fost aplicată deoarece primarul a refuzat să transmită spații municipale către Agenția Teritorială de Asistență Socială.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/primarul-de-balti-a-fost-amendat-cu-5-000-de-lei-ce-a-incalcat",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/11/alexandru-petkov.jpg",
-    "data": "2026-12-16T16:42:49Z"
-  },
-  {
-    "titlu": "Paperkiss, aplicația care transformă iPhone-ul într-o presă tipografică vintage",
-    "rezumat": "Aplicația Paperkiss permite utilizatorilor să creeze designuri complexe prin ștampilarea digitală a simbolurilor. Funcția este optimizată pentru dispozitivele pliabile, oferind un efect vizual inedit de cerneală pe hârtie.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1057528/iphone-duo-paperkiss-letterpress-mobile-app-ios",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/paperkiss.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-16T16:42:49Z"
-  },
-  {
-    "titlu": "Explicațiile MApN pentru bubuiturile puternice auzite în Ploiești",
-    "rezumat": "Locuitorii din Ploiești au fost alarmați marți seară de sunete intense similare unor explozii. Ministerul Apărării a precizat că zgomotele au avut cauze naturale, fiind comparabile cu tunetele.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/cum-au-aparut-bubuiturile-care-s-au-auzit-marti-2579699.html",
-    "imagine": "https://cdn.adh.reperio.news/image-4/43d3286f-e31b-42cb-89f5-c99a624b60f7/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-16T16:42:49Z"
-  },
-  {
-    "titlu": "Baloanele meteorologice, în centrul atenției după speculațiile apărute în România",
-    "rezumat": "Directoarea ANM, Elena Mateescu, a oferit detalii despre rolul și frecvența lansării baloanelor meteorologice. Experții în aviație subliniază că utilizarea interceptoarelor costisitoare pentru astfel de obiecte nu este justificată.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/ce-sunt-baloanele-meteorologice-cat-costa-si-cat-de-des-sunt-lansate-in-romania-explicatiile-directoarei-anm-elena-mateescu-pentru-gandul-ipoteza-unui-expert-in-aviatie-pentru-isteria-nationala-d-21092508",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/befunky-collage-2026-12-16t183210-470.jpg",
-    "data": "2026-12-16T16:42:49Z"
-  },
-  {
-    "titlu": "Polonia investește miliarde de euro în adăposturi antiaeriene",
-    "rezumat": "În contextul temerilor privind o agresiune rusă, Polonia alocă 3,8 miliarde de euro pentru extinderea infrastructurii de protecție civilă. Planul pe cinci ani a fost primit cu scepticism de unii critici, care îl consideră insuficient.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/8f4a402e0c742857/polonia-anunta-investitii-majore-pentru-construirea-de-adaposturi-antiaeriene-cat-de-pregatita-este-tara-in-cazul-unui-atac.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261216181240/9cb7e7a2983e4dc996a2ad44675b9832c9ccafe331acf494b15c1a6e0914b2dd.png",
-    "data": "2026-12-16T16:42:49Z"
-  },
-  {
-    "titlu": "Decizii strategice la Consiliul FIFA pentru viitorul fotbalului mondial",
-    "rezumat": "Consiliul FIFA, din care face parte și românul Răzvan Burleanu, a aprobat noi programe de finanțare. Totodată, au fost stabilite aspecte organizatorice esențiale pentru preliminariile Cupei Mondiale din 2030.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/consiliul-fifa-din-care-face-parte-razvan-burleanu-a-aprobat-investitii-masive-pentru-dezvoltarea-fotbalului-si-formatul-preliminariilor-cm-2030-decizia-privind-premiul-fifa-pentru-pace-1922403416362026121823060085",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23060085/1/consiliul-fifa-frfro.jpg?width=640",
-    "data": "2026-12-16T16:42:49Z"
-  },
-  {
-    "titlu": "ANM neagă lansarea baloanelor meteorologice observate deasupra României",
-    "rezumat": "Administrația Națională de Meteorologie a infirmat oficial orice legătură cu baloanele semnalate pe cerul României marți seara. Instituția susține că niciun dispozitiv de acest tip nu a fost operat de către meteorologii români.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/anm-baloanele-meteorologice-observate-marti-seara-deasupra-romaniei-nu-au-fost-lansate-de-meteorologii-romani-23861066",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/hepta_02156.jpg",
-    "data": "2026-12-16T16:42:49Z"
-  },
-  {
-    "titlu": "Patronatele propun menținerea salariului minim până în 2027",
-    "rezumat": "Reprezentanții mediului de afaceri au solicitat păstrarea valorii actuale a salariului minim, în cadrul discuțiilor cu autoritățile. O altă propunere vizează creșterea valorii tichetelor de masă la 50 de lei.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/florin-jianu-imm-romania-patronatele-au-propus-mentinerea-salariului-minim-si-marirea-valorii-tichetelor-de-masa-din-discutii-a-reiesit-ca-salariul-minim-nu-se-modifica-pana-la-jumatatea-lui-2027_1005669.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/06/florin-jianu.jpg",
-    "data": "2026-12-16T16:42:49Z"
-  },
-  {
-    "titlu": "Instalația artistică „Covoarele zburătoare” a lui Pavel Brăila, expusă la Chișinău",
-    "rezumat": "Celebra lucrare prezentată la Bienala de la Veneția poate fi admirată la Chișinău până pe 10 ianuarie. Instalația combină tehnologia dronelor cu arta tradițională a covoarelor moldovenești.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92825/covoarele-zburatoare-ale-lui-pavel-braila-de-la-bienala-de-la-venetia-la-chisinau-expozitia-poate-fi-vizitata-pana-pe-10-ianuarie",
-    "imagine": "https://storage.moldova1.md/images/40a210bb-ea46-42cd-a4e4-7ce757271e76.jpg",
-    "data": "2026-12-16T16:42:49Z"
-  },
-  {
-    "titlu": "Șofer din Brașov, surprins în trafic cu mașina acoperită de zăpadă",
-    "rezumat": "Polițiștii brașoveni au sancționat un conducător auto care circula cu mașina acoperită de zăpadă, având vizibilitate doar prin dreptul parbrizului. Șoferul a primit o amendă de aproape 1.300 de lei.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/amenda-sofer/masina-acoperita-zapada-fara-vizibilitate-2054117",
-    "imagine": "https://s2.ziareromania.ro/?mmid=43bec56b42290dbe81",
-    "data": "2026-12-16T16:32:14Z"
-  },
-  {
-    "titlu": "România, fruntașă la mortalitatea în accidente feroviare, conform Eurostat",
-    "rezumat": "Datele Eurostat indică România, Polonia și Germania drept țările europene cu cele mai multe decese în incidente feroviare în 2025. Țara noastră înregistrează cele mai îngrijorătoare cifre raportat la kilometrii parcurși de trenuri.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/eurostat-romania-printre-arile-ue-cu-cea-mai-mare-rata-a-mortalita-ii-in-accidente-feroviare-in-2025.html",
-    "imagine": "https://stirileprotv.ro/img/2026/07/30/051034/accident-tren.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-16T16:32:14Z"
-  },
-  {
-    "titlu": "Noi dezvăluiri despre comportamentul CEO-ului Nvidia, Jensen Huang",
-    "rezumat": "Un raport recent sugerează că directorul executiv al Nvidia ar fi recunoscut în privat relații extraconjugale cu mai multe cetățene străine. Printre persoanele menționate se află și o femeie din Taiwan.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/timeline-nvidia-ceo-jensen-huang-affair-disclosure-china-investigation-2026-11",
-    "imagine": "https://i.insider.com/6b22bba164802c1a54065276?width=800&format=jpeg",
-    "data": "2026-12-16T16:32:14Z"
-  },
-  {
-    "titlu": "Explozii în Serbia: Impact major asupra industriei europene de apărare",
-    "rezumat": "Seria de explozii produse în Serbia afectează capacitățile de producție în domeniul apărării. Evenimentul survine într-un moment de instabilitate pentru sectorul strategic european.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/exploziile-din-serbia-lovesc-industria-de-aparare-intrun-moment-critic-pentru-europa",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x661x2/large/6b22aa4f21715_uzina-barici.webp",
-    "data": "2026-12-16T16:32:14Z"
   }
 ]
