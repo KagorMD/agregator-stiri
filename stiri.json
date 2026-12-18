@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Taximetriștii din Capitală ar putea înlocui POS-ul clasic cu telefonul mobil",
+    "rezumat": "Șoferii de taxi din București ar putea încasa contravaloarea curselor direct prin intermediul unui smartphone compatibil. Această măsură ar elimina necesitatea unui aparat POS separat pentru plățile cu cardul.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/taxiurile-din-bucuresti-ar-putea-renunta-la-pos-2580227.html",
+    "imagine": "https://cdn.adh.reperio.news/image-d/d6199cd7-c132-4660-84f3-cf581d06bba7/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-18T16:32:14Z"
+  },
+  {
+    "titlu": "Verificări ample în Ilfov privind dosarele pentru persoane cu handicap",
+    "rezumat": "Autoritățile au demarat controale comune în localitățile Dărăști, Berceni și Corbeanca. Sunt vizate aproape 500 de dosare care ar putea conține nereguli privind încadrarea în grad de handicap și acordarea asistenților personali.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/controale-in-trei-comune-din-ilfov-sute-de-persoane-ar-aparea-ilegal-cu-deficiente-functionale-grave-si-asistent-personal.html",
+    "imagine": "https://stirileprotv.ro/img/2025/09/13/210000/62574750.jpg?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-18T16:32:14Z"
+  },
+  {
+    "titlu": "Test cu un SUV chinezesc dotat cu frigider și masaj",
+    "rezumat": "Un jurnalist atestat a condus modelul Li Auto L8 Livis, un vehicul electric de 64.000 de dolari care nu este disponibil pe piața americană. Mașina impresionează prin dotări neobișnuite, precum un frigider încorporat, scaune cu masaj și unasistent virtual inteligent.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/chinese-ev-li-auto-l8-livis-review-2026-12",
+    "imagine": "https://i.insider.com/6b19d3e6efeedefff8b7b2d8?width=1200&format=jpeg",
+    "data": "2026-12-18T16:32:14Z"
+  },
+  {
+    "titlu": "Guvernul anunță majorări pentru pensii și alocații din ianuarie",
+    "rezumat": "Premierul a confirmat că pensiile, alocațiile și indemnizația socială vor crește cu 7,3% începând de anul viitor. De asemenea, va fi majorată și indemnizația destinată însoțitorilor persoanelor adulte cu deficiențe vizuale grave.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/niculescu-vom-asigura-majorarea-7-3-alocatiilor-pensiilor-indemnizatiei-sociale-pensionari-ianuarie-majoram-4-5-indemnizatia-insotitorii-adultilor-dizabilitati-grave-vedere-intampla-salariul-minim-1922401718012026121823067154",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23067154/1/luca-niculescu1.jpg?width=640",
+    "data": "2026-12-18T16:32:14Z"
+  },
+  {
+    "titlu": "Maia Sandu l-a primit la Chișinău pe Mitropolitul Antonie",
+    "rezumat": "Președintele Republicii Moldova a avut o primă întrevedere oficială cu Mitropolitul Basarabiei. Discuțiile s-au axat pe consolidarea rezilienței societății prin diverse inițiative comune.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/maia-sandu-prima-intrevedere-cu-mitropolitul-antonie-discutiile-au-vizat-dezvoltarea-unor-initiative-pentru-rezilienta-societatii",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797610431603-cco4uirewuo.jpeg",
+    "data": "2026-12-18T16:32:14Z"
+  },
+  {
+    "titlu": "Nicușor Dan, avertisment de Ziua Minorităților Naționale",
+    "rezumat": "Edilul a atras atenția asupra riscului ca diversitatea culturală să fie folosită în scopuri politice de către mișcările extremiste. Declarația a fost făcută cu ocazia Zilei Minorităților Naționale.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/nicusor-dan-mesaj-de-ziua-minoritatilor-nationale-21094515",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/nicusor-dan.webp",
+    "data": "2026-12-18T16:32:14Z"
+  },
+  {
+    "titlu": "Ovidiu Hațegan și Sebastian Colțescu, propuși observatori internaționali",
+    "rezumat": "Federația Română de Fotbal i-a nominalizat pe cei doi foști arbitri internaționali pentru a deveni observatori în cadrul competițiilor organizate de UEFA și FIFA. Anunțul a fost făcut prin intermediul site-ului oficial al FRF.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/ovidiu-hategan-si-sebastian-coltescu-au-fost-propusi-la-uefa-si-fifa-4669135",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI0JTJGMDkl/MkYxNSUyRjIwNzU0MjlfMjA3NTQyOV9w/cm9maW1lZGlhLTA2NDUyMjM1NjAuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/ODhiOGExNzM0MGQ2N2Q0ZTM4YzhlMjc3YmU1MjkxZGY=.thumb.jpg",
+    "data": "2026-12-18T16:32:14Z"
+  },
+  {
     "titlu": "Ancheta privind explozia de la fabrica sârbă Prva Iskra a demarat târziu",
     "rezumat": "Parchetul pentru Crimă Organizată din Serbia a lansat o anchetă la fabrica Prva Iskra la cinci zile după explozie. Anchetatorii au ridicat serverele și computerele cu înregistrările camerelor de supraveghere.",
     "sursa": "Digi24",
@@ -15,15 +78,6 @@
     "regiune": "INT",
     "link": "https://qz.com/beyond-meat-ousts-ceo-ethan-brown-job-cuts-121826",
     "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/beyond-meat-getty-images.jpg",
-    "data": "2026-12-18T16:22:28Z"
-  },
-  {
-    "titlu": "Un ales din California vrea să refacă legăturile democraților cu industria tech",
-    "rezumat": "Sam Liccardo încearcă să relanseze parteneriatul partidului său cu sectorul tehnologic din Silicon Valley. Această inițiativă vine în contextul în care alegătorii devin tot mai rezervați față de marile companii de tehnologie.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/sam-liccardo-wants-to-be-silicon-valley-whisperer-democrats-2026-12",
-    "imagine": "https://i.insider.com/6b2550c9666adb1ee15a3dba?width=1200&format=jpeg",
     "data": "2026-12-18T16:22:28Z"
   },
   {
@@ -6244,59 +6298,5 @@
     "link": "https://stirileprotv.ro/stiri/actualitate/incendiu-puternic-langa-timisoara-o-hala-si-gospodaria-vecinilor-distruse-de-flacari-doua-persoane-au-scapat-la-limita.html",
     "imagine": "https://stirileprotv.ro/img/2026/12/18/053632/foc-hala.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
     "data": "2026-12-18T05:42:24Z"
-  },
-  {
-    "titlu": "BNM a sancționat conducerea companiei de asigurări Moldcargo",
-    "rezumat": "Pe lângă suspendarea licenței, Banca Națională a Moldovei a aplicat sancțiuni și pentru 11 persoane din conducerea Moldcargo. Măsurile au fost făcute publice abia acum.",
-    "sursa": "Mold-Street",
-    "regiune": "MD",
-    "link": "https://www.mold-street.com/noutate/banca-nationala-a-sanctionat-si-conducerea-companiei-de-asigurari-moldcargo",
-    "imagine": "https://www.mold-street.com/storage/news_img/2020/09/14/news0_mediu.jpg",
-    "data": "2026-12-18T05:32:41Z"
-  },
-  {
-    "titlu": "Accident pe strada Grenoble: Troleibuzele de pe linia 17, redirecționate",
-    "rezumat": "Circulația troleibuzelor este perturbată pe strada Grenoble din Chișinău, în direcția bulevardului Traian, din cauza unui accident rutier.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/a3562f039531e999/accident-pe-strada-grenoble-din-capitala-ruta-de-troleibuz-nr-17-redirectionata.html",
-    "imagine": "https://media.unimedia.info/unimedia/20230724220732/2aced8426c7db0a715e096c651b03b1401d9df5c35813e92883fc058d1d7465b.jpg",
-    "data": "2026-12-18T05:32:41Z"
-  },
-  {
-    "titlu": "37 de ani de la represiunea sângeroasă din Timișoara",
-    "rezumat": "Se împlinesc 37 de ani de la Revoluția Română din 1989, evenimentul care a pus capăt dictaturii comuniste, dar a marcat și cel mai sângeros episod din istoria recentă.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/18-decembrie-1989-ziua-represiunii-de-la-timisoara-ce-a-insemnat-ordinul-lui-mihai-chitac.html",
-    "imagine": "https://stirileprotv.ro/img/2025/12/15/220000/62599498.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C575%2C0%2C85&watermark=og&w=1280",
-    "data": "2026-12-18T05:32:41Z"
-  },
-  {
-    "titlu": "Acord pentru instruirea unei noi forțe de poliție în Gaza",
-    "rezumat": "Egiptul va antrena o nouă forță de poliție civilă pentru Gaza, în urma unui acord încheiat cu Consiliul pentru Pace al lui Donald Trump și o administrație palestiniană.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/consiliul-pentru-pace-al-lui-trump-si-cairo-semneaza-un-acord-pentru-instruirea-unei-noi-forte-de-politie-pentru-gaza-in-egipt-programul-ar-urma-sa-inceapa-in-ianuarie-cu-400-de-recruti-1922402518002026120723065204",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23065204/1/gaza-exhumari-tw1.jpg?width=640",
-    "data": "2026-12-18T05:32:41Z"
-  },
-  {
-    "titlu": "Prognoza meteo: Vreme fără precipitații și temperaturi de până la 9 grade",
-    "rezumat": "Joi, 18 decembrie, vremea va fi în general stabilă, fără precipitații esențiale și cu temperaturi maxime care vor ajunge la +9 grade Celsius.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/prognoza-meteo-pentru-18-decembrie-fara-precipitatii-si-temperaturi-de-pana-la-9-grade-celsius",
-    "imagine": "https://realitatea.md/wp-content/uploads/2025/12/meteo-1.jpg",
-    "data": "2026-12-18T05:32:41Z"
-  },
-  {
-    "titlu": "Japonia pregătește o schimbare majoră în strategia de securitate",
-    "rezumat": "Guvernul japonez urmează să aprobe revizuirea documentelor-cheie privind securitatea națională, pe fondul tensiunilor regionale în creștere.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/moment-istoric-pentru-japonia-schimbare-de-strategie-in-securitatea-nationala_1006183.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/04/avion-razboi-japonia-43647.jpg",
-    "data": "2026-12-18T05:32:41Z"
   }
 ]
