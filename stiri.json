@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Funcționarii publici din România vor urma cursuri de inteligență artificială",
+    "rezumat": "Guvernul lansează cursuri de formare în inteligență artificială pentru angajații din administrația publică. Inițiativa urmărește modernizarea instituțiilor statului și clarifică impactul noilor tehnologii asupra posturilor de muncă.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/statul-roman-isi-trimite-functionarii-la-cursuri-de-inteligenta-artificiala-ce-vor-face-cu-ai-ul-si-ce-spune-ministrul-despre-inlocuirea-angajatilor",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Functionari-Romania-cursuri-AI.jpg",
+    "data": "2026-12-18T09:12:27Z"
+  },
+  {
+    "titlu": "Alertă aeriană și avioane F-16 mobilizate în nordul județului Tulcea",
+    "rezumat": "Autoritățile au emis un mesaj RO-Alert pentru locuitorii din nordul județului Tulcea. Două avioane F-16 au fost trimise în misiune de supraveghere a spațiului aerian.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/alerta-de-drone-in-nordul-judetului-tulcea-a-fost-emis-un-mesaj-ro-alert-doua-f-16-trimise-in-misiune-23862116",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/07/avion-drona-mapn.jpg",
+    "data": "2026-12-18T09:12:27Z"
+  },
+  {
+    "titlu": "Profesorii din România se confruntă cu un nivel ridicat de violență",
+    "rezumat": "Meseria de dascăl a devenit o profesie de risc în România, marcată de presiune constantă și agresiuni. Autoritățile și experții trag un semnal de alarmă privind lipsa de siguranță din școli.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/scoala-romaneasca-sub-asediu-umilire-si-agresiune-asupra-profesorilor-op-ed-profesorul-david-legman",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/10/David-Ioan-Legman.jpeg",
+    "data": "2026-12-18T09:12:27Z"
+  },
+  {
+    "titlu": "Bilanțul Centrului Național de Educație Multilingvă după primul an",
+    "rezumat": "Programul de educație multilingvă a fost extins în 78 de școli din Republica Moldova. Inițiativa sprijină elevilor din comunitățile minorităților naționale prin formarea a zeci de cadre didactice.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/video-bilantul-centrului-national-de-educatie-multilingva-la-un-an-de-la-lansare",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/cover-11.jpg",
+    "data": "2026-12-18T09:12:27Z"
+  },
+  {
+    "titlu": "Percheziții la Agenția pentru Soluționarea Contestațiilor într-un dosar de corupție",
+    "rezumat": "Ofițerii anticorupție au efectuat percheziții vizând-o pe șefa ANSC, Angela Munteanu. Acțiunea face parte dintr-o anchetă extinsă privind presupuse licitații trucate la Ministerul Apărării.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92973/ancheta-privind-licitatiile-de-la-ministerul-apararii-se-extinde-perchezitii-la-agentia-pentru-solutionarea-contestatiilor",
+    "imagine": "https://storage.moldova1.md/images/6cd133c6-874b-44b8-b01f-c087050efc4c.jpg",
+    "data": "2026-12-18T09:12:27Z"
+  },
+  {
+    "titlu": "Fizicienii au creat un brad de Crăciun la scară nanometrică",
+    "rezumat": "Cercetătorii au marcat sărbătorile de iarnă printr-un experiment inedit de fizică cuantică. Aceștia au realizat un brad microscopic dintr-o singură moleculă cu 39 de atomi de carbon.",
+    "sursa": "Știință & Tehnică",
+    "regiune": "RO",
+    "link": "https://stiintasitehnica.com/un-brad-de-craciun-la-scara-nano-cum-fizicienii-imbina-stiinta-si-sarbatorile",
+    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg",
+    "data": "2026-12-18T09:12:27Z"
+  },
+  {
+    "titlu": "Investiții de 80 de milioane de euro în învățământul profesional",
+    "rezumat": "Un număr de 25 de instituții de învățământ profesional tehnic vor fi modernizate cu fonduri substanțiale. Proiectul urmărește îmbunătățirea calității educației și a infrastructurii școlare.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/80-de-milioane-de-euro-pentru-modernizarea-a-25-de-institutii-de-invatamant-profesional-tehnic",
+    "imagine": "https://www.ziarulnational.md/getimages/900x600x2/large/6b24eccb9986a_img_1644.webp",
+    "data": "2026-12-18T09:12:27Z"
+  },
+  {
+    "titlu": "Noi avioane F-16 ridicate de la sol în urma unei alerte la Tulcea",
+    "rezumat": "O țintă aeriană a fost detectată în apropierea graniței cu Ucraina, generând panică în nordul județului Tulcea. Ministerul Apărării a intervenit rapid prin ridicarea de la sol a două aeronave F-16.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/alerta-in-nordul-judetului-tulcea-dupa-detectarea-unei-tinte-aeriene-in-apropiere",
+    "imagine": "https://www.datocms-assets.com/43475/1796465312-avion-f-16-al-sua.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-18T09:12:27Z"
+  },
+  {
+    "titlu": "Companiile riscă blocarea conturilor dacă nu își actualizează datele bancare",
+    "rezumat": "Banca Națională a Moldovei reamintește firmelor importanța actualizării datelor de identificare. Nerespectarea noilor reguli privind combaterea spălării banilor poate duce la imposibilitatea efectuării transferurilor.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/firmele-risca-sa-ramana-cu-platile-blocate-daca-nu-isi-actualizeaza-datele-la-banci-ce-prevede-regulamentul-bnm",
+    "imagine": "https://bani.md/wp-content/uploads/2022/09/credite-pentru-business.jpg",
+    "data": "2026-12-18T09:12:27Z"
+  },
+  {
     "titlu": "Un expert în biologie structurală analizează impactul inteligenței artificiale",
     "rezumat": "Mohammed AlQuraishi vorbește despre transformările aduse de inteligența artificială în biologia structurală. Specialistul discută despre interpretabilitate, viitorul domeniului și semnificația cercetării științifice în era actuală.",
     "sursa": "Quanta Magazine",
@@ -6216,87 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.digisport.ro/fotbal/legia-a-facut-anuntul-despre-otto-hindrich-dupa-ce-s-a-scris-despre-transferul-de-6-000-000-de-euro-4666703",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTAl/MkYwMiUyRjI5OTQ5MjlfMjk5NDkyOV9S/T01BTklBLVRBUkEtR0FMSUxPUi1BTUlD/QUwtNl8wNl8yMDI2LTIuanBnJnc9MTIw/MCZoPTYzMCZ6Yz0xJmhhc2g9Njk1MTVi/M2U2YTYwMDRiMTY0MmY3YTY2NzExNjMxNWY=.thumb.jpg",
-    "data": "2026-12-17T15:02:37Z"
-  },
-  {
-    "titlu": "Lutnick se apără în Senat privind exportul de cipuri AI",
-    "rezumat": "Șeful Comitetului Bancar din Senat, Tim Scott, îi cere explicații lui Howard Lutnick legate de măsurile luate de Departamentul Comerțului. Se urmărește dacă instituția a acționat suficient de rapid pentru a preveni deturnarea cipurilor Nvidia.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/lutnick-ai-chip-export-rules-senate-testimony-121726",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/secretary-howard-lutnick.jpg",
-    "data": "2026-12-17T15:02:37Z"
-  },
-  {
-    "titlu": "Înscrieri deschise pentru lotul olimpic de fete la matematică",
-    "rezumat": "Au început înscrierile pentru selecția lotului olimpic național de fete la matematică. Evenimentul vizează tinerele talente din Republica Moldova pasionate de performanță în acest domeniu.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/inscrieri-pentru-selectia-lotului-olimpic-national-de-fete-la-matematica",
-    "imagine": "https://www.ziarulnational.md/getimages/900x900x2/large/6b23ef9ea0b70_960262196_2176496919902353_3131903607997666123_n_0.webp",
-    "data": "2026-12-17T15:02:37Z"
-  },
-  {
-    "titlu": "Micro lansează Microverdi, un SUV electric modular și accesibil",
-    "rezumat": "Compania elvețiană Micro a prezentat noul său vehicul electric, Microverdi, care costă sub 15.000 de euro. Mașina are un design modular și se poate transforma rapid dintr-un SUV într-un pick-up.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/auto/microverdi-compania-elvetiana-din-spatele-microlino-lanseaza-un-vehicul-electric-modular-care-se-transforma-din-suv-in-pick-up-si-costa-sub-15-000-de-euro-19291601",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/microverdi-vehicul-electric-decapotabil-plaja.jpg",
-    "data": "2026-12-17T15:02:37Z"
-  },
-  {
-    "titlu": "Reforma administrativ-teritorială a fost votată în Parlament",
-    "rezumat": "Proiectul privind reforma administrativ-teritorială a fost aprobat în a doua lectură cu 54 de voturi. Ședința a fost marcată de protestele opoziției, care a blocat tribuna și a acuzat puterea de încălcarea procedurilor.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/jurnale-de-stiri/stirile-pro-tv-de-la-ora-17-00-cu-diana-ambros-16-12-2026---2774393.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/17/1797519466-c7f0d5b7-e43f-45e0-a6d1-be413c0a8c37.webp",
-    "data": "2026-12-17T15:02:37Z"
-  },
-  {
-    "titlu": "Secretarul Comerțului din SUA răspunde acuzațiilor în Senat",
-    "rezumat": "Secretarul american pentru Comerț, Howard Lutnick, a avut o poziție defensivă în fața senatorilor chestionați pe tema cipurilor de inteligență artificială ajunsă în China. Oficialul a recunoscut că traficul ilegal de tehnologie este dificil de oprit complet.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/howard-lutnick-senate-testimony-smuggling-happens-ai-chips-nvidia-huang-2026-12",
-    "imagine": "https://i.insider.com/6b23f563bcb528b2c13f7b88?width=1200&format=jpeg",
-    "data": "2026-12-17T15:02:37Z"
-  },
-  {
-    "titlu": "Ministerul Educației a publicat calendarul evaluărilor naționale",
-    "rezumat": "Ministerul Educației a lansat în dezbatere publică metodologia și calendarul pentru evaluările naționale destinate elevilor din clasele a II-a, a IV-a și a VI-a. Documentul stabilește perioada în care se vor desfășura testările din acest an școlar.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/cand-ar-putea-avea-loc-evaluarile-nationale-pentru-elevii-din-ciclul-primar-si-gimnaziu-ministerul-educatiei-publica-in-transparenta-calendarul-23861707",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/05/elevi-in-clasa.jpg",
-    "data": "2026-12-17T15:02:37Z"
-  },
-  {
-    "titlu": "IKEA investește în magazine de dimensiuni mai mici în Europa",
-    "rezumat": "Gigantul mobilei IKEA intenționează să deschidă peste 200 de magazine mai mici în următorii doi ani, cu accent principal pe piața europeană. Proiectul de expansiune, în valoare de 1,2 miliarde de euro, ar putea genera până la 9.000 de locuri de muncă.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/17/ikea-bets-big-on-smaller-stores-with-more-than-200-set-to-open",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/93/23/1200x675_cmsv2_67989610-6425-58f1-8da3-a034ce023734-10039323.jpg",
-    "data": "2026-12-17T15:02:37Z"
-  },
-  {
-    "titlu": "Anchetă după ce unui copil i-au fost extrași nouă dinți",
-    "rezumat": "O simplă vizită la stomatologie pentru tratarea cariilor s-a transformat în coșmar pentru un copil de șase ani și familia sa. Părinții acuză medicul că i-a scos băiețelului nouă dinți fără acordul lor prealabil.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/i-am-curatat-tot-explicatia-medicului-care-i-a-2579927.html",
-    "imagine": "https://cdn.adh.reperio.news/image-d/d5a12661-8d39-413b-b636-45abb14ffc9d/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-17T15:02:37Z"
-  },
-  {
-    "titlu": "Italia interzice rețelele sociale pentru copiii sub 13 ani",
-    "rezumat": "Italia a adoptat o lege prin care interzice minorilor sub 13 ani utilizarea rețelelor sociale, alăturându-se altor state care impun măsuri similare. Noua legislație riscă însă să întâmpine opoziție și să fie blocată de către Comisia Europeană.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/italia-interzice-utilizarea-retelelor-sociale-de-catre-copiii-cu-varsta-sub-13-ani-4084723",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMiUyRjA2JTJGMjU4MDU4Nl8yNTgw/NTg2X3JldGVsZS1zb2NpYWxlLmpwZyZ3/PTEyMDAmaD02MzAmemM9MSZoYXNoPTk0/Zjc3YjRlY2VmMGEyNzg2NzRkN2Y4ZjMwZDA3MDU2.thumb.jpg",
     "data": "2026-12-17T15:02:37Z"
   }
 ]
