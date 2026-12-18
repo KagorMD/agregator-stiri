@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "China vrea să introducă un sistem de identificare pentru roboții industriali",
+    "rezumat": "China deține peste două milioane de roboți industriali, reprezentând aproximativ 40% din totalul la nivel mondial. Federația Internațională de Robotică arată amploarea acestei piețe în plină expansiune.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/china-robots-id-system-character-keep-track-so-many-2026-12",
+    "imagine": "https://i.insider.com/6b24d14d90e9e288ffb0cae9?width=1200&format=jpeg",
+    "data": "2026-12-18T06:52:08Z"
+  },
+  {
+    "titlu": "Șofer neatent din Chișinău a ajuns cu mașina într-un tufiș",
+    "rezumat": "Un incident neobișnuit a avut loc pe o stradă din capitala Republicii Moldova. Un șofer a pierdut controlul unui BMW în timp ce încerca să parcheze și a intrat direct într-o tuia.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/un-bmw-a-ajuns-intr-un-arbust-de-tuia-in-timp-ce-soferul-incerca-sa-parcheze-pe-o-strada-din-chisinau-imagini-surprinse-de-trecatori-video---2774419.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/18/1797574215-22e3f472-31d5-4b19-8a6e-9b773e0eb153.webp",
+    "data": "2026-12-18T06:52:08Z"
+  },
+  {
+    "titlu": "Volodimir Zelenski a discutat cu premierul indian despre pace și navigație",
+    "rezumat": "Liderul de la Kiev a abordat cu Narendra Modi eforturile de pace și situația transportului maritim. Navigația în Marea Neagră a fost grav afectată de atacurile repetate din regiune.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/ukraine-zelensky-peace-india-modi-russia-black-sea-b3105020.html",
+    "imagine": "https://static.independent.co.uk/2026/10/06/06/2281306449..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-18T06:52:08Z"
+  },
+  {
+    "titlu": "Kremlinul confirmă armistițiul de sărbători și în Marea Neagră",
+    "rezumat": "Guvernul rus a anunțat că încetarea focului convenită pentru perioada sărbătorilor de iarnă se va aplica și în apele Mării Negre. Măsura vine în contextul conflictului din Ucraina.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/kremlinul-confirma-ca-armistitiul-de-sarbatori-se-aplica-si-in-marea-neagra",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797576150214-s65xujcfnub.jpg",
+    "data": "2026-12-18T06:52:08Z"
+  },
+  {
+    "titlu": "Bucureștiul va lansa o aplicație unică destinată cetățenilor și turiștilor",
+    "rezumat": "Primăria Capitalei face un pas important pentru digitalizarea serviciilor publice. Noua platformă va simplifica interacțiunea dintre administrația locală, cetățeni și vizitatori.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/aplicatii/bucurestiul-urmeaza-sa-primeasca-propria-aplicatie-unica-pentru-cetateni-si-turisti-cand-va-fi-disponibila-19291654",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/08/bucuresti.jpg",
+    "data": "2026-12-18T06:52:08Z"
+  },
+  {
+    "titlu": "Guvernul modifică măsurile bugetare pentru 2027 privind veniturile românilor",
+    "rezumat": "Executivul a adus schimbări ordonanței trenuleț, afectând pensiile, alocațiile și salariile. Noile decizii vin cu modificări importante pentru bugetul pe anul 2027.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/economic/guvernul-schimba-calculele-pentru-2027-ce-se-intampla-cu-pensiile-alocatiile-si-salariile-romanilor-676019.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/18/0oFW1X15ksx_3O.jpg",
+    "data": "2026-12-18T06:52:08Z"
+  },
+  {
+    "titlu": "Un nou sistem open-source permite rularea agenților AI direct pe plăci video",
+    "rezumat": "Proiectul GCPU promite o revoluție în domeniul inteligenței artificiale. Dezvoltatorii susțin că noua metodă crește semnificativ viteza de execuție a anumitor operațiuni.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/un-sistem-de-operare-open-source-permite-rularea-agentilor-ai-direct-pe-placile-video-nvidia-dezvoltatorii-sustin-ca-unele-operatiuni-sunt-de-130-de-ori-mai-rapide",
+    "imagine": "https://playtech.ro/wp-content/uploads/2022/09/NVIDIA-GeForce-RTX-4090-placa-video-pret-scaled.jpg",
+    "data": "2026-12-18T06:52:08Z"
+  },
+  {
+    "titlu": "FC Copenhaga impresionează în clasamentul UEFA și bifează o performanță europeană",
+    "rezumat": "Gruparea daneză s-a impus categoric pe terenul Universității Craiova, scor 3-0. Deși a ratat primele opt locuri, echipa și-a asigurat prezența în primăvara europeană.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/conference-league/surpriza-de-proportii-a-depasit-spania-anglia-si-italia-in-clasamentul-uefa-si-e-regina-europei-in-2026.html",
+    "imagine": "https://www.sport.ro/img/2026/12/18/063550/imago1087221201h.jpg?fm=jpg&q=80&fit=crop&crop=5076%2C2855%2C0%2C529&w=1280",
+    "data": "2026-12-18T06:52:08Z"
+  },
+  {
+    "titlu": "AEP va sesiza parchetul în cazul fondurilor cheltuite de USR și POT",
+    "rezumat": "Autoritatea Electorală Permanentă a decis să depună plângeri penale după controalele efectuate. Cele două formațiuni sunt vizate pentru utilizarea subvențiilor de la stat în alte scopuri.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/seful-aep-adrian-tutuianu-anunta-plangeri-penale-2580068.html",
+    "imagine": "https://cdn.adh.reperio.news/image-4/49e85845-e947-450e-9ada-40046ac5c640/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-18T06:52:08Z"
+  },
+  {
+    "titlu": "Percheziții la șefa ANSC într-un dosar de achiziții trucate la Apărare",
+    "rezumat": "Procurorii anticorupție și ofițerii CNA au efectuat percheziții la sediul și domiciliul unor funcționari. Ancheta vizează presupuse fapte de corupție legate de licitații organizate de Ministerul Apărării.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/95660802a2cd9837/ultima-ora-perchezitii-la-sefa-ansc-si-la-alti-functionari-ai-institutiei-intr-un-dosar-de-licitatii-trucate-la-ministerul-apararii.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261218081244/59fb32f5-96e2-4999-a226-c7d61d961b03.png",
+    "data": "2026-12-18T06:52:08Z"
+  },
+  {
+    "titlu": "Noi percheziții la ANSC într-o anchetă privind licitațiile de la Apărare",
+    "rezumat": "Autoritățile anticorupție au extins investigațiile într-un dosar care vizează achizițiile publice. Descinderile îi vizază direct pe șefa Agenției pentru Soluționarea Contestațiilor și alți angajați.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/18/dosar-de-licitatii-trucate-la-ministerul-apararii-cna-face-perchezitii-la-sefa-agentiei-pentru-solutionarea-contestatiilor/314688",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2025%2F05%2F29%2F106f68b5-f6cf-44ba-bbb5-39cc9f264c4f_Emilia96.webp&width=1200&height=630",
+    "data": "2026-12-18T06:52:08Z"
+  },
+  {
     "titlu": "Viitorul monedei euro: între digitalizare și controverse",
     "rezumat": "Banca Centrală Europeană a dezvăluit noile planuri pentru moneda unică europeană. Acestea includ lansarea unui „euro digital” și schimbări la designul bancnotelor, stârnind dezbateri privind necesitatea și siguranța acestor măsuri.",
     "sursa": "Moldova 1 (TRM)",
@@ -6199,104 +6298,5 @@
     "link": "https://playtech.ro/2026/atac-cibernetic-la-dedeman-datele-clientilor-au-fost-extrase-neautorizat-ce-trebuie-sa-faci-urgent-daca-ai-avut-cont-pe-site-ul-retailerului",
     "imagine": "https://playtech.ro/wp-content/uploads/2026/03/og-image.jpg",
     "data": "2026-12-17T13:22:33Z"
-  },
-  {
-    "titlu": "TikTok, amendată cu 1,6 miliarde de dolari de Uniunea Europeană",
-    "rezumat": "Compania TikTok a fost sancționată uriaș în baza Legii privind serviciile digitale din cauza designului său considerat nociv și captivant. Autoritățile europene critică neglijența platformei față de impactul negativ asupra utilizatorilor.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23951406/STK051_VRG_Illo_N_Barclay_6_tiktok.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-17T13:22:33Z"
-  },
-  {
-    "titlu": "Fiica omului de afaceri Ioan Crișan, condamnată la aproape 30 de ani de închisoare",
-    "rezumat": "Curtea de Apel Timișoara a pronunțat sentințe grele în cazul asasinatului cu bombă de la Arad din 2021. Fiica omului de afaceri a primit o condamnare de 29 de ani și 8 luni de detenție, alături de pedepse similare pentru complici.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/fiica-omului-de-afaceri-ucis-cu-o-bomba-la-arad-condamnata-la-aproape-30-de-ani-de-inchisoare-pedepse-grele-pentru-cei-doi-complici-4084579",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA3dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjEl/MkYwNSUyRjMxJTJGMTMzMjk3Nl8xMzMy/OTc2X2NyaW1hLWFyYWQtaXN1LmpwZWcm/dz0xMjAwJmg9NjMwJnpjPTEmaGFzaD0y/ZDAwOTY4MjI2YmU2YzJlYThhMDhkYWY3MWYyOGNmNQ==.thumb.jpg",
-    "data": "2026-12-17T13:22:33Z"
-  },
-  {
-    "titlu": "Secretarul pentru Comerț audiat în Congres privind exporturile de cipuri Nvidia",
-    "rezumat": "Oficialul american este programat să compară în fața Comisiei Bancare a Senatului pentru a discuta despre controclele impuse asupra exporturilor de tehnologie. Audierea vizează aspecte strategice legate de livrarea cipurilor avansate.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/lutnick-senate-banking-nvidia-chip-export-controls-121726",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/howard-lutnick-121626-1200x630.avif",
-    "data": "2026-12-17T13:22:33Z"
-  },
-  {
-    "titlu": "UE sancționează platforma TikTok pentru algoritmi care provoacă dependență",
-    "rezumat": "Uniunea Europeană a aplicat o amendă record de 1,91 miliarde de euro rețelei de socializare TikTok. Sancțiunea vine ca urmare a funcționalităților digitale care afectează negativ comportamentul utilizatorilor.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/ue-amendeaza-tiktok-cu-191-miliarde-de-euro-pentru-functiile-care-creeaza-dependenta",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b23df8c03c01_tiktok-2.webp",
-    "data": "2026-12-17T13:22:33Z"
-  },
-  {
-    "titlu": "Vitamina B3 aduce speranță în tratarea unei boli genetice rare la copii",
-    "rezumat": "Cercetătorii au descoperit că dozele mari de vitamina B3 pot ajuta copiii afectați de o tulburare genetică severă. Această descoperire oferă o nouă perspectivă terapeutică pentru o afecțiune considerată anterior netratabilă.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/niacin-vitamin-b3-supplement-bottle-capsules.webp",
-    "data": "2026-12-17T13:22:33Z"
-  },
-  {
-    "titlu": "EHF EURO 2026 programează o finală spectaculoasă transmisă exclusiv pe VOYO",
-    "rezumat": "Turneul final al Campionatului European de Handbal Masculin din 2026 se anunță extrem de disputat în fazele superioare. Competiția va putea fi urmărită în mod exclusiv pe platforma VOYO.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/handbal/norvegia-nu-mai-e-unica-cand-se-joaca-marea-finala-asteptata-la-ehf-euro-2026-voyo.html",
-    "imagine": "https://www.sport.ro/img/2026/12/14/085807/norvegia-9.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C576%2C0%2C0&w=1280",
-    "data": "2026-12-17T13:22:33Z"
-  },
-  {
-    "titlu": "Condamnări grele în dosarul uciderii omului de afaceri Ioan Crișan",
-    "rezumat": "Laura Crișan, fiica omului de afaceri din Arad, a fost condamnată la aproape 30 de ani de închisoare. Aceasta a fost găsită vinovată de instigare la omor în cazul atentatului cu bombă.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/justitie/sentinte-grele-in-dosarul-asasinatului-cu-bomba-de-la-arad-laura-crisan-condamnata-la-aproape-30-de-ani-675958.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F17%2F675958%2Flaura-crisan-de549038.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-17T13:12:06Z"
-  },
-  {
-    "titlu": "Constantin Țuțu, surprins la o clinică din Chișinău însoțit de mascați",
-    "rezumat": "Fostul deputat Constantin Țuțu a fost filmat în timp ce era escortat de angajații Serviciului Penitenciar la o clinică stomatologică privată. Imaginile au fost trimise redacției de un martor.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/constantin-tutu-surprins-intr-o-clinica-privata-de-stomatologie-insotit-de-angajatii-de-la-serviciul-penitenciar-video---2774385.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/17/1797512176-5e4c157e-7651-466c-8657-23c6c89afe06.webp",
-    "data": "2026-12-17T13:12:06Z"
-  },
-  {
-    "titlu": "Variațiile tensiunii arteriale cresc riscul de accident vascular cerebral",
-    "rezumat": "Cercetătorii avertizează că fluctuațiile mari ale tensiunii arteriale sunt extrem de periculoase, fiind asociate cu un risc crescut de deces. Persoanele cu diabet de tip 2 sunt cele mai vulnerabile în fața acestor variații.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261214215242.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/digital-blood-pressure-monitor-with-notebook-recording.webp",
-    "data": "2026-12-17T13:12:06Z"
-  },
-  {
-    "titlu": "Fostul deputat Constantin Țuțu, dus sub escortă la un dentist din capitală",
-    "rezumat": "Constantin Țuțu, condamnat la opt ani de închisoare pentru escrocherie și trafic de influență, a fost văzut la o clinică din sectorul Telecentru. Acesta a fost escortat de autorități pe durata vizitei medicale.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/06cf32535df958a3/video-constantin-tutu-surprins-in-timp-ce-era-escortat-la-o-stomatologie-de-la-telecentru.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261217141240/951f3ff874c6600e9882da04c82510e11a27c4cbd2e887a44e57c6fd4f362ed7.png",
-    "data": "2026-12-17T13:12:06Z"
-  },
-  {
-    "titlu": "O companie dezvoltă un implant cerebral inovator pentru Parkinson",
-    "rezumat": "Science Corp. lucrează la un dispozitiv medical revoluționar care combină celule cerebrale vii cu componente electronice. Proiectul vizează tratarea eficientă a bolii Parkinson.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2266497868.jpg",
-    "data": "2026-12-17T13:12:06Z"
   }
 ]
