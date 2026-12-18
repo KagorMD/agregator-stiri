@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Mesaj RO-Alert în nordul Tulcea din cauza dronelor",
+    "rezumat": "IGSU a emis un mesaj RO-Alert pentru locuitorii din nordul județului Tulcea. Populația a fost avertizată să se adăpostească în urma unei posibile incursiuni de drone.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/mesaj-ro-alert-in-nordul-judetului-tulcea-din-cauza-unei-posibile-incursiuni-de-drone-populatia-a-fost-avertizata-sa-se-adaposteasca-4085757",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMiUyRjI1JTJGMjYwNzA0Ml8yNjA3/MDQyX21lc2FqLXJvLWFsZXJ0LmpwZyZ3/PTEyMDAmaD02MzAmemM9MSZoYXNoPTYz/MGQ4NzdlYmI0Y2FlZDhjZDY0NGVhMTY4NWEzZjE4.thumb.jpg",
+    "data": "2026-12-18T08:22:50Z"
+  },
+  {
+    "titlu": "Noi kilometri din Autostrada Transilvania deschiși circulației",
+    "rezumat": "Un nou tronson de peste 30 de kilometri de pe Autostrada Transilvania a fost dat în folosință. Noua secțiune include viaductele de la Nădășelu și Topa Mică.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/drumul-din-romania-care-se-scurteaza-inainte-de-2580096.html",
+    "imagine": "https://cdn.adh.reperio.news/image-e/edeb377d-0342-492c-9e87-0027a33883df/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-18T08:22:50Z"
+  },
+  {
+    "titlu": "Oprire temporară la un cazan CET Sud pentru reparații",
+    "rezumat": "ELCEN a oprit temporar un cazan de la CET Sud pentru remedierea unor neetanșeități. Livrarea de energie termică și electrică continuă, însă temperatura apei scade ușor.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/un-cazan-de-la-cet-sud-se-opreste-temporar-pentru-reparatii-centrala-functioneaza-dar-temperatura-apei-fierbinti-livrate-va-sca_1006231.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/cet-sud-scaled-e1797580801851.jpg",
+    "data": "2026-12-18T08:22:50Z"
+  },
+  {
+    "titlu": "Percheziții DNA într-un dosar de licitații trucate",
+    "rezumat": "Procurorii au efectuat percheziții la sediul ANSC și la domiciliul șefei instituției. Acțiunile au loc într-un dosar care vizează licitații de la Ministerul Apărării.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/perchezitii-intr-un-dosar-privind-licitatiile-de-la-ministerul-apararii-cna-a-descins-la-ansc",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/07/cover-cna.jpg",
+    "data": "2026-12-18T08:22:50Z"
+  },
+  {
+    "titlu": "Podul din Crimeea, vizat de un nou atac ucrainean",
+    "rezumat": "Podul Kerci a fost ținta unui nou atac în noaptea de joi spre vineri. Circulația rutieră a fost suspendată, iar în zonă s-au auzit explozii puternice.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/podul-kerci-din-crimeea-atacat-din-nou-de-ucraina-circulatia-a-fost-suspendata-explozii-puternice-au-fost-raportate-in-zona",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797581621714-vxk5dma2v6.jpg",
+    "data": "2026-12-18T08:22:50Z"
+  },
+  {
+    "titlu": "Accident grav la Nisporeni: trei tineri răniți",
+    "rezumat": "O mașină a derapat de pe traseul Leușeni–Chișinău și s-a răsturnat într-un canal. În urma impactului, trei persoane au fost transportate la spital.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/accident-grav-la-nisporeni-trei-tineri-au-ajuns-la-spital-dupa-ce-masina-s-a-rasturnat-intr-un-canal---2774430.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/18/1797582052-597fc1ed-1296-47f1-a12a-2eab23c85a6e.webp",
+    "data": "2026-12-18T08:22:50Z"
+  },
+  {
+    "titlu": "Aproape 400 milioane euro pentru modernizarea drumurilor spre România",
+    "rezumat": "Administrația Națională a Drumurilor pregătește achizițiile pentru modernizarea a 134 de kilometri pe traseele R7 și M3. Valoarea estimată a proiectului finanțat prin BERD se ridică la aproape 400 de milioane de euro.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/aproape-400-de-milioane-de-euro-pentru-doua-drumuri-spre-romania-achizitiile-ar-putea-incepe-luni",
+    "imagine": "https://bani.md/wp-content/uploads/2024/11/drum-scaled.jpg",
+    "data": "2026-12-18T08:22:50Z"
+  },
+  {
+    "titlu": "Tentative de sabotaj rusesc dejucate de autoritățile române",
+    "rezumat": "Autoritățile din România au oprit mai multe tentative de sabotaj coordonate de Moscova, care vizau obiective militare și energetice. Nivelul riscului rămâne însă ridicat.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92967/romania-a-prevenit-mai-multe-tentative-de-sabotaj-coordonate-din-rusia-obiective-militare-si-energetice-printre-tinte",
+    "imagine": "https://storage.moldova1.md/images/74c0ffc4-019c-44c8-84ab-b34ffb264c57.jpg",
+    "data": "2026-12-18T08:22:50Z"
+  },
+  {
+    "titlu": "Hernan Crespo, dezamăgit de lupta la titlu din Serie A",
+    "rezumat": "Fostul atacant Hernan Crespo a analizat competiția din acest sezon pentru titlul din Serie A. Acesta a vorbit despre duelul dintre echipele Inter și Lazio.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/italia/fostul-coleg-al-lui-chivu-a-spus-o-direct-sa-fiu-sincer-ma-dezamageste.html",
+    "imagine": "https://www.sport.ro/img/2026/12/15/072008/cristi-chivu-19.jpg?fm=jpg&q=80&fit=crop&crop=3514%2C1977%2C0%2C0&w=1280",
+    "data": "2026-12-18T08:22:50Z"
+  },
+  {
+    "titlu": "Vladimir Putin cere mai multă inteligență artificială pe front",
+    "rezumat": "Președintele rus a anunțat planuri de extindere a tehnologiilor militare și a internetului prin satelit. Liderul de la Kremlin pune accent pe utilizarea inteligenței artificiale în Ucraina.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/putin-vrea-ca-rusia-sa-foloseasca-mai-multa-inteligenta-artificiala-pe-frontul-di",
+    "imagine": "https://www.datocms-assets.com/43475/1797580816-ap26349748710785.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-18T08:22:50Z"
+  },
+  {
     "titlu": "Angajații din casele de pensii amenință cu proteste masive",
     "rezumat": "Sindicaliștii din sistemul de pensii avertizează că vor declanșa proteste naționale dacă Guvernul menține restricțiile salariale pentru 2027. Aceștia invocă deficitul acut de personal și volumul excesiv de muncă.",
     "sursa": "Mediafax",
@@ -6207,96 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
     "imagine": "https://www.sciencedaily.com/images/1920/offshore-wind-farm-in-north-sea.webp",
-    "data": "2026-12-17T14:22:22Z"
-  },
-  {
-    "titlu": "Muntenegru va evita limba croată în traducerile legislației UE",
-    "rezumat": "Pentru a evita controversele politice, Muntenegru ar putea folosi temporar limba engleză în loc de croată pentru traducerea miilor de pagini de legislație europeană necesare aderării.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/17/the-language-barrier-montenegro-wont-turn-to-croatian-to-solve-its-translation-challenge",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/90/79/1200x675_cmsv2_8a671cf4-0801-5601-bb4a-f10b66787055-10039079.jpg",
-    "data": "2026-12-17T14:22:22Z"
-  },
-  {
-    "titlu": "Răzvan Marin vorbește despre salariul său uriaș la AEK Atena",
-    "rezumat": "Internaționalul român a recunoscut că nicio echipă din SuperLiga României nu și-ar putea permite în prezent să îi achite remunerația. Fotbalistul evoluează în prezent în Grecia.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/stranieri/ce-salariu-are-razvan-marin-la-aek-atena.html",
-    "imagine": "https://www.sport.ro/img/2026/11/25/070239/razvan-marin.jpg?fm=jpg&q=80&fit=crop&crop=2141%2C1203%2C0%2C41&w=1280",
-    "data": "2026-12-17T14:22:22Z"
-  },
-  {
-    "titlu": "Cererile de ajutor de șomaj în SUA au atins un minim istoric",
-    "rezumat": "Numărul solicitărilor inițiale a scăzut la cel mai mic nivel din ultimii 57 de ani, ajungând la 181.000. Economiștii avertizează însă că datele ar putea fi denaturate de atacuri cibernetice recente.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/us-jobless-claims-57-year-low-cyberattacks-121726",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/Job%20fair.jpg",
-    "data": "2026-12-17T14:22:22Z"
-  },
-  {
-    "titlu": "Armata Națională din Republica Moldova va avea sistem antiaerian",
-    "rezumat": "Chișinăul va achiziționa primul său sistem de apărare antiaeriană cu rază scurtă de acțiune cu sprijinul Uniunii Europene. Contractul a fost semnat cu compania suedeză SAAB pentru a proteja infrastructura critică.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92925/armata-nationala-va-primi-primul-sistem-de-aparare-antiaeriana-ue-aloca-29-de-milioane-de-euro",
-    "imagine": "https://storage.moldova1.md/images/7c5f94e1-d394-4d41-870f-99455d21b338.jpg",
-    "data": "2026-12-17T14:22:22Z"
-  },
-  {
-    "titlu": "Explicații oficiale despre baloanele meteorologice care au alarmat România",
-    "rezumat": "Ministerul Apărării a oferit clarificări după ce două baloane meteorologice au pus în alertă autoritățile din 14 județe. Incidentul a generat reacții publice privind securitatea spațiului aerian.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/interviurile-lui-marius-pancu/de-ce-am-spart-zidul-sonic-deasupra-ploiestiului-gen-mindrescu-despre-operatiunea-de-dobrare-a-baoanelor-675895.html",
-    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/17/GFUdd3udx33_3O.jpg",
-    "data": "2026-12-17T14:22:22Z"
-  },
-  {
-    "titlu": "Autoritățile din Republica Moldova preiau bune practici agricole din Polonia",
-    "rezumat": "Instituțiile de la Chișinău colaborează cu experți polonezi pentru a alinia procesatorii agroalimentari locali la standardele Uniunii Europene. Scopul este modernizarea sectorului și facilitarea exporturilor.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/maia-si-ansa-invata-din-experienta-poloniei-cum-sa-adapteze-procesatorii-agroalimentari-la-standardele-ue",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x891x2/large/6b23ee7194493_Screenshot_2026-12-17_114109.webp",
-    "data": "2026-12-17T14:22:22Z"
-  },
-  {
-    "titlu": "Reacția PAS după plecarea consilierului municipal Igor Boldescu",
-    "rezumat": "Partidul Acțiune și Solidaritate a luat act de decizia lui Igor Boldescu de a părăsi formațiunea politică după zece ani. Conducerea partidului a menționat că îi respectă alegerea făcută.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/bee15d0b3d9288af/cum-comenteaza-pas-plecarea-consilierului-municipal-igor-boldescu-din-partid.html",
-    "imagine": "https://media.unimedia.info/unimedia/2026121716120/4be4c958ba678afe0ec4ed2256e6284ff820512c98d4cc22a1b39040e8344f3a.png",
-    "data": "2026-12-17T14:22:22Z"
-  },
-  {
-    "titlu": "Emisarul lui Trump evită cererile de eliberare pentru americanii din Rusia",
-    "rezumat": "Apropiații lui Donald Trump argumentează că exercitarea de presiuni asupra lui Vladimir Putin ar putea compromite negocierile de pace pentru Ucraina. Această abordare lasă însă de izbeliște cetățenii americani încarcerați.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/emisarul-lui-trump-refuza-sa-ceara-eliberarea-americanilor-inchisi-in-rusia-ca-sa-nu-l-supere-pe-putin-doi-jurnalisti-incarcerati",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797516666013-89zcogl1som.jpg",
-    "data": "2026-12-17T14:22:22Z"
-  },
-  {
-    "titlu": "Sindicatul Solidaritatea amenință cu greve dacă salariile vor fi înghețate",
-    "rezumat": "Federația sindicală cere eliminarea prevederilor privind înghețarea salariilor și a sporurilor din proiectul pentru 2027. Reprezentanții angajaților cer majorări raportate cel puțin la rata inflației.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/federa-ia-solidaritatea-cere-eliminarea-inghe-arii-salariilor-in-2027-sindicalistii-amenin-a-cu-procese-si-proteste.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/17/095458/federatia-sindicatelor-libere-din-invatamant-inquam-photos-george-calin.jpg?fm=jpg&q=80&fit=crop&crop=8031%2C4520%2C0%2C502&watermark=og&w=1280",
-    "data": "2026-12-17T14:22:22Z"
-  },
-  {
-    "titlu": "Trafic paralizat în București din cauza numeroaselor șantiere deschise",
-    "rezumat": "Capitala se confruntă cu blocaje majore în trafic din cauza lucrărilor simultane de infrastructură. Șoferii sunt sfătuiți să evite zonele cele mai aglomerate din oraș.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/infernul-din-nordul-capitalei-santierele-din-oras-au-dus-la-haos-in-trafic-in-zona-pipera-iar-strazile-s-au-transformat-in-adevarate-parcari-21093332",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/colaj-aglomeratie-jpg.jpeg",
     "data": "2026-12-17T14:22:22Z"
   }
 ]
