@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Google lansează Gemini Helium, o nouă opțiune AI eficientă",
+    "rezumat": "Google renunță la numerotarea versiunilor AI și introduce Gemini Helium. Noua variantă leagă performanțe superioare de un consum redus de tokenuri.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2.jpg",
+    "data": "2026-12-18T16:42:06Z"
+  },
+  {
+    "titlu": "Activitatea punctului de trecere Tudora, oprită temporar",
+    "rezumat": "Punctul de Trecere a Frontierei Tudora și-a suspendat temporar activitatea. Informația a fost confirmată oficial de Poliția de Frontieră.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/a-fost-sistata-temporar-activitatea-punctului-de-trecere-a-frontierei-tudora",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797611765508-xhk10evj88o.jpg",
+    "data": "2026-12-18T16:42:06Z"
+  },
+  {
+    "titlu": "Universitatea Craiova, învinsă categoric de FC Copenhaga",
+    "rezumat": "Universitatea Craiova a pierdut meciul disputat joi seară împotriva celor de la FC Copenhaga. Adversarii au remarcat însă efortul depus de olteni în Conference League.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/conference-league/rivalii-lauda-performanta-craiovei-din-conference-legaue-nu-a-aratat-bine-si-nu-a-reusit-sa-puna-presiune-dar-trebuie-felicitata.html",
+    "imagine": "https://www.sport.ro/img/2026/12/18/084841/universitatea-craiova-fc-copenhaga-uefa-conference-league-17122026-9.jpg?fm=jpg&q=80&fit=crop&crop=8256%2C4644%2C0%2C172&w=1280",
+    "data": "2026-12-18T16:42:06Z"
+  },
+  {
+    "titlu": "Vitali Neagu preia conducerea administrației de la Tiraspol",
+    "rezumat": "Vitali Neagu a preluat conducerea administrației separatiste din Tiraspol în urma unui scrutin contestat de Chișinău. Igor Grosu a subliniat că dialogul în formatul „1+1” va continua pentru a rezolva problemele cetățenilor.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93016/vitali-neagu-instalat-la-conducerea-administratiei-separatiste-de-la-tiraspol-igor-grosu--sunt-probleme-ce-trebuie-rezolvate-",
+    "imagine": "https://storage.moldova1.md/images/52378a47-1c17-438e-97c3-f5170a3077ca.jpg",
+    "data": "2026-12-18T16:42:06Z"
+  },
+  {
+    "titlu": "Patru tineri din Maramureș, vizați într-un dosar de trafic de droguri",
+    "rezumat": "Procurorii DIICOT și polițiștii din Maramureș au capturat trei kilograme de canabis. Doi dintre suspecți au fost arestați preventiv, iar alți doi plasați în arest la domiciliu.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/trafic-droguri/maramures-2054572",
+    "imagine": "https://s1.ziareromania.ro/?mmid=308af56a665e8c84ea",
+    "data": "2026-12-18T16:42:06Z"
+  },
+  {
+    "titlu": "O lampă inovatoare inspirată din universul Dune sfidează gravitația",
+    "rezumat": "Lampa Dune Emerge, creată în colaborare cu Legendary Entertainment, creează iluzia unei levitații spectaculoase. Designul neobișnuit separă corpul luminos de suport printr-un spațiu vizibil.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1059055/gravity-dune-part-three-emerge-floating-lamp",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/dune1.jpg?quality=90&strip=all&crop=0%2C10.71805954378%2C100%2C78.563880912439&w=1200",
+    "data": "2026-12-18T16:42:06Z"
+  },
+  {
+    "titlu": "Vama Tudora și-a sistat activitatea în urma unui accident rutier",
+    "rezumat": "Trecerea frontierei prin postul vamal Tudora a fost oprită temporar din cauza unui accident pe traseul spre Starokazacie. Serviciul Vamal le recomandă șoferilor să utilizeze punctul de la Palanca.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/5ac50773e6753875/accident-rutier-pe-traseul-dintre-tudora-si-starokazacie-activitatea-postului-vamal-sistata.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261218181236/0f7eac8b-37d4-4780-bcf0-eaf0e90146c9.png",
+    "data": "2026-12-18T16:42:06Z"
+  },
+  {
+    "titlu": "Noi kilometri din Autostrada Bucureștiului A0 se deschid circulației",
+    "rezumat": "Circulația pe o secțiune de 10 kilometri din A0 va fi deschisă luni, la ora 16:00. Anunțul a fost făcut de directorul CNAIR, Cristian Pistol.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/autostrada-bucurestiului-a0-153_1006501.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/a0_pistol8.jpg",
+    "data": "2026-12-18T16:42:06Z"
+  },
+  {
+    "titlu": "Sony nu se grăbește să lanseze noua consolă PlayStation 6",
+    "rezumat": "Reprezentanții Sony au anunțat că nu simt nevoia unei tranziții rapide spre următoarea generație de console. PlayStation 5 rămâne în continuare în centrul planurilor companiei.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/sony-nu-se-grabeste-sa-lanseze-playstation-6-anuntul-sefului-companiei-pentru-gamerii-care-asteapta-noua-generatie-de-console",
+    "imagine": "https://playtech.ro/wp-content/uploads/2025/12/ps5-sony-blackfriday-scaled.jpg",
+    "data": "2026-12-18T16:42:06Z"
+  },
+  {
+    "titlu": "Guvernul pregătește pachetul fiscal și social pentru anul 2027",
+    "rezumat": "Premierul a prezentat principalele măsuri economice și sociale pentru anul 2027. Planul include creșteri pentru pensii, sprijin familial și inițiative de relansare economică.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/pachetul-fiscal-bugetar-pentru-2027-pe-masa-guvernului-cresterea-veniturilor-pensionarilor-sprijin-pentru-familii-si-masuri-de-relansare-economica-23862572",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8176671-mediafax_foto-alexandru_dobre.jpg",
+    "data": "2026-12-18T16:42:06Z"
+  },
+  {
     "titlu": "Taximetriștii din Capitală ar putea înlocui POS-ul clasic cu telefonul mobil",
     "rezumat": "Șoferii de taxi din București ar putea încasa contravaloarea curselor direct prin intermediul unui smartphone compatibil. Această măsură ar elimina necesitatea unui aparat POS separat pentru plățile cu cardul.",
     "sursa": "Adevărul",
@@ -6208,95 +6298,5 @@
     "link": "https://unimedia.info/ro/news/d98d3b6f91a3d961/euro-si-dolarul-cresc-ce-curs-a-stabilit-bnm-pentru-weekend.html",
     "imagine": "https://media.unimedia.info/unimedia/20231102151128/037d839e50adb458cc5326e7a89ae17340b470d749e4f3c80985110b906173b7.jpg",
     "data": "2026-12-18T05:52:04Z"
-  },
-  {
-    "titlu": "Eurostat: Prețurile produselor agricole din UE au scăzut în ultimul an",
-    "rezumat": "Datele publicate de Eurostat arată că prețul mediu al produselor agricole în Uniunea Europeană a înregistrat o scădere estimată la 3%. Această evoluție vine pe fondul estimărilor preliminare analizate de oficiul de statistică comunitar.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/preturile-produselor-agricole-in-ue-au-scazut-cu-3-in-2026-date-eurostat_1006187.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/alimente-765849376584930.jpg",
-    "data": "2026-12-18T05:52:04Z"
-  },
-  {
-    "titlu": "Congresul SUA a anulat vetoul lui Donald Trump privind cazul Epstein",
-    "rezumat": "Parlamentarii americani au votat pentru respingerea vetoului prezidențial asupra unui proiect de lege referitor la transparența dosarelor Epstein. Această decizie marchează un moment dificil pentru administrația de la Washington.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/cazul-epstein-congresul-anuleaza-vetoul-lui-trump-si-ii-provoaca-o-infrangere-umilitoare",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797572733876-sx6ylldkcs.jpg",
-    "data": "2026-12-18T05:52:04Z"
-  },
-  {
-    "titlu": "Legea privind dosarele Epstein, adoptată în Congres în ciuda veto-ului",
-    "rezumat": "Camera Reprezentanților a anulat vetoul președintelui Donald Trump în cazul legii Epstein, întrunind un vot covârșitor. Măsura a trecut cu o majoritate clară, în pofida opoziției inițiale de la Casa Albă.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/extern/lovitura-pentru-trump-in-congres-legea-privind-dosarele-epstein-adoptata-in-ciuda-vetoului-prezidential-676020.html",
-    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/18/evMS1TQR2S5_3O.jpg",
-    "data": "2026-12-18T05:52:04Z"
-  },
-  {
-    "titlu": "Reacția surprinzătoare a lui Tudor Băluță după eșecul cu FC Copenhaga",
-    "rezumat": "Jucătorul Tudor Băluță a oferit declarații neașteptate la finalul partidei pierdute clar de Universitatea Craiova în fața echipei daneze. Fotbalistul a analizat prestația echipei după înfrângerea cu scorul de 0-3.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/conference-league/tudor-baluta-a-socat-dupa-umilinta-0-3-cu-fc-copenhaga-nu-putem-spune-asta.html",
-    "imagine": "https://www.sport.ro/img/2026/11/25/074835/tudor-baluta-2.jpg?fm=jpg&q=80&fit=crop&crop=6669%2C3751%2C0%2C139&w=1280",
-    "data": "2026-12-18T05:52:04Z"
-  },
-  {
-    "titlu": "Poliția Republicii Moldova marchează 36 de ani de activitate",
-    "rezumat": "Inspectoratul General al Poliției sărbătorește 36 de ani de la fondare. Șeful instituției, Viorel Cernăuțeanu, le-a mulțumit angajaților pentru dedicația de care dau dovadă în slujba cetățenilor.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/e94f8026ac7e185d/video-la-multi-ani-politia-republicii-moldova-marcheaza-36-de-ani-de-activitate-mesajul-transmis-de-viorel-cernauteanu.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261218071236/d47da2544d4bdc468cf0b677b3d8e557f2173b8bc963933d53f5834593bdd1f1.png",
-    "data": "2026-12-18T05:42:24Z"
-  },
-  {
-    "titlu": "Atacul armat de la Bondi Beach putea fi imposibil de prevenit",
-    "rezumat": "O anchetă oficială din Australia arată că serviciile de securitate nu puteau opri atacul de la Bondi Beach. Totuși, investigația a scos la iveală lacune în sistemul de eliberare a permiselor de armă.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/astralia-ancheta-privind-atacul-de-la-bondi-sugereaza-ca-acesta-ar-fi-putut-fi-imposibil-de-prevenit-74-de-recomandari-pentru-autoritati-1922401218002026120723065184",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23065184/1/bondi-beach-tw.jpg?width=640",
-    "data": "2026-12-18T05:42:24Z"
-  },
-  {
-    "titlu": "Banca Japoniei majorează dobânda de referință la un nivel record",
-    "rezumat": "Banca Centrală a Japoniei a crescut rata dobânzii pe fondul presiunilor economice interne și al crizei energetice globale generate de conflictul din Iran. Yenul japonez a înregistrat scăderi importante în ultimele luni.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/18/japans-central-bank-raises-benchmark-interest-rate-in-bid-to-stabilise-inflation-marking-n",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/00/49/1200x675_cmsv2_10d14810-89ca-5a36-bb22-991866190ec7-10040049.jpg",
-    "data": "2026-12-18T05:42:24Z"
-  },
-  {
-    "titlu": "Criză politică în Belgia: premierul ia în calcul alegeri anticipate",
-    "rezumat": "Premierul demisionar al Belgiei, Bart De Wever, a anunțat că preferă organizarea de alegeri anticipate pentru a depăși blocajul politic actual. Această măsură ar putea oferi țării o nouă majoritate parlamentară stabilă.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/ue/criza-politica-in-belgia-premierul-bart-de-wever-ia-in-calcul-alegeri-anticipate-4085487",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMCUyRjA5JTJGMjM4OTIxNF8yMzg5/MjE0X1ByZW1pZXJ1bC1iZWxnaWFuLUJh/cnQtRGUtV2V2ZXJfLUZvdG8tUHJvZmlt/ZWRpYS5qcGcmdz0xMjAwJmg9NjMwJnpj/PTEmaGFzaD0zZjZiMGQxZWIwZjc1MGJiNjMxNzM5ZjA2MDY4ZjgwYw==.thumb.jpg",
-    "data": "2026-12-18T05:42:24Z"
-  },
-  {
-    "titlu": "Jurnalistul rus Timofei Iliușin, reținut la Chișinău",
-    "rezumat": "Jurnalistul rus Timofei Iliușin, fugit din Rusia în 2022 din cauza opiniilor sale antirăzboi, a fost reținut la Chișinău. Acesta se află în prezent în Centrul de plasament temporar al străinilor.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/jurnalistul-rus-timofei-iliusin-retinut-la-chisinau-mi-s-a-promis-ca-nu-voi-fi-trimis-in-rusia",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797571946568-y0sjtb2q5f.jpg",
-    "data": "2026-12-18T05:42:24Z"
-  },
-  {
-    "titlu": "Incendiu violent lângă Timișoara: o hală și o locuință distruse",
-    "rezumat": "Un incendiu puternic izbucnit în apropierea Timișoarei a cuprins o hală și s-a extins la o gospodărie învecinată. Două persoane au reușit să scape la limită din calea flăcărilor.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/incendiu-puternic-langa-timisoara-o-hala-si-gospodaria-vecinilor-distruse-de-flacari-doua-persoane-au-scapat-la-limita.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/18/053632/foc-hala.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-18T05:42:24Z"
   }
 ]
