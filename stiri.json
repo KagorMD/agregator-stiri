@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Un instrument bazat pe inteligență artificială alimentează haosul în cibersecuritate",
+    "rezumat": "Atacurile cibernetice au cunoscut o creștere explozivă în ultimele două luni. Acestea au vizat atât servicii esențiale, cât și companii mari.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/articles/cm879zv1v791o",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+    "data": "2026-12-18T04:22:30Z"
+  },
+  {
+    "titlu": "Cum blochezi reclamele pe toate dispozitivele din locuință folosind un program gratuit",
+    "rezumat": "Sistemul DNS convertește numele site-urilor web în adrese IP utilizate de dispozitive pentru conectare. O singură aplicație gratuită poate filtra eficient traficul publicitar.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/cum-scapi-de-multe-reclame-pe-toate-dispozitivele-din-casa-cu-un-singur-program-gratuit",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/11/laptop-server-ai.jpg",
+    "data": "2026-12-18T04:22:30Z"
+  },
+  {
+    "titlu": "Meta va lansa asistentul AI Muse pentru corporații până în 2027",
+    "rezumat": "Meta Platforms intenționează să introducă o versiune corporativă a asistentului său bazat pe inteligență artificială, numit Muse. Lansarea este programată pentru prima jumătate a anului 2027, conform unui document intern.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/meta-pregateste-lansarea-asistentului-ai-muse-pentru-marile-companii-in-prima-jumatate-a-anului-2027-1922401818002026120623064610",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23064610/1/meta-muse.jpg?width=640",
+    "data": "2026-12-18T04:22:30Z"
+  },
+  {
+    "titlu": "Google va achita un miliard de dolari din cauza utilizării AI de către minori",
+    "rezumat": "Compania Google urmează să plătească o sumă uriașă în contextul reglementărilor privind accesul copiilor la tehnologiile bazate pe inteligență artificială. Anunțul vine pe fondul preocupărilor tot mai mari legate de protecția minorilor în mediul online.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/google-va-plati-un-miliard-de-dolari-pentru-folosirea-ai-de-catre-copii",
+    "imagine": "https://www.ziarulnational.md/getimages/1024x576x2/large/6b24a57f38390_ab2c5b50-f98a-11f1-9e3c-2364f11da34b.webp",
+    "data": "2026-12-18T04:22:30Z"
+  },
+  {
     "titlu": "Locuitorii din Indonezia câștigă un proces istoric privind incendiile de vegetație",
     "rezumat": "Curtea Supremă din Indonezia a emis o decizie istorică în favoarea cetățenilor afectați de incendiile forestiere și poluarea masivă a aerului. Decizia deschide calea pentru o mai bună tragere la răspundere a autorităților și a companiilor.",
     "sursa": "Mongabay",
@@ -6262,41 +6298,5 @@
     "link": "https://moldova1.md/p/92912/perchezitii-la-postul-vamal-sculeni-vamesi-si-transportatori-suspectati-ca-ar-fi-introdus-ilegal-marfuri-din-romania-in-r-moldova",
     "imagine": "https://storage.moldova1.md/images/14c0a372-08e7-4aab-972c-696b0a6bc27f.jpg",
     "data": "2026-12-17T12:02:25Z"
-  },
-  {
-    "titlu": "Cercetătorul Andrei Ursu vorbește despre responsabilitatea Securității",
-    "rezumat": "Într-un interviu recent, fiul disidentului Gheorghe Ursu analizează evenimentele de la Revoluție. El subliniază că miza actuală este protejarea întregului sistem moștenit din trecut.",
-    "sursa": "Recorder",
-    "regiune": "RO",
-    "link": "https://recorder.ro/outsider-politic-20-andrei-ursu-nu-e-doar-pahontu-miza-e-salvarea-intregului-sistem",
-    "imagine": "https://recorder.ro/wp-content/uploads/2026/12/Outsider-Politic-Andrei-Ursu.jpg",
-    "data": "2026-12-17T12:02:25Z"
-  },
-  {
-    "titlu": "Operațiune de amploare la vama Sculeni împotriva corupției",
-    "rezumat": "Autoritățile au efectuat zeci de percheziții vizând un grup de vameși și transportatori. Aceștia sunt bănuiți că ar fi facilitat introducerea ilegală de produse din România.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/b9ef5e72462b2a2b/transportatori-si-vamesi-de-la-postul-sculeni-vizati-intr-o-schema-de-coruptie-cna-si-procurorii-desfasoara-perchezitii.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261217131216/9b00f014-8156-4e61-b550-9c9e77f85cd1.jpg",
-    "data": "2026-12-17T12:02:25Z"
-  },
-  {
-    "titlu": "Șoferii pot verifica amenzile și achita taxa de drum prin aplicație",
-    "rezumat": "Aplicația guvernamentală EVO a fost actualizată cu noi funcționalități pentru proprietarii de mașini. Utilizatorii pot vedea procesele-verbale pentru abateri rutiere și pot achita taxele specifice direct de pe telefon.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/soferii-pot-verifica-in-evo-incalcarile-surprinse-de-camere-si-plati-taxa-de-drum",
-    "imagine": "https://bani.md/wp-content/uploads/2026/10/masini.jpg",
-    "data": "2026-12-17T12:02:25Z"
-  },
-  {
-    "titlu": "Edi Iordănescu, în pericol la Watford după o posibilă schimbare de patronat",
-    "rezumat": "La nici o lună de la numirea sa la clubul britanic, antrenorul român ar putea fi demis în cazul preluării echipei de către noi investitori. Presa din Regat a analizat deja situația financiară și clauzele contractuale ale tehnicianului.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/s-a-aflat-cati-bani-ar-lua-edi-iordanescu-de-la-watford-daca-japonezii-pun-mana-pe-club-si-il-dau-afara-4666961",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxNyUyRjMxMzM0NzJfMzEzMzQ3Ml9p/b3JkYW5lc2N1LTEucG5nJnc9MTIwMCZo/PTYzMCZ6Yz0xJmhhc2g9Mzc4NTE2YTNiYTZlMjdlMTVlMWZjMmM0YjA5YjA1YTg=.thumb.jpg",
-    "data": "2026-12-17T11:52:31Z"
   }
 ]
