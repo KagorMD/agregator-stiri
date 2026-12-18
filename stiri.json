@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Horoscopul zilei și știri de ultimă oră",
+    "rezumat": "Platforma oferă cele mai noi informații online din Republica Moldova. Sunt acoperite subiecte din politică, economie, viață socială, mondenități și sport.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/horoscopul-zilei-18122026",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b2501c926fa4_horoscop_10.webp",
+    "data": "2026-12-18T10:22:32Z"
+  },
+  {
+    "titlu": "WhatsApp introduce teme vizuale comune pentru grupul de chat",
+    "rezumat": "Noile teme partajate schimbă fundalul și culoarea bulelor de mesaj pentru toți membrii grupului. Funcția este opțională, utilizatorii putând păstra aspectul personalizat dorit.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1058984/whatsapp-group-messages-now-have-shared-chat-themes",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/unnamed-2.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+    "data": "2026-12-18T10:22:32Z"
+  },
+  {
+    "titlu": "Tragedie maritimă în Italia: 14 migranți au murit lângă Lampedusa",
+    "rezumat": "O ambarcațiune cu 49 de persoane la bord s-a izbit de stânci în apropierea insulei italiene Lampedusa. Vasul plecase din portul libian Zuwarah.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/18/14-migrants-dead-after-vessel-hits-rocks-off-italys-lampedusa-island",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/02/25/1200x675_cmsv2_2edf40a4-14fc-5aad-8653-55beda83361c-10040225.jpg",
+    "data": "2026-12-18T10:22:32Z"
+  },
+  {
+    "titlu": "Republica Moldova va avea prima sa cale ferată electrificată",
+    "rezumat": "O porțiune de doi kilometri spre stația Ungheni va fi electrificată printr-o investiție europeană de peste cinci milioane de euro. Proiectul include și reconstrucția podului feroviar peste Prut.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/92982/r-moldova-va-avea-prima-cale-ferata-electrificata-investitie-de-peste-cinci-milioane-de-euro-din-partea-ue",
+    "imagine": "https://storage.moldova1.md/images/e1b2de0b-438e-4d09-9db2-361b32ef8b4f.jpg",
+    "data": "2026-12-18T10:22:32Z"
+  },
+  {
+    "titlu": "Ministerul Muncii propune creșterea salariului minim la 4.600 de lei",
+    "rezumat": "Autoritățile au lansat în dezbatere publică proiectul de majorare a salariului minim brut de la 1 iulie 2027. Măsura vizează aproape două milioane de angajați.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/economic/ministerul-muncii-propune-majorarea-salariului-minim-brut-la-4-600-de-lei-de-la-1-iulie-2027-aproape-doua-milioane-de-angajati-vizati-23862183",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/foto-sigla-mmffts.jpg",
+    "data": "2026-12-18T10:22:32Z"
+  },
+  {
+    "titlu": "Pescar din Rîșcani, decorat după ce a salvat un adolescent",
+    "rezumat": "Un bărbat din satul Malinovscoe a fost premiat de IGSU pentru curajul de a scoate un minor de sub gheața unui bazin. Incidentul s-a produs în dimineața de 9 decembrie.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/a-riscat-totul-pentru-a-salva-un-adolescent-cazut-sub-gheata-un-pescar-din-raionul-riscani-decorat-de-igsu",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/IGSU.jpg",
+    "data": "2026-12-18T10:22:32Z"
+  },
+  {
+    "titlu": "Recomandări OCDE privind utilizarea inteligenței artificiale în universități",
+    "rezumat": "Experții sugerează testări mai complexe și interacțiuni directe cu evaluatorul, în locul măsurilor stricte de control al AI. Eforturile de interzicere completă sunt considerate ineficiente și costisitoare.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/testari-mai-rare-dar-mai-complexe-evaluari-supravegheate-sau-prin-interactiune-cu-evaluatorul-printre-cele-11-recomandari-pentru-evaluarea-studentilor-adresate-de-experti-ocde-profesorilor",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/dreamstime_s_486042248.jpg",
+    "data": "2026-12-18T10:22:32Z"
+  },
+  {
+    "titlu": "FMI cere Poloniei măsuri urgente pentru reducerea deficitului bugetar",
+    "rezumat": "Fondul Monetar Internațional avertizează Varșovia că trebuie să scadă deficitul pentru a face față unor posibile șocuri economice. Recomandarea a fost făcută la finalul vizitei unei echipe de experți.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/avertisment-pentru-polonia-fmi-indeamna-autoritatile-de-la-varsovia-sa-reduca-deficitul-bugetar-pentru-a-se-proteja-impotriva-socurilor-potentiale_1006304.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/03/polonia-varsovia-5347567-1.jpg",
+    "data": "2026-12-18T10:22:32Z"
+  },
+  {
+    "titlu": "Focarul grav de Ebola din Congo a provocat mii de decese",
+    "rezumat": "Epidemia de Ebola din Republica Democratică Congo rămâne scăpată de sub control, cu aproape 7.000 de morți. Numărul total al cazurilor de infectare a ajuns la aproximativ 13.400.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/epidemia-de-ebola-din-republica-democratica-congo-scapata-de-sub-control-aproape-aproape-7000-de-oameni-au-murit",
+    "imagine": "https://www.datocms-assets.com/43475/1787344870-ap-ebola-congo.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-18T10:22:32Z"
+  },
+  {
+    "titlu": "Petiție online pentru trecerea dreptului de autor la Ministerul Culturii",
+    "rezumat": "Peste 500 de creatori și producători din Republica Moldova cer mutarea gestiunii drepturilor de autor sub o nouă autoritate. Demersul urmărește o mai bună reprezentare a intereselor din domeniu.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/peste-500-de-titulari-au-semnat-o-petitie-online-cer-trecerea-dreptului-de-autor-in-gestiunea-ministerului-culturii",
+    "imagine": "https://bani.md/wp-content/uploads/2026/12/semnatura.jpg",
+    "data": "2026-12-18T10:22:32Z"
+  },
+  {
+    "titlu": "FCSB a renunțat la negocierile pentru transferul lui Ammar Ramadan",
+    "rezumat": "Gigi Becali a anunțat abandonarea discuțiilor pentru fotbalistul de 25 de la Dunajska Streda. Clubul românesc îi făcuse recent o ofertă jucătorului.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-extern/putem-ajunge-la-o-intelegere-cu-ramadan-patronul-a-facut-anuntul-despre-jucatorul-ofertat-de-fcsb.html",
+    "imagine": "https://www.sport.ro/img/2026/12/18/100310/ammar-ramadan-11.jpg?fm=jpg&q=80&fit=crop&crop=8000%2C4500%2C0%2C167&w=1280",
+    "data": "2026-12-18T10:22:32Z"
+  },
+  {
+    "titlu": "Primăria Chișinău va construi un stadion nou pentru Liceul Matei Basarab",
+    "rezumat": "Municipalitatea a decis să renunțe la parteneriatul cu FC Petrocub pentru acest proiect. Noua bază sportivă va fi ridicată direct pentru elevii liceului din capitală.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/primaria-chisinau-renunta-la-proiectul-cu-petrocub-si-va-construi-un-stadion-nou-pentru-liceul-matei-basarab---2774447.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/18/1797588327-447561fa-d42e-46af-b416-c1aee7fff918.webp",
+    "data": "2026-12-18T10:22:32Z"
+  },
+  {
     "titlu": "Colaborare între DRRM și Universitatea de Stat din Moldova pentru noi proiecte educaționale",
     "rezumat": "Romeo Moșoiu, secretar de stat în cadrul DRRM, s-a întâlnit la Chișinău cu rectorul USM, Otilia Dandara. Discuțiile au vizat implementarea unor noi inițiative educaționale destinate studenților.",
     "sursa": "Deschide.md",
@@ -24,15 +132,6 @@
     "regiune": "RO",
     "link": "https://playtech.ro/2026/sarbatori-mai-scumpe-in-2026-pentru-milioane-de-romani-peste-jumatate-se-asteapta-sa-cheltuiasca-cu-cel-putin-25-mai-mult-decat-anul-trecut",
     "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Bani-noi-5.jpg",
-    "data": "2026-12-18T10:12:32Z"
-  },
-  {
-    "titlu": "Pădurile sacre din Brazilia: Soluții naturale pentru reducerea temperaturilor urbane",
-    "rezumat": "Un studiu recent indică faptul că conservarea pădurilor sacre afro-braziliene poate contribui semnificativ la ecologizarea orașelor. Aceste spații verzi ajută la combaterea efectului de insulă de căldură urbană.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/2026/12/afro-brazilian-sacred-groves-can-help-cities-be-greener-and-beat-the-heat-study-shows",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17183035/terreiros-2.jpg",
     "data": "2026-12-18T10:12:32Z"
   },
   {
@@ -6199,104 +6298,5 @@
     "link": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright",
     "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
     "data": "2026-12-17T16:12:22Z"
-  },
-  {
-    "titlu": "Zelenski îl acuză pe Modi că Rusia blochează exporturile de alimente din Marea Neagră",
-    "rezumat": "În cadrul discuțiilor purtate la Bruxelles cu premierul indian Narendra Modi, președintele ucrainean Volodimir Zelenski a criticat acțiunile Moscovei. El susține că Rusia obstrucționează eforturile internaționale pentru reluarea transportului sigur de cereale.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/17/zelenskyy-calls-out-russia-over-stalled-black-sea-food-exports-after-talks-with-modi",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/93/44/1200x675_cmsv2_f04af229-d774-5227-90b9-331b832ce6e3-10039344.jpg",
-    "data": "2026-12-17T16:12:22Z"
-  },
-  {
-    "titlu": "Aproape două milioane de ambalaje de lactate și băuturi, reciclate în România",
-    "rezumat": "Un proiect pilot desfășurat în România a reușit să colecteze aproape două milioane de cutii de carton pentru băuturi și lactate pe parcursul a 11 luni. Inițiativa sprijină eforturile de reciclare la nivel național.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/business/aproape-doua-milioane-de-ambalaje-de-carton-pentru-bauturi-si-lactate-au-fost-colectate-in-romania-in-11-luni-in-cadrul-primului-proiect-pilot-de-acest-tip-din-europa-19291609",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/04/ambalaje-carton.jpg",
-    "data": "2026-12-17T16:12:22Z"
-  },
-  {
-    "titlu": "SRI anunță tentative de sabotaj din Rusia vizând baze militare și energie",
-    "rezumat": "Serviciul Român de Informații a avertizat că România a fost ținta unor tentative rusești de sabotaj în ultimele luni. Obiectivele vizate au inclus infrastructura energetică critică și situri militare strategice.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/alerta-de-securitate-in-romania-sri-anunta-ca-a-2579981.html",
-    "imagine": "https://cdn.adh.reperio.news/image-a/a6792f71-f5d1-4e9c-821e-d62ed0feecd8/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-17T16:12:22Z"
-  },
-  {
-    "titlu": "Camera Reprezentanților a anulat veto-ul președintelui Trump privind documentele Epstein",
-    "rezumat": "Cu un vot covârșitor, Camera Reprezentanților a respins obiecțiile președintelui referitoare la legea transparenței privind dosarele Epstein. Proiectul a fost trimis în Senat pentru a obține majoritatea necesară promulgării.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/house-overrides-trump-veto-epstein-files-bill-121726",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2309664760.jpg",
-    "data": "2026-12-17T16:12:22Z"
-  },
-  {
-    "titlu": "Ministrul Bolea propune utilizarea apelor uzate din Chișinău pentru irigații",
-    "rezumat": "Ministrul Infrastructurii, Vladimir Bolea, susține că apa uzată generată în Chișinău poate fi folosită în agricultură. Capitala produce zilnic o cantitate masivă de apă care ar putea ajuta la irigarea terenurilor agricole.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/bolea-vede-in-canalizarea-capitalei-salvarea-agriculturii-chisinaul-produce-2-tone-de-apa-uzata-pe-secunda",
-    "imagine": "https://bani.md/wp-content/uploads/2026/12/bolea_-1.jpg",
-    "data": "2026-12-17T16:12:22Z"
-  },
-  {
-    "titlu": "Momente tensionate la CFR Cluj: Marius Șumudică a întrerupt conferința",
-    "rezumat": "Antrenorul echipei CFR Cluj, Marius Șumudică, a fost protagonistul unui episod neobișnuit. Acesta a părăsit brusc conferința de presă, catalogând situația drept una ieșită din comun.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/scandal-la-cfr-cluj-marius-sumudica-a-plecat-dintr-o-conferinta-este-ceva-iesit-din-comun.html",
-    "imagine": "https://www.sport.ro/img/2026/12/17/155036/vlcsnap-2026-12-17-17h50m00s115.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
-    "data": "2026-12-17T16:12:22Z"
-  },
-  {
-    "titlu": "Noi descoperiri arheologice relansează dezbaterea privind locația Arcei lui Noe",
-    "rezumat": "Cercetătorii din estul Turciei au analizat o formațiune stâncoasă și fragmente vechi de lemn carbonizat. Aceste elemente readuc în atenție una dintre cele mai mari enigme biblice din istorie.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/misterul-arcei-lui-noe-ia-o-noua-intorsatura-cercetatorii-sustin-ca-au-identificat-lemnul-vechi-de-4-300-de-ani-care-ar-putea-dezlega-una-dintre-marile-enigme-ale-bibliei",
-    "imagine": "https://playtech.ro/wp-content/uploads/2023/10/Stiinta-care-ar-confirma-Biblia.-Misterul-despre-Potop-si-Arca-lui-Noe-ar-fi-fost-in-sfarsit-elucidat.jpg",
-    "data": "2026-12-17T16:12:22Z"
-  },
-  {
-    "titlu": "Guvernul României oferă noi ajutoare instituțiilor de învățământ și cultură din Republica Moldova",
-    "rezumat": "O delegație a Departamentului pentru Relația cu Republica Moldova a livrat donații constând în mobilier școlar, aparatură medicală și rechizite. Sprijinul financiar este destinat mai multor școli, spitale și case de cultură.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/drrm-noi-donatii-pentru-republica-moldova-mobilier-scolar-rechizite-aparatura-medicala-si-dotari-pentru-casele-de-cultura",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797523606765-3gr3regeg3w.jpg",
-    "data": "2026-12-17T16:12:22Z"
-  },
-  {
-    "titlu": "Angajații Ministerului Educației din Republica Moldova au donat cărți pentru copii",
-    "rezumat": "Reprezentanții MEC s-au alăturat unei campanii de sprijinire a educației prin donarea de cărți. Volumele colectate vor ajunge la copiii din școlile și grădinile din întreaga țară.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/angajatii-mec-au-donat-carti-pentru-copiii-din-scolile-si-gradinitele-din-tara",
-    "imagine": "https://www.ziarulnational.md/getimages/900x600x2/large/6b23fdb10b27c_dgf_7056.webp",
-    "data": "2026-12-17T16:12:22Z"
-  },
-  {
-    "titlu": "Howard Lutnick, audiat în Senat privind întârzierea sancțiunilor împotriva Megaspeed",
-    "rezumat": "Secretarul american al Comerțului, Howard Lutnick, a fost audiat în Comisia Bancară din Senat în legătură cu scandalul Nvidia. Senatorii i-au cerut explicații pentru amânarea introducerii companiei Megaspeed pe lista neagră, deși mai multe agenții au solicitat măsuri rapide.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick.png?resize=1200,790",
-    "data": "2026-12-17T16:02:48Z"
-  },
-  {
-    "titlu": "Taxele și impozitele locale din Craiova rămân nemajorate anul viitor",
-    "rezumat": "Consiliul Local Craiova a aprobat taxele și impozitele locale valabile pentru anul viitor. Primarul Lia Olguța Vasilescu a anunțat că locuitorii orașului vor plăti aceleași sume pentru case, terenuri și mașini, fără nicio majorare.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/primarul-craiovei-lia-olguta-vasilescu-a-facut-anuntul-craiovenii-vor-plati-anul-viitor-impozitele-nemajorate-la-case-terenuri-si-masini-21093499",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/lia-olguta-vasilescu-avertizeaza-ca-romanii-nu-si-mai-pot-plati-impozitele-ce-spune-despre-reforma-impozitarii-proprietatilor-asumata-prin-pnrr-scaled-1.jpg",
-    "data": "2026-12-17T16:02:48Z"
   }
 ]
