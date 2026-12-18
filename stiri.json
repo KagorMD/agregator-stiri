@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Republica Moldova testează un nou sistem de tarifare a energiei electrice",
+    "rezumat": "Un proiect-pilot de doi ani va testa tarifele dinamice pentru energia electrică, bazate pe prețurile de piață. La acest experiment vor participa cel mult 25 de consumatori și prosumatori.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/r-moldova-testeaza-un-nou-sistem-de-calculare-a-pretului-energiei-electrice-25-de-participanti-in-proiectul-pilot",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797619411955-yw8l84ec0j.jpg",
+    "data": "2026-12-18T18:52:34Z"
+  },
+  {
+    "titlu": "Succes pentru Nurali Emomali la turneul de judo de la Dușanbe",
+    "rezumat": "Sportivul Nurali Emomali a cucerit medalia de aur în fața publicului de acasă la World Judo Masters. Alături de el, au urcat pe podium judoka din Japonia, Kazahstan și Spania.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/18/home-hero-emomali-delights-fans-at-the-dushanbe-world-judo-masters",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/12/24/1200x675_cmsv2_c1c66370-0dbf-5a11-95b2-7c24e1707fb9-10041224.jpg",
+    "data": "2026-12-18T18:52:34Z"
+  },
+  {
+    "titlu": "Adrian Porumboiu, surpriză pentru Kyros Vassaras: „Totul i se datorează lui”",
+    "rezumat": "Criticul vehement al arbitrajului românesc, Adrian Porumboiu, și-a schimbat poziția și a lăudat activitatea lui Kyros Vassaras la conducerea CCA. Fostul arbitru grec coordonează arbitrajul din România începând cu anul 2014.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/fara-precedent-adrian-porumboiu-l-a-laudat-pe-kyros-vassaras-bravo-lui-totul-i-se-datoreaza-lui-4668709",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxOCUyRjMxMzU1OTVfMzEzNTU5NV9T/SVRFMi0xNy5wbmcmdz0xMjAwJmg9NjMw/JnpjPTEmaGFzaD0zNTQxODQwMDU0NzM3YTM2NDQxODU1MjQzYjg2ZjJlMQ==.thumb.jpg",
+    "data": "2026-12-18T18:52:34Z"
+  },
+  {
+    "titlu": "Maia Sandu a avut prima întâlnire cu Mitropolitul Basarabiei, ÎPS Antonie",
+    "rezumat": "Președinta Republicii Moldova s-a întâlnit cu ÎPS Antonie, Mitropolitul Basarabiei, pentru prima dată de la întronizarea acestuia din iulie 2026. Detaliile discuțiilor au fost anunțate oficial de către instituția prezidențială.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/142edd856219f8b3/maia-sandu-prima-intrevedere-cu-mitropolitul-basarabiei-ips-antonie-de-la-intronizarea-acestuia-despre-ce-au-discutat.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261218201248/ea844d9b-83d2-4959-a32a-aed27ce0aace.jpg",
+    "data": "2026-12-18T18:52:34Z"
+  },
+  {
+    "titlu": "Centrala electrică de la Mintia a primit licența de exploatare comercială",
+    "rezumat": "ANRE a acordat licența necesară pentru vânzarea energiei pe piață centralei pe gaze de la Mintia. Prima turbină de 575 MW a unității este deja operațională.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/noua-centrala-electrica-pe-gaze-de-la-mintia-a-luat-licenta-si-poate-vinde-energie-in-piata_1006541.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/06/mintia-gaze-centrala.jpg",
+    "data": "2026-12-18T18:52:34Z"
+  },
+  {
+    "titlu": "Premierul israelian: Armata nu se va retrage din Gaza curând",
+    "rezumat": "Gadi Eisenkot a declarat că forțele militare israeliene vor rămâne în Fâșia Gaza pe termen nedeterminat. Informația a fost confirmată printr-un comunicat oficial al cabinetului premierului.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/noul-premier-israelian-gadi-eisenkot-spune-ca-armata-sa-nu-va-pleca-din-gaza-intr-un-viitor-apropiat-4087027",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA4JTJGMzExODc1MV8zMTE4/NzUxX3Byb2ZpbWVkaWEtMTE1MDc5NTYw/Mi5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD03NmMzMmViYjQ5YzgzYTI3YTZhMzViNGJjMTZmMTg0ZQ==.thumb.jpg",
+    "data": "2026-12-18T18:52:34Z"
+  },
+  {
+    "titlu": "Datoria de 20 de miliarde de lei către magistrați, eșalonată pe 12 ani",
+    "rezumat": "Guvernul a adoptat o ordonanță de urgență pentru plata eșalonată a obligațiilor financiare către magistrați. Ministrul Finanțelor a precizat că decizia vizează o sumă considerabilă pe care statul o datorează sistemului judiciar.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/restante-salariale-magistrati/guvernul-reesaloneaza-12-ani-datoria-peste-20-miliarde-lei-2054600",
+    "imagine": "https://s2.ziareromania.ro/?mmid=bc8ee56b40db062d45",
+    "data": "2026-12-18T18:52:34Z"
+  },
+  {
+    "titlu": "Ministrul Apărării, rezervat privind originea baloanelor care au survolat România",
+    "rezumat": "Radu Oprea a refuzat să speculeze asupra provenienței baloanelor meteorologice observate recent în spațiul aerian românesc. Ministrul a promis că va prezenta public concluziile oficiale imediat ce raportul anchetei va fi finalizat.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/stirile-zilei/ministrul-apararii-evita-sa-ofere-un-raspuns-clar-despre-originea-baloanelor-meteorologice-in-momentul-in-care-o-sa-am-un-raport-incheiat-am-sa-il-fac-public-23862638",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/8024363-mediafax_group-alexandra_pandrea_gmn-scaled.jpg",
+    "data": "2026-12-18T18:52:34Z"
+  },
+  {
     "titlu": "Guvernul alocă un miliard de lei pentru proiectele naționale de investiții",
     "rezumat": "Executivul a decis suplimentarea bugetului Ministerului Dezvoltării cu un miliard de lei. Fondurile vor fi utilizate pentru achitarea integrală a facturilor aferente programelor naționale de investiții.",
     "sursa": "News.ro",
@@ -6225,78 +6297,6 @@
     "regiune": "MD",
     "link": "https://realitatea.md/pagina-de-facebook-a-anre-atacata-ce-anunt-a-facut-agentia",
     "imagine": "https://realitatea.md/wp-content/uploads/2026/12/11-2.jpg",
-    "data": "2026-12-18T08:02:30Z"
-  },
-  {
-    "titlu": "Limitele Universității Craiova în Europa, taxate dur de presă",
-    "rezumat": "Eșecurile drastice din meciurile cu Brighton și Copenhaga scot în evidență diferența de nivel dintre competiția internă și cupele europene. Jurnaliștii subliniază că aceste rezultate reflectă limitele actuale ale echipei.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/conference-league/de-la-mandria-romaniei-la-0-7-cu-brighton-si-copenhaga-caramavrov-trage-concluziile-dupa-prestatiile-europene-ale-universitatii-craiova.html",
-    "imagine": "https://www.sport.ro/img/2026/12/18/075544/universitatea-craiova-fc-copenhaga-uefa-conference-league-17122026-1.jpg?fm=jpg&q=80&fit=crop&crop=4771%2C2684%2C0%2C671&w=1280",
-    "data": "2026-12-18T08:02:30Z"
-  },
-  {
-    "titlu": "Traficul rutier pe Podul din Crimeea, oprit după un atac ucrainean",
-    "rezumat": "Forțele ucrainene au lansat un atac asupra podului care leagă Rusia de Peninsula Crimeea. Autoritățile locale au confirmat suspendarea totală a circulației rutiere.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/armata-ucraineana-ataca-podul-din-crimeea-intrerupand-traficul-rutier/33923301.html",
-    "imagine": "https://gdb.rferl.org/05c337f9-5ccc-41e3-852f-08df3ee82709_w1200_h630.jpg",
-    "data": "2026-12-18T08:02:30Z"
-  },
-  {
-    "titlu": "Iranul exclude negocierile serioase cu SUA și amenință cu noi condiții",
-    "rezumat": "Teheranul susține că nu poartă discuții concrete cu Washingtonul și că nu se grăbește să reia dialogul. Oficialii iranieni avertizează că vor impune condiții mai aspre dacă presiunile americane vor crește.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/iranul-spune-ca-nu-exista-in-prezent-negocieri-serioase-cu-sua-si-ameninta-cu-inasprirea-conditiilor-de-negociere_1006214.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/09/iran-5465877654632.jpg",
-    "data": "2026-12-18T08:02:30Z"
-  },
-  {
-    "titlu": "Acuzații de favorizare în scandalul cadourilor de Crăciun din Berceni",
-    "rezumat": "Un consilier local din comuna Berceni îl critică pe primar pentru achiziționarea cadourilor de Crăciun de la același magazin local. Se susține că prețurile au fost umflate, generând un profit uriaș.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/scandalul-cadourilor-de-craciun-din-berceni-2580002.html",
-    "imagine": "https://cdn.adh.reperio.news/image-a/aec03e86-749f-4d3c-82da-eb2cbc561aaa/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-18T08:02:30Z"
-  },
-  {
-    "titlu": "Monedă comemorativă din argint dedicată lui Vlad Țepeș, lansată de BNM",
-    "rezumat": "Banca Națională a Moldovei pune în circulație o monedă din argint în cinstea lui Vlad Țepeș, la 550 de ani de la moartea sa. Piesa are o valoare nominală de 50 de lei și un tiraj limitat de 1.500 de exemplare.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92965/bnm-lanseaza-o-moneda-comemorativa-dedicata-lui-vlad-tepes-proiectata-de-monetaria-statului-din-romania",
-    "imagine": "https://storage.moldova1.md/images/a8fe982c-3f8c-4bb4-8096-c2b5dcdd6702.jpg",
-    "data": "2026-12-18T08:02:30Z"
-  },
-  {
-    "titlu": "Atac cibernetic la Energbank: Datele unor clienți ar fi fost accesate",
-    "rezumat": "Energbank a fost ținta unui atac cibernetic care ar fi afectat datele personale ale unor clienți. Banca a limitat temporar serviciile digitale pentru a remedia situația, fără a raporta tranzacții neautorizate.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/6c816a0081758a49/atacuri-cibernetice-la-energbank-unele-servicii-digitale-blocate-temporar-dupa-ce-datele-unor-clienti-ar-fi-fost-accesate-neautorizat.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261218091252/85e797c2-8635-4c57-8bad-061486cb4e72.png",
-    "data": "2026-12-18T08:02:30Z"
-  },
-  {
-    "titlu": "Marketa Vondrousova, scandalizată de interdicția la Openul Australiei",
-    "rezumat": "Tenismena suspendată pentru refuzul unui control antidoping a criticat aspru conducerea tenisului mondial. Aceasta este nemulțumită că nu i s-a permis nici măcar accesul în tribună ca simplu spectator.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/suspendata-pentru-ca-a-refuzat-un-control-antidoping-marketa-vondrousova-este-furioasa-ca-i-s-a-interzis-accesul-ca-spectatoare-la-openul-australiei-1922405618182026120923065329",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23065329/1/fb-marketa-vondrousova.jpg?width=640",
-    "data": "2026-12-18T08:02:30Z"
-  },
-  {
-    "titlu": "Ghenadie Donos preia conducerea Sindicatelor din Moldova",
-    "rezumat": "Liderul sindical Ghenadie Donos a fost ales la șefia CNSM pentru a duce la bun sfârșit mandatul precedent. Decizia a fost luată de Consiliul General în urma revocării fostului președinte, vizat într-un dosar de corupție.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/sindicatele-au-un-nou-presedinte-ghenadie-donos-ii-ia-locul-lui-igor-zubcu-vizat-intr-un-dosar-de-luare-de-mita",
-    "imagine": "https://bani.md/wp-content/uploads/2026/12/938214691_2164159254185952_1864347858737460037_n.jpg",
     "data": "2026-12-18T08:02:30Z"
   }
 ]
