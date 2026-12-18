@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "EFF cere Google dezactivarea globală a funcțiilor AI în căutări",
+    "rezumat": "Organizația pentru drepturi digitale EFF solicită Google să ofere utilizatorilor opțiunea de a dezactiva căutările bazate pe inteligență artificială. Totodată, grupul a lansat o extensie de browser care elimină automat rezumatele generate de AI de pe Google și Bing.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+    "data": "2026-12-18T23:02:33Z"
+  },
+  {
+    "titlu": "O stație TV publică americană a pierdut accesul la 50 TB de date",
+    "rezumat": "Postul Nine PBS a rămas fără acces la o arhivă masivă de date după ce furnizorul său de servicii cloud a întrerupt brusc orice comunicare. Incidentul a determinat conducerea să tragă concluzii importante privind securitatea datelor.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981.jpg",
+    "data": "2026-12-18T23:02:33Z"
+  },
+  {
+    "titlu": "Excluderea din echipă determină mulți angajați să își caute alt loc de muncă",
+    "rezumat": "Aproape 30% dintre angajați vor să își schimbe jobul în următoarele șase luni. Procentul urcă la 45% în rândul celor care se simt excluși din colectiv.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/de-ce-vor-angajatii-sa-plece-de-la-locul-de-munca-2577138.html",
+    "imagine": "https://cdn.adh.reperio.news/image-5/54d16ba6-8fa3-4039-b498-1bf753079f05/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-18T23:02:33Z"
+  },
+  {
     "titlu": "Centre noi pentru recuperarea pe termen lung a persoanelor dependente",
     "rezumat": "Ministerul Sănătății și Agenția Națională pentru Politici și Coordonare în Domeniul Drogurilor implementează un proiect european. Inițiativa vizează construirea unor centre de zi pentru tratamentul și recuperarea pe termen lung a persoanelor dependente.",
     "sursa": "News.ro",
@@ -6270,33 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.euronews.com/2026/12/18/macron-convenes-defence-council-before-saturdays-nationwide-cost-of-living-protests",
     "imagine": "https://images.euronews.com/articles/stories/10/04/01/35/1200x675_cmsv2_24bf2140-a332-55be-b64b-ccafc20b0cc2-10040135.jpg",
-    "data": "2026-12-18T10:42:18Z"
-  },
-  {
-    "titlu": "Edward Iordănescu, despre dificultățile de la Watford: „Este mult de muncă”",
-    "rezumat": "După trei săptămâni pe banca tehnică, Edward Iordănescu admite că Watford traversează o perioadă dificilă. Echipa a obținut o singură victorie în ultimele zece etape.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/iordanescu-adevarul-dureros-rostit-dupa-trei-saptamani-la-watford-cu-tot-respectul-trebuie-sa-spun-asta.html",
-    "imagine": "https://www.sport.ro/img/2026/12/18/102950/iordanescu.jpg?fm=jpg&q=80&fit=crop&crop=960%2C540%2C0%2C0&w=1280",
-    "data": "2026-12-18T10:42:18Z"
-  },
-  {
-    "titlu": "Patru mituri despre antreprenoriat și succes în afaceri",
-    "rezumat": "Un studiu realizat de Școala de Economie din Moldova analizează realitățile din spatele inițiativelor de afaceri. Autorii demontează percepțiile greșite despre cum se construiește prosperitatea financiară.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/antreprenorii-se-fac-nu-se-nasc-patru-mituri-despre-afaceri-si-prosperitate",
-    "imagine": "https://bani.md/wp-content/uploads/2021/03/businesswoman-listen-to-candidate-answers-explaini-45MR4SS-scaled.jpg",
-    "data": "2026-12-18T10:42:18Z"
-  },
-  {
-    "titlu": "Riscuri de securitate: Noul model GPT-6.3 Astra poate ghici codul PIN",
-    "rezumat": "Testele efectuate cu noua tehnologie arată că inteligența artificială poate identifica coduri PIN prin simpla filmare a utilizatorilor. Experimentul atrage atenția asupra noilor vulnerabilități de siguranță digitală.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/gpt-63-astra-noul-model-chatgpt-ar-putea-ghici-codul-pin-al-telefonului-dintr-o-f",
-    "imagine": "https://www.datocms-assets.com/43475/1797583523-profimedia-1159522174.jpg?auto=format&fit=max&w=1200",
     "data": "2026-12-18T10:42:18Z"
   }
 ]
