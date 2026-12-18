@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "BCR Seed Starter investește 350.000 de euro în Outcome1.AI",
+    "rezumat": "Fondul BCR Seed Starter a finalizat anul cu o investiție de 350.000 de euro în start-up-ul românesc Outcome1.AI. Compania este fondată de Bogdan Putinică și dezvoltă agenți bazați pe inteligență artificială.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/bcr-seed-starter-incheie-anul-cu-a-5-a-investitie-din-portofoliu-in-outcome1-ai-fondat-de-bogdan-putinica",
+    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39590/image-39590-760x400-00-65.jpg?v=1797582909",
+    "data": "2026-12-18T08:42:11Z"
+  },
+  {
+    "titlu": "Alertă de drone în Tulcea și avioane F-16 ridicate de la sol",
+    "rezumat": "Locuitorii din județul Tulcea au fost avertizați vineri dimineață privind riscul unor drone. Armata Română a ridicat două aeronave F-16 după detectarea unei ținte în apropierea graniței.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/drone/ro-alert-tulcea-mapn-f-16-2054445",
+    "imagine": "https://s2.ziareromania.ro/?mmid=6a27156b32a50a00ef",
+    "data": "2026-12-18T08:42:11Z"
+  },
+  {
+    "titlu": "Prețul motorinei scade în weekend și devine mai mic decât cel al benzinei",
+    "rezumat": "Carburanții se ieftinesc în perioada 19-21 decembrie, conform datelor publicate de ANRE. Motorina înregistrează o scădere de 27 de bani, ajungând să coste mai puțin decât benzina.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/afedef0cb6c20863/pretul-motorinei-scade-in-weekend-cu-inca-27-de-bani-si-ajunge-sa-fie-mai-ieftin-decat-benzina-ce-preturi-a-afisat-anre.html",
+    "imagine": "https://media.unimedia.info/unimedia/2026121810128/530515fe6e542b56dbfb72e188adc62519f3e14475acc77de733814f00ed4ffa.png",
+    "data": "2026-12-18T08:42:11Z"
+  },
+  {
+    "titlu": "Machedon, proiectul muzical post-punk născut într-un garaj din Cluj",
+    "rezumat": "Artistul originar din Cluj-Napoca își înregistrează piesele într-un mic studio improvizat. El își găsește inspirația în momentele de reflecție profundă și trăiește între București și orașul natal.",
+    "sursa": "PressOne",
+    "regiune": "RO",
+    "link": "https://pressone.ro/machedon-post-punk-dintr-un-garaj-din-cluj-doar-atunci-cand-imi-atarna-greu-sufletul-gasesc-inspiratia-sa-scriu",
+    "imagine": "https://img.pressone.ro/bDSaiBvcpqunP67DN7dEYREZF0c=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F17135915%2Fmache-2.jpeg",
+    "data": "2026-12-18T08:42:11Z"
+  },
+  {
+    "titlu": "Republica Moldova cumpără sisteme anti-aeriene suedeze din fonduri europene",
+    "rezumat": "Ministerul Apărării de la Chișinău a semnat un contract cu compania SAAB pentru achiziția de sisteme de apărare aeriană. Valoarea tranzacției de 30 de milioane de euro este acoperită din fonduri nerambursabile ale UE.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/moldova-cumpara-aparare-antiaeriana-de-30-de-milioane-de-euro-de-la-compania-suedeza-saab-cu-bani-primiti-de-la-ue/33923316.html",
+    "imagine": "https://gdb.rferl.org/7219D69B-73A2-4E05-83F1-63BE477836FD.jpg",
+    "data": "2026-12-18T08:42:11Z"
+  },
+  {
+    "titlu": "Inteligența artificială poate ghici codul PIN doar urmărind mișcarea degetelor",
+    "rezumat": "Un nou test realizat cu modelul GPT-6.3 Astra demonstrează că sistemele AI pot deduce codul PIN al telefonului prin analiză video. Această performanță ridică noi semne de întrebare privind securitatea digitală.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/gpt-6-3-astra-poate-ghici-pin-ul-telefonului-doar-urmarind-degetele-proprietarului-testul-care-ridica-semne-de-intrebare-despre-securitatea-ai",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/11/IMG_7299.jpg",
+    "data": "2026-12-18T08:42:11Z"
+  },
+  {
+    "titlu": "România, la coada clasamentului european privind utilizarea inteligenței artificiale",
+    "rezumat": "Interesul românilor pentru inteligența artificială rămâne scăzut, plasând țara printre ultimele din Uniunea Europeană. Doar Italia înregistrează un nivel de interes și utilizare mai redus în acest sector.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/tehnologie/romanilor-nu-le-place-inteligenta-artificiala-romania-se-afla-la-coada-clasamentului-ue-privind-utilizarea-ia-23862094",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/pexels-sanketgraphy-16380906-scaled.jpg",
+    "data": "2026-12-18T08:42:11Z"
+  },
+  {
+    "titlu": "Primăria Chișinău reziliază contractul cu Petrocub și va construi un stadion nou",
+    "rezumat": "Contractul pentru terenul de fotbal al liceului „Matei Basarab” va fi reziliat în urma contestațiilor publice. Primarul Ion Ceban a anunțat că municipalitatea va prelua construcția noului stadion.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/fd5ddab08025089f/contractul-cu-petrocub-va-fi-reziliat-dupa-luni-de-controverse-primaria-promite-un-stadion-pentru-liceul-matei-basarab.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261218101240/becfc304-eb61-4b3c-bd84-775d496ad8a0.jpg",
+    "data": "2026-12-18T08:42:11Z"
+  },
+  {
+    "titlu": "Prima ședință de tranzacționare la Bursa Internațională a Moldovei",
+    "rezumat": "Bursa Internațională a Moldovei a debutat oficial pe Piața Reglementată, marcând primele operațiuni bursiere. Investitorii au tranzacționat acțiuni și obligațiuni ale unor bănci precum maib și Victoriabank.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/prima-sedinta-de-tranzactionare-la-bursa-internationala-a-moldovei",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797582985520-yvl0hbcgxii.jpg",
+    "data": "2026-12-18T08:42:11Z"
+  },
+  {
+    "titlu": "Strategia națională de dezvoltare a mass-mediei 2035, prezentată la Chișinău",
+    "rezumat": "Conceptul noii strategii media a fost lansat oficial în cadrul unui eveniment desfășurat la Chișinău. Inițiativa este sprijinită de organizația internațională International Media Support și trasează direcțiile presei până în 2035.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/la-chisinau-a-fost-prezentat-conceptul-strategiei-nationale-de-dezvoltare-a-mass-mediei-2035-cu-sprijinul-ims",
+    "imagine": "https://bani.md/wp-content/uploads/2026/12/photo_2026-12-18_10-10-20.jpg",
+    "data": "2026-12-18T08:42:11Z"
+  },
+  {
     "titlu": "Speranțe noi pentru pacienții cu Parkinson datorită unui implant cerebral",
     "rezumat": "Boala Parkinson afectează grav activitățile zilnice ale pacienților. Noi tehnologii medicale propun tratamente inovatoare pentru gestionarea simptomelor.",
     "sursa": "Știință & Tehnică",
@@ -87,15 +177,6 @@
     "regiune": "RO",
     "link": "https://www.news.ro/eveniment/update-mesaj-alert-emis-igsu-zona-nord-judetului-tulcea-posibila-incursiune-drone-avertismentul-populatie-mapn-anunta-detectarea-unei-tinte-spatiul-aerian-ucrainean-nord-chilia-au-ridicate-doua-f-16-1922400518002026121023065540",
     "imagine": "https://i0.1616.ro/media/2/2701/33631/23065540/1/ro-alert.jpg?width=640",
-    "data": "2026-12-18T08:32:30Z"
-  },
-  {
-    "titlu": "Prețul motorinei scade sub cel al benzinei pentru prima dată în ultimele luni",
-    "rezumat": "Noile prețuri ale carburanților au fost actualizate pentru perioada următoare. Reducerea motorinei marchează o premieră pe piață după o perioadă de cinci luni.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/18/motorina-mai-ieftina-decat-benzina-pentru-prima-data-in-5-luni-cat-vor-costa-carburantii-pe-19-20-si-21-decembrie-2026/314694",
-    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F08%2F20%2F00b4aa11-991e-46eb-84ef-f6a2cf32aa3e_carburanibenzinmotorin23.webp&width=1200&height=630",
     "data": "2026-12-18T08:32:30Z"
   },
   {
@@ -6217,86 +6298,5 @@
     "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
     "imagine": "https://www.sciencedaily.com/images/1920/superstrong-material-from-bacteria.webp",
     "data": "2026-12-17T14:42:10Z"
-  },
-  {
-    "titlu": "Ucraina a primit aproape 3 miliarde de euro de la Uniunea Europeană",
-    "rezumat": "Kievul a încasat o nouă tranșă financiară în cadrul programului Ukraine Facility, fondurile fiind destinate sprijinirii bugetului de stat și reconstrucției. Acesta este cel de-al zecelea transfer oferit Ucrainei prin acest mecanism.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/ucraina-a-primit-aproape-3-miliarde-de-euro-de-la-uniunea-europeana-pe-ce-vor-fi-cheltuiti-banii",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/ucraina-ue.jpg",
-    "data": "2026-12-17T14:42:10Z"
-  },
-  {
-    "titlu": "TikTok, amendat record cu aproape 2 miliarde de euro de Uniunea Europeană",
-    "rezumat": "Comisia Europeană a sancționat rețeaua de socializare TikTok cu o sumă uriașă, considerând că platforma funcționează asemenea unui aparat de jocuri de noroc. Autoritățile trag un semnal de alarmă privind riscurile utilizării excesive.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/tiktok-functioneaza-ca-un-aparat-de-pacanele-uniunea-europeana-amendeaza-reteaua-sociala-cu-o-suma-record-de-191-miliarde-de-euro",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/TikTok-Amenda-UE.jpg",
-    "data": "2026-12-17T14:42:10Z"
-  },
-  {
-    "titlu": "Breșă de securitate la Dedeman: Ce date ale clienților au fost compromise",
-    "rezumat": "Compania Dedeman a confirmat un atac cibernetic care a vizat vechiul său sistem de autentificare. Reprezentanții companiei au oferit detalii despre informațiile afectate și măsurile de protecție pentru utilizatori.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/securitate-informatica/bresa-de-securitate-la-dedeman-adresele-de-e-mail-si-hashurile-parolelor-clientilor-au-fost-compromise-dintr-un-vechi-sistem-de-autentificare-19291649",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/dedeman.jpg",
-    "data": "2026-12-17T14:42:10Z"
-  },
-  {
-    "titlu": "Terenuri publice gratuite timp de 49 de ani pentru mari investiții în Moldova",
-    "rezumat": "Parlamentul de la Chișinău a adoptat în a doua lectură o lege care oferă facilități fiscale majore investitorilor străini. Companiile care aduc peste 20 de milioane de euro vor putea folosi terenuri publice fără să plătească chirie.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92922/terenuri-publice-fara-chirie-timp-de-49-de-ani-pentru-investitorii-care-aduc-peste-20-de-milioane-de-euro",
-    "imagine": "https://storage.moldova1.md/images/8fff747a-8dee-4e56-a308-14dce494d41a.jpg",
-    "data": "2026-12-17T14:42:10Z"
-  },
-  {
-    "titlu": "Fondurile de hedging au pariat masiv împotriva marilor companii de tehnologie",
-    "rezumat": "Numărul fondurilor care mizează pe scăderea acțiunilor din „Cei Șapte Magnifici” a atins un maxim record luna trecută. Investitorii reacționează astfel la volatilitatea accentuată generată de piața inteligenței artificiale.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/hedge-funds-short-magnificent-7-stocks-nvda-tsla-meta-2026-12",
-    "imagine": "https://i.insider.com/6b22e9fbbcb528b2c13f7878?width=1200&format=jpeg",
-    "data": "2026-12-17T14:42:10Z"
-  },
-  {
-    "titlu": "Alocațiile copiilor ar putea crește cu 7,3% în 2027",
-    "rezumat": "Alocațiile ar putea fi indexate cu rata inflației de 7,3% în anul 2027. Reprezentanții coaliției de guvernare au purtat discuții pe această temă la Palatul Victoria.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/alocatiile-copiilor-ar-putea-creste-cu-73-in-2027-psd-sustine-ca-a-ajuns-la-un-acord-cu-ministrul-finantelor-surse-4084647",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwMiUyRjA2JTJGMjE4NDA5NV8yMTg0/MDk1X0Fsb2NhdGlpLXBlbnRydS1jb3Bp/aS1pbi1mZWJydWFyaWUtMjAyNV8tRm90/by1TaHV0dGVyc3RvY2suanBnJnc9MTIw/MCZoPTYzMCZ6Yz0xJmhhc2g9MzM5NGMw/OTFkNjJhMWUwN2VmZDg3Y2U1YWU0ZDhmOWY=.thumb.jpg",
-    "data": "2026-12-17T14:32:38Z"
-  },
-  {
-    "titlu": "Fiica omului de afaceri Ioan Crișan, condamnată la aproape 30 de ani de închisoare",
-    "rezumat": "Curtea de Apel Timișoara a decis pedepse de aproape 30 de ani de închisoare pentru fiica omului de afaceri ucis la Arad și pentru complicii acesteia.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/fiica-omului-de-afaceri-ioan-crisan-ucis-cu-explozibil-la-arad-aproape-30-de-ani-de-inchisoare-23861635",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/images/1/1688/20107368/3-whatsapp-image-2021-05-29-at-09-48-13.jpg",
-    "data": "2026-12-17T14:32:38Z"
-  },
-  {
-    "titlu": "Scandal la o serbare de Crăciun din Constanța din cauza cadourilor de la Primărie",
-    "rezumat": "Un artist care a interpretat rolul lui Moș Crăciun la o grădiniță s-a revoltat după ce organizatorii i-au cerut să anunțe că darurile vin de la autoritățile locale.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/mos-craciun-a-refuzat-sa-le-spuna-copiilor-ca-2579938.html",
-    "imagine": "https://cdn.adh.reperio.news/image-4/4133fbd3-a372-4663-82c7-710fe3a7fc43/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0.122%252C1%252C0.635",
-    "data": "2026-12-17T14:32:38Z"
-  },
-  {
-    "titlu": "Un nou mecanism explică modul în care creierul învață pe termen lung",
-    "rezumat": "Cercetătorii au descoperit un tip inedit de neuroplasticitate care reorganizează creierul și dincolo de experiențele imediate. Studiul arată că procesul de învățare este mult mai complex decât se credea.",
-    "sursa": "Quanta Magazine",
-    "regiune": "INT",
-    "link": "https://www.quantamagazine.org/a-new-type-of-neuroplasticity-rewires-the-brain-after-a-single-experience-20260424",
-    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/04/NewNeuroplasticity-crMarkBelan_YaseminSaplakoglu-Social.jpg",
-    "data": "2026-12-17T14:32:38Z"
   }
 ]
