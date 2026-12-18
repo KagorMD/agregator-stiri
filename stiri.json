@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Trei cazuri de MERS confirmate în China, primul deces după 2015",
+    "rezumat": "Autoritățile din China au raportat primele trei cazuri de infectare cu virusul MERS din ultimul deceniu în regiunea Xinjiang. Una dintre persoanele diagnosticate a decedat în urma complicațiilor.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/virusul-mers-reapare-in-china-dupa-aproape-un-deceniu-trei-persoane-infectate-iar-una-dintre-ele-a-murit",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/china-1.jpg",
+    "data": "2026-12-18T16:12:35Z"
+  },
+  {
+    "titlu": "Petrolier incendiat în Marea Neagră: ipoteza unui atac cu dronă",
+    "rezumat": "Un petrolier a luat foc vineri în apropierea portului Sulina, existând suspiciuni că nava ar fi fost lovită de o dronă. Un membru al echipajului a fost rănit, iar comandantul navei este dat dispărut.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/interventie-de-urgenta-in-marea-neagra-un-petrolier-a-luat-foc-langa-sulina-video",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/vas-ARSVOM.jpg",
+    "data": "2026-12-18T16:12:35Z"
+  },
+  {
+    "titlu": "Măsuri de protecție pentru producătorii agroalimentari împotriva practicilor neloiale",
+    "rezumat": "Autoritățile introduc noi reglementări menite să protejeze producătorii agroalimentari de tacticile comerciale incorecte pe piață. Inițiativa urmărește echilibrarea relațiilor comerciale din acest sector.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/producatorii-agroalimentari-vor-fi-protejati-de-practicile-comerciale-neloiale",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b254babc70a7_6b253d94ab8b1_55715212066_ba26130085_k.webp",
+    "data": "2026-12-18T16:12:35Z"
+  },
+  {
+    "titlu": "Patru tineri din Maramureș, cercetați pentru trafic de droguri",
+    "rezumat": "Doi bărbați au fost arestați preventiv, iar alți doi plasați în arest la domiciliu, după ce au fost prinși comercializând canabis. Anchetatorii au confiscat trei kilograme de droguri în urma perchezițiilor.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/doi-barbati-au-fost-arestati-iar-alti-doi-plasati-in-arest-la-domiciliu-pentru-trafci-de-droguri-la-perchezitii-politistii-au-gasit-trei-kilograme-de-canabis-1922405218432026121723067120",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23067120/1/canabis-tw.jpg?width=640",
+    "data": "2026-12-18T16:12:35Z"
+  },
+  {
+    "titlu": "Inovație în gaming: primul mouse cu senzor virtual crește precizia",
+    "rezumat": "Cercetătorii sud-coreeni și compania Pulsar au lansat un mouse de gaming echipat cu un senzor virtual. Dispozitivul îmbunătățește acuratețea utilizatorilor cu aproape 10% în timpul jocurilor.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/accesorii/primul-mouse-de-gaming-cu-senzor-virtual-creste-precizia-jucatorilor-cu-pana-la-94-19291708",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/mouse-gaming-wireless-pulsar-negru-profil-lateral.jpg",
+    "data": "2026-12-18T16:12:35Z"
+  },
+  {
+    "titlu": "Povestea antreprenoarei care a dat lovitura cu păpușile Jilly Bing",
+    "rezumat": "Elenor Mak a creat brandul Jilly Bing pentru a oferi reprezentare culturală fiicei sale. După o perioadă dificilă, vânzările au explodat în urma promovării produsului în catalogul de sărbători Amazon.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/jilly-bing-doll-amazon-holiday-catalog-small-business-2026-12",
+    "imagine": "https://i.insider.com/6b19725be826e23b6a9b7305?width=1200&format=jpeg",
+    "data": "2026-12-18T16:12:35Z"
+  },
+  {
+    "titlu": "Obligația plății impozitului pe locuințe în absența succesiunii",
+    "rezumat": "Mulți români locuiesc în casele părintești fără a fi finalizat succesiunea, ceea ce generează nelămuriri privind plata taxelor. Legea stabilește cine este responsabil de achitarea impozitelor în aceste situații.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/cine-plateste-impozitul-pe-locuinta-parintilor-decedati-ce-prevede-legea-daca-mostenitorii-nu-au-facut-succesiunea.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/18/154545/shutterstock-4254348669.jpg?fm=jpg&q=80&fit=crop&crop=5316%2C2990%2C0%2C111&watermark=og&w=1280",
+    "data": "2026-12-18T16:12:35Z"
+  },
+  {
+    "titlu": "Inteligența artificială a descifrat un poem babilonian milenar",
+    "rezumat": "Arheologii au reușit să recupereze 120 de versuri pierdute ale unui text babilonian vechi de 3.000 de ani cu ajutorul AI. Descoperirea oferă noi informații despre distrugerea Babilonului.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/inteligenta-artificiala-a-recuperat-120-de-versuri-pierdute-dintr-un-poem-babilonian-vechi-de-3-000-de-ani-descoperirea-schimba-povestea-distrugerii-babilonului",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Inteligenta-artificiala-a-recuperat-120-de-versuri-pierdute-dintr-un-poem-babilonian.jpg",
+    "data": "2026-12-18T16:12:35Z"
+  },
+  {
+    "titlu": "Șefa ANSC, reținută pentru abuz de putere în licitații publice",
+    "rezumat": "Angela Munteanu este cercetată pentru favorizarea unei companii în cadrul licitațiilor pentru Tabăra Militară Băcioi. Prejudiciul adus statului este estimat la peste opt milioane de lei.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/5d0d700ec50e9bbd/pa-detalii-dupa-retinerea-sefei-ansc-angela-munteanu-ar-fi-favorizat-o-companie-la-licitatiile-pentru-tabara-militara-bacioi-cu-un-prejudiciu-de-peste-8-mil-lei.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261218171252/8f3a5ba0b652e013cb6e648990c1e69226135dfafcbf538b5a23d85f505f531b.jpg",
+    "data": "2026-12-18T16:12:35Z"
+  },
+  {
+    "titlu": "Identitatea brandului, prioritară în fața designului și marketingului",
+    "rezumat": "Strategul Wael Mckee susține că esența și valorile unei companii trebuie definite clar înainte de a investi în logo sau campanii publicitare. O identitate puternică este fundația succesului pe termen lung.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/why-understanding-a-brands-identity-should-come-before-its-next-marketing-or-design-decision",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/QUARTZ%20(5).jpg",
+    "data": "2026-12-18T16:12:35Z"
+  },
+  {
     "titlu": "Nuclearelectrica prelungește operarea Unității 1 de la Cernavodă până în 2028",
     "rezumat": "Nuclearelectrica a anunțat oficial extinderea perioadei de funcționare a Unității 1 a centralei de la Cernavodă. Reactorul va continua să producă energie în condiții stricte de securitate nucleară până în aprilie 2028.",
     "sursa": "Ziare.com",
@@ -6208,95 +6298,5 @@
     "link": "https://stirileprotv.ro/stiri/actualitate/mai-multe-atractii-de-la-targul-de-craciun-din-timisoara-inchise-de-anpc-ce-nereguli-au-fost-gasite.html",
     "imagine": "https://stirileprotv.ro/img/2026/12/18/051525/anpc-targ-craciun-tm.jpg?fm=jpg&q=80&fit=crop&crop=885%2C498%2C0%2C0&watermark=og&w=1280",
     "data": "2026-12-18T05:22:33Z"
-  },
-  {
-    "titlu": "Volkswagen va investi 800 de milioane de dolari într-o fabrică Audi din SUA",
-    "rezumat": "Grupul german va produce un nou model Audi la uzina Scout Motors din Carolina de Sud. Investiția suplimentară va genera alte 800 de locuri de muncă.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/volkswagen-va-produce-un-nou-model-audi-in-sua-printr-o-investitie-suplimentara-de-800-de-milioane-de-dolari-1922401618002026120723064618",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23064618/1/shutterstock-276314834.jpg?width=640",
-    "data": "2026-12-18T05:22:33Z"
-  },
-  {
-    "titlu": "Aniversări celebre pe 18 decembrie 2026",
-    "rezumat": "Regizorul Steven Spielberg împlinește 80 de ani, actorul Brad Pitt atinge vârsta de 63 de ani, iar cântăreața Christina Aguilera împlinește 46 de ani.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/18-decembrie-calendarul-zilei-steven-spielberg-brad-pitt-christina-aguilera-21093574",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/18d.jpg",
-    "data": "2026-12-18T05:22:33Z"
-  },
-  {
-    "titlu": "Doliu în Poliția Națională: Un polițist a murit la 43 de ani",
-    "rezumat": "Gheorghe Alcaz, angajat al Inspectoratului Național de Securitate Publică, s-a stins din viață în urma unui stop cardiac la doar 43 de ani. El lasă în urmă o soție și două fiice.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/8e3c389bb9bab9e1/doliu-in-politia-nationala-gheorghe-alcaz-angajat-al-insp-a-murit-la-doar-43-de-ani-in-urma-unui-stop-cardiac-lasa-in-urma-sotia-si-doua-fiice.html",
-    "imagine": "https://media.unimedia.info/unimedia/2026121807120/5f360a0e5d6236fb35162a9bd263d383cf3b1a5bbfba22f928161c3956b63e54.jpg",
-    "data": "2026-12-18T05:22:33Z"
-  },
-  {
-    "titlu": "Bilanțul tragic al Revoluției din 1989, la 37 de ani distanță",
-    "rezumat": "Se împlinesc 37 de ani de la Revoluția Română, cel mai sângeros moment din istoria recentă a țării. Procurorii militari au documentat un bilanț de 1.010 morți și 3.213 răniți în timpul evenimentelor.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/revolutia-in-cifre-si-personaje-18-decembrie-1989-greva-generala-de-la-timisoara-represiunea-de-pe-treptele-catedralei-si-drumul-secret-al-operatiunii-trandafirul-1922400018002026120723063883",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23063883/1/captura-de-ecran-2026-12-17-221719.png?width=640",
-    "data": "2026-12-18T05:12:11Z"
-  },
-  {
-    "titlu": "Vladimir Putin cere noi unități militare la granița cu NATO",
-    "rezumat": "Liderul de la Kremlin i-a cerut Ministerului Apărării să accelereze pregătirea infrastructurii pentru trupe noi aproape de frontierele aliate. Măsura este prezentată drept un răspuns la aderarea Finlandei și Suediei la NATO.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/rusia/putin-cere-pregatirea-garnizoanelor-pentru-desfasurarea-de-trupe-la-granitele-cu-nato-suntem-nevoiti-sa-reactionam-4085351",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNiUyRjE2JTJGMjc5MTcwNl8yNzkx/NzA2X3ZsYWRpbWlyLXB1dGluLXByb2Zp/bWVkaWEuanBnJnc9MTIwMCZoPTYzMCZ6/Yz0xJmhhc2g9ZDkwMjlhOGU2YjIyZDRkY2NhMTk2NzUyMDE0OTFkOWM=.thumb.jpg",
-    "data": "2026-12-18T05:12:11Z"
-  },
-  {
-    "titlu": "Venituri record pentru Canalul Panama în pofida secetei",
-    "rezumat": "Guvernul din Panama a anunțat încasări record de pe urma canalului interoceanic în ultimul an. Aceasta s-a întâmplat în ciuda scăderii numărului de nave din cauza secetei provocate de fenomenul El Nino.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/canalul-panama-varsa-venituri-record-catre-statul-din-america-centrala_1006180.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/02/panama-canal-53476876545678.jpg",
-    "data": "2026-12-18T05:12:11Z"
-  },
-  {
-    "titlu": "Vreme blândă și cer înnorat vineri în Republica Moldova",
-    "rezumat": "Meteorologii anunță o vreme stabilă în Republica Moldova, cu temperaturi ridicate pentru această perioadă a iernii. Cerul va fi acoperit, însă nu sunt prognozate precipitații.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/0ff7c86e7560191a/vineri-cu-temperaturi-blande-si-cer-acoperit-cum-va-fi-vremea-astazi-in-republica-moldova.html",
-    "imagine": "https://media.unimedia.info/unimedia/20230724180716/e08cf5b75b1c457ce86c7b6da6a3b1a03791637596fef80e78b0150b0715e7ed.jpg",
-    "data": "2026-12-18T05:12:11Z"
-  },
-  {
-    "titlu": "Doliu în Poliția Națională: Un angajat al INSP a murit la 43 de ani",
-    "rezumat": "Gheorghe Alcaz, angajat al Inspectoratului Național de Securitate Publică, a încetat din viață la vârsta de 43 de ani în urma unui stop cardiac. Tragedia s-a produs în afara orelor de program, lăsând în urmă o soție și două fiice.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/un-angajat-al-insp-a-murit-la-43-de-ani-in-urma-unui-stop-cardiac-politia-transmite-condoleante-familiei",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/politist-deces.jpg",
-    "data": "2026-12-18T05:12:11Z"
-  },
-  {
-    "titlu": "Cum se compară salariile din Europa cu cele din SUA",
-    "rezumat": "Deși cel mai sărac stat american depășește majoritatea Europei la producția economică pe cap de locuitor, situația salariilor se schimbă radical. Dacă se iau în calcul costul vieții, programul de lucru și serviciile publice, diferențele devin mult mai nuanțate.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/18/do-americans-really-have-higher-wages-than-europeans",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/82/58/1200x675_cmsv2_8de855cc-25f5-5bf1-a78f-af8c47587573-10038258.jpg",
-    "data": "2026-12-18T05:12:11Z"
-  },
-  {
-    "titlu": "Trei morți într-un atac al armatei americane în Marea Caraibilor",
-    "rezumat": "O operațiune militară americană vizând o ambarbarcațiune suspectată de trafic de droguri s-a soldat cu trei decese. Această acțiune stârnește însă semne de întrebare privind legitimitatea atacurilor administrației în apele internaționale.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/00/19/1200x675_cmsv2_c4ca7abe-52a1-5e36-a043-ba80ef754c1e-10040019.jpg",
-    "data": "2026-12-18T05:12:11Z"
   }
 ]
