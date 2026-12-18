@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Performanțele Sequoia Capital depășesc mediul din piața de capital de risc",
+    "rezumat": "În industria de capital de risc, un fond de succes nu garantează obținerea unor rezultate similare pe viitor. Schimbarea administratorilor de fonduri rămâne o procedură extrem de dificilă.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2024/07/GettyImages-1957635505.jpg?resize=1200,675",
+    "data": "2026-12-18T23:12:40Z"
+  },
+  {
+    "titlu": "Statele Unite analizează o operațiune militară în Cuba",
+    "rezumat": "Autoritățile americane pregătesc la nivel înalt o potențială intervenție militară în Cuba. Situația generează noi tensiuni în regiune.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/sua-pregatesc-la-nivel-inalt-o-posibila-operatiune-militara-in-cuba",
+    "imagine": "https://www.ziarulnational.md/getimages/842x352x2/large/6b25af8e73266_cuba.webp",
+    "data": "2026-12-18T23:12:40Z"
+  },
+  {
+    "titlu": "Modul vocal avansat ChatGPT este disponibil și pe Windows",
+    "rezumat": "OpenAI a lansat modulul vocal pentru computere pe sistemul de operare Windows, după debutul anterior pe macOS. Funcționalitatea este oferită temporar și pentru anumite tipuri de abonamente ChatGPT.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+    "data": "2026-12-18T23:12:40Z"
+  },
+  {
     "titlu": "EFF cere Google dezactivarea globală a funcțiilor AI în căutări",
     "rezumat": "Organizația pentru drepturi digitale EFF solicită Google să ofere utilizatorilor opțiunea de a dezactiva căutările bazate pe inteligență artificială. Totodată, grupul a lansat o extensie de browser care elimină automat rezumatele generate de AI de pe Google și Bing.",
     "sursa": "TechCrunch",
@@ -6270,33 +6297,6 @@
     "regiune": "MD",
     "link": "https://deschide.md/video-un-azer-anuntat-in-cautare-internationala-pentru-escrocherie-extradat-din-r-moldova",
     "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797589372030-7oxrz3awv7q.jpg",
-    "data": "2026-12-18T10:42:18Z"
-  },
-  {
-    "titlu": "Sentință dură în Teleorman: Criminalul din Beciu rămâne după gratii pe viață",
-    "rezumat": "Instanța a decis condamnarea la închisoare pe viață a bărbatului care și-a ucis fosta parteneră în plină stradă. Agresiunea a fost comisă în prezența copilului lor minor.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/criminalul-care-si-a-ucis-fosta-sotie-pe-strada-de-fata-cu-fiul-de-3-ani-in-teleorman-a-fost-condamnat-la-inchisoare-pe-viata-4086123",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMiUyRjAyJTJGMjU2NjI5OF8yNTY2/Mjk4X0dldHR5SW1hZ2VzLTUxOTk1MTg3/NC5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1jYzE4YmU0YjVjNmZlN2M2M2FlZmZjODNkNjA2YmJmZg==.thumb.jpg",
-    "data": "2026-12-18T10:42:18Z"
-  },
-  {
-    "titlu": "Intervenție de urgență la Strășeni: Un bărbat a scăpat cu viață după surparea unui mal",
-    "rezumat": "Salvatorii și localnicii au reușit să salveze un bărbat blocat sub pământ în timp ce săpa o fântână. Victima a fost predată medicilor pentru îngrijiri medicale.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92984/un-barbat-salvat-de-sub-pamant-la-straseni-dupa-ce-un-mal-s-a-surpat-peste-el",
-    "imagine": "https://storage.moldova1.md/images/b1198658-a1e2-452a-a429-1c6aabb99de9.jpg",
-    "data": "2026-12-18T10:42:18Z"
-  },
-  {
-    "titlu": "Emmanuel Macron convoacă consiliul de apărare în fața riscului de proteste masive",
-    "rezumat": "Autoritățile franceze se tem de noi revolte, după ce ministrul de Interne a raportat apeluri îngrijorătoare la insurecție. Se dorește prevenirea unor incidente similare celor din 17 octombrie.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/18/macron-convenes-defence-council-before-saturdays-nationwide-cost-of-living-protests",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/01/35/1200x675_cmsv2_24bf2140-a332-55be-b64b-ccafc20b0cc2-10040135.jpg",
     "data": "2026-12-18T10:42:18Z"
   }
 ]
