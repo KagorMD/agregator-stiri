@@ -1,5 +1,14 @@
 [
   {
+    "titlu": "Inteligența artificială accelerează atacurile cibernetice la scară globală",
+    "rezumat": "Noile instrumente bazate pe inteligență artificială contribuie la creșterea vitezei și a complexității atacurilor cibernetice în întreaga lume. Experții avertizează asupra riscurilor crescute pentru securitatea digitală a instituțiilor și a utilizatorilor.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/un-nou-instrument-ai-accelereaza-atacurile-cibernetice-la-nivel-global",
+    "imagine": "https://www.ziarulnational.md/getimages/1024x576x2/large/6b24897a09ca6_4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.webp",
+    "data": "2026-12-18T02:22:03Z"
+  },
+  {
     "titlu": "Centrul de date al Meta testează noua lege federală din SUA",
     "rezumat": "Noul centru de date al companiei Meta din Louisiana reprezintă primul test major pentru legislația menită să protejeze consumatorii de facturi mari la energie. Proiectul urmărește aplicarea noilor norme federale privind autorizațiile de mediu și utilități.",
     "sursa": "The Verge",
@@ -6288,15 +6297,6 @@
     "regiune": "MD",
     "link": "https://bani.md/copiii-cu-cetatenie-romana-ar-putea-primi-alocatii-mai-mari-propunerea-a-ajuns-la-premier",
     "imagine": "https://bani.md/wp-content/uploads/2026/12/alocatii-copii-Romania.jpg",
-    "data": "2026-12-17T11:42:15Z"
-  },
-  {
-    "titlu": "Alertă cibernetică: Malware-ul RandReaper șterge datele de pe calculatoare",
-    "rezumat": "Un virus informatic periculos, denumit RandReaper, vizează sistemele Windows. Acesta șterge complet datele utilizatorilor în timp ce rulează, mascând procesul sub o activitate aparent banală.",
-    "sursa": "Zona IT",
-    "regiune": "RO",
-    "link": "https://zonait.ro/windows-chkdsk-randreaper-pc",
-    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/Windows-CHKDSK.jpg",
     "data": "2026-12-17T11:42:15Z"
   }
 ]
