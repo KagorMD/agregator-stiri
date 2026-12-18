@@ -1,20 +1,110 @@
 [
   {
+    "titlu": "Lukașenko amenință NATO cu utilizarea rachetelor rusești Oreșnik",
+    "rezumat": "Președintele belarus Aleksandr Lukașenko a declarat că este gata să autorizeze lansarea unei rachete Oreșnik în caz de agresiune. Declarația vine la scurt timp după vizita unor emisari americani la Minsk.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/externe/lukasenko-ameninta-nato-cu-rachetele-rusesti-oresnik-eu-voi-apasa-butonul-23862042",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2025/08/7951644-mediafax_foto-dpa_hepta-e1774466488537.jpg",
+    "data": "2026-12-18T07:22:18Z"
+  },
+  {
+    "titlu": "Atac ciberic masiv asupra gigantului petrolier polonez Orlen",
+    "rezumat": "Compania energetică Orlen a fost ținta unui atac ciberic care a afectat operațiunile din Polonia, Lituania și Republica Cehă. Din cauza incidentului, tranzacțiile cu gaze au fost suspendate temporar.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/90/74/1200x675_cmsv2_8cec6af2-2428-58d7-a20f-796e2e9e2459-10039074.jpg",
+    "data": "2026-12-18T07:22:18Z"
+  },
+  {
+    "titlu": "Telefonul mobil ar putea înlocui POS-ul în taxiurile bucureștene",
+    "rezumat": "Taximetriștii din Capitală ar putea folosi telefoanele mobile drept terminale de plată POS. Această tehnologie inovatoare promite să reducă semnificativ costurile operaționale pentru șoferi.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/auto/exclusiv-telefonul-mobil-ar-putea-inlocui-pos-ul-in-taxiurile-din-bucuresti-cum-functioneaza-tehnologia-care-reduce-costurile-soferilor-19291658",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/person-holding-a-smartphone-on-a-city-street-near-2026-10-23-20-35-17-utc-scaled.jpg",
+    "data": "2026-12-18T07:22:18Z"
+  },
+  {
+    "titlu": "Șefa ANSC, reținută de procurorii anticorupție în dosarul licitațiilor",
+    "rezumat": "Angela Munteanu, șefa Agenției Naționale pentru Soluționarea Contestațiilor, ar fi fost reținută de ofițerii CNA. Reținerea a avut loc în urma unor percheziții vizând licitații trucate la Ministerul Apărării.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/637f521b03fc2b89/sefa-ansc-angela-munteanu-ar-fi-fost-retinuta-de-cna-in-dosarul-licitatiilor-trucate-de-la-ministerul-apararii.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261218081256/e68f5a5a-a433-44cd-b0a1-4b3e69280948.png",
+    "data": "2026-12-18T07:22:18Z"
+  },
+  {
+    "titlu": "Bosch și Microsoft extind parteneriatul pentru inteligența artificială auto",
+    "rezumat": "Cele două companii își extind colaborarea pentru a integra inteligența artificială în autovehicule. Noua tehnologie va include asistentul digital Bosch Ally.Cockpit, care oferă experiențe personalizate pentru șoferi.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/bosch-si-microsoft-isi-extind-colaborarea-pentru-a-aduce-ai-ul-mai-profund-in-vehicule_1006198.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/02/bosch-hq-germ-5436.jpg",
+    "data": "2026-12-18T07:22:18Z"
+  },
+  {
+    "titlu": "Trei tineri din Republica Moldova, răniți într-un accident în Botoșani",
+    "rezumat": "Un autoturism în care se aflau trei cetățeni moldoveni a intrat în coliziune cu un camion care transporta lapte. Accidentul s-a produs vineri dimineață în județul Botoșani.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/grav-accident-rutier-la-botosani-trei-tineri-din-r-moldova-raniti",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797578070405-xfd9qceu69i.jpg",
+    "data": "2026-12-18T07:22:18Z"
+  },
+  {
+    "titlu": "Proteste violente în Kosovo după reținerea unui fost premier",
+    "rezumat": "Mai mulți manifestanți s-au ciocnit cu forțele de ordine la Pristina, cerând eliberarea unui fost prim-ministru. Protestul a izbucnit după ce politicianul a fost reținut în urma unui incident în parlament.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/ue/ciocniri-cu-politia-in-kosovo-dupa-retinerea-unui-fost-prim-ministru-sapte-persoane-au-fost-ranite-4085563",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOSUyRjE2JTJGMjk2MTczNF8yOTYx/NzM0X3Byb2ZpbWVkaWEtMTEzNTMyNDEy/MS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD00ZmU4ZjRiZmVjZTRkZTNlNWJjY2YzODhkMDliNWRhOQ==.thumb.jpg",
+    "data": "2026-12-18T07:22:18Z"
+  },
+  {
+    "titlu": "Southwest Airlines estimează probleme continue cauzate de agenții AI",
+    "rezumat": "Directorul general al companiei aeriene avertizează că depanarea rapidă a erorilor software prin inteligență artificială va genera în continuare întreruperi. Compania se așteaptă la provocări similare în următoarele 18 luni.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/southwest-ceo-bob-jordan-18-months-ai-agents-software-outages-2026-12",
+    "imagine": "https://i.insider.com/6b24a68b018aaec4473c1f4a?width=1200&format=jpeg",
+    "data": "2026-12-18T07:22:18Z"
+  },
+  {
+    "titlu": "O nouă stație de monitorizare a aerului, instalată la Rezina",
+    "rezumat": "O localitate din raionul Rezina beneficiază acum de o stație modernă de monitorizare a calității aerului. Proiectul, în valoare de 137.000 de euro, a fost finanțat de Uniunea Europeană.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/172e86d498251860/video-la-rezina-a-fost-instalata-o-noua-statie-de-monitorizare-a-aerului-proiect-finantat-de-uniunea-europeana.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261217181228/1c8c494d-fd64-4274-962a-0fa3edd42355.jpg",
+    "data": "2026-12-18T07:22:18Z"
+  },
+  {
+    "titlu": "Atacuri ucrainene majore asupra Luganskului și a Podului Crimeei",
+    "rezumat": "Forțele ucrainene au efectuat lovituri puternice care au vizat atât secțiunea rutieră, cât și cea feroviară a Podului Crimeei. În urma atacurilor, o parte din structura podului s-a prăbușit.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/18/three-killed-in-ukrainian-strike-on-occupied-territory-as-explosions-heard-near-crimean-br",
+    "imagine": "https://images.euronews.com/articles/stories/09/99/60/27/1200x675_cmsv2_cf2f6abd-53c7-5672-88b9-8aeb3dfad54d-9996027.jpg",
+    "data": "2026-12-18T07:22:18Z"
+  },
+  {
+    "titlu": "Endrick își exprimă dorința de a pleca de la Real Madrid",
+    "rezumat": "Atacantul brazilian a anunțat că își dorește să plece de la Real Madrid pentru a beneficia de mai multe minute pe teren. Cu toate acestea, conducerea clubului spaniol nu este dispusă deocamdată să îl lase să plece.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/endrick-anunta-ca-vrea-sa-plece-de-la-real-madrid-vreau-sa-joc-sa-am-minute-in-teren-video-1922401018002026120923065328",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23065328/1/tw-endrick.jpg?width=640",
+    "data": "2026-12-18T07:22:18Z"
+  },
+  {
     "titlu": "Percheziții și rețineri la ANSC într-un dosar de abuz",
     "rezumat": "Procurorii au efectuat percheziții la Agenția Națională pentru Soluționarea Contestațiilor într-un dosar legat de licitații trucate. Șefa instituției, Angela Munteanu, ar fi fost reținută de către reprezentanții Centrului Național Anticorupție.",
     "sursa": "Jurnal.md",
     "regiune": "MD",
     "link": "https://www.jurnal.md/ro/news/eedda3c6e5846843/perchezitii-la-ansc-in-dosarul-conex-celui-de-la-ministerul-apararii-sefa-agentiei-angela-munteanu-ar-fi-fost-retinuta.html",
     "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026121809128/c3917445-5006-4554-8dbd-266d6d45ac2e.jpg",
-    "data": "2026-12-18T07:12:40Z"
-  },
-  {
-    "titlu": "Bloc vechi din Ialoveni, renovat pentru eficiență energetică",
-    "rezumat": "Un bloc de locuințe din anii '90 trece prin lucrări ample de izolare termică pentru reducerea consumului de energie. Proiectul este finanțat în mare parte de Guvern, cu sprijinul financiar al locatarilor.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92939/bloc-de-locuinte-din-ialoveni-renovat-pentru-a-deveni-mai-eficient-energetic--este-diferenta-e-mai-caldut-",
-    "imagine": "https://storage.moldova1.md/images/bd62e577-8f05-4c03-a009-a25024965ee6.jpg",
     "data": "2026-12-18T07:12:40Z"
   },
   {
@@ -6208,95 +6298,5 @@
     "link": "https://qz.com/mark-walter-twg-global-talks-resolve-fraud-probe-121726",
     "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2151407306.jpg",
     "data": "2026-12-17T13:42:30Z"
-  },
-  {
-    "titlu": "Maib lansează campania de sărbători dedicată tradițiilor moldovenești",
-    "rezumat": "Banca maib a inaugurat campania „Tu conduci sărbătorile”, menită să celebreze patrimoniul cultural și tradițiile locale. Inițiativa încurajează spiritul de comunitate în prag de iarnă.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/8e4da8d2b5834859/maib-lanseaza-campania-de-brand-de-craciun-tu-conduci-sarbatorile.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261217151232/83025b0c-3947-4076-8377-ea2a2bcb90f5.jpg",
-    "data": "2026-12-17T13:42:30Z"
-  },
-  {
-    "titlu": "Incendiu la un depozit de anvelope din Serbia, aproape de graniță",
-    "rezumat": "Un incendiu puternic a izbucnit la un depozit de anvelope din Serbia, situat la doar 56 de kilometri de vama Naidăș. Autoritățile monitorizează situația din zonă.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/incendiu-la-un-depozit-de-anvelope-din-serbia-la-56-km-de-vama-naidas",
-    "imagine": "https://www.ziarulnational.md/getimages/917x557x2/large/6b23df7ca7118_incendiu-kovin.webp",
-    "data": "2026-12-17T13:42:30Z"
-  },
-  {
-    "titlu": "SCORILO: Drona terestră a Armatei Române ce tractează 12 tone",
-    "rezumat": "Armata Română dezvoltă robotul autonom SCORILO, capabil să tracteze sarcini de până la 12 tone. Proiectul vizează consolidarea capacităților tehnice de transport terestru.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/tehnologie-militara/scorilo-drona-terestra-autonoma-dezvoltata-in-armata-romana-poate-tracta-un-blindat-de-12-tone-si-costa-de-la-100-000-de-euro-19291635",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/vehicul-terestru-fara-pilot-ugv-tractat-blindat-militar.jpg",
-    "data": "2026-12-17T13:42:30Z"
-  },
-  {
-    "titlu": "BCE majorează dobânda cheie la 2,75% pe fondul crizelor energetice",
-    "rezumat": "Banca Centrală Europeană a ridicat dobânzile pentru a contracara inflația cauzată de conflictul din Iran. Aceasta este ultima decizie majoră înainte de schimbarea conducerii instituției de anul viitor.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/78/06/1200x675_cmsv2_a8ff6818-6c77-5458-8c18-2d33168f2769-10037806.jpg",
-    "data": "2026-12-17T13:42:30Z"
-  },
-  {
-    "titlu": "Liderii UE reafirmă susținerea pentru Ucraina pe fondul incertitudinii americane",
-    "rezumat": "Uniunea Europeană menține un sprijin ferm pentru președintele Zelenski, în timp ce politica Statelor Unite față de Kremlin pare să se modifice. Oficialii europeni pun accent pe unitatea în fața agresiunii ruse.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/vladimir-putin-donald-trump-moscow-european-union-ursula-von-der-leyen-b3104531.html",
-    "imagine": "https://static.independent.co.uk/2026/12/17/12/APTOPIX_Belgium_EU_Ukraine_32669.jpg?width=1200&height=800&crop=1200:800",
-    "data": "2026-12-17T13:42:30Z"
-  },
-  {
-    "titlu": "Ancheta internă la Vamă după corupția depistată la Sculeni",
-    "rezumat": "Serviciul Vamal a declanșat verificări interne la postul Sculeni după ce mai mulți angajați au fost implicați într-un dosar penal. Se investighează facilitarea introducerii ilegale de mărfuri.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/ancheta-interna-la-serviciul-vamal-dupa-perchezitiile-de-la-sculeni-mai-multi-functionari-vizati-intr-un-dosar-de-coruptie---2774388.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/17/1797514627-6363e833-c3fa-457a-9b05-be7f166715f1.webp",
-    "data": "2026-12-17T13:42:30Z"
-  },
-  {
-    "titlu": "CSJ respinge recursul Evgheniei Guțul privind averea nejustificată",
-    "rezumat": "Curtea Supremă de Justiție a menținut decizia de a nu accepta includerea surorii fostei bașcane în procesul pentru averea de 1,24 milioane de lei. Decizia instanței este irevocabilă.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/csj-a-respins-recursul-evgheniei-gutul-in-dosarul-averii-nejustificate-de-124-milioane-de-lei",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/gutul.jpg",
-    "data": "2026-12-17T13:42:30Z"
-  },
-  {
-    "titlu": "Asistentul AI de la Bosch avertizează șoferii despre întârzierile în trafic",
-    "rezumat": "Bosch și Microsoft au creat Ally.Cockpit, un sistem inteligent pentru vehicule care anunță colegii dacă șoferul întârzie. Sistemul integrează funcții de voce și calendar pentru gestionarea timpului în deplasare.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1058006/boschs-new-in-vehicle-ai-assistant-can-tell-your-coworkers-if-traffic-is-making-you-late-for-a-meeting",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Bosch_2026_Ally-Cockpit-_EN.jpg?quality=90&strip=all&crop=0%2C3.4553907507917%2C100%2C93.089218498417&w=1200",
-    "data": "2026-12-17T13:42:30Z"
-  },
-  {
-    "titlu": "Bugetul pe 2027: Creștere economică estimată la 1,9% din PIB",
-    "rezumat": "Indicatorii macroeconomici pentru anul 2027 vizează un PIB de 2.280 miliarde de lei. Bugetul prevede o ușoară revenire a tuturor sectoarelor economice, în pofida stagnării investițiilor.",
-    "sursa": "CursDeGuvernare",
-    "regiune": "RO",
-    "link": "https://cursdeguvernare.ro/cifrele-pe-care-se-construieste-bugetul-pib-de-2-280-mld-lei-crestere-economica-de-19-investitii-aproape-stagnante-revenire-usoara-a-castigului-real-revenire-a-tuturor-sectoarelor-economice.html",
-    "imagine": "https://cdn.cursdeguvernare.ro/wp-content/uploads/2026/12/pib-sectoare-economice.png",
-    "data": "2026-12-17T13:42:30Z"
-  },
-  {
-    "titlu": "Explorator francez în Siberia la minus 43 de grade",
-    "rezumat": "Un aventurier francez a traversat mii de kilometri prin Siberia pe bicicletă. El a ajuns cu bine la Iakutsk, înfruntând temperaturi extreme de până la -43°C.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/17/french-explorer-braves-43c-to-cross-siberia-by-bike",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/88/38/1200x675_cmsv2_79a3e5fd-0c42-5866-ba79-ca9f418e4d93-10038838.jpg",
-    "data": "2026-12-17T13:32:25Z"
   }
 ]
