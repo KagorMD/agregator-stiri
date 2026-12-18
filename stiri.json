@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Suportul pentru aplicații Linux îmbunătățește dispozitivele Googlebooks",
+    "rezumat": "O nouă funcție rezolvă principalele probleme ale dispozitivelor Googlebooks, permițând acum rularea versiunii complete pentru desktop a browserului Chrome. Astfel, utilizatorii beneficiază de o experiență de navigare mult mai versatilă.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
+    "data": "2026-12-18T23:52:33Z"
+  },
+  {
+    "titlu": "Atacuri cu drone în apropierea portului românesc Sulina",
+    "rezumat": "Trei nave au fost lovite de drone în două valuri succesive în apropierea portului Sulina, aproape de granița cu Ucraina. În urma incidentului, un căpitan este dat dispărut, autoritățile fiind în alertă.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b25c177-1797636471.jpg?resize=1920%2C1440",
+    "data": "2026-12-18T23:52:33Z"
+  },
+  {
     "titlu": "Chimiștii au transformat dioxidul de carbon din aer în plastic reciclabil",
     "rezumat": "Cercetătorii au dezvoltat o metodă prin care dioxidul de carbon extras din atmosferă este transformat în plastic reciclabil. În timpul procesului de reciclare, gazul este capturat sub formă de mineral.",
     "sursa": "Ars Technica",
@@ -6279,24 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.euronews.com/2026/12/18/ukraine-aims-to-complete-eu-accession-talks-by-2028-ambassador-says",
     "imagine": "https://images.euronews.com/articles/stories/10/04/00/75/1200x675_cmsv2_33147025-c488-52d9-9d22-9bc432d139b0-10040075.jpg",
-    "data": "2026-12-18T10:52:28Z"
-  },
-  {
-    "titlu": "Scandalul cipurilor NVIDIA în Senatul SUA: acuzații de complicitate cu China",
-    "rezumat": "Senatul american a declanșat o investigație privind transferul ilegal de tehnologie avansată către China. Secretarul Comerțului este vizat de acuzații privind gestionarea defectuoasă a acestor exporturi sensibile.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/business/scandalul-cipurilor-nvidia-ajunge-in-senatul-sua-secretarul-comertului-este-acuzat-ca-a-protejat-contrabanda-catre-china-19291676",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/Jensen-Huang-CEO-Nvidia-1.jpg",
-    "data": "2026-12-18T10:52:28Z"
-  },
-  {
-    "titlu": "Fosta fabrică AEM din Timișoara a fost vândută la licitație",
-    "rezumat": "Patrimoniul fabricii AEM Timișoara a fost adjudecat în urma unei licitații pentru suma de 13,2 milioane de euro. Valoarea activelor fusese estimată inițial la 22 de milioane de euro.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/fabrica-aem-timisoara-a-fost-vanduta-pentru-13-2-milioane-de-euro-in-cadrul-unei-licitatii-1922404718322026121223065956",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23065956/1/whatsapp-image-2026-12-18-at-12-36-01.jpg?width=640",
     "data": "2026-12-18T10:52:28Z"
   }
 ]
