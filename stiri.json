@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Atacuri cibernetice majore în Polonia; premierul Tusk convoacă reuniune de urgență",
+    "rezumat": "Grupul petrolier Orlen și compania energetică Tauron au fost ținta unor atacuri cibernetice care le afectează operațiunile și securitatea datelor. În urma incidentelor, premierul Donald Tusk a convocat o ședință de criză.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/doua-grupuri-energetice-poloneze-petrolier-orlen-si-electric-tauron-tinta-unor-atacuri-cibernetice-tusk-convoaca-o-reuniune-de-urgenta-1922404818002026120123065004",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23065004/1/orlen-afp.jpg?width=640",
+    "data": "2026-12-18T00:12:42Z"
+  },
+  {
+    "titlu": "Belarusul se oferă să medieze conflictul din Ucraina",
+    "rezumat": "Liderul de la Minsk, Aleksandr Lukașenko, susține că Belarusul este pregătit să contribuie la încheierea războiului. Totodată, el acuză Occidentul că deschide un al doilea front în enclava Kaliningrad.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/lukasenko-spune-ca-belarusul-e-pregatit-sa-ajute-la-oprirea-razboiului-din-ucraina-si-acuza-occidentul-de-un-al-doilea-front-in-kaliningrad",
+    "imagine": "https://www.ziarulnational.md/getimages/860x470x2/large/6b246c2e79b6d_lukasenko-nato-tw.webp",
+    "data": "2026-12-18T00:12:42Z"
+  },
+  {
+    "titlu": "Micii antreprenori din New York analizează noua lege privind livrările",
+    "rezumat": "Amazon s-a opus noilor reglementări propuse în New York pentru curieri. Între timp, afacerile locale privesc cu prudență, dar fără panică, aceste schimbări legislative.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/new-york-city-small-businesses-react-to-new-delivery-legislation-2026-12",
+    "imagine": "https://i.insider.com/6b22ed604ded2f4fadf42bd2?width=1200&format=jpeg",
+    "data": "2026-12-18T00:12:42Z"
+  },
+  {
     "titlu": "New York-ul limitează livrările terțe ale gigantului Amazon",
     "rezumat": "Orașul New York a adoptat Legea privind protecția livrărilor. Aceasta impune noi reglementări stricte pentru Amazon și alte companii de curierat.",
     "sursa": "The Verge",
@@ -6270,33 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.euronews.com/2026/12/17/california-police-chase-uncovers-200-million-of-stolen-nvidia-chips",
     "imagine": "https://images.euronews.com/articles/stories/10/03/87/15/1200x675_cmsv2_6e109a54-3072-5ec0-b83d-e96191a44cbf-10038715.jpg",
-    "data": "2026-12-17T11:32:21Z"
-  },
-  {
-    "titlu": "Noua Zeelandă raportează o scădere istorică a ratei fumatului",
-    "rezumat": "Rata fumatului în Noua Zeelandă a ajuns la 5,9%, statul fiind aproape de obiectivul de a deveni o țară fără fumători. Succesul este pus pe seama strategiilor naționale de sănătate publică.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/dupa-suedia-noua-zeelanda-se-apropie-de-obiectivul-fara-fum-rata-fumatului-a-scazut-la-59",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797506408168-c97fc7pw43k.jpg",
-    "data": "2026-12-17T11:32:21Z"
-  },
-  {
-    "titlu": "Google limitează accesul la rezultatele căutărilor pentru utilizatorii neautentificați",
-    "rezumat": "Utilizatorii care nu sunt conectați la contul Google pot vizualiza doar primele trei pagini de rezultate. Pentru a accesa paginile suplimentare, aceștia sunt obligați să se autentifice.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK093_Google_04.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-17T11:32:21Z"
-  },
-  {
-    "titlu": "Guvernul Republicii Moldova pregătește accize noi pentru energie",
-    "rezumat": "Ministerul Finanțelor propune introducerea accizelor la energia electrică și gazele naturale pentru consumul comercial. Măsura face parte din procesul de aliniere a legislației fiscale la standardele europene.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/fiscul-isi-baga-mana-in-priza-se-pregatesc-accize-la-electricitate-si-gaze-naturale",
-    "imagine": "https://bani.md/wp-content/uploads/2024/05/energie-scaled.jpg",
     "data": "2026-12-17T11:32:21Z"
   }
 ]
