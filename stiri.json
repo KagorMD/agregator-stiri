@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Portalul Bursa.ro oferă actualizări economice și financiare în timp real",
+    "rezumat": "Platforma prezintă informații economice și financiare actualizate în timp real. Sunt acoperite domenii precum afacerile, politica, tehnologia, sportul și sănătatea.",
+    "sursa": "Bursa.ro",
+    "regiune": "RO",
+    "link": "https://www.bursa.ro/omul-sminteste-locul",
+    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
+    "data": "2026-12-19T22:02:16Z"
+  },
+  {
+    "titlu": "Victorie clară obținută de Juventus pe terenul lui AS Roma",
+    "rezumat": "Juventus Torino a învins-o sâmbătă seara pe AS Roma cu scorul de 3-0. Meciul a contat pentru etapa a 16-a din campionatul italian Serie A.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/serie-a-juventus-s-a-impus-pe-terenul-lui-as-roma-scor-3-0-1922405119532026122323071044",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23071044/1/serie-a-1.jpg?width=640",
+    "data": "2026-12-19T22:02:16Z"
+  },
+  {
+    "titlu": "Avertismente diplomatice ignorate înainte ca o firmă să fie sancționată",
+    "rezumat": "Departamentul Comerțului din SUA a inclus compania Long Wins Ltd. pe lista neagră. Măsura a fost luată la scurt timp după audierea secretarului Howard Lutnick.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist",
+    "imagine": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/7d067058-7016-47b4-934d-070c9c5a1045/thumbnail/1200x630/8f27648922814ec32b30a5d7b0deee25/gettyimages-2278029370.jpg",
+    "data": "2026-12-19T22:02:16Z"
+  },
+  {
     "titlu": "Proteste violente la Tel Aviv la îndemnul lui Netanyahu",
     "rezumat": "Mii de israelieni au protestat la Tel Aviv împotriva noului guvern, manifestația degenerând în ciocniri violente cu forțele de ordine. Protestatarii au fost încurajați de fostul premier Benjamin Netanyahu.",
     "sursa": "News.ro",
@@ -6271,32 +6298,5 @@
     "link": "https://stirileprotv.ro/stiri/actualitate/noi-detalii-despre-navele-comerciale-atacate-in-marea-neagra-sapte-tinte-aeriene-au-fost-detectate-de-radarele-mapn.html",
     "imagine": "https://stirileprotv.ro/img/2026/12/19/053815/vlcsnap-2026-12-19-07h37m41s471.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
     "data": "2026-12-19T05:52:19Z"
-  },
-  {
-    "titlu": "Mijloace de transport în comun decorate de sărbători în România",
-    "rezumat": "Tramvaiele și autobuzele din mai multe orașe ale țării au fost împodobite cu lumini și ornamente festive. Autoritățile aduc astfel spiritul Crăciunului mai aproape de călătorii care utilizează transportul public.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/life-inedit/mos-craciun-da-sania-pe-tramvai-sau-autobuz-cum-au-fost-decorate-vehiculele-din-marile-orase-23860860",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/tramvai.jpg",
-    "data": "2026-12-19T05:52:19Z"
-  },
-  {
-    "titlu": "Trafic rutier îngreunat de ceață densă în 26 de județe",
-    "rezumat": "Centrul Infotrafic informează că circulația pe drumurile din 26 de județe se desfășoară în condiții de ceață densă. Polițiștii recomandă prudență la volan, deoarece în anumite zone vizibilitatea redusă poate favoriza formarea ghețușului.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/centrul-infotrafic-circulatie-rutiera-afectata-de-ceata-in-26-de-judete-recomandarile-politistilor-1922402919492026120723068384",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23068384/1/571211472-1151983423778567-8005958328838314102-n-2.jpg?width=640",
-    "data": "2026-12-19T05:52:19Z"
-  },
-  {
-    "titlu": "Accident rutier în Constanța: cinci victime după o neatenție la volan",
-    "rezumat": "Cinci persoane au fost transportate la spital vineri seară, în urma unei coliziuni între trei autovehicule în județul Constanța. Șoferul considerat responsabil ar fi fost distras de telefonul mobil.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/cinci-persoane-ranite-intr-un-accident-cu-trei-masini-in-constanta-soferul-vinovat-ar-fi-fost-distras-de-telefon.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/19/054107/vlcsnap-2026-12-19-07h40m50s805.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-19T05:42:49Z"
   }
 ]
