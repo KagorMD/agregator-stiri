@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Abonează-te la newsletterul POLITICO privind tehnologia și inteligența artificială",
+    "rezumat": "POLITICO oferă un buletin informativ zilnic despre deciziile și politiciile digitale care vor influența viitorul. Abonații pot afla în fiecare dimineață cele mai importante noutăți din domeniul tehnologic.",
+    "sursa": "Politico Europe",
+    "regiune": "INT",
+    "link": "https://www.politico.eu/politico-pro-technologie-newsletter-trial",
+    "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2025/10/21/Technology-FA.png",
+    "data": "2026-12-19T12:22:26Z"
+  },
+  {
+    "titlu": "Evenimentele majore care au marcat anul 2026 în Europa",
+    "rezumat": "Anul 2026 a fost marcat de negocieri pentru extinderea UE spre Est, ascensiunea dreptei radicale și noi politici de azil. De asemenea, Marea Britanie a dat semne de apropiere față de Uniunea Europeană.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/19/europe-tonigth-europes-defining-2026-in-review-expanding-east-shifting-right-and-glancing-",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/14/29/1200x675_cmsv2_97810339-5d9d-5e7c-9a00-88e195533171-10031429.jpg",
+    "data": "2026-12-19T12:22:26Z"
+  },
+  {
+    "titlu": "Reacția patronului după meciul FC Botoșani – FCSB din SuperLiga",
+    "rezumat": "Partida dintre FC Botoșani și FCSB contează pentru runda a 20-a a SuperLigii. Declarațiile patronului vin pe fondul îngrijorărilor legate de defensivă și posibilele schimbări la nivel tehnic.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/se-schimba-antrenorul-dupa-fc-botosani-fcsb-dezvaluirile-patronului-o-sa-primim-goluri-multe.html",
+    "imagine": "https://www.sport.ro/img/2026/12/19/114323/fc-botosani-fc-universitatea-cluj-superliga-superbet-06122026.jpeg?fm=jpg&q=80&fit=crop&crop=2026%2C1138%2C0%2C0&w=1280",
+    "data": "2026-12-19T12:22:26Z"
+  },
+  {
+    "titlu": "Roboții umanoizi din China au alergat autonom un semimaraton",
+    "rezumat": "Inginerii chinezi au testat roboți umanoizi capabili să alerge pe distanțe mari fără telecomandă. Experimentul a scos la iveală provocări tehnice importante, dar a demonstrat o evoluție notabilă a performanțelor.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/chinezii-isi-pun-robotii-umanoizi-sa-alerge-21-de-kilometri-fara-sa-fie-teleghidati-ce-au-descoperit-inginerii-dupa-primele-doua-curse",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Robot-china-competitie-alergare.jpg",
+    "data": "2026-12-19T12:22:26Z"
+  },
+  {
+    "titlu": "Ce se ascunde în spatele reformei și reorganizării Moldovagaz",
+    "rezumat": "Conducerea Moldovagaz a aprobat la sfârșitul lunii noiembrie un plan de reorganizare internă a grupului. Această mișcare stârnește controverse și ridică semne de întrebare privind o presupusă expropriere a Gazprom.",
+    "sursa": "RISE Moldova",
+    "regiune": "MD",
+    "link": "https://www.rise.md/fact-checking-exproprierea-gazprom-ce-ascunde-de-fapt-reforma-moldovagaz",
+    "imagine": "https://www.rise.md/wp-content/uploads/2026/12/MoldovaGaz-cover-RISE.jpg",
+    "data": "2026-12-19T12:22:26Z"
+  },
+  {
+    "titlu": "Valeri Zalujnîi a demisionat din funcția de ambasador al Ucrainei",
+    "rezumat": "Valeri Zalujnîi, fostul comandant-șef al armatei ucrainene și ambasador la Londra, și-a înaintat demisia președintelui Volodimir Zelenski. Informația a fost confirmată de consiliera sa pentru presă.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/ambasadorul-ucrainei-in-marea-britanie-si-fostul-comandant-al-armatei-zalujnii-si-a-dat-demisia/33924071.html",
+    "imagine": "https://gdb.rferl.org/4B4E82A9-6573-4613-8A53-AF8EE008B32D.jpg",
+    "data": "2026-12-19T12:22:26Z"
+  },
+  {
+    "titlu": "Gabriel Liiceanu: România este blocată într-un comunism remanent",
+    "rezumat": "Filozoful Gabriel Liiceanu afirmă că societatea românească nu a scăpat de comunism nici la 36 de ani de la Revoluție. Declarațiile au fost făcute în cadrul unei emisiuni televizate, unde a abordat și subiectul condamnării regimului comunist.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/gabriel-liiceanu-romania-traieste-intr-un-comunism-remanent-ce-spune-despre-condamnarea-regimului-de-catre-traian-basescu-4087443",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYxMiUyRjE1JTJGMjE1MDY0N18yMTUw/NjQ3X2dhYnJpZWwtbGlpY2VhbnUucG5n/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/YjI3MTVmOTNlZjc4YTMxNzJlMDZmODhiZDZjMDY3YmE=.thumb.jpg",
+    "data": "2026-12-19T12:22:26Z"
+  },
+  {
+    "titlu": "O pisică surdă a stabilit recordul mondial pentru cel mai puternic mieunat",
+    "rezumat": "Donut, o pisică surdă devenită celebră pe internet, a intrat oficial în Cartea Recordurilor. Aceasta a impresionat cu un mieunat care a atins o intensitate de 82,7 decibeli.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/donut-pisica-surda-cu-cel-mai-puternic-mieunat-din-lume-21094968",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/pisica-jpg.jpeg",
+    "data": "2026-12-19T12:22:26Z"
+  },
+  {
+    "titlu": "Farul Constanța s-a despărțit de Jakub Vojtus și Ionuț Cercel",
+    "rezumat": "Clubul de fotbal Farul Constanța a decis să înceteze colaborarea cu cei doi jucători. Acordul privind rezilierea contractelor a fost finalizat.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/superliga-jakub-vojtus-si-ionut-cercel-nu-vor-mai-juca-la-farul-constanta-1922401419452026121423069703",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23069703/1/farul.jpg?width=640",
+    "data": "2026-12-19T12:22:26Z"
+  },
+  {
     "titlu": "China a anulat proiecțiile unui film din cauza unui scandal legat de Dalai Lama",
     "rezumat": "Autoritățile chineze de reglementare a cinematografiei au ordonat anularea mai multor proiecții avansate ale unei producții cinematografice. Măsura a fost luată în urma unor controverse stârnite de un costum considerat inspirat de figura lui Dalai Lama.",
     "sursa": "Independent World",
@@ -6217,86 +6298,5 @@
     "link": "https://ziare.com/unitatea-1-cernavoda/prelungire-functionare-2054568",
     "imagine": "https://s2.ziareromania.ro/?mmid=c6ad256b2f330a82ee",
     "data": "2026-12-18T16:02:27Z"
-  },
-  {
-    "titlu": "UE acordă Serbiei un sprijin de 60 de milioane de euro după explozia din Barič",
-    "rezumat": "Comisia Europeană va oferi 60 de milioane de euro Serbiei, în urma tragediei de la fabrica de explozibili Prva Iskra. Explozia s-a soldat cu pierderi umane masive, înregistrându-se cel puțin 14 decese și peste 1.700 de persoane rănite.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/ue-ofera-60-de-milioane-de-euro-serbiei-dupa-tragedia-de-la-fabrica-de-explozibili",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/serbia-ue.jpg",
-    "data": "2026-12-18T16:02:27Z"
-  },
-  {
-    "titlu": "Cutremur cu magnitudinea 7,2 produs în largul coastelor insulei Hokkaido",
-    "rezumat": "Un seism puternic a avut loc în apropierea regiunii japoneze Hokkaido. Autoritățile locale nu au emis o alertă de tsunami în urma acestui eveniment.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/cutremur-de-72-in-largul-hokkaido-japonia-nu-a-emis-alerta-de-tsunami",
-    "imagine": "https://www.ziarulnational.md/getimages/860x643x2/large/6b254d22528f2_japonia-cutremur-tw6.webp",
-    "data": "2026-12-18T16:02:27Z"
-  },
-  {
-    "titlu": "Conectare rutieră rapidă: se deschid 30 km noi pe Autostrada Moldovei A7",
-    "rezumat": "Inaugurarea tronsonului Bacău Nord–Roman Sud permite circulația neîntreruptă pe autostradă între Roman și București. Proiectul este considerat un pas esențial pentru infrastructura din regiunea Moldovei.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/se-deschid-inca-30-km-din-autostrada-moldovei-a7-2580265.html",
-    "imagine": "https://cdn.adh.reperio.news/image-2/23e21ebe-1551-42f7-a631-7054f7c2633e/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-18T16:02:27Z"
-  },
-  {
-    "titlu": "Darius Fustos, marcator împotriva Realului: salariu infim față de Mbappe",
-    "rezumat": "Real Madrid a învins formația Real Avila cu 3-1 în Cupa Regelui, singurul gol al gazdelor fiind marcat de românul Darius Fustos. Presa a scos în evidență discrepanța uriașă dintre veniturile atacantului român și cele ale starului francez Kylian Mbappe.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/romanul-care-i-a-dat-gol-lui-real-madrid-castiga-pe-luna-cat-kylian-mbappe-in-doar-49-de-minute-4669037",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxOCUyRjMxMzQ5NzVfMzEzNDk3NV9k/YXJpdXMtZnVzdG9zLWF2aWxhLXJlYWwt/bWFkcmlkLmpwZyZ3PTEyMDAmaD02MzAm/emM9MSZoYXNoPWIzZGVlZmFiZmU2ZjhhNmQ0ZDY2OTc2YjdkYzNiODk2.thumb.jpg",
-    "data": "2026-12-18T16:02:27Z"
-  },
-  {
-    "titlu": "Controverse privind asumarea răspunderii Guvernului pentru bugetul anului 2027",
-    "rezumat": "Avocatul Toni Neacșu critică intenția Guvernului de a trece bugetul pe 2027 prin asumarea răspunderii. Acesta susține că procedura este neconstituțională, invocând precedente similare atacate anterior la CCR.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/toni-neacsu-angajarea-raspunderii-guvernului-buget-2027-neconstitutionala-21094423",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/toni-neacsu-si-luca-niculescu.png",
-    "data": "2026-12-18T16:02:27Z"
-  },
-  {
-    "titlu": "Google a renunțat la procesul intentat împotriva motorului de căutare SerpAPI",
-    "rezumat": "După un an de litigii, Google a retras acuzațiile aduse companiei SerpAPI privind încălcarea drepturilor de autor. Totodată, gigantul tehnologic a impus noi restricții de acces pentru utilizatorii care nu sunt autentificați.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1059110/google-drops-its-copyright-lawsuit-against-web-scraper-serpapi",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-18T16:02:27Z"
-  },
-  {
-    "titlu": "Jumbo cumpără fabrica Haier de lângă Ploiești pentru un nou hub logistic",
-    "rezumat": "Retailerul grec Jumbo a achiziționat fosta unitate de producție Haier din județul Prahova. Spațiul va fi transformat într-un centru major de distribuție pentru a susține extinderea rețelei de magazine din România.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/jumbo-haier-militari_1006515.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/jumbo.jpg",
-    "data": "2026-12-18T16:02:27Z"
-  },
-  {
-    "titlu": "Nouă viață dincolo de front: copii concepuți cu sperma soldaților ucraineni uciși",
-    "rezumat": "Mii de militari ucraineni și-au congelat sperma înainte de a pleca pe front pentru a le oferi partenerelor o șansă la familie. Inițiativa ajută Ucraina să gestioneze criza demografică provocată de conflictul cu Rusia.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/92978/viata-dupa-moarte-povestile-copiilor-conceputi-dupa-ce-tatii-lor-au-fost-ucisi-in-razboiul-din-ucraina",
-    "imagine": "https://storage.moldova1.md/images/fcfa1de2-5c65-4c98-9eb8-8db7a8a1c6b7.jpg",
-    "data": "2026-12-18T16:02:27Z"
-  },
-  {
-    "titlu": "Optimism ridicat în rândul consumatorilor din SUA",
-    "rezumat": "Încrederea consumatorilor americani a atins cel mai ridicat nivel din ultimele 10 luni. Scăderea așteptărilor inflaționiste a contribuit semnificativ la îmbunătățirea indicatorilor economici din decembrie.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/us-consumer-sentiment-10-month-high-michigan-121826",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2307784430.jpg",
-    "data": "2026-12-18T15:52:32Z"
   }
 ]
