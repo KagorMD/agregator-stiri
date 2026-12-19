@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Mașină scăpată de sub control pe un pod din Cluj",
+    "rezumat": "Un autoturism a derapat pe podul Vivo din Florești, județul Cluj, din cauza condițiilor de drum. Întregul incident a fost surprins de camera de bord a unui alt vehicul.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/momentul-in-care-o-masina-aluneca-pe-un-pod-din-cluj-totul-a-fost-surprins-de-o-camera-de-bord-676175.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/19/ux0KpHb2QlJ_3O.jpg",
+    "data": "2026-12-19T14:22:13Z"
+  },
+  {
+    "titlu": "Estonia se pregătește pentru un conflict posibil cu NATO",
+    "rezumat": "Ministrul estonian al Apărării susține că Rusia se pregătește de război cu NATO. Spitalele din țară fac stocuri de medicamente și își pregătesc subsolurile pentru tratarea pacienților.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/estonia-defence-minister-russia-war-nato-b3105675.html",
+    "imagine": "https://static.independent.co.uk/2026/12/19/12/2026-12-03T104938Z_1891697329_RC2A0PASJULR_RTRMADP_3_GERMANY-ESTONIA.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-19T14:22:13Z"
+  },
+  {
+    "titlu": "Fotbalistul moldovean Mihail Gherasimencov a câștigat Major League Soccer",
+    "rezumat": "Echipa sa, Vancouver Whitecaps, a învins formația New England Revolution cu 1:0 în marea finală. Golul victoriei a fost marcat în repriza secundă de Mathias Laborda.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93064/internationalul-moldovean-mihail-gherasimencov-campion-in-major-league-soccer",
+    "imagine": "https://storage.moldova1.md/images/afc921de-181d-4606-b95e-23d9247423ea.jpg",
+    "data": "2026-12-19T14:22:13Z"
+  },
+  {
+    "titlu": "Criza locurilor la Terapie Intensivă în spitalele din Capitală",
+    "rezumat": "Gradul de ocupare a secțiilor ATI din București a depășit 95%, pacienții așteptând până la 48 de ore pentru un transfer. În prezent, mai există locuri libere doar la Spitalul Pantelimon.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/criza-de-locuri-la-ati-in-spitalele-din-bucuresti-pacientii-asteapta-chiar-si-48-de-ore-pentru-transfer.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/18/194724/pacient-spital-shutterstock-2160273411.jpg?fm=jpg&q=80&fit=crop&crop=5180%2C2909%2C0%2C416&watermark=og&w=1280",
+    "data": "2026-12-19T14:22:13Z"
+  },
+  {
+    "titlu": "Copil de 13 ani dat dispărut la Bălți",
+    "rezumat": "O minoră în vârstă de 13 ani din Bălți este căutată de familie și autorități după ce a plecat de acasă și nu s-a mai întors. Cazul a fost făcut public pentru a obține ajutorul cetățenilor.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/e34422cc786b1b05/alerta-la-balti-o-fata-de-13-ani-de-negasit-dupa-ce-a-iesit-din-blocul-in-care-locuieste-si-a-disparut-familia-cere-ajutor.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261219141248/6e994cca2f5163e52ddca92c030c13dcef588f5fe95ca913ad221efe352987c3.png",
+    "data": "2026-12-19T14:22:13Z"
+  },
+  {
+    "titlu": "Alertă aeriană în județul Tulcea după detectarea unor ținte",
+    "rezumat": "Sistemul radar a interceptat trei ținte aeriene în apropierea Insulei Șerpilor. Locuitorii din nordul și estul județului Tulcea au primit un mesaj RO-Alert din partea autorităților.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/trei-tinte-in-apropierea-insulei-serpilor-mesaj-ro-alert-transmis-pentru-nordul-si-estul-judetului-tulcea-doua-noi-tinte-detectate-23862925",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/drona-scaled.jpg",
+    "data": "2026-12-19T14:22:13Z"
+  },
+  {
+    "titlu": "UE și Kazahstan mizează pe un parteneriat strategic în 2027",
+    "rezumat": "Ursula von der Leyen a anunțat că anul 2027 va marca o strânsă colaborare între Uniunea Europeană și Kazahstan. Planul include summituri dedicate Coridorului Mijlociu și o vizită oficială la Astana.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/19/2027-will-be-the-year-of-kazakhstan-eu-partnership-von-der-leyen-says",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/04/44/1200x675_cmsv2_97b90ae1-741b-5364-a4e4-f6be8001dba3-10040444.jpg",
+    "data": "2026-12-19T14:22:13Z"
+  },
+  {
+    "titlu": "Incendiu la o fabrică Safran din Franța",
+    "rezumat": "O uzină a grupului Safran din apropiere de Strasbourg a fost afectată de un incendiu, soldat cu patru răniți. Autoritățile au confirmat că situația este sub control și nu există riscuri de emisii toxice.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/incendiu-la-o-fabrica-din-franta-a-grupului-safran-un-important-furnizor-in-domeniul-apararii-patru-persoane-au-fost-ranite_1006713.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Incendiu-fabrica-Safran.jpg",
+    "data": "2026-12-19T14:22:13Z"
+  },
+  {
+    "titlu": "Dronă militară doborâtă deasupra Mării Negre de MApN",
+    "rezumat": "O dronă care a pătruns neautorizat în spațiul aerian al României a fost interceptată și doborâtă. Operațiunea a fost confirmată oficial de Ministerul Apărării Naționale.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/mapn-drona-intrata-in-spatiul-aerian-romanesc-doborata-deasupra-marii-negre-1922401419002026121623070067",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23070067/1/f16.jpg?width=640",
+    "data": "2026-12-19T14:22:13Z"
+  },
+  {
     "titlu": "Portalul Bursa.ro oferă știri economice și financiare în timp real",
     "rezumat": "Publicația furnizează informații de primă mână din economie, finanțe, politică și alte domenii de interes general. Platforma asigură actualizări constante și o revistă a presei pentru cititori.",
     "sursa": "Bursa.ro",
@@ -6217,86 +6298,5 @@
     "link": "https://observatornews.ro/eveniment/obiectivele-din-romania-vizate-de-sabotorii-rusi-le-promiteau-bani-si-ca-nu-ajung-la-inchisoare-676118.html",
     "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/18/nlSihN8CQ3J_3O.jpg",
     "data": "2026-12-18T18:02:40Z"
-  },
-  {
-    "titlu": "Un fost pompier portughez a lansat o firmă de dezinfectare după decese",
-    "rezumat": "Compania „Deathclean”, fondată de un fost pompier din Portugalia, este singura din Europa specializată și certificată pentru igienizarea locurilor în care au survenit decese. Serviciul acoperă intervenții complexe în spații private.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/afacerea-neobisnuita-a-unui-fost-pompier-din-portugalia-21094606",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/shutterstock_1019775253-scaled.jpg",
-    "data": "2026-12-18T18:02:40Z"
-  },
-  {
-    "titlu": "Primăria Slatina, amendată drastic de ISU pentru lipsa autorizațiilor de incendiu",
-    "rezumat": "ISU Olt a sancționat Primăria Slatina cu 280.000 de lei pentru funcționarea mai multor școli și grădinițe fără autorizație de securitate la incendiu. Primarul Mario De Mezzo a declarat că sunt necesare investiții pentru modernizarea clădirilor conform noilor norme.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/primaria-slatina-a-fost-amendata-de-isu-cu-280-000-lei-pentru-ca-mai-multe-scoli-si-gradinite-nu-au-autorizatie-la-securitatea-privind-incendiile-primarul-mario-de-mezzo-trebuie-schimbate-usile-si",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2020/06/Elevi-la-scoala-in-curtea-scolii-Foto-INQUAM-Photos-Octav-Ganea.jpg",
-    "data": "2026-12-18T18:02:40Z"
-  },
-  {
-    "titlu": "Europa adoptă dronele Greyshark pentru protejarea infrastructurii submarine",
-    "rezumat": "Statele europene au achiziționat drone subacvatice Greyshark, capabile să comunice prin semnale acustice discrete. Acestea vor fi utilizate pentru monitorizarea cablurilor de internet și detectarea minelor navale.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins.jpg",
-    "data": "2026-12-18T18:02:40Z"
-  },
-  {
-    "titlu": "Zeci de personalități decorate de președinta Maia Sandu",
-    "rezumat": "Maia Sandu a semnat un decret prin care acordă distincții de stat și titluri onorifice mai multor profesioniști din educație, cultură, sport și forțe de ordine. Recunoașterea vine pentru activitatea remarcabilă a celor decorați în domeniile lor de expertiză.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/distinctii-de-stat-pentru-zeci-de-persoane-decretul-semnat-de-maia-sandu",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/Maia-Sandu-2.jpg",
-    "data": "2026-12-18T18:02:40Z"
-  },
-  {
-    "titlu": "Doliu în medicina din România: A murit chirurgul pediatru Gabriel Ionescu",
-    "rezumat": "Renumitul medic Gabriel Ionescu a încetat din viață, lăsând un gol imens în chirurgia pediatrică. Acesta a fost o figură marcantă a Spitalului „Sfânta Maria” din Iași și primul decan al Facultății de Medicină după 1989.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/doliu-in-medicina-romaneasca-a-murit-unul-dintre-2580317.html",
-    "imagine": "https://cdn.adh.reperio.news/image-3/3472ece1-2a90-46bc-950a-b732a473c0a3/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0.046%252C1%252C0.548",
-    "data": "2026-12-18T18:02:40Z"
-  },
-  {
-    "titlu": "Robert Fico susține că liderii politici blochează pacea în Ucraina",
-    "rezumat": "Premierul slovac Robert Fico a criticat oficialii europeni și ucraineni, susținând că aceștia nu urmăresc încheierea conflictului. Fico s-a aliniat astfel poziției exprimate recent de Donald Trump privind negocierile cu Rusia.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/premierul-slovac-robert-fico-acuza-ca-multi-politicieni-ucraineni-si-europeni-nu-isi-doresc-de-fapt-pacea-4086991",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNCUyRjE3JTJGMjY4ODQwMl8yNjg4/NDAyX3JvYmVydC1maWNvLXByb2ZpbWVk/aWEtMS5qcGcmdz0xMjAwJmg9NjMwJnpj/PTEmaGFzaD1kMGM4N2VjOWQzZDdjZjQ4NWVmYWE5MDE1MDIyODYwYQ==.thumb.jpg",
-    "data": "2026-12-18T18:02:40Z"
-  },
-  {
-    "titlu": "Autoritățile belgiene au confiscat mii de opere de artă false",
-    "rezumat": "O anchetă amplă din Belgia a dus la descoperirea unei rețele care falsifica lucrări celebre ale unor maeștri precum Picasso, Monet și Dali. Autoritățile au confiscat mii de piese contrafăcute.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2020/03/91b4880e0f0d44ed9d3688a2f418561f_18.jpeg?resize=1200%2C675",
-    "data": "2026-12-18T18:02:40Z"
-  },
-  {
-    "titlu": "Transilvania Investments a vândut participația majoritară la Mecanica Codlea",
-    "rezumat": "Fondul Transilvania Investments Alliance a finalizat oficial vânzarea pachetului de 81% din acțiunile companiei Mecanica Codlea. Anunțul a fost transmis investitorilor și acționarilor prin intermediul Bursei de Valori București.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/transilvania-investments-alliance-a-finalizat-tranzactia-prin-care-vinde-participatia-majoritara-la-mecanica-codlea_1006562.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Mecanica-Codlea-2.jpg",
-    "data": "2026-12-18T17:52:29Z"
-  },
-  {
-    "titlu": "Costel Pantilimon critică managementul FCSB",
-    "rezumat": "Fostul portar Costel Pantilimon a caracterizat FCSB drept un club atipic într-o analiză recentă. Declarațiile sale au fost făcute în cadrul unei intervenții la VOYO SPORT LIVE.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/costel-pantilimon-nu-s-a-ferit-de-cuvinte-fcsb-e-un-club-atipic.html",
-    "imagine": "https://www.sport.ro/img/2026/12/18/174544/vlcsnap-2026-12-18-19h20m11s529.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
-    "data": "2026-12-18T17:52:29Z"
   }
 ]
