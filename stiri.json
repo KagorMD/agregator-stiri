@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Covoare vechi și tradiții la a XIII-a ediție „Covorul Dorului”",
+    "rezumat": "Muzeul Național de Etnografie și Istorie Naturală a găzduit cea de-a XIII-a ediție a Târgului Național al Covorului. Meșteri populari din diverse regiuni au expus piese vechi de aproape două secole și au prezentat arta țesutului.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93085/covoare-vechi-de-aproape-doua-secole-si-povesti-de-familie-la-targul-covorul-dorului-",
+    "imagine": "https://storage.moldova1.md/images/b098057e-49e6-430d-8538-158ea03b71d9.jpg",
+    "data": "2026-12-19T19:32:33Z"
+  },
+  {
+    "titlu": "Trei persoane salvate după un atac al SUA asupra unei ambarcațiuni",
+    "rezumat": "Armata americană a lovit o navă suspectată de trafic de droguri în apropierea Columbiei. Aceasta este cea mai recentă operațiune de acest tip din campania lansată de administrația Trump.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia",
+    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/39c42280-2269-44ad-b7ad-d9e50bdb2d5c/thumbnail/1200x630/9771d1b036469f3a0066e30e993ad07c/screenshot-2026-12-19-at-2-04-49-pm.png",
+    "data": "2026-12-19T19:32:33Z"
+  },
+  {
+    "titlu": "A murit Roger Cohn, fondatorul revistei Yale Environment 360",
+    "rezumat": "Roger Cohn, cel care a condus publicația timp de aproape două decenii, s-a stins din viață în urma unei maladii scurte. Jurnalistul Fen Montaigne a adus un omagiu moștenirii sale remarcabile în presa de mediu.",
+    "sursa": "Yale Environment 360",
+    "regiune": "INT",
+    "link": "https://e360.yale.edu/features/remembering-roger-cohn",
+    "imagine": "https://yale-threesixty.transforms.svdcdn.com/production/Roger-Cohn_Gabe-Cohn.jpg?w=1200&q=60&auto=format&fit=max&dm=1796209284&s=ecd3539da969e0f44ae31609b57ffd01",
+    "data": "2026-12-19T19:32:33Z"
+  },
+  {
+    "titlu": "Un pensionar rus, autorul atentatului cu mașină-capcană de la Kiev",
+    "rezumat": "Un cetățean rus în vârstă de 66 de ani, recrutat de Moscova, se face vinovat de atacul din 11 decembrie de la Kiev. În urma exploziei și-au pierdut viața un general de brigadă și alți trei ofițeri ucraineni.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/razboiul-din-ucraina-un-pensionar-rus-este-autorul-atentatului-care-a-ucis-la-kiev-un-general-si-alti-ofiteri-ucraineni",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797708425644-tckcro61dyq.jpg",
+    "data": "2026-12-19T19:32:33Z"
+  },
+  {
+    "titlu": "Liverpool s-a impus pe teren propriu în fața celor de la Tottenham",
+    "rezumat": "Formația FC Liverpool a învins-o sâmbătă seară pe Tottenham Hotspur cu scorul de 2-1. Meciul a contat pentru etapa a 16-a din campionatul Angliei.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/premier-league-fc-liverpool-tottenham-2-1-1922402519342026122123070755",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23070755/1/premier-league-02.jpg?width=640",
+    "data": "2026-12-19T19:32:33Z"
+  },
+  {
+    "titlu": "Schimbări majore la FCSB: Gigi Becali anunță plecarea a șapte jucători",
+    "rezumat": "După remiza albă cu FC Botoșani din ultima etapă a anului, patronul FCSB a decis curățenia de iarnă în lot. Șapte fotbalisti vor fi lăsați să plece de la echipă.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/gigi-becali-a-anuntat-revolutia-la-fcsb-sapte-jucatori-out-dupa-ultimul-meci-al-anului.html",
+    "imagine": "https://www.sport.ro/img/2026/11/09/123916/becali.png?fm=jpg&q=80&fit=crop&crop=885%2C498%2C0%2C17&w=1280",
+    "data": "2026-12-19T19:32:33Z"
+  },
+  {
     "titlu": "Accident grav pe autostrada A1, în județul Timiș: 15 persoane implicate",
     "rezumat": "Un microbuz și un autoturism s-au ciocnit sâmbătă seară pe autostrada A1, în apropiere de Izvin. Șase adulți primesc îngrijiri medicale la fața locului, iar traficul este parțial blocat.",
     "sursa": "News.ro",
@@ -6244,59 +6298,5 @@
     "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt",
     "imagine": "https://techcrunch.com/wp-content/uploads/2026/10/55592280883_eb4cee0d80_k.jpg?resize=1200,800",
     "data": "2026-12-18T23:22:33Z"
-  },
-  {
-    "titlu": "Luigi Mangione a fost condamnat la 35 de ani de închisoare pentru uciderea directorului Brian Thompson",
-    "rezumat": "Instanța a pronunțat sentința după o ședință marcată de emoție, în care familia victimei și-a exprimat durerea, iar inculpatul și-a cerut scuze pentru asasinat.",
-    "sursa": "BBC News",
-    "regiune": "INT",
-    "link": "https://www.bbc.com/news/articles/ck1l00re22gyo",
-    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-    "data": "2026-12-18T23:22:33Z"
-  },
-  {
-    "titlu": "Performanțele Sequoia Capital depășesc mediul din piața de capital de risc",
-    "rezumat": "În industria de capital de risc, un fond de succes nu garantează obținerea unor rezultate similare pe viitor. Schimbarea administratorilor de fonduri rămâne o procedură extrem de dificilă.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2024/07/GettyImages-1957635505.jpg?resize=1200,675",
-    "data": "2026-12-18T23:12:40Z"
-  },
-  {
-    "titlu": "Statele Unite analizează o operațiune militară în Cuba",
-    "rezumat": "Autoritățile americane pregătesc la nivel înalt o potențială intervenție militară în Cuba. Situația generează noi tensiuni în regiune.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/sua-pregatesc-la-nivel-inalt-o-posibila-operatiune-militara-in-cuba",
-    "imagine": "https://www.ziarulnational.md/getimages/842x352x2/large/6b25af8e73266_cuba.webp",
-    "data": "2026-12-18T23:12:40Z"
-  },
-  {
-    "titlu": "Modul vocal avansat ChatGPT este disponibil și pe Windows",
-    "rezumat": "OpenAI a lansat modulul vocal pentru computere pe sistemul de operare Windows, după debutul anterior pe macOS. Funcționalitatea este oferită temporar și pentru anumite tipuri de abonamente ChatGPT.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
-    "data": "2026-12-18T23:12:40Z"
-  },
-  {
-    "titlu": "EFF cere Google dezactivarea globală a funcțiilor AI în căutări",
-    "rezumat": "Organizația pentru drepturi digitale EFF solicită Google să ofere utilizatorilor opțiunea de a dezactiva căutările bazate pe inteligență artificială. Totodată, grupul a lansat o extensie de browser care elimină automat rezumatele generate de AI de pe Google și Bing.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
-    "data": "2026-12-18T23:02:33Z"
-  },
-  {
-    "titlu": "O stație TV publică americană a pierdut accesul la 50 TB de date",
-    "rezumat": "Postul Nine PBS a rămas fără acces la o arhivă masivă de date după ce furnizorul său de servicii cloud a întrerupt brusc orice comunicare. Incidentul a determinat conducerea să tragă concluzii importante privind securitatea datelor.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981.jpg",
-    "data": "2026-12-18T23:02:33Z"
   }
 ]
