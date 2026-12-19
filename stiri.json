@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Liderii din securitatea cibernetică trag un semnal de alarmă privind atacurile bazate pe AI",
+    "rezumat": "Creșterea masivă a atacurilor cibernetice susținute de inteligența artificială provoacă panică în rândul experților în securitate. Mulți specialiști avertizează că cele mai dificile provocări abia urmează să apară.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
+    "data": "2026-12-19T04:52:40Z"
+  },
+  {
+    "titlu": "Companiile aeriene folosesc inteligența artificială pentru a crește prețurile biletelor",
+    "rezumat": "Operatorii aerieni utilizează algoritmi bazați pe AI pentru a maximiza încasările, stârnind îngrijorări majore legate de confidențialitatea datelor personale și corectitudinea tarifelor.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/companiile-aeriene-folosesc-inteligenta-artificiala-pentru-a-majora-veniturile-din-bilete-amplificand-temerile-privind-preturile-si-utilizarea-datelor-personale-1922404919002026120623067664",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23067664/1/avion-zbor-shutterstock.jpg?width=640",
+    "data": "2026-12-19T04:52:40Z"
+  },
+  {
     "titlu": "Jarosław Kaczyński cere reforma profundă a Uniunii Europene",
     "rezumat": "Fostul premier polonez Jarosław Kaczyński susține într-un articol că UE trebuie să renunțe la centralizarea excesivă pentru a evita declinul. El pledează pentru o revenire la o uniune bazată pe state suverane.",
     "sursa": "News.ro",
@@ -6279,24 +6297,6 @@
     "regiune": "MD",
     "link": "https://www.ziarulnational.md/trei-morti-si-opt-raniti-intrun-atac-asupra-unui-minibuz-la-lugansk-afirma-liderul-prorus",
     "imagine": "https://www.ziarulnational.md/getimages/1200x675x2/large/6b2506dd75544_title_card.webp",
-    "data": "2026-12-18T11:12:30Z"
-  },
-  {
-    "titlu": "Republica Moldova a deschis ultimele clustere de negociere cu UE",
-    "rezumat": "Autoritățile de la Chișinău au lansat oficial negocierile pentru clusterele „Agenda verde” și „Resurse și agricultură”. Evenimentul a avut loc la Bruxelles, marcând un pas decisiv în parcursul european al țării.",
-    "sursa": "Diez.md",
-    "regiune": "MD",
-    "link": "https://diez.md/2026/12/18/moldova-a-deschis-oficial-negocierile-de-aderare-la-ue-pentru-clusterele-4-si-5-ce-beneficii-vor-aduce-cetatenilor-si-companiilor",
-    "imagine": "https://diez.md/wp-content/uploads/2026/07/UE-Moldova.jpg",
-    "data": "2026-12-18T11:12:30Z"
-  },
-  {
-    "titlu": "Zinaida Popa cere consilierilor PAS demisionari să predea mandatele",
-    "rezumat": "Președinta fracțiunii PAS din Consiliul Municipal Chișinău le-a cerut celor doi consilieri care au părăsit partidul să renunțe la mandatele obținute pe lista formațiunii.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/video-sa-vina-colegii-de-pe-lista-zinaida-popa-le-cere-consilierilor-plecati-din-pas-sa-renunte-la-mandate",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/PAS.png",
     "data": "2026-12-18T11:12:30Z"
   }
 ]
