@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Portalul Bursa.ro oferă știri economice și financiare în timp real",
+    "rezumat": "Publicația furnizează informații de primă mână din economie, finanțe, politică și alte domenii de interes general. Platforma asigură actualizări constante și o revistă a presei pentru cititori.",
+    "sursa": "Bursa.ro",
+    "regiune": "RO",
+    "link": "https://www.bursa.ro/ziar-prima-pagina/2026",
+    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
+    "data": "2026-12-19T14:12:44Z"
+  },
+  {
+    "titlu": "Vremea se încălzește treptat: maximele vor urca până la 12 grade",
+    "rezumat": "Meteorologii anunță o creștere treptată a temperaturilor, care vor ajunge până la 12 grade Celsius până luni. În următoarele zile nu sunt așteptate precipitații semnificative, dar va apărea ceață izolat.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/vremea-se-incalzeste-treptat-pana-luni-maximele-vor-ajunge-la-12-grade",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797689146160-1qy51im8y98.jpg",
+    "data": "2026-12-19T14:12:44Z"
+  },
+  {
+    "titlu": "Atacuri cibernetice rusești asupra infrastructurii energetice occidentale",
+    "rezumat": "O unitate cibernetică a serviciilor secrete rusești a trecut de la spionaj la atacuri distructive împotriva infrastructurii energetice din Occident. Informația a fost publicată recent de presa internațională.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/o-unitate-cibernetica-a-kremlinului-este-implicata-in-atacuri-distructive-asupra-infrastructurii-energetice-occidentale-4087687",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE5JTJGMzEzNjcyNl8zMTM2/NzI2X1JhemJvaS1oaWJyaWRfLUltYWdp/bmUtY3UtY2FyYWN0ZXItaWx1c3RyYXRp/dl8tRm90by1Qcm9maW1lZGlhLmpwZyZ3/PTEyMDAmaD02MzAmemM9MSZoYXNoPWJm/ZWYyMjUyZTY5MmZiMDMxOGRjMzAwOWNhYWQyOTI3.thumb.jpg",
+    "data": "2026-12-19T14:12:44Z"
+  },
+  {
+    "titlu": "Experiment insolit: un agent AI ar fi obținut o diplomă universitară",
+    "rezumat": "Un bărbat susține că a reușit să obțină o diplomă universitară cu ajutorul unui agent de inteligență artificială, fără a depune efortul de învățare. Cazul scoate în evidență vulnerabilitățile actualului sistem educațional.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/agent-de-inteligenta-artificiala-diploma-universitara-21095054",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/ai-promovare-facultate-jpg.jpeg",
+    "data": "2026-12-19T14:12:44Z"
+  },
+  {
+    "titlu": "Parcul Național Făgăraș: oportunități economice și temeri locale",
+    "rezumat": "Proiectul noului parc național stârnește dezbateri aprinse între promisiunile de dezvoltare economică a zonei și îngrijorările exprimate de comunitățile locale. Inițiativa aduce în discuție echilibrul dintre protecția mediului și interesele economice regionale.",
+    "sursa": "Green Report",
+    "regiune": "RO",
+    "link": "https://green-report.ro/parcul-national-fagaras-intre-promisiunea-prosperitatii-si-temerile-comunitatilor-locale",
+    "imagine": "https://green-report.ro/wp-content/uploads/2026/07/Dezbatere-Fagaras-Fest-ok.jpg",
+    "data": "2026-12-19T14:12:44Z"
+  },
+  {
+    "titlu": "Noi descoperiri majore revitalizează fizica matematică și teoria cuantică",
+    "rezumat": "Două progrese remarcabile au revigorat un domeniu uitat al fizicii matematice, deschizând noi perspective de cercetare. Oamenii de știință sunt nevoiți să-și reinventeze metodele de lucru pentru a ține pasul cu aceste schimbări.",
+    "sursa": "Quanta Magazine",
+    "regiune": "INT",
+    "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209",
+    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Social.jpg",
+    "data": "2026-12-19T14:12:44Z"
+  },
+  {
+    "titlu": "Topul celor mai bune baterii externe testate de experți",
+    "rezumat": "Specialiștii au testat o serie de acumulatoare externe, de la modele capabile să alimenteze laptopuri ore întregi până la dispozitive cu încărcare ultra-rapidă. Aceste accesorii devin esențiale pentru utilizatorii aflați mereu în mișcare.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/article/best-power-banks",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/img-8229_38aa61.jpg",
+    "data": "2026-12-19T14:12:44Z"
+  },
+  {
+    "titlu": "Noile reguli din California privind transparența AI ar putea combate deepfake-urile",
+    "rezumat": "După un început dificil al etichetării conținutului generat de inteligența artificială, autoritățile pregătesc măsuri mai stricte de marcare digitală. Aceste reglementări își propun să limiteze răspândirea materialelor falsificate în următorii ani.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/california-deepfake-law",
+    "imagine": "https://spectrum.ieee.org/media-library/image.png?id=68899479&width=1200&height=600&coordinates=0%2C143%2C0%2C144",
+    "data": "2026-12-19T14:12:44Z"
+  },
+  {
+    "titlu": "Conflict de interese în acreditarea cursurilor pentru fizioterapeuți",
+    "rezumat": "Președintele comisiei de acreditare este acuzat de un grav conflict de interese, avizând cursuri vândute chiar de propria soție. Un specialist care a criticat public această situație s-a trezit suspendat din activitate.",
+    "sursa": "Context.ro",
+    "regiune": "RO",
+    "link": "https://context.ro/afacerile-familiei-presedintelui-comisiei-care-acrediteaza-furnizorii-de-cursuri-pentru-fizioterapeuti-sotia-vinde-cursuri-el-avizeaza-fizioterapeutul-care-a-criticat-public-situatia-a-fost-su",
+    "imagine": "https://context.ro/wp-content/uploads/2026/12/cover.png",
+    "data": "2026-12-19T14:12:44Z"
+  },
+  {
     "titlu": "Soluții noi pentru facilitarea adoptării mașinilor electrice",
     "rezumat": "Compania Splitvolt investește în noi tehnologii menite să simplifice procesul prin care șoferii trec la vehiculele electrice. Inițiativa vine ca răspuns la nevoile actuale ale pieței auto.",
     "sursa": "CleanTechnica",
@@ -6217,86 +6298,5 @@
     "link": "https://www.sport.ro/liga-1/costel-pantilimon-nu-s-a-ferit-de-cuvinte-fcsb-e-un-club-atipic.html",
     "imagine": "https://www.sport.ro/img/2026/12/18/174544/vlcsnap-2026-12-18-19h20m11s529.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
     "data": "2026-12-18T17:52:29Z"
-  },
-  {
-    "titlu": "Campanie caritabilă Ars Technica: Donații pentru premii",
-    "rezumat": "Publicația Ars Technica organizează strângerea anuală de fonduri pentru cauze caritabile. Până acum, campania a reușit să colecteze aproape 9.000 de dolari în doar câteva zile.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity.jpg",
-    "data": "2026-12-18T17:52:29Z"
-  },
-  {
-    "titlu": "Londra introduce recunoașterea facială în zonele turistice",
-    "rezumat": "Poliția Metropolitană a instalat camere cu inteligență artificială în cartierul West End din Londra. Dispozitivele vor monitoriza fluxul de trecători din Leicester Square și Villiers Street.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/camere-cu-inteligenta-artificiala-instalate-in-centrul-londrei-cum-vor-fi-monitorizati-trecatorii",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/london.jpg",
-    "data": "2026-12-18T17:52:29Z"
-  },
-  {
-    "titlu": "Hațegan și Colțescu, pe lista observatorilor internaționali de arbitri",
-    "rezumat": "Comitetul Executiv al FRF a validat noua listă a observatorilor de arbitri pentru competițiile UEFA și FIFA. Propunerea a fost înaintată de Comisia Centrală a Arbitrilor.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/hategan-si-coltescu-pe-lista-observatorilor-internationali-de-arbitri-propusi-pentru-competitiile-uefa-si-fifa-1922411718392026121923067323",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23067323/1/ovidiu-hategan-sebastian-coltescu-frf.jpg?width=640",
-    "data": "2026-12-18T17:52:29Z"
-  },
-  {
-    "titlu": "OMS avertizează asupra crizei Ebola din Congo",
-    "rezumat": "Șeful Organizației Mondiale a Sănătății cere încetarea conflictelor care blochează lupta împotriva epidemiei de Ebola. Atacurile asupra centrelor medicale au dus la pierderea a peste 6.600 de vieți.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T100055Z_1709023852_RC23HLAQGH63_RTRMADP_3_YEAR-END-2026-PHOTOS-STORIES-1796995688.jpg?resize=1920%2C1440",
-    "data": "2026-12-18T17:52:29Z"
-  },
-  {
-    "titlu": "Marea Britanie, sub asediul atacurilor cibernetice susținute de IA",
-    "rezumat": "Regatul Unit raportează peste 100 de atacuri cibernetice săptămânal. Evoluția inteligenței artificiale facilitează tentativele hackerilor de a sustrage date personale.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/marea-britanie-tinta-a-peste-100-de-atacuri-cibernetice-pe-saptamana-hackerii-ajutati-de-progresele-in-domeniul-ia.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/11/083403/gettyimages-hacker.jpg?fm=jpg&q=80&fit=crop&crop=592%2C334%2C0%2C25&watermark=og&w=1280",
-    "data": "2026-12-18T17:52:29Z"
-  },
-  {
-    "titlu": "Alertă pe Marea Neagră: Navă în dificultate lângă Sulina",
-    "rezumat": "O navă sub pavilion Togo a transmis un apel de urgență în apropiere de Sulina. Echipajele ARSVOM au fost trimise la fața locului pentru o misiune de salvare.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/alerta-maritima-sulina-nava-apel-de-urgenta-21094618",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/2074834.jpg",
-    "data": "2026-12-18T17:52:29Z"
-  },
-  {
-    "titlu": "Guvernul irakian preia controlul într-un fief al unei miliții pro-iraniene",
-    "rezumat": "Premierul irakian a intensificat măsurile împotriva grupărilor armate pentru a consolida autoritatea statului. Acesta a vizat un fost bastion al miliției Kataib Hezbollah.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b252c5a1ad0-1797598298.jpg?resize=1920%2C1440",
-    "data": "2026-12-18T17:42:39Z"
-  },
-  {
-    "titlu": "Companiile din Republica Moldova riscă blocarea conturilor dacă nu își actualizează datele",
-    "rezumat": "Firmele care nu își actualizează informațiile de identificare la bănci riscă să nu mai poată efectua transferuri. Măsurile fac parte din normele BNM pentru prevenirea spălării banilor.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/companiile-din-moldova-obligate-sa-si-actualizeze-datele-la-banci-ce-prevede-regulamentul-bnm",
-    "imagine": "https://realitatea.md/wp-content/uploads/2024/04/afacere-antreprenoriat.png",
-    "data": "2026-12-18T17:42:39Z"
-  },
-  {
-    "titlu": "Procurorii Gigi Ștefan și Teodor Niță, puși sub control judiciar",
-    "rezumat": "Înalta Curte de Casație și Justiție a decis înlocuirea arestului la domiciliu cu controlul judiciar pentru cei doi magistrați. Aceștia sunt judecați pentru fapte de corupție.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/justitie/procurorii-gigi-stefan-si-teodor-nita-scapa-de-arestul-la-domiciliu-iccj-a-decis-sa-fie-plasati-sub-control-judiciar-4086975",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNSUyRjE1JTJGMjczMjg3OV8yNzMy/ODc5X3Byb2N1cm9yaS5qcGcmdz0xMjAw/Jmg9NjMwJnpjPTEmaGFzaD04NTY2NGY2/NjMxZjRiMGY2NTI0MDZiMGRmZGE0MzI1NQ==.thumb.jpg",
-    "data": "2026-12-18T17:42:39Z"
   }
 ]
