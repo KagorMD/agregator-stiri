@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Moscova acuză Ucraina de escaladarea tensiunilor în Marea Neagră",
+    "rezumat": "Ministerul de Externe al Rusiei a acuzat Ucraina că folosește coridorul destinat cerealelor pentru transporturi militare. Moscova susține că această situație agravează considerabil tensiunile din Marea Neagră.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/rusia-acuza-ucraina-de-escaladarea-in-marea-neagra",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797679776238-r0op23aqn1e.jpg",
+    "data": "2026-12-19T11:32:15Z"
+  },
+  {
+    "titlu": "Rusia dă vina pe Ucraina după incidentele navale din Marea Neagră",
+    "rezumat": "Moscova a acuzat Ucraina pentru situația din Marea Neagră, în urma unor incidente în care mai multe nave au fost lovite în apropierea României. Autoritățile române au confirmat că dronele implicate erau de origine rusă.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/international/ucraina-e-de-vina-ce-a-sustinut-rusia-inainte-ca-nicusor-dan-sa-iasa-si-sa-spuna-ale-cui-erau-dronele-care-au-lovit-ieri-pe-marea-neagra---2774537.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/19/1797679482-700e25e6-e8ff-4cf6-a1e1-4ecd13f71c73.webp",
+    "data": "2026-12-19T11:32:15Z"
+  },
+  {
+    "titlu": "„Avengers: Doomsday” stabilește un nou record istoric în box office",
+    "rezumat": "Cea mai recentă producție a studiourilor Marvel a spulberat așteptările în cinemateci. Filmul a înregistrat cel mai profitabil debut din istoria industriei cinematografice.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/muzica-si-filme/avengers-doomsday-rescrie-istoria-box-office-ului-record-de-incasari-din-avanpremiere-19291750",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/09/avengers-doomsday.jpg",
+    "data": "2026-12-19T11:32:15Z"
+  },
+  {
+    "titlu": "Fenomenul spectaculos prin care ciupercările luminează lemnul în descompunere",
+    "rezumat": "Cunoscut încă din antichitate sub denumirea de „foxfire”, fenomenul de bioluminiscență produs de anumite ciuperci continuă să uimească. Acest proces natural transformă lemnul mort într-un adevărat spectacol vizual nocturn.",
+    "sursa": "Știință & Tehnică",
+    "regiune": "RO",
+    "link": "https://stiintasitehnica.com/cum-ciupercile-transforma-lemnul-in-bijuterii-luminoase",
+    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/bioluminwood-1152x648-1.jpg",
+    "data": "2026-12-19T11:32:15Z"
+  },
+  {
+    "titlu": "Testamentul lui Warren Buffett a stârnit controverse în mediul online",
+    "rezumat": "Ultima dorință a miliardarului Warren Buffett a fost aspru criticată de public, fiind considerată risipitoare și greșit orientată. Elon Musk a descris public decizia investitorului drept una alarmantă.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/warren-buffett-will-wealth-family-inheritance-estate-musk-berkshire-stock-2026-12",
+    "imagine": "https://i.insider.com/6b25465f666adb1ee15a3d7f?width=1200&format=jpeg",
+    "data": "2026-12-19T11:32:15Z"
+  },
+  {
+    "titlu": "Mesaj RO-Alert emis pentru nordul și estul județului Tulcea",
+    "rezumat": "Locuitorii din nordul și estul județului Tulcea au primit sâmbătă avertizări prin sistemul RO-Alert. Inspectoratul General pentru Situații de Urgență a acționat în urma unei notificări primite de la Armată.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/mesaj-ro-alert-transmis-pentru-nordul-si-estul-judetului-tulcea-23862925",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/drona-scaled.jpg",
+    "data": "2026-12-19T11:32:15Z"
+  },
+  {
+    "titlu": "Republica Moldova a achiziționat masiv energie electrică din România",
+    "rezumat": "În perioada stării de urgență, Republica Moldova și-a acoperit o mare parte din necesarul energetic prin intermediul bursei din România. Aproape 30% din energia cumpărată de Energocom a provenit de pe piața românească.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/moldova-a-cumparat-energie-de-137-de-milioane-de-euro-in-doua-luni-aproape-30-de-pe-bursa-din-romania",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/07/energie-5.jpg",
+    "data": "2026-12-19T11:32:15Z"
+  },
+  {
+    "titlu": "Marius Șumudică, dorit insistent de un patron din SuperLiga",
+    "rezumat": "Tehnicianul Marius Șumudică se află pe lista de dorințe a unui club important din prima ligă a României. Patronul formației respective a încercat să obțină semnătura antrenorului.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-intern/marius-sumudica-dorit-de-patronul-din-superliga.html",
+    "imagine": "https://www.sport.ro/img/2026/11/10/061800/digi-1-sumudica.jpg?fm=jpg&q=80&fit=crop&crop=1400%2C788%2C0%2C0&w=1280",
+    "data": "2026-12-19T11:32:15Z"
+  },
+  {
+    "titlu": "Real Madrid va plăti milioane către Manchester United pentru transferul lui JJ Gabriel",
+    "rezumat": "Tânărul jucător JJ Gabriel este gata să se alăture echipei Real Madrid începând din luna ianuarie. Pentru a facilita mutarea fotbalistului în vârstă de 16 ani, clubul spanyol va achita o despăgubire considerabilă grupării engleze.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/real-madrid-ar-urma-sa-plateasca-o-despagubire-de-cateva-milioane-catre-manchester-united-pentru-transferul-lui-jj-gabriel-1922401119042026121323069385",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23069385/1/gabriel.jpg?width=640",
+    "data": "2026-12-19T11:32:15Z"
+  },
+  {
+    "titlu": "Ghid complet pentru sesiunea de examene de bacalaureat 2026",
+    "rezumat": "Examenele de bacalaureat din sesiunea de bază a anului 2026 vor începe în mod regulat la ora 9:00. Elevii au la dispoziție detalii clare privind orarul probelor și regulile stabilite pentru centrele de examen.",
+    "sursa": "Diez.md",
+    "regiune": "MD",
+    "link": "https://diez.md/tot-ce-trebuie-sa-stii-despre-bac",
+    "imagine": "https://diez.md/wp-content/uploads/2026/04/bac.jpg",
+    "data": "2026-12-19T11:32:15Z"
+  },
+  {
     "titlu": "Dmitri Chiseev este noul președinte al Adunării Populare din Găgăuzia",
     "rezumat": "Deputatul independent Dmitri Chiseev a fost ales în funcția de președinte al Adunării Populare a Găgăuziei. Ședința de constituire a fost precedată de o alertă cu bombă la Comrat.",
     "sursa": "Jurnal.md",
@@ -6208,95 +6298,5 @@
     "link": "https://unimedia.info/ro/news/47a2520a7eb6b83f/moldovenii-pot-calatori-fara-viza-intr-o-provincie-din-china-cat-pot-sta-si-ce-conditii-trebuie-sa-respecte.html",
     "imagine": "https://media.unimedia.info/unimedia/2026121811128/c913ee74169486e038fd046857cb0005f200fc7d2e1715800e009d1a828bcd8d.png",
     "data": "2026-12-18T15:22:17Z"
-  },
-  {
-    "titlu": "Situația echipei FCSB în clasamentul Superligii României",
-    "rezumat": "Gruparea roș-albastră se află în prezent pe locul al șaselea în clasamentul Superligii României. Echipa patronată de Gigi Becali a acumulat 31 de puncte până în acest moment.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/lovitura-peste-lovitura-la-fcsb-pierdere-uriasa-pentru-gigi-becali.html",
-    "imagine": "https://www.sport.ro/img/2026/07/30/150043/prezentarea-noului-echipament-al-fcsb-12072023.webp?fm=jpg&q=80&fit=crop&crop=1280%2C720%2C0%2C0&w=1280",
-    "data": "2026-12-18T15:22:17Z"
-  },
-  {
-    "titlu": "Robert Fico acuză unii politicieni din UE și Ucraina că se opun păcii",
-    "rezumat": "Premierul slovac Robert Fico susține, în acord cu poziția președintelui american Donald Trump, că cetățenii ucraineni își doresc pacea, spre deosebire de anumiți politicieni din Ucraina și Uniunea Europeană. Acesta a criticat lipsa de deschidere a autorităților pentru încheierea unui acord.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/cetatenii-ucraineni-isi-doresc-pacea-dar-din-pacate-nu-si-o-parte-dintre-politicienii-ucraineni-si-din-ue-sustine-prim-ministrul-slovac-robert-fico_1006508.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/02/Robert-Fico.jpg",
-    "data": "2026-12-18T15:22:17Z"
-  },
-  {
-    "titlu": "Atenție la poleiul invizibil de pe poduri și viaducte în sezonul rece",
-    "rezumat": "Șoferii sunt avertizați că podurile și viaductele pot îngheța înaintea restului drumului, chiar și la temperaturi pozitive ale aerului. Riscul de polei impune prudență sporită pe autostrăzi, inclusiv pe tronsoanele nou-deschise.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/pericolul-invizibil-de-pe-autostrazi-chiar-si-la-2580257.html",
-    "imagine": "https://cdn.adh.reperio.news/image-3/3d161b96-961f-4efb-91dc-bb814179e3b7/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0.344%252C1%252C0.458",
-    "data": "2026-12-18T15:22:17Z"
-  },
-  {
-    "titlu": "Accident rutier grav pe DN 24, în județul Vaslui",
-    "rezumat": "O persoană și-a pierdut viața, iar alte câteva au avut nevoie de îngrijiri medicale în urma unui accident produs pe DN 24, în localitatea Sălcioara. Traficul rutier în zonă a fost complet blocat pentru intervenție și cercetări.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/accident-mortal-in-judetul-vaslui-21094439",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/zona-cu-victima.jpg",
-    "data": "2026-12-18T15:22:17Z"
-  },
-  {
-    "titlu": "Republica Moldova a lansat negocierile cu UE pe agricultură și dezvoltare rurală",
-    "rezumat": "Republica Moldova a început oficial negocierile de aderare cu Uniunea Europeană pe un nou capitol esențial, cel dedicat agriculturii și dezvoltării rurale. Procesul vizează alinierea standardelor naționale la normele comunitare.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/republica-moldova-a-deschis-negocierile-cu-ue-pentru-agricultura-si-dezvoltare-rurala",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x1500x2/large/6b253ff2b65be_Card_v4__E2_80_93_verde_MAIA__281_29.webp",
-    "data": "2026-12-18T15:22:17Z"
-  },
-  {
-    "titlu": "Fonduri UE de 314 milioane de euro direcționate către gaze",
-    "rezumat": "Organizația Bankwatch Network semnalează că fondurile europene direcționate către proiectele de gaze fosile scot în evidență deficiențe în normele de eligibilitate ale sistemului. Această alocare vine în contradicție cu obiectivele mai largi asumate de Uniunea Europeană privind decarbonizarea.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/18/eu-climate-fund-sends-314-million-to-gas-and-biomass-projects-despite-green-investment-pus",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/07/08/1200x675_cmsv2_4d552afc-ada3-5581-b059-73815c9194c0-10040708.jpg",
-    "data": "2026-12-18T15:12:20Z"
-  },
-  {
-    "titlu": "Un nou tronson din Autostrada A3 a fost deschis circulației",
-    "rezumat": "Șoferii pot circula pe o nouă secțiune a Autostrăzii A3, situată între nodurile rutiere Nădășelu și Zimbor. Tronsonul are o lungime de aproximativ 29 de kilometri și a fost dat în folosință vineri după-amiază.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/noul-tronson-din-autostrada-a3-intre-nadaselu-si-zimbor-a-fost-deschis-circulatiei-23862515",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/images/1/4727/19969855/1-autostrada-a3.jpg",
-    "data": "2026-12-18T15:12:20Z"
-  },
-  {
-    "titlu": "O nouă țară europeană va interzice rețelele sociale pentru minori",
-    "rezumat": "Guvernul a anunțat că pregătește o interdicție privind accesul minorilor sub 16 ani la rețelele de socializare, jocuri video și aplicații de mesagerie. Măsura va intra în vigoare începând cu data de 1 iulie 2027.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/inca-o-tara-din-europa-va-interzice-retelele-sociale-pentru-copiii-sub-16-ani-incepand-din-2027-4086791",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYwNCUyRjMwJTJGMTk2NDk3NV8xOTY0/OTc1X2NvcGlsLWN1LXRlbGVmb24tbW9i/aWxhLXNtYXJ0cGhvbmUtZ2V0dHlpbWFn/ZXMuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9ZjFjZmQ4OTdmY2JhNzU0YjA5NjdjMjMzN2ZkZGRlYTM=.thumb.jpg",
-    "data": "2026-12-18T15:12:20Z"
-  },
-  {
-    "titlu": "Veaceslav Platon riscă 12 ani de închisoare în dosarul cardului fals",
-    "rezumat": "Veaceslav Platon riscă o pedeapsă de 12 ani de închisoare în dosarul care vizează utilizarea unui card fals. Inculpatul a oferit o primă reacție publică în legătură cu această situație juridică.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/18/veaceslav-platon-risca-12-ani-de-inchisoare-in-dosarul-cardului-fals-prima-reactie-a-inculpatului/314732",
-    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F18%2F8373c223-8499-42fd-83bf-70f59e5e8e0d_Emilia-2026-12-18T165748.663.webp&width=1200&height=630",
-    "data": "2026-12-18T15:12:20Z"
-  },
-  {
-    "titlu": "Intervenție de urgență în Marea Neagră după un incendiu pe navă",
-    "rezumat": "Autoritățile navale au intervenit de urgență în Marea Neagră, în zona Bara Sulina, în urma unui incendiu izbucnit la bordul unei nave. Potrivit unor surse străine, nava ar fi fost lovită de o dronă, iar comandantul turc este dat dispărut.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/eveniment/update-interventie-urgenta-marea-neagra-dupa-incendiu-izbucnit-bordul-unei-nave-aflate-zona-bara-sulina-comandantul-navei-cetatean-turc-dat-disparut-nava-ar-lovita-drona-foto-video-1922403418002026121423066503",
-    "imagine": "https://i0.1616.ro/media/2/2701/33631/23066503/2/whatsapp-image-2026-12-18-at-16-30-36.jpg?width=640",
-    "data": "2026-12-18T15:12:20Z"
   }
 ]
