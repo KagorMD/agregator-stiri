@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Cutremur cu magnitudinea 3,8 produs în județul Vaslui",
+    "rezumat": "Un seism cu magnitudinea 3,8 a avut loc sâmbătă dimineață în județul Vaslui. Anunțul a fost făcut de Institutul Național de Cercetare-Dezvoltare pentru Fizica Pământului.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/cutremur-intr-o-zona-neobisnuita-din-romania-ce-magnitudine-a-avut-seismul-21094812",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/08/cutremur.jpg",
+    "data": "2026-12-19T08:53:07Z"
+  },
+  {
+    "titlu": "Fonduri de 780 de milioane de lei pentru iluminatul public",
+    "rezumat": "Administrația Fondului pentru Mediu lansează o nouă sesiune de finanțare destinată modernizării iluminatului public. Primăriile și consiliile județene pot depune proiecte începând din 23 decembrie.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/marea-iluminare-afm-pune-la-dispozitia-primariilor-780-de-milioane-de-lei-pentru-iluminatul-public-cand-incep-inscrierile-si-cati-bani-se-pot-primi_1006645.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/08/Stalp-iluminat.png",
+    "data": "2026-12-19T08:53:07Z"
+  },
+  {
+    "titlu": "Trafic îngreunat din cauza cetții pe mai multe autostrăzi",
+    "rezumat": "Ceața densă afectează circulația rutieră pe patru autostrăzi și pe Valea Prahovei. Mai multe județe din estul și nord-estul țării se află sub avertizări meteo.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/meteo/ceata-ingreuneaza-circulatia-pe-patru-autostrazi-2580376.html",
+    "imagine": "https://cdn.adh.reperio.news/image-f/f782693a-9740-40f4-be16-89b2c360d792/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-19T08:53:07Z"
+  },
+  {
+    "titlu": "Atac cibernetic major: datele a mii de angajați Deloitte, compromise",
+    "rezumat": "Compania de consultanță Deloitte a fost ținta unui atac cibernetic de amploare. Incidentul a dus la compromiterea datelor a sute de mii de angajați.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/securitate-informatica/compania-deloitte-vizata-de-un-atac-cibernetic-major-datele-a-sute-de-mii-de-angajati-au-fost-compromise-19291744",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/04/atac-informatic-hacker_dms.jpg",
+    "data": "2026-12-19T08:53:07Z"
+  },
+  {
+    "titlu": "Deținut condamnat pentru furt, evadat din Penitenciarul Cricova",
+    "rezumat": "Un bărbat de 44 de ani a evadat din Penitenciarul Cricova, unde își ispășea pedeapsa pentru furt. Poliția a mobilizat efective pentru localizarea acestuia și cere sprijinul cetățenilor.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/10b37b4202fb9964/alerta-in-capitala-un-barbat-condamnat-pentru-furt-a-evadat-din-penitenciarul-cricova-politia-cere-ajutorul-cetatenilor.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261219101248/ee131256-2d3c-4985-ac03-ff66e39c06f0.png",
+    "data": "2026-12-19T08:53:07Z"
+  },
+  {
+    "titlu": "Ghid complet pentru un stil de viață sănătos și nutriție",
+    "rezumat": "Specialiștii oferă recomandări practice pentru o viață sănătoasă, bazate pe nutriție echilibrată și sport. Materialul include sfaturi medicale, prevenirea bolilor și rețete sănătoase.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/magazin/stil-de-viata",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
+    "data": "2026-12-19T08:53:07Z"
+  },
+  {
     "titlu": "Cutremur cu magnitudinea de 3,8 produs în județul Vaslui",
     "rezumat": "Un seism slab, cu magnitudinea de 3,8, s-a produs sâmbătă dimineață în județul Vaslui. Potrivit Institutului pentru Fizica Pământului, cutremurul a avut loc la ora 8:13.",
     "sursa": "Știrile ProTV",
@@ -6243,60 +6297,6 @@
     "regiune": "MD",
     "link": "https://protv.md/actualitate/fostul-judecator-alexei-panis-in-vizorul-ani-peste-500-000-de-lei-nejustificati-doc---2774470.html",
     "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/18/1797598953-de9ac057-96dc-48b4-8d16-d1ac06f53a5d.webp",
-    "data": "2026-12-18T13:22:56Z"
-  },
-  {
-    "titlu": "Republica Moldova a deschis ultimele clustere de negociere cu UE",
-    "rezumat": "Președinta Maia Sandu a salutat deschiderea negocierilor pe ultimele grupuri de capitole de aderare la Uniunea Europeană. Aceasta a mulțumit funcționarilor și a cerut continuarea eforturilor pentru integrare.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/5e4050a616ef0bbf/moldova-a-deschis-ultimele-doua-clustere-de-negociere-cu-ue-mesajul-transmis-de-maia-sandu.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261218151216/073a32c8a80880a458fda2662533d14afe1ef4912d56482597c47ef3d3ae147b.png",
-    "data": "2026-12-18T13:22:56Z"
-  },
-  {
-    "titlu": "Zeci de mii de speciei de animale, confiscate într-o operațiune globală",
-    "rezumat": "O acțiune internațională de amploare desfășurată în 139 de țări s-a soldat cu recuperarea a peste 60.000 de exemplare din faună. Operațiunea vizează combaterea traficului ilegal cu specii protejate.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/2026/12/more-than-60000-wildlife-specimens-seized-in-annual-global-operation-involving-139-countries",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18110816/Thunder_2026_Bush-Baby_UK-Border-Force.jpeg",
-    "data": "2026-12-18T13:22:56Z"
-  },
-  {
-    "titlu": "Kremlinul ar sonda populația privind utilizarea armei nucleare",
-    "rezumat": "Un institut sociologic din Rusia ar fi distribuit un chestionar confidențial pentru a măsura opinia publică legată de un atac nuclear în Ucraina. Informația a fost dezvăluită recent de publicația The Moscow Times.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/kremlinul-inceput-sondeze-populatia-privire-folosirea-armei-nucleare-impotriva-ucrainei-dezvaluie-the-moscow-times-publica-capturi-ecran-chestionar-confidential-aplicat-institutul-public-vtsiom-unui-1922401318072026121523066542",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23066542/1/putin-submarin-afp.jpg?width=640",
-    "data": "2026-12-18T13:22:56Z"
-  },
-  {
-    "titlu": "PAS le cere demisia a doi consilieri municipali din Chișinău",
-    "rezumat": "Partidul Acțiune și Solidaritate a cerut celor doi aleși locali care au părăsit formațiunea să renunțe la mandatele de consilieri municipali. Solicitarea vine în urma retragerii sprijinului politic.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/pas-solicita-ca-doi-consilieri-municipali-din-chisinau-care-au-parasit-partidul-sa-si-depuna-mandatele",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797598993860-5x3d0wa2wel.jpeg",
-    "data": "2026-12-18T13:22:56Z"
-  },
-  {
-    "titlu": "Incendiu la bordul unei nave comerciale în Marea Neagră",
-    "rezumat": "O navă aflată în apele teritoriale românești, în zona orașului Tulcea, a fost cuprinsă de flăcări. Autoritățile au intervenit de urgență pentru a gestiona situația de criză.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/eveniment/alerta-in-marea-neagra-incendiu-la-bordul-unei-nave-in-apele-romanesti-langa-tulcea-cauza-necunoscuta-676090.html",
-    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/18/nMbhxLvIL7p_3O.jpg",
-    "data": "2026-12-18T13:22:56Z"
-  },
-  {
-    "titlu": "Ministerul Muncii propune salariul minim de 4.600 de lei din iulie 2027",
-    "rezumat": "Ministerul Muncii a lansat în dezbatere publică un proiect de hotărâre privind creșterea salariului minim brut pe economie. Măsura ar urma să intre în vigoare la jumătatea anului 2027.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/proiectul-privind-majorarea-salariului-minim-brut-la-4600-de-lei-de-la-1-iulie-2027-pus-in-consultare-publica-de-ministerul-muncii",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2023/02/ilona-andrei-G4-bani-lei-salariu-FB1A7670.jpeg",
     "data": "2026-12-18T13:22:56Z"
   }
 ]
