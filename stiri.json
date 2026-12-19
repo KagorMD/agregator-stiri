@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Mike Waltz despre o posibilă intervenție a SUA în Cuba",
+    "rezumat": "Întrebat despre o eventuală operațiune militară americană în Cuba, oficialul american a evitat un răspuns ferm. Administrația analizează cu prudență situația și evoluțiile din insulă.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela",
+    "imagine": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/b8b95efa-cb98-4d0a-840b-2d7e4b678b3c/thumbnail/1200x630/bc3af006cae736b510921bf613e078c8/screenshot-2026-12-18-at-10-27-06-pm.png",
+    "data": "2026-12-19T03:42:29Z"
+  },
+  {
+    "titlu": "Nvidia impune reguli stricte pentru a bloca accesul Chinei la cipuri",
+    "rezumat": "Gigantul tehnologic cere furnizorilor de cloud să verifice și clienții indirecți. Măsura are rolul de a preveni eludarea sancțiunilor americane privind exportul de cipuri avansate.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/nvidia-inaspreste-controalele-asupra-clientilor-furnizorilor-de-servicii-cloud-pentru-a-impiedica-accesul-chinei-la-cipurile-sale-avansate-1922403719002026120523067628",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23067628/1/nvidia-afp.jpg?width=640",
+    "data": "2026-12-19T03:42:29Z"
+  },
+  {
+    "titlu": "Pericolele consumului de alcool la vârste fragede",
+    "rezumat": "Un studiu recent arată că minorii lăsați să guste alcool la mesele festive devin mai predispuși să consume băuturi alcoolice pe ascuns în adolescență. Specialiștii avertizează asupra riscurilor asociate acestui obicei aparent harmless.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/ce-se-intampla-daca-lasi-copilul-sa-guste-din-alcool-la-masa-de-craciun-21092912",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/family-enjoying-christmas-meal-together-at-home-2026-09-22-03-43-55-utc-scaled.jpg",
+    "data": "2026-12-19T03:42:29Z"
+  },
+  {
     "titlu": "Administrația Trump pregătește expulzarea a mii de refugiați somalezi",
     "rezumat": "Autoritățile americane au anunțat măsuri care permit expulzarea refugiaților somalezi fără reședință permanentă. Decizia continuă seria de măsuri restrictive luate de administrația Trump împotriva acestei comunități de la preluarea mandatului.",
     "sursa": "News.ro",
@@ -6270,33 +6297,6 @@
     "regiune": "RO",
     "link": "https://adevarul.ro/stiri-interne/societate/judetul-din-romania-cu-550-de-vanatori-de-comori-2580157.html",
     "imagine": "https://cdn.adh.reperio.news/image-c/c96f6b96-7d3a-435b-a459-8678890022cb/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-18T11:02:15Z"
-  },
-  {
-    "titlu": "Germania analizează interzicerea partidului extremist AfD",
-    "rezumat": "Zece landuri germane susțin evaluarea unor măsuri legale drastice împotriva AfD, inclusiv interzicerea partidului și tăierea finanțării publice. Decizia vine pe fondul creșterii susținerii politice pentru formațiunea de extremă dreapta.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/germany-states-possible-afd-ban-b3105153.html",
-    "imagine": "https://static.independent.co.uk/2026/12/18/10/2310490420..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-18T11:02:15Z"
-  },
-  {
-    "titlu": "Franța sprijină Kazahstanul în tranziția către energia verde",
-    "rezumat": "Companiile franceze investesc în proiecte de energie regenerabilă și transport în Kazahstan. Obiectivul final al țării este atingerea neutralității emisiilor de carbon până în anul 2060.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/18/how-france-is-helping-kazakhstan-to-kick-its-fossil-fuel-addiction-for-good",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/46/92/1200x675_cmsv2_e5169453-5035-5ba4-bc62-b345f7b55ede-10024692.jpg",
-    "data": "2026-12-18T11:02:15Z"
-  },
-  {
-    "titlu": "Grindeanu: Rusia a încercat tentative de sabotaj pe teritoriul României",
-    "rezumat": "Președintele PSD susține că serviciile de informații românești au dejucat planurile Rusiei de a destabiliza țara prin acțiuni directe pe plan intern. Oficialul a lăudat intervenția promptă a structurilor de siguranță națională.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/sorin-grindeanu-rusia-a-incercat-sa-loveasca-romania-pe-teritoriul-nostru-institu",
-    "imagine": "https://www.datocms-assets.com/43475/1790163643-grindeanu.jpg?auto=format&fit=max&w=1200",
     "data": "2026-12-18T11:02:15Z"
   }
 ]
