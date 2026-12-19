@@ -1,5 +1,50 @@
 [
   {
+    "titlu": "Rolul planurilor de management în protejarea rețelei Natura 2000",
+    "rezumat": "Articolul analizează importanța planurilor de management pentru conservarea eficientă a speciilor și a habitatelor protejate prin rețeaua europeană Natura 2000.",
+    "sursa": "Green Report",
+    "regiune": "RO",
+    "link": "https://green-report.ro/reteaua-natura-2000-cum-salveaza-planurile-de-management-natura",
+    "imagine": "https://green-report.ro/wp-content/uploads/2026/01/441224311_7590623414353833_380915285292665830_n-1024x576-1.jpg",
+    "data": "2026-12-19T21:32:34Z"
+  },
+  {
+    "titlu": "Kaja Kallas: Atacurile rusești din Marea Neagră arată lipsa de interes pentru pace",
+    "rezumat": "Șefa diplomației UE, Kaja Kallas, condamnă atacurile recente asupra navelor comerciale. Aceasta subliniază că Moscova ignoră securitatea alimentară globală și cere un armistițiu în Marea Neagră.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-extern/kaja-kallas-ultimele-atacuri-drone-rusesti-marea-neagra-constituie-dovada-suplimentara-moscova-nicio-intentie-pune-capat-razboiului-rusia-ataca-rutele-maritime-vitale-securitatea-alimentara-globala-1922402019062026122323070983",
+    "imagine": "https://i0.1616.ro/media/2/2701/33635/23070983/1/kaja-kallas-ue-fb.jpg?width=640",
+    "data": "2026-12-19T21:32:34Z"
+  },
+  {
+    "titlu": "Ilie Dumitrescu, critici pentru jucătorii de la FCSB după remiza cu Botoșani",
+    "rezumat": "După egalul fără goluri de la Botoșani, Ilie Dumitrescu s-a arătat nemulțumit de evoluția a cinci fotbaliști de la FCSB, lăudând un singur jucător pentru prestația sa.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/ilie-dumitrescu-a-avut-un-singur-remarcat-de-la-fcsb-dupa-egalul-cu-botosani-am-pretentii-foarte-mari-de-la-el-jucatorii-taxati.html",
+    "imagine": "https://www.sport.ro/img/2026/09/21/183434/ilie-dumitrescu-3.png?fm=jpg&q=80&fit=crop&crop=1920%2C1080%2C0%2C0&w=1280",
+    "data": "2026-12-19T21:32:34Z"
+  },
+  {
+    "titlu": "Deținutul evadat de la Cricova, reținut după o zi de căutări",
+    "rezumat": "Bărbatul de 44 de ani care evadase de la Penitenciarul Cricova a fost prins sâmbătă seara în satul Vorniceni. Acesta a fost readus în detenție după aproape 27 de ore de căutări.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93093/detinutul-evadat-de-la-penitenciarul-cricova-a-fost-prins-dupa-27-de-ore-de-cautari",
+    "imagine": "https://storage.moldova1.md/images/0b368f17-f122-442c-8766-5f03e01d9d82.jpg",
+    "data": "2026-12-19T21:32:34Z"
+  },
+  {
+    "titlu": "Proteste violente în Franța: Sute de arestări în urma ciocnirilor cu poliția",
+    "rezumat": "Zeci de mii de polițiști au fost mobilizați în Franța pentru a face față protestelor legate a costului vieții. Manifestațiile s-au soldat cu numeroase arestări în urma confruntărilor cu forțele de ordine.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/france-protests-police-cost-of-living-paris-arrests-b3105801.html",
+    "imagine": "https://static.independent.co.uk/2026/12/19/21/download..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-19T21:32:34Z"
+  },
+  {
     "titlu": "Bătălia juridică a unei mame pentru datele fiului decedat",
     "rezumat": "Cazul unei mame care luptă pentru accesul la datele digitale ale fiului ei va modifica legislația în vigoare. Această inițiativă marchează un precedent important în drepturile digitale post-mortem.",
     "sursa": "Ziarul Național",
@@ -6253,50 +6298,5 @@
     "link": "https://www.news.ro/externe/zelenski-lucram-cu-sua-oricat-de-dificil-ar-fi-acest-lucru-1922404219002026120623068345",
     "imagine": "https://i0.1616.ro/media/2/2701/33639/23068345/1/zele-reut.jpg?width=640",
     "data": "2026-12-19T05:32:41Z"
-  },
-  {
-    "titlu": "Carlo Ancelotti ia în calcul despărțirea de naționala Braziliei",
-    "rezumat": "Selecționerul Braziliei ar fi nemulțumit de nerespectarea unor înțelegeri de către federația braziliană, la un an și jumătate de la numire. Tehnicianul italian este deja dorit din nou pe banca unor echipe din Europa.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/de-nicaieri-tradat-carlo-ancelotti-se-gandeste-sa-plece-de-la-nationala-braziliei-e-deja-dorit-in-europa-4669477",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDcl/MkYwNiUyRjI4MzQ0MDlfMjgzNDQwOV9H/ZXR0eUltYWdlcy0yMjgzMTgzOTA5LTEu/anBnJnc9MTIwMCZoPTYzMCZ6Yz0xJmhh/c2g9Y2I4YWRmOGU0MzdiNjEyNjZjYjRhMjQzNDllYmRkYzY=.thumb.jpg",
-    "data": "2026-12-19T05:32:41Z"
-  },
-  {
-    "titlu": "Bătălia pentru Casa Albă: Cine ar putea urma după Donald Trump",
-    "rezumat": "Deși mai sunt doi ani până la alegerile prezidențiale din SUA, primele sondaje și scenarii politice au început să contureze posibilii candidați. Kamala Harris a confirmat că ia în calcul o nouă candidatură.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/sua/cine-i-ar-putea-succeda-lui-donald-trump-la-casa-alba-in-2028-numele-vehiculate-in-cele-doua-tabere-si-ce-arata-primele-sondaje-4085913",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE4JTJGMzEzNTI3MF8zMTM1/MjcwX1doaXRlLUhvdXNlLVBvbGl0aWNh/bC1TaG93ZG93bi5wbmcmdz0xMjAwJmg9/NjMwJnpjPTEmaGFzaD05MjUxYzQ4ZWExODBmMDlhNGE1MzJhZTZjZmEyZjFmOQ==.thumb.jpg",
-    "data": "2026-12-19T05:32:41Z"
-  },
-  {
-    "titlu": "Serviciile secrete europene analizează riscul unui conflict armat cu Rusia",
-    "rezumat": "Amenințarea unui război direct între Rusia și NATO devine o temă centrală pentru securitatea europeană. Totul se întâmplă pe fondul intensificării actelor de sabotaj atribuite Moscovei.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/externe/riscul-unui-razboi-intre-rusia-si-nato-divizeaza-serviciile-de-informatii-scenariile-analizate-in-capitalele-europene-23862786",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8176717-hepta_mediafax_foto-abacapress_hepta.jpg",
-    "data": "2026-12-19T05:32:41Z"
-  },
-  {
-    "titlu": "SUA pregătesc expulzarea refugiaților somalezi fără reședință permanentă",
-    "rezumat": "Departamentul de Stat al SUA consideră că refugiații somalezi care nu dețin carte verde reprezintă o amenințare potențială la adresa securității naționale.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349833918471-1797651267.jpg?resize=1920%2C1440",
-    "data": "2026-12-19T05:32:41Z"
-  },
-  {
-    "titlu": "Aniversări și comemorări: Jake Gyllenhaal, Alyssa Milano și Nae Lăzărescu",
-    "rezumat": "La 19 decembrie 2026, actorul Jake Gyllenhaal împlinește 46 de ani, iar Alyssa Milano atinge vârsta de 54 de ani. De asemenea, se împlinesc 13 ani de la dispariția regretatului actor Nae Lăzărescu.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/19-decembrie-calendarul-zilei-jake-gyllenhaal-alyssa-milano-nae-lazarescu-21093597",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/19d.jpg",
-    "data": "2026-12-19T05:22:33Z"
   }
 ]
