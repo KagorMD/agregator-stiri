@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Testul rachetei Starship a fost amânat din cauza unor probleme tehnice",
+    "rezumat": "Compania SpaceX a oprit numărătoarea inversă cu puțin timp înainte de lansare. Decizia a fost luată în urma detectării unei defecțiuni la sistemul de la sol.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/26/82/1200x675_cmsv2_8ad526f3-39a9-5684-980e-f78870fb563a-10042682.jpg",
+    "data": "2026-12-20T22:12:34Z"
+  },
+  {
+    "titlu": "Real Madrid a învins-o categoric pe Deportivo La Coruna în deplasare",
+    "rezumat": "Gruparea madrilenă s-a impus duminică seară cu scorul de 3-0. Meciul a contat pentru a 17-a etapă din campionatul spaniol.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/la-liga-real-madrid-s-a-impus-la-la-coruna-3-0-cu-deportivo-1922400121032026120023073583",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23073583/1/la-liga-nou.jpg?width=640",
+    "data": "2026-12-20T22:12:34Z"
+  },
+  {
+    "titlu": "Jucătorul remarcat de Basarab Panduru după partida Dinamo - Rapid",
+    "rezumat": "Fostul internațional l-a lăudat pe unul dintre fotbaliști, considerându-l viitorul titular al primei reprezentative. Confruntarea a avut loc în runda a 20-a din SuperLiga.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/remarcatul-lui-basarab-panduru-din-dinamo-rapid-viitorul-jucator-al-echipei-nationale.html",
+    "imagine": "https://www.sport.ro/img/2026/12/20/220451/dinamo-bucuresti-rapid-bucuresti-superliga-superbet-20122026-1.jpg?fm=jpg&q=80&fit=crop&crop=3704%2C2084%2C0%2C347&w=1280",
+    "data": "2026-12-20T22:12:34Z"
+  },
+  {
+    "titlu": "Noile măsuri fiscale îngrijorează antreprenorii din agricultură și turism",
+    "rezumat": "Proiectul de ordonanță pentru 2027 a stârnit dezbateri aprinse în rândul afacerilor sezoniere. Noua lege introduce criterii stricte privind declararea inactivității fiscale.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/noile-reguli-fiscale-starnesc-dezbateri-aprinse-2580225.html",
+    "imagine": "https://cdn.adh.reperio.news/image-c/c4065974-c8fa-40d5-b82a-63fc1e40e3a2/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-20T22:12:34Z"
+  },
+  {
     "titlu": "Portalul Bursa.ro oferă știri și analize economice actualizate",
     "rezumat": "Platforma prezintă informații în timp real din domenii precum economie, finanțe, afaceri și politică. Cititorii au acces la relatări riguroase și la revista presei.",
     "sursa": "Bursa.ro",
@@ -6262,41 +6298,5 @@
     "link": "https://www.businessinsider.com/grandparents-family-vacations-instead-christmas-gifts-2026-12",
     "imagine": "https://i.insider.com/6b18665726e650c15721d092?width=1200&format=jpeg",
     "data": "2026-12-19T21:12:27Z"
-  },
-  {
-    "titlu": "Prognoza meteo pentru perioada 20-26 decembrie: vreme blândă, apoi răcire",
-    "rezumat": "Meteorologii anunță o perioadă cu temperaturi blânde la începutul intervalului, urmată de o răcire treptată. Portalul oferă actualizări constante privind evenimentele politice, economice și sociale.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/vreme-blanda-apoi-mai-rece-prognoza-pentru-2026-decembrie",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b26e499e5234_ComfyUIu716.webp",
-    "data": "2026-12-19T21:12:27Z"
-  },
-  {
-    "titlu": "Nicu Ștefănuță avertizează asupra pericolului major la adresa României",
-    "rezumat": "Europarlamentarul Nicu Ștefănuță susține că România se află într-o poziție externă extrem de periculoasă în contextul atacurilor cu drone din Marea Neagră. El avertizează că adevărata miză este însăși existența noastră ca națiune liberă și democratică.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/nicu-stefanuta-europa-ales-romania-gasesc-pozitii-externe-extrem-periculoase-cel-mare-pericol-unul-mare-insasi-existenta-noastra-natiune-libera-democrata-1922405519312026122223070943",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23070943/1/nicu-stefanuta.jpg?width=640",
-    "data": "2026-12-19T21:02:33Z"
-  },
-  {
-    "titlu": "Luigi Mangione, condamnat la 35 de ani de închisoare",
-    "rezumat": "Luigi Mangione a primit vineri o condamnare de 35 de ani și cinci luni de închisoare pentru uciderea directorului general UnitedHealthcare, Brian Thompson, comisă în 2024.",
-    "sursa": "CBS News World",
-    "regiune": "INT",
-    "link": "https://www.cbsnews.com/newyork/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder",
-    "imagine": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/11/41ae4e7c-907f-49ee-8015-eb4833fdf99f/thumbnail/1200x630g2/d64b9a75e6a067a70a747b66ca1de7ce/gettyimages-2308579761.jpg",
-    "data": "2026-12-19T21:02:33Z"
-  },
-  {
-    "titlu": "Proteste violente la sediul partidului de guvernământ din Albania",
-    "rezumat": "Noi ciocniri violente au izbucnit sâmbătă la Tirana, după luni de proteste anti-guvernamentale. Manifestanții au aruncat cu sticle Molotov și au incendiat intrarea în sediul Partidului Socialist.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/19/violence-erupts-in-tirana-as-anti-government-protesters-target-ruling-party-headquarters",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/20/01/1200x675_cmsv2_84da511d-c28e-5ea8-8b86-54712be24c81-10042001.jpg",
-    "data": "2026-12-19T21:02:33Z"
   }
 ]
