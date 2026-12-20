@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Generalul Nicolae Alexei, găsit împușcat la Strășeni",
+    "rezumat": "Bărbatul găsit împușcat în locuința sa din Strășeni este generalul Nicolae Alexei, potrivit surselor din presă. Oamenii legii investighează circumstanțele producerii incidentului.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/e9f6af6a292f08ad/ultima-ora-barbatul-gasit-impuscat-la-straseni-ar-fi-generalul-nicolae-alexei.html",
+    "imagine": "https://media.unimedia.info/unimedia/2026122016128/f2df99969b0b52d7f6df5ff53fdfc3bf49a4f285e17acee46f4960dd58c7b905.png",
+    "data": "2026-12-20T14:23:20Z"
+  },
+  {
+    "titlu": "Ministrul Dan Neculăescu, vizită oficială la Budapesta",
+    "rezumat": "Ministrul Afacerilor Externe, Dan Neculăescu, se află într-o vizită oficială la Budapesta în perioada 20-21 decembrie 2026. Evenimentul are loc la invitația omologului său ungar, Anita Orbán.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/dan-neculaescu-efectueaza-o-vizita-oficiala-la-budapesta-la-invitatia-omologului-ungar-anita-orban-23863425",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8169121-mediafax_foto-alexandru_nechez-3-scaled.jpg",
+    "data": "2026-12-20T14:23:20Z"
+  },
+  {
+    "titlu": "Șofer băut din Târgu Mureș, accident rutier spectaculos",
+    "rezumat": "Un șofer aflat sub influența alcoolului a pierdut controlul volanului pe o stradă din Târgu Mureș. Autoturismul a ieșit de pe carosabil și s-a înfipt direct într-o locuință.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/momentul-cand-un-sofer-baut-din-mures-pierde-controlul-volanului-si-zboara-pur-si-simplu-direct-intro-casa-676242.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/20/C0rmoKw7Zxz_3O.jpg",
+    "data": "2026-12-20T14:23:20Z"
+  },
+  {
+    "titlu": "Studenți români, bronz la o competiție mondială de AI",
+    "rezumat": "O echipă formată din trei studenți români a obținut medalia de bronz la competiția internațională ICAIC 2026 din Singapore. Tinerii au depășit în clasament universități de renume precum MIT și Oxford.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/trei-studenti-romani-medalia-de-bronz-competitia-internationala-inteligenta-artificiala-icaic-2026-singapore-21095586",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/studenti-1.jpg",
+    "data": "2026-12-20T14:23:20Z"
+  },
+  {
+    "titlu": "Romsilva readuce elanul în fauna sălbatică a României",
+    "rezumat": "Regia Națională a Pădurilor Romsilva derulează un proiect de reintroducere a elanului în țară. Patru exemplare au fost deja aduse în Parcul Natural Vânători Neamț, unde viețuiesc alături de zimbri.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/romsilva-pregateste-reintroducerea-elanului-in-fauna-romaniei-parcul-national-in-care-4-elani-traiesc-deja-alaturi-de-zimbri.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/20/141505/shutterstock-2825426807.jpg?fm=jpg&q=80&fit=crop&crop=4608%2C2592%2C0%2C756&watermark=og&w=1280",
+    "data": "2026-12-20T14:23:20Z"
+  },
+  {
+    "titlu": "Fostul deputat Nicolae Alexei a fost găsit decedat",
+    "rezumat": "Generalul Nicolae Alexei, în vârstă de 78 de ani, a fost găsit fără suflare în locuința sa. Poliția din Republica Moldova a confirmat decesul și investighează cazul, luând în calcul ipoteza unui suicid.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93119/generalul-nicolae-alexei-a-fost-gasit-mort-in-propria-locuinta-politia-examineaza-versiunea-suicidului",
+    "imagine": "https://storage.moldova1.md/images/f5e1549c-9637-4942-bfff-4f7fb3a04876.jpg",
+    "data": "2026-12-20T14:23:20Z"
+  },
+  {
     "titlu": "Veaceslav Ioniță critică majorările salariale anunțate pentru 2027",
     "rezumat": "Expertul economic Veaceslav Ioniță susține că majorările de salarii planificate pentru 2027 nu vor acoperi presiunea inflației asupra cetățenilor. El consideră că salariul minim ar trebui crescut treptat, pe baza unui plan bine pus la punct.",
     "sursa": "UNIMEDIA",
@@ -33,15 +87,6 @@
     "regiune": "RO",
     "link": "https://www.news.ro/externe/hezbollah-organizeaza-cea-mai-ampla-manifestatie-antiguvernamentala-de-la-inceputul-protestelor-din-liban-1922401820012026121523072364",
     "imagine": "https://i0.1616.ro/media/2/2701/33639/23072364/1/hezbollah-proteste-liban.jpg?width=640",
-    "data": "2026-12-20T14:12:31Z"
-  },
-  {
-    "titlu": "Studenți români, medaliați cu bronz la o competiție globală de AI",
-    "rezumat": "Trei studenți de la Universitatea din București au obținut medalia de bronz la concursul internațional de inteligență artificială ICAIC 2026 din Singapore. Aceștia au surclasat echipe de la instituții de prestigiu precum MIT și Oxford.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/trei-studenti-romani-medaliati-cu-bronz-la-o-competitie-internationala-de-inteligenta-artificiala-au-devansat-echipe-de-la-mit-si-oxford-23863407",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/studenti-romani-medalie-bronz-competitie-ia.jpg",
     "data": "2026-12-20T14:12:31Z"
   },
   {
@@ -6252,51 +6297,6 @@
     "regiune": "MD",
     "link": "https://www.rise.md/articol/fugarul-moldovean-de-langa-ambasadorul-rus",
     "imagine": "https://www.rise.md/wp-content/uploads/2026/11/tripadus_rise_zezvaz_16x9_2.jpg",
-    "data": "2026-12-19T14:02:32Z"
-  },
-  {
-    "titlu": "Ucraina respinge legarea parcursului său european de cel al Republicii Moldova",
-    "rezumat": "Kievul a anunțat că nu își mai dorește o comparație directă cu Republica Moldova în procesul de aderare la Uniunea Europeană. Oficialii ucraineni susțin că vor avansa în funcție de propriile reforme.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/ucraina-nu-mai-vrea-sa-fie-comparata-cu-republica-moldova-in-cursa-pentru-aderarea-la-ue-nu-alergam-dupa-nimeni",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/Untitled-1.png",
-    "data": "2026-12-19T14:02:32Z"
-  },
-  {
-    "titlu": "Experiment inedit pe Stația Spațială Internațională: A început fabricarea berii în spațiu",
-    "rezumat": "Japonia a demarat un experiment neobișnuit privind fermentarea berii în afara Pământului. Un astronaut aflat pe Stația Spațială Internațională a declanșat procesul într-un recipient special.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/mapamond/berea-spatiala-noul-experiment-al-japonezilor-un-astronaut-a-dat-startul-fermentarii-pe-orbita-4087689",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOCUyRjMxJTJGMjkzMjcwMl8yOTMy/NzAyX3Byb2ZpbWVkaWEtMTExODM3MDgz/My5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD02NTE4MWYzNTM1YTc0MjhmODU1ODA3YjRmZmI0ZGY3ZQ==.thumb.jpg",
-    "data": "2026-12-19T14:02:32Z"
-  },
-  {
-    "titlu": "Rivalul lui David Popovici a fost decorat de Vladimir Putin",
-    "rezumat": "Înotătorul rus Egor Kornev, concurentul lui David Popovici în finala europeană de la Paris, a primit „Ordinul Prieteniei” din partea președintelui rus. Sportivul a fost distins în cadrul unei ceremonii oficiale.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/natatie/sportivul-care-l-a-chemat-pe-david-popovici-in-rusia-decorat-de-vladimir-putin-iti-arat-cum-se-conduce.html",
-    "imagine": "https://www.sport.ro/img/2026/12/19/104321/gettyimages-2290215269-egor-kornev.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C575%2C0%2C0&w=1280",
-    "data": "2026-12-19T14:02:32Z"
-  },
-  {
-    "titlu": "Producătorii de televizoare manipulează testele de performanță?",
-    "rezumat": "Platforma Rtings a descoperit referințe la propriile teste în firmware-ul unor televizoare produse de branduri importante precum Samsung, LG, TCL și Hisense. Specialiștii investighează scopul acestor linii de cod.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-19T14:02:32Z"
-  },
-  {
-    "titlu": "Cod galben de ceață emis pentru întreg teritoriul Moldovei",
-    "rezumat": "Meteorologii au emis o avertizare de cod galben de ceață valabilă pentru întreaga țară. Vizibilitatea redusă poate crea probleme în trafic.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/19/alerta-meteo-cod-galben-de-ceata-in-toata-moldova-perioada-vizata/314769",
-    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F03%2F06%2Ff00c96f6-dd75-4925-a924-39eec026c6bb_meteocea3.webp&width=1200&height=630",
     "data": "2026-12-19T14:02:32Z"
   }
 ]
