@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Trei supraviețuitori salvați după un atac naval american în Pacific",
+    "rezumat": "Forțele americane au salvat trei persoane în urma unei intervenții în apele Pacificului. Ambarcațiunea vizată era suspectată de legături cu traficul de droguri.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b26f26329d52-1797714531.jpg?resize=1920%2C1440",
+    "data": "2026-12-20T00:32:20Z"
+  },
+  {
+    "titlu": "Mărturii din fotbalul moldovenesc al anilor '90: De la prime în alimente la salarii plătite în alcool",
+    "rezumat": "Fostul jucător Ruslan Skrelea își amintește de perioada petrecută la Zimbru Chișinău și Agro. Acesta povestește despre condițiile dificile și realitățile financiare inedite din fotbalul acelor timpuri.",
+    "sursa": "Moldfootball",
+    "regiune": "MD",
+    "link": "https://moldfootball.com/ru/news/ruslan-skrelia-o-zimbru-agro-i-pereezde",
+    "imagine": "https://moldfootball.com/upfiles/info_line/c18c0f6e5af3e61a355e6b8f5e11d38121821782.jpg",
+    "data": "2026-12-20T00:32:20Z"
+  },
+  {
+    "titlu": "Proteste de amploare la Tel Aviv la îndemnul lui Benjamin Netanyahu",
+    "rezumat": "Mii de oameni au ieșit pe străzile din Tel Aviv pentru a cere demiterea actualului guvern. Protestele au fost declanșate la chemarea fostului premier Benjamin Netanyahu împotriva noului lider Gadi Eisenkot.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/videos/c6x292zylee7o",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/9d44/live/6839c040-fc04-11f1-857b-116d6e26972c.jpg",
+    "data": "2026-12-20T00:32:20Z"
+  },
+  {
     "titlu": "Atacuri revendicate de houthi asupra unor centrale energetice saudite",
     "rezumat": "Mișcarea houthi din Yemen a revendicat atacuri asupra unor centrale energetice din Arabia Saudită și a cerut evacuarea porturilor. Între timp, intensificarea luptelor a provocat victime în capitala yemenită.",
     "sursa": "Al Jazeera",
@@ -6270,33 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.gandul.ro/subiectul-zilei-cu-razvan-dumitrescu/cornel-nistorescu-apa-cisterne-broaste-hidrocentrale-oprite-seceta-21094480",
     "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/screenshot-2026-12-18-184126.png",
-    "data": "2026-12-19T06:32:07Z"
-  },
-  {
-    "titlu": "Platforma Bursa.ro oferă actualizări economice în timp real",
-    "rezumat": "Portalul de știri prezintă informații economice, financiare și de afaceri direct de la sursă. Sunt acoperite domenii variate, de la politică și tehnologie, până la cultură și sănătate.",
-    "sursa": "Bursa.ro",
-    "regiune": "RO",
-    "link": "https://www.bursa.ro/comunicate-de-presa",
-    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
-    "data": "2026-12-19T06:32:07Z"
-  },
-  {
-    "titlu": "Vreme neobișnuit de caldă în România înainte de Crăciun",
-    "rezumat": "Meteorologii anunță temperaturi de primăvară pentru ultimul weekend de dinaintea sărbătorilor, cu maxime de până la 15 grade Celsius în Banat. În nordul Moldovei, vremea va rămâne însă mult mai rece.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/meteo/temperaturi-de-primavara-in-ultimul-weekend-2580350.html",
-    "imagine": "https://cdn.adh.reperio.news/image-b/bda3f864-67fd-4fea-bf6a-43530da82e33/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-19T06:32:07Z"
-  },
-  {
-    "titlu": "Alternativă open-source gratuită pentru revitalizarea calculatoarelor vechi",
-    "rezumat": "Un nou sistem de operare gratuit promite să readucă la viață PC-urile cu performanțe reduse. Acesta oferă posibilitatea rulării programelor vechi de Windows fără a folosi cod tradițional.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/un-sistem-de-operare-gratuit-poate-readuce-la-viata-programele-vechi-de-windows-si-functioneaza-pe-pc-uri-foarte-slabe",
-    "imagine": "https://playtech.ro/wp-content/uploads/2025/10/ce-poti-face-cu-un-computer-vechi.jpg",
     "data": "2026-12-19T06:32:07Z"
   }
 ]
