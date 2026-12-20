@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Prognoza meteo pentru săptămâna 21–27 decembrie: vreme variabilă",
+    "rezumat": "Meteorologii anunță o vreme blândă la începutul intervalului, care se va răci treptat spre sfârșitul săptămânii. Evoluția vremii va influența activitățile cotidiene din această perioadă.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/vreme-blanda-la-inceput-mai-rece-spre-finalul-saptamanii-2127-decembrie",
+    "imagine": "https://www.ziarulnational.md/getimages/1050x700x2/large/6b2836198b6c6_43_s.webp",
+    "data": "2026-12-20T21:12:30Z"
+  },
+  {
+    "titlu": "Trei cazuri de infecție cu MERS depistate în China",
+    "rezumat": "Organizația Mondială a Sănătății a confirmat trei cazuri de infectare cu coronavirusul MERS în China. Unul dintre pacienți a decedat din cauza complicațiilor provocate de virus.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/oms-trei-cazuri-de-coronavirus-mers-dintre-care-unul-soldat-cu-decesul-pacientului-au-fost-depistate-in-china-1922404120172026122223073363",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23073363/1/covid.jpg?width=640",
+    "data": "2026-12-20T21:12:30Z"
+  },
+  {
+    "titlu": "Radioul prin internet: o alternativă relaxantă fără ecrane",
+    "rezumat": "Dispozitivele de radio online reprezintă o soluție excelentă pentru persoanele care suferă de oboseală digitală. Acestea permit ascultarea a mii de posturi din întreaga lume fără a utiliza ecrane.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_5289.jpeg?resize=1200,900",
+    "data": "2026-12-20T21:12:30Z"
+  },
+  {
     "titlu": "Taxă suplimentară pentru zborurile de pe aeroportul Paris-Charles de Gaulle",
     "rezumat": "Începând din aprilie 2027, pasagerii care zboară pe aeroportul Paris-Charles de Gaulle vor achita o taxă de 1,07 euro. Această sumă va fi utilizată pentru finanțarea unei noi linii feroviare către centrul orașului.",
     "sursa": "Euronews Business",
@@ -6270,33 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.sport.ro/liga-1/alexandru-stoian-a-vazut-jumatatea-plina-a-paharului-dupa-fc-botosani-fcsb-cred-ca-e-bine.html",
     "imagine": "https://www.sport.ro/img/2026/05/18/150758/alexandru-stoian.jpg?fm=jpg&q=80&fit=crop&crop=6081%2C3426%2C0%2C265&w=1280",
-    "data": "2026-12-19T20:22:27Z"
-  },
-  {
-    "titlu": "Baloane cu țigări de contrabandă din Belarus au lovit un avion Ryanair",
-    "rezumat": "Un avion al companiei Ryanair staționat pe aeroportul Kaunas din Lituania a fost lovit de baloane încărcate cu aproximativ 3.000 de pachete de țigări provenite din Belarus. Incidentul a provocat și întârzierea aterizării unei alte aeronave, au anunțat autoritățile lituaniene.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/baloane-cu-tigari-de-contrabanda-din-belarus-au-lovit-un-avion-al-ryanair-pe-aeroportul-lituanian-kaunas_1006756.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/ryanair.jpg",
-    "data": "2026-12-19T20:22:27Z"
-  },
-  {
-    "titlu": "Antonio Costa condamnă atacurile cu drone rusești în apele României",
-    "rezumat": "Președintele Consiliului European, Antonio Costa, a condamnat ferm atacurile cu drone care au vizat nave comerciale în apele teritoriale ale României. El a subliniat că aceste acțiuni reprezintă o amenințare gravă la adresa securității maritime în Marea Neagră.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/presedintele-consiliului-european-condamna-atacurile-drone-rusesti-apele-teritoriale-romaniei-aceste-actiuni-nesabuite-reprezinta-amenintare-grava-adresa-securitatii-maritime-libertatii-navigatie-1922400919232026122223070824",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23070824/2/antonio-costa.jpg?width=640",
-    "data": "2026-12-19T20:22:27Z"
-  },
-  {
-    "titlu": "Deținutul evadat de la Penitenciarul Cricova a fost prins",
-    "rezumat": "Deținutul care reușise să evadeze din Penitenciarul Cricova a fost identificat și capturat de autorități în cursul serii. Acesta se află din nou sub custodierea organelor abilitate.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/detinutii-care-a-evadat-de-la-penitenciarul-cricova-gasit-si-retinut---2774561.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/19/1797711501-8099e268-f218-4ff9-9a20-72c272ffc7d4.webp",
     "data": "2026-12-19T20:22:27Z"
   }
 ]
