@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "SUA suspectează Rusia în cazul exploziei din Serbia",
+    "rezumat": "Autoritățile de la Belgrad solicită sprijin internațional și nu exclud ipoteza unui act de sabotaj. Oficialii americani sugerează o posibilă implicare a Rusiei în tragicul incident.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/serbia-belgrade-explosion-russia-cause-b3105856.html",
+    "imagine": "https://static.independent.co.uk/2026/12/20/09/2026-12-18T174238Z_1126290579_RC2L7PATDGZL_RTRMADP_3_SERBIA-BLAST.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-20T10:02:05Z"
+  },
+  {
+    "titlu": "The Economist laudă transformarea vinificației din Republica Moldova",
+    "rezumat": "O publicație britanică analizează succesul vinăriei Mileștii Mici. Embargourile impuse de Rusia au determinat producătorii moldoveni să se reorienteze către piețe occidentale și să crească standardele de calitate.",
+    "sursa": "Mold-Street",
+    "regiune": "MD",
+    "link": "https://www.mold-street.com/noutate/geopolitica-imbuteliata-the-economist-analizeaza-transformarea-vinificatiei-moldovenesti-si-ascensiunea-vinariei-milestii-mici",
+    "imagine": "https://www.mold-street.com/storage/mediu_gallery//1797758854.jpg",
+    "data": "2026-12-20T10:02:05Z"
+  },
+  {
+    "titlu": "Ministrul de Externe Dan Neculăescu, vizită oficială la Budapesta",
+    "rezumat": "Șeful diplomației române va efectua o vizită oficială în Ungaria, la invitația vicepremierului Anita Orban. Întrevederea este programată în perioada 20-21 decembrie 2026.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/dan-neculaescu-vizita-oficiala-ungaria-21095433",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/dan-neculaescu-1-scaled.jpg",
+    "data": "2026-12-20T10:02:05Z"
+  },
+  {
+    "titlu": "De ce ignoră autoritățile federale abuzurile grave asupra animalelor?",
+    "rezumat": "Regulatorii federali se limitează adesea la avertismente și amenzi minore, în ciuda suferinței prelungite a animalelor. Această abordare indulgentă persistă de zeci de ani în legislație.",
+    "sursa": "Inside Climate News",
+    "regiune": "INT",
+    "link": "https://insideclimatenews.org/news/20122026/federal-regulators-fail-to-enforce-animal-welfare-act",
+    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1233947204.jpg",
+    "data": "2026-12-20T10:02:05Z"
+  },
+  {
+    "titlu": "Ancheta privind exploziile din Serbia capătă amploare internațională",
+    "rezumat": "Investigația privind recentele explozii din Serbia se extinde, alimentată de suspiciuni legate de o posibilă implicare rusă. Belgradul continuă să caute sprijin pentru clarificarea situației.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/ancheta-exploziilor-din-serbia-se-internationalizeaza-pe-fondul-suspiciunilor-privind-implicarea-rusiei",
+    "imagine": "https://www.ziarulnational.md/getimages/620x348x2/large/6b279bc80110a_baric-novo.webp",
+    "data": "2026-12-20T10:02:05Z"
+  },
+  {
+    "titlu": "Personalități din Republica Moldova, decorate de președintele României",
+    "rezumat": "Cinci personalități marcante din Republica Moldova au primit distincții din partea președintelui României, Nicușor Dan. Recunoașterea vine ca o apreciere pentru excelența profesională și întărirea relațiilor bilaterale.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93105/-apreciere-pentru-excelenta-de-care-au-dat-dovada-in-activitatea-profesionala--personalitati-din-r-moldova-decorate-de-presedintele-romaniei",
+    "imagine": "https://storage.moldova1.md/images/c69d5afb-61b2-4fe8-8e29-89ba650d376f.jpg",
+    "data": "2026-12-20T10:02:05Z"
+  },
+  {
+    "titlu": "Un jucător de la FCSB este dat ca sigur într-un campionat de top",
+    "rezumat": "Evoluțiile unui fotbalist de la FCSB au atras aprecieri importante din partea lui Sorin Paraschiv. Acesta consideră că jucătorul are potențialul de a transfera curând într-o competiție externă de elită.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/fcsb-fata-in-fata-cu-o-lovitura-importanta-ar-putea-ajunge-intr-un-campionat-de-top.html",
+    "imagine": "https://www.sport.ro/img/2026/12/20/094606/fcsb-sepsi-osk-sfantu-gheorghe-superliga-superbet-12122026.jpg?fm=jpg&q=80&fit=crop&crop=7091%2C3983%2C0%2C445&w=1280",
+    "data": "2026-12-20T10:02:05Z"
+  },
+  {
     "titlu": "Ministerul Finanțelor finalizează proiectul de buget săptămâna viitoare",
     "rezumat": "Ministerul Finanțelor se află în etapa finală de elaborare a bugetului. Ordonatorii de credite au încărcat toate datele necesare, urmând ca proiectul să fie definitivat săptămâna viitoare.",
     "sursa": "Digi24",
@@ -6235,68 +6298,5 @@
     "link": "https://spotmedia.ro/stiri/eveniment/nicusor-dan-anunta-ca-dronele-care-au-lovit-trei-nave-comerciale-in-marea-neagra-au-fost-lansate-de-rusia",
     "imagine": "https://spotmedia.ro/wp-content/uploads/2026/11/Nicusor-Dan-mana-scaled.jpg",
     "data": "2026-12-19T10:52:04Z"
-  },
-  {
-    "titlu": "Documente confidențiale tocate, reconstruite cu ajutorul ChatGPT",
-    "rezumat": "Un fost stagiar OpenAI a reușit să reconstituie documente trecute printr-un tocător de hârtie folosind inteligența artificială. Această reușită trage un semnal de alarmă privind securitatea datelor.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/sci-tech/lumea-digitala/un-student-fost-stagiar-la-openai-a-reconstituit-documente-tocate-cu-ajutorul-chatgpt-ce-legatura-are-cu-dosarele-jeffrey-epstein-4085391",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE4JTJGMzEzNDg0MV8zMTM0/ODQxX0RvY3VtZW50ZS10b2NhdGVfLUZv/dG8tdGlqcy5wbmcmdz0xMjAwJmg9NjMw/JnpjPTEmaGFzaD0wNzRhNDhkZWFmMjI2NGYwZmIxMDIyNGNhZjI5NWQ2MA==.thumb.jpg",
-    "data": "2026-12-19T10:52:04Z"
-  },
-  {
-    "titlu": "Critici la adresa adoptării bugetului prin asumarea răspunderii",
-    "rezumat": "Toni Neacșu critică intenția guvernului de a-și angaja răspunderea pe buget, considerând că această procedură anulează rolul democratic al Parlamentului. Votul aleșilor devine astfel o simplă formalitate.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/toni-neacsu-critica-adoptarea-bugetului-prin-asumarea-raspunderii-votul-parlamentului-pe-buget-va-deveni-o-politete-pe-care-guvernele-si-o-permit-doar-atunci-cand-nu-le-costa-nimic-21094905",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/https___www-gandul-ro_wp-content_uploads_2026_12_toni-neacsu-si-luca-niculescu-1280x720-1.webp",
-    "data": "2026-12-19T10:52:04Z"
-  },
-  {
-    "titlu": "Horoscopul zilei de 19 decembrie 2026",
-    "rezumat": "Află previziunile astrale pentru fiecare zodie în parte. Consultă horoscopul zilnic pentru a ști ce îți rezervă astrele.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/horoscopul-zilei-19122026",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b265349f38e6_horoscop_7.webp",
-    "data": "2026-12-19T10:52:04Z"
-  },
-  {
-    "titlu": "Permisul uitat acasă nu se mai sancționează cu amendă",
-    "rezumat": "Șoferii nu vor mai fi obligați să aibă asupra lor actele originale în format fizic când sunt opriți în trafic. Începând de duminică, este suficientă prezentarea unei copii pe hârtie sau în format electronic.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/de-maine-o-fotografie-a-buletinului-in-telefon-te-2580402.html",
-    "imagine": "https://cdn.adh.reperio.news/image-b/b61a0bac-a330-4278-9020-b5e6075fadba/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-19T10:52:04Z"
-  },
-  {
-    "titlu": "Condițiile în care tinerii pot primi alocație și după 18 ani",
-    "rezumat": "Deși este asociată cu perioada copilăriei, alocația de stat poate fi acordată și tinerilor care au împlinit vârsta de 18 ani, dacă îndeplinesc anumite condiții prevăzute de lege.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/tinerii-care-pot-primi-aloca-ie-de-stat-si-dupa-implinirea-varstei-de-18-ani-care-sunt-condi-iile-de-acordare.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/19/092201/shutterstock-2783001897.jpg?fm=jpg&q=80&fit=crop&crop=8256%2C4644%2C0%2C172&watermark=og&w=1280",
-    "data": "2026-12-19T10:42:10Z"
-  },
-  {
-    "titlu": "Provocările unui tânăr inginer în securitate cibernetică la 22 de ani",
-    "rezumat": "Daniel Neugent s-a angajat în domeniu imediat după facultate, însă recunoaște că cea mai dificilă parte este menținerea pasului cu ritmul alert și programul prelungit.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/new-grad-got-cybersecurity-job-hard-to-keep-up-2026-12",
-    "imagine": "https://i.insider.com/6b2574ef55deaf2aeb0a899d?width=1200&format=jpeg",
-    "data": "2026-12-19T10:42:10Z"
-  },
-  {
-    "titlu": "Avertismentul lui Valeriu Iftime pentru Gigi Becali înainte de Botoșani - FCSB",
-    "rezumat": "Patronul FC Botoșani a prefațat duelul cu FCSB și i-a transmis un avertisment ferm omologului său de la bucureșteni, stârnind interesul suporterilor.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/valeriu-iftime-ii-pune-gand-rau-lui-gigi-becali-inainte-de-fc-botosani-fcsb-sa-nu-se-supere.html",
-    "imagine": "https://www.sport.ro/img/2025/10/27/174205/valeriu-iftime-botosani.jpg?fm=jpg&q=80&fit=crop&crop=2560%2C1440%2C0%2C0&w=1280",
-    "data": "2026-12-19T10:42:10Z"
   }
 ]
