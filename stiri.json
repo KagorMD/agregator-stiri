@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Cel puțin doi morți în urma unor focuri de armă la un miting Hezbollah în Beirut",
+    "rezumat": "Cel puțin două persoane au murit și alte cinci au fost rănite în timpul unor incidente armate izbucnite la un miting masiv organizat de Hezbollah în capitala Libanului. Protestul a adunat aproximativ 200.000 de susținători care se opun planurilor guvernamentale de dezarmare a grupării.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/25/71/1200x675_cmsv2_ab28c842-3d01-519b-a676-0ffd6644ace7-10042571.jpg",
+    "data": "2026-12-20T19:12:02Z"
+  },
+  {
+    "titlu": "Rezultatele tragerilor Loto 6/49 din 20 decembrie și valoarea reportului",
+    "rezumat": "Loteria Română a organizat noi extrageri la jocurile Loto 6/49, Noroc, Joker, Noroc Plus, Loto 5/40 și Super Noroc. Participanții își pot verifica numerele jucate pentru a afla dacă au câștigat premiile puse în joc.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/numere-castigatoare-loto/duminica-20-decembrie-6-49-noroc-2054823",
+    "imagine": "https://s1.ziareromania.ro/?mmid=9246f56b1dd109a03e",
+    "data": "2026-12-20T19:12:02Z"
+  },
+  {
+    "titlu": "Angajați Air India, acuzați de furtul și vânzarea unor piese critice de avion",
+    "rezumat": "Conducerea companiei aeriene Air India a depus plângere penală împotriva unor angajați bănuiți că au sustras componente esențiale pentru siguranța aeronavelor. Piesele furate au fost comercializate pe piața neagră, ajungând inclusiv în Orientul Mijlociu și Asia-Pacific.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/angajati-air-india-acuzati-ca-au-furat-si-vandut-piese-esentiale-de-avion-pe-piata-neagra-unde-ajungeau-componentele",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/air-india.webp",
+    "data": "2026-12-20T19:12:02Z"
+  },
+  {
+    "titlu": "20 de femei antreprenoare participă la un program de mentorat în agricultură",
+    "rezumat": "Douăzeci de femei din mediul rural iau parte la proiectul „AgroFin la feminin”, beneficiind de instruire în management financiar, stabilirea prețurilor și accesarea de surse de finanțare. Inițiativa își propune să crească competitivitatea afacerilor conduse de femei în sectorul agricol.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93141/douazeci-de-femei-invata-cum-sa-si-dezvolte-afacerile-agricole-si-sa-le-faca-mai-competitive",
+    "imagine": "https://storage.moldova1.md/images/5b1f51c6-af69-4fa3-890f-de81b16e3242.jpg",
+    "data": "2026-12-20T19:12:02Z"
+  },
+  {
+    "titlu": "Peste 60 de palestinieni reținuți în raidurile israeliene din Cisiordania",
+    "rezumat": "Forțele israeliene au efectuat noi raiduri în Cisiordania ocupată, soldate cu zeci de arestări. Acțiunile au avut loc în paralel cu o serie de atacuri comise de coloniști, determinând Franța să condamne public aceste acte de violență.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b28116ad49a-1797788010.jpg?resize=1920%2C1440",
+    "data": "2026-12-20T19:12:02Z"
+  },
+  {
+    "titlu": "Satya Nadella propune soluții pentru reducerea costurilor în combaterea atacurilor cibernetice bazate pe AI",
+    "rezumat": "Directorul general al Microsoft, Satya Nadella, a publicat un eseu în care avertizează că avansul inteligenței artificiale a amplificat vulnerabilitățile în fața atacurilor cibernetice. Acesta subliniază necesitatea unor noi strategii eficiente pentru a contracara aceste amenințări în plină ascensiune.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/satya-nadella-shares-idea-lowering-the-cost-to-fight-cyberattacks-2026-12",
+    "imagine": "https://i.insider.com/6b28018b666adb1ee15a42d4?width=1200&format=jpeg",
+    "data": "2026-12-20T19:12:02Z"
+  },
+  {
     "titlu": "Spectacol de Crăciun în Piața Marii Adunări Naționale",
     "rezumat": "Primăria Chișinău organizează pe 24 decembrie un concert festiv de Crăciun în PMAN. Evenimentul va aduce pe scenă artiști cunoscuți și formații care vor interpreta colinde și cântece de iarnă.",
     "sursa": "Deschide.md",
@@ -6244,59 +6298,5 @@
     "link": "https://www.digi24.ro/stiri/externe/mapamond/tensiuni-in-gaza-dupa-ce-premierul-israelian-a-anuntat-ca-trupele-vor-ramane-in-teritoriu-hamas-acuza-un-dispret-flagrant-4087965",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMiUyRjE0JTJGMjQ5NDUyMV8yNDk0/NTIxX3Byb2ZpbWVkaWEtMDAyNjY3Mjc1/Ni5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD00NWY4M2NiNmQ3ZmViOGQzNGE1YzMwYmFlYWJiNzkzYg==.thumb.jpg",
     "data": "2026-12-19T18:52:30Z"
-  },
-  {
-    "titlu": "Reacțiile deputaților privind participarea la instruiri militare de 42 de zile",
-    "rezumat": "Mai mulți parlamentari au fost întrebați dacă s-ar prezenta la exerciții militare obligatorii. Opiniile au fost împărțite, unii declarând că vor respecta legea, în timp ce alții au pus la îndoială utilitatea acestor pregătiri.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/fd2979277c1348d1/video-daca-ma-cheama-ma-duc-vs-ne-pregatim-de-razboi-cu-cine-cine-din-deputati-e-gata-sa-mearga-la-instruiri-militare-pentru-42-de-zile.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261219201240/f97fe44e-b0f2-45c7-bf86-bf60c46c6524.png",
-    "data": "2026-12-19T18:52:30Z"
-  },
-  {
-    "titlu": "Ministrul ucrainean al sportului critică poziția CIO privind sancțiunile",
-    "rezumat": "Ministrul ucrainean al sportului, Matviy Bidnyi, și-a exprimat nemulțumirea față de atitudinea Comitetului Internațional Olimpic. Reacția vine după ce CIO a mustrat conducerea Comisiei Europene pentru sancțiunile impuse sportivilor ruși.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/olimpism-ministrul-ucrainean-al-sportului-critica-avertismentul-cio-adresat-ue-1922400919162026122023070564",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23070564/1/olympic-flag.jpg?width=640",
-    "data": "2026-12-19T18:52:30Z"
-  },
-  {
-    "titlu": "Franța mobilizează zeci de mii de polițiști pentru proteste naționale",
-    "rezumat": "Ministerul de Interne din Franța a raportat că aproximativ 73.000 de persoane au participat sâmbătă la manifestațiile organizate la nivel național. Dintre acestea, 5.500 de oameni au ieșit în stradă doar în capitala Paris.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/19/france-deploys-70000-police-officers-for-nationwide-protests-amid-ban-on-city-centre-demon",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/18/92/1200x675_cmsv2_f342ce90-bf53-5f0a-b488-9d87f9601edd-10041892.jpg",
-    "data": "2026-12-19T18:42:32Z"
-  },
-  {
-    "titlu": "Măsuri drastice la pauza meciului FCSB - FC Botoșani",
-    "rezumat": "FCSB a operat trei modificări în echipă la pauza partida din Superligă împotriva celor de la FC Botoșani. Meciul este transmis în format live text și foto pe platforma Sport.ro.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/a-tunat-si-a-fulgerat-in-vestiarul-fcsb-trei-schimbari-facute-la-pauza-duelului-cu-fc-botosani.html",
-    "imagine": "https://www.sport.ro/img/2026/12/19/182116/fc-botosani-fcsb-superliga-superbet-19122026.jpg?fm=jpg&q=80&fit=crop&crop=4801%2C2696%2C0%2C327&w=1280",
-    "data": "2026-12-19T18:32:37Z"
-  },
-  {
-    "titlu": "Dominic Fritz cere retragerea sprijinului pentru șeful Comisiei de Apărare",
-    "rezumat": "Liderul USR, Dominic Fritz, solicită PSD să retragă urgent sprijinul acordat președintelui Comisiei de Apărare. Apelul vine în contextul în care serviciile americane indică implicarea Rusiei în explozia unei fabrici de muniție din Serbia.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/psd-trebuie-urgent-sa-retraga-sprijinul-pentru-auristul-rusofil-de-la-carma-comisiei-de-aparare-afirma-dominic-fritz-4087951",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE5JTJGMzEzNjkwOV8zMTM2/OTA5X21pcmNpYS1jaGVsYXJ1LWlucXVh/bS1zYWJpbi1jaXJzdG92ZWFudS5qcGcm/dz0xMjAwJmg9NjMwJnpjPTEmaGFzaD1i/N2YwZDg4MzJlNDBiYWMzNDUyZWYwNGY0ODFhNjNlYw==.thumb.jpg",
-    "data": "2026-12-19T18:32:37Z"
-  },
-  {
-    "titlu": "Lotul Bacău - Roman de pe Autostrada A7 se deschide circulației",
-    "rezumat": "Circulația pe un tronson de 30 de kilometri din Autostrada A7, situat între Bacău Nord și Roman Sud, este deschisă cu o întârziere de 13 luni față de termenul inițial. Asociația Pro Infrastructură menționează că spațiile de servicii nu vor fi gata în curând.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/autostrada-a7/noduri-deschidere-kilometri-trafic-2054708",
-    "imagine": "https://s2.ziareromania.ro/?mmid=1b4a856b37b58d58cd",
-    "data": "2026-12-19T18:32:37Z"
   }
 ]
