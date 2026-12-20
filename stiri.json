@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Rezervă optimă de apă în sol pentru cultura grâului",
+    "rezumat": "Administrația Națională de Meteorologie anunță un nivel satisfăcător de umiditate în sol pentru grâul de toamnă la nivel național. Deficite izolate de apă sunt semnalate doar în regiunile din nordul și estul Moldovei.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/vesti-bune-din-agricultura-graul-de-toamna-are-suficienta-apa-in-toata-tara_1006831.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/03/grau-2.jpg",
+    "data": "2026-12-20T10:52:22Z"
+  },
+  {
+    "titlu": "Propunere de creare a unei bănci naționale de dezvoltare",
+    "rezumat": "Experții propun reformarea ODA într-o bancă de dezvoltare pentru a eficientiza gestionarea fondurilor. În prezent, numeroase instituții din Republica Moldova suprapun funcții fără a colabora suficient.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93108/o-banca-de-dezvoltare-ar-putea-fi-creata-prin-reformarea-oda-in-cel-mult-patru-ani-expert--noi-o-vedem-ca-un-model-viabil-si-realizabil-",
+    "imagine": "https://storage.moldova1.md/images/a195b7c9-d6a2-45e9-be38-3845d558fc16.jpg",
+    "data": "2026-12-20T10:52:22Z"
+  },
+  {
+    "titlu": "Horoscopul zilei de 20 decembrie 2026",
+    "rezumat": "Publicația oferă previziuni astrologice pentru data de 20 decembrie 2026. Știrea servește drept punct de acces pentru conținutul diversificat al portalului.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/horoscopul-zilei-20122026",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b27a4c95c297_horoscop_5.webp",
+    "data": "2026-12-20T10:52:22Z"
+  },
+  {
+    "titlu": "António Guterres își încheie mandatul la conducerea ONU",
+    "rezumat": "După un deceniu în fruntea Organizației Națiunilor Unite, António Guterres își va încheia activitatea pe 31 decembrie. Fostul premier portughez s-a concentrat constant pe promovarea acțiunilor climatice globale.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/antonio-guterres-isi-incheie-mandatul-ca-secretar-general-al-onu-dupa-10-ani-consiliul-de-securitate-al-onu-a-esuat-a-11-a-oara-sa-desemneze-un-succesor-21095446",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2025/06/shutterstock_2522052525-scaled.jpg",
+    "data": "2026-12-20T10:52:22Z"
+  },
+  {
+    "titlu": "Accesul la locuri de muncă, limitat de lipsa transportului public",
+    "rezumat": "Peste 130 de localități din Republica Moldova nu au conexiuni de transport către centrele raionale. Expert-Grup avertizează că această izolare restrânge drastic perspectivele profesionale pentru cetățenii din zonele rurale.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/circa-135-de-localitati-nu-au-transport-public-spre-centrele-raionale-ceea-ce-limiteaza-accesul-la-locuri-de-munca",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797763654349-ouhd9evwpu.jpg",
+    "data": "2026-12-20T10:52:22Z"
+  },
+  {
+    "titlu": "Controverse după sacrificarea unui porc într-un liceu din Constanța",
+    "rezumat": "Elevii și profesorii unui liceu din Constanța au marcat tradiția Ignatului prin tăierea unui porc în curtea instituției. Activitatea a inclus prepararea tradițională a alimentelor în laboratoarele școlare.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/elevii-si-profesorii-unui-liceu-din-constanta-au-2580549.html",
+    "imagine": "https://cdn.adh.reperio.news/image-a/a7780717-ec25-4762-8b66-a79a71507db4/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-20T10:52:22Z"
+  },
+  {
+    "titlu": "Mașină de lux, căutată de autoritățile belgiene, reținută la Sculeni",
+    "rezumat": "Poliția de Frontieră a depistat la punctul Sculeni un autoturism evaluat la 400.000 de lei, dat în urmărire internațională de Belgia. Șoferul ucrainean a susținut că nu era la curent cu situația juridică a vehiculului.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/politia-de-frontiera-o-masina-in-valoare-de-400-000-de-lei-cautata-de-autoritatile-din-belgia-descoperita-la-ptf-sculeni-autoturismul-era-condus-de-un-barbat-din-ucraina-foto-1922404520102026121223072131",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23072131/1/fronti.jpg?width=640",
+    "data": "2026-12-20T10:52:22Z"
+  },
+  {
     "titlu": "Vortexul polar ar putea aduce o iarnă severă în Europa",
     "rezumat": "Meteorologii avertizează că vremea s-ar putea schimba radical după sărbători. Modelele pe termen lung indică o posibilă destabilizare majoră a vortexului polar la mijlocul lunii ianuarie 2027.",
     "sursa": "UNIMEDIA",
@@ -6235,68 +6298,5 @@
     "link": "https://www.jurnal.md/ro/news/657357d907880a12/adunarea-populara-a-gagauziei-are-un-nou-presedinte-cine-este-dmitri-chiseev.html",
     "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261219131216/d835ec90-6446-432f-8b98-0d5b21e07196.jpg",
     "data": "2026-12-19T11:22:15Z"
-  },
-  {
-    "titlu": "Galați: Femeie arestată preventiv după ce și-a înjunghiat partenerul",
-    "rezumat": "O femeie de 42 de ani din județul Galați a fost reținută pentru 30 de zile după ce și-a atacat concubinul cu un cuțit. Incidentul a izbucnit pe fondul consumului excesiv de alcool.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/evenimente/o-femeie-din-galati-in-arest-preventiv-dupa-ce-si-a-injunghiat-iubitul-in-piept-4087531",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMCUyRjAxJTJGMjM2NTc0N18yMzY1/NzQ3X3Byb2ZpbWVkaWEtMDE1OTc5NTY2/Mi5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD01NTY4NmVkOWJkYjkwN2E0ZWIxNTEwZDczYmIwMzc1Ng==.thumb.jpg",
-    "data": "2026-12-19T11:22:15Z"
-  },
-  {
-    "titlu": "Tot mai multe femei singure cumpără primele locuințe fără partener",
-    "rezumat": "Femei din diverse regiuni explică motivele pentru care nu mai așteaptă să se căsătorească pentru a achiziționa o locuință. Cumpărătoarele singure le depășesc acum numeric pe cele care achiziționează case împreună cu un partener.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/single-women-homebuyers-outpace-single-men-2026-12",
-    "imagine": "https://i.insider.com/6b231e23bcb528b2c13f7a02?width=1200&format=jpeg",
-    "data": "2026-12-19T11:22:15Z"
-  },
-  {
-    "titlu": "Schimbări majore anunțate de EHF în handbalul pentru echipe naționale",
-    "rezumat": "Comitetul Executiv al Federației Europene de Handbal, întrunit la Katowice, a decis reformarea competițiilor internaționale. Forul continental a aprobat introducerea Ligii Națiunilor și a Jocurilor Europene.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/handbal-ehf-anunta-schimbari-majore-in-competitiile-echipelor-nationale-si-introduce-liga-natiunilor-si-jocurile-europene-1922401419052026121323069503",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23069503/1/ehf.png?width=640",
-    "data": "2026-12-19T11:22:15Z"
-  },
-  {
-    "titlu": "Universitatea de Medicină din Chișinău a primit ecografe noi finanțate de România",
-    "rezumat": "Departamentul pentru Relația cu Republica Moldova a finanțat achiziționarea a două sisteme ecografice digitale pentru USMF „Nicolae Testemițanu”. Valoarea totală a echipamentelor medicale depășește 818.000 de lei.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/drrm-a-dotat-universitatea-de-medicina-cu-doua-sisteme-ecografice-digitale-investitia-depaseste-818-000-lei",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/emil-ceban-romeo-mosoiu.jpg",
-    "data": "2026-12-19T11:22:15Z"
-  },
-  {
-    "titlu": "Noi acuzații ale Moscovei privind un atac ucrainean asupra podului Crimeei",
-    "rezumat": "Rusia susține că Ucraina a vizat din nou cu drone podul Kerci, care asigură legătura rutieră și feroviară cu peninsula Crimeea. Această infrastructură strategică a fost anexată ilegal de Rusia în 2014.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/podul-kerci-din-nou-sub-atac-rusia-acuza-ucraina-ca-a-lovit-legatura-feroviara-cu",
-    "imagine": "https://www.datocms-assets.com/43475/1689570101-pod-crimeea.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-19T11:22:15Z"
-  },
-  {
-    "titlu": "Misterul supernovei dispărute din anul 1054",
-    "rezumat": "În timp ce jumătate dintre astronomii epocii au consemnat o explozie stelară majoră, cercetătorii încearcă acum să afle de ce restul lumii a păstrat tăcerea. Un studiu recent oferă noi ipoteze despre acest paradox istoric.",
-    "sursa": "New Scientist",
-    "regiune": "INT",
-    "link": "https://www.newscientist.com/article/2590719-negligence-or-cover-up-solving-the-mystery-of-europes-missing-supernova",
-    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321916414.jpg",
-    "data": "2026-12-19T11:12:19Z"
-  },
-  {
-    "titlu": "Levski Sofia se adresează TAS după meciul cu Olympique Marseille",
-    "rezumat": "Clubul bulgar Levski Sofia ia în considerare să depună plângere la Tribunalul de Arbitraj Sportiv. Formația contestă rezultatul partidei disputate împotriva celor de la Olympique Marseille.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/liga-europa-levski-sofia-se-va-adresa-tas-si-contesta-rezultatul-meciului-cu-olympique-marseille-1922401619512026121223069128",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23069128/1/uefa-1.jpg?width=640",
-    "data": "2026-12-19T11:12:19Z"
   }
 ]
