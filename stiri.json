@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Inteligența artificială simulează tragerea Loteriei de Crăciun",
+    "rezumat": "Un simulator bazat pe tehnologia Alibaba Qwen anticipează numerele care ar putea câștiga la faimoasa extragere de Crăciun. În prima simulare a sistemului, numărul indicat a fost 43.721.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/20/local-ai-based-on-alibabas-qwen-simulates-2026-christmas-lottery-draw",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/88/66/1200x675_cmsv2_8a5c3bbc-8154-513f-bb94-a019c180d05c-10038866.jpg",
+    "data": "2026-12-20T11:22:41Z"
+  },
+  {
+    "titlu": "Păsări de pe noile bancnote euro, prezente și în Moldova",
+    "rezumat": "Patru specii de păsări alese de Banca Centrală Europeană pentru viitoarele bancnote pot fi admirate și în Republica Moldova. Printre acestea se numără barza albă și pescărașul albastru.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/patru-specii-de-pasari-de-pe-viitoarele-bancnote-euro-pot-fi-admirate-si-in-republica-moldova",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/bancnote-euro-main.png",
+    "data": "2026-12-20T11:22:41Z"
+  },
+  {
+    "titlu": "Republica Moldova va exporta peste 12 tone de melci în Grecia",
+    "rezumat": "Un producător din Republica Moldova va livra în Grecia 10 tone de melci și 2,5 tone de carne de melc. Autoritățile poartă discuții și pentru atragerea unei investiții în procesarea locală.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93109/republica-moldova-exporta-si-melci-peste-12-tone-vor-ajunge-in-grecia-se-discuta-si-despre-investitii-in-procesare",
+    "imagine": "https://storage.moldova1.md/images/fe02ef12-fe20-4c1d-980e-7ce7a8305e4d.jpg",
+    "data": "2026-12-20T11:22:41Z"
+  },
+  {
+    "titlu": "Premierul israelian cere opoziției responsabilitate după violențe",
+    "rezumat": "Guvernul israelian refuză să cedeze în fața violențelor, după ce zeci de polițiști au fost răniți în proteste. Liderul executivului a făcut apel la calm și la o atitudine responsabilă din partea opoziției.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/premierul-israelian-gadi-eisenkot-afirma-ca-guvernul-sau-nu-va-ceda-in-fata-violentei-si-cere-opozitiei-sa-actioneze-responsabil-1922400620052026121323072153",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23072153/1/gadi-eisenkot-fb.jpg?width=640",
+    "data": "2026-12-20T11:22:41Z"
+  },
+  {
+    "titlu": "Mărturii cutremurătoare despre un militar ucis la Revoluție",
+    "rezumat": "Un tânăr de 21 de ani a căzut victimă evenimentelor din decembrie 1989, după ce a mers în misiune în locul unui coleg bolnav. Tatăl acestuia acuză responsabilii militari pentru moartea sa.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/cei-trei-spioni-rusi-au-ordonat-sa-se-traga-pe-2580555.html",
+    "imagine": "https://cdn.adh.reperio.news/image-4/4576aec7-cbe5-4b8a-9fed-8e5818483693/index.webp?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-20T11:22:41Z"
+  },
+  {
+    "titlu": "Vinuri spumante moldovenești oferite drept cadou oficialilor europeni",
+    "rezumat": "O colecție unică de șase spumante autohtone, dedicate clusterelor de negociere cu UE, a fost lansată pentru a fi dăruită oficialilor europeni. Sticlele poartă semnătura a șase producători de la Chișinău.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/sase-spumante-moldovenesti-dedicate-clusterelor-de-negociere-cu-ue-vor-fi-oferite-oficialilor-europeni",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797765268899-o6v44nrmo4.jpg",
+    "data": "2026-12-20T11:22:41Z"
+  },
+  {
+    "titlu": "Discrepanțe guvernamentale între Sănătate și Educație în ordonanța „trenuleț”",
+    "rezumat": "Forma finală a ordonanței prevede un termen de șase luni pentru revizuirea gărzilor din Sănătate, în timp ce Educația nu beneficiază de nicio clarificare pentru plata cu ora.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/guvernul-a-introdus-in-forma-finala-a-oug-trenulet-un-termen-de-6-luni-pentru-revizuirea-platii-garzilor-si-a-sporurilor-din-sanatate-pentru-educatie-niciun-termen-pentru-corectare",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/OUG-trenulet-sanatate.jpg",
+    "data": "2026-12-20T11:22:41Z"
+  },
+  {
+    "titlu": "Șeful comunicării de la Microsoft se retrage din funcție",
+    "rezumat": "Frank Shaw, directorul de comunicare al companiei Microsoft pentru o lungă perioadă, a decis să plece. Într-un interviu, acesta a povestit cum a ajuns în domeniul relațiilor publice.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/microsoft-communications-chief-frank-shaw-is-stepping-down-2026-12",
+    "imagine": "https://i.insider.com/6b22ab386a13df8526f54487?width=1200&format=jpeg",
+    "data": "2026-12-20T11:22:41Z"
+  },
+  {
+    "titlu": "Solstițiul de iarnă marchează cea mai scurtă zi din an",
+    "rezumat": "Cel mai scurtă zi a anului va avea loc luni seară, marcând în mod oficial începutul iernii astronomice. Cu această ocazie sunt respectate numeroase obiceiuri și tradiții vechi.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/solstitiul-de-iarna-2026-ziua-cea-mai-scurta-din-an-obiceiuri-si-traditii-nestiute-21095415",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2024/12/beautiful-nature-starry-sky-with-snowy-fir-2023-11-27-05-32-47-utc-1-scaled.jpg",
+    "data": "2026-12-20T11:22:41Z"
+  },
+  {
+    "titlu": "Atenție la escrocheriile cu cazările false de Revelion",
+    "rezumat": "Autoritățile avertizează turiștii asupra anunțurilor înșelătoare de pe internet pentru vacanța de iarnă. Infractorii folosesc imagini cu pensiuni reale pentru a obține avansuri financiare.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/tepe-cu-cazari-de-revelion-escrocii-folosesc-fotografii-ale-unor-pensiuni-reale-p",
+    "imagine": "https://www.datocms-assets.com/43475/1797761377-peaktural_photo-alps-7922246.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-20T11:22:41Z"
+  },
+  {
     "titlu": "Zeci de mii de gospodării din Zaporojie, fără curent în urma bombardamentelor",
     "rezumat": "Atacurile rusești din ultimele 24 de ore s-au soldat cu patru morți și 65 de răniți în Ucraina. O stație electrică din Zaporojie a fost grav avariată, lăsând peste 40.000 de familii fără energie electrică.",
     "sursa": "Realitatea.md",
@@ -6208,95 +6298,5 @@
     "link": "https://moldova1.md/p/93019/un-rechin-considerat-disparut-de-peste-un-secol-redescoperit-datorita-unui-videoclip-de-pe-youtube",
     "imagine": "https://storage.moldova1.md/images/ba2cdbb1-aca9-4f25-aa02-1ef7f135be33.jpg",
     "data": "2026-12-19T11:42:33Z"
-  },
-  {
-    "titlu": "O lecție neașteptată de parenting la premiera filmului Avengers",
-    "rezumat": "Un tată a mers la proiecția de debut a noului film din seria Avengers fără să anticipeze impactul emoțional pe care îl va avea. Experiența din sala de cinema i-a oferit o perspectivă profundă asupra rolului de părinte.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/avengers-doomsday-parenting-fatherhood-perspective-lesson-what-will-child-remember-2026-12",
-    "imagine": "https://i.insider.com/6b25c31c480751c4521e049a?width=1200&format=jpeg",
-    "data": "2026-12-19T11:42:33Z"
-  },
-  {
-    "titlu": "Alertă aeriană și mesaj RO-Alert emis în județul Tulcea",
-    "rezumat": "Autoritățile au transmis un mesaj RO-Alert pentru locuitorii din nordul și estul județului Tulcea. Avertizarea a fost emisă în urma unei notificări oficiale primite de la Statul Major al Forțelor Aeriene.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/un-nou-mesaj-ro-alert-in-judetul-tulcea-populatia-din-zonele-de-nord-si-de-est-avertizata-de-autoritati.html",
-    "imagine": "https://stirileprotv.ro/img/2026/08/08/121343/shutterstock-2331583131-1.jpg?fm=jpg&q=80&fit=crop&crop=3000%2C1688%2C0%2C63&watermark=og&w=1280",
-    "data": "2026-12-19T11:42:33Z"
-  },
-  {
-    "titlu": "Nicușor Dan susține că dronele care au lovit nave sunt rusești",
-    "rezumat": "Președintele a declarat că dronele care au atacat navele comerciale în Marea Neagră provin din Rusia, fiind lansate din Peninsula Crimeea. Traiectoria aparatelor de zbor constituie principala dovadă în acest sens.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/nicusor-dan-dronele-care-au-lovit-navele-comerciale-ieri-sunt-drone-rusesti-trimise-din-peninsula-crimeea-dovada-este-traiectoria-lor_1006693.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/nicusor-dan-647.jpg",
-    "data": "2026-12-19T11:42:33Z"
-  },
-  {
-    "titlu": "Cer roz deasupra unui oraș din germanie din cauza unui fenomen",
-    "rezumat": "Un eveniment luminos neobișnuit a colorat cerul într-o nuanță de roz deasupra localității Fürth din Bavaria. Fenomenul a creat panică printre localnici, care au suspectat prezența unei nave extraterestre, mobilizând și echipajele de poliție.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/cerul-unui-oras-din-germania-a-devenit-roz-peste-noapte-localnicii-au-crezut-ca-asista-la-aparitia-unei-nave-extraterestre-21094876",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/whatsapp-image-2026-12-19-at-13-33-50.jpeg",
-    "data": "2026-12-19T11:42:33Z"
-  },
-  {
-    "titlu": "Interviuri exclusive cu lideri de opinie pe o platformă online",
-    "rezumat": "Platforma propune o serie de discuții online alături de cei mai influenți formatori de opinie. Utilizatorii pot urmări interviuri cu parlamentari, miniștri, primari și lideri ai societății civile.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/interviurile-digi24-ro",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
-    "data": "2026-12-19T11:42:33Z"
-  },
-  {
-    "titlu": "Anularea proiecțiilor filmului Dune în China din cauza costumelor",
-    "rezumat": "Decizia de a anula difuzarea noului film în cinematografele din China ar fi legată de inspirația din spatele unuia dintre costume. Designerul a recunoscut că figura lui Dalai Lama a stat la baza realizării unui veșminte din peliculă.",
-    "sursa": "CBS News World",
-    "regiune": "INT",
-    "link": "https://www.cbsnews.com/news/dune-part-three-china-cancelled-dalai-lama",
-    "imagine": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/deb35d86-2766-4dba-ba48-3304f959637e/thumbnail/1200x630/a9be16e9df1e4102548e04bf6032271b/gettyimages-2309849477.jpg",
-    "data": "2026-12-19T11:42:33Z"
-  },
-  {
-    "titlu": "Zona Aviației din Capitală depășește media imobiliară cu 40%",
-    "rezumat": "Prețul mediu pentru apartamentele noi din cartierul Aviației a ajuns la 3.230 de euro pe metru pătrat plus TVA. Valoarea ridicată este motivată de poziționarea în inima zonei de business a Bucureștiului și de cererea crescută.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/imobiliare-bucuresti/preturile-zona-aviatiei-mai-mari-40-la-suta-2030207",
-    "imagine": "https://s2.ziareromania.ro/?mmid=479ce56b23fe835157",
-    "data": "2026-12-19T11:42:33Z"
-  },
-  {
-    "titlu": "Moscova acuză Ucraina de escaladarea tensiunilor în Marea Neagră",
-    "rezumat": "Ministerul de Externe al Rusiei a acuzat Ucraina că folosește coridorul destinat cerealelor pentru transporturi militare. Moscova susține că această situație agravează considerabil tensiunile din Marea Neagră.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/rusia-acuza-ucraina-de-escaladarea-in-marea-neagra",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797679776238-r0op23aqn1e.jpg",
-    "data": "2026-12-19T11:32:15Z"
-  },
-  {
-    "titlu": "Rusia dă vina pe Ucraina după incidentele navale din Marea Neagră",
-    "rezumat": "Moscova a acuzat Ucraina pentru situația din Marea Neagră, în urma unor incidente în care mai multe nave au fost lovite în apropierea României. Autoritățile române au confirmat că dronele implicate erau de origine rusă.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/international/ucraina-e-de-vina-ce-a-sustinut-rusia-inainte-ca-nicusor-dan-sa-iasa-si-sa-spuna-ale-cui-erau-dronele-care-au-lovit-ieri-pe-marea-neagra---2774537.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/19/1797679482-700e25e6-e8ff-4cf6-a1e1-4ecd13f71c73.webp",
-    "data": "2026-12-19T11:32:15Z"
-  },
-  {
-    "titlu": "„Avengers: Doomsday” stabilește un nou record istoric în box office",
-    "rezumat": "Cea mai recentă producție a studiourilor Marvel a spulberat așteptările în cinemateci. Filmul a înregistrat cel mai profitabil debut din istoria industriei cinematografice.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/muzica-si-filme/avengers-doomsday-rescrie-istoria-box-office-ului-record-de-incasari-din-avanpremiere-19291750",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/09/avengers-doomsday.jpg",
-    "data": "2026-12-19T11:32:15Z"
   }
 ]
