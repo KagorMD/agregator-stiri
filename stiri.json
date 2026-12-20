@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Zeci de mii de gospodării din Zaporojie, fără curent în urma bombardamentelor",
+    "rezumat": "Atacurile rusești din ultimele 24 de ore s-au soldat cu patru morți și 65 de răniți în Ucraina. O stație electrică din Zaporojie a fost grav avariată, lăsând peste 40.000 de familii fără energie electrică.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/peste-40-000-de-familii-din-zaporojie-au-ramas-fara-energie-electrica-dupa-un-atac-rusesc",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/atacuri-Ucraina.jpg",
+    "data": "2026-12-20T11:12:58Z"
+  },
+  {
+    "titlu": "Ministerul de Interne din Australia, vizat de un atac cibernetic",
+    "rezumat": "Departamentul pentru Afaceri Interne din Australia a fost ținta unui atac cibernetic. Incidentul vine pe fondul avertismentelor lansate de autorități privind riscurile tot mai mari ale utilizării inteligenței artificiale în atacurile informatice.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/22/73/1200x675_cmsv2_264a9eb4-064c-5cc3-83ee-4d1e560e866d-10042273.jpg",
+    "data": "2026-12-20T11:12:58Z"
+  },
+  {
+    "titlu": "Personalități culturale din Republica Moldova, decorate de președintele României",
+    "rezumat": "Actorul și prezentatorul Anatol Durbală, alături de altefiguri culturale importante din Republica Moldova, au primit distincții din partea președintelui României. Anunțul vine în contextul aprecierii activității acestora în slujba culturii.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/9c46aefb03f72a1c/actorul-anatol-durbala-si-alte-personalitati-de-cultura-din-republica-moldova-decorati-de-presedintele-romaniei.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026122013128/22c3b474-f5fd-4636-a0e1-726ca436cab5.jpg",
+    "data": "2026-12-20T11:12:58Z"
+  },
+  {
     "titlu": "Programul Poștei Moldovei în zilele de sărbătoare",
     "rezumat": "Întreprinderea de stat „Poșta Moldovei” anunță că toate subdiviziunile sale vor fi închise în zilele de 25 decembrie 2026, 1, 7 și 8 ianuarie 2027.",
     "sursa": "UNIMEDIA",
@@ -6270,33 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.go4it.ro/content/muzica-si-filme/avengers-doomsday-rescrie-istoria-box-office-ului-record-de-incasari-din-avanpremiere-19291750",
     "imagine": "https://www.go4it.ro/wp-content/uploads/2026/09/avengers-doomsday.jpg",
-    "data": "2026-12-19T11:32:15Z"
-  },
-  {
-    "titlu": "Fenomenul spectaculos prin care ciupercările luminează lemnul în descompunere",
-    "rezumat": "Cunoscut încă din antichitate sub denumirea de „foxfire”, fenomenul de bioluminiscență produs de anumite ciuperci continuă să uimească. Acest proces natural transformă lemnul mort într-un adevărat spectacol vizual nocturn.",
-    "sursa": "Știință & Tehnică",
-    "regiune": "RO",
-    "link": "https://stiintasitehnica.com/cum-ciupercile-transforma-lemnul-in-bijuterii-luminoase",
-    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/bioluminwood-1152x648-1.jpg",
-    "data": "2026-12-19T11:32:15Z"
-  },
-  {
-    "titlu": "Testamentul lui Warren Buffett a stârnit controverse în mediul online",
-    "rezumat": "Ultima dorință a miliardarului Warren Buffett a fost aspru criticată de public, fiind considerată risipitoare și greșit orientată. Elon Musk a descris public decizia investitorului drept una alarmantă.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/warren-buffett-will-wealth-family-inheritance-estate-musk-berkshire-stock-2026-12",
-    "imagine": "https://i.insider.com/6b25465f666adb1ee15a3d7f?width=1200&format=jpeg",
-    "data": "2026-12-19T11:32:15Z"
-  },
-  {
-    "titlu": "Mesaj RO-Alert emis pentru nordul și estul județului Tulcea",
-    "rezumat": "Locuitorii din nordul și estul județului Tulcea au primit sâmbătă avertizări prin sistemul RO-Alert. Inspectoratul General pentru Situații de Urgență a acționat în urma unei notificări primite de la Armată.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/mesaj-ro-alert-transmis-pentru-nordul-si-estul-judetului-tulcea-23862925",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/drona-scaled.jpg",
     "data": "2026-12-19T11:32:15Z"
   }
 ]
