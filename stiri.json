@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Șofer surprins pe contrasens pe centura Oradea",
+    "rezumat": "Un șofer a fost filmat sâmbătă dimineață în timp ce circula haotic pe contrasens, pe centura Oradiei, în zona dintre magazinele Metro și Selgros.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/soferul-filmat-pe-contrasens-pe-centura-oradea-care-a-blocat-circulatia-a-primit-o-amenda-usturatoare-21095335",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/sofer-contrasens-19122026.jpg",
+    "data": "2026-12-20T07:42:16Z"
+  },
+  {
+    "titlu": "Șofer beat și agresiv oprit de polițiști cu focuri de armă în Neamț",
+    "rezumat": "Polițiștii din Neamț au tras cu armamentul din dotare pentru a opri un șofer extrem de agresiv, care circula pe contrasens și avea o alcoolemie de 0,97 mg/l în aerul expirat. După ce a lovit un stâlp, mașina s-a oprit pe un teren agricol.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/neamt-politistii-au-folosit-armamentul-dotare-opri-sofer-acesta-avut-comportament-periculos-intrat-contrasens-i-amenintat-politisti-avea-concentratie-0-97-mg-l-alcool-pur-aerul-expirat-1922403420392026120923071649",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23071649/1/116789714-3048715208573026-6185457900783244075-o.jpg?width=640",
+    "data": "2026-12-20T07:42:16Z"
+  },
+  {
+    "titlu": "Prognoza meteo: Duminică cu ceață și temperaturi de până la 11 grade",
+    "rezumat": "Vremea va fi variabilă duminică în Republica Moldova, cu ceață densă în nord și în Chișinău. Temperaturile maxime vor ajunge până la 11 grade Celsius în regiunile mai calde.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/duminica-cu-ceata-si-temperaturi-de-pana-la-11-grade",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/02/ceata-traseu.jpg",
+    "data": "2026-12-20T07:42:16Z"
+  },
+  {
+    "titlu": "Guvernul pregătim modificări pentru stabilirea prețului la motorină",
+    "rezumat": "Executivul de la Chișinău vrea să acorde ANRE noi atribuții pentru modificarea formulei de calcul a prețului la motorină în caz de criză. Schimbarea ar elimina necesitatea declarării stării de urgență pentru astfel de intervenții.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/guvernul-umbla-la-formula-pretului-motorinei-anre-ar-putea-primi-noi-puteri",
+    "imagine": "https://bani.md/wp-content/uploads/2024/06/motorina.jpg",
+    "data": "2026-12-20T07:42:16Z"
+  },
+  {
     "titlu": "Sute de rețineri la protestele din Franța în plin sezon de cumpărături",
     "rezumat": "Poliția franceză a intervenit cu gaze lacrimogene și a reținut sute de persoane în timpul protestelor legate de costul vieții. Manifestațiile au dat Peste cap traficul și activitatea comercială în cel mai aglomerat weekend dinaintea Crăciunului.",
     "sursa": "News.ro",
@@ -6262,41 +6298,5 @@
     "link": "https://www.mediafax.ro/social/trei-zile-libere-suplimentare-pentru-bugetari-in-2027-guvernul-a-stabilit-datele-si-cine-nu-va-beneficia-de-minivacante-23862807",
     "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/05/pexels-towfiqu-barbhuiya-3440682-12052483-scaled.jpg",
     "data": "2026-12-19T08:42:34Z"
-  },
-  {
-    "titlu": "Noua majoritate din Găgăuzia și-a împărțit funcțiile în Adunarea Populară",
-    "rezumat": "Deputații socialiști și cei apropiați grupării Șor au format o majoritate în Adunarea Populară a Găgăuziei. Aceștia au stabilit conducerea instituției și șefii comisiilor de profil.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/gagauzia-alianta-sor-dodon-a-impartit-functiile-in-adunarea-populara-cine-sunt-noii-vicepresedinti-si-sefii-de-comisii",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797669492253-1blz55t2vj3.jpg",
-    "data": "2026-12-19T08:42:34Z"
-  },
-  {
-    "titlu": "Sudanul a cerut la FIFA calificare directă la Cupa Mondială din 2030",
-    "rezumat": "Federația din Sudan a solicitat oficial forului mondial să o califice direct la Cupa Mondială din 2030, ocolind preliminariile. Țara se confruntă în prezent cu un grav război civil și o criză alimentară majoră.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/oficial-o-tara-a-depus-cerere-la-fifa-sa-nu-mai-joace-preliminariile-vrea-direct-la-cupa-mondiala-4670251",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI1JTJGMTAl/MkYxNSUyRjIzOTQ4NTNfMjM5NDg1M19j/dXBhbW9uZGlhbGEucG5nJnc9MTIwMCZo/PTYzMCZ6Yz0xJmhhc2g9MzcxMDU0MzA0YjU2MmIwZTNlMTFiNjVhOGE1YzRhODk=.thumb.jpg",
-    "data": "2026-12-19T08:42:34Z"
-  },
-  {
-    "titlu": "Petrolul Ploiești întâlnește FC Voluntari pe teren propriu",
-    "rezumat": "Echipa Petrolul Ploiești joacă sâmbătă seară împotriva celor de la FC Voluntari pe stadionul „Ilie Oană”. Ploieștenii încearcă să pună capăt unei serii negative de rezultate înainte de Crăciun.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/petrolul-fc-voluntari-live-text-ora-19-00-ploiestenii-vor-sa-incheie-seria-negativa-inainte-de-craciun.html",
-    "imagine": "https://www.sport.ro/img/2026/12/19/072650/petrolul-ploiesti-universitatea-craiova-superliga-superbet-6122026.jpg?fm=jpg&q=80&fit=crop&crop=7338%2C4128%2C0%2C688&w=1280",
-    "data": "2026-12-19T08:42:34Z"
-  },
-  {
-    "titlu": "Noua conducere a Găgăuziei ridică semne de întrebare la Chișinău",
-    "rezumat": "Alegerea noilor lideri ai Adunării Populare din Găgăuzia complică relațiile cu Chișinăul. Experții avertizează că această numire menține influența Kremlinului în regiune.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93042/legislativul-de-la-comrat-are-un-nou-presedinte-si-doi-vicepresedinti-sirkeli--asistam-la-mentinerea-controlului-kremlinului-",
-    "imagine": "https://storage.moldova1.md/images/1bfea343-bab4-4e8a-b742-e120b40a97ec.jpg",
-    "data": "2026-12-19T08:32:27Z"
   }
 ]
