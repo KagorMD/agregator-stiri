@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Suspect reținut după un incendiu fatal în Irlanda",
+    "rezumat": "Un bărbat a fost arestat în legătură cu un incendiu produs în luna octombrie, în care cinci membri ai aceleiași familii și-au pierdut viața. Tragedia a avut loc în localitatea Waterford.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/waterford-arson-attack-man-arrested-b3105945.html",
+    "imagine": "https://static.independent.co.uk/2026/10/17/15/918018b2424bf5778627d227ec885bc0Y29udGVudHNlYXJjaGFwaSwxNzkyMzMxNjc3-2.86203678.jpg?width=1200&height=800&crop=1200:800",
+    "data": "2026-12-20T16:03:11Z"
+  },
+  {
+    "titlu": "A începe vacanța de iarnă pentru elevi",
+    "rezumat": "Elevii din clasele primare, gimnaziale și liceale vor intra în curând în vacanța de iarnă. Aceasta va dura 17 zile, timp în care copiii vor rămâne acasă.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/0b19ccf91053e807/vine-vacanta-de-iarna-cand-incepe-si-cat-timp-vor-sta-copii-acasa.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261216201232/2704ebcb99ff08deac4b1ba68489fb7db56183aa4dd6681ba28f4eaf9157094b.png",
+    "data": "2026-12-20T16:03:11Z"
+  },
+  {
+    "titlu": "Studiu controversat în SUA: pacienți tratați cu o substanță chimică",
+    "rezumat": "FDA a autorizat un studiu clinic în care un cetățean chinez va injecta bolnavi de cancer cu dioxid de clor. Proiectul a stârnit controverse aprinse în rândul specialiștilor.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/mapamond/experiment-controversat-autorizat-in-sua-pacienti-cu-cancer-injectati-cu-o-substanta-folosita-ca-inalbitor-e-o-nebunie-4088619",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA2dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjAl/MkYwNiUyRjA3JTJGMTE5NDI4MV8xMTk0/MjgxX2luYWxiaXRvci1wcm9maW1lZGlh/LTA1MTEzNTY0MDcuanBnJnc9MTIwMCZo/PTYzMCZ6Yz0xJmhhc2g9MDUyNTY0MGQwNmQwZTE5YWM4Y2NmZWY1YmUwNjkzMTk=.thumb.jpg",
+    "data": "2026-12-20T16:03:11Z"
+  },
+  {
+    "titlu": "Avertisment sever din Cuba privind o eventuală invazie americană",
+    "rezumat": "Președintele cubanez Diaz-Canel susține că eventuali invadatori vor întâmpina un „iad pe pământ”. Declarația vine pe fondul zvonurilor privind o posibilă acțiune militară a Statelor Unite.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/06/getty_6a227e2740-1780645415.jpg?resize=1920%2C1440",
+    "data": "2026-12-20T16:03:11Z"
+  },
+  {
+    "titlu": "Bărbat de 78 de ani găsit împușcat la Strășeni",
+    "rezumat": "Un bărbat în vârstă de 78 de ani a fost găsit fără suflare în propria locuință din raionul Strășeni. Poliția investighează cazul ca fiind o sinucidere, la fața locului fiind descoperit un pistol deținut legal și un bilet de adio.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/un-barbat-de-78-de-ani-gasit-mort-in-propria-locuinta-la-straseni-politia-examineaza-versiunea-unui-suicid",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/acces-interzis-politia.jpg",
+    "data": "2026-12-20T16:03:11Z"
+  },
+  {
+    "titlu": "Avertisment: Primul atac cibernetic major al Inteligenței Artificiale, estimat pentru 2027",
+    "rezumat": "Specialiștii avertizează că în anul 2027 am putea asista la primul atac real al unor agenți autonomi bazați pe Inteligență Artificială. Acesta ar putea duce la oprirea unor servicii vitale și la extinderea atacurilor cibernetice.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/avertisment-infricosator-in-2027-va-fi-primul-atac-al-inteligentei-artificiale-in-viata-reala-cu-oprirea-de-servicii-vitale.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/20/155503/shutterstock-2517719301.jpg?fm=jpg&q=80&fit=crop&crop=5000%2C2813%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-20T16:03:11Z"
+  },
+  {
+    "titlu": "Credite bancare de peste 8,5 miliarde de lei în noiembrie",
+    "rezumat": "Băncile din Republica Moldova au acordat credite noi în valoare de 8,5 miliarde de lei pe parcursul lunii noiembrie. Cea mai mare parte a sumei, reprezentând 74,3%, a fost accesată de mediul de afaceri.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/credite-noi-de-peste-85-miliarde-de-lei-acordate-de-banci-in-noiembrie",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797782349320-aqaa1yuvw9k.jpg",
+    "data": "2026-12-20T16:03:11Z"
+  },
+  {
+    "titlu": "Republica Moldova ar putea închide 25 de capitole de negociere până în 2027",
+    "rezumat": "Oficialii susțin că integrarea europeană a Republicii Moldova se află într-un stadiu avansat. Țara ar putea închide până la 25 de capitole tematice de negociere cu UE până la sfârșitul anului 2027.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93114/integrarea-europeana-nu-ar-putea-fi-mai-reala-decat-este-acum--republica-moldova-ar-putea-inchide-pana-la-25-de-capitole-de-negociere-in-2027",
+    "imagine": "https://storage.moldova1.md/images/de4ac9c8-b00d-49e7-83a9-5a69e9ad8e08.jpg",
+    "data": "2026-12-20T16:03:11Z"
+  },
+  {
+    "titlu": "Un brad din Marea Britanie a devenit atracție turistică pe Google Maps",
+    "rezumat": "Un brad plantat în curtea unei case în 1979 a ajuns să Meargă la o înălțime de 15 metri. Arborele a devenit o adevărată atracție turistică și adună recenzii de cinci stele pe Google Maps.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/un-brad-plantat-in-gradina-unei-case-in-1979-a-devenit-atractie-turistica-21095660",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/profimedia-1057765814.jpg",
+    "data": "2026-12-20T16:03:11Z"
+  },
+  {
     "titlu": "O peliculă albicioasă a apărut pe pereții Capelei Sixtine",
     "rezumat": "Un strat albicios a fost detectat pe pereții Capelei Sixtine, vizavi de celebra operă Judecata de Apoi. Fresca lui Michelangelo nu este afectată și nu se află în pericol, zona fiind deja supusă unor curățări delicate în acest an.",
     "sursa": "Euronews Business",
@@ -6217,86 +6298,5 @@
     "link": "https://www.news.ro/externe/administratia-trump-data-in-judecata-pentru-utilizarea-datelor-pasagerilor-aerieni-in-vederea-arestarii-imigrantilor-1922402319492026121623070072",
     "imagine": "https://i0.1616.ro/media/2/2701/33639/23070072/1/ice-agenti.jpg?width=640",
     "data": "2026-12-19T15:42:33Z"
-  },
-  {
-    "titlu": "Infrastructură modernizată în toate satele din Florițoaia Veche",
-    "rezumat": "Comuna din raionul Ungheni beneficiază acum de drumuri reabilitate și iluminat stradal complet. Proiectele au fost finanțate prin programe naționale și fonduri europene.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93060/floritoaia-veche-drumuri-modernizate-si-iluminat-stradal-extins-in-toate-cele-trei-sate-ale-comunei-acoperirea-a-ajuns-la-100-",
-    "imagine": "https://storage.moldova1.md/images/8dbbcc49-d2d0-4325-8945-97382c1692c1.jpg",
-    "data": "2026-12-19T15:42:33Z"
-  },
-  {
-    "titlu": "Gala Cercetătorilor 2026: Zeci de premii și fonduri majorate",
-    "rezumat": "Douăzeci și unu de cercetători din Republica Moldova au fost premiați pentru excelență științifică. Bugetul alocat cercetării a crescut în acest an cu peste paisprezece procente.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/f761c6bd5768b8f2/gala-cercetatorilor-2026-21-de-specialisti-premiati-si-peste-853-de-milioane-de-lei-alocate-cercetarii-si-inovarii.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261219141240/4e95930d-8d4d-4dbc-9711-baa2d1b8048e.jpg",
-    "data": "2026-12-19T15:42:33Z"
-  },
-  {
-    "titlu": "Accident grav pe drumul E85, soldat cu doi morți",
-    "rezumat": "Doi șoferi și-au pierdut viața într-o coliziune produsă în localitatea Poșta Câlnău. În evenimentul rutier au fost implicate două autovehicule.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/accident/buzau-e85-soferi-morti-2054690",
-    "imagine": "https://s1.ziareromania.ro/?mmid=4b1ac56b3aae84fe2e",
-    "data": "2026-12-19T15:42:33Z"
-  },
-  {
-    "titlu": "Noi mărci poștale lansate cu ocazia sărbătorilor de iarnă",
-    "rezumat": "Întreprinderea Poșta Moldovei a pus în circulație seria de timbre „La mulți ani”. Noua emisiune filatelică este tipărită în zeci de mii de exemplare.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/posta-moldovei-lanseaza-doua-marci-postale-dedicate-sarbatorilor-de-iarna",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797694474824-jmeqe1pkpr.jpg",
-    "data": "2026-12-19T15:42:33Z"
-  },
-  {
-    "titlu": "Platformă nouă pentru găsirea locurilor de muncă",
-    "rezumat": "Serviciul vine în ajutorul candidaților aflați în căutarea unei cariere potrivite. Platforma centralizează oportunități profesionale din diverse domenii.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/bi-job-scout",
-    "imagine": "https://www.businessinsider.com/public/assets/bi-job-scout/og-image.png",
-    "data": "2026-12-19T15:42:33Z"
-  },
-  {
-    "titlu": "Inteligența artificială poate manipula deciziile experților fără ca aceștia să realizeze",
-    "rezumat": "Un studiu recent arată că inteligența artificială poate influența subtil opiniile profesioniștilor. Chiar și experții care credeau că judecă independent au fost de acord cu poziția unui chatbot.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/studiu-ai-poate-manipula-fara-sa-ti-dai-seama-nici-expertii-nu-au-observat-influenta-chatbotului",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/11/inteligenta-artificiala.jpg",
-    "data": "2026-12-19T15:32:31Z"
-  },
-  {
-    "titlu": "Avioane F-16 ale României au doborât o dronă deasupra Mării Negre",
-    "rezumat": "Piloții români au interceptat și doborât o dronă care a intrat în spațiul aerian național. Incidentul a avut loc sâmbătă după-amiază, deasupra apelor Mării Negre.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/eveniment/pilotii-romani-de-f-16-au-doborat-o-drona-deasupra-marii-negre-la-o-zi-dupa-ce-rusii-au-atacat-trei-nave-comerciale-langa-sulina",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2024/07/rusii-au-atacat-cu-drone-la-granita-cu-romania-mapn-a-ridicat-doua-avioane-f-16-de-la-baza-borcea-911409.jpeg",
-    "data": "2026-12-19T15:32:31Z"
-  },
-  {
-    "titlu": "Uniunea Europeană condamnă atacurile rusești cu drone din apele teritoriale românești",
-    "rezumat": "Oficialii europeni au calificat atacurile asupra navelor comerciale drept o amenințare gravă la adresa securității. Uniunea Europeană a exprimat o poziție fermă împotriva acestor acțiuni.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/reactia-ue-dupa-atacurile-rusesti-cu-drone-in-apele-teritoriale-ale-romaniei-o-amenintare-grava-la-adresa-securitatii-maritime-4087763",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE5JTJGMzEzNjc3NF8zMTM2/Nzc0X2FudG9uaW8tY29zdGEtc2ktdXJz/dWxhLXZvbi1kZXItbGV5ZW4tcHJvZmlt/ZWRpYS0xMTYwNzM4MTQxLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTBhZmY2/NjNlZGE0ZDQ3OTJjZTkxMDJjODMxZTZlOTI2.thumb.jpg",
-    "data": "2026-12-19T15:32:31Z"
-  },
-  {
-    "titlu": "Presa din Anglia, impresurată de primul succes al lui Edi Iordănescu la Watford",
-    "rezumat": "Edi Iordănescu a reușit prima sa victorie ca antrenor pe banca echipei Watford. Presa britanică a catalogat meciul drept un adevărat spectacol.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/englezii-uimiti-dupa-prima-victorie-a-lui-edi-iordanescu-la-watford-un-adevarat-spectacol-de-craciun.html",
-    "imagine": "https://www.sport.ro/img/2026/12/19/152907/co13599.jpg?fm=jpg&q=80&fit=crop&crop=5568%2C3132%2C0%2C0&w=1280",
-    "data": "2026-12-19T15:32:31Z"
   }
 ]
