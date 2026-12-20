@@ -1,5 +1,14 @@
 [
   {
+    "titlu": "Compania feroviară din Spania, vizată de un atac cibernetic",
+    "rezumat": "Operatorul feroviar spaniol Renfe a fost ținta unui atac cibernetic care a compromis datele personale ale utilizatorilor. Compania nu a precizat numărul exact al clienților afectați, dar le recomandă acestora să ia măsuri de precauție.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26be42dbf5-1797701186.jpg?resize=1920%2C1440",
+    "data": "2026-12-20T00:52:28Z"
+  },
+  {
     "titlu": "Liderul Cubei avertizează SUA cu privire la un conflict major",
     "rezumat": "Președintele Miguel Diaz-Canel a declarat că Havana nu își dorește un război cu Statele Unite, dar își va apăra țara cu orice preț în fața unei eventuale agresiuni.",
     "sursa": "Al Jazeera",
@@ -6289,14 +6298,5 @@
     "link": "https://www.news.ro/sport/arbitrii-partidelor-de-sambata-din-superliga-cine-a-fost-delegat-la-fc-botosani-fcsb-1922401419042026120823068423",
     "imagine": "https://i0.1616.ro/media/2/2701/33670/23068423/1/arbitru-shutterstock.jpg?width=640",
     "data": "2026-12-19T06:42:07Z"
-  },
-  {
-    "titlu": "Egalitatea de șanse la Evaluarea Națională, pusă sub semnul întrebării de un elev",
-    "rezumat": "Un elev de clasa a VIII-a atrage atenția asupra inechităților din sistemul educațional românesc. El critică faptul că viitorul adolescenților depinde excesiv de două probe scrise, iar șansele reale sunt adesea influențate de veniturile părinților.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/la-14-ani-simtim-ca-intregul-nostru-viitor-depinde-de-doua-probe-scrise-evaluarea-nationala-acelasi-examen-sanse-diferite-oare-sansele-unui-copil-de-a-ajunge-la-liceul-pe-care-si-l-doreste-ar-tre",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/dreamstime_l_20908782.jpg",
-    "data": "2026-12-19T06:32:07Z"
   }
 ]
