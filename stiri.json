@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Zapatiștii din Mexic s-au alăturat protestului pentru persoanele dispărute",
+    "rezumat": "Peste 1.500 de membri ai EZLN au mărșăluit alături de familiile celor dispăruți. Aceștia cer autorităților mai multă acțiune și tragere la răspundere.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26354005135117-1797741899.jpg?resize=1920%2C1440",
+    "data": "2026-12-20T07:12:24Z"
+  },
+  {
+    "titlu": "Misterul săbiilor vikinge Ulfberht: Unde erau fabricate armele de elită",
+    "rezumat": "Arheologii încearcă să afle unde au fost făurite cele aproape 200 de sabii de înaltă calitate descoperite în Europa. Aceste arme purtau inscripția „VLFBERHT” și erau extrem de apreciate de vikingi.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/20/mystery-of-ulfberht-swords-where-were-the-vikings-luxury-weapons-forged",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/90/98/1200x675_cmsv2_44b4e02b-6d04-504b-8178-60da6187d05f-10039098.jpg",
+    "data": "2026-12-20T07:12:24Z"
+  },
+  {
+    "titlu": "Serbia cere sprijin internațional înancheta privind exploziile de la Barič",
+    "rezumat": "În urma exploziilor devastatoare de la uzina „Prva Iskra”, bilanțul indică 16 morți și peste 1.700 de răniți. O echipă Eurojust sosește în Serbia pentru a sprijini investigațiile, pe fondul suspiciunilor de sabotaj.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/serbia-a-cerut-sprijin-ancheta-privind-exploziile-de-la-baric-capata-o-dimensiune-internationala-pe-fondul-suspiciunilor-de-sabotaj-rusesc_1006777.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Explozie-fabrica-Serbic.jpg",
+    "data": "2026-12-20T07:12:24Z"
+  },
+  {
+    "titlu": "Moscova respinge acuzațiile privind implicarea în exploziile din Serbia",
+    "rezumat": "Ministerul rus de Externe a calificat drept inacceptabile speculațiile legate de o posibilă implicare a Rusiei. Declarația vine în contextul supozițiilor privind un eventual sabotaj la uzina din Serbia.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/20/us-intelligence-believes-russia-was-behind-deadly-serbia-explosives-factory-blast-report",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/16/39/1200x675_cmsv2_c4afdb74-5292-594f-93ac-65a03e3b9db7-10031639.jpg",
+    "data": "2026-12-20T07:12:24Z"
+  },
+  {
+    "titlu": "Gigi Becali l-a criticat dur pe Denis Drăguș după remiza cu Botoșani",
+    "rezumat": "Patronul FCSB și-a exprimat nemulțumirea față de evoluția atacantului. Criticile au venit la finalul meciului terminat la egalitate cu FC Botoșani.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/gigi-becali-l-a-distrus-pe-denis-dragus-nebunia-lumii.html",
+    "imagine": "https://www.sport.ro/img/2026/12/20/063615/mixcollage-20-dec-2026-08-35-am-5371.jpg?fm=jpg&q=80&fit=crop&crop=3000%2C1686%2C0%2C55&w=1280",
+    "data": "2026-12-20T07:12:24Z"
+  },
+  {
+    "titlu": "Ancheta privind exploziile din Serbia capătă o amploare internațională",
+    "rezumat": "Investigația privind tragedia de la uzina din Barič beneficiază de sprijin extern. Procurori Eurojust și experți FBI s-au implicat în elucidarea cauzelor care au provocat numeroase victime.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/explozii-serbia-ancheta-privind-exploziile-baric-capata-dimensiune-internationala-fondul-suspiciunilor-sabotaj-rusesc-echipa-eurojust-soseste-luni-serbia-iar-fbi-oferit-sprijinul-1922403320202026120823071485",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23071485/1/baric-novo.jpg?width=640",
+    "data": "2026-12-20T07:12:24Z"
+  },
+  {
+    "titlu": "Emmanuel Macron condamnă atacurile cu drone asupra navelor din Marea Neagră",
+    "rezumat": "Președintele Franței acuză Rusia de o nouă escaladare a situației din regiune. Reacția vine după ce mai multe nave comerciale au fost vizate în apropierea coastelor românești.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/international/macron-acuza-rusia-de-escaladare-dupa-atacurile-cu-drone-asupra-navelor-din-marea-neagra-mesajul-presedintelui-francez---2774570.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/20/1797750021-a8f29876-6e37-45f3-8d9a-20ade5dd0a03.webp",
+    "data": "2026-12-20T07:12:24Z"
+  },
+  {
+    "titlu": "Mercedes pregătește o Clasă C electrică mai accesibilă pe piața din China",
+    "rezumat": "Producătorul german va lansa o versiune cu o baterie de 68 kWh dedicată pieței asiatice. Prețul estimat al noului vehicul este de aproximativ 27.800 de euro.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/mercedes-clasa-c-electrica-de-circa-28-000-de-euro-ce-ascunde-versiunea-cu-baterie-de-68-kwh-din-china",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/china_mercedes-c-class-16x9-1.jpg",
+    "data": "2026-12-20T07:12:24Z"
+  },
+  {
     "titlu": "Report de peste 5 milioane de lei la Loto 6/49",
     "rezumat": "Duminică, 20 decembrie 2026, au avut loc noi trageri Loto. La Loto 6/49 este în joc un report de peste 5 milioane de lei, iar la Joker de peste 1,25 milioane.",
     "sursa": "Digi24",
@@ -6226,77 +6298,5 @@
     "link": "https://www.edupedu.ro/o-saptamana-dedicata-exclusiv-simularilor-evaluarii-nationale-si-bacalaureatului-cu-vacanta-pentru-ceilalti-elevi-si-comasarea-programelor-scoala-altfel-si-saptamana-verde",
     "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2025/03/Violeta-Bontila.png",
     "data": "2026-12-19T08:22:23Z"
-  },
-  {
-    "titlu": "Teodora Sava a câștigat „Vocea României” 2026",
-    "rezumat": "Sezonul 14 al emisiunii s-a încheiat cu victoria Teodorei Sava, care a intrat în posesia premiului de 100.000 de euro. Este prima victorie obținută de echipa formată din Theo Rose și Horia Brenciu.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/c6d5d36b5c31c8a0/video-finala-vocea-romaniei-2026-a-pus-capat-seriei-de-victorii-ale-lui-tudor-chirila-cine-a-castigat-premiul-de-100-000-de-euro.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261219091248/dca14fcc03aeea46d95e1363bdef6b0a1cc040deb61e29355f281e6db236b367.png",
-    "data": "2026-12-19T08:22:23Z"
-  },
-  {
-    "titlu": "Seism de 3,8 grade în județul Vaslui",
-    "rezumat": "Un cutremur cu magnitudinea de 3,8 s-a produs sâmbătă dimineață în județul Vaslui. Epicentrul seismului a fost localizat în apropierea a șase orașe, conform institutului de Fizică a Pământului.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/cutremur-de-suprafata-in-moldova-sase-orase-se-afla-in-apropierea-epicentrului-23862812",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/cutremur-moldova-19-decembrie.jpg",
-    "data": "2026-12-19T08:22:23Z"
-  },
-  {
-    "titlu": "Inteligența artificială a amplificat atacurile cibernetice în 2026",
-    "rezumat": "Anul 2026 a fost marcat de ascensiunea inteligenței artificiale, care a generat atât oportunități financiare, cât și riscuri majore. Amenințările cibernetice au devenit mult mai periculoase din cauza utilizării acestei tehnologii.",
-    "sursa": "Start-up.ro",
-    "regiune": "RO",
-    "link": "https://start-up.ro/cele-mai-periculoase-atacuri-digitale-din-2026-rezumatul-unui-an-in-care-ai-a-fost-actorul-principal",
-    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39596/image-39596-760x400-00-65.jpg?v=1797597643",
-    "data": "2026-12-19T08:22:23Z"
-  },
-  {
-    "titlu": "Utilizarea scăzută a inteligenței artificiale de către elevii nord-irlandezi",
-    "rezumat": "Un studiu recent arată că elevii din Irlanda de Nord utilizează inteligența artificială la un nivel mult sub media globală. Datele reflectă o adopție redusă a noilor tehnologii în mediul educațional din regiune.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/elevii-din-irlanda-de-nord-folosesc-inteligenta-artificiala-mult-sub-media-globala-arata-un-studiu",
-    "imagine": "https://www.ziarulnational.md/getimages/1024x576x2/large/6b262f423facd_9050eb30-fb00-11f1-ab45-c5c33df3b5a5.webp",
-    "data": "2026-12-19T08:22:23Z"
-  },
-  {
-    "titlu": "Accident rutier mortal în raionul Fălești",
-    "rezumat": "Un tânăr în vârstă de 29 de ani și-a pierdut viața în urma unui accident grav. Tragedia s-a petrecut în timpul nopții, în apropierea localității Sărata Nouă.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/grav-accident-in-falesti-un-tanar-si-a-pierdut-viata",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797668280412-7mcvxxqt7v6.jpg",
-    "data": "2026-12-19T08:22:23Z"
-  },
-  {
-    "titlu": "Critici severe la Casa Albă pentru vânzarea de arme către Israel",
-    "rezumat": "Democrații din Congres acuză administrația că a profitat de perioada sărbătorilor pentru a aproba o tranzacție militară de 6 miliarde de dolari. Aceștia susțin că măsura ocolește deliberat dezbaterea parlamentară.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2024/07/12387310-1721882176.jpg?resize=1200%2C675",
-    "data": "2026-12-19T08:12:24Z"
-  },
-  {
-    "titlu": "Condițiile în care tinerii pot primi alocația de stat după 18 ani",
-    "rezumat": "Deși este asociată vârstei minoratului, alocația de stat poate fi acordată și tinerilor majori în anumite situații prevăzute de legislația din România. Principalul criteriu vizează continuarea studiilor.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/tinerii-care-pot-primi-alocatie-de-stat-si-dupa-implinirea-varstei-de-18-ani-care-sunt-conditiile-de-acordare-1924400019002026121023068627",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23068627/1/cand-tinerii-mai-pot-primi-alocatie-dupa-18-ani.jpg?width=640",
-    "data": "2026-12-19T08:12:24Z"
-  },
-  {
-    "titlu": "Schimbările de la Tiraspol și impactul asupra dialogului cu Chișinăul",
-    "rezumat": "Numirea lui Vitali Neagu la conducerea administrației secesioniste arată o adaptare a regimului și a Moscovei la noile realități. Analiștii consideră însă că relația fundamentală cu Chișinăul nu se va schimba radical.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/dincolo-de-stiri-un-nou-lider-la-tiraspol-scos-din-buzunarul-sheriff-ului-va-fi-mai-deschis-la-dialog/33923670.html",
-    "imagine": "https://gdb.rferl.org/b8639196-3650-4b43-f538-08df5c40fe43_w1200_h630.jpg",
-    "data": "2026-12-19T08:12:24Z"
   }
 ]
