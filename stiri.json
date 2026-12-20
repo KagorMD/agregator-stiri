@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Pictorul Victor Man este cumpărătorul tabloului de 900.000 de euro",
+    "rezumat": "Artistul Victor Man a fost identificat drept cumpărătorul operei „Pădurea de fagi” semnată de Ioan Andreescu. Tabloul a stabilit un nou record pe piața de artă din România.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/victor-man-cumparator-tablou-padurea-de-fagi-ioan-andreescu-artmark-21095546",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/fagii-in-stanga-pictorul-in-dreapta-si-artm-jpg.jpeg",
+    "data": "2026-12-20T17:52:24Z"
+  },
+  {
+    "titlu": "Atac antisemit cu obiect incendiar asupra unui magazin din Germania",
+    "rezumat": "Un magazin cu produse israeliene din apropiere de Stuttgart a fost ținta unui atac incendiar în noaptea de sâmbătă spre duminică. Autoritățile au deschis o anchetă pentru tentativă de omor.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/externe/atac-antisemit-asupra-unui-magazin-cu-produse-israeliene-in-germania-ancheta-pentru-tentativa-de-omor-23863519",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/05/leitbild-polizei-sachsen-professionalitaet-toleranz-verantwortung-streifenwagen_rdax_87s.jpg",
+    "data": "2026-12-20T17:52:24Z"
+  },
+  {
+    "titlu": "Timothée Chalamet cere reglementarea inteligenței artificiale la emisiunea SNL",
+    "rezumat": "Actorul Timothée Chalamet și-a încheiat prezența ca gazdă a emisiunii „Saturday Night Live” cu un apel adresat industriei de inteligență artificială. El a cerut stabilirea unor limite stricte pentru această tehnologie.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597",
+    "data": "2026-12-20T17:52:24Z"
+  },
+  {
+    "titlu": "Serviciile secrete americane Bazează suspiciunile pe implicarea Rusiei în fabrica din Serbia",
+    "rezumat": "Agențiile de informații din SUA cred că serviciul de spionaj militar rus GRU s-a aflat în spatele exploziei mortale de la fabrica de explozibili din Serbia. Incidentul a avut loc în apropiere de Belgrad.",
+    "sursa": "Channel 4 News",
+    "regiune": "INT",
+    "link": "https://www.channel4.com/news/us-believes-russia-behind-blast-of-serbian-explosives-factory",
+    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/SERBIA-WEB.jpg",
+    "data": "2026-12-20T17:52:24Z"
+  },
+  {
+    "titlu": "Poleiul negru provoacă accidente grave pe șoselele din România",
+    "rezumat": "Mai multe drumuri din țară s-au transformat în capcane din cauza poleiului. Autoritățile raportează accidente rutiere grave cauzate de carosabilul acoperit cu gheață.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/poleiul-negru-face-ravagii-pe-drumuri-trei-accidente-teribile-pe-soselele-din-romania-676253.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/20/CVG46Wd3bIQ_7O.jpg",
+    "data": "2026-12-20T17:52:24Z"
+  },
+  {
+    "titlu": "Ionuț Radu, cel mai bun jucător în eșecul Celtei cu Atletico Madrid",
+    "rezumat": "Celta Vigo a fost învinsă pe teren propriu de Atletico Madrid, scor 0-2, în etapa a 17-a din La Liga. Portarul Ionuț Radu a fost cel mai bun jucător al echipei galiciene.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/la-liga-ionut-radu-a-fost-cel-mai-bun-jucator-al-celtei-care-a-cedat-cu-atletico-madrid-scor-0-2-1922403520242026121923072909",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23072909/1/04.jpg?width=640",
+    "data": "2026-12-20T17:52:24Z"
+  },
+  {
+    "titlu": "Noile atacuri ucrainene blochează complet traficul pe podul din Crimeea",
+    "rezumat": "Ultimele lovituri ale Ucrainei asupra podului Kerci au dus la oprirea totală a traficului rutier și feroviar. Kievul a confirmat operațiunea care vizează această infrastructură strategică rusă.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/ucraina/noile-lovituri-ale-ucrainei-asupra-podului-lui-putin-din-crimeea-au-blocat-complet-traficul-anunta-kievul-imaginile-difuzate-video---2774602.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/20/1797788549-0f97b435-1680-43b9-81d8-14db00dac7fd.webp",
+    "data": "2026-12-20T17:52:24Z"
+  },
+  {
+    "titlu": "Donald Trump susține că a primit un raport despre frauda electorală",
+    "rezumat": "Fostul președinte american Donald Trump a anunțat că a intrat în posesia unui raport clasificat privind frauda și interferența străină în alegeri. Documentul a fost realizat în colaborare cu oficiali din domeniul informațiilor.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/sua/trump-afirma-ca-i-a-fost-prezentat-un-raport-privind-frauda-electorala-si-interferenta-straina-in-alegerile-castigate-de-democrati-4088727",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIwJTJGMzEzNzQ5MV8zMTM3/NDkxX2RvbmFsZC10cnVtcC1wcm9maW1l/ZGlhLTEuanBnJnc9MTIwMCZoPTYzMCZ6/Yz0xJmhhc2g9ZjBhMjA3MTVjMWFmOGFiYjg1MWE4NWVjODA1ZWFiNjk=.thumb.jpg",
+    "data": "2026-12-20T17:52:24Z"
+  },
+  {
+    "titlu": "Doi moldoveni arestați în Italia pentru un jaf de artă de milioane",
+    "rezumat": "Doi cetățeni din Republica Moldova au fost reținuți în Italia fiind suspectați de furtul unor opere de artă evaluate la peste nouă milioane de euro. Jaful a vizat lucrări semnate de pictori celebri precum Cézanne, Renoir și Matisse.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93135/doi-moldoveni-arestati-in-italia-pentru-furtul-unor-opere-de-arta-de-peste-9-milioane-de-euro",
+    "imagine": "https://storage.moldova1.md/images/32f0f7e2-0cb2-40a6-b9c2-3aee42c76a3f.jpg",
+    "data": "2026-12-20T17:52:24Z"
+  },
+  {
+    "titlu": "Explozii în lanț la un magazin incendiat din Fălești",
+    "rezumat": "Produsele pirotehnice dintr-un magazin cuprins de flăcări la Fălești continuă să explodeze. Pompierii intervin pentru a scoate materialele periculoase din clădire și a limita pagubele.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/7e6bda03cde7f830/produsele-pirotehnice-continua-sa-explodeze-in-magazinul-cuprins-de-flacari-la-falesti-pompierii-incearca-sa-le-scoata-din-cladire.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261220191244/7bac30d396e590129edb65b17e86ff9fcc37c859c60d2f07c5db3abc38428c15.png",
+    "data": "2026-12-20T17:52:24Z"
+  },
+  {
     "titlu": "Atac cibernetic asupra celui mai mare lanț de magazine din Franța",
     "rezumat": "Grupul E.Leclerc, cel mai mare retailer din Franța, a confirmat că a căzut victimă unui atac informatic. Incidentul a fost semnalat inițial de mai multe site-uri de specialitate.",
     "sursa": "Economica.net",
@@ -6208,95 +6298,5 @@
     "link": "https://stirileprotv.ro/stiri/actualitate/fostul-sef-al-jandarmilor-antitero-care-si-a-impuscat-mortal-un-subaltern-condamnat-pedeapsa-primita.html",
     "imagine": "https://stirileprotv.ro/img/2026/12/19/155632/vlcsnap-2026-12-19-17h52m20s784.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
     "data": "2026-12-19T17:22:10Z"
-  },
-  {
-    "titlu": "Locuințele mici domină piața imobiliară nouă din Chișinău",
-    "rezumat": "Apartamentele cu o cameră au ajuns să reprezinte peste 41% din totalul locuințelor noi date în folosință în Chișinău. Acestea au depășit pentru prima dată ponderea apartamentelor cu două camere, care dominau anterior piața.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/apartamentele-mici-castiga-teren-in-chisinau-aproape-jumatate-din-locuintele-noi-au-o-singura-camera",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/09/cover-imobiliare.jpg",
-    "data": "2026-12-19T17:22:10Z"
-  },
-  {
-    "titlu": "Un avion Ryanair, lovit de un balon de contrabandă din Belarus",
-    "rezumat": "O aeronavă Ryanair aflată pe aeroportul din Kaunas a fost lovită de un balon folosit pentru contrabandă cu țigări. Incidentul scoate în evidență riscurile de securitate generate de baloanele lansate dinspre Belarus.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/baloane-cu-tigari-de-contrabanda-din-belarus-au-lovit-un-avion-al-ryanair-stationat-pe-aeroportul-lituanian-kaunas",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797700574307-c9v2qbe44lj.jpg",
-    "data": "2026-12-19T17:22:10Z"
-  },
-  {
-    "titlu": "Pompieri din Chile, condamnați la ani grei de închisoare pentru incendiere",
-    "rezumat": "Șapte pompieri din Chile au primit pedepse cu între 21 și 38 de ani de închisoare pentru provocarea unui incendiu mortal în 2024. Aceștia au dat foc intenționat pentru a încasa bani suplimentari pentru orele lucrate.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/pompieri-condamnati-la-ani-grei-de-inchisoare-pentru-declansarea-voluntara-a-unor-incendii-in-chile-motivul-pentru-care-faceau-asta-4087897",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE5JTJGMzEzNjg1MV8zMTM2/ODUxX3BvbXBpZXJpLWNoaWxlLXByb2Zp/bWVkaWEtMTEyMDgxNTEwMC5wbmcmdz0x/MjAwJmg9NjMwJnpjPTEmaGFzaD1jYjk1/N2ZjZDRlOWZkNzgxMzhlZjE1OGFkZTU5ZDExNQ==.thumb.jpg",
-    "data": "2026-12-19T17:22:10Z"
-  },
-  {
-    "titlu": "Sute de restaurante din Turcia, incluse în Ghidul Michelin 2027",
-    "rezumat": "Ghidul Michelin a inclus 286 de restaurante din Turcia în ediția din 2027, extinzându-se la nivelul întregii țări. Printre acestea se numără unități premiate cu una sau două stele Michelin.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/790fcdd97cd598cc/turcia-in-topul-destinatiilor-pentru-iubitorii-de-mancare-286-de-restaurante-au-fost-incluse-in-ghidul-michelin-2027.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261219191216/07c39badd607c27bd80d9c96ce155fca32af37659e218e9af830f5fadce203d7.png",
-    "data": "2026-12-19T17:22:10Z"
-  },
-  {
-    "titlu": "Mărturiile cutremurătoare ale marinarilor după atacurile cu drone din Marea Neagră",
-    "rezumat": "Trei nave comerciale au fost lovite de drone în apele teritoriale, aducând România mai aproape de pericolul conflictului. Marinarii implicați povestesc momentele de panică trăite în timpul atacurilor din Marea Neagră.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/eveniment/neau-lovit-din-spate-marturiile-marinarilor-care-au-trait-cosmarul-atacurilor-cu-drone-din-marea-neagra-676192.html",
-    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/19/a3MYdtQVAKe_3O.jpg",
-    "data": "2026-12-19T17:22:10Z"
-  },
-  {
-    "titlu": "TAROM ocupă un loc rușinos într-un clasament global recent",
-    "rezumat": "Compania aeriană națională TAROM a fost plasată pe o poziție codașă într-un top internațional de profil pentru anul 2026. Detalii despre această clasare vin într-un context marcat de actualități economice și sociale.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/tarom-a-doua-cea-mai-slab-clasata-companie-aeriana-din-lume-romania-in-clasamentul-din-2026",
-    "imagine": "https://www.ziarulnational.md/getimages/1103x1426x2/large/6b26ab4c9954b_Best-and-Worst-Airlines-in-2026.webp",
-    "data": "2026-12-19T17:12:41Z"
-  },
-  {
-    "titlu": "FC Botoșani și FCSB, remiză albă în meciul din Superligă",
-    "rezumat": "Partida dintre FC Botoșani și FCSB s-a încheiat fără goluri, după un start în care gazdele au controlat jocul. Confruntarea a fost transmisă și comentată în format live.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/fc-botosani-fcsb-de-la-19-00-live-text-pe-sport-ro-ros-albastrii-cauta-o-noua-victorie-in-superliga.html",
-    "imagine": "https://www.sport.ro/img/2026/12/15/143900/fcsb-digi.jpg?fm=jpg&q=80&fit=crop&crop=4952%2C2786%2C0%2C116&w=1280",
-    "data": "2026-12-19T17:12:41Z"
-  },
-  {
-    "titlu": "Dronă rusă doborâtă de avioanele militare deasupra Mării Negre",
-    "rezumat": "Piloții militari români au interceptat și doborât o dronă care a pătruns în spațiul aerian național. Incidentul a survenit pe fondul unui val de activități aeriene în apropierea apelor teritoriale.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/val-de-drone-rusesti-in-apele-romaniei-nave-civile-in-flacari-tinta-aeriana-doborata-de-pilotii-romani-in-spatiul-national.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/19/154437/vlcsnap-2026-12-19-17h42m31s877.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-19T17:12:41Z"
-  },
-  {
-    "titlu": "Porsche va lansa primul model electric 718 Boxster în 2027",
-    "rezumat": "Producătorul german Porsche AG va dezvălui noul 718 Boxster electric la începutul anului 2027. Vehiculul va fi fabricat la uzina companiei din Stuttgart-Zuffenhausen.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/porsche-lanseaza-2027-primul-718-boxster-electric_1006742.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Porsche-718-Boxster-Electric-cPorsche-2.jpg",
-    "data": "2026-12-19T17:12:41Z"
-  },
-  {
-    "titlu": "Victorie pentru Manchester City în Premier League, ghidată de Haaland",
-    "rezumat": "Manchester City s-a impus pe teren propriu în fața celor de la Hull City, scor 2-1. Atacantul Erling Haaland a fost decisiv, înscriind ambele goluri ale echipei sale.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/premier-league-dubla-lui-haaland-a-adus-victoria-lui-manchester-city-2-1-cu-hull-1922400719022026121923070445",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23070445/1/premier-league-01.jpg?width=640",
-    "data": "2026-12-19T17:12:41Z"
   }
 ]
