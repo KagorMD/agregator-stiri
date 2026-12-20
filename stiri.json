@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Călin Georgescu susține că anularea alegerilor face parte dintr-un plan",
+    "rezumat": "Într-un interviu acordat din arestul la domiciliu, fostul candidat la președinție Călin Georgescu afirmă că problemele sale penale și anularea alegerilor sunt orchestrate de forțe care controlează justiția.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/interviu-din-arest-la-domiciliu-calin-georgescu-2580644.html",
+    "imagine": "https://cdn.adh.reperio.news/image-5/546f518e-e34a-4701-a2a6-2bbc437f36de/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-20T19:42:46Z"
+  },
+  {
+    "titlu": "Grupul elvețian VAT investește masiv în producția de semiconductori în România",
+    "rezumat": "Compania elvețiană accelerează cu trei ani planurile de extindere locală, pe fondul cererii tot mai mari pentru echipamente destinate industriei de semiconductori.",
+    "sursa": "Mold-Street",
+    "regiune": "MD",
+    "link": "https://www.mold-street.com/noutate/un-grup-elvetian-va-investi-circa-600-milioane-franci-elvetieni-in-fabricarea-semiconductorilor",
+    "imagine": "https://www.mold-street.com/storage/news_img/2022/02/09/news2_mediu.jpg",
+    "data": "2026-12-20T19:42:46Z"
+  },
+  {
+    "titlu": "Tragedie la Fălești: Două persoane au murit într-un incendiu la un magazin pirotehnic",
+    "rezumat": "Pompierii au lichidat un incendiu izbucnit într-un magazin cu articole pirotehnice din Fălești. În interior, salvatorii au descoperit trupurile carbonizate a două persoane.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/tragedie-la-falesti-doua-persoane-gasite-carbonizate-intr-un-magazin-cu-articole-pirotehnice",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/pompieri-2.jpg",
+    "data": "2026-12-20T19:42:46Z"
+  },
+  {
+    "titlu": "Campanie de generozitate de Crăciun pentru copiii din Soroca",
+    "rezumat": "Peste 100 de copii din Soroca au primit cadourile mult dorite datorită implicării comunității locale. Darurile au fost împărțite în cadrul unui eveniment festiv organizat lângă bradul de Crăciun.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93143/magia-generozitatii-la-soroca-peste-100-de-copii-au-primit-cadourile-mult-dorite",
+    "imagine": "https://storage.moldova1.md/images/2db88399-2d7d-4c4e-a119-e04aa4f06a26.jpg",
+    "data": "2026-12-20T19:42:46Z"
+  },
+  {
+    "titlu": "A murit fostul portar finlandez Antti Niemi, câștigător al Cupei Stanley",
+    "rezumat": "Antti Niemi, primul portar finlandez de hochei pe gheață care a cucerit Cupa Stanley, s-a stins din viață la vârsta de 43 de ani.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/antti-niemi-legenda-a-hocheiului-pe-gheata-finlandez-si-castigator-al-cupei-stanley-a-decedat-la-varsta-de-43-de-ani-1922403720492026122123073164",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23073164/1/antti-niemi-x.jpg?width=640",
+    "data": "2026-12-20T19:42:46Z"
+  },
+  {
+    "titlu": "Ilie Bolojan explică în ce condiții PNL ar putea vota moțiunea AUR",
+    "rezumat": "Liderul PNL a declarat că liberalii nu vor susține moțiunea de cenzură anunțată de AUR dacă viitorul buget va reuși să mențină echilibrele economice ale țării.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/ilie-bolojan-despre-motiunea-de-cenzura-anuntata-de-aur-in-ce-conditii-ar-putea-pnl-sa-o-sustina-23863557",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/8162884-mediafax_foto-alexandru_nechez-scaled.jpg",
+    "data": "2026-12-20T19:42:46Z"
+  },
+  {
+    "titlu": "PNL exclude susținerea moțiunii AUR dacă guvernul menține echilibrele bugetare",
+    "rezumat": "Ilie Bolojan a precizat că formațiunea sa va adopta o poziție responsabilă. El a subliniat însă că această decizie nu înseamnă o girare a actualului executiv.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/bolojan-daca-guvernul-pastreaza-echilibrele-pnl-nu-va-sustine-o-motiune-de-cenzura-asta-nu-pentru-ca-giram-acest-executiv-4088835",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIwJTJGMzEzNzU2OV8zMTM3/NTY5X2lsaWUtYm9sb2phbi1pbnF1YW0t/bWFsaW5hLW5vcm9jZWEuanBnJnc9MTIw/MCZoPTYzMCZ6Yz0xJmhhc2g9YTE1MjUz/NDA4ZTFkNjc0YmFlYmYwYmFlMjQ0OWE0Njg=.thumb.jpg",
+    "data": "2026-12-20T19:42:46Z"
+  },
+  {
+    "titlu": "Românii bogați își redirecționează economiile din depozite spre diverse instrumente de investiții",
+    "rezumat": "Activele administrate de BCR în zona de investiții pentru persoane fizice au crescut semnificativ în ultimii ani. Tot mai mulți clienți aleg să-și diversifice economiile prin contracte de investiții.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/scade-ponderea-banilor-tinuti-de-romanii-cu-venituri-peste-medie-in-depozite-bancare-o-noua-regula-pentru-clientii-affluent-ai-bcr-60-din-bani-in-investitii-si-40-in-depozite_1004010.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Florin-Irimin-BCR-2-scaled-e1797002950186.jpg",
+    "data": "2026-12-20T19:42:46Z"
+  },
+  {
     "titlu": "Companii interesate să concesioneze terenuri ale statului pentru parcuri fotovoltaice",
     "rezumat": "Hidroelectrica, PPC Blue și alte două companii au depus scrisori de intenție la Agenția Domeniilor Statului. Terenurile concesionate vor fi folosite pentru dezvoltarea unor proiecte de energie regenerabilă.",
     "sursa": "Economica.net",
@@ -6226,77 +6298,5 @@
     "link": "https://www.sport.ro/liga-1/gigi-becali-prima-reactie-dupa-fc-botosani-fcsb-toata-echipa-schimbata-din-temelii-cine-va-fi-noul-capitan.html",
     "imagine": "https://www.sport.ro/img/2026/10/16/075228/gigi-becali-deschidere-1.webp?fm=jpg&q=80&fit=crop&crop=1280%2C720%2C0%2C0&w=1280",
     "data": "2026-12-19T19:22:51Z"
-  },
-  {
-    "titlu": "Impactul războiului din Ucraina asupra Deltei Dunării",
-    "rezumat": "Articolul analizează problemele de mediu cu care se confruntă Delta Dunării și modul resimțit de România în contextul conflictului din Ucraina.",
-    "sursa": "Green Report",
-    "regiune": "RO",
-    "link": "https://green-report.ro/65-metri-care-sufoca-delta-dunarii-cum-plateste-romania-pretul-razboiului-din-ucraina",
-    "imagine": "https://green-report.ro/wp-content/uploads/2015/06/DSC2776b.jpg",
-    "data": "2026-12-19T19:22:51Z"
-  },
-  {
-    "titlu": "Operă rară de Copernic, recuperată la Londra după 28 de ani",
-    "rezumat": "Un tratat valoros al astronomului Nicolae Copernic, sustras dintr-o bibliotecă din Polonia acum aproape trei decenii, a fost descoperit la Londra. Volumul urmează să fie returnat autorităților poloneze în cel mai scurt timp.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/ue/o-carte-rara-a-lui-copernic-furata-dintr-o-biblioteca-poloneza-in-urma-cu-28-de-ani-a-fost-gasita-la-londra-4087981",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA1dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMTUl/MkYwNyUyRjA2JTJGNDczNTIzXzQ3MzUy/M19tYW51c2NyaXNfbXV6ZXVsX25hdGlv/bmFsX2FsX2xpdGVyYXR1cmlpX3JvbWFu/ZV8tX2ZvdG9fZmFjZWJvb2tfMDYtMDct/MjAxNS5qcGcmdz0xMjAwJmg9NjMwJnpj/PTEmaGFzaD00MGU0YTcwNDQxOTY1MDQ1ZWJiYTI4MDEyZDFmYzcwZA==.thumb.jpg",
-    "data": "2026-12-19T19:12:33Z"
-  },
-  {
-    "titlu": "Sute de mii de moldoveni trăiesc în sărăcie absolută",
-    "rezumat": "Aproape 740.000 de cetățeni din Republica Moldova s-au aflat anul trecut sub pragul sărăciei absolute, în timp ce un sfert dintre salariați rămân vulnerabili. Experții solicită revizuirea urgentă a salariului minim pentru a proteja populația afectată.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/657059c06174bb86/aproape-740-000-de-oameni-traiesc-in-saracie-absoluta-expertii-amintesc-despre-revizuirea-salariului-minim-video.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261219161240/2a517c4d-5d32-4c79-8795-120d57076421.jpg",
-    "data": "2026-12-19T19:12:33Z"
-  },
-  {
-    "titlu": "Ghid pentru instalarea eficientă a panourilor solare acasă",
-    "rezumat": "O serie de analize explică pașii cheie pentru o instalare reușită a panourilor solare rezidențiale și maximizarea economiilor. Sistemele fotovoltaice sporesc eficiența pompelor de căldură și a stațiilor de încărcare pentru mașinile electrice.",
-    "sursa": "CleanTechnica",
-    "regiune": "INT",
-    "link": "https://cleantechnica.com/home-solar-and-electrification",
-    "imagine": "https://cleantechnica.com/wp-content/uploads/2023/11/Electrum-BS-card-1-1-800x450-1.jpg",
-    "data": "2026-12-19T19:12:33Z"
-  },
-  {
-    "titlu": "Ploaia de stele Geminide atinge apogeul în acest sfârșit de săptămână",
-    "rezumat": "Cunoscutul fenomen astronomic al Geminidelor va oferi spectacol pe cer în acest weekend. Vizibilitatea va fi excelentă datorită fazei favorabile a Lunii, care va reduce poluarea luminoasă.",
-    "sursa": "New Scientist",
-    "regiune": "INT",
-    "link": "https://www.newscientist.com/article/2603658-spectacular-geminid-meteor-shower-will-peak-in-intensity-this-weekend",
-    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323735996.jpg",
-    "data": "2026-12-19T19:12:33Z"
-  },
-  {
-    "titlu": "Compania WellSky a blocat accesul la platforme medicale după activități suspecte",
-    "rezumat": "Furnizorul de servicii medicale WellSky a întrerupt funcționarea mai multor sisteme online ca măsură de precauție. Decizia a fost luată în urma detectării unei activități suspecte care necesita o intervenție imediată.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/wellsky-service-outages-healthcare-software-technology-ai-suspicious-activity-2026-12",
-    "imagine": "https://i.insider.com/6b26a0fb666adb1ee15a4211?width=1200&format=jpeg",
-    "data": "2026-12-19T19:12:33Z"
-  },
-  {
-    "titlu": "Rusia, suspectată de exploziile de la fabrica de muniții din Serbia",
-    "rezumat": "Serviciile de informații din SUA sugerează că spionajul militar rus s-ar afla în spatele exploziilor devastatoare de la o fabrică sârbă. Incidentul s-a soldat cu moartea a 14 persoane și distrugerea aproape totală a complexului.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93088/nyt-rusia-suspectata-ca-s-ar-afla-in-spatele-exploziilor-soldate-cu-14-morti-la-o-fabrica-din-serbia",
-    "imagine": "https://storage.moldova1.md/images/3a52c285-95f1-4ba0-8783-0ea070957ece.jpg",
-    "data": "2026-12-19T19:12:33Z"
-  },
-  {
-    "titlu": "Dominic Fritz cere demiterea conducerii Comisiei de Apărare",
-    "rezumat": "Liderul USR solicită PSD să retragă sprijinul acordat generalului Mircea Chelaru la conducerea Comisiei de Apărare. Apelul vine pe fondul incidentelor recente cu drone rusești în spațiul aerian românesc.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/fritz-in-contextul-incidentelor-cu-dronele-rusesti-intrate-in-spatiul-aerian-romanesc-psd-trebuie-urgent-sa-retraga-sprijinul-pentru-auristul-rusofil-chelaru-de-la-carma-comisiei-de-aparare-1922400019222026122123070684",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23070684/1/whatsapp-image-2025-05-29-at-19-02-02.jpg?width=640",
-    "data": "2026-12-19T19:12:33Z"
   }
 ]
