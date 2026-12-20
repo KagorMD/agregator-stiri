@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Analiști: Hărțile prezentate lui Putin arată un avans fictiv în Ucraina",
+    "rezumat": "Vladimir Putin s-a întâlnit cu șeful armatei ruse, fiindu-i prezentată o hartă a frontului. Analiștii independenți susțin însă că teritoriile pretinse ca fiind controlate de Rusia reprezintă doar o fantezie.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/exagerarile-lui-putin-au-atins-noi-limite-pe-ce-harta-se-uita-liderul-de-la-kremlin-cand-proclama-succese-rasunatoare-pe-front",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797761105389-hnb5b7zsk47.jpg",
+    "data": "2026-12-20T10:12:34Z"
+  },
+  {
+    "titlu": "Cum să avansezi în carieră dacă rămâi la același loc de muncă",
+    "rezumat": "Deși americanii își schimbă joburile mai rar, experții în carieră oferă soluții pentru a evita plafonarea. Implicarea în proiecte noi poate dezvolta abilități valoroase în cadrul aceleiași companii.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/workers-staying-jobs-longer-advice-not-feel-stuck-bored-2026-12",
+    "imagine": "https://i.insider.com/6b255da1480751c4521e0175?width=1200&format=jpeg",
+    "data": "2026-12-20T10:12:34Z"
+  },
+  {
+    "titlu": "Companiile din Texas raportează scăderi ale poluării aerului",
+    "rezumat": "O nouă analiză indică o reducere a emisiilor care depășesc limitele autorizate. Cu toate acestea, activiștii de mediu avertizează că multe dintre depășiri rămân nedeclarate.",
+    "sursa": "Inside Climate News",
+    "regiune": "INT",
+    "link": "https://insideclimatenews.org/news/20122026/texas-unpermitted-air-pollution-decline",
+    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-1930880500.jpg",
+    "data": "2026-12-20T10:12:34Z"
+  },
+  {
+    "titlu": "Ministerul Sănătății sprijină producția națională de medicamente",
+    "rezumat": "Ministrul Sănătății a aprobat ordinul care stimulează fabricarea locală de medicamente. Măsura vizează în special tratamentele pentru boli cronice și produsele farmaceutice critice.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/politica/gura-de-oxigen-pentru-pacienti-rogobete-a-aprobat-ordinul-de-ministru-care-sustine-productia-de-medicamente-din-tara-noastra-21095431",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/rogobete.jpg",
+    "data": "2026-12-20T10:12:34Z"
+  },
+  {
+    "titlu": "Cum să reglezi separat volumul Waze în Apple CarPlay",
+    "rezumat": "Indicațiile vocale din Waze pot acoperi muzica în timpul condusului. Problema poate fi remediată prin configurarea corectă a nivelului sonor dedicat navigației.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/waze-vorbeste-prea-incet-sau-iti-acopera-muzica-in-masina-cum-reglezi-separat-volumul-indicatiilor-in-apple-carplay",
+    "imagine": "https://playtech.ro/wp-content/uploads/2025/04/waze-1.jpg",
+    "data": "2026-12-20T10:12:34Z"
+  },
+  {
+    "titlu": "Puterea de cumpărare a pensionarilor a scăzut din cauza inflației",
+    "rezumat": "Economistul Veaceslav Ioniță arată că vârstnicii din Republica Moldova au pierdut financiar anul trecut. Scumpirile le-au afectat sever bugetele, iar perspectivele depind de evoluțiile economice viitoare.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/bd626c137cae4b8d/varstnicii-sunt-mai-saraci-acum-decat-anul-trecut-ionita-despre-cum-a-lovit-inflatia-in-pensii-si-ce-urmeaza-in-2027.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261218211228/20b366618680b2b548492a0ecb89698a244ec3337850e2e9a4f3aaa51b440cdf.png",
+    "data": "2026-12-20T10:12:34Z"
+  },
+  {
+    "titlu": "Periferice de gaming la prețuri accesibile în oferta Carrefour",
+    "rezumat": "Magazinul Carrefour vine în întâmpinarea pasionaților de jocuri video cu reduceri de sărbători. Oferta include echipamente funcționale, potrivite pentru orice buzunar.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/oferte/periferice-esentiale-de-gaming-in-oferta-de-sarbatori-de-la-carrefour-19291770",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/periferice-gaming-carrefour.jpg",
+    "data": "2026-12-20T10:12:34Z"
+  },
+  {
     "titlu": "SUA suspectează Rusia în cazul exploziei din Serbia",
     "rezumat": "Autoritățile de la Belgrad solicită sprijin internațional și nu exclud ipoteza unui act de sabotaj. Oficialii americani sugerează o posibilă implicare a Rusiei în tragicul incident.",
     "sursa": "Independent World",
@@ -6235,68 +6298,5 @@
     "link": "https://deschide.md/nicusor-dan-dronele-care-au-lovit-ieri-navele-comerciale-sunt-rusesti",
     "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797677895410-od4i4yifvwl.jpg",
     "data": "2026-12-19T11:02:12Z"
-  },
-  {
-    "titlu": "Ministerul Culturii propune desființarea a șase companii de stat inactive",
-    "rezumat": "Șase întreprinderi de stat înființate între 1992 și 1994 vor fi radiate din Registrul de stat. Acestea nu mai au angajați, bunuri sau activitate economică de peste zece ani.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93051/sase-intreprinderi-de-stat-exista-doar-in-acte-fara-angajati-si-activitate-economica-ministerul-culturii-propune-radierea-acestora",
-    "imagine": "https://storage.moldova1.md/images/2dc6818d-7778-44af-83c8-7756fd295784.jpg",
-    "data": "2026-12-19T11:02:12Z"
-  },
-  {
-    "titlu": "Donald Trump amenință cu retragerea trupelor americane din Coreea de Sud",
-    "rezumat": "Oficialii sud-coreeni minimizează riscul unei retrageri iminente după discuțiile privind comerțul și securitatea. Liderii celor două țări au convenit să continue negocierile pe teme strategice.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/17/51/1200x675_cmsv2_d28c902b-4a07-5f5a-8b5f-bf9c3a76a4f7-10041751.jpg",
-    "data": "2026-12-19T11:02:12Z"
-  },
-  {
-    "titlu": "Pensiile din România vor crește începând cu 1 ianuarie 2027",
-    "rezumat": "Guvernul a aprobat majorarea pensiilor din sistemul public și a indemnizațiilor sociale după doi ani de înghețare. Noile valori și condițiile de indexare se vor aplica de la începutul anului 2027.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/pensiile-cresc-de-la-1-ianuarie-2027-dupa-doi-ani-de-inghetare-guvernul-a-stabilit-noile-valori-si-conditiile-de-indexare-a-pensiilor-militare-23862902",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8055643-mediafax_foto-alexandru_dobre.jpg",
-    "data": "2026-12-19T11:02:12Z"
-  },
-  {
-    "titlu": "Atac aerian israelian în centrul Fâșiei Gaza",
-    "rezumat": "O mamă și fiica ei adolescentă și-au pierdut viața în urma unui raid israelian în centrul Fâșiei Gaza. Populația locală se confruntă cu un froid sever, restricții drastice și o criză acută de ajutoare umanitare.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b263847-1797666887.jpg?resize=1920%2C1440",
-    "data": "2026-12-19T10:52:04Z"
-  },
-  {
-    "titlu": "Doliu în educația din Rezina: A murit Xenofont Ceban",
-    "rezumat": "Fostul șef al Direcției Învățământ, Tineret și Sport din raionul Rezina, Xenofont Ceban, s-a stins din viață la vârsta de 72 de ani. Vestea tristă a fost făcută publică de Consiliul Raional Rezina.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/af0f4e8fee6b6a89/doliu-in-sistemul-educational-din-rezina-a-murit-xenofont-ceban-fost-sef-al-directiei-invatamant-tineret-si-sport.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261219121240/f9c46998-af93-479a-b5f9-ae4824e8f4b4.jpg",
-    "data": "2026-12-19T10:52:04Z"
-  },
-  {
-    "titlu": "Taiwanul contrazice afirmațiile lui Donald Trump despre cipuri",
-    "rezumat": "Ministerul de Externe din Taiwan a respins declarațiile lui Donald Trump potrivit cărora cipurile asamblate pe insulă ar fi fabricate în China. Oficialii taiwanezi au infirmat categoric această afirmație.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/taiwanul-respinge-afirmatiile-lui-trump-care-a-spus-ca-cipurile-asamblate-in-aceastatara-sunt-fabricate-in-china_1006684.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/TSMC.jpg",
-    "data": "2026-12-19T10:52:04Z"
-  },
-  {
-    "titlu": "Nicușor Dan: Rusia a lansat dronele care au lovit nave în Marea Neagră",
-    "rezumat": "Navele comerciale lovite de drone în Marea Neagră, în apropiere de Sulina, au fost atacate cu aparate lansate de Rusia din Peninsula Crimeea. Informația a fost confirmată de Nicușor Dan.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/eveniment/nicusor-dan-anunta-ca-dronele-care-au-lovit-trei-nave-comerciale-in-marea-neagra-au-fost-lansate-de-rusia",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/11/Nicusor-Dan-mana-scaled.jpg",
-    "data": "2026-12-19T10:52:04Z"
   }
 ]
