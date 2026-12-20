@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Atac cibernetic asupra celui mai mare lanț de magazine din Franța",
+    "rezumat": "Grupul E.Leclerc, cel mai mare retailer din Franța, a confirmat că a căzut victimă unui atac informatic. Incidentul a fost semnalat inițial de mai multe site-uri de specialitate.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/atac-informatic-la-cel-mai-mare-lant-de-magazine-din-franta_1006870.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/leclerc.jpg",
+    "data": "2026-12-20T17:42:10Z"
+  },
+  {
+    "titlu": "Tragedie la Fălești: Două persoane au murit într-un magazin de artificii",
+    "rezumat": "Două persoane și-au pierdut viața într-un incendiu izbucnit într-un magazin cu articole pirotehnice din Fălești. Pompierii au intervenit cu patru echipaje pentru a lichida flăcările.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/tragedie-la-falesti-doua-persoane-gasite-carbonizate-in-urma-unui-incendiu-izbucnit-intr-un-magazin-de-articole-pirotehnice---2774600.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/20/1797787096-0dae59a3-1ba7-4a6d-9646-0968b08f1452.webp",
+    "data": "2026-12-20T17:42:10Z"
+  },
+  {
+    "titlu": "Incendiu violent într-un magazin de articole pirotehnice din Fălești",
+    "rezumat": "Un incendiu izbucnit într-un spațiu comercial din Fălești s-a soldat cu moartea a două persoane. Misiunea pompierilor este îngreunată de exploziile repetate ale materialelor pirotehnice din clădire.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93134/doua-persoane-au-murit-intr-un-incendiu-la-falesti-articolele-pirotehnice-explodeaza-in-timpul-interventiei-pompierilor",
+    "imagine": "https://storage.moldova1.md/images/27224e8c-1a1f-4c85-8337-677b6cbe20cb.jpg",
+    "data": "2026-12-20T17:42:10Z"
+  },
+  {
+    "titlu": "A agitație mare în mall-uri: Cât cheltuiesc românii pe cadouri",
+    "rezumat": "Centrele comerciale sunt pline de cumpărători înainte de Crăciun. Oamenii aleargă după cadouri și mici atenții pentru cei dragi, bugetele fiind variate.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/mall-urile-sunt-pline-inainte-de-craciun-cat-cheltuiesc-romanii-pe-cadourile-pentru-cei-dragi-mici-atentii-pentru-fiecare.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/20/161717/vlcsnap-2026-12-20-18h17m06s723.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-20T17:42:10Z"
+  },
+  {
+    "titlu": "Sute de mașini electrice chinezești, distruse de un incendiu în Spania",
+    "rezumat": "O furtună puternică a provocat pagube în portul spaniol Gijon, unde un lot de mașini electrice BYD a luat foc. Vehiculele erau depozitate pe chei în așteptarea distribuției.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/sute-de-masini-electrice-chinezesti-au-luat-foc-in-portul-din-gijon-spania-video-1922403720562026121923072910",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23072910/1/china.jpg?width=640",
+    "data": "2026-12-20T17:42:10Z"
+  },
+  {
+    "titlu": "O incursiune în cel mai vechi târg de Crăciun din lume",
+    "rezumat": "Orașul german Dresda găzduiește cel mai vechi târg de Crăciun din lume, o tradiție de secole. Turiștii sunt atrași de atmosfera de poveste și de produsele tradiționale.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/unde-se-afla-cel-mai-vechi-targ-de-craciun-din-lume-turistii-sunt-atrasi-de-decorul-de-poveste-si-de-preturi",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/targ-de-craciun-germania.webp",
+    "data": "2026-12-20T17:42:10Z"
+  },
+  {
+    "titlu": "O peliculă albicioasă a apărut pe pereții Capelei Sixtine",
+    "rezumat": "Un strat albicios a fost sesizat pe pereții Capelei Sixtine, însă celebra frescă a lui Michelangelo nu este afectată. Specialiștii monitorizează atent situația.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/magazin/timp-liber/cultura/un-nou-strat-albicios-ameninta-frescele-din-capela-sixtina-judecata-de-apoi-nu-este-afectata-4088745",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMiUyRjAzJTJGMjU2NzI5MV8yNTY3/MjkxX3Byb2ZpbWVkaWEtMTA3MTQ5Mzgy/Ni5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD00NmE4YzUxMWY2YmRiNWJmZDk4ODQ2MjE0YmMzMGZjZQ==.thumb.jpg",
+    "data": "2026-12-20T17:42:10Z"
+  },
+  {
+    "titlu": "Proteste de dreapta în Israel față de noul guvern",
+    "rezumat": "Demonstrațiile organizate în Israel de formațiunile de dreaptă împotriva guvernului au degenerat în violențe. Forțele de ordine au intervenit după confruntări directe cu protestatarii.",
+    "sursa": "Channel 4 News",
+    "regiune": "INT",
+    "link": "https://www.channel4.com/news/right-wing-protest-against-israels-new-government-and-arab-parties",
+    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/ISRAEL-WEB-REAL.jpg",
+    "data": "2026-12-20T17:42:10Z"
+  },
+  {
+    "titlu": "Un investitor renumit își construiește propria lume virtuală inspirată din Westworld",
+    "rezumat": "Martin Casado de la a16z investește masiv în inteligența artificială și își transformă locuința într-un spațiu controlat de tehnologie. Ac Acesta creează un mediu digital persistent inspirat din celebra serie.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
+    "data": "2026-12-20T17:42:10Z"
+  },
+  {
+    "titlu": "Facturile la curent cresc din nou începând cu 1 ianuarie",
+    "rezumat": "Românii vor plăti mai mult pentru energia electrică de la începutul anului viitor. Creșterea este generată în principal de majorarea tarifului de distribuție.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/economic/curentul-se-scumpeste-din-nou-de-la-1-ianuarie-cat-vor-plati-romanii-in-plus-pentru-acelasi-consum-676252.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/20/L9togpVcaxq_3O.jpg",
+    "data": "2026-12-20T17:42:10Z"
+  },
+  {
+    "titlu": "Bilanț tragic în urma unui incendiu la un magazin din Fălești",
+    "rezumat": "Două persoane au fost găsite decedate în interiorul unui magazin de articole pirotehnice din Fălești. Focul a izbucnit brusc, provocând o intervenție dificilă a salvatorilor.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/b979ec64578dc9ae/incendiu-intr-un-magazin-de-articole-pirotehnice-din-orasul-falesti-doua-persoane-gasite-fara-suflare.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261220191232/82e23764-93e5-4b6c-a288-835207398ff0.png",
+    "data": "2026-12-20T17:42:10Z"
+  },
+  {
     "titlu": "Incendiu tragic la un magazin pirotehnic din Fălești",
     "rezumat": "Două persoane au fost găsite carbonizate în urma unui incendiu violent izbucnit într-un magazin cu articole pirotehnice din Fălești. Patru echipaje de pompieri au intervenit la fața locului pentru a lichida flăcările.",
     "sursa": "UNIMEDIA",
@@ -6199,104 +6298,5 @@
     "link": "https://www.news.ro/sport/premier-league-dubla-lui-haaland-a-adus-victoria-lui-manchester-city-2-1-cu-hull-1922400719022026121923070445",
     "imagine": "https://i0.1616.ro/media/2/2701/33670/23070445/1/premier-league-01.jpg?width=640",
     "data": "2026-12-19T17:12:41Z"
-  },
-  {
-    "titlu": "Fost preot militar, supraviețuitor din Afganistan, decedat într-un accident în Vaslui",
-    "rezumat": "Un fost preot care a slujit în teatrul de operațiuni din Afganistan și-a pierdut viața într-un accident rutier petrecut în județul Vaslui. Acesta se afla în autoturismul condus de fiul său.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/eveniment/a-slujit-in-afganistan-dar-a-murit-pe-o-sosea-din-vaslui-preotul-emanuel-negru-era-in-masina-condusa-de-fiu-676186.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F19%2F676186%2Faccident-preot-34d696ff.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-19T17:12:41Z"
-  },
-  {
-    "titlu": "Bukovel rămâne cea mai scumpă destinație pentru schi în Carpații ucraineni",
-    "rezumat": "Stațiunile montane din Ucraina au dat startul sezonului de schi, oferind diverse opțiuni pentru turiști. Bukovel se menține însă în fruntea clasamentului drept cea mai costisitoare destinație de iarnă.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/vacanta-la-schi-in-carpatii-ucraineni-bukovel-ramane-cea-mai-scumpa-destinatie",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/bukovel.jpg",
-    "data": "2026-12-19T17:12:41Z"
-  },
-  {
-    "titlu": "Investiție de 600.000 de lei la gimnaziul din Hagimus",
-    "rezumat": "Elevii gimnaziului „Ioan Vodă” din satul Hagimus beneficiază de condiții îmbunătățite după înlocuirea acoperișului. Proiectul a fost finanțat prin Programul activităților de reintegrare a țării.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93072/investitie-de-600-000-de-lei-la-o-scoala-din-zona-de-securitate-frecventata-si-de-elevi-din-tighina",
-    "imagine": "https://storage.moldova1.md/images/64025da8-9c54-45c7-8fc5-916236ce4a69.jpg",
-    "data": "2026-12-19T17:02:32Z"
-  },
-  {
-    "titlu": "Contradicțiile legale privind cimitirele și spațiile verzi",
-    "rezumat": "Autoritățile mențin o contradicție legislativă prin care cimitirele sunt considerate spații verzi doar în acte. Situația ridică semne de întrebare privind gestionarea mediului urban.",
-    "sursa": "Green Report",
-    "regiune": "RO",
-    "link": "https://green-report.ro/cimitirele-sunt-spatii-verzi-doar-pe-hartie-cum-perpetueaza-autoritatile-o-contradictie-legala",
-    "imagine": "https://green-report.ro/wp-content/uploads/2026/01/cimitero-kerepesi.jpg",
-    "data": "2026-12-19T17:02:32Z"
-  },
-  {
-    "titlu": "Anchetă internațională în Serbia după explozia de la fabrica de muniție",
-    "rezumat": "FBI și experți din UE și Marea Britanie s-au alăturat investigației privind exploziile de la fabrica de muniție din Serbia. Noile imagini apărute readuc în discuție ipoteza unui sabotaj.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/ancheta-internationala-pentru-explozia-din-serbia-au-aparut-imagini-care-alimenteaza-ipoteza-sabotajului-4087859",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE5JTJGMzEzNjgzM18zMTM2/ODMzX2ltYWdpbmktc2VyYmlhLWV4cGxv/emllLnBuZyZ3PTEyMDAmaD02MzAmemM9/MSZoYXNoPTBlYjAyNTZhMzMwMGQyNGVlYzQyNzkxZjAxMGE5ZWU1.thumb.jpg",
-    "data": "2026-12-19T17:02:32Z"
-  },
-  {
-    "titlu": "Bilanțul ultimilor șapte ani la Europa Liberă România",
-    "rezumat": "Publicația a analizat modul în care sunt cheltuite fondurile publice și funcționarea instituțiilor statului. Jurnaliștii au documentat numeroase cazuri de eșec administrativ pe parcursul a șapte ani.",
-    "sursa": "Europa Liberă România",
-    "regiune": "RO",
-    "link": "https://romania.europalibera.org/a/restul-e-arhiva-52-341-de-motive-sa-cititi-ce-ramane-dupa-europa-libera-romania/33713552.html",
-    "imagine": "https://gdb.rferl.org/beebbf3d-9a2e-493d-441a-08de3c92853e_w1200_h630.jpg",
-    "data": "2026-12-19T17:02:32Z"
-  },
-  {
-    "titlu": "Prima victorie pentru Edi Iordănescu pe banca lui Watford",
-    "rezumat": "Watford s-a impus pe teren propriu cu 3-2 în fața celor de la Bolton, în Championship. Acesta este primul succes obținut de tehnicianul român la conducerea echipei.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/edi-iordanescu-a-dat-cartile-pe-fata-despre-viitorul-la-watford-dupa-prima-victorie-in-championship-trebuie-sa-le-spun.html",
-    "imagine": "https://www.sport.ro/img/2026/12/08/221130/edi-iordanescu-3.jpg?fm=jpg&q=80&fit=crop&crop=4085%2C2299%2C0%2C130&w=1280",
-    "data": "2026-12-19T17:02:32Z"
-  },
-  {
-    "titlu": "Bayer Leverkusen s-a impus categoric în fața lui Eintracht",
-    "rezumat": "Echipa Bayer Leverkusen a învins-o pe Eintracht Frankfurt cu scorul de 4-1. Meciul s-a disputat pe teren propriu, în cadrul etapei a 14-a din Bundesliga.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/bundesliga-bayer-leverkusen-a-invins-pe-eintracht-scor-4-1-1922405319492026121823070406",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23070406/1/bundesliga.jpg?width=640",
-    "data": "2026-12-19T17:02:32Z"
-  },
-  {
-    "titlu": "Ce ne învață paradoxul creierelor Boltzmann despre univers",
-    "rezumat": "Mecanica statistică sugerează că am putea fi doar creiere izolate la sfârșitul universului. Evitarea acestei ipoteze absurde oferă fizicienilor un instrument util de măsură teoretică.",
-    "sursa": "Quanta Magazine",
-    "regiune": "INT",
-    "link": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207",
-    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Social.jpg",
-    "data": "2026-12-19T16:52:35Z"
-  },
-  {
-    "titlu": "Misterul finalei din 2006: AI a descifrat cuvintele lui Materazzi pentru Zidane",
-    "rezumat": "La două decenii de la celebrul incident, un instrument bazat pe inteligență artificială a citit pe buze și a confirmat schimbul dur de replici dintre Zinedine Zidane și Marco Materazzi.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/la-douazeci-de-ani-de-la-lovitura-cu-capul-data-de-zidane-inteligenta-artificiala-a-confirmat-cuvintele-exacte-rostite-de-materazzi-la-finala-din-2006-1922404419512026121823069763",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23069763/1/zidane.jpg?width=640",
-    "data": "2026-12-19T16:52:35Z"
-  },
-  {
-    "titlu": "Parcul Crângași ar putea trece în administrarea Sectorului 6",
-    "rezumat": "Consiliul General al Capitalei dezbate un proiect care permite Primăriei Sectorului 6 să preia administrarea parcului pe durată nedeterminată. Măsura va influența viitoarele investiții din zona Lacul Morii.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/parcul-crangasi-si-ar-putea-schimba-definitiv-administratorul-ce-se-va-intampla-cu-toate-investitiile-de-la-lacul-morii.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/19/164030/shutterstock-2575946121.jpg?fm=jpg&q=80&fit=crop&crop=3593%2C2020%2C0%2C74&watermark=og&w=1280",
-    "data": "2026-12-19T16:52:35Z"
   }
 ]
