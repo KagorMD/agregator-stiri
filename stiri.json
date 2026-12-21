@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Mod comunitate pentru GTA VI pe PS5 Pro",
+    "rezumat": "Un proiect open-source destinat consolelor PlayStation 5 modificate introduce o funcție de generare a cadrelor pentru GTA VI. Această tehnologie ar putea permite rularea jocului la un nivel superior de performanță.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/gta-vi-poate-ajunge-la-120-fps-pe-ps5-pro-cu-ajutorul-unui-mod-creat-de-comunitate",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/gta-6-playtech.jpg",
+    "data": "2026-12-21T11:12:01Z"
+  },
+  {
+    "titlu": "Noi cazuri de virus MERS confirmate în China",
+    "rezumat": "Organizația Mondială a Sănătății a anunțat confirmarea a trei cazuri de infecție cu virusul MERS-CoV în orașul chinez Urumqi. Din nefericire, una dintre persoanele infectate și-a pierdut viața.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/09753bb2282668f6/primele-cazuri-de-infectie-cu-virusul-mers-din-2015-confirmate-in-china-o-persoana-a-decedat-anuntul-oms.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261221121244/ba54049d21c94c397b3767e7eb60c815649a9cf22cfe139408e5309655e7ba92.png",
+    "data": "2026-12-21T11:12:01Z"
+  },
+  {
+    "titlu": "Finalizarea Centrului de Mari Arși din Timișoara",
+    "rezumat": "Construcția Centrului de Mari Arși din Timișoara s-a încheiat după o perioadă de trei ani. Urmează etapa de dotare cu echipamente medicale, iar primii pacienți ar putea fi tratați aici la începutul anului 2026.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/sanatate/lucrarile-la-centrul-de-mari-arsi-din-timisoara-2580745.html",
+    "imagine": "https://cdn.adh.reperio.news/image-1/13bbd32b-75fd-49cf-885a-ace4e68072d7/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-21T11:12:01Z"
+  },
+  {
+    "titlu": "Fostul premier sârb Miloš Vučević, arestat pentru corupție",
+    "rezumat": "Procurorii îl suspectează pe Miloš Vučević de implicare într-o schemă ilegală de expropriere a unor terenuri. Acesta ar fi ocolit procedurile legale pentru un proiect rutier care nu a mai fost realizat niciodată.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/21/serbias-former-pm-milos-vucevic-arrested-for-alleged-corruption-officials-say",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/34/74/1200x675_cmsv2_a06eeed8-82e5-5ef0-a0ab-7ed1dc447820-10043474.jpg",
+    "data": "2026-12-21T11:12:01Z"
+  },
+  {
+    "titlu": "Centru medical nou inaugurat în orașul Orhei",
+    "rezumat": "Locuitorii din Orhei beneficiază de noi servicii medicale prin deschiderea clinicii Mostelle. Aceasta va oferi consultații de specialitate și investigații medicale variate într-o nouă filială din oraș.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/articol-comercial/premiera-pentru-locuitorii-din-orhei-un-nou-centru-medical-si-a-deschis-usile-ce-servicii-vor-fi-disponibile-video---2774527.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/19/1797669260-16daadd2-9dfb-4a5a-b821-e3f6c2e5f568.webp",
+    "data": "2026-12-21T11:12:01Z"
+  },
+  {
+    "titlu": "Povestea fotbalistului brazilian de la Zimbru",
+    "rezumat": "Apărătorul brazilian al echipei Zimbru a acordat un interviu exclusiv despre parcursul său dificil. Acesta a vorbit despre copilăria petrecută în favelzele din Rio de Janeiro și experiențele din carieră.",
+    "sursa": "Moldfootball",
+    "regiune": "MD",
+    "link": "https://moldfootball.com/ru/news/marselo-o-detstve-v-favele-nevyplatah-v",
+    "imagine": "https://moldfootball.com/upfiles/info_line/f4da261e6845a1ce9f145354434af64745866737.jpg",
+    "data": "2026-12-21T11:12:01Z"
+  },
+  {
+    "titlu": "Premiera noului sezon „Băieţi Buni: Pe viaţă” la Pro TV",
+    "rezumat": "Serialul „Băieţi Buni: Pe viaţă”, avându-i în rolurile principale pe Dragoş Bucur şi Cabral, revine cu un nou sezon. Producția poate fi urmărită începând de luni la Pro TV și pe platforma de streaming Voyo.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/cultura-media/baieti-buni-pe-viata-cu-dragos-bucur-si-cabral-incepe-luni-la-pro-tv-si-pe-voyo-1922405321102026121223074707",
+    "imagine": "https://i0.1616.ro/media/2/2701/33658/23074707/1/edi-balan-si-calin-boboc.jpg?width=640",
+    "data": "2026-12-21T11:12:01Z"
+  },
+  {
+    "titlu": "Patru cetățeni polonezi arestați pentru sabotaj",
+    "rezumat": "Autoritățile au reținut patru suspecți acuzați de activități de sabotaj în favoarea Rusiei. Operațiunile acestora ar fi fost coordonate de serviciile de informații militare ruse prin intermediul unui intermediar italian.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/21/four-polish-nationals-arrested-for-alleged-sabotage-on-behalf-of-russia-officials-say",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/33/29/1200x675_cmsv2_49f00b8c-72ac-58fe-9024-85beb4ba5c1b-10043329.jpg",
+    "data": "2026-12-21T11:12:01Z"
+  },
+  {
+    "titlu": "Impactul pozitiv al relațiilor romantice la birou",
+    "rezumat": "Un studiu recent arată că majoritatea angajaților implicați într-o relație la locul de muncă raportează o stare de spirit mai bună. De asemenea, studiul indică o creștere a motivației și a gradului de implicare profesională.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/studiu-relatiile-romantice-la-locul-de-munca-cresc-productivitatea",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/colegi-birou.png",
+    "data": "2026-12-21T11:12:01Z"
+  },
+  {
+    "titlu": "Hidroelectrica ieftinește energia pentru companii",
+    "rezumat": "Furnizorul de energie a redus prețul ofertei sale clasice destinate companiilor din România. În plus, au fost introduse noi tipuri de contracte cu tarife parțial sau integral dependente de piață.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/energie/hidroelectica-preturi-oferte-noi-2054910",
+    "imagine": "https://s1.ziareromania.ro/?mmid=36d6956b124e8fd4a0",
+    "data": "2026-12-21T11:12:01Z"
+  },
+  {
+    "titlu": "Uniunea Europeană cere compatibilitate extinsă pentru iPhone",
+    "rezumat": "Comisia Europeană a adoptat noi decizii în baza Legii Piețelor Digitale. Măsurile îi solicită companiei Apple să faciliteze o conectivitate mai bună între ceasurile inteligente terțe și telefoanele iPhone.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/news/632718/europe-digital-markets-act-apple-interoperability-smartwatches",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK071_ACastro_apple_0003_a30fb2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-21T11:12:01Z"
+  },
+  {
+    "titlu": "Decizia EHF privind contestația Norvegiei la EURO 2026",
+    "rezumat": "Federația Europeană de Handbal a oferit un verdict după ce Norvegia a depus o contestație. Aceasta a urmat înfrângerii suferite de norvegieni în fața Ungariei în finala mică a Campionatului European din 2026.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/handbal/verdictul-ehf-dupa-ce-norvegia-a-depus-contestatie-in-urma-bronzului-cucerit-de-ungaria-la-ehf-euro-2026.html",
+    "imagine": "https://www.sport.ro/img/2026/12/21/110343/gettyimages-2310151787.jpg?fm=jpg&q=80&fit=crop&crop=3101%2C1743%2C0%2C0&w=1280",
+    "data": "2026-12-21T11:12:01Z"
+  },
+  {
     "titlu": "Sindicatele din învățământ amenință cu proteste masive anul viitor",
     "rezumat": "Vicepreședintele FSLI, George Purcaru, anunță că sindicaliștii se pregătesc pentru acțiuni de protest în 2027. Nemulțumirile vin ca urmare a unor măsuri prevăzute în legislația educației.",
     "sursa": "Edupedu",
@@ -6190,113 +6298,5 @@
     "link": "https://observatornews.ro/eveniment/momentul-cand-un-sofer-baut-din-mures-pierde-controlul-volanului-si-zboara-pur-si-simplu-direct-intro-casa-676242.html",
     "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/20/C0rmoKw7Zxz_3O.jpg",
     "data": "2026-12-20T14:23:20Z"
-  },
-  {
-    "titlu": "Studenți români, bronz la o competiție mondială de AI",
-    "rezumat": "O echipă formată din trei studenți români a obținut medalia de bronz la competiția internațională ICAIC 2026 din Singapore. Tinerii au depășit în clasament universități de renume precum MIT și Oxford.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/trei-studenti-romani-medalia-de-bronz-competitia-internationala-inteligenta-artificiala-icaic-2026-singapore-21095586",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/studenti-1.jpg",
-    "data": "2026-12-20T14:23:20Z"
-  },
-  {
-    "titlu": "Romsilva readuce elanul în fauna sălbatică a României",
-    "rezumat": "Regia Națională a Pădurilor Romsilva derulează un proiect de reintroducere a elanului în țară. Patru exemplare au fost deja aduse în Parcul Natural Vânători Neamț, unde viețuiesc alături de zimbri.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/romsilva-pregateste-reintroducerea-elanului-in-fauna-romaniei-parcul-national-in-care-4-elani-traiesc-deja-alaturi-de-zimbri.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/20/141505/shutterstock-2825426807.jpg?fm=jpg&q=80&fit=crop&crop=4608%2C2592%2C0%2C756&watermark=og&w=1280",
-    "data": "2026-12-20T14:23:20Z"
-  },
-  {
-    "titlu": "Fostul deputat Nicolae Alexei a fost găsit decedat",
-    "rezumat": "Generalul Nicolae Alexei, în vârstă de 78 de ani, a fost găsit fără suflare în locuința sa. Poliția din Republica Moldova a confirmat decesul și investighează cazul, luând în calcul ipoteza unui suicid.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93119/generalul-nicolae-alexei-a-fost-gasit-mort-in-propria-locuinta-politia-examineaza-versiunea-suicidului",
-    "imagine": "https://storage.moldova1.md/images/f5e1549c-9637-4942-bfff-4f7fb3a04876.jpg",
-    "data": "2026-12-20T14:23:20Z"
-  },
-  {
-    "titlu": "Veaceslav Ioniță critică majorările salariale anunțate pentru 2027",
-    "rezumat": "Expertul economic Veaceslav Ioniță susține că majorările de salarii planificate pentru 2027 nu vor acoperi presiunea inflației asupra cetățenilor. El consideră că salariul minim ar trebui crescut treptat, pe baza unui plan bine pus la punct.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/99cdc9ab58b439ad/video-veaceslav-ionita-despre-majorarile-de-salarii-din-2027-deputatii-vor-trai-bine-dar-cetatenii-de-rand-au-o-problema.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261218151248/72a07f51f60bda6d27b3539c1cf6fde90766389c6eeb58823494b9ef5048cb01.jpg",
-    "data": "2026-12-20T14:12:31Z"
-  },
-  {
-    "titlu": "Pictură murală de la memorialul Babyn Yar din Kiev, vandalizată",
-    "rezumat": "O pictură murală situată la memorialul Babyn Yar din capitala Ucrainei a fost vandalizată. Incidentul a fost semnalat de presă în contextul actualizărilor recente privind evenimentele din regiune.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/pictura-murala-de-la-memorialul-babyn-yar-vandalizata-la-kiev",
-    "imagine": "https://www.ziarulnational.md/getimages/860x572x2/large/6b27d3f8766ef_babyn-yar.webp",
-    "data": "2026-12-20T14:12:31Z"
-  },
-  {
-    "titlu": "Iranul închide instituțiile statului pentru economisirea energiei",
-    "rezumat": "Guvernul iranian a ordonat închiderea instituțiilor pentru ziua de marți în vederea economisirii energiei. Decizia vine pe fondul intensificării sancțiunilor internaționale impuse de Statele Unite.",
-    "sursa": "CBS News World",
-    "regiune": "INT",
-    "link": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions",
-    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/f9c98a51-7ec2-4763-a910-7dc0004fa6bb/thumbnail/1200x630/fe0a8051ebe6d3ccca6511c01257708b/gettyimages-2309608703.jpg",
-    "data": "2026-12-20T14:12:31Z"
-  },
-  {
-    "titlu": "Protest amplu organizat de Hezbollah la Beirut",
-    "rezumat": "Susținătorii grupării Hezbollah s-au adunat în număr mare în capitala Libanului, ocupând piețele centrale. Aceasta este cea mai amplă manifestație antiguvernamentală din ultimele trei săptămâni de proteste.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/hezbollah-organizeaza-cea-mai-ampla-manifestatie-antiguvernamentala-de-la-inceputul-protestelor-din-liban-1922401820012026121523072364",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23072364/1/hezbollah-proteste-liban.jpg?width=640",
-    "data": "2026-12-20T14:12:31Z"
-  },
-  {
-    "titlu": "Suveranul Pontif speră ca armistițiul de sărbători să aducă pacea în Ucraina",
-    "rezumat": "Papa a salutat încetarea focului convenită de Rusia și Ucraina pentru perioada sărbătorilor. El și-a exprimat speranța că acest demers va deschide calea către o pace durabilă.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/papa-leon-al-xiv-lea-saluta-armistitiile-de-sarbatori-din-ucraina-si-face-apel-la-o-pace-justa-si-durabila-1922404520082026121523072426",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23072426/1/papa-vatican-media.jpg?width=640",
-    "data": "2026-12-20T14:02:42Z"
-  },
-  {
-    "titlu": "Proteste ale diasporei iraniene în România la îndemnul fiului fostului șah",
-    "rezumat": "Membrii comunității iraniene din România s-au mobilizat în cadrul inițiativei „Armata Globală a Iranienilor”. Protestatarii încearcă să tragă un semnal de alarmă privind situația din țara de origine.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/armata-globala-a-iranienilor-proteste-in-romania-atragem-aten-ia-poporului-roman-ca-sa-vedeti-ce-se-intampla-in-iran.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/20/135036/imago0750073884h.jpg?fm=jpg&q=80&fit=crop&crop=4638%2C2609%2C0%2C97&watermark=og&w=1280",
-    "data": "2026-12-20T14:02:42Z"
-  },
-  {
-    "titlu": "Cum reușește Poliția Română să prindă fugarii europeni fără controale la frontieră",
-    "rezumat": "Autoritățile române au depistat sute de persoane căutate la nivel european în doar o săptămână de la eliminarea controalelor la granițe. Polițiștii folosesc noi metode digitale de verificare rapidă.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/cum-ii-mai-gaseste-politia-romana-pe-cei-cautati-in-europa-dupa-eliminarea-controalelor-la-frontiera-sute-de-persoane-depistate-intr-o-saptamana",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Controale-Politia-Romana.jpg",
-    "data": "2026-12-20T14:02:42Z"
-  },
-  {
-    "titlu": "Vreme de primăvară de Crăciun: Meteorologii anunță temperaturi de până la 17 grade",
-    "rezumat": "Valorile termice neobișnuit de ridicate pentru această perioadă se vor menține în toată țara până la mijlocul săptămânii viitoare. Anunțul a fost făcut de conducerea Administrației Naționale de Meteorologie.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/vremea-se-schimba-in-ajunul-craciunului-dupa-temperaturi-de-primavara-anuntul-directorului-anm-4088523",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE4JTJGMzEzNTA5MF8zMTM1/MDkwX3Byb2ZpbWVkaWEtMTE2MTE3MDYx/NC5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD01M2MxN2Q4OTIyOGVmZGQ4Njc3ODAwMTcyY2JlYWZlYw==.thumb.jpg",
-    "data": "2026-12-20T14:02:42Z"
-  },
-  {
-    "titlu": "Vladimir Putin amenință cu represalii la atacurile serviciilor secrete străine",
-    "rezumat": "Liderul de la Kremlin a declarat că Rusia va riposta la orice tentativă externă de subminare a suveranității naționale. Avertismentul vine pe fondul intensificării acțiunilor hibride.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/putin-avertizeaza-ca-rusia-va-raspunde-tentativelor-serviciilor-secrete-straine-de-a-i-submina-suveranitatea",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797774963990-errbz1tdcab.jpg",
-    "data": "2026-12-20T14:02:42Z"
   }
 ]
