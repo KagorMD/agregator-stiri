@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Evoluția investițiilor bursiere: de la tranzacții pe hârtie la aplicații mobile",
+    "rezumat": "Piața investițiilor financiare s-a transformat radical odată cu digitalizarea accelerată. În prezent, soluțiile bancare moderne permit accesul direct pe bursă prin intermediul telefonului mobil.",
+    "sursa": "Zona IT",
+    "regiune": "RO",
+    "link": "https://zonait.ro/ing-invest-cum-am-inceput-sa-investesc",
+    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/INg-Invest-aplicatie-telefon.jpg",
+    "data": "2026-12-21T10:02:13Z"
+  },
+  {
+    "titlu": "Preot din Brăila, internat la psihiatrie după ce și-a atacat socrii",
+    "rezumat": "Un cleric din Brăila a fost internat la un spital de psihiatrie după ce și-a atacat socrii cu un cuțit în locuința comună. Soacra acestuia a fost rănită și a alertat imediat autoritățile, iar Arhiepiscopia a reacționat public în urma incidentului.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/evenimente/un-preot-din-braila-a-fost-internat-la-psihiatrie-dupa-ce-si-a-atacat-socrii-cu-un-cutit-cum-a-explicat-arhiepiscopia-incidentul-4089249",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIxJTJGMzEzODE3MV8zMTM4/MTcxX0dldHR5SW1hZ2VzLTIxNDExODE1/ODQuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9ZDY1Y2Y2N2M1MWY2YjA1NmQ5NWEwOTAzOGY2ZTE4NmI=.thumb.jpg",
+    "data": "2026-12-21T10:02:13Z"
+  },
+  {
+    "titlu": "Manchester United ajunge pe ultimul loc după înfrângerea cu Arsenal",
+    "rezumat": "Manchester United continuă seria neagră din campionat și a ajuns pe ultima poziție în Premier League. Echipa a fost învinsă la Londra de rivala Arsenal cu scorul de 2-3.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93163/final-de-an-de-cosmar-pentru-manchester-united--diavolii-rosii-au-ajuns-pe-ultimul-loc-in-premier-league",
+    "imagine": "https://storage.moldova1.md/images/0d6055e6-f3ab-4648-925c-347e84e9a098.jpg",
+    "data": "2026-12-21T10:02:13Z"
+  },
+  {
+    "titlu": "Ucraina raportează eliberarea a 100 de kilometri pătrați în est",
+    "rezumat": "Armata ucraineană a eliberat încă 100 de kilometri pătrați în regiunile Donețk și Luhansk, în cadrul unei operațiuni militare de amploare. Comandanții de la Kiev au anunțat că acțiunea se apropie de final și că forțele armate se pregătesc pentru o nouă etapă a confruntărilor.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/ucraina-sustine-ca-a-recucerit-100-km-patrati-de-teritoriu-pe-frontul-de-est-vivaldi-se-apropie-de-final-ne-asteapta-o-noua-etapa",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797846531562-6mn5vu1b6wj.jpg",
+    "data": "2026-12-21T10:02:13Z"
+  },
+  {
+    "titlu": "Noi prețuri la carburanți: benzina se scumpește, motorina se ieftinește ușor",
+    "rezumat": "Agenția Națională pentru Reglementare în Energetică a publicat noile plafoane de preț pentru carburanți. Benzina va consemna o ușoară scumpire, în timp ce prețul la pompă al motorinei va scădea ușor.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/5dde6cdb65bbd93f/cat-vor-achita-soferii-pentru-carburanti-maine-benzina-se-scumpeste-in-timp-ce-motorina-se-ieftineste.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261221111252/08c2486824e58132bff5e1dd61684129cd1fe5f271950300d8b51fd7cc24692a.png",
+    "data": "2026-12-21T10:02:13Z"
+  },
+  {
+    "titlu": "Ozempic se ieftinește pe hârtie, dar accesul pacienților rămâne complicat",
+    "rezumat": "Deși prețul de listă al medicamentului Ozempic este redus la jumătate, accesibilitatea reală pentru pacienți rămâne sub semnul întrebării. Economiile concrete depind în continuare de sistemele de asigurări medicale și de schemele de compensare.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/weight-loss-drug-prices-ozempic-wegovy-glp1-122126",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/ozempic-semaglutide-pen-box-kv97FiHww54-unsplash.jpg",
+    "data": "2026-12-21T10:02:13Z"
+  },
+  {
+    "titlu": "Prețul gazelor naturale în Europa a scăzut cu aproape 4%",
+    "rezumat": "Cotațiile de referință la gazele naturale pe piața europeană au scăzut cu aproape 4% la începutul săptămânii. La hub-ul TTF din Olanda, contractele futures cu livrare în ianuarie au coborât sub nivelul de 69 de euro pe megawatt-oră.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/pretul-gazelor-europene-a-scazut-cu-aproape-4-prognoze-pentru-moldova",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/11/gaz.png",
+    "data": "2026-12-21T10:02:13Z"
+  },
+  {
+    "titlu": "Altria și Japan Tobacco măresc oferta de preluare pentru Imperial Brands",
+    "rezumat": "Companiile Altria și Japan Tobacco au înaintat o a patra ofertă comună pentru achiziția grupului britanic Imperial Brands. Noua propunere evaluează producătorul de țigarete la aproximativ 29 de miliarde de lire sterline.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/21/altria-and-japan-tobacco-raise-imperial-brands-bid-before-christmas-deadline",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/32/10/1200x675_cmsv2_b17f3c8e-dd19-5dd4-8400-1b0cb612c9d4-10043210.jpg",
+    "data": "2026-12-21T10:02:13Z"
+  },
+  {
+    "titlu": "Lionel Messi a făcut spectacol la meciul de retragere al lui Carlos Tevez",
+    "rezumat": "Carlos Tevez și-a anunțat oficial retragerea din fotbal în fața fanilor de pe stadionul La Bombonera din Buenos Aires. La festivitate au participat numeroase vedete ale fotbalului mondial, în prim-plan aflându-se compatriotul său Lionel Messi.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/cristiano-ronaldo-nu-a-ajuns-dar-leo-messi-a-facut-show-la-retragerea-lui-carlos-tevez-4674425",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyMSUyRjMxMzgxOTJfMzEzODE5Ml9w/cm9maW1lZGlhLTExNjE4MjQ2MDguanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/NzY4ZGU0MTk1NGNmNjUxMmM3ZWJhMTc4ZDJkZDBiZTA=.thumb.jpg",
+    "data": "2026-12-21T10:02:13Z"
+  },
+  {
+    "titlu": "Emmanuel Macron vizitează trupele franceze de menținere a păcii din Liban",
+    "rezumat": "Președintele francez Emmanuel Macron a sosit în Liban pentru a petrece sărbătorile alături de militarii desfășurați în misiunea ONU. Vizita se desfășoară într-un climat tensionat, după ce mandatul trupelor a fost extins până la finalul anului 2027.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/macron-sarbatoreste-craciunul-trupele-liban-dupa-franta-obtine-prelungire-unor-misiuni-finul-pana-la-sfarsitul-2027-dupa-inceperea-retragerii-treptate-fortei-31-decembrie-1922405321332026121123074326",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23074326/1/liban-hezbollah-manifestatie-20-dec-afp.jpg?width=640",
+    "data": "2026-12-21T10:02:13Z"
+  },
+  {
+    "titlu": "Oamenii de știință ajută recifele de corali să se reproducă asistat",
+    "rezumat": "Cercetătorii din Republica Dominicană recurg la reproducerea sexuală asistată pentru a sprijini ecosistemele marine vulnerabile. Proiectul își propune să creeze o nouă generație de corali mult mai rezistenți la efectele schimbărilor climatice.",
+    "sursa": "Inside Climate News",
+    "regiune": "INT",
+    "link": "https://insideclimatenews.org/news/21122026/researchers-assist-coral-reproduction-in-caribbean",
+    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/IMG_5076.jpg",
+    "data": "2026-12-21T10:02:13Z"
+  },
+  {
+    "titlu": "Nicușor Dan a fost contestat la comemorarea eroilor Revoluției",
+    "rezumat": "Președintele Nicușor Dan a fost întâmpinat cu reproșuri dure în timpul ceremoniilor comemorative dedicate Revoluției din 1989. Fiul unui bărbat ucis la Revoluție l-a acuzat pe oficial și i-a cerut vehement să părăsească evenimentul.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/presedintele-nicusor-dan-huiduit-la-comemorarea-2580725.html",
+    "imagine": "https://cdn.adh.reperio.news/image-5/553a30db-9a48-42c8-9f06-3fd5633ef585/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-21T10:02:13Z"
+  },
+  {
     "titlu": "(video) Scrisoarea SIS pe Ana Bologan, transmisă Comisiei Vetting, a ajuns și la magistrată: Ce a declarat aceasta la audieri",
     "rezumat": "Magistrata Ana Bologan a primit și ea scrisoare SIS transmisă Comisiei Vetting, în dimineața audierii. Judecătoarea transferată temporar la Curtea de Apel Centru a făcut o declarație în fața membrilor completului de eval...",
     "sursa": "UNIMEDIA",
@@ -6190,113 +6298,5 @@
     "link": "https://www.euronews.com/2026/12/20/off-the-record-great-replacement-politics-cannibalise-the-centre-ahead-of-bumper-election-",
     "imagine": "https://images.euronews.com/articles/stories/10/04/17/02/1200x675_cmsv2_96a7a597-0689-595f-a28b-7966bb781d80-10041702.jpg",
     "data": "2026-12-20T12:12:05Z"
-  },
-  {
-    "titlu": "Atacantul moldovean Dumitru MandîrgetCenco a realizat eventul în Georgia",
-    "rezumat": "Fotbalistul moldovean a câștigat campionatul și cupa Georgiei alături de Dinamo Batumi. În sezonul 2026, el a evoluat în 36 de partide și a marcat 11 goluri.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/dmitrii-mandrychenko-o-zolotom-duble-sbo",
-    "imagine": "https://moldfootball.com/upfiles/info_line/401fbb809bf16bd967265c1d9b5a191340896894.jpg",
-    "data": "2026-12-20T12:12:05Z"
-  },
-  {
-    "titlu": "Un preot militar român a murit într-un accident rutier",
-    "rezumat": "Un preot militar care a activat în teatrele de operațiuni din Afganistan și Kosovo și-a pierdut viața într-un accident grav. Tragedia rutieră s-a produs în județul Vaslui.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/preotul-militar-care-a-slujit-in-afganistan-si-kosovo-a-murit-intr-un-accident-fiul-sau-este-grav-ranit-21095491",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/index-2.webp",
-    "data": "2026-12-20T12:12:05Z"
-  },
-  {
-    "titlu": "Roboții umanoizi dezvoltați în China pot învăța din propriile erori",
-    "rezumat": "Cercetătorii chinezi au creat o nouă tehnologie bazată pe inteligență artificială pentru roboții umanoizi. Aceștia își pot îmbunătăți performanțele învățând direct din greșelile anterioare.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/chinezii-au-creat-roboti-care-invata-din-propriile-greseli-ce-au-reusit-sa-faca-dupa-ce-au-primit-un-nou-creier-artificial",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Robot-invatare.jpg",
-    "data": "2026-12-20T12:12:05Z"
-  },
-  {
-    "titlu": "Temperaturi globale record și furtuni violente înregistrate în 2026",
-    "rezumat": "Temperatura medie globală la suprafața solului a depășit cu peste 2 grade Celsius valorile obișnuite pe parcursul unei luni întregi. Specialiștii arată că fenomenul El Niño explică doar parțial aceste extreme climatice.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386.jpg",
-    "data": "2026-12-20T12:12:05Z"
-  },
-  {
-    "titlu": "Poliția din Japonia a recuperat imagini cu o agresiune mortală",
-    "rezumat": "Anchetatorii japonezi au intrat în posesia unei înregistrări video care surprinde un asalt fatal asupra unui membru al Forțelor de Autoapărare. Imaginile ar fi fost transmise în direct către un grup de cunoștințe.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/asia/japan/japan-gsdf-member-assault-video-found-b3105857.html",
-    "imagine": "https://static.independent.co.uk/2026/12/17/09/2308717803..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-20T12:12:05Z"
-  },
-  {
-    "titlu": "Misiuni intense pentru avioanele F-16: zeci de drone interceptate",
-    "rezumat": "Armata română s-a confruntat în acest an cu o creștere masivă a numărului de alerte. Piloții de F-16 au fost tranzitați în misiune de 117 ori și au doborât șapte drone.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/raport-al-mapn-pilotii-de-f-16-au-fost-trimisi-anul-acesta-in-misiune-de-117-ori-pentru-a-urmari-drone-si-au-doborat-sapte-dintre-ele-4088401",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNyUyRjI2JTJGMjg2NzkyMl8yODY3/OTIyX0YtMTYtYXZpb2FuZS5qcGcmdz0x/MjAwJmg9NjMwJnpjPTEmaGFzaD0xMjc3/NmVjNjE0ZGEyZTkxNGI0MDliYWMyM2Y2YTNkMA==.thumb.jpg",
-    "data": "2026-12-20T12:02:37Z"
-  },
-  {
-    "titlu": "Iordania a executat nouă persoane condamnate pentru terorism",
-    "rezumat": "Nouă persoane condamnate pentru infracțiuni de terorism au fost spânzurate în Iordania. Uniunea Europeană a condamnat ferm această decizie și a cerut reintroducerea moratoriului asupra execuțiilor.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/20/jordan-executes-nine-people-convicted-of-terrorism-offences",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/23/65/1200x675_cmsv2_d2dabb00-6097-5f03-85f7-11f7205e4fd4-10042365.jpg",
-    "data": "2026-12-20T12:02:37Z"
-  },
-  {
-    "titlu": "FCSB, criticată dur după remiza albă cu FC Botoșani",
-    "rezumat": "FCSB a încheiat anul printr-un rezultat de egalitate, scor 0-0, pe terenul celor de la FC Botoșani. Salariile mari ale jucătorilor au stârnit reacții vehemente după acest semieșec.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/au-salarii-uriase-fotbalistii-de-la-fcsb-pusi-la-zid-cu-un-singur-cuvant-dupa-semiesecul-cu-fc-botosani.html",
-    "imagine": "https://www.sport.ro/img/2026/12/20/114433/fc-botosani-fcsb-superliga-superbet-19122026-15.jpg?fm=jpg&q=80&fit=crop&crop=4934%2C2780%2C0%2C69&w=1280",
-    "data": "2026-12-20T12:02:37Z"
-  },
-  {
-    "titlu": "Egiptul construiește un nou coridor comercial în Peninsula Sinai",
-    "rezumat": "Un nou traseu comercial va lega Marea Mediterană de Golful Aqaba prin Peninsula Sinai. Proiectul oferă o rută alternativă pentru transportul de mărfuri între Europa și Orientul Mijlociu.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/20/egypt-builds-new-trade-route-across-sinai-to-link-europe-with-jordan-iraq-and-syria",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/21/99/1200x675_cmsv2_c9c680f1-efdf-5b7a-9b22-a5b3b43700a2-10042199.jpg",
-    "data": "2026-12-20T12:02:37Z"
-  },
-  {
-    "titlu": "Noi tarife pentru transportul rutier de pasageri în Republica Moldova",
-    "rezumat": "Agenția Națională Transport Auto a publicat noile prețuri pentru călătoriile interraionale. Călătoriile cu autobuzele și microbuzele continuă să se ieftinească.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/eed18b74b620b9e2/calatoriile-interraionale-continua-sa-se-ieftineasca-ce-tarif-a-stabilit-anta-pentru-un-kilometru.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261219211212/b7c005cdc6b53da5070e1e300b4c0bda19d95456e7fbfcc43b8e2ca5c5a1f0d3.png",
-    "data": "2026-12-20T12:02:37Z"
-  },
-  {
-    "titlu": "Timișoara a comemorat 37 de ani de la eliberarea de comunism",
-    "rezumat": "Sirenele de alarmare publică au sunat duminică la Timișoara, primul oraș liber de comunism din România. Gestul a marcat momentul istoric al curajului împotriva dictaturii.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/sirenele-antiaeriene-au-rasunat-duminica-in-timisoara-la-37-de-ani-de-cand-a-devenit-primul-oras-liber-de-comunism-video-1922402420492026121323072191",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23072191/1/whatsapp-image-2026-12-18-at-12-06-04.jpg?width=640",
-    "data": "2026-12-20T12:02:37Z"
-  },
-  {
-    "titlu": "Zelenski trage un semnal de alarmă privind noile atacuri rusești",
-    "rezumat": "Rusia a lansat aproximativ 2.200 de drone și peste 1.000 de bombe aeriene în ultima săptămână, vizând șapte regiuni din Ucraina. Președintele Volodimir Zelenski a condamnat intensificarea atacurilor.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/zelenski-avertizeaza-dupa-noi-atacuri-rusesti-2200-de-drone-intr-o-saptamana",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797767931627-klt91wyqffo.jpg",
-    "data": "2026-12-20T12:02:37Z"
   }
 ]
