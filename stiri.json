@@ -1,5 +1,50 @@
 [
   {
+    "titlu": "Centrele de date din Texas ridică semne de întrebare privind consumul de apă",
+    "rezumat": "Dezvoltatorii centrele de date mizează pe tehnologii cu circuit închis pentru a reduce consumul de apă. Totuși, aceste sisteme necesită mai multă electricitate, ceea ce duce la o cerere și mai mare de resurse hidrice.",
+    "sursa": "Inside Climate News",
+    "regiune": "INT",
+    "link": "https://insideclimatenews.org/news/21122026/data-centers-are-coming-to-a-drought-prone-texas-county-how-much-water-will-they-need",
+    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/20261029-Caldwell-Data-Centers-Pt-2-32-full.webp",
+    "data": "2026-12-21T21:52:04Z"
+  },
+  {
+    "titlu": "Recenzie UE Wonderboom 4: o boxă portabilă rezistentă cu sunet de calitate",
+    "rezumat": "Boxa Bluetooth UE Wonderboom 4 impresionează prin durabilitate și un raport calitate-preț excelent. Aceasta oferă o experiență audio surprinzător de bună pentru dimensiunile sale compacte.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/review-ue-wonderboom-4-o-boxa-bluetooth-pe-cat-de-simpla-pe-atat-de-tapana-rezista-la-trante-dar-te-bucura-cu-experienta-audio",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/intro-topaz-denoise-scaled.jpeg",
+    "data": "2026-12-21T21:52:04Z"
+  },
+  {
+    "titlu": "Coreea de Sud pregătește tancul viitorului alimentat cu hidrogen și controlat de AI",
+    "rezumat": "Producătorii sud-coreeni dezvoltă noul tanc K3, un blindat de generație viitoare care ar putea opera fără echipaj. Ac Acesta va înlocui actualul model K2 Black Panther până în 2040.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/coreea-de-sud-dezvolta-tancul-viitorului-alimentat-cu-hidrogen-si-controlat-de-inteligenta-artificiala-k3-ar-putea-opera-fara-echipaj-4090455",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIxJTJGMzEzOTgxNV8zMTM5/ODE1X2h5dW5kYWlrMy02NzIyNmRmNGFl/NjNkLmpwZyZ3PTEyMDAmaD02MzAmemM9/MSZoYXNoPTkwMTZlZmEyZDgyZDNjZGIzODIzMDU5ZWFhOThlMGIw.thumb.jpg",
+    "data": "2026-12-21T21:52:04Z"
+  },
+  {
+    "titlu": "Programatorii ocolesc taxa impusă de Strava pentru bilanțul anual",
+    "rezumat": "Mai mulți dezvoltatori au creat soluții alternative pentru a transforma datele gratuite de pe Strava în carduri ușor de distribuit. Inițiativa vine ca răspuns la taxa de 80 de dolari cerută pentru funcția „Year in Sport”.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg",
+    "data": "2026-12-21T21:52:04Z"
+  },
+  {
+    "titlu": "Kernelul Linux adaugă suport HDMI 2.1 pentru plăcile grafice AMD",
+    "rezumat": "Noua versiune Linux aduce suport oficial pentru HDMI 2.1 pe plăcile video AMD. De asemenea, actualizarea extinde compatibilitatea cu procesoare produse de Apple și Qualcomm.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-21T21:52:04Z"
+  },
+  {
     "titlu": "Laszlo Dioszegi continuă să caute sponsori pentru Sepsi",
     "rezumat": "Patronul clubului Sepsi OSK, Laszlo Dioszegi, rămâne profund implicat în viața echipei. În ultima perioadă, acesta s-a concentrat pe atragerea de noi sponsori pentru a susține formația.",
     "sursa": "Sport.ro",
@@ -6253,50 +6298,5 @@
     "link": "https://www.newscientist.com/article/2604198-falling-by-chris-beckett-read-this-unsettlingly-brilliant-science-fiction-story",
     "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324234280.jpg",
     "data": "2026-12-21T10:12:43Z"
-  },
-  {
-    "titlu": "Preferințele electorale ale românilor în funcție de vârstă",
-    "rezumat": "Un sondaj INSCOP arată diferențe majore de opțiuni politice între generații. AUR domină în rândul adulților, în timp ce seniorii preferă PSD, iar tinerii susțin alte formațiuni.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/sondaj-inscop-cum-ar-vota-romanii-in-functie-de-varsta-si-gen-aur-depaseste-40per",
-    "imagine": "https://www.datocms-assets.com/43475/1783490924-stampila-pentru-vot.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-21T10:12:43Z"
-  },
-  {
-    "titlu": "Pavel Popescu pleacă de la ANCOM pentru o companie americană",
-    "rezumat": "Pavel Popescu a demisionat din funcția de conducere a ANCOM. Începând cu 1 ianuarie 2027, acesta se va alătura unei companii din industria dronelor.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/pavel-popescu-demisioneaza-ancom-companie-americana-industria-dronelor-21096045",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/10/pavel-popescu.jpg",
-    "data": "2026-12-21T10:12:43Z"
-  },
-  {
-    "titlu": "Evoluția investițiilor bursiere: de la tranzacții pe hârtie la aplicații mobile",
-    "rezumat": "Piața investițiilor financiare s-a transformat radical odată cu digitalizarea accelerată. În prezent, soluțiile bancare moderne permit accesul direct pe bursă prin intermediul telefonului mobil.",
-    "sursa": "Zona IT",
-    "regiune": "RO",
-    "link": "https://zonait.ro/ing-invest-cum-am-inceput-sa-investesc",
-    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/INg-Invest-aplicatie-telefon.jpg",
-    "data": "2026-12-21T10:02:13Z"
-  },
-  {
-    "titlu": "Preot din Brăila, internat la psihiatrie după ce și-a atacat socrii",
-    "rezumat": "Un cleric din Brăila a fost internat la un spital de psihiatrie după ce și-a atacat socrii cu un cuțit în locuința comună. Soacra acestuia a fost rănită și a alertat imediat autoritățile, iar Arhiepiscopia a reacționat public în urma incidentului.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/evenimente/un-preot-din-braila-a-fost-internat-la-psihiatrie-dupa-ce-si-a-atacat-socrii-cu-un-cutit-cum-a-explicat-arhiepiscopia-incidentul-4089249",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIxJTJGMzEzODE3MV8zMTM4/MTcxX0dldHR5SW1hZ2VzLTIxNDExODE1/ODQuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9ZDY1Y2Y2N2M1MWY2YjA1NmQ5NWEwOTAzOGY2ZTE4NmI=.thumb.jpg",
-    "data": "2026-12-21T10:02:13Z"
-  },
-  {
-    "titlu": "Manchester United ajunge pe ultimul loc după înfrângerea cu Arsenal",
-    "rezumat": "Manchester United continuă seria neagră din campionat și a ajuns pe ultima poziție în Premier League. Echipa a fost învinsă la Londra de rivala Arsenal cu scorul de 2-3.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93163/final-de-an-de-cosmar-pentru-manchester-united--diavolii-rosii-au-ajuns-pe-ultimul-loc-in-premier-league",
-    "imagine": "https://storage.moldova1.md/images/0d6055e6-f3ab-4648-925c-347e84e9a098.jpg",
-    "data": "2026-12-21T10:02:13Z"
   }
 ]
