@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Poluarea cu cenușă alungă locuitorii unui cartier din România",
+    "rezumat": "Locuitorii unui cartier dintr-un oraș mare se confruntă de 17 ani cu depuneri masive de cenușă de la o termocentrală. Oamenii se tem pentru sănătatea lor, iar unii au ales deja să se mute din zonă.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/orasul-din-romania-in-care-localnicii-se-tem-sa-2580923.html",
+    "imagine": "https://cdn.adh.reperio.news/image-9/9137f889-f73e-46ec-8a78-754b6d5098d3/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-21T18:32:18Z"
+  },
+  {
+    "titlu": "Cum poți ascunde indicatorul „Live Activity” din macOS",
+    "rezumat": "Aplicația gratuită Disbar, creată de Josh Stuible, permite eliminarea sau discretizarea pictogramei de stare apărută în macOS 27.3. Aceasta indică utilizatorilor ce aplicație monitorizează activitatea sistemului.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1060257/josh-stuible-disbar-app-macos-live-activtity-hide",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/disbar.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-21T18:32:18Z"
+  },
+  {
+    "titlu": "Alertă de securitate: Datele clienților IKEA ar putea fi compromise",
+    "rezumat": "Clienții IKEA sunt vizați de o posibilă breșă de securitate. Există riscul ca datele personale ale acestora să fi ajuns în posesia unor hackeri.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/ai-cumparat-ceva-de-la-ikea-s-ar-putea-ca-datele-tale-personale-sa-fi-ajuns-la-hackeri",
+    "imagine": "https://realitatea.md/wp-content/uploads/2024/03/cover-ikea.jpg",
+    "data": "2026-12-21T18:32:18Z"
+  },
+  {
+    "titlu": "Wizz Air lansează șase rute noi din Chișinău în 2027",
+    "rezumat": "Începând cu primăvara anului 2027, Wizz Air va opera zboruri directe din Chișinău către Portugalia, Italia, Spania și Franța. Compania va suplimenta flota locală și va crește frecvența curselor existente.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/bda36168c590284f/noi-curse-aeriene-din-chisinau-spre-lisabona-parma-venetia-palermo-lyon-si-malaga-cand-vor-fi-lansate-zborurile-directe.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261221201220/d5f1158a-6491-4b57-a29a-03c70435da53.jpg",
+    "data": "2026-12-21T18:32:18Z"
+  },
+  {
+    "titlu": "Sindicatele din Educație amenință cu proteste din cauza bugetului 2027",
+    "rezumat": "Sindicaliștii critică dur proiectul bugetului pentru 2027, considerând alocările insuficiente. Aceștia cer suplimentarea fondurilor pentru profesori și avertizează că vor ieși în stradă.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/buget-educatie-2027-proteste-sindicate-21096531",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/https___www-gandul-ro_wp-content_uploads_2026_06_protest-masiv-in-bucuresti-al-sindicalistilor-din-educatie14.webp",
+    "data": "2026-12-21T18:32:18Z"
+  },
+  {
+    "titlu": "Ministrul Finanțelor justifică arhitectura bugetului pentru anul 2027",
+    "rezumat": "Alexandru Nazare a explicat strategia bugetară a Guvernului, descriind-o drept prima proiecție post-PNRR. Ministrul a detaliat modul în care vor fi gestionate cheltuielile publice și deficitul bugetar.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/ministrul-finantelor-explica-structura-legii-bugetului-e-un-prim-buget-post-pnrr-cum-acopera-guvernul-gaura-deficitului-in-2027-23864065",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2025/07/8054772-mediafax_foto-alexandru_dobre-scaled.jpg",
+    "data": "2026-12-21T18:32:18Z"
+  },
+  {
+    "titlu": "Tottenham și Trabzonspor au negociat transferul lui Richarlison",
+    "rezumat": "Cele două cluburi au ajuns la o înțelegere pentru transferul atacantului brazilian, evaluat la 12 milioane de euro. Jucătorul nu și-a dat încă acordul pentru mutarea în campionatul Turciei.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/mercato-acord-intre-tottenham-si-trabzonspor-pentru-richarlison-brazilianul-nu-si-a-dat-inca-acordul-1922402021002026122023075468",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23075468/1/images-4.jpg?width=640",
+    "data": "2026-12-21T18:32:18Z"
+  },
+  {
+    "titlu": "Primăria Chișinău extinde ajutorul de iarnă pentru mai mulți locuitori",
+    "rezumat": "Autoritățile din Chișinău au lărgit lista beneficiarilor pentru ajutorul unic de 1.500 de lei și au prelungit termenul de depunere a cererilor. Plata efectivă a banilor va începe după data de 20 ianuarie.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/primaria-chisinau-extinde-lista-beneficiarilor-ajutorului-de-1-500-de-lei-pentru-iarna-pana-cand-pot-fi-depuse-cererile-si-cand-vor-ajunge-banii-la-oameni-video---2774672.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/21/1797877285-c7dc813f-c0a8-4d5c-8073-279d889afeae.webp",
+    "data": "2026-12-21T18:32:18Z"
+  },
+  {
+    "titlu": "Grupul R.Power atinge o capacitate de 1 GW de energie regenerabilă",
+    "rezumat": "Compania poloneză a depășit pragul de 1 GW după punerea în funcțiune a trei noi proiecte, inclusiv unul în România. Portofoliul include soluții de stocare în baterii și parcuri fotovoltaice.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/grupul-polonez-r-power-a-depasit-pragul-de-1-gw-dupa-ce-a-pus-in-functiune-intr-o-singura-saptamana-trei-proiecte-energetice-printre-care-unul-in-romania_1007171.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/Lazuri-PV.jpg",
+    "data": "2026-12-21T18:32:18Z"
+  },
+  {
+    "titlu": "CEO-ul Coinbase consideră majoritatea criptomonedelor drept „zgomot”",
+    "rezumat": "Brian Armstrong susține că doar Bitcoin, dolarul digital și acțiunile tokenizate au utilitate reală. Opinia sa a generat dezbateri în rândul analiștilor și al altor lideri din industria crypto.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/coinbase-ceo-armstrong-crypto-tokens-noise-bitcoin-122126",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/coinbase-ceo-armstrong.jpg",
+    "data": "2026-12-21T18:32:18Z"
+  },
+  {
     "titlu": "Războiul hibrid al Rusiei în România: Proiectul Neptun Deep, vizat",
     "rezumat": "România este ținta unei campanii rusești extinse de război hibrid, care include incidente de sabotaj și atacuri cu drone. Oficialii de la București dau asigurări că situația este sub control și nu există motive de panică.",
     "sursa": "Digi24",
@@ -6208,95 +6298,5 @@
     "link": "https://protv.md/actualitate/sefa-ansc-retinuta-in-dosarul-de-coruptie-de-la-ministerul-apararii-plasata-in-arest-la-domiciliu-pentru-30-de-zile---2774618.html",
     "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/21/1797839194-5bb33ce0-4a1c-4eef-a0e0-72f09cfa4b9a.webp",
     "data": "2026-12-21T08:02:44Z"
-  },
-  {
-    "titlu": "Șefa ANSC, arest la domiciliu în dosarul licitațiilor pentru Tabăra Băcioi",
-    "rezumat": "Instanța de judecată a dispus plasarea în arest la domiciliu pentru 30 de zile a șefei ANSC. Decizia vine în contextul investigațiilor privind licitații în valoare de peste 8 milioane de lei pentru Tabăra Militară Băcioi.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/fdbbb16e33b63884/sefa-ansc-plasata-in-arest-la-domiciliu-pentru-30-de-zile-in-dosarul-licitatiilor-de-peste-8-milioane-de-lei-pentru-tabara-militara-bacioi.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261221091252/9c6e9a96-1dbe-4b8a-8710-69a81d0af149.jpg",
-    "data": "2026-12-21T08:02:44Z"
-  },
-  {
-    "titlu": "Fetița lovită pe trecerea de pietoni din Oradea a murit la spital",
-    "rezumat": "Copila de 6 ani lovită de o mașină în Oradea, în timp ce își ținea învățătoarea de mână, a decedat la spital. Accidentul a fost provocat de un șofer în vârstă de 19 ani, care avea permis de doar trei luni.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/accident-rutier/deces-fetita-lovita-trecere-pietoni-oradea-2054858",
-    "imagine": "https://s1.ziareromania.ro/?mmid=01e8756b430782e761",
-    "data": "2026-12-21T07:52:25Z"
-  },
-  {
-    "titlu": "Estonia se pregătește pentru un posibil conflict cu NATO",
-    "rezumat": "Ministrul estonian al Apărării susține că țara se pregătește activ pentru un conflict cu Rusia. Spitalele locale fac stocuri de medicamente, își consolidează ferestrele și amenajează spații de tratament în subsoluri.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/russia-estonia-nato-ukraine-war-b3106146.html",
-    "imagine": "https://static.independent.co.uk/2026/12/19/12/2026-12-03T104938Z_1891697329_RC2A0PASJULR_RTRMADP_3_GERMANY-ESTONIA.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-21T07:52:25Z"
-  },
-  {
-    "titlu": "Inteligența artificială blochează angajările pentru tinerii absolvenți",
-    "rezumat": "Mai multe studii realizate în Statele Unite, Franța, Coreea de Sud și India arată că adoptarea inteligenței artificiale reduce semnificativ numărul locurilor de muncă pentru debutanți. Companiile angajează tot mai puțin personal la început de carieră.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/inteligenta-artificiala/inteligenta-artificiala-blocheaza-accesul-tinerilor-absolventi-la-primul-loc-de-munca-arata-studii-din-sua-franta-coreea-de-sud-si-india-19291783",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/candidati-interviu-angajare-sala-asteptare-scaled.jpg",
-    "data": "2026-12-21T07:52:25Z"
-  },
-  {
-    "titlu": "Poluare severă în București și județul Ilfov",
-    "rezumat": "Capitala și zona Ilfov se confruntă cu un nou episod grav de poluare a aerului. Stațiile de monitorizare au înregistrat niveluri maxime ale indicelui de poluare, concentrațiile de particule fine menținându-se ridicate.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/poluare-la-cote-alarmante-in-bucuresti-si-ilfov-care-sunt-cele-mai-afectate-cartiere-si-localitati-23863681",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2025/11/7994684-mediafax_foto-xinhua_abacapress_hepta-scaled.jpg",
-    "data": "2026-12-21T07:52:25Z"
-  },
-  {
-    "titlu": "Ajutor financiar de iarnă extins pentru noi categorii în Chișinău",
-    "rezumat": "Primăria Chișinău a extins programul de ajutoare unice de 1.500 de lei pentru perioada rece. Noii beneficiari pot depune cereri începând de luni, plățile urmând să fie efectuate după 20 ianuarie.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93153/noi-categorii-de-beneficiari-pot-primi-ajutorul-unic-de-1-500-de-lei-in-chisinau",
-    "imagine": "https://storage.moldova1.md/images/39027d12-ae4e-49e4-bec2-0a51df751fe5.jpg",
-    "data": "2026-12-21T07:52:25Z"
-  },
-  {
-    "titlu": "Doliu la Universitatea Tehnică a Moldovei: A murit conferențiarul Maxim Vaculenco",
-    "rezumat": "Comunitatea academică a UTM este în doliu după decesul conferențiarului universitar și doctorului în științe tehnice Maxim Vaculenco. Anunțul trecerii sale în neființă a fost făcut prin intermediul rețelelor de socializare.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/9c58e73f1a207a75/un-om-dedicat-profesiei-si-educatiei-doliu-la-utm-maxim-vaculenco-doctor-in-stiinte-tehnice-s-a-stins-din-viata.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261221091240/4ad621fb64839648c08ce2600d276da0d1ea0e93da1b9cab7a772db4aa984d7f.jpg",
-    "data": "2026-12-21T07:52:25Z"
-  },
-  {
-    "titlu": "Uniunea Europeană vrea să simplifice munca în străinătate pentru cetățeni",
-    "rezumat": "Deși europenii au dreptul de a munci în alt stat membru, barierele birocratice și recunoașterea calificărilor rămân o problemă. UE estimează că eliminarea acestor obstacole va aduce beneficii de 6 miliarde de euro până în 2040.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/21/does-the-eu-need-stronger-social-rights-take-our-poll",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/96/86/1200x675_cmsv2_828949a2-f337-572f-afb2-a8e93b4e5f33-10039686.jpg",
-    "data": "2026-12-21T07:52:25Z"
-  },
-  {
-    "titlu": "Ungaria a învins Norvegia și a luat bronzul la EHF EURO 2026",
-    "rezumat": "Reprezentativa Ungariei a cucerit medalia de bronz la Campionatul European de Handbal Feminin 2026. Echipa s-a impus dramatic în finala mică împotriva Norvegiei, cu scorul de 41-38, după reprize de prelungiri.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/handbal/reactia-selectionerului-ungariei-cand-a-auzit-ca-norvegia-contesta-oficial-rezultatul-finalei-arbitrata-de-simona-stancu.html",
-    "imagine": "https://www.sport.ro/img/2026/12/21/074334/simona-stancu.png?fm=jpg&q=80&fit=crop&crop=1634%2C920%2C57%2C0&w=1280",
-    "data": "2026-12-21T07:52:25Z"
-  },
-  {
-    "titlu": "Mesajul președintelui României la 35 de ani de la Revoluție",
-    "rezumat": "Președintele Nicușor Dan a transmis un mesaj în memoria victimelor Revoluției din Decembrie 1989. Șeful statului subliniază importanța cunoașterii trecutului comunist și a consolidării unor instituții democratice eficiente.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/nicusor-dan-mesaj-memoria-victimelor-revolutiei-decembrie-1989-democratia-construit-perioada-postdecembrista-perfecta-avem-nevoie-institutii-credibile-eficiente-apere-valorile-credem-1922403621362026120923074074",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23074074/1/large-depunere-coroana-troita-6.jpg?width=640",
-    "data": "2026-12-21T07:52:25Z"
   }
 ]
