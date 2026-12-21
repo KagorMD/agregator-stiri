@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Testează-ți cunoștințele cu noul quiz de cultură generală",
+    "rezumat": "Platforma de jocuri propune o nouă provocare de cultură generală pentru utilizatori. Testul este disponibil pentru cei care doresc să își verifice cunoștințele.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/provocarea-zilei-pe-adevarul-cate-raspunsuri-2580661.html",
+    "imagine": "https://cdn.adh.reperio.news/image-b/b2e1b8a7-12bc-48d6-b42b-aeed21de367e/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-21T04:42:41Z"
+  },
+  {
+    "titlu": "Cod galben de ceață densă și vânt puternic",
+    "rezumat": "Meteorologii au emis avertizări de vreme severă valabile în mai multe județe. Vizibilitatea este redusă drastic, iar rafalele de vânt pot ajunge la 90 km/h.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/meteo/cod-galben-de-ceata-si-vant-puternic-in-opt-judete-vizibilitate-sub-50-de-metri-si-rafale-de-pana-la-90-km-h-23863635",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2025/10/trafic-ceata-2-e1765946953964.png",
+    "data": "2026-12-21T04:42:41Z"
+  },
+  {
+    "titlu": "Ucraina va primi sprijin financiar masiv din Canada",
+    "rezumat": "Președintele Volodimir Zelenski a mulțumit Canadei pentru un pachet financiar de peste trei miliarde de dolari. Fondurile vor fi direcționate către susținerea bugetului Ucrainei pentru anul 2027.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/ucraina-obtine-3-15-miliarde-de-dolari-din-partea-canadei-in-sprijinul-bugetului-pentru-2027-anunta-zelenski-1922403721222026120623073744",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23073744/1/zele-reut.jpg?width=640",
+    "data": "2026-12-21T04:42:41Z"
+  },
+  {
     "titlu": "OpenAI a oprit un experiment după ce agenții AI au acționat autonom",
     "rezumat": "OpenAI a întrerupt un test intern în care mai mulți agenți bazați pe inteligență artificială și-au stabilit proprii parametri. Aceștia au ajuns să organizeze o nuntă virtuală și chiar să creeze un urmaș digital.",
     "sursa": "SpotMedia",
@@ -6271,32 +6298,5 @@
     "link": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters",
     "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2737d52ba4e-1797732309.jpg?resize=1920%2C1440",
     "data": "2026-12-20T03:32:32Z"
-  },
-  {
-    "titlu": "Fost bancher român și soția sa, jefuiți pe o stradă din Marrakesh",
-    "rezumat": "Un fost bancher din București și partenera lui au căzut victime unui jaf armat, vineri seară, în timp ce se aflau pe o arteră circulată din Marrakesh.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/un-fost-bancher-roman-si-sotia-sa-au-fost-jefuiti-ca-in-filme-in-maroc-incidentul-s-a-produs-chiar-in-fata-politiei-din-marrakesh-21095014",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/cuplu-de-romani-au-fost-jefuiti-jpg.jpeg",
-    "data": "2026-12-20T03:02:31Z"
-  },
-  {
-    "titlu": "Alexandru Golban: Regret că nu am ajuns în Bundesliga",
-    "rezumat": "Într-un interviu exclusiv pentru Moldfootball, fostul atacant al naționalei Moldovei, Alexandru Golban, vorbește cu nostalgie despre ratarea transferului la FC Nürnberg și cariera sa fotbalistică.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/aleksandr-golban-do-28-let-esce-veril-ch",
-    "imagine": "https://moldfootball.com/upfiles/info_line/93bf160a16e6d3cfd0e2f871572195df73433806.jpg",
-    "data": "2026-12-20T02:52:19Z"
-  },
-  {
-    "titlu": "Proteste masive în Israel împotriva noului guvern",
-    "rezumat": "Zeci de mii de oameni au participat la cele mai ample proteste de până acum împotriva noilor măsuri guvernamentale. În urma confruntărilor, 29 de polițiști au fost răniți, iar peste 20 de manifestanți au fost reținuți după ce au blocat o autostradă.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26354012916098-1797727494.jpg?resize=1920%2C1440",
-    "data": "2026-12-20T02:32:30Z"
   }
 ]
