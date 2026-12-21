@@ -1,21 +1,129 @@
 [
   {
-    "titlu": "Noile teste Euro 7 și impactul asupra prețurilor auto",
-    "rezumat": "Mașinile noi trebuie să treacă teste de mediu suplimentare conform noii norme Euro 7. Această schimbare vizează reducerea emisiilor, însă ridică semne de întrebare privind costul final pentru cumpărători.",
-    "sursa": "Observator News",
+    "titlu": "Riscurile „sindromului bradului de Crăciun” pentru sănătatea copiilor",
+    "rezumat": "Pneumologul pediatru Ioana Ciucă atrage atenția asupra problemelor respiratorii pe care le poate provoca bradul de Crăciun. Acesta poate declanșa crize de astm în rândul celor mici din cauza alergenilor.",
+    "sursa": "Știrile ProTV",
     "regiune": "RO",
-    "link": "https://observatornews.ro/auto/masinile-noi-supuse-unor-teste-suplimentare-ce-schimbari-aduce-norma-euro-7-si-cum-ar-putea-afecta-preturile-676333.html",
-    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/21/0Sik8DmigT0_3O.jpg",
-    "data": "2026-12-21T14:22:33Z"
+    "link": "https://stirileprotv.ro/stiri/actualitate/ce-este-sindromul-bradului-de-craciun-care-declanseaza-si-crize-de-astm-bronsic-la-copii.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/21/142946/brad-de-craciun-copil.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C561%2C0%2C21&watermark=og&w=1280",
+    "data": "2026-12-21T14:32:27Z"
   },
   {
-    "titlu": "Amazon și Vistra investesc în reactoare nucleare în SUA",
-    "rezumat": "Amazon și Vistra au încheiat un parteneriat în Pennsylvania pentru a dezvolta o centrală nucleară. Acordul include un proiect de 12 unități și un contract pe termen lung pentru furnizarea de energie.",
+    "titlu": "Rolul piloților de F-16 în apărarea aeriană a Ucrainei",
+    "rezumat": "Ucraina se bazează tot mai mult pe piloții de F-16 pentru a contracara atacurile rusești. Această strategie vine în contextul în care Rusia a lansat peste 2.200 de drone într-o singură săptămână.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/news/ukraine-relying-f-16-pilots-counter-russia-jet-powered-drones",
+    "imagine": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/25e116ce-4e68-4a96-a64f-846755c847f4/thumbnail/1200x630/7aeb53c524c68c7aa47d1cd67baf1d45/ap24217497456318.jpg",
+    "data": "2026-12-21T14:32:27Z"
+  },
+  {
+    "titlu": "Prioritățile anului 2027: Infrastructură și patrimoniu în prim-plan",
+    "rezumat": "Discuțiile oficiale privind prioritățile anului 2027 se concentrează pe dezvoltarea infrastructurii locale și protejarea patrimoniului cultural. Aceste teme reprezintă piloni principali pentru agenda politică și economică a Republicii Moldova.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/infrastructura-locala-si-patrimoniul-in-centrul-discutiilor-privind-prioritatile-pentru-2027",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x799x2/large/6b292715c3002_0_DSC_5511-1647x_.webp",
+    "data": "2026-12-21T14:32:27Z"
+  },
+  {
+    "titlu": "Conflict pe buget: Primăria Capitalei acuză tăieri de 1,4 miliarde lei",
+    "rezumat": "Primarul Ciprian Ciucu avertizează că bugetul pe 2027 riscă să transforme Primăria într-o simplă agenție de plăți din cauza tăierilor masive. Acesta a solicitat Guvernului o întâlnire de urgență pentru a reevalua nevoile de finanțare.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/primaria-capitalei-spune-proiectul-buget-i-s-ar-taia-1-4-miliarde-lei-ciucu-intram-incapacitate-plata-pmb-redeveni-agentie-plati-una-dezolvare-solicit-guvernului-intalnire-urgenta-1922402821172026121623075265",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23075265/1/ciucu.jpg?width=640",
+    "data": "2026-12-21T14:32:27Z"
+  },
+  {
+    "titlu": "AUR pregătește o moțiune de cenzură împotriva Guvernului",
+    "rezumat": "Partidul AUR a anunțat depunerea unei moțiuni de cenzură pentru a sancționa asumarea răspunderii Guvernului pe legea bugetului. Liderii formațiunii susțin că au deja sprijinul necesar din partea altor partide parlamentare.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/motiunea-de-cenzura-pe-buget-aur-sustine-ca-are-sprijinul-a-doua-partide-si-acuza-presiuni-din-partea-guvernului-4089873",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjMwJTJGMzAzNzc3M18zMDM3/NzczX3BldHJpc29yLXBlaXUtaW5xdWFt/LWFsZXhhbmRydS1uZWNoZXouanBnJnc9/MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9MjVl/NTUwYzUyMzY2MmRjMjM4Y2M1Y2ZlNjBmNzM5MDQ=.thumb.jpg",
+    "data": "2026-12-21T14:32:27Z"
+  },
+  {
+    "titlu": "Topul celor mai bune albume muzicale lansate în 2026",
+    "rezumat": "Euronews prezintă o selecție a celor mai apreciate producții muzicale ale anului 2026. Lista include titluri variate care au marcat industria în ultimele luni.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/21/dopamine-weekends-and-flowers-here-are-the-best-albums-of-2026",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/06/63/1200x675_cmsv2_2766524d-c284-5021-accf-64fdf0b0cb7d-10040663.jpg",
+    "data": "2026-12-21T14:32:27Z"
+  },
+  {
+    "titlu": "Radiografia veniturilor unui poet de performanță din New York",
+    "rezumat": "Zoe Branch, o poetă și scriitoare din Brooklyn, dezvăluie cum reușește să câștige aproximativ 85.000 de dolari anual. Articolul analizează sursele de venit în domeniul artelor performative.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/finance-budgeting-poet-new-york-brooklyn-artist",
+    "imagine": "https://i.insider.com/6b244d10b3ef25437ed2573b?width=1200&format=jpeg",
+    "data": "2026-12-21T14:32:27Z"
+  },
+  {
+    "titlu": "Platformă online pentru monitorizarea stocurilor de medicamente critice",
+    "rezumat": "Autoritățile pregătesc un sistem prin care pacienții vor afla în timp real disponibilitatea medicamentelor esențiale. Proiectul urmărește îmbunătățirea comunicării despre penuriile farmaceutice și identificarea alternativelor.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/medicamente-critice-lipsa-anuntate-online-pacientii-vor-putea-afla-cat-dureaza-penuria-si-ce-alternative-au",
+    "imagine": "https://bani.md/wp-content/uploads/2022/09/medicamente-generice-scaled.jpg",
+    "data": "2026-12-21T14:32:27Z"
+  },
+  {
+    "titlu": "Fostul premier sârb Milos Vucevic, reținut pentru fapte de corupție",
+    "rezumat": "Milos Vucevic, aliat al fostului președinte Aleksandar Vucic, a fost reținut pentru 48 de ore. Evenimentul are loc cu doar câteva zile înainte de alegerile prezidențiale anticipate din Serbia.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/9eedbd72c64d68f1/milos-vucevic-fostul-premier-al-serbiei-retinut-pentru-coruptie-ce-acuzatii-i-se-aduc.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261221161228/1920e3d5f272b118f23613d72250675b6929a30e5ba594c3611556047703f40f.png",
+    "data": "2026-12-21T14:32:27Z"
+  },
+  {
+    "titlu": "Obiceiuri de somn care accelerează îmbătrânirea creierului",
+    "rezumat": "Studiile indică faptul că privarea de somn, somnul de zi excesiv și dificultățile de adormire afectează sănătatea cognitivă. Aceste obiceiuri sunt corelate cu un risc crescut de demență și degradare cerebrală.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/sleepless-man-alarm-clock-bed-insomnia.webp",
+    "data": "2026-12-21T14:32:27Z"
+  },
+  {
+    "titlu": "DuPont achiziționează compania Nelipak pentru 1,63 miliarde de dolari",
+    "rezumat": "Tranzacția, care se va finaliza în a doua jumătate a anului 2027, va fi achitată integral în numerar. Investiția vizează extinderea prezenței companiei DuPont în sectorul sănătății.",
     "sursa": "Quartz",
     "regiune": "INT",
-    "link": "https://qz.com/amazon-vistra-pennsylvania-nuclear-deal-study-reactors-122126",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/beaver-valley-nuclear-plant.jpg",
-    "data": "2026-12-21T14:22:33Z"
+    "link": "https://qz.com/dupont-nelipak-acquisition-medical-packaging-kohlberg-122126",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/dupont.jpg",
+    "data": "2026-12-21T14:32:27Z"
+  },
+  {
+    "titlu": "Narîșkin lansează un atac retoric la adresa suveranității Moldovei",
+    "rezumat": "Șeful serviciului de informații externe al Rusiei a acuzat Republica Moldova de cedarea suveranității către România. Declarațiile vin pe fondul unor tensiuni diplomatice și temeri privind o posibilă apropiere politică.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/nariskin-se-teme-de-o-noua-unire-atac-la-adresa-moldovei-asistam-la-cedarea-suveranitatii-catre-bucuresti",
+    "imagine": "https://realitatea.md/wp-content/uploads/2021/05/Serghei-Nariskin-scaled.jpeg",
+    "data": "2026-12-21T14:32:27Z"
+  },
+  {
+    "titlu": "Negocieri pentru un armistițiu temporar între Rusia și Ucraina",
+    "rezumat": "Surse indică existența unor discuții pentru o încetare a focului pe durata Sărbătorilor de iarnă. Totuși, zona Mării Negre rămâne în afara acestor potențiale înțelegeri diplomatice.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/surse-rusia-si-ucraina-negociaza-un-acord-de-incetare-a-focului-pe-perioada-sarbatorilor-marea-neagra-in-afara-negocierilor-21096269",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/colaj-ucraina-rusia-armistitiu-pe-marea-neagra-jpg.jpeg",
+    "data": "2026-12-21T14:32:27Z"
+  },
+  {
+    "titlu": "Călin Georgescu speră la ridicarea arestului la domiciliu",
+    "rezumat": "Curtea de Apel București urmează să decidă dacă fostul candidat la președinție va rămâne în arest la domiciliu. Georgescu a cerut revocarea măsurii preventive înainte de sărbători.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/calin-georgescu-vrea-sa-petreaca-sarbatorile-in-2580866.html",
+    "imagine": "https://cdn.adh.reperio.news/image-7/7efedb14-fe03-4c69-af50-2443bf6b209d/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-21T14:32:27Z"
   },
   {
     "titlu": "Baloanele misterioase din spațiul aerian ar veni din Belarus",
@@ -6190,113 +6298,5 @@
     "link": "https://www.businessinsider.com/divorced-mom-solo-travel-christmas-shared-custody-2026-12",
     "imagine": "https://i.insider.com/6b2029642c5341535949670b?width=1158&format=jpeg",
     "data": "2026-12-20T20:12:17Z"
-  },
-  {
-    "titlu": "Ilie Bolojan clarifică natura politică a Executivului condus de Luca Niculescu",
-    "rezumat": "Liderul PNL, Ilie Bolojan, a explicat că actualul cabinet este condus de premierul desemnat de șeful statului și include PSD în alianță. El a definit oficial structura drept Guvernul Luca Niculescu - PSD.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/ilie-bolojan-intrebat-guvernul-luca-niculescu-presedintelui-psd-niculescu-e-guvern-condus-premierul-propus-presedintele-romaniei-partidul-social-democrat-componenta-e-guvernul-luca-niculescu-psd-1922400620412026122223073245",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23073245/1/936027825-2689548988164281-7641584195387556853-n.jpg?width=640",
-    "data": "2026-12-20T20:12:17Z"
-  },
-  {
-    "titlu": "Reacția dură a lui Cristi Săpunaru după victoria Rapidului în fața lui Dinamo",
-    "rezumat": "Partida dintre Dinamo și Rapid s-a disputat în cadrul etapei a 20-a din SuperLiga. În urma victoriei obținute de giuleșteni, căpitanul Cristi Săpunaru a avut o reacție categorică privind desfășurarea meciului.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/cristi-sapunaru-reactie-virulenta-dupa-victoria-rapidului-din-derby-dinamo-nu-a-avut-nicio-sansa.html",
-    "imagine": "https://www.sport.ro/img/2026/04/16/101207/sapunaru-chg-2.JPG?fm=jpg&q=80&fit=crop&crop=1800%2C1013%2C0%2C150&w=1280",
-    "data": "2026-12-20T20:12:17Z"
-  },
-  {
-    "titlu": "Drumarii intervin pe șoselele din țară pentru combaterea poleiului",
-    "rezumat": "Circulația pe drumurile naționale din Republica Moldova se desfășoară în condiții de iarnă. Echipele de intervenție au patrulat mai multe sectoare și au împrăștiat material antiderapant pentru a preveni formarea poleiului.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/drumarii-monitorizeaza-traseele-nationale-si-intervin-pentru-prevenirea-lunecusului",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/drumuri-iarna.jpg",
-    "data": "2026-12-20T20:02:46Z"
-  },
-  {
-    "titlu": "Volodimir Zelenski l-a invitat pe Donald Trump într-o vizită la Kiev",
-    "rezumat": "Președintele ucrainean l-a chemat pe Donald Trump în Ucraina pentru a înțelege mai bine situația din țară. Invitația vine în contextul evoluțiilor recente de pe scena politică internațională.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/volodimir-zelenski-il-invita-pe-trump-sa-faca-prima-sa-vizita-la-kiev-dupa-ce-putin-a-acceptat-un-armistitiu-de-sarbatori-4088855",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA4JTJGMzExNjEyMF8zMTE2/MTIwX3RydW1wLXplbGVuc2tpLWJpcm91/bC1vdmFsLXNjYWxlZC0xLmpwZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTUyNzc3/NzAyNDM3NzViY2NjYjU3MTI5ZTA5Njg2YjJk.thumb.jpg",
-    "data": "2026-12-20T20:02:46Z"
-  },
-  {
-    "titlu": "Producția hypercarului electric Rimac Nevera a fost oprită",
-    "rezumat": "Compania Rimac a decis să încheie fabricarea modelului Nevera fără a-i pregăti un succesor direct. Constructorul își va reorienta activitatea spre furnizarea de componente și tehnologie pentru industria auto.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/rimac-opreste-productia-nevera_1006858.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Rimac-Nevera-Mate-Rimac-cRimac-Group-2.jpg",
-    "data": "2026-12-20T20:02:46Z"
-  },
-  {
-    "titlu": "Ministerul Sănătății pregătește reclasificarea spitalelor și noi norme de personal",
-    "rezumat": "Secretarul de stat Alexandru Rogobete a explicat că reorganizarea unităților sanitare nu presupune închiderea acestora sau concedieri. Măsurile administrative vin înaintea unei noi legi a salarizării.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/politic/alexandru-rogobete-reorganizarea-spitalelor-nu-inseamna-inchiderea-acestora-sau-concedierea-angajatilor-ce-modificari-pregateste-ministerul-sanatatii-23863561",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8176893-mediafax_foto-alexandru_dobre.jpg",
-    "data": "2026-12-20T20:02:46Z"
-  },
-  {
-    "titlu": "Dan Ostahie investește peste un milion de euro în Altex Logistic Park",
-    "rezumat": "Altex România a majorat capitalul social al hubului logistic din București cu peste un milion de euro. Decizia a fost luată de asociatul unic al companiei, controlat de omul de afaceri Dan Ostahie.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/dan-ostahie-aduce-peste-1-milion-de-euro-la-capitalul-hubului-sau-logistic-altex-logistic-park-bucuresti_1005995.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/altex-logistic-park-poza.jpg",
-    "data": "2026-12-20T19:52:08Z"
-  },
-  {
-    "titlu": "Marea Britanie ia în calcul noi restricții privind relațiile dintre minori și adulți",
-    "rezumat": "Guvernul britanic analizează modificarea legislației privind vârsta consimțământului. Se propune introducerea unui sistem gradual, în urma unor cazuri controversate legate de relații dintre adolescente și bărbați mult mai în vârstă.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/marea-britanie-analizeaza-noi-restrictii-pentru-relatiile-dintre-adolescenti-si-adultii-mult-mai-in-varsta",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/adolescenti-1.jpg",
-    "data": "2026-12-20T19:52:08Z"
-  },
-  {
-    "titlu": "Călin Georgescu susține că anularea alegerilor face parte dintr-un plan",
-    "rezumat": "Într-un interviu acordat din arestul la domiciliu, fostul candidat la președinție Călin Georgescu afirmă că problemele sale penale și anularea alegerilor sunt orchestrate de forțe care controlează justiția.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/interviu-din-arest-la-domiciliu-calin-georgescu-2580644.html",
-    "imagine": "https://cdn.adh.reperio.news/image-5/546f518e-e34a-4701-a2a6-2bbc437f36de/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-20T19:42:46Z"
-  },
-  {
-    "titlu": "Grupul elvețian VAT investește masiv în producția de semiconductori în România",
-    "rezumat": "Compania elvețiană accelerează cu trei ani planurile de extindere locală, pe fondul cererii tot mai mari pentru echipamente destinate industriei de semiconductori.",
-    "sursa": "Mold-Street",
-    "regiune": "MD",
-    "link": "https://www.mold-street.com/noutate/un-grup-elvetian-va-investi-circa-600-milioane-franci-elvetieni-in-fabricarea-semiconductorilor",
-    "imagine": "https://www.mold-street.com/storage/news_img/2022/02/09/news2_mediu.jpg",
-    "data": "2026-12-20T19:42:46Z"
-  },
-  {
-    "titlu": "Tragedie la Fălești: Două persoane au murit într-un incendiu la un magazin pirotehnic",
-    "rezumat": "Pompierii au lichidat un incendiu izbucnit într-un magazin cu articole pirotehnice din Fălești. În interior, salvatorii au descoperit trupurile carbonizate a două persoane.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/tragedie-la-falesti-doua-persoane-gasite-carbonizate-intr-un-magazin-cu-articole-pirotehnice",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/pompieri-2.jpg",
-    "data": "2026-12-20T19:42:46Z"
-  },
-  {
-    "titlu": "Campanie de generozitate de Crăciun pentru copiii din Soroca",
-    "rezumat": "Peste 100 de copii din Soroca au primit cadourile mult dorite datorită implicării comunității locale. Darurile au fost împărțite în cadrul unui eveniment festiv organizat lângă bradul de Crăciun.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93143/magia-generozitatii-la-soroca-peste-100-de-copii-au-primit-cadourile-mult-dorite",
-    "imagine": "https://storage.moldova1.md/images/2db88399-2d7d-4c4e-a119-e04aa4f06a26.jpg",
-    "data": "2026-12-20T19:42:46Z"
   }
 ]
