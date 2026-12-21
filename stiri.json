@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Senatul american a reînnoit controversata lege a supravegherii electronice",
+    "rezumat": "Congresul SUA a votat în weekend prelungirea Secțiunii 702 din Legea privind supravegherea informațiilor externe. Susținătorii măsurii promit însă că vor introduce reforme în viitorul apropiat.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-21T22:42:44Z"
+  },
+  {
+    "titlu": "Noi restricții impuse de Congresul SUA la exportul de cipuri AI",
+    "rezumat": "Parlamentarii americani au votat noi limitări privind exportul de semiconductori, în contextul îngrijorărilor legate de competiția tehnologică cu China. Măsura vine pe fondul unui scandal recent în care a fost implicată compania Nvidia.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/articles/ckq66r34m9z0o",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+    "data": "2026-12-21T22:42:44Z"
+  },
+  {
     "titlu": "Ion Ceban critică Termoelectrica pentru poluarea aerului din Capitală",
     "rezumat": "Primarul Chișinăului, Ion Ceban, acuză Termoelectrica de poluare severă după trecerea la arderea păcurii. Edilul afirmă că fumul dens afectează traficul și siguranța pietonilor pe stră遇见 din oraș.",
     "sursa": "Realitatea.md",
@@ -6279,24 +6297,6 @@
     "regiune": "INT",
     "link": "https://insideclimatenews.org/news/21122026/inside-climate-podcast-2026-recap",
     "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/InsideClimate-preview-1.jpg",
-    "data": "2026-12-21T10:32:24Z"
-  },
-  {
-    "titlu": "Premiera chineză a filmului „Dune: Part Three” a fost anulată",
-    "rezumat": "Proiecția a fost blocată după ce creatorul costumelor l-a menționat pe Dalai Lama. Viitorul lansării globale a peliculei a devenit incert cu doar câteva zile înainte.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/21/chinese-premiere-of-dune-part-three-cancelled-after-costume-designer-credits-dalai-lama",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/33/26/1200x675_cmsv2_e5fb7ea6-f78c-5580-b40b-a9dbe29d9876-10043326.jpg",
-    "data": "2026-12-21T10:32:24Z"
-  },
-  {
-    "titlu": "Mihai Popșoi susține o candidatură a lui Marcel Spatari la președinție",
-    "rezumat": "Vicepreședintele PAS l-a descris pe fostul ministru drept un candidat extraordinar. Declarația a fost făcută în cadrul unei emisiuni televizate.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/un-om-extraordinar-ce-spune-popsoi-despre-posibilul-candidat-pas-la-prezidentiale",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/05/popsoi.png",
     "data": "2026-12-21T10:32:24Z"
   }
 ]
