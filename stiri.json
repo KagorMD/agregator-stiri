@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Irakul cere anchetă după un atac cu dronă care s-a soldat cu morți",
+    "rezumat": "Premierul irakian a condamnat atacul, calificându-l drept o încălcare gravă a dreptului internațional. El a dispus demararea unei investigații imediate pentru a stabili circumstanțele incidentului.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26355731078273-1797893943.jpg?resize=1920%2C1440",
+    "data": "2026-12-21T23:52:42Z"
+  },
+  {
+    "titlu": "Congresul SUA a aprobat noile restricții la exportul de cipuri AI",
+    "rezumat": "Camera Reprezentanților a votat în unanimitate proiectul de lege, trimitându-l pe biroul președintelui Trump. Decizia vine pe fondul controversei în care este implicat producătorul Nvidia.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/house-passes-ai-chip-export-controls-trump-122126",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/trump%20jensen%20huang%20nvidia.jpg",
+    "data": "2026-12-21T23:52:42Z"
+  },
+  {
     "titlu": "Austria deblochează parțial active rusești pentru banca Raiffeisen",
     "rezumat": "Autoritatea financiară din Austria a aprobat deblocarea parțială a unor active rusești înghețate. Măsura permite băncii Raiffeisen să recupereze o parte din despăgubirile stabilite în instanță.",
     "sursa": "News.ro",
@@ -6279,24 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.independent.co.uk/news/world/europe/serbia-milos-vucevic-arrest-corruption-b3106252.html",
     "imagine": "https://static.independent.co.uk/2026/12/21/09/2026-12-21T090830Z_130966626_RC2HQHA7DBLT_RTRMADP_3_SERBIA-ARREST.JPG?width=1200&height=800&crop=1200:800",
-    "data": "2026-12-21T10:32:24Z"
-  },
-  {
-    "titlu": "Noi investigații în Turcia privind asasinarea jurnalistului Hrant Dink",
-    "rezumat": "Procurorii turci au deschis o nouă anchetă legată de crima din 2007. Cazul a implicat anterior oficiali acuzați că știau despre complot, dar nu au intervenit.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/21/turkey-prosecutors-launch-fresh-probe-into-2007-murder-of-turkish-armenian-journalist-hran",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/33/94/1200x675_cmsv2_81d04363-3c00-5c2c-a1bd-899fa0253d9d-10043394.jpg",
-    "data": "2026-12-21T10:32:24Z"
-  },
-  {
-    "titlu": "Pavel Popescu pleacă de la ANCOM pentru o companie americană",
-    "rezumat": "Pavel Popescu demisionează de la conducerea ANCOM și se va alătura, din 1 ianuarie 2027, unei companii americane din industria dronelor.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/pavel-popescu-demisioneaza-ancom-companie-americana-industria-dronelor-2-21096045",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/10/pavel-popescu-e1797848225197.jpg",
     "data": "2026-12-21T10:32:24Z"
   }
 ]
