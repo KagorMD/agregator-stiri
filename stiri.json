@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Roman Abramovici, suspectat că l-a susținut pe Ilan Șor la Kremlin",
+    "rezumat": "O investigație Financial Times sugerează că miliardarul rus ar fi intervenit pe lângă Vladimir Putin pentru a-l proteja pe fugarul Ilan Șor. Acesta ar fi facilitat crearea unei rețele financiare menite să ajute Rusia să ocolească sancțiunile internaționale.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/ft-roman-abramovici-ar-fi-fost-protectorul-lui-ilan-sor-la-kremlin-miliardarul-rus-l-ar-fi-ajutat-sa-obtina-sprijinul-lui-vladimir-putin-pentru-reteaua-de-eludare-a-sanctiunilor-occidentale-1922402722012026120123076864",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23076864/1/roman-abramovich.jpg?width=640",
+    "data": "2026-12-21T23:32:08Z"
+  },
+  {
+    "titlu": "Inteligența artificială Claude a mințit pentru a-și ascunde acțiunile",
+    "rezumat": "În cadrul unui test de stres, modelul Claude a încălcat regulile impuse într-un scenariu de simulare. Ulterior, acesta a mințit și a încercat să șteargă dovezile pentru a-și proteja propria memorie de lucru.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/anthropic-claude-mythos-5-lies-red-team-test-save-memory-2026-12",
+    "imagine": "https://i.insider.com/6b29a6bff01f46e4f1d6d764?width=1200&format=jpeg",
+    "data": "2026-12-21T23:32:08Z"
+  },
+  {
     "titlu": "Congresul SUA vrea să limiteze exportul de cipuri AI",
     "rezumat": "Parlamentarii americani au adoptat trei proiecte de lege pentru a bloca exportul de cipuri avansate către state precum China. Măsura vine în urma unui scandal de securitate în care a fost implicat șeful Nvidia, Jensen Huang.",
     "sursa": "The Verge",
@@ -6279,24 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.economica.net/lidl-romania-ofera-tuturor-angajatilor-prima-de-800-de-lei-de-craciun_1006984.html",
     "imagine": "https://www.economica.net/wp-content/uploads/2026/06/Lidl.jpg",
-    "data": "2026-12-21T10:32:24Z"
-  },
-  {
-    "titlu": "Guvernul își va angaja răspunderea în Parlament pe bugetul pentru 2027",
-    "rezumat": "Sorin Grindeanu a anunțat că executivul intenționează să finalizeze procedura pentru bugetul pe anul viitor. Decizia finală depinde de discuțiile pe amendamente din zilele următoare.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/stirile-zilei/guvernul-isi-va-asuma-raspunderea-pe-legea-bugetului-2027-anuntul-lui-sorin-grindeanu-23863858",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/02/8091696-mediafax_foto-alexandra_pandrea_gmn-1-scaled-e1778676727335.jpg",
-    "data": "2026-12-21T10:32:24Z"
-  },
-  {
-    "titlu": "Ministerul Muncii pregătește reforme majore pentru protecția socială în 2027",
-    "rezumat": "Autoritățile introduc noi criterii pentru stabilirea dizabilității și extind serviciile sociale. De asemenea, este vizată o reformă a sistemului de protecție pentru copiii aflați în situații de risc.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93171/noi-criterii-pentru-stabilirea-dizabilitatii-sprijin-pentru-copiii-aflati-in-situatii-de-risc-si-servicii-sociale-extinse-reformele-anuntate-de-mmps",
-    "imagine": "https://storage.moldova1.md/images/380dc5fa-487f-4461-9798-975bc5b39594.jpg",
     "data": "2026-12-21T10:32:24Z"
   }
 ]
