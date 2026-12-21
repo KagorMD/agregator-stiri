@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Avion Wizz Air întors de urgență la Otopeni după decolare",
+    "rezumat": "O aeronavă care zbura spre Spania a revenit pe Aeroportul Otopeni la scurt timp după decolare. Zborul a fost întrerupt din cauza unei probleme tehnice, cel mai probabil provocată de un impact cu păsări.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/815f0f293779d8e1/un-avion-cu-destinatia-spania-s-a-intors-de-urgenta-pe-aeroportul-otopeni-ce-s-a-intamplat-dupa-decolare.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261221181256/88d1ad84dc8df111c3f518d28367493555e346f7407f1f072f32ca38905074e7.png",
+    "data": "2026-12-21T17:32:23Z"
+  },
+  {
+    "titlu": "Alimente comestibile ar putea alimenta viitoarele implanturi medicale",
+    "rezumat": "Cercetătorii explorează utilizarea unor materiale comestibile, precum pastele făinoase, pentru a alimenta dispozitivele medicale. Această tehnologie ar putea reduce orizontul intervențiilor chirurgicale complexe pentru schimbarea bateriilor.",
+    "sursa": "Știință & Tehnică",
+    "regiune": "RO",
+    "link": "https://stiintasitehnica.com/noodles-comestibile-pentru-alimentarea-implanturilor-medicale",
+    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/GettyImages-2237484756-1152x648-1.jpg",
+    "data": "2026-12-21T17:32:23Z"
+  },
+  {
+    "titlu": "NATO trimite în România sisteme moderne de apărare antidronă",
+    "rezumat": "România a primit echipamente NATO de ultimă generație pentru protejarea apelor teritoriale. Noile sisteme, capabile să distrugă dronele cu proiectile, sunt în curs de operaționalizare.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/sisteme-anti-drona/nato-intarire-aparare-romania-2055002",
+    "imagine": "https://s2.ziareromania.ro/?mmid=5e0f356b434305c5fe",
+    "data": "2026-12-21T17:32:23Z"
+  },
+  {
+    "titlu": "Date personale ale clienților Coinbase, compromise într-o breșă de securitate",
+    "rezumat": "Informații de identificare ale utilizatorilor platformei Coinbase au fost expuse în urma unui incident la un furnizor terț. Au fost compromisă date precum nume, date de naștere și documente de identitate.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-21T17:32:23Z"
+  },
+  {
+    "titlu": "Polonia a dejucat un atac de sabotaj asupra armatei ucrainene",
+    "rezumat": "Autoritățile din Polonia au oprit un atac îndreptat împotriva unui depozit logistic. Acesta conținea anvelope destinate trupelor armate ale Ucrainei.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/sabotajele-din-europa-polonia-a-dejucat-un-atac-asupra-unui-depozit-cu-anvelope-pentru-armata-ucraineana",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/polonia-militar.jpg",
+    "data": "2026-12-21T17:32:23Z"
+  },
+  {
+    "titlu": "Scădere semnificativă a numărului de posturi didactice în învățământul preuniversitar",
+    "rezumat": "Datele bugetare arată că numărul normelor pentru profesori a coborât în 2026 sub nivelul din 2023. Pentru anul viitor sunt prevăzute posturi suplimentare, însă cu o finanțare redusă.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/invatamantul-preuniversitar-revine-la-nivelul-din-2023-numarul-normelor-profesorilor-a-scazut-in-2026-cu-peste-20-000-arata-documentele-de-buget-ale-ministerului-educatiei-pentru-2027-apar-3-000-d",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/Norme-finantate-2022-2027-bare-1.jpg",
+    "data": "2026-12-21T17:32:23Z"
+  },
+  {
+    "titlu": "Jindal Steel International, singurul ofertant pentru combinatul din Galați",
+    "rezumat": "Compania Jindal Steel International a depus singura ofertă pentru preluarea combinatului siderurgic Galați. Urmează analizarea documentației pentru stabilirea viitorului uzinei.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/combinatul-siderurgic-galati-o-singura-oferta-jindal-steel-21096497",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/combinatul-siderurgic-galati-e1770279414403.jpg",
+    "data": "2026-12-21T17:32:23Z"
+  },
+  {
+    "titlu": "Chișinăul își urmează propria cale în negocierile de aderare la UE",
+    "rezumat": "Republica Moldova nu va fi condiționată de Ucraina în procesul de închidere a capitolelor de negociere. Autoritățile lucrează deja la îndeplinirea obiectivelor pentru primele domenii.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93214/-decuplarea-de-ucraina-in-negocierile-cu-ue--de-aici-suntem-pe-cont-propriu--afirma-cristina-gherasimov",
+    "imagine": "https://storage.moldova1.md/images/a7c1ea1f-2a46-4c97-866a-ee5916ac492a.jpg",
+    "data": "2026-12-21T17:32:23Z"
+  },
+  {
+    "titlu": "Premierul explică dificultățile întâmpinate la crearea noului buget de stat",
+    "rezumat": "Guvernul a finalizat proiectul bugetului de stat după consultări tensionate cu sindicatele și partidele politice. Prim-ministrul a subliniat că procesul de negociere a fost extrem de complex.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/prima-declaratie-a-premierului-dupa-punerea-in-transparenta-a-bugetului-niculescu-nu-a-fost-un-buget-usor-de-construit-23864030",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/10/1793191089big_4.jpg",
+    "data": "2026-12-21T17:32:23Z"
+  },
+  {
+    "titlu": "Avertisment pentru șoferi din cauza ceții dense în mai multe regiuni",
+    "rezumat": "Vizibilitatea redusă cauzată de ceață creează probleme majore în trafic pe drumurile din țară. Poliția recomandă prudență maximă și adaptarea vitezei la condițiile meteo.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/5b5d26daef8c7ad1/ceata-densa-in-mai-multe-regiuni-ale-tarii-soferii-indemnati-la-prudenta.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261221191228/e0d25fcb-1566-47c0-bfff-12e85882fe35.jpg",
+    "data": "2026-12-21T17:32:23Z"
+  },
+  {
     "titlu": "Tensiuni între Zelenski și Zalujnîi privind viitoarele alegeri prezidențiale",
     "rezumat": "Președintele ucrainean i-ar fi solicitat fostului comandant militar, Valeri Zalujnîi, să nu intre în cursa electorală. Generalul ar fi refuzat cererea, demisionând ulterior din postul de ambasador în Marea Britanie.",
     "sursa": "Digi24",
@@ -15,15 +105,6 @@
     "regiune": "RO",
     "link": "https://observatornews.ro/eveniment/animatie-trei-frati-din-salaj-au-murit-intrun-incendiu-bunicul-sia-riscat-viata-pentru-ai-salva-676359.html",
     "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F21%2F676359%2Ffotojet-77-ef68394b.jpg",
-    "data": "2026-12-21T17:22:27Z"
-  },
-  {
-    "titlu": "Critici privind tăierile din bugetul Apărării pentru anul 2027",
-    "rezumat": "Deputatul USR Radu Miruță avertizează că reducerea cheltuielilor pentru Apărare în bugetul pe 2027 afectează credibilitatea României în fața aliaților. Acesta consideră măsura nejustificată în contextul actual de securitate pe Flancul Estic.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/bugetul-apararii/2027-taiere-cheltuieli-radu-miruta-2055001",
-    "imagine": "https://s2.ziareromania.ro/?mmid=8ec9656b4342848458",
     "data": "2026-12-21T17:22:27Z"
   },
   {
@@ -6217,86 +6298,5 @@
     "link": "https://stirileprotv.ro/stiri/actualitate/ce-spune-ministrul-energiei-despre-posibilitatea-unui-blackout-in-romania-am-avut-o-ingrijorare.html",
     "imagine": "https://stirileprotv.ro/img/2025/10/10/210000/62582041.jpg?fm=jpg&q=80&fit=crop&crop=5472%2C3078%2C0%2C342&watermark=og&w=1280",
     "data": "2026-12-21T07:12:48Z"
-  },
-  {
-    "titlu": "Negocieri blocate pentru un transfer important la FCSB",
-    "rezumat": "FCSB a încercat să realizeze o mutare spectaculoasă pe piața transferurilor din iarnă. Discuțiile s-au oprit însă după ce jucătorul a avut propriile sale solicitări financiare.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/gigi-becali-a-pus-banii-pe-masa-pentru-transfer-dar-a-ramas-masca-la-negocieri-ce-i-a-cerut-jucatorul.html",
-    "imagine": "https://www.sport.ro/img/2026/12/14/175636/gigi-becali.jpg?fm=jpg&q=80&fit=crop&crop=4879%2C2744%2C0%2C203&w=1280",
-    "data": "2026-12-21T07:12:48Z"
-  },
-  {
-    "titlu": "Lansarea rachetei Starship a fost amânată din cauza unei scurgeri",
-    "rezumat": "Compania SpaceX a fost nevoită să amâne zborul de test al rachetei Starship. O problemă legată de o scurgere de combustibil a oprit lansarea programată pentru weekend.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/o-scurgere-de-combustibil-a-dat-peste-cap-planurile-spacex-lansarea-starship-amanata",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/sopace-x.png",
-    "data": "2026-12-21T07:12:48Z"
-  },
-  {
-    "titlu": "Ministerul Finanțelor a prezentat proiectul de buget pentru anul 2027",
-    "rezumat": "Proiectul de buget pentru 2027 prevede cheltuieli de peste 507 miliarde de lei și venituri de 381 miliarde. Deficitul estimat de minister se situează la 5,3% din PIB.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/economie/guvernul-a-publicat-bugetul-pentru-2027-cheltuieli-de-peste-507-miliarde-de-lei-si-deficit-de-53-din-pib-cum-sunt-impartiti-banii-4088995",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIxJTJGMzEzNzcwN18zMTM3/NzA3X0dldHR5SW1hZ2VzLTE0Mjg4NTkw/ODUuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9MTAyYzIxZWE2NjEzNzQ5ZDFjYjdlZmIyNWQxZWNiY2Q=.thumb.jpg",
-    "data": "2026-12-21T07:12:48Z"
-  },
-  {
-    "titlu": "Vreme mai caldă și precipitații slabe la începutul săptămânii",
-    "rezumat": "Meteorologii anunță o creștere a temperaturilor, care vor ajunge până la 12 grade Celsius. Vremea va fi însoțită pe parcursul zilelor următoare și de ploi slabe.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/67b908ab9cbddb89/vremea-se-incalzeste-prognoza-meteo-pentru-inceputul-saptamanii.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261220211240/c804b1c0-feb3-4d77-996d-2d3f1cfe1bb1.jpg",
-    "data": "2026-12-21T07:12:48Z"
-  },
-  {
-    "titlu": "21 decembrie în istorie: Misiunea Apollo 8 spre Lună",
-    "rezumat": "Data de 21 decembrie marchează momente definitorii pentru evoluția culturală, politică și științifică a omenirii. Un punct culminant al acestei zile rămâne lansarea misiunii Apollo 8, care a deschis calea explorării umane a Lunii.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/4f1f1b15fa5bd9bb/astazi-in-istorie-apollo-8-deschide-drumul-omenirii-spre-luna.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261220221256/729cb8ec86a4a43c0ea79d1ebabe2405eb5b55b26176c6e3bb8d2adbb0abc1d3.jpg",
-    "data": "2026-12-21T07:02:27Z"
-  },
-  {
-    "titlu": "Incendiu devastator la o fermă din Argeș: Aproape 1.000 de porci au pierit",
-    "rezumat": "O hală a unei ferme de porcine din județul Argeș a fost distrusă de un incendiu violent. Pompierii au reușit să oprească propagarea flăcărilor către adăposturile vecine, salvând astfel circa 1.600 de animale.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/incendiu-devastator-la-o-ferma-din-arges-o-hala-2580680.html",
-    "imagine": "https://cdn.adh.reperio.news/image-4/46918944-fba6-4739-a049-5ff84fc64e92/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-21T07:02:27Z"
-  },
-  {
-    "titlu": "Air India: Angajați acuzați de furtul și vânzarea unor piese critice de avion",
-    "rezumat": "Compania aeriană a depus plângeri penale împotriva a nouă angajați și foști salariați implicați în sustragerea de componente pentru aeronave. Ancheta vizează și persoanele din rețelele de distribuție care achiziționau piesele furate.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/asia/india/air-india-aircraft-parts-theft-staff-b3106124.html",
-    "imagine": "https://static.independent.co.uk/2026/12/21/05/2026-12-20T103558Z_1782896958_RC22UOAK20G3_RTRMADP_3_AIRINDIA-THEFT.JPG?trim=0,14,0,14&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-21T07:02:27Z"
-  },
-  {
-    "titlu": "Săptămână decisivă pentru Guvernul Niculescu: Bugetul pe 2027 și riscul unei moțiuni",
-    "rezumat": "Guvernul pregătește asumarea răspunderii în Parlament pentru bugetul pe anul 2027 chiar înainte de sărbători. Opoziția a anunțat deja intenția de a depune o moțiune de cenzură, prefigurând un final de an tensionat.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/politic/23863679-23863679",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/10/8165080-mediafax_foto-mihai_pop_gmn-1-scaled.jpg",
-    "data": "2026-12-21T07:02:27Z"
-  },
-  {
-    "titlu": "Proiecții bugetare pentru 2027: Creștere economică de 1,9% și inflație de 5,4%",
-    "rezumat": "Ministerul Finanțelor a publicat proiectul bugetului de stat pentru 2027. Datele oficiale estimează o redresare economică de 1,9%, după o contracție de 0,2% înregistrată anul precedent.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/buget-2027-crestere-a-pib-de-19-inflatie-de-54-date-ministerul-finantelor_1006894.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/calcul-bani-taxe-567876543.jpg",
-    "data": "2026-12-21T07:02:27Z"
   }
 ]
