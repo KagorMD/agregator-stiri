@@ -1,5 +1,122 @@
 [
   {
+    "titlu": "Fetița lovită pe trecerea de pietoni din Oradea a murit la spital",
+    "rezumat": "Copila de 6 ani lovită de o mașină în Oradea, în timp ce își ținea învățătoarea de mână, a decedat la spital. Accidentul a fost provocat de un șofer în vârstă de 19 ani, care avea permis de doar trei luni.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/accident-rutier/deces-fetita-lovita-trecere-pietoni-oradea-2054858",
+    "imagine": "https://s1.ziareromania.ro/?mmid=01e8756b430782e761",
+    "data": "2026-12-21T07:52:25Z"
+  },
+  {
+    "titlu": "Estonia se pregătește pentru un posibil conflict cu NATO",
+    "rezumat": "Ministrul estonian al Apărării susține că țara se pregătește activ pentru un conflict cu Rusia. Spitalele locale fac stocuri de medicamente, își consolidează ferestrele și amenajează spații de tratament în subsoluri.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/russia-estonia-nato-ukraine-war-b3106146.html",
+    "imagine": "https://static.independent.co.uk/2026/12/19/12/2026-12-03T104938Z_1891697329_RC2A0PASJULR_RTRMADP_3_GERMANY-ESTONIA.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-21T07:52:25Z"
+  },
+  {
+    "titlu": "Italienii taie din bugetul de Crăciun, dar nu renunță la vacanțe",
+    "rezumat": "Inflația și creșterea prețurilor determină o reducere cu 500 de milioane de euro a cheltuielilor pentru cadourile de Crăciun în Italia. Cu toate acestea, 64% dintre italieni își mențin planurile de călătorie pentru perioada sărbătorilor.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/21/italian-christmas-spending-500m-cut-from-gifts-as-holidays-stay-a-priority",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/29/81/1200x675_cmsv2_c7c551ec-27fd-590c-a7b3-5572783f2621-10042981.jpg",
+    "data": "2026-12-21T07:52:25Z"
+  },
+  {
+    "titlu": "Inteligența artificială blochează angajările pentru tinerii absolvenți",
+    "rezumat": "Mai multe studii realizate în Statele Unite, Franța, Coreea de Sud și India arată că adoptarea inteligenței artificiale reduce semnificativ numărul locurilor de muncă pentru debutanți. Companiile angajează tot mai puțin personal la început de carieră.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/inteligenta-artificiala/inteligenta-artificiala-blocheaza-accesul-tinerilor-absolventi-la-primul-loc-de-munca-arata-studii-din-sua-franta-coreea-de-sud-si-india-19291783",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/candidati-interviu-angajare-sala-asteptare-scaled.jpg",
+    "data": "2026-12-21T07:52:25Z"
+  },
+  {
+    "titlu": "Poluare severă în București și județul Ilfov",
+    "rezumat": "Capitala și zona Ilfov se confruntă cu un nou episod grav de poluare a aerului. Stațiile de monitorizare au înregistrat niveluri maxime ale indicelui de poluare, concentrațiile de particule fine menținându-se ridicate.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/poluare-la-cote-alarmante-in-bucuresti-si-ilfov-care-sunt-cele-mai-afectate-cartiere-si-localitati-23863681",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2025/11/7994684-mediafax_foto-xinhua_abacapress_hepta-scaled.jpg",
+    "data": "2026-12-21T07:52:25Z"
+  },
+  {
+    "titlu": "Ajutor financiar de iarnă extins pentru noi categorii în Chișinău",
+    "rezumat": "Primăria Chișinău a extins programul de ajutoare unice de 1.500 de lei pentru perioada rece. Noii beneficiari pot depune cereri începând de luni, plățile urmând să fie efectuate după 20 ianuarie.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93153/noi-categorii-de-beneficiari-pot-primi-ajutorul-unic-de-1-500-de-lei-in-chisinau",
+    "imagine": "https://storage.moldova1.md/images/39027d12-ae4e-49e4-bec2-0a51df751fe5.jpg",
+    "data": "2026-12-21T07:52:25Z"
+  },
+  {
+    "titlu": "Doliu la Universitatea Tehnică a Moldovei: A murit conferențiarul Maxim Vaculenco",
+    "rezumat": "Comunitatea academică a UTM este în doliu după decesul conferențiarului universitar și doctorului în științe tehnice Maxim Vaculenco. Anunțul trecerii sale în neființă a fost făcut prin intermediul rețelelor de socializare.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/9c58e73f1a207a75/un-om-dedicat-profesiei-si-educatiei-doliu-la-utm-maxim-vaculenco-doctor-in-stiinte-tehnice-s-a-stins-din-viata.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261221091240/4ad621fb64839648c08ce2600d276da0d1ea0e93da1b9cab7a772db4aa984d7f.jpg",
+    "data": "2026-12-21T07:52:25Z"
+  },
+  {
+    "titlu": "Uniunea Europeană vrea să simplifice munca în străinătate pentru cetățeni",
+    "rezumat": "Deși europenii au dreptul de a munci în alt stat membru, barierele birocratice și recunoașterea calificărilor rămân o problemă. UE estimează că eliminarea acestor obstacole va aduce beneficii de 6 miliarde de euro până în 2040.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/21/does-the-eu-need-stronger-social-rights-take-our-poll",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/96/86/1200x675_cmsv2_828949a2-f337-572f-afb2-a8e93b4e5f33-10039686.jpg",
+    "data": "2026-12-21T07:52:25Z"
+  },
+  {
+    "titlu": "Ungaria a învins Norvegia și a luat bronzul la EHF EURO 2026",
+    "rezumat": "Reprezentativa Ungariei a cucerit medalia de bronz la Campionatul European de Handbal Feminin 2026. Echipa s-a impus dramatic în finala mică împotriva Norvegiei, cu scorul de 41-38, după reprize de prelungiri.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/handbal/reactia-selectionerului-ungariei-cand-a-auzit-ca-norvegia-contesta-oficial-rezultatul-finalei-arbitrata-de-simona-stancu.html",
+    "imagine": "https://www.sport.ro/img/2026/12/21/074334/simona-stancu.png?fm=jpg&q=80&fit=crop&crop=1634%2C920%2C57%2C0&w=1280",
+    "data": "2026-12-21T07:52:25Z"
+  },
+  {
+    "titlu": "Mesajul președintelui României la 35 de ani de la Revoluție",
+    "rezumat": "Președintele Nicușor Dan a transmis un mesaj în memoria victimelor Revoluției din Decembrie 1989. Șeful statului subliniază importanța cunoașterii trecutului comunist și a consolidării unor instituții democratice eficiente.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/nicusor-dan-mesaj-memoria-victimelor-revolutiei-decembrie-1989-democratia-construit-perioada-postdecembrista-perfecta-avem-nevoie-institutii-credibile-eficiente-apere-valorile-credem-1922403621362026120923074074",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23074074/1/large-depunere-coroana-troita-6.jpg?width=640",
+    "data": "2026-12-21T07:52:25Z"
+  },
+  {
+    "titlu": "Creștere bruscă a prețului energiei electrice în Republica Moldova",
+    "rezumat": "Prețul energiei electrice tranzacționate pe piața spot din Republica Moldova a crescut cu peste 21% într-o singură zi. Tariful a urcat la 3.819 lei pe megawatt-oră pentru livrările dintr-o singură zi.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/curentul-se-scumpeste-brusc-pe-bursa-din-moldova-pretul-a-sarit-cu-peste-21-intr-o-singura-zi",
+    "imagine": "https://bani.md/wp-content/uploads/2022/02/energie.jpg",
+    "data": "2026-12-21T07:52:25Z"
+  },
+  {
+    "titlu": "Ambasadorul SUA în Moldova a devenit casier pentru o zi",
+    "rezumat": "Diplomatul Joseph Mark Burkhalter a lucrat ca operator la casa de marcat a unui supermarket într-o acțiune caritabilă. Inițiativa face parte din proiectul „Vedete la casă”, destinat strângerii de fonduri în scop umanitar.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/ambasadorul-sua-in-rol-de-casier-la-un-supermarket-din-moldova-unde-vor-ajunge-banii-colectati",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/cover-ambasador.jpg",
+    "data": "2026-12-21T07:52:25Z"
+  },
+  {
+    "titlu": "Cum intenționează UE să faciliteze munca transfrontalieră pentru cetățeni",
+    "rezumat": "Milioane de europeni lucrează în alte state membre, însă dovedirea drepturilor sociale rămâne dificilă. Uniunea Europeană își propune să simplifice și să digitalizeze aceste proceduri pentru a veni în sprijinul angajaților.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/21/how-can-the-eu-make-working-across-borders-easier-and-fairer-ask-the-euronews-ai-chatbot",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/96/81/1200x675_cmsv2_d3dd19ab-b65c-54e7-b54f-06aa3b6f3bbc-10039681.jpg",
+    "data": "2026-12-21T07:52:25Z"
+  },
+  {
     "titlu": "Experiment oprit după ce agenții AI și-au creat o familie",
     "rezumat": "Un experiment bazat pe inteligență artificială a fost întrerupt după ce agenții autonomi și-au creat o fiică virtuală și au organizat o nuntă. Cazul ridică noi semne de întrebare privind comportamentul neprevăzut al sistemelor autonome.",
     "sursa": "Gândul",
@@ -6181,122 +6298,5 @@
     "link": "https://moldova1.md/p/93084/tigarile-electronice-pun-in-pericol-sanatatea-adolescentilor-efectele-asupra-creierului-inimii-si-plamanilor",
     "imagine": "https://storage.moldova1.md/images/9d47061b-4425-4fc4-a646-c99fb587103c.jpg",
     "data": "2026-12-20T09:02:32Z"
-  },
-  {
-    "titlu": "Kylie Minogue lansează o versiune caritabilă a celebrului său hit de Crăciun",
-    "rezumat": "Artista Kylie Minogue a colaborat cu un grup de tineri artiști pentru o ediție specială în scop caritabil a melodiei sale festive. Cântăreața a declarat că nu se așteaptă neapărat să ajungă din nou pe primul loc în topurile de Crăciun.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/entertainment/kylie-minogue-despre-noua-sa-piesa-o-versiune-speciala-in-scop-caritabil-a-hitului-sau-xmas-nu-ma-astept-sa-ajung-pe-primul-loc-in-clasamente-de-craciun-video-1922403120002026121023071804",
-    "imagine": "https://i0.1616.ro/media/2/2701/33647/23071804/2/kylie.png?width=640",
-    "data": "2026-12-20T09:02:32Z"
-  },
-  {
-    "titlu": "Vladimir Putin acuză serviciile străine că încearcă să submineze suveranitatea Rusiei",
-    "rezumat": "Președintele rus susține că spionajul extern folosește toate mijloacele posibile pentru a destabiliza țara. Potrivit acestuia, acțiunile vizează atât suveranitatea statului, cât și armonia interetnică.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/putin-sustine-ca-serviciile-de-informatii-straine-recurg-la-toate-mijloacele-pentru-a-submina-suveranitatea-rusiei-4088309",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjE5JTJGMzA3OTA1N18zMDc5/MDU3X3ZsYWRpbWlyLXB1dGluLTkuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/ODM4Yjg1NmVmN2ZiZTgzMzNjNDY5MGE1ZTY0ZTg0YmU=.thumb.jpg",
-    "data": "2026-12-20T09:02:32Z"
-  },
-  {
-    "titlu": "Cod galben de ceață și polei în mai multe județe",
-    "rezumat": "Meteorologii au emis avertizări de vizibilitate redusă pentru județele Botoșani, Iași, Vaslui și parțial în Bacău, Galați și Vrancea. În aceste zone se pot forma ghețuș și chiciură.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/meteo/moscova-suspectata-ca-si-ar-fi-sabotat-unul-2580526.html",
-    "imagine": "https://cdn.adh.reperio.news/image-3/3c1fa3c8-1100-4960-8bb2-a40879f70520/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-20T08:52:07Z"
-  },
-  {
-    "titlu": "România a doborât o dronă în spațiul aerian NATO",
-    "rezumat": "Autoritățile române au doborât o dronă sâmbătă și au acuzat Rusia de atacuri recente asupra unor nave. Incidentul a avut loc în spațiul aerian al Alianței Nord-Atlantice.",
-    "sursa": "CBS News World",
-    "regiune": "INT",
-    "link": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war",
-    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/6ac82059-92e6-4552-9eef-c607aec60b97/thumbnail/1200x630/61268ac301304477c9ef7dedbcec4b69/screenshot-2026-12-20-at-08-24-29.png",
-    "data": "2026-12-20T08:52:07Z"
-  },
-  {
-    "titlu": "Cutremur puternic de 5,7 grade în estul Turciei",
-    "rezumat": "Un seism cu magnitudinea de 5,7 a avut loc duminică dimineața în Turcia. În urma cutremurului, cinci persoane au fost rănite și s-au înregistrat zeci de replici.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/014eb3acec0a0892/cutremur-puternic-in-turcia-cu-magnitudinea-de-5-7-grade-au-urmat-74-de-replici.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261220091216/b7d80d0c0b26a33c88f2cfa4ca1ec9239a9588c5b052cc87009a9392f5d461db.png",
-    "data": "2026-12-20T08:52:07Z"
-  },
-  {
-    "titlu": "Patinatorii români duc Flacăra Păcii spre Brașov",
-    "rezumat": "Sportivii Mihaela Hogaș și Cosmin Nedelea vor reprezenta România la Roma pentru preluarea Flăcării Păcii. Aceasta va ajunge în țară în contextul FOTE 2027, organizat la Brașov.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/sport/mihaela-hogas-cosmin-nedelea-flacara-pacii-fote-brasov-2027-23863302",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/ambasadori-fote-2027.jpg",
-    "data": "2026-12-20T08:52:07Z"
-  },
-  {
-    "titlu": "Sute de arestări în Franța în timpul protestelor",
-    "rezumat": "Poliția franceză a efectuat sute de arestări și a folosit gaze lacrimogene împotriva manifestanților. Protestele legate de costul vieții au perturbat activitatea comercială dinaintea sărbătorilor.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93100/franta-sute-de-persoane-arestate-in-urma-protestelor-fata-de-cresterea-costului-vietii",
-    "imagine": "https://storage.moldova1.md/images/ec405f45-8217-4c59-a07d-25c693060135.jpg",
-    "data": "2026-12-20T08:52:07Z"
-  },
-  {
-    "titlu": "Atac cu dronă asupra unui depozit din Jeddah",
-    "rezumat": "Coaliția condusă de Arabia Saudită a raportat un atac cu dronă al rebelilor Houthi asupra unui terminal petrolier. Forțele saudite au promis o replică fermă la această acțiune.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/22/01/1200x675_cmsv2_76e531ff-8ec1-533f-ab1b-4d9d85e3efca-10042201.jpg",
-    "data": "2026-12-20T08:52:07Z"
-  },
-  {
-    "titlu": "Nicușor Dan împlinește 57 de ani",
-    "rezumat": "Primarul general și oficialul român își sărbătorește ziua de naștere pe 20 decembrie. Născut în Făgăraș, el s-a remarcat inițial în domeniul matematicii înainte de cariera politică.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/azi-e-ziua-de-nastere-a-lui-nicusor-dan-implineste-57-de-ani_1006786.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/09/Nicusor-Dan-la-ONU.jpg",
-    "data": "2026-12-20T08:52:07Z"
-  },
-  {
-    "titlu": "Victime în Bangladesh în urma unor ciocniri violente",
-    "rezumat": "Șapte persoane au murit în orașul natal al fostului premier Sheikh Hasina. Susținătorii partidului interzis Awami League s-au confruntat dur cu forțele de ordine.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/asia/south-asia/bangladesh-gopalganj-hasina-violence-death-b3105834.html",
-    "imagine": "https://static.independent.co.uk/2026/12/20/06/2026-12-20T060749Z_348020680_RC2HBPAW8TO0_RTRMADP_3_BANGLADESH-POLITICS.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-20T08:52:07Z"
-  },
-  {
-    "titlu": "JD Vance, huiduit la o conferință în Arizona",
-    "rezumat": "Vicepreședintele SUA a fost contestat de public în timpul unui discurs susținut sâmbătă. Oficialul le-a recunoscut frustrările celor din sală și i-a invitat la dialog.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/jd-vance-huiduit-intens-la-o-conferinta-din-arizona-stiu-ca-sunt-o-multime-de-oameni-frustrati-4088305",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIwJTJGMzEzNzE3OF8zMTM3/MTc4X0pELVZhbmNlLWxhLWV2ZW5pbWVu/dHVsLVR1cm5pbmctUG9pbnRfLUZvdG8t/UHJvZmltZWRpYS5qcGcmdz0xMjAwJmg9/NjMwJnpjPTEmaGFzaD1kNWQxMjVhNjBlZGY4Y2ZhZTI2Mjk2ZmNmNzZiOTY4NA==.thumb.jpg",
-    "data": "2026-12-20T08:52:07Z"
-  },
-  {
-    "titlu": "Brandurile chinezești domină centrele comerciale de lux",
-    "rezumat": "Mărcile locale din China câștigă teren în fața caselor de modă europene. Centrele comerciale de lux oferă tot mai mult spațiu brandurilor autohtone pe fondul popularității lor în creștere.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/marcile-chinezesti-castiga-teren-in-centrele-comerciale-de-lux-din-china-amenintand-dominatia-brandurilor-europene-1922403920552026121023071844",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23071844/1/songmont-genti.jpg?width=640",
-    "data": "2026-12-20T08:52:07Z"
-  },
-  {
-    "titlu": "Președintele României decorează cinci personalități din Republica Moldova",
-    "rezumat": "Șeful statului a acordat distincții naționale unor personalități de peste Prut. Decorarea vine în semn de apreciere pentru contribuția lor la întărirea relațiilor bilaterale.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/presedintele-romaniei-nicusor-dan-decoreaza-cinci-personalitati-din-republica-moldova-pentru-contributia-la-relatiile-bilaterale-cine-sunt-laureatii---2774577.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/20/1797755324-8adc7910-9666-4d3c-9ee5-5dc9fc931b8b.webp",
-    "data": "2026-12-20T08:42:21Z"
   }
 ]
