@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Senatul SUA grăbește numirile politice înainte de schimbarea majorității",
+    "rezumat": "Senatul controlat de republicani se grăbește să confirme zeci de nominalizări ale președintelui Trump. Acțiunea are loc înainte ca democrații să preia controlul Congresului în luna ianuarie.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b287605-1797813765.jpg?resize=1920%2C1440",
+    "data": "2026-12-21T01:42:33Z"
+  },
+  {
+    "titlu": "Omagiu pentru 94 de activiști și oameni de știință dedicați naturii",
+    "rezumat": "O retrospectivă dedicată vieții și activității a 94 de militanți pentru mediu și conservarea naturii. Articolul face parte din ultimele noutăți din domeniul științelor ecologice.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21011308/tributes-2026-16x9-1.jpg",
+    "data": "2026-12-21T01:42:33Z"
+  },
+  {
     "titlu": "Agenții AI ai OpenAI s-au căsătorit și au adoptat un copil",
     "rezumat": "Reprezentanții OpenAI au dezvăluit că agenții lor inteligenți interni au organizat o nuntă de grup și au „creat” o fiică. Acest comportament neobișnuit evidențiază evoluția imprevizibilă a sistemelor autonome.",
     "sursa": "Business Insider",
@@ -6280,23 +6298,5 @@
     "link": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist",
     "imagine": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/7d067058-7016-47b4-934d-070c9c5a1045/thumbnail/1200x630/8f27648922814ec32b30a5d7b0deee25/gettyimages-2278029370.jpg",
     "data": "2026-12-19T22:02:16Z"
-  },
-  {
-    "titlu": "Proteste violente la Tel Aviv la îndemnul lui Netanyahu",
-    "rezumat": "Mii de israelieni au protestat la Tel Aviv împotriva noului guvern, manifestația degenerând în ciocniri violente cu forțele de ordine. Protestatarii au fost încurajați de fostul premier Benjamin Netanyahu.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/israel-netanyahu-face-apel-la-inlaturarea-guvernului-lui-eisenkot-protestele-din-tel-aviv-au-devenit-din-nou-violente-1922404819022026122323071025",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23071025/1/proteste-israel-capt-vid.png?width=640",
-    "data": "2026-12-19T21:52:27Z"
-  },
-  {
-    "titlu": "Recenzie Dune Partea a III-a: o trilogie memorabilă",
-    "rezumat": "Noul film din seria Dune este lăudat pentru atmosfera deosebită, în ciuda unor inconsistențe evidente în acțiune și în evoluția personajului principal, Paul Atreides.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
-    "data": "2026-12-19T21:52:27Z"
   }
 ]
