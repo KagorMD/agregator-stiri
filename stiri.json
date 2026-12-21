@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "SpaceX aânână noul zbor-test al rachetei Starship",
+    "rezumat": "Compania SpaceX a decis amânarea testului de zbor cu racheta Starship. În cadrul acestui test, compania intenționa să recupereze în premieră ambele trepte ale vehiculului.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/spacex-a-amanat-lansarea-megarachetei-sale-starship-1922405721502026120523073683",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23073683/1/starship.png?width=640",
+    "data": "2026-12-21T04:02:17Z"
+  },
+  {
+    "titlu": "Accident grav între două TIR-uri pe DN1, în Sibiu",
+    "rezumat": "Două autocamioane s-au ciocnit pe DN1, în localitatea Arpașu de Jos. O persoană a fost rănită, iar traficul rutier este complet blocat pe ruta Sibiu-Brașov.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/doua-tir-uri-s-au-ciocnit-pe-dn-1-trafic-complet-blocat-intre-sibiu-si-brasov-23863621",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/7641405-mediafax_foto-alex_nicodim-scaled-e1797814079583.jpg",
+    "data": "2026-12-21T04:02:17Z"
+  },
+  {
+    "titlu": "Cazul William Tyrrell: Un medic legist a decis că băiețelul dispărut este decedat",
+    "rezumat": "William Tyrrell, dispărut în 2014 în timp ce se juca în Australia, a fost declarat decedat de către un legist. Trupul micuțului nu a fost găsit niciodată până în prezent.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/articles/cmd99d7pvz74o",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/49f4/live/1d087ab0-fcd3-11f1-b416-013f5be3f990.jpg",
+    "data": "2026-12-21T04:02:17Z"
+  },
+  {
     "titlu": "Acord de securitate la frontieră între guvernul irakian și autoritățile kurde",
     "rezumat": "Autoritățile din Irak și cele kurde au decis crearea unui comandament comun. Ac Acordul vizează coordonarea operațiunilor de securitate de-a lungul frontierelor internaționale.",
     "sursa": "Al Jazeera",
@@ -6271,32 +6298,5 @@
     "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
     "imagine": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
     "data": "2026-12-19T23:12:29Z"
-  },
-  {
-    "titlu": "Proteste de amploare împotriva guvernului la Tel Aviv",
-    "rezumat": "Mii de manifestanți de dreapta s-au adunat sâmbătă seară în centrul orașului Tel Aviv, în cadrul celui mai amplu protest organizat de la preluarea mandatului de către noul premier israelian, Gadi Eisenkot.",
-    "sursa": "CBS News World",
-    "regiune": "INT",
-    "link": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot",
-    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/98f2ba30-d424-4cfa-9cfa-e5fc0cbae9a2/thumbnail/1200x630/e7906f20af002549841a8e60e395a265/gettyimages-2310036859.jpg",
-    "data": "2026-12-19T23:12:29Z"
-  },
-  {
-    "titlu": "Cum am redescoperit tradițiile de Crăciun după divorț",
-    "rezumat": "După divorț, un bărbat a renunțat inițial la obiceiurile de sărbători construite împreună cu fosta sa soție. Ani mai târziu, acesta a decis să reia tradițiile care îi aduceau bucurie.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/reclaiming-christmas-traditions-after-divorce-2026-12",
-    "imagine": "https://i.insider.com/6b19abacb54e5809c74e07b6?width=1200&format=jpeg",
-    "data": "2026-12-19T23:02:42Z"
-  },
-  {
-    "titlu": "SUA acuză GRU pentru exploziile de la fabrica sârbă",
-    "rezumat": "Serviciile secrete americane atribuie serviciului rus de informații militare GRU responsabilitatea pentru exploziile tragice de la o fabrică din Serbia. Incidentul a stârnit îngrijorare la nivel internațional privind securitatea regională.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/sua-atribuie-gru-responsabilitatea-pentru-exploziile-mortale-de-la-fabrica-din-serbia",
-    "imagine": "https://www.ziarulnational.md/getimages/1080x500x2/large/6b26f32a46ef7_whatsapp-image-2026-12-12-at-09-48-31.webp",
-    "data": "2026-12-19T22:42:39Z"
   }
 ]
