@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Val de boicoturi împotriva asistentului AI Claude",
+    "rezumat": "Anthropic a decis să restricționeze utilizarea Claude pentru antrenarea modelelor AI. Mai mulți utilizatori au protestat prin anularea abonamentelor la acest serviciu.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/internet-hellbent-boycotting-claude-anthropic-restricting-ai-model-development-i2026-12",
+    "imagine": "https://i.insider.com/6b2894e4480751c4521e06c9?width=1200&format=jpeg",
+    "data": "2026-12-21T09:32:08Z"
+  },
+  {
+    "titlu": "Atacantul Arthur Sales, operat de urgență după o accidentare gravă",
+    "rezumat": "Fotbalistul brazilian Arthur Sales de la Mamelodi Sundowns a suferit o leziune craniană gravă la antrenamente. El a fost supus unei intervenții chirurgicale de urgență la Cape Town.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/jucatorul-echipei-mamelodi-sundowns-arthur-sales-a-fost-internat-de-urgenta-in-urma-unei-leziuni-grave-la-cap-1922401421372026121123074088",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23074088/1/mamelodi.jpg?width=640",
+    "data": "2026-12-21T09:32:08Z"
+  },
+  {
+    "titlu": "Fost actor de comedie numit vicepreședinte în Filipine",
+    "rezumat": "Vicente Sotto III a preluat funcția politică după o carieră îndelungată în televiziune ca actor și prezentator de comedie. Numirea sa vine după demiterea fostului vicepreședinte.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/southeast-asia/philippines-vice-president-vicente-sotto-b3106195.html",
+    "imagine": "https://static.independent.co.uk/2026/12/21/08/2026-12-21T082819Z_87109006_RC26CPAPUQ3V_RTRMADP_3_PHILIPPINES-POLITICS.JPG?trim=52,0,52,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-21T09:32:08Z"
+  },
+  {
+    "titlu": "Lecție practică de tăiere a porcului într-un liceu din Constanța",
+    "rezumat": "Elevii unui liceu tehnologic au marcat apropierea sărbătorilor printr-o activitate tradițională de Ignat. Activitatea s-a desfășurat în laboratorul modernizat al școlii.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/lectie-practica-de-ignat-la-constanta-elevii-unui-liceu-au-sacrificat-un-porc-si-au-pregatit-carnati-in-laboratorul-tehnologic-al-scolii-facut-cu-bani-din-pnrr",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/preparat-carnati.jpg",
+    "data": "2026-12-21T09:32:08Z"
+  },
+  {
+    "titlu": "Un fermier din Vaslui oferă prime de Crăciun de 1.000 de euro",
+    "rezumat": "Administratorul a două societăți agricole din Vaslui și-a surprins angajații cu un bonus consistent pentru sărbători. De asemenea, salariile pe decembrie vor fi virate în avans.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/un-fermier-din-vaslui-isi-surprinde-angajatii-cu-2580730.html",
+    "imagine": "https://cdn.adh.reperio.news/image-3/3c898f9b-74a5-4415-97bf-e59af056f6aa/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0.249%252C1%252C0.385",
+    "data": "2026-12-21T09:32:08Z"
+  },
+  {
+    "titlu": "Taxă suplimentară pe aeroportul Charles de Gaulle din Paris",
+    "rezumat": "Pasagerii care vor tranzita aeroportul parizian vor achita o taxă suplimentară de 1,07 euro începând din 2027. Fondurile colectate vor fi utilizate pentru finanțarea unei noi linii feroviare rapide.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/moldovenii-care-calatoresc-la-paris-vor-plati-taxa-suplimentara-pe-aeroportul-charles-de-gaulle-cand-intra-in-vigoare",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/aeroportul-Charles-de-Gaulle-scaled.webp",
+    "data": "2026-12-21T09:32:08Z"
+  },
+  {
+    "titlu": "A murit actorul Lance Henriksen, cunoscut din „Alien” și „Terminator”",
+    "rezumat": "Actorul american s-a stins din viață la vârsta de 86 de ani, având la activ peste 220 de roluri. El a rămas celebru pentru aparițiile sale în producții cult SF și cinematografice.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/21/lance-henriksen-celebrated-actor-known-for-aliens-the-terminator-and-cult-show-millennium-",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/31/54/1200x675_cmsv2_4dd5d225-1e2b-5bb4-9681-5dd190a01db7-10043154.jpg",
+    "data": "2026-12-21T09:32:08Z"
+  },
+  {
+    "titlu": "Noi reguli ANCOM pentru rețelele sociale și serviciile cloud în UE",
+    "rezumat": "Instituția anunță obligații stricte pentru marile platforme digitale și furnizorii de servicii cloud. Aceștia vor fi nevoiți să desemneze un reprezentant legal pentru a facilita anchetele oficiale.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/business/noi-obligatii-pentru-retelele-sociale-serviciile-de-cloud-si-operatorii-telecom-din-ue-trebuie-sa-desemneze-un-reprezentant-legal-pentru-anchetele-penale-anunta-ancom-19291802",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/statueta-justitie-themis-birou-avocat-laptop.jpg",
+    "data": "2026-12-21T09:32:08Z"
+  },
+  {
+    "titlu": "Calendarul Parlamentului pe 2027, ilustrat de elevi de la arte",
+    "rezumat": "Instituția parlamentară a colaborat cu elevi din mai multe școli de artă pentru realizarea ediției din acest an. Lucrările tinerilor artiști au fost selectate pentru a ilustra publicația oficială.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/calendarul-parlamentului-pentru-2027-ilustrat-de-elevi-din-11-scoli-de-arta",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x801x2/large/6b28ddba8134b_6b28cfa4ad641__MGL7243.webp",
+    "data": "2026-12-21T09:32:08Z"
+  },
+  {
+    "titlu": "Guvernul a publicat proiectul bugetului pe 2027 înainte de Crăciun",
+    "rezumat": "Executivul a prezentat oficial planul bugetar pentru anul viitor. Documentul arată o scădere semnificativă a fondurilor pentru investiții, în timp ce cheltuielile sociale și cele pentru salarii cresc.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/bugetul-pe-2027-a-fost-publicat-de-guvernul-niculescu-cu-patru-zile-inainte-de-craciun-cheltuielile-cu-investitiile-scad-cu-aproape-39-de-miliarde-de-lei-in-timp-ce-cresc-cele-cu-pensiile-salariile-21095993",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/whatsapp-image-2026-12-21-at-11-15-28.jpeg",
+    "data": "2026-12-21T09:32:08Z"
+  },
+  {
+    "titlu": "Prețul aurului se îndreaptă spre cel mai slab an din 2013",
+    "rezumat": "După o scumpire temporară pe piețele asiatice, metalul prețios a pierdut teren. Aurul înregistrează o scădere anuală de aproximativ 15%, bifând cea mai slabă evoluție din ultimii paisprezece ani.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/de-la-record-la-prabusire-aurul-se-indreapta-spre-cel-mai-slab-an-din-2013",
+    "imagine": "https://bani.md/wp-content/uploads/2025/03/aur.jpg",
+    "data": "2026-12-21T09:32:08Z"
+  },
+  {
     "titlu": "Serviciile americane implică Rusia în exploziile de la fabrica sârbă",
     "rezumat": "Oficiali americani și aliați susțin că serviciul de informații militare al Rusiei s-ar afla în spatele exploziilor mortale produse la o fabrică de armament din Serbia. Informația a fost dezvăluită în urma unor investigații recente publicate în presă.",
     "sursa": "Radio Europa Liberă",
@@ -78,15 +177,6 @@
     "regiune": "MD",
     "link": "https://www.ziarulnational.md/registrul-fermierilor-are-peste-1400-de-agricultori-inscrisi-si-simplifica-accesul-la-sprijin",
     "imagine": "https://www.ziarulnational.md/getimages/1200x802x2/large/6b28e011176d5_Vizual_registrul_fermierilor.webp",
-    "data": "2026-12-21T09:22:29Z"
-  },
-  {
-    "titlu": "Bugetul pentru cercetare din România riscă reduceri masive în 2027",
-    "rezumat": "Proiectul de buget pentru anul 2027 arată o scădere de o treime a fondurilor alocate cercetării prin Ministerul Educației. Această diminuare aduce finanțarea la un nivel considerat extrem de scăzut raportat la produsul intern brut.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/cercetarea-din-bugetul-ministerului-educatiei-si-cercetarii-pierde-o-treime-din-bani-in-2027-adica-1-miliard-de-lei-si-reprezinta-doar-0079-din-pib-proiect-fondurile-pentru-proiectele-de-cercet",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/Cercetare-in-Buget-2027-proiect-1.jpg",
     "data": "2026-12-21T09:22:29Z"
   },
   {
@@ -6208,95 +6298,5 @@
     "link": "https://www.gandul.ro/actualitate/zelenski-face-bilantul-ultimelor-atacuri-rusesti-2-200-de-drone-si-1-000-de-bombe-intr-o-saptamana-apel-urgent-catre-sua-21095466",
     "imagine": "https://www.gandul.ro/wp-content/uploads/2026/11/zelenski.jpg",
     "data": "2026-12-20T11:32:32Z"
-  },
-  {
-    "titlu": "Măsuri pentru salvarea medicamentelor ieftine din farmacii",
-    "rezumat": "Ministerul Sănătății a aprobat un ordin menit să sprijine producția locală de medicamente. Decizia vine pe fondul riscului ca tratamentele ieftine pentru boli cronice să dispară de pe piață.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/social/medicamentele-ieftine-risca-sa-dispara-din-farmacii-ministrul-sanatatii-a-aprobat-un-ordin-pentru-sustinerea-productiei-din-romania-4088385",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE4JTJGMzEzNTg4MF8zMTM1/ODgwX01lZGljYW1lbnRlLWNvbXBlbnNh/dGVfLUlucXVhbS1QaG90b3MtT2N0YXYt/R2FuZWEuanBnJnc9MTIwMCZoPTYzMCZ6/Yz0xJmhhc2g9ZmYzM2QxYzY0ZWI2ZjUxZmQwNTgwYmVjYmZmZWQ3OGU=.thumb.jpg",
-    "data": "2026-12-20T11:32:32Z"
-  },
-  {
-    "titlu": "Nepalul cere anchetă și responsabilitate după uciderea unor căști albastre",
-    "rezumat": "Protestatarii s-au adunat în fața ambassadei Israelului din Nepal pentru a cere clarificări. Oamenii solicită dreptate și tragerea la răspundere a celor vinovați de moartea militarilor.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/asia/south-asia/israel-syria-nepal-peacekeeper-un-attack-b3105863.html",
-    "imagine": "https://static.independent.co.uk/2026/12/20/11/2026-12-20T103657Z_673554711_RC2Y6OALP7FK_RTRMADP_3_SYRIA-SECURITY-ISRAEL-UN-NEPAL.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-20T11:32:32Z"
-  },
-  {
-    "titlu": "Tensiuni politice în Liban: Miting Hezbollah în apropierea guvernului",
-    "rezumat": "Susținătorii grupării Hezbollah s-au adunat în Piața Riad al-Solh din Beirut. Protestul a avut loc înainte de discursul televizat susținut de secretarul general Naim Qassem.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T095715Z_5032116_RC2KBPA9MEER_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1797761485.jpg?resize=1920%2C1440",
-    "data": "2026-12-20T11:32:32Z"
-  },
-  {
-    "titlu": "Protest violent pro-Netanyahu la Tel Aviv: 45 de persoane reținute",
-    "rezumat": "O manifestație organizată la Tel Aviv a degenerat în ciocniri violente cu forțele de ordine. Poliția a intervenit cu tunuri cu apă și a reținut 45 de protestatari.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/haos-la-tel-aviv-la-un-protest-violent-pro-netanyahu-politia-a-folosit-tunuri-cu-apa-45-de-persoane-au-fost-retinute",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/proteste-tel-aviv-14.jpg",
-    "data": "2026-12-20T11:32:32Z"
-  },
-  {
-    "titlu": "Protest la Chișinău împotriva scumpirilor la energie și alimente",
-    "rezumat": "Sute de cetățeni au ieșit în stradă în fața Catedralei Mitropolitane din Chișinău. Oamenii au protestat față de creșterea tarifelor la energie și a prețurilor la produse.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/485b3d66f71c5bbc/video-noi-nu-cedam-sute-de-persoane-protesteaza-din-nou-in-scuarul-catedralei-impotriva-scumpirilor-la-energie-si-produse-jos-pas.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261220131216/9e86f595ce3a7b08c8e3c72d31e566a2d46655eb54692ebc50a4ecfcae066956.png",
-    "data": "2026-12-20T11:32:32Z"
-  },
-  {
-    "titlu": "Noi extrageri loto și un report uriaș la 6/49",
-    "rezumat": "Duminică au avut loc noi trageri loto, puse în joc după ce la runda anterioară s-au acordat mii de câștiguri. La Loto 6/49 se înregistrează un report de peste 5 milioane de lei.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/numerele-castigatoare-la-loto-duminica-20-2580564.html",
-    "imagine": "https://cdn.adh.reperio.news/image-2/2e7620fd-e99c-4ea7-82cf-cf86939299ec/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-20T11:32:32Z"
-  },
-  {
-    "titlu": "Soluție minimalistă pentru protejarea unui iPhone scump fără huse clasice",
-    "rezumat": "Accesoriul Arc Pulse propune o protecție din aluminiu sau titan pentru smartphone-uri. Această metodă alternativă protejează telefonul fără să-i ascundă designul original.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/cum-protejezi-cel-mai-scump-iphone-fara-sa-l-imbraci-in-plastic-sau-sa-i-ascunzi-designul-de-ce-arc-pulse-este-o-solutie-mai-desteapta-decat-pare",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/intro-1.jpg",
-    "data": "2026-12-20T11:32:32Z"
-  },
-  {
-    "titlu": "Un inginer a obținut o diplomă universitară folosind un agent AI",
-    "rezumat": "Un programator din San Francisco a finalizat studiile superioare cu ajutorul inteligenței artificiale. Acesta a delegat integral sarcinile academice unui sistem AI.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/inteligenta-artificiala/un-inginer-software-a-obtinut-o-diploma-universitara-in-sua-delegand-integral-studiile-unui-agent-ai-19291768",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/09/68439.jpg",
-    "data": "2026-12-20T11:32:32Z"
-  },
-  {
-    "titlu": "Inteligența artificială simulează tragerea Loteriei de Crăciun",
-    "rezumat": "Un simulator bazat pe tehnologia Alibaba Qwen anticipează numerele care ar putea câștiga la faimoasa extragere de Crăciun. În prima simulare a sistemului, numărul indicat a fost 43.721.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/20/local-ai-based-on-alibabas-qwen-simulates-2026-christmas-lottery-draw",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/88/66/1200x675_cmsv2_8a5c3bbc-8154-513f-bb94-a019c180d05c-10038866.jpg",
-    "data": "2026-12-20T11:22:41Z"
-  },
-  {
-    "titlu": "Păsări de pe noile bancnote euro, prezente și în Moldova",
-    "rezumat": "Patru specii de păsări alese de Banca Centrală Europeană pentru viitoarele bancnote pot fi admirate și în Republica Moldova. Printre acestea se numără barza albă și pescărașul albastru.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/patru-specii-de-pasari-de-pe-viitoarele-bancnote-euro-pot-fi-admirate-si-in-republica-moldova",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/bancnote-euro-main.png",
-    "data": "2026-12-20T11:22:41Z"
   }
 ]
