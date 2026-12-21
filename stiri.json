@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Guvernul a aprobat proiectul de buget pentru anul 2027",
+    "rezumat": "Premierul a anunțat adoptarea bugetului pentru 2027, care prevede fonduri suplimentare de aproximativ 50 de miliarde de lei. Documentul va fi trimis în Parlament pentru dezbatere și aprobare.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/luca-niculescu-aprobam-astazi-in-guvern-proietul-de-bugent-pentru-anul-2027-vom-avea-cu-aproximativ-50-de-miliarde-de-lei-mai-mult-vom-merge-cu-acest-buget-in-parlament-video-1922404221002026121823075864",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23075864/2/luca-niculescu1.jpg?width=640",
+    "data": "2026-12-21T17:02:42Z"
+  },
+  {
+    "titlu": "Arhiepiscopia Bucureștilor explică excomunicarea a doi foști clerici",
+    "rezumat": "Consistoriul eparhial a decis excluderea din Biserica Ortodoxă a foștilor preoți Emilian Prodan și Andrei-Ioan Simene. Măsura a fost luată din cauza abaterilor grave și persistente de la învățătură.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/precizarile-arhiepiscopiei-bucurestilor-dupa-ce-doi-fosti-clerici-au-fost-excomunicati-din-biserica-ortodoxa-4090113",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjMl/MkYwNCUyRjI4JTJGMTcyMDQyMF8xNzIw/NDIwX3Byb2ZpbWVkaWEtMDMxMTg3Mjk3/OC5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1hNDdiOThjNmJkZTc0ZWI4NzAwOTNiY2I2NWVkZmEzMw==.thumb.jpg",
+    "data": "2026-12-21T17:02:42Z"
+  },
+  {
+    "titlu": "Posibilă descoperire a primelor stele din Univers",
+    "rezumat": "Astronomii ar fi identificat un grup format din primele stele apărute în cosmos. Aceste astre timpurii erau compuse aproape exclusiv din hidrogen și heliu.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-1152x648-1797870471.jpeg",
+    "data": "2026-12-21T17:02:42Z"
+  },
+  {
+    "titlu": "Mii de controale și amenzi de milioane de lei date de Inspecția Muncii",
+    "rezumat": "Ministrul Muncii a prezentat bilanțul unor controale riguroase efectuate în doar cinci zile. Autoritățile au aplicat sute de sancțiuni pentru a combate munca la negru și abuzurile.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/ministrul-muncii-florin-manole-in-doar-cinci-zile-am-avut-1-801-controale-919-sanctiuni-si-amenzi-de-peste-57-milioane-de-lei_1007162.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/florin-manole-ministrul-propus-al-muncii-sunt-bani-pentru-pensii-si-salarii-982973.jpg",
+    "data": "2026-12-21T17:02:42Z"
+  },
+  {
+    "titlu": "Republica Moldova ar putea închide cinci capitole de negociere cu UE",
+    "rezumat": "Chișinăul ar putea finaliza negocierile pentru cinci capitole europene până la sfârșitul primăverii viitoare. Statul a înregistrat progrese suficiente în domenii precum politicile comerciale și transporturile.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/republica-moldova-pregateste-inchiderea-a-cinci-capitole-de-negociere-cu-ue-cristina-gherasimov-am-putea-fi-gata-la-sfarsitul-primaverii",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797872167458-pjt3teh14cr.jpg",
+    "data": "2026-12-21T17:02:42Z"
+  },
+  {
+    "titlu": "Vremea se răcește treptat în Republica Moldova",
+    "rezumat": "Meteorologii anunță o scădere treptată a temperaturilor în perioada următoare. De la maxime de 12 grade la începutul săptămânii, valorile termice vor coborî până la 7 grade duminică.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/vremea-se-raceste-treptat-in-moldova-pana-la-sfarsitul-saptamanii-cate-grade-vor-fi-de-craciun",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/vremea-de-craciun-si-sf.nicolae.jpg",
+    "data": "2026-12-21T17:02:42Z"
+  },
+  {
+    "titlu": "Robotul Spot de la Boston Dynamics a învățat să meargă pe două picioare",
+    "rezumat": "Compania a publicat tradiționalul videoclip de sărbători în care robotul patruped reușește să își mențină echilibrul pe două picioare. Spot a livrat chiar și un cadou robotului umanoid Atlas.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1060144/boston-dynamics-robot-dog-spot-holidays-walk-two-legs",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/spot_5efe1c.jpg?quality=90&strip=all&crop=0,10.693078789427,100,78.613842421147",
+    "data": "2026-12-21T17:02:42Z"
+  },
+  {
+    "titlu": "Chișinăul vizează închiderea capitolelor agricole cu UE până în 2028",
+    "rezumat": "Autoritățile își propun să închidă provizoriu capitolele despre pescuit și siguranță alimentară în 2027. Ulterior, în 2028, va fi abordat și sectorul agriculturii, solicitându-se anumite derogări pentru fermieri.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93208/maia-isi-propune-sa-inchida-doua-capitole-de-negociere-cu-ue-in-2027-ce-derogari-va-solicita-r-moldova-pentru-producatorii-autohtoni",
+    "imagine": "https://storage.moldova1.md/images/c36f0194-8f88-4684-9774-a38a24dd5c19.jpg",
+    "data": "2026-12-21T17:02:42Z"
+  },
+  {
+    "titlu": "Fenomenul „Dunesday” stabilește un record istoric la box office",
+    "rezumat": "O producție cinematografică a generat încasări record de 465 de milioane de dolari în America de Nord. Succesul a survenit în ciuda unor recenzii inițiale nefavorabile.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/muzica-si-filme/fenomenul-dunesday-rescrie-istoria-cinematografiei-debut-record-de-465-de-milioane-de-dolari-in-america-de-nord-in-ciuda-recenziilor-negative-19291839",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/09/avengers-doomsday.jpg",
+    "data": "2026-12-21T17:02:42Z"
+  },
+  {
+    "titlu": "Un melc preistoric în chihlimbar a fost botezat după un solist legendar",
+    "rezumat": "Cercetătorii au descoperit în bucăți de chihlimbar vechi de 99 de milioane de ani o fosilă rară. Creatura a fost numită în cinstea solistului trupei The Prodigy datorită aspectului său neobișnuit.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/melcul-punkist-din-epoca-dinozaurilor-descoperit-intr-un-chihlimbar-vechi-de-99-de-milioane-de-ani-a-fost-botezat-dupa-solistul-trupei-the-prodigy",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/melc.jpg",
+    "data": "2026-12-21T17:02:42Z"
+  },
+  {
     "titlu": "Accident rutier grav la Turda: O femeie, transportată cu elicopterul",
     "rezumat": "O șoferiță de 33 de ani a fost rănită grav după ce mașina pe care o conducea s-a răsturnat la ieșirea din Turda. Victima a fost găsită inconștientă și preluată de un elicopter SMURD pentru a fi dusă la spital.",
     "sursa": "Gândul",
@@ -6208,95 +6298,5 @@
     "link": "https://www.euronews.ro/articole/franta-germania-28-18-in-finala-campionatului-european-de-handbal-feminin",
     "imagine": "https://www.datocms-assets.com/43475/1797835157-laura-glauser-a-castigat-campionatul-european-de-handbal-cu-nationala-frantei.jpg?auto=format&fit=max&w=1200",
     "data": "2026-12-21T06:42:10Z"
-  },
-  {
-    "titlu": "Tragedie după un meci în Tunisia: un suporter mort și 20 răniți",
-    "rezumat": "Un autocar care transporta fani ai echipei MC Alger a fost implicat într-un accident rutier la întoarcerea dintr-o deplasare din Tunisia. Un suporter și-a pierdut viața, iar alți 20 au fost răniți.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/un-suporter-al-echipei-mc-alger-a-murit-iar-20-au-fost-raniti-intr-un-accident-rutier-dupa-un-meci-din-liga-campionilor-africii-disputat-in-tunisia-1922402521152026120823073883",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23073883/1/mcalger.jpg?width=640",
-    "data": "2026-12-21T06:32:16Z"
-  },
-  {
-    "titlu": "Primăria Capitalei, amendată cu jumătate de milion de lei pentru poluare",
-    "rezumat": "Municipalitatea bucureșteană a fost sancționată cu aproape 500.000 de lei în ultimii trei ani din cauza poluării. Garda de Mediu avertizează că instituția riscă noi amenzi dacă nu ia măsuri.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/primaria-capitalei-amendata-cu-aproape-500-000-de-lei-in-ultimii-3-ani-administratia-bucurestiului-risca-noi-sanctiuni-ce-masuri-cere-garda-de-mediu-21095811",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/primaria-capitalei-amendata-cu-aproape-500-000-de-lei-in-ultimii-3-ani-administratia-bucurestiului-risca-noi-sanctiuni-ce-masuri-cere-garda-de-mediu5.png",
-    "data": "2026-12-21T06:32:16Z"
-  },
-  {
-    "titlu": "A murit solistul Frankie Valli, legenda trupei The Four Seasons",
-    "rezumat": "Cunoscutul artist american a încetat din viață la vârsta de 92 de ani. El a lăsat în urmă o carieră impresionantă și hituri nemuritoare precum „Can’t Take My Eyes Off You”.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/international/a-murit-frankie-valli-solistul-trupei-the-four-seasons-si-interpretul-celebrului-hit-cant-take-my-eyes-off-you---2774607.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/21/1797833209-50f98054-904e-446e-b305-a515b83d6143.webp",
-    "data": "2026-12-21T06:32:16Z"
-  },
-  {
-    "titlu": "Mircea Rednic preia conducerea echipei Inter Sibiu în Liga a Treia",
-    "rezumat": "Mircea Rednic a revenit în fotbalul românesc și se implică la formația Inter Sibiu. Acesta va avea un dublu rol, de manager și finanțator, și a început deja schimbările la nivelul lotului.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/mircea-rednic-incepe-revolutia-dupa-ce-a-revenit-in-fotbalul-romanesc-4674069",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI0JTJGMTEl/MkYwMiUyRjIxMTg4MjhfMjExODgyOF9t/aXJjZWEtcmVkbmljLnBuZyZ3PTEyMDAm/aD02MzAmemM9MSZoYXNoPTEzMjczYzI3MWViZmM0N2Q3ZDNkZmJiN2VkMGU1OTgx.thumb.jpg",
-    "data": "2026-12-21T06:32:16Z"
-  },
-  {
-    "titlu": "Franța a câștigat Campionatul European de handbal feminin",
-    "rezumat": "Reprezentativa Franței și-a adjudecat titlul european după o victorie categorică în finală împotriva Germaniei, scor 28-18. Jucătoarele din Hexagon au dominat autoritar competiția.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/handbal/adversarele-la-picioarele-jucatoarei-din-campionatul-romaniei-dupa-finala-ehf-euro-2026-a-fost-extraordinara.html",
-    "imagine": "https://www.sport.ro/img/2026/12/21/060359/laura-glauser-10.jpg?fm=jpg&q=80&fit=crop&crop=2925%2C1645%2C0%2C122&w=1280",
-    "data": "2026-12-21T06:32:16Z"
-  },
-  {
-    "titlu": "S-a stins din viață legendarul interpret Frankie Valli",
-    "rezumat": "Artistul a devenit faimos în New Jersey și în întreaga lume datorită vocii sale inconfundabile în falset. El a condus grupul devenit ulterior celebrul The Four Seasons.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/21/frankie-valli-four-seasons-frontman-with-a-famous-falsetto-dies-at-92",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/29/32/1200x675_cmsv2_4bbabed9-ae39-5ca9-9aac-d1c35d2bcfdb-10042932.jpg",
-    "data": "2026-12-21T06:32:16Z"
-  },
-  {
-    "titlu": "37 de ani de la momentul în care Ceaușescu a pierdut puterea la București",
-    "rezumat": "Se împlinesc 37 de ani de la mitingul convocat pe 21 decembrie 1989, care s-a transformat rapid într-o revoltă anticomunistă majoră. Evenimentele de atunci au marcat sfârșitul regimului dictatorial în România.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/21-decembrie-1989-37-de-ani-de-la-izbucnirea-revolutiei-in-bucuresti-ziua-in-care-ceausescu-a-pierdut-controlul-23863650",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/7178828-mediafax_foto-emanuel_parvu-scaled.jpg",
-    "data": "2026-12-21T06:32:16Z"
-  },
-  {
-    "titlu": "Horoscopul zilei: Provocări și surprize pentru fiecare zodie în parte",
-    "rezumat": "Fecioarele se așteaptă la o confirmare importantă, în timp ce Balanțele riscă un conflict de orgolii. Astrologii scot în evidență reacțiile nativilor în fața provocărilor din acest sezon.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/4684bc51855079cd/taurii-cuceresc-anturajul-iar-pestii-ar-trebui-sa-aiba-grija-de-bani-vezi-ce-se-intampla-cu-zodia-ta.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261220221244/48fb70ef92ceeaebd68fb4662599b60267e7f539edfae8f3cc5658294996cd70.png",
-    "data": "2026-12-21T06:22:33Z"
-  },
-  {
-    "titlu": "Avertismentul transmis de Vladimir Putin lui Donald Trump înainte de G20",
-    "rezumat": "Liderul rus l-a atenționat pe președintele SUA cu privire la posibilele riscuri ale participării sale la summitul G20. Kremlinul a descris ulterior discuțiile drept unele civilizate.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/avertismentul-pe-care-putin-i-l-a-adresat-lui-trump-inainte-de-aparitia-sa-la-summitul-g20-totul-a-decurs-destul-de-decent-4088977",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
-    "data": "2026-12-21T06:22:33Z"
-  },
-  {
-    "titlu": "Gest emoționant al pompierilor din Alba pentru familiile din Apuseni",
-    "rezumat": "Salvatorii aufruntat zăpada și frigul pentru a duce ajutoare familiilor izolate din cătunele înalte ale Munților Apuseni. Acțiunea a avut loc în pragul sărbătorilor de iarnă.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/gest-emotionant-al-pompierilor-din-alba-inainte-de-craciun-au-mers-prin-zapada-pentru-a-ajuta-familiile-izolate-din-apuseni.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/21/061953/pompieri-alba.png?fm=jpg&q=80&fit=crop&crop=1575%2C886%2C28%2C0&watermark=og&w=1280",
-    "data": "2026-12-21T06:22:33Z"
   }
 ]
