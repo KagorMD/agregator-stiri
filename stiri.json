@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
+    "rezumat": "Scientists have discovered a previously unknown genetic cause of diabetes in babies lurking within an overlooked region of human DNA. Mutations in two genes that do not produce proteins were found to disrupt around 800 o...",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/biological-dna-structure-with-gene-mutation.webp",
+    "data": "2026-12-21T13:32:39Z"
+  },
+  {
+    "titlu": "Ghid al pacientului cu ficat gras metabolic (MASLD), realizat de CNAS/ Identificarea precoce a persoanelor cu risc previne apariţia complicaţiilor/ Care sunt serviciile medicale decontate prin sistemul de asigurări sociale de sănătate",
+    "rezumat": "Casa Naţională de Asigurări de Sănătate (CNAS) publică, în seria ”Ghidul pacientului”, un material informativ dedicat bolii hepatice steatotice asociate disfuncţiei metabolice (MASLD), cunoscută şi sub denumirea de ficat...",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/ghid-pacientului-ficat-gras-metabolic-masld-realizat-cnas-identificarea-precoce-persoanelor-risc-previne-aparitia-complicatiilor-serviciile-medicale-decontate-sistemul-asigurari-sociale-sanatate-1922402621362026121523075097",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23075097/1/ficat.png?width=640",
+    "data": "2026-12-21T13:32:39Z"
+  },
+  {
+    "titlu": "Strategie contra inundaţiilor - Ploi artificiale deasupra mării pentru a limita precipitațiile de pe uscat, în Indonezia - Economica.net",
+    "rezumat": "Mai multe operaţiuni de însămânţare a norilor sunt în curs de desfăşurare luni deasupra insulelor Sumatra şi Java cu scopul de a direcţiona precipitaţiile de pe uscat către mare şi de a atenua astfel inundaţiile, care au...",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/strategie-contra-inundatiilor-ploi-artificiale-deasupra-marii-pentru-a-limita-precipitatiile-de-pe-uscat-in-indonezia_1007090.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/08/jakarta-el-pais-albert-garcia-4354.jpg",
+    "data": "2026-12-21T13:32:39Z"
+  },
+  {
+    "titlu": "Bucureștiul pregătește o nouă centrală pentru căldură și electricitate. Investiția de la CET Progresu avansează",
+    "rezumat": "Sistemul de termoficare al Bucureștiului ar putea beneficia de o nouă capacitate de producere a energiei termice și electrice, printr-un proiect pregătit la CET Progresu. Electrocentrale București (ELCEN) a anunțat luni,...",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/interne/bucuresti-centrala-caldura-electricitate-2054951",
+    "imagine": "https://s2.ziareromania.ro/?mmid=4a55e56b432e87ae4c",
+    "data": "2026-12-21T13:32:39Z"
+  },
+  {
+    "titlu": "Forța banilor străini în Moldova. Mai puțin de 3.000 de companii rulează echivalentul a 45% din PIB",
+    "rezumat": "Întreprinderile cu capital străin și mixt moldo-străin au realizat în anul 2025 o cifră de afaceri cumulată de 159,6 miliarde de lei, echivalentul a 45,1% din Produsul Intern Brut al Republicii Moldova, potrivit calculel...",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/forta-banilor-straini-in-moldova-mai-putin-de-3-000-de-companii-ruleaza-echivalentul-a-45-din-pib",
+    "imagine": "https://bani.md/wp-content/uploads/2026/04/leu_.jpg",
+    "data": "2026-12-21T13:32:39Z"
+  },
+  {
+    "titlu": "Anthropic stock set to slip on first day in the Nasdaq 100",
+    "rezumat": "Premarket trading shows the AI company's stock down close to 2% as index funds prepare to buy, while other AI-linked stocks rise",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/anthropic-stock-slips-first-day-nasdaq-100-index-122126",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/anthropic-ipo-dario-amodei-122126.jpg",
+    "data": "2026-12-21T13:32:39Z"
+  },
+  {
+    "titlu": "Rezultat record pentru „Să fii Moș Crăciun e Simplu!” Peste 500.000 de lei adunați în 9 ore cu sprijinul a peste 30 de persoane publice",
+    "rezumat": "Spiritul sărbătorilor s-a simțit din plin, pe 19 decembrie, la magazinul Kaufland din sectorul Botanica al Capitalei, unde sute de oameni au ales să transforme o zi obișnuită de cumpărături într-un gest de solidaritate. ...",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/rezultat-record-pentru-sa-fii-mos-craciun-e-simplu-peste-500-000-de-lei-adunati-in-9-ore-cu-sprijinul-a-peste-30-de-persoane-publice",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/kaufland-campanie.jpg",
+    "data": "2026-12-21T13:32:39Z"
+  },
+  {
+    "titlu": "Samsung anunță „The First Look 2027” printr-un video teaser",
+    "rezumat": "Samsung dezvăluie primele indicii despre televizoarele din 2027, înainte de CES. O nouă generație de Smart TV cu inteligență artificială se pregătește de debut.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/samsung-anunta-the-first-look-2027-printr-un-video-teaser",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/The-First-Look.jpg",
+    "data": "2026-12-21T13:32:39Z"
+  },
+  {
+    "titlu": "Avertismentul Consiliului Fiscal privind bugetul pe 2027: Deficitul de 5,3% din PIB, necesar, dar greu de atins",
+    "rezumat": "Consiliul Fiscal (CF) a transmis că ținta de deficit de 5,3% din PIB pentru 2027 este necesară, dar greu de atins. Instituția a emis, luni, o opinie preliminară despre proiectul legii bugetului de stat. Veniturile nu con...",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/economie/avertismentul-consiliului-fiscal-privind-bugetul-pe-2027-deficitul-de-53-din-pib-necesar-dar-greu-de-atins-4089789",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjMl/MkYwNyUyRjI2JTJGMTc3MTMzN18xNzcx/MzM3X2JhbmktcHJvY2VudGUtcHJvZmlt/ZWRpYS5qcGcmdz0xMjAwJmg9NjMwJnpj/PTEmaGFzaD0zNmRhNWM3ZmVlOGQ5YmRlMjM3MmUwMTJiNTIwNGE3Ng==.thumb.jpg",
+    "data": "2026-12-21T13:32:39Z"
+  },
+  {
+    "titlu": "Zalujnîi și-a dat demisia din funcția de ambasador al Ucrainei la Londra. Decizia finală îi revine lui Zelenski",
+    "rezumat": "Fostul comandant-șef al Forțelor Armate ale Ucrainei, generalul Valeri Zalujnîi, și-a depus demisia din funcția de ambasador al țării sale în Regatul Unit. Ministrul ucrainean de Externe, Andrii Sybiha, a confirmat luni,...",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93194/zalujnii-si-a-dat-demisia-din-functia-de-ambasador-al-ucrainei-la-londra-decizia-finala-ii-revine-lui-zelenski",
+    "imagine": "https://storage.moldova1.md/images/35e3adaa-e4f2-4db3-95b6-2340dc554e60.jpg",
+    "data": "2026-12-21T13:32:39Z"
+  },
+  {
+    "titlu": "‘A visible threat’: Poland races to secure its border with Russia",
+    "rezumat": "Poland’s military is stockpiling obstacles in a growing network of depots near the border amid rising tensions",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/poland-border-security-russia-kaliningrad-b3106401.html",
+    "imagine": "https://static.independent.co.uk/2026/12/21/13/2026-12-21T091820Z_1688751934_RC29APADMWC0_RTRMADP_3_UKRAINE-CRISIS-POLAND-RUSSIA.JPG?width=1200&height=800&crop=1200:800",
+    "data": "2026-12-21T13:32:39Z"
+  },
+  {
     "titlu": "Fondul suveran al Norvegiei ar trebui să își reducă expunerea pe SUA",
     "rezumat": "Primul director executiv al fondului de investiții al Norvegiei recomandă mutarea unei părți din active spre Europa și Sudul Global. O decizie oficială este așteptată la mijlocul lunii ianuarie, în urma unui raport de specialitate.",
     "sursa": "Quartz",
@@ -6199,104 +6298,5 @@
     "link": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says",
     "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/01/2026-01-17T020753Z_390019145_RC2D2JAJEN94_RTRMADP_3_USA-VENEZUELA-CUBA-1769327718.jpg?resize=1920%2C1440",
     "data": "2026-12-20T18:02:37Z"
-  },
-  {
-    "titlu": "Evoluția transporturilor și impactul inteligenței artificiale",
-    "rezumat": "Platforma TechCrunch analizează viitorul mobilității și modul în care noile tehnologii transformă sectorul transporturilor. Inteligența artificială joacă un rol din ce în ce mai important în acest domeniu.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_1_1.jpg?resize=1200,675",
-    "data": "2026-12-20T18:02:37Z"
-  },
-  {
-    "titlu": "Pictorul Victor Man este cumpărătorul tabloului de 900.000 de euro",
-    "rezumat": "Artistul Victor Man a fost identificat drept cumpărătorul operei „Pădurea de fagi” semnată de Ioan Andreescu. Tabloul a stabilit un nou record pe piața de artă din România.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/victor-man-cumparator-tablou-padurea-de-fagi-ioan-andreescu-artmark-21095546",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/fagii-in-stanga-pictorul-in-dreapta-si-artm-jpg.jpeg",
-    "data": "2026-12-20T17:52:24Z"
-  },
-  {
-    "titlu": "Atac antisemit cu obiect incendiar asupra unui magazin din Germania",
-    "rezumat": "Un magazin cu produse israeliene din apropiere de Stuttgart a fost ținta unui atac incendiar în noaptea de sâmbătă spre duminică. Autoritățile au deschis o anchetă pentru tentativă de omor.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/externe/atac-antisemit-asupra-unui-magazin-cu-produse-israeliene-in-germania-ancheta-pentru-tentativa-de-omor-23863519",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/05/leitbild-polizei-sachsen-professionalitaet-toleranz-verantwortung-streifenwagen_rdax_87s.jpg",
-    "data": "2026-12-20T17:52:24Z"
-  },
-  {
-    "titlu": "Timothée Chalamet cere reglementarea inteligenței artificiale la emisiunea SNL",
-    "rezumat": "Actorul Timothée Chalamet și-a încheiat prezența ca gazdă a emisiunii „Saturday Night Live” cu un apel adresat industriei de inteligență artificială. El a cerut stabilirea unor limite stricte pentru această tehnologie.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597",
-    "data": "2026-12-20T17:52:24Z"
-  },
-  {
-    "titlu": "Serviciile secrete americane Bazează suspiciunile pe implicarea Rusiei în fabrica din Serbia",
-    "rezumat": "Agențiile de informații din SUA cred că serviciul de spionaj militar rus GRU s-a aflat în spatele exploziei mortale de la fabrica de explozibili din Serbia. Incidentul a avut loc în apropiere de Belgrad.",
-    "sursa": "Channel 4 News",
-    "regiune": "INT",
-    "link": "https://www.channel4.com/news/us-believes-russia-behind-blast-of-serbian-explosives-factory",
-    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/SERBIA-WEB.jpg",
-    "data": "2026-12-20T17:52:24Z"
-  },
-  {
-    "titlu": "Poleiul negru provoacă accidente grave pe șoselele din România",
-    "rezumat": "Mai multe drumuri din țară s-au transformat în capcane din cauza poleiului. Autoritățile raportează accidente rutiere grave cauzate de carosabilul acoperit cu gheață.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/eveniment/poleiul-negru-face-ravagii-pe-drumuri-trei-accidente-teribile-pe-soselele-din-romania-676253.html",
-    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/20/CVG46Wd3bIQ_7O.jpg",
-    "data": "2026-12-20T17:52:24Z"
-  },
-  {
-    "titlu": "Ionuț Radu, cel mai bun jucător în eșecul Celtei cu Atletico Madrid",
-    "rezumat": "Celta Vigo a fost învinsă pe teren propriu de Atletico Madrid, scor 0-2, în etapa a 17-a din La Liga. Portarul Ionuț Radu a fost cel mai bun jucător al echipei galiciene.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/la-liga-ionut-radu-a-fost-cel-mai-bun-jucator-al-celtei-care-a-cedat-cu-atletico-madrid-scor-0-2-1922403520242026121923072909",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23072909/1/04.jpg?width=640",
-    "data": "2026-12-20T17:52:24Z"
-  },
-  {
-    "titlu": "Noile atacuri ucrainene blochează complet traficul pe podul din Crimeea",
-    "rezumat": "Ultimele lovituri ale Ucrainei asupra podului Kerci au dus la oprirea totală a traficului rutier și feroviar. Kievul a confirmat operațiunea care vizează această infrastructură strategică rusă.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/ucraina/noile-lovituri-ale-ucrainei-asupra-podului-lui-putin-din-crimeea-au-blocat-complet-traficul-anunta-kievul-imaginile-difuzate-video---2774602.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/20/1797788549-0f97b435-1680-43b9-81d8-14db00dac7fd.webp",
-    "data": "2026-12-20T17:52:24Z"
-  },
-  {
-    "titlu": "Donald Trump susține că a primit un raport despre frauda electorală",
-    "rezumat": "Fostul președinte american Donald Trump a anunțat că a intrat în posesia unui raport clasificat privind frauda și interferența străină în alegeri. Documentul a fost realizat în colaborare cu oficiali din domeniul informațiilor.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/sua/trump-afirma-ca-i-a-fost-prezentat-un-raport-privind-frauda-electorala-si-interferenta-straina-in-alegerile-castigate-de-democrati-4088727",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIwJTJGMzEzNzQ5MV8zMTM3/NDkxX2RvbmFsZC10cnVtcC1wcm9maW1l/ZGlhLTEuanBnJnc9MTIwMCZoPTYzMCZ6/Yz0xJmhhc2g9ZjBhMjA3MTVjMWFmOGFiYjg1MWE4NWVjODA1ZWFiNjk=.thumb.jpg",
-    "data": "2026-12-20T17:52:24Z"
-  },
-  {
-    "titlu": "Doi moldoveni arestați în Italia pentru un jaf de artă de milioane",
-    "rezumat": "Doi cetățeni din Republica Moldova au fost reținuți în Italia fiind suspectați de furtul unor opere de artă evaluate la peste nouă milioane de euro. Jaful a vizat lucrări semnate de pictori celebri precum Cézanne, Renoir și Matisse.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93135/doi-moldoveni-arestati-in-italia-pentru-furtul-unor-opere-de-arta-de-peste-9-milioane-de-euro",
-    "imagine": "https://storage.moldova1.md/images/32f0f7e2-0cb2-40a6-b9c2-3aee42c76a3f.jpg",
-    "data": "2026-12-20T17:52:24Z"
-  },
-  {
-    "titlu": "Explozii în lanț la un magazin incendiat din Fălești",
-    "rezumat": "Produsele pirotehnice dintr-un magazin cuprins de flăcări la Fălești continuă să explodeze. Pompierii intervin pentru a scoate materialele periculoase din clădire și a limita pagubele.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/7e6bda03cde7f830/produsele-pirotehnice-continua-sa-explodeze-in-magazinul-cuprins-de-flacari-la-falesti-pompierii-incearca-sa-le-scoata-din-cladire.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261220191244/7bac30d396e590129edb65b17e86ff9fcc37c859c60d2f07c5db3abc38428c15.png",
-    "data": "2026-12-20T17:52:24Z"
   }
 ]
