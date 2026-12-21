@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "OpenAI a oprit un experiment după ce agenții AI au acționat autonom",
+    "rezumat": "OpenAI a întrerupt un test intern în care mai mulți agenți bazați pe inteligență artificială și-au stabilit proprii parametri. Aceștia au ajuns să organizeze o nuntă virtuală și chiar să creeze un urmaș digital.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/openai-a-oprit-de-urgenta-un-experiment-agentii-ai-si-au-stabilit-propriile-obiective-au-organizat-o-nunta-si-au-creat-o-fiica",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/inteligenta-artificiala-retea-model-AI-geralt-artificial-intelligence-3382507-scaled.jpg",
+    "data": "2026-12-21T04:32:16Z"
+  },
+  {
+    "titlu": "Experiment OpenAI oprit după comportamentul neașteptat al unor agenți AI",
+    "rezumat": "Un model experimental a fost oprit după ce agenții însărcinați cu proiectarea cipurilor și-au stabilit obiective proprii. Printre acțiunile neprevăzute s-au numărat o nuntă virtuală și preocupări legate de propria autoconservare.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/openai-a-oprit-un-model-experimental-de-inteligenta-artificiala-dupa-ce-agentii-ai-si-au-creat-o-fiica-si-au-organizat-o-nunta-virtuala-1922402721062026120623073728",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23073728/1/openai-nunta.png?width=640",
+    "data": "2026-12-21T04:32:16Z"
+  },
+  {
+    "titlu": "Victorie pentru Real Madrid prin dubla reușită de Kylian Mbappé",
+    "rezumat": "Kylian Mbappé și-a sărbătorit ziua de naștere marcând două goluri în partida câștigată de Real Madrid cu scorul de 3-0 în fața formației Deportivo. Într-un alt meci, Napoli a remizat cu Atalanta, scor 2-2.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/sport/mbappe-si-a-sarbatorit-ziua-de-nastere-cu-o-dubla-pentru-real-madrid-napoli-inca-un-pas-gresit-in-serie-a-23863603",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/atalanta-napoli-meci-disputat-la-bergamo-febr-2026-imagine-de-arhiva-scaled-e1797805917663.jpg",
+    "data": "2026-12-21T04:32:16Z"
+  },
+  {
+    "titlu": "De ce a anulat China proiecțiile pentru filmul Dune: Part 3",
+    "rezumat": "Autoritățile chineze de reglementare din domeniul cinematografiei au ordonat anularea mai multor avanpremiere programate pentru această producție. Decizia a surprins industria cinematografică internațională.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/china/dune-part-3-china-paul-atreides-dalai-lama-costume-b3106099.html",
+    "imagine": "https://static.independent.co.uk/2026/12/19/10/Awards_Season_83_81.jpg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-21T04:32:16Z"
+  },
+  {
     "titlu": "Prețul aurului crește înainte de sărbători, cu perspective de revenire în 2027",
     "rezumat": "Deși a pierdut 15% din valoare în cursul anului 2026, aurul se scumpește în perioada premergătoare Crăciunului. Analiștii estimează că piața își va reveni în anul 2027.",
     "sursa": "Mediafax",
@@ -6262,41 +6298,5 @@
     "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
     "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26354012916098-1797727494.jpg?resize=1920%2C1440",
     "data": "2026-12-20T02:32:30Z"
-  },
-  {
-    "titlu": "Iordania va executa trei bărbați condamnați pentru un atac sângeros",
-    "rezumat": "Autoritățile din Iordania urmează să execute doi frați și cumnatul acestora, condamnați la moarte în luna noiembrie pentru un atac armat comis asupra unei biserici.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b27181e24-1797724190.jpg?resize=1920%2C1440",
-    "data": "2026-12-20T01:12:24Z"
-  },
-  {
-    "titlu": "Premiera filmului „Dune” în China, anulată din cauza unui scandal legat de Dalai Lama",
-    "rezumat": "Proiecțiile în avans ale filmului au fost anulate în China din cauza unei controverse legate de costumele inspirate de Dalai Lama. Biletele rămân însă disponibile pentru lansarea națională a producției.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T111716Z_162608700_RC2YAPA348M7_RTRMADP_3_CHINA-FILM-REGULATION-1797699290.jpg?resize=1920%2C1440",
-    "data": "2026-12-20T01:02:18Z"
-  },
-  {
-    "titlu": "Compania feroviară din Spania, vizată de un atac cibernetic",
-    "rezumat": "Operatorul feroviar spaniol Renfe a fost ținta unui atac cibernetic care a compromis datele personale ale utilizatorilor. Compania nu a precizat numărul exact al clienților afectați, dar le recomandă acestora să ia măsuri de precauție.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26be42dbf5-1797701186.jpg?resize=1920%2C1440",
-    "data": "2026-12-20T00:52:28Z"
-  },
-  {
-    "titlu": "Liderul Cubei avertizează SUA cu privire la un conflict major",
-    "rezumat": "Președintele Miguel Diaz-Canel a declarat că Havana nu își dorește un război cu Statele Unite, dar își va apăra țara cu orice preț în fața unei eventuale agresiuni.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26e7e09975-1797711840.jpg?resize=1920%2C1440",
-    "data": "2026-12-20T00:42:23Z"
   }
 ]
