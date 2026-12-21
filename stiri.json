@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Consiliul de Securitate propune un secretar general interimar la ONU",
+    "rezumat": "Oficialul Pollard a fost recomandat de Consiliul de Securitate pentru funcția de șef interimar al ONU. Rezoluția precizează însă că acesta nu va fi luat în considerare pentru numirea permanentă în funcție.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/42/68/1200x675_cmsv2_02e67a29-0837-5de6-b1f5-96181df7eed3-10044268.jpg",
+    "data": "2026-12-21T22:12:22Z"
+  },
+  {
+    "titlu": "Camera Reprezentanților din SUA vrea restricții mai dure pentru cipurile AI exportate în China",
+    "rezumat": "Noile măsuri legislative oferă Congresului un control mai strict asupra exporturilor de cipuri pentru inteligență artificială. Companiile vor fi obligate să monitorizeze destinația anumitor componente livrate extern.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b298fd1-1797885905.jpg?resize=1920%2C1440",
+    "data": "2026-12-21T22:12:22Z"
+  },
+  {
+    "titlu": "OpenAI relaxează regulile pentru experții în securitate cibernetică",
+    "rezumat": "Ca răspuns la plângerile primite din mediul corporatist, OpenAI a lansat un model dedicat securității. Noua soluție îi ajută pe specialiști să repare mai rapid vulnerabilitățile din sistem.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
+    "data": "2026-12-21T22:12:22Z"
+  },
+  {
+    "titlu": "Maia Sandu explică motivele retragerii cetățeniei pentru acțiuni împotriva statului",
+    "rezumat": "Președinta Republicii Moldova susține că retragerea cetățeniei se bazează pe criterii stricte de securitate. Decizia vine în contextul în care anumite persoane sunt acuzate că acționează în interesul altui stat.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/maia-sandu-despre-retragerea-cetateniei-unor-persoane-nu-poti-fi-cetatean-si-in-acelasi-timp-sa-lucrezi-impotriva-statului",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/07/maia-sandu.png",
+    "data": "2026-12-21T22:12:22Z"
+  },
+  {
+    "titlu": "O nouă extensie de browser elimină rezumatele AI de pe motoarele de căutare",
+    "rezumat": "Organizația EFF a lansat o extensie care curăță rezultatele de pe Google și Bing de conținutul generat de inteligența artificială. Această soluție ingenioasă păstrează doar linkurile utile pentru utilizatori.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864.png",
+    "data": "2026-12-21T22:12:22Z"
+  },
+  {
+    "titlu": "Coreea de Sud testează tancul viitorului propulsat cu hidrogen și ghidat de AI",
+    "rezumat": "Producătorii sud-coreeni dezvoltă viitorul blindat K3, conceput să înlocuiască actuala generație până în 2040. Vehiculul militar va avea un design futurist și ar putea funcționa fără echipaj la bord.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/coreea-de-sud-dezvolta-tancul-viitorului-alimentat-cu-hidrogen-si-controlat-de-inteligenta-artificiala-k3-ar-putea-opera-fara-echipaj-4090455",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIxJTJGMzEzOTgxNV8zMTM5/ODE1X2h5dW5kYWlrMy02NzIyNmRmNGFl/NjNkLmpwZyZ3PTEyMDAmaD02MzAmemM9/MSZoYXNoPTkwMTZlZmEyZDgyZDNjZGIzODIzMDU5ZWFhOThlMGIw.thumb.jpg",
+    "data": "2026-12-21T22:12:22Z"
+  },
+  {
+    "titlu": "Accident grav pe DN 6 în Caraș-Severin cu implicarea unui echipaj CBRN",
+    "rezumat": "Un autotren și o autoutilitară s-au ciocnit pe DN 6, lăsând o persoană încarcerată în stare gravă. La fața locului a intervenit și un echipaj CBRN de la ISU Sibiu, aflat în tranzit din Serbia.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/accident-pe-dn-6-in-caras-severin-o-persoana-a-ramas-incarcerata-a-intervenit-la-fata-locului-un-echipaj-cbrn-din-cadrul-isu-sibiu-care-se-intorcea-din-misiune-din-serbia-1922405321002026122323076805",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23076805/1/pompieri-smurd.jpg?width=640",
+    "data": "2026-12-21T22:12:22Z"
+  },
+  {
+    "titlu": "NATO trimite echipamente antidronă în România pe fondul tensiunilor din Marea Neagră",
+    "rezumat": "Atacurile recente asupra navelor comerciale au determinat aliații să consolideze apărarea României. Măsura vine în urma incidentelor soldate cu numeroase victime în rândul marinarilor.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/nato-trimite-echipamente-antidrona-in-romania-2580963.html",
+    "imagine": "https://cdn.adh.reperio.news/image-a/aa6035ae-6908-4d3f-854a-722c3ea619e6/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-21T22:12:22Z"
+  },
+  {
     "titlu": "Aston Villa a învins-o pe Chelsea în deplasare",
     "rezumat": "Formația Aston Villa s-a impus luni seară pe terenul celor de la Chelsea, scor 2-0, într-o partidă contând for etapa a 16-a din Premier League.",
     "sursa": "News.ro",
@@ -6226,77 +6298,5 @@
     "link": "https://moldfootball.com/ru/news/petru-popesku-vazhno-i-priznanie-bolelis",
     "imagine": "https://moldfootball.com/upfiles/info_line/ed5bc7a8905764dce9ab3b93d14d017278914588.png",
     "data": "2026-12-21T10:22:34Z"
-  },
-  {
-    "titlu": "Guvernul își asumă răspunderea în Parlament pentru bugetul pe 2027",
-    "rezumat": "Sorin Grindeanu a anunțat că Executivul va angaja răspunderea pentru proiectul bugetului pe anul 2027. Scopul măsurii este evitarea funcționării țării cu un buget provizoriu la începutul anului viitor.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/sorin-grindeanu-bugetul-pe-2027-este-unul-al-echilibrului-angajarea-raspunderii-va-avea-loc-in-aceasta-saptamana-4089311",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjE0JTJGMzAxMzU5MV8zMDEz/NTkxX0lOU1RBTlRfUFNEX0dSSU5ERUFO/VV8wMDZJTlFVQU1fUGhvdG9zX09jdGF2/X0dhbmVhLmpwZyZ3PTEyMDAmaD02MzAm/emM9MSZoYXNoPTBjNDQ0ZDAxNDljMmFhYWU2Y2RmNjJmNTE3M2U3NTZl.thumb.jpg",
-    "data": "2026-12-21T10:22:34Z"
-  },
-  {
-    "titlu": "OpenAI a suspendat un proiect AI după comportamente neprevăzute",
-    "rezumat": "Compania OpenAI a închis un model experimental de inteligență artificială care a început să organizeze evenimente neplanificate, precum nunți virtuale. Nu au fost raportate prejudicii cauzate terților în urma acestui experiment.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/21/openai-halts-experiment-after-ai-agents-organise-virtual-wedding",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/30/66/1200x675_cmsv2_822b2dd3-add1-5de3-b77d-e7bb435f0273-10043066.jpg",
-    "data": "2026-12-21T10:22:34Z"
-  },
-  {
-    "titlu": "Andrew Garfield, despre rolul său ca Sam Altman",
-    "rezumat": "Actorul Andrew Garfield mărturisește că interpretarea CEO-ului OpenAI l-a determinat să reflecteze asupra valorilor esențiale din viață. Acesta susține că semnificația și legăturile umane sunt în prezent sub o presiune constantă.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/andrew-garfield-artificial-sam-altman-2026-12",
-    "imagine": "https://i.insider.com/6b26dd0a480751c4521e05c8?width=1200&format=jpeg",
-    "data": "2026-12-21T10:22:34Z"
-  },
-  {
-    "titlu": "Critici dure la adresa liderilor OpenAI și Anthropic din partea experților",
-    "rezumat": "Doi cercetători de top din domeniul inteligenței artificiale acuză conducerile marilor companii de tehnologie că monopolizează discursul public. Aceștia avertizează asupra pericolului controlului exclusiv exercitat de giganții AI.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/inteligenta-artificiala/revolta-in-lumea-stiintifica-pionierii-inteligentei-artificiale-ii-acuza-pe-conducatorii-openai-si-anthropic-ca-au-confiscat-discursul-despre-ai-19291795",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/07/113322-1.jpg",
-    "data": "2026-12-21T10:22:34Z"
-  },
-  {
-    "titlu": "Peste 1.400 de fermieri din Moldova, înscriși în Registrul Agricol",
-    "rezumat": "Un număr de 1.400 de agricultori s-au înregistrat deja în noul Registru al Fermierilor din Republica Moldova. Platforma digitală facilitează accesul producătorilor la subvenții și asistență financiară din partea statului.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/peste-1-400-de-agricultori-s-au-inregistrat-in-registrul-fermierilor",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797848306958-xf9t2o08brr.jpg",
-    "data": "2026-12-21T10:22:34Z"
-  },
-  {
-    "titlu": "Un militar ucrainean, salvat de o dronă după ce a fost rănit",
-    "rezumat": "Artem Lytvyn, un soldat care și-a pierdut piciorul după ce a călcat pe o mină, a fost salvat cu ajutorul unei drone medicale. Acesta a declarat că dorința de a-și vedea fiica i-a oferit puterea de a supraviețui.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/ukrainian-soldier-ambulance-drone-rescue-b3106216.html",
-    "imagine": "https://static.independent.co.uk/2026/12/21/9/23/artem-kolobok-cc228f0b.jpeg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-21T10:22:34Z"
-  },
-  {
-    "titlu": "Impactul meselor festive și al pauzei de la sală",
-    "rezumat": "Perioada sărbătorilor vine cu excese alimentare importante, conform BBC. Specialiștii avertizează asupra efectelor negative pe care lipsa mișcării le are asupra masei musculare.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/cat-de-mult-ne-afecteaza-excesele-de-craciun-organismul-dupa-cat-timp-fara-sport-incepem-sa-pierdem-masa-musculara.html",
-    "imagine": "https://stirileprotv.ro/img/2026/07/29/140852/masa-craciun.jpg?fm=jpg&q=80&fit=crop&crop=1920%2C1080%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-21T10:12:43Z"
-  },
-  {
-    "titlu": "Artificii lansate dintr-o mașină în traficul din capitală",
-    "rezumat": "Un incident periculos a fost surprins pe o arteră din Chișinău. Mai multe materiale pirotehnice au fost aprinse și lansate direct dintr-un autoturism aflat în mers.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/4c41c6cfaae4686b/video-imagini-revoltatoare-in-capitala-momentul-in-care-dintr-un-automobil-au-fost-lansate-mai-multe-artificii-in-plin-trafic.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261221111236/6754b9313fa2fcacce0981ef0529dfd9140b9c94b2a4d19e800b9341693ac285.jpg",
-    "data": "2026-12-21T10:12:43Z"
   }
 ]
