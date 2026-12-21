@@ -1,5 +1,50 @@
 [
   {
+    "titlu": "Rusia a intensificat zborurile militare spre enclava Kaliningrad",
+    "rezumat": "Autoritățile ruse au crescut numărul curselor militare spre Kaliningrad în luna decembrie. Au fost înregistrate zece zboruri efectuate cu aeronave de transport Antonov-124.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/rusia-a-intensificat-zborurile-militare-catre-kaliningrad-10-curse-cu-antonov124-in-decembrie",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x675x2/large/6b2987eb9e91f_harta-rusia-kaliningrad.webp",
+    "data": "2026-12-21T21:22:09Z"
+  },
+  {
+    "titlu": "Experții analizează noile cazuri de MERS depistate în China",
+    "rezumat": "Cele trei cazuri de infecție cu MERS raportate în China sunt neobișnuite și necesită investigații suplimentare. Specialiștii consideră însă că acestea nu reprezintă deocamdată un pericol major de răspândire.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/cazurile-de-mers-din-china-sunt-neobisnuite-dar-nu-sunt-ingrijoratoare-spun-expertii-1922401821212026122323076727",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23076727/1/covid.jpg?width=640",
+    "data": "2026-12-21T21:22:09Z"
+  },
+  {
+    "titlu": "Motivarea instanței în cazul suspendării ordinului privind carnea de porc",
+    "rezumat": "Curtea de Apel București a motivat suspendarea ordinului Ministerului Agriculturii privind carnea de porc. Judecătorii au concluzionat că decizia autorităților nu are o susținere științifică obiectivă.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/ordin-ministrul-agriculturii/explicatii-curte-apel-bucuresti-suspendare-2055039",
+    "imagine": "https://s1.ziareromania.ro/?mmid=9ee9c56b409d8c5b0e",
+    "data": "2026-12-21T21:22:09Z"
+  },
+  {
+    "titlu": "Zbor întârziat cu 20 de ore din cauza unui telefon",
+    "rezumat": "O cursă United Airlines pe ruta Tel Aviv - New York a înregistrat o întârziere masivă. Un pasager a refuzat în mod repetat să seteze telefonul mobil în modul avion.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/un-zbor-a-avut-o-intarziere-de-peste-20-de-ore-dupa-ce-un-pasager-a-refuzat-sa-activeze-modul-avion-al-telefonului-4090427",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
+    "data": "2026-12-21T21:22:09Z"
+  },
+  {
+    "titlu": "Universitatea Craiova a învins-o categoric pe Oțelul Galați",
+    "rezumat": "Universitatea Craiova s-a impus cu scorul de 6-0 în fața Oțelului Galați. Meciul a încheiat etapa a 20-a din Superliga României.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/antrenorul-otelului-a-spus-lucrurilor-pe-nume-dupa-umilinta-cu-universitatea-craiova.html",
+    "imagine": "https://www.sport.ro/img/2026/12/21/205650/universitatea-craiova-otelul-galati-superliga-superbet-21122026-2.jpg?fm=jpg&q=80&fit=crop&crop=3059%2C1719%2C0%2C0&w=1280",
+    "data": "2026-12-21T21:22:09Z"
+  },
+  {
     "titlu": "Critici dure din partea PNL la adresa noului buget",
     "rezumat": "Partidul Național Liberal critică proiectul de buget pentru 2027 elaborat de Guvernul Niculescu. Liberalii susțin că acesta este un buget de avarie și analizează opțiunile privind o moțiune de cenzură.",
     "sursa": "Digi24",
@@ -33,15 +78,6 @@
     "regiune": "RO",
     "link": "https://www.mediafax.ro/economic/indemnul-unui-oficial-al-bancii-centrale-europene-oamenii-ar-trebui-sa-aiba-o-rezerva-de-numerar-la-indemana-pentru-situatii-de-urgenta-23864106",
     "imagine": "https://www.mediafax.ro/wp-content/uploads/2025/06/35336-mediafax_foto-thomas_dan-scaled-e1766057818831.jpg",
-    "data": "2026-12-21T21:12:09Z"
-  },
-  {
-    "titlu": "Ce ne face cu adevărat umani în era inteligenței artificiale?",
-    "rezumat": "Un filozof catolic propune o perspectivă alternativă asupra moralei promovate de companiile din Silicon Valley. Analiza pune în discuție unicitatea umană în fața sistemelor inteligente avansate.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan.jpg",
     "data": "2026-12-21T21:12:09Z"
   },
   {
@@ -6262,41 +6298,5 @@
     "link": "https://adevarul.ro/stiri-interne/evenimente/presedintele-nicusor-dan-huiduit-la-comemorarea-2580725.html",
     "imagine": "https://cdn.adh.reperio.news/image-5/553a30db-9a48-42c8-9f06-3fd5633ef585/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
     "data": "2026-12-21T10:02:13Z"
-  },
-  {
-    "titlu": "(video) Scrisoarea SIS pe Ana Bologan, transmisă Comisiei Vetting, a ajuns și la magistrată: Ce a declarat aceasta la audieri",
-    "rezumat": "Magistrata Ana Bologan a primit și ea scrisoare SIS transmisă Comisiei Vetting, în dimineața audierii. Judecătoarea transferată temporar la Curtea de Apel Centru a făcut o declarație în fața membrilor completului de eval...",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/5b0cb3292f6ce93b/video-scrisoarea-sis-pe-ana-bologan-transmisa-comisiei-vetting-a-ajuns-si-la-magistrata-ce-a-declarat-aceasta-la-audieri.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261221111236/fac5929c575e9969f4467b4b5b489b120a3bc1d6bffef1a71f2f378e2ca1fc1b.jpg",
-    "data": "2026-12-21T09:52:13Z"
-  },
-  {
-    "titlu": "Nvidia și Elon Musk critică decizia Anthropic de a limita accesul la modelele Claude pentru cercetare",
-    "rezumat": "Decizia Anthropic de a restricționa folosirea unor viitoare modele Claude în cercetarea dedicată antrenării modelelor lingvistice de mari",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/nvidia-si-elon-musk-critica-decizia-anthropic-de-a-limita-accesul-la-modelele-claude-pentru-cercetare",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/05/ELON-MUSK-ceo-tesla.jpg",
-    "data": "2026-12-21T09:52:13Z"
-  },
-  {
-    "titlu": "Securitate inteligentă fără cabluri: camera care se montează în loc de bec, disponibilă acum la Dedeman",
-    "rezumat": "IMOU Bulb Camera nu necesită cablare complicată. Aceasta se montează direct într-o dulie standard de bec E27.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/oferte/securitate-inteligenta-fara-cabluri-camera-care-se-monteaza-in-loc-de-bec-disponibila-acum-la-dedeman-19291809",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/IMOU-Bulb-Camera-01.jpg",
-    "data": "2026-12-21T09:52:13Z"
-  },
-  {
-    "titlu": "Motorina coboară sub 28 de lei: Cât vor costa carburanții pe 22 decembrie 2026",
-    "rezumat": "Motorina coboară sub 28 de lei: Cât vor costa carburanții pe 22 decembrie 2026",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/21/motorina-coboara-sub-28-de-lei-cat-vor-costa-carburantii-pe-22-decembrie-2026/314831",
-    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F09%2F12%2Fb04521de-0c5e-4ce7-9b62-e406d397b480_carburanibenzinmotorin5.webp&width=1200&height=630",
-    "data": "2026-12-21T09:52:13Z"
   }
 ]
