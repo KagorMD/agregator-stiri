@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Estonia interzice cetățenilor ruși și belaruși să cumpere imobile",
+    "rezumat": "Începând cu 1 ianuarie 2027, cetățenii din Rusia și Belarus nu vor mai putea achiziționa proprietăți imobiliare în Estonia. Noua lege a fost promulgată oficial de președintele țării.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93218/cetatenii-rusi-si-belarusi-nu-vor-putea-achizitiona-proprietati-imobiliare-in-estonia-de-la-1-ianuarie",
+    "imagine": "https://storage.moldova1.md/images/ecdf2d7e-d4ff-406c-b686-f7066fd33c46.jpg",
+    "data": "2026-12-21T17:52:19Z"
+  },
+  {
+    "titlu": "Guvernul a aprobat proiectul de buget pentru anul 2027",
+    "rezumat": "Premierul a anunțat aprobarea bugetului pentru anul 2027 în cadrul unei ședințe de Guvern. Documentul urmează să fie trimis spre dezbatere și adoptare în Parlament.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/economie/sedinta-de-guvern-pentru-aprobarea-bugetului-pe-2027-luca-niculescu-este-echilibrat-si-realist",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/11/Luca-Niculescu-guvern.jpg",
+    "data": "2026-12-21T17:52:19Z"
+  },
+  {
+    "titlu": "Critici la noul buget: împrumuturi mari și reduceri de investiții",
+    "rezumat": "Proiectul de buget pentru anul viitor indică un deficit ridicat și o scădere a fondurilor pentru investiții. Guvernul mizează din nou pe stimularea consumului intern.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/economic/bugetul-pe-2027-noi-imprumuturi-si-taiere-uriasa-la-investitii-revine-miza-pe-consum-676377.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/21/8h3jdCOMEqK_3O.jpg",
+    "data": "2026-12-21T17:52:19Z"
+  },
+  {
+    "titlu": "Zece cărți românești despre societate și provocările noastre comune",
+    "rezumat": "O selecție de lecturi recomandate pentru finalul de an evidențiază trăirile comune ale românilor. Cărțile reflectă unitatea noastră dincolo de aparențele de divizare socială.",
+    "sursa": "PressOne",
+    "regiune": "RO",
+    "link": "https://pressone.ro/10-carti-romanesti-care-ne-arata-ca-traim-cu-totii-in-acelasi-zgomot-oricat-de-divizati-am-avea-impresia-ca-suntem",
+    "imagine": "https://img.pressone.ro/3ipP3bMemblbb8ERcmvStbj24t8=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F18105609%2FSite-Covers-1.png",
+    "data": "2026-12-21T17:52:19Z"
+  },
+  {
+    "titlu": "Un medic urgentist a aruncat jucăriile cu gel din casă",
+    "rezumat": "Un medic tată a renunțat la jucăriile de tip squishy ale copiilor săi după ce a tratat o pacientă minoră. Fecioara suferise arsuri grave pe chip din cauza unei astfel de jucării.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/er-doctor-squishies-toy-burns-kids-safety-2026-12",
+    "imagine": "https://i.insider.com/6b295e86d127bc0570cee1f5?width=1200&format=jpeg",
+    "data": "2026-12-21T17:52:19Z"
+  },
+  {
+    "titlu": "Moș Crăciun a sosit la Câmpia Turzii cu un avion F-16",
+    "rezumat": "Ministerul Apărării a marcat sărbătorile printr-o surpriză inedită pentru copii la Baza 71 Aeriană. Moș Crăciun a înlocuit sania cu reni și a aterizat la bordul unei aeronave militare.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/mapn/mos-craciun-aterizat-campia-turzii-avion-lupta-2055005",
+    "imagine": "https://s2.ziareromania.ro/?mmid=23ccc56b434406af82",
+    "data": "2026-12-21T17:52:19Z"
+  },
+  {
+    "titlu": "Astronomii s-ar putea apropia de descoperirea primelor stele din Univers",
+    "rezumat": "Primele etape ale Universului au fost dominate de hidrogen, heliu și urme de litiu, fără elemente grele. În prezent, cercetătorii speră să surprindă primele stele formate în cosmos.",
+    "sursa": "Știință & Tehnică",
+    "regiune": "RO",
+    "link": "https://stiintasitehnica.com/am-putea-fi-martorii-descoperirii-primelor-stele-din-univers",
+    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/image-1-1152x648-1797870471.jpeg",
+    "data": "2026-12-21T17:52:19Z"
+  },
+  {
     "titlu": "Date personale ale clienților IKEA, compromise printr-un furnizor extern",
     "rezumat": "IKEA a anunțat o scurgere de date care a afectat numele și adresele de e-mail ale clienților. Incidentul a avut loc prin intermediul unui furnizor terț și a vizat recenziile online postate până în anul 2024.",
     "sursa": "Euronews Business",
@@ -6235,68 +6298,5 @@
     "link": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216",
     "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Social.jpg",
     "data": "2026-12-21T07:32:33Z"
-  },
-  {
-    "titlu": "Atacuri cu drone în regiunea rusă Stavropol",
-    "rezumat": "Zona industrială din Nevinnomîssk a fost vizată de un atac cu drone în cursul nopții. Autoritățile locale au raportat doborârea mai multor aparate și au cerut populației prudență.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93151/ucraina-a-atacat-din-nou-zona-industriala-din-nevinnomissk-drone-au-ajuns-si-in-osetia-de-nord",
-    "imagine": "https://storage.moldova1.md/images/354f35e2-3b7b-4794-8d18-d68022b09cd8.jpg",
-    "data": "2026-12-21T07:32:33Z"
-  },
-  {
-    "titlu": "Primăria Chișinău extinde ajutorul financiar pentru sezonul rece",
-    "rezumat": "Primarul Ion Ceban a anunțat extinderea listei beneficiarilor pentru ajutorul de 1.500 de lei. Noile categorii includ mame singure cu doi copii, familii numeroase și tineri specialiști.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/video-ion-ceban-lista-persoanelor-care-pot-primi-ajutorul-de-1-500-de-lei-pentru-iarna-extinsa-la-chisinau",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/02/ion-ceban.jpg",
-    "data": "2026-12-21T07:32:33Z"
-  },
-  {
-    "titlu": "Zelenski îl invită pe Donald Trump la Kiev pentru discuții despre un armistițiu",
-    "rezumat": "Președintele ucrainean Volodimir Zelenski l-a invitat pe omologul său american, Donald Trump, să viziteze Kievul. Liderul de la Kiev consideră că o astfel de vizită l-ar ajuta pe Trump să înțeleagă mai bine situația din Ucraina, în pline discuții despre un eventual armistițiu de sărbători.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/zelenski-l-a-invitat-pe-trump-la-kiev-in-contextul-discutiilor-despre-un-armistitiu-de-sarbatori",
-    "imagine": "https://realitatea.md/wp-content/uploads/2025/10/Zelenski-Trump.jpg",
-    "data": "2026-12-21T07:22:29Z"
-  },
-  {
-    "titlu": "„Avengers: Doomsday” stabilește un nou record absolut de încasări la debut",
-    "rezumat": "Filmul produs de Disney și Marvel a obținut 365 de milioane de dolari în cinematografele din America de Nord în primul weekend. Acesta reprezintă cel mai profitabil debut din istoria box-office-ului american, depășind precedentul record stabilit de o altă producție Marvel.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/entertainment/box-office-avengers-doomsday-a-doborat-recordurile-la-lansare-cu-incasari-de-365-de-milioane-de-dolari-dune-3-a-debutat-cu-venituri-de-78-de-milioane-de-dolari-video-1922401421132026120923073946",
-    "imagine": "https://i0.1616.ro/media/2/2701/33647/23073946/1/avengers-doomsday-1-1.jpg?width=640",
-    "data": "2026-12-21T07:22:29Z"
-  },
-  {
-    "titlu": "Unde vor să călătorească moldovenii în vacanța de iarnă: de la târguri europene la plaje exotice",
-    "rezumat": "Pe măsură ce se apropie sărbătorile de iarnă, mulți cetățeni caută destinații pentru vacanță. Agențiile de turism oferă pachete variate, preferințele fiind îndreptate spre târgurile de Crăciun din Europa, stațiunile montane sau destinațiile cu soare.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93146/targurile-de-craciun-din-europa-statiuni-montane-si-plaje-insorite-printre-preferintele-unor-moldoveni-in-vacanta-de-iarna",
-    "imagine": "https://storage.moldova1.md/images/bf47f20d-841b-40ab-90c6-3d6fca710594.jpg",
-    "data": "2026-12-21T07:22:29Z"
-  },
-  {
-    "titlu": "Proiectul bugetului pentru 2027: Deficit de 5,3% din PIB și o creștere economică de 1,9%",
-    "rezumat": "Ministerul Finanțelor a făcut public proiectul bugetului de stat pentru anul 2027. Documentul estimează o creștere economică de 1,9%, un deficit bugetar de 5,3% din PIB și o scădere a inflației până la 3,7% la sfârșitul anului viitor.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/stirile-zilei/bugetul-pentru-2027-a-fost-publicat-ministerul-finantelor-crestere-economica-estimata-la-1-9-si-deficit-de-5-3-din-pib-23863696",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/01/8101610-mediafax_foto-alexandru_dobre-scaled-e1772804640871.jpg",
-    "data": "2026-12-21T07:22:29Z"
-  },
-  {
-    "titlu": "Poluare severă în București și Ilfov: Aer greu de respirat din cauza inversiunii termice",
-    "rezumat": "Calitatea aerului în Capitală și județul Ilfov a atins cote alarmante, două stații de monitorizare înregistrând nivelul maxim. Specialiștii pun această persistență a poluării pe seama fenomenului meteorologic de inversiune termică, frecvent în sezonul rece.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/poluare-in-bucuresti-si-ilfov-doua-statii-de-2580692.html",
-    "imagine": "https://cdn.adh.reperio.news/image-8/820d3ad5-a685-4d9b-bd34-c2179d4479b3/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-21T07:22:29Z"
   }
 ]
