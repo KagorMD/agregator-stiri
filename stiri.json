@@ -1,5 +1,131 @@
 [
   {
+    "titlu": "Companiile din Silicon Valley apelează la astrologi și clarvăzători",
+    "rezumat": "Pe fondul incertitudinii generate de inteligența artificială, companii din Silicon Valley precum OpenAI și Meta apelează la serviciile unor vrăjitoare, astrologi și clarvăzători pentru a găsi soluții.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/silicon-valley-tech-elite-hiring-witches-astrologers-2026-12",
+    "imagine": "https://i.insider.com/6b297627f01f46e4f1d6d668?width=1200&format=jpeg",
+    "data": "2026-12-22T11:42:32Z"
+  },
+  {
+    "titlu": "Fost cercetător Google trage un semnal de alarmă privind IA",
+    "rezumat": "Neel Nanda avertizează că inteligența artificială avansează mult mai repede decât măsurile de siguranță. El a subliniat riscurile potențiale pe baza unor incidente recente legate de modelele OpenAI.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/22/i-didnt-expect-anything-this-dangerous-so-soon-ex-google-ai-researcher-sounds-alarm",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/48/10/1200x675_cmsv2_fd759d77-65ab-5957-9bd3-d4260c8ccf43-10044810.jpg",
+    "data": "2026-12-22T11:42:32Z"
+  },
+  {
+    "titlu": "Refugiații ucraineni părăsesc Polonia și se îndreaptă spre România",
+    "rezumat": "Datele Eurostat arată că peste 10.000 de refugiați ucraineni au plecat din Polonia într-o singură lună. Tendința este alimentată de atitudinea negativă a unor localnici, mulți dintre aceștia alegând România.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/ucrainenii-continua-sa-plece-in-masa-din-polonia-arata-datele-eurostat-numarul-lor-creste-in-romania/33925731.html",
+    "imagine": "https://gdb.rferl.org/FE1A7A03-3409-492F-93D0-9EC98C395B4B.jpg",
+    "data": "2026-12-22T11:42:32Z"
+  },
+  {
+    "titlu": "Economia Greciei, amenințată de îmbătrânirea populației și scăderea forței de muncă",
+    "rezumat": "Banca Greciei estimează că populația cu vârste între 20 și 64 de ani va scădea cu peste 2,2 milioane de persoane până în 2050. Acest declin demografic reprezintă un pericol major pentru economia țării.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/22/ageing-population-and-shrinking-workforce-pose-growing-threat-to-greek-economy",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/51/02/1200x675_cmsv2_7c10a311-8fde-56f3-aa28-22d4f9af4750-10045102.jpg",
+    "data": "2026-12-22T11:42:32Z"
+  },
+  {
+    "titlu": "Avocatul Poporului trage un semnal de alarmă privind confidențialitatea datelor medicale",
+    "rezumat": "Avocatul Poporului cere măsuri suplimentare pentru protecția datelor pacienților, semnalând că în unele policlinici cartelele medicale pot fi ridicate fără verificarea identității. Deși s-au înregistrat progrese, deficiențele persistă.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93264/cartele-medicale-eliberate-tertilor-si-rezultate-divulgate-prin-telefon-avertismentul-avocatului-poporului",
+    "imagine": "https://storage.moldova1.md/images/6f25b789-ea51-481c-9698-8529c127cafb.jpg",
+    "data": "2026-12-22T11:42:32Z"
+  },
+  {
+    "titlu": "Mirel Rădoi, dorit din nou pe banca tehnică la Gaziantep",
+    "rezumat": "După despărțirea de clubul turc Gaziantep, unde a petrecut aproximativ patru luni, antrenorul Mirel Rădoi este din nou în vizorul conducerii. Tehnicianul este deschis unei reveniri, dar numai în anumite condiții.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/anunt-neasteptat-mirel-radoi-este-in-vizorul-conducerii-4675933",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDMl/MkYxMCUyRjI2MzEwMTdfMjYzMTAxN19B/TlRSRU5BTUVOVC1TVEVBVUEtQlVDVVJF/U1RJLUxJR0EtQ0FNUElPTklMT1ItVFVS/VUwtMy0yOF8wN18yMDE1LmpwZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPWY5OTQ5/YTExMDBkMDJhY2NhMGM4OGJkNjk3ZGFjOGI0.thumb.jpg",
+    "data": "2026-12-22T11:42:32Z"
+  },
+  {
+    "titlu": "Pericolul ignorat al spargerilor de locuințe în perioada Sărbătorilor",
+    "rezumat": "Un sondaj arată că peste o treime dintre români subestimează riscul unei efracții în locuință. Poliția Română atrage atenția asupra acestui fenomen, în contextul în care furturile din case rămân o problemă frecventă.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/infractiuni/erori-comise-proprietari-furturi-locuinte-talharii-politia-romana-sondaj-2055129",
+    "imagine": "https://s2.ziareromania.ro/?mmid=7132e56a9c8c8bc314",
+    "data": "2026-12-22T11:42:32Z"
+  },
+  {
+    "titlu": "Scădere de 8% a pieței auto noi din România",
+    "rezumat": "Piața auto din România a înregistrat un declin de 8% în primele 11 luni. În contrast, segmentul mașinilor electrice a marcat o creștere semnificativă de 53%.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/piata-auto-din-romania-in-declin-inmatricularile-de-masini-noi-au-scazut-cu-8-21096936",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/piata-auto-din-romania-in-declin-inmatricularile-de-masini-noi-au-scazut-cu-83-scaled.jpg",
+    "data": "2026-12-22T11:42:32Z"
+  },
+  {
+    "titlu": "CSM respinge raportul Vetting și dispune reevaluarea magistratei Angela Vasilenco",
+    "rezumat": "Consiliul Superior al Magistraturii a respins în unanimitate concluziile raportului Vetting care arătau că judecătoarea Angela Vasilenco nu a trecut evaluarea. Aceasta va fi supusă unei reevaluări externe.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/51d9599722700bf4/raportul-vetting-negativ-in-privinta-magistratei-angela-vasilenco-nu-i-a-convins-pe-membrii-csm-judecatoarea-va-fi-reevaluata-decizia-luata-cu-vot-unanim.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261222131224/56c315376533e53c0b4ee749b01abf0bd243b56a08735b53f72f9cba26666b55.jpg",
+    "data": "2026-12-22T11:42:32Z"
+  },
+  {
+    "titlu": "NATO livrează echipamente anti-dronă pentru a fi amplasate în România",
+    "rezumat": "Alianța Nord-Atlantică trimite în România sisteme moderne de apărare împotriva dronelor. Autoritățile urmează să stabilească termenul la care acestea vor deveni pe deplin operaționale.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/reuters-nato-trimite-echipamente-anti-drona-in-romania-cand-vor-deveni-operationale",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/08/avioane-romania-drone.jpg",
+    "data": "2026-12-22T11:42:32Z"
+  },
+  {
+    "titlu": "Blogger transnistrean anchetat penal, pus să ceară scuze public",
+    "rezumat": "Alexei Ungureanu, reținut în regiunea transnistreană, riscă până la șase ani de închisoare. Acesta a apărut într-o înregistrare video în care îi cere scuze fostului lider separatist Vadim Krasnoselski.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/bloggerul-din-regiunea-transnistreana-alexei-ungureanu-risca-sase-ani-de-inchisoare-si-ii-cere-scuze-lui-krasnoselski",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797939576542-2unf2ltikwm.png",
+    "data": "2026-12-22T11:42:32Z"
+  },
+  {
+    "titlu": "Peste 10.000 de joburi noi pe eJobs în luna decembrie",
+    "rezumat": "Platforma de recrutare eJobs arată că vânzările, serviciile și industria alimentară conduc în topul angajărilor din decembrie. Cei mai căutați candidați sunt reprezentanții de vânzări și lucrătorii comerciali.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/analiza-ejobs-vanzarile-reprezinta-domeniul-cu-cele-mai-multe-joburi-disponibile-in-luna-decembrie-reprezentantii-de-vanzari-lucratorii-comerciali-si-operatori-de-relatii-cu-clientii-cei-mai-cautati-1922403322322026121323078318",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23078318/1/somaj.jpg?width=640",
+    "data": "2026-12-22T11:42:32Z"
+  },
+  {
+    "titlu": "România, pe locul șase în Uniunea Europeană la scumpirea carburanților",
+    "rezumat": "Prețurile combustibililor auto din Uniunea Europeană au crescut în medie cu aproape 20% în luna noiembrie comparativ cu anul precedent. România ocupă o poziție fruntașă în acest clasament al scumpirilor.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/economic/romania-locul-6-in-ue-la-scumpirea-carburantilor-cu-cat-au-crescut-preturile-in-ultimul-an-676450.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F22%2F676450%2Fbenzina-2-e5214e84.png&w=1200&h=630&c=1",
+    "data": "2026-12-22T11:42:32Z"
+  },
+  {
+    "titlu": "Sătenii din Zambia, hărțuiți după ce au dat în judecată o companie chineză",
+    "rezumat": "Comunitățile locale din Zambia care au acționat în instanță o companie minieră chineză au devenit ținta unei campanii de intimidare. Cazul scoate în evidență abuzurile din sectorul resurselor naturale.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/zambian-villagers-took-a-chinese-mining-company-to-court-a-campaign-of-intimidation-followed",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16144423/Image-6-PHOTO-2026-08-11-14-19-24.jpg",
+    "data": "2026-12-22T11:42:32Z"
+  },
+  {
     "titlu": "Eroare amuzantă pe un panou electoral din Ialoveni",
     "rezumat": "Un panou din Ialoveni afișează simultan mesajul „La mulți ani! 2025” și cifrele anului 2027. Imaginea a stârnit reacții pe internet.",
     "sursa": "UNIMEDIA",
@@ -6172,131 +6298,5 @@
     "link": "https://moldova1.md/p/93208/maia-isi-propune-sa-inchida-doua-capitole-de-negociere-cu-ue-in-2027-ce-derogari-va-solicita-r-moldova-pentru-producatorii-autohtoni",
     "imagine": "https://storage.moldova1.md/images/c36f0194-8f88-4684-9774-a38a24dd5c19.jpg",
     "data": "2026-12-21T17:02:42Z"
-  },
-  {
-    "titlu": "Fenomenul „Dunesday” stabilește un record istoric la box office",
-    "rezumat": "O producție cinematografică a generat încasări record de 465 de milioane de dolari în America de Nord. Succesul a survenit în ciuda unor recenzii inițiale nefavorabile.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/muzica-si-filme/fenomenul-dunesday-rescrie-istoria-cinematografiei-debut-record-de-465-de-milioane-de-dolari-in-america-de-nord-in-ciuda-recenziilor-negative-19291839",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/09/avengers-doomsday.jpg",
-    "data": "2026-12-21T17:02:42Z"
-  },
-  {
-    "titlu": "Un melc preistoric în chihlimbar a fost botezat după un solist legendar",
-    "rezumat": "Cercetătorii au descoperit în bucăți de chihlimbar vechi de 99 de milioane de ani o fosilă rară. Creatura a fost numită în cinstea solistului trupei The Prodigy datorită aspectului său neobișnuit.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/melcul-punkist-din-epoca-dinozaurilor-descoperit-intr-un-chihlimbar-vechi-de-99-de-milioane-de-ani-a-fost-botezat-dupa-solistul-trupei-the-prodigy",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/melc.jpg",
-    "data": "2026-12-21T17:02:42Z"
-  },
-  {
-    "titlu": "Accident rutier grav la Turda: O femeie, transportată cu elicopterul",
-    "rezumat": "O șoferiță de 33 de ani a fost rănită grav după ce mașina pe care o conducea s-a răsturnat la ieșirea din Turda. Victima a fost găsită inconștientă și preluată de un elicopter SMURD pentru a fi dusă la spital.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/accident/accident-grav-turda-femeie-masina-rasturnata-elicopter-smurd-21096425",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/colaj-accident-jpg.jpeg",
-    "data": "2026-12-21T16:52:33Z"
-  },
-  {
-    "titlu": "Podul Crimeei, oprit de la o parte din transporturi după atacuri",
-    "rezumat": "Circulația feroviară pe Podul Crimeei a fost puternic restricționată în urma unor noi atacuri ucrainene. Pasagerii care călătoresc între Rusia și peninsulă sunt transferați pe feriboturi.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/4650c84458fca9de/podul-crimeei-grav-afectat-dupa-atacurile-ucrainene-rusia-a-trecut-la-transportul-pasagerilor-cu-feriboturile.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261221181216/c8bac963f95d8a888275884863024663dacfec857b140a2a062808ff070bd785.png",
-    "data": "2026-12-21T16:52:33Z"
-  },
-  {
-    "titlu": "Bărbat din Marea Britanie, condamnat la 24 de ani de închisoare",
-    "rezumat": "Un britanic a primit o condamnare de cel puțin 24 de ani după ce și-a drogat și violat fosta soție. De asemenea, el a invitat și alți bărbați să participe la abuzuri.",
-    "sursa": "CBS News World",
-    "regiune": "INT",
-    "link": "https://www.cbsnews.com/news/uk-philip-young-sentenced-drugging-raping-wife-other-men-abuse",
-    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/21/28d9c494-e292-49dc-9094-b24b8950b886/thumbnail/1200x630/652aa7e5363dffc1be4c321373c93006/gettyimages-2305339001.jpg",
-    "data": "2026-12-21T16:52:33Z"
-  },
-  {
-    "titlu": "Fostul fotbalist Ruslan Screlea vorbește despre viața pe Insulele Feroe",
-    "rezumat": "Ruslan Screlea a povestit despre experiențele sale fotbalistice și viața pe Insulele Feroe. El a rememorat momente inedite din cariera sa și particularitățile fotbalului din regiune.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/ruslan-skrelia-o-zhizni-na-farerah-i-voz",
-    "imagine": "https://moldfootball.com/upfiles/info_line/b4cf016f78a03e08cba5d4402029216d35991785.jpg",
-    "data": "2026-12-21T16:52:33Z"
-  },
-  {
-    "titlu": "Cristina Neagu, inclusă în Hall of Fame-ul Federației Europene de Handbal",
-    "rezumat": "Handbalista Cristina Neagu a fost inclusă în EHF Hall of Fame în cadrul galei de la Katowice. Aceasta este o nouă recunoaștere majoră pentru cariera legendei române.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/handbal/cristina-neagu-a-devenit-a-cincea-romanca-din-istorie-inclusa-in-ehf-hall-of-fame-reactia-legendei.html",
-    "imagine": "https://www.sport.ro/img/2026/12/19/210214/hz67waeweaavxym.jpg?fm=jpg&q=80&fit=crop&crop=1197%2C674%2C0%2C0&w=1280",
-    "data": "2026-12-21T16:52:33Z"
-  },
-  {
-    "titlu": "Fostul premier sârb Milos Vucevic, reținut într-un dosar de corupție",
-    "rezumat": "Nouă persoane, inclusiv fostul premier al Serbiei, au fost reținute sub acuzații de corupție și fraudă. Aceștia sunt bănuiți că ar fi folosit fraudulos fonduri publice în favoarea unor firme private.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/fostul-premier-sarb-arestat-intr-un-dosar-de-coruptie-ar-fi-utilizat-in-mod-fraudulos-fondurile-pe-care-le-administra",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/retinere-.jpg",
-    "data": "2026-12-21T16:52:33Z"
-  },
-  {
-    "titlu": "Interes minim pentru privatizarea combinatului siderurgic din Galați",
-    "rezumat": "O singură ofertă a fost înregistrată pentru cumpărarea combinatului siderurgic din Galați până la termenul-limită. Deși șapte companii cumpăraseră caietul de sarcini, doar una s-a înscris oficial.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/economic/interes-scazut-pentru-cumpararea-combinatului-siderurgic-din-galati-o-singura-oferta-a-fost-depusa-23864025",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/01/combinatul-siderurgic-liberty-galati.jpg",
-    "data": "2026-12-21T16:52:33Z"
-  },
-  {
-    "titlu": "Programul „Masă sănătoasă”, extins de Ministerul Educației pentru anul 2027",
-    "rezumat": "Ministerul Educației a pus în consultare publică proiectul pentru continuarea și extinderea programului „Masă sănătoasă”. Inițiativa va asigura alimente pentru elevi și în unitățile școlare nou incluse.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/educatie/programul-masa-sanatoasa-extins-de-ministerul-educatiei-in-proiectul-pentru-2027-cati-elevi-vor-beneficia-in-plus-de-alimente-4090125",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIxJTJGMzEzOTQ2NV8zMTM5/NDY1X3Njb2FsYS1pbnF1YW0tb2N0YXYt/Z2FuZWEuanBnJnc9MTIwMCZoPTYzMCZ6/Yz0xJmhhc2g9YTVhYzJhZjY2YzlkY2I0ODkyZmFhOTBhMTU1YmJjNTU=.thumb.jpg",
-    "data": "2026-12-21T16:52:33Z"
-  },
-  {
-    "titlu": "Doi urși polari, uciși în Islanda după o operațiune amplă de căutare",
-    "rezumat": "Autoritățile islandeze au decis împușcarea a doi urși polari, considerați a fi o ursoaică și puiul ei. Animalele au fost localizate în urma unei urmăriri cu elicopterul și drone.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/doi-ursi-polari-impuscati-in-islanda-dupa-o-urmarire-de-amploare-cu-elicoptere-dr",
-    "imagine": "https://www.datocms-assets.com/43475/1797863593-ap25287480487944.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-21T16:52:33Z"
-  },
-  {
-    "titlu": "Pericolul speciilor invazive ascunse în produsele din magazinele noastre",
-    "rezumat": "România adăpostește peste 800 de specii străine de plante și animale. O parte dintre acestea pun în pericol sănătatea populației și echilibrul ecosistemelor locale.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/speciile-invazive-de-peste-mari-si-tari-ce-se-2579882.html",
-    "imagine": "https://cdn.adh.reperio.news/image-d/d6043c0b-c75d-414a-b510-7ad7e8a20bb2/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-21T16:42:29Z"
-  },
-  {
-    "titlu": "USR București cere o finanțare corectă pentru Primăria Capitalei",
-    "rezumat": "Filiala bucureșteană a USR solicită modificarea proiectului de buget pe 2027. Formațiunea vrea o formulă predictibilă de finanțare, adaptată serviciilor oferite de municipalitate.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/usr-bucuresti-cere-modificarea-proiectului-de-buget-pe-2027-si-asigurarea-unei-formule-de-finantare-predictibile-pentru-primaria-capitalei-pe-masura-serviciilor-oferite-reactia-vine-dupa-ce-ciucu-a_1007148.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Voiculescu-Vlad.png",
-    "data": "2026-12-21T16:42:29Z"
-  },
-  {
-    "titlu": "Marea Britanie: Bărbat condamnat pe viață pentru abuzuri grave asupra soției",
-    "rezumat": "Un britanic a fost condamnat la închisoare pe viață după ce și-a drogat și violat soția timp de 13 ani. El a recunoscut zeci de capete de acuzare, inclusiv agresiune sexuală.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/21/uk-man-philip-young-jailed-for-life-for-drugging-and-raping-wife-joanne",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/40/37/1200x675_cmsv2_4a72d7a2-46f1-5596-a3dc-da77d0f8d081-10044037.jpg",
-    "data": "2026-12-21T16:42:29Z"
   }
 ]
