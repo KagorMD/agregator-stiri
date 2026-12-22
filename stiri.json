@@ -1,12 +1,93 @@
 [
   {
-    "titlu": "Premierul israelian efectuează prima vizită la Casa Albă",
-    "rezumat": "Noul premier israelian merge în SUA pentru prima întâlnire cu Donald Trump. Democrații americani critică implicarea SUA alături de Israel în atacurile asupra Iranului și cer reducerea sprijinului acordat.",
+    "titlu": "Filantropie cu impact real pentru comunități locale",
+    "rezumat": "Fundația Alwaleed Philanthropies investește în proiecte de lungă durată, de la alimentarea cu apă în Siria, până la sprijinirea femeilor și tinerilor, adaptate la nevoile locale.",
     "sursa": "Euronews",
     "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/22/trump-and-eisenkot-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/45/50/1200x675_cmsv2_9867feba-72a6-51bf-917a-8387fdfb9dda-10044550.jpg",
-    "data": "2026-12-22T07:02:21Z"
+    "link": "https://www.euronews.com/2026/12/22/making-a-difference-saudi-princess-lamia-on-turning-philanthropy-into-real-world-impact",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/69/32/1200x675_cmsv2_9bac1442-7aa8-5fb6-a275-a5d6322238ce-10026932.jpg",
+    "data": "2026-12-22T07:12:08Z"
+  },
+  {
+    "titlu": "Misterul teroriștilor din decembrie 1989: O amenințare fabricată",
+    "rezumat": "După fuga lui Nicolae Ceaușescu, România a trecut prin zile de panică alimentate de prezența unor presupusi trăgători nevăzuți ai vechiului regim.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/37-de-ani-de-la-revolutie-cine-sunt-teroristii-cum-a-fost-fabricat-intre-22-si-29-decembrie-1989-un-dusman-nevazut.html",
+    "imagine": "https://stirileprotv.ro/img/2025/12/15/220000/62599390.jpg?fm=jpg&q=80&fit=crop&crop=4000%2C2250%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-22T07:12:08Z"
+  },
+  {
+    "titlu": "Kim Jong Un cere extinderea arsenalului nuclear",
+    "rezumat": "Liderul nord-coreean a condus o reuniune plenară de patru zile a Comitetului Central al Partidului Muncitorilor, în cadrul căreia a trasat noi obiective militare.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/east-asia/north-korea-kim-nuclear-weapons-b3106816.html",
+    "imagine": "https://static.independent.co.uk/2026/12/16/09/2026-12-12T003856Z_97015236_RC206PAZKDWJ_RTRMADP_3_NORTHKOREA-POLITICS.JPG?trim=0,9,0,9&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-22T07:12:08Z"
+  },
+  {
+    "titlu": "Cum să îți recuperezi facturile neplătite până la finalul anului",
+    "rezumat": "Creanțele neîncasate pot afecta grav bugetul unei companii, iar întârzierea recuperării lor scade șansele de a mai vedea banii înapoi.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/facturi-neplatite-la-31-decembrie-5-pasi-ca-firma-ta-sa-nu-piarda-banii-in-2027",
+    "imagine": "https://bani.md/wp-content/uploads/2026/12/POZA-PRINCIPALA-1070x600-1.jpg",
+    "data": "2026-12-22T07:12:08Z"
+  },
+  {
+    "titlu": "Cât costă întreținerea animalelor de companie în România",
+    "rezumat": "Un buget anual de prevenție poate ajunge la 2.000 de lei, însă controalele veterinare periodice reduc semnificativ riscul unor cheltuieli majore generate de urgențe medicale.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/cat-cheltuiesc-romanii-pentru-animalele-lor-de-companie",
+    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/6/39602/image-39602-760x400-00-65.jpg?v=1797865287",
+    "data": "2026-12-22T07:12:08Z"
+  },
+  {
+    "titlu": "Fostul procuror al Dosarului Revoluției cere asumarea trecutului",
+    "rezumat": "Cătălin Ranco Pițu aduce în discuție aspecte controversate din decembrie 1989, inclusiv circumstanțele morții generalului Vasile Milea și reticența statului român față de adevăr.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/catalin-ranco-pitu-dezvaluiri-dosarul-revolutiei-decembrie-1989-21095674",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2025/08/catalin-ranco-pitu-fostul-sef-al-sectiei-parchetelor-militare.jpg",
+    "data": "2026-12-22T07:12:08Z"
+  },
+  {
+    "titlu": "UE și Marea Britanie amână taxele vamale pentru mașinile electrice",
+    "rezumat": "Aplicarea noilor reguli post-Brexit pentru vehiculele electrice și baterii a fost amânată cu doi ani, evitând astfel introducerea unor tarife de 10%.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/economie/acord-intre-ue-si-marea-britanie-pentru-masinile-electrice-taxele-vamale-de-10-amanate-cu-doi-ani-4090617",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIyJTJGMzEzOTkxOV8zMTM5/OTE5X0dldHR5SW1hZ2VzLTE3MzMyMTMx/MzguanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9ZjhmM2RlZDI4ZDMwNmJkNTI1NWY5YTI3ZDQ1ZmI4MmM=.thumb.jpg",
+    "data": "2026-12-22T07:12:08Z"
+  },
+  {
+    "titlu": "Magia Sărbătorilor a adus bucurie unei familii din Telenești",
+    "rezumat": "O mamă care își crește singură cei patru copii a primit o surpriză emoționantă din partea echipei Jurnal TV și a partenerilor campaniei de Crăciun.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/6821d7b4689b5890/magia-craciunului-a-ajuns-la-banesti-telenesti-echipa-jurnal-tv-a-vizitat-o-mama-care-isi-creste-singura-cei-patru-copii.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026122123124/8c987fb6-a6e7-4f30-b542-0336fda67987.jpg",
+    "data": "2026-12-22T07:12:08Z"
+  },
+  {
+    "titlu": "Fost consilier județean, găsit ascuns în pereții casei",
+    "rezumat": "Un bărbat din Bacău, condamnat la șase ani de închisoare pentru evaziune fiscală și aflat pe lista „Most Wanted”, a fost capturat de polițiști după ce s-a baricadat în locuință.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/fugar/consilier-judetean-bacau-peretii-casei-lista-persoane-cautate-2055061",
+    "imagine": "https://s2.ziareromania.ro/?mmid=7355056b4359892b3c",
+    "data": "2026-12-22T07:12:08Z"
+  },
+  {
+    "titlu": "Piața auto din Europa crește, dar industria se confruntă cu crize",
+    "rezumat": "Înmatriculările din noiembrie au crescut cu 7,3%, însă presiunea exercitată de mașinile electrice și concurența din China pun constructorii europeni în dificultate.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/22/europes-auto-market-grows-industry-in-competitiveness-crisis",
+    "imagine": "https://images.euronews.com/articles/stories/10/01/68/69/1200x675_cmsv2_47bf53da-0a00-5c4b-80f9-53cdd7937695-10016869.jpg",
+    "data": "2026-12-22T07:12:08Z"
   },
   {
     "titlu": "Angajații CNAIR protestează pentru salarii mai mari",
@@ -6217,86 +6298,5 @@
     "link": "https://moldova1.md/p/93184/achitati-in-prima-instanta-condamnati-in-apel-doi-ofiteri-de-investigatie-sanctionati-pentru-luare-de-mita",
     "imagine": "https://storage.moldova1.md/images/a9bfabb1-550b-4cd3-b821-cee40c054f68.jpg",
     "data": "2026-12-21T12:52:32Z"
-  },
-  {
-    "titlu": "Conducerea ANSC este preluată interimar după reținerea șefei instituției",
-    "rezumat": "Agenția Națională pentru Soluționarea Contestațiilor a anunțat că vicepreședintele va asigura interimatul la conducere. Decizia vine în urma reținerii Angelei Munteanu în dosarul de corupție de la Ministerul Apărării.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/bc9878a026c5f875/prima-reactie-a-ansc-dupa-ce-directoarea-angela-munteanu-a-fost-retinuta-in-dosarul-de-coruptie-de-la-aparare-cine-o-va-inlocui.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261221141220/a27cf30a1b360d42fb7131efa82fb03593cba7d6fe84f6c9a2a7eeaee3987cef.jpg",
-    "data": "2026-12-21T12:52:32Z"
-  },
-  {
-    "titlu": "Franța îi cere Israelului să ridice blocada din Fâșia Gaza",
-    "rezumat": "Ministrul de Externe al Franței, Jean-Noel Barrot, solicită Israelului mai multă transparență, diplomație și intensificarea ajutorului umanitar. Apelul vine în contextul continuării ostilităților militare.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b28f37b3126-1797845883.jpg?resize=1920%2C1440",
-    "data": "2026-12-21T12:42:28Z"
-  },
-  {
-    "titlu": "Reguli noi pentru importul de alimente în Republica Moldova din 2027",
-    "rezumat": "Din 8 mai 2027, produsele lactate și alte alimente din state terțe vor fi importate doar de la companii autorizate de Uniunea Europeană. Anunțul a fost făcut de ministrul Agriculturii.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93187/conditii-noi-pentru-importul-alimentelor-in-r-moldova-vor-fi-acceptate-doar-produse-de-la-companii-autorizate-de-ue-din-8-mai-2027",
-    "imagine": "https://storage.moldova1.md/images/907c896d-faa7-491c-9045-d1053300d499.jpg",
-    "data": "2026-12-21T12:42:28Z"
-  },
-  {
-    "titlu": "Programare obligatorie cu semnătură electronică pentru examenele auto",
-    "rezumat": "Candidații la permisul de conducere vor avea nevoie de semnătură electronică pentru programarea online. Noua măsură va intra în vigoare la 1 februarie 2027.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/programarea-la-examenele-auto-exclusiv-cu-semnatura-electronica-din-2027-din-ce-luna-se-aplica-noua-regula---2774647.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/21/1797856357-0b949955-61c4-49dd-928a-99e25f7a9095.webp",
-    "data": "2026-12-21T12:42:28Z"
-  },
-  {
-    "titlu": "Solstițiul de iarnă aduce cea mai scurtă zi din an",
-    "rezumat": "Data de 21 decembrie marchează solstițiul de iarnă și cea mai lungă noapte din emisfera nordică. Începând de săptămâna viitoare, durata zilei va crește treptat.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/21-decembrie-este-cea-mai-scurta-zi-din-an-astazi-este-solstitiul-de-iarna",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797856246289-smylkc4h71i.jpeg",
-    "data": "2026-12-21T12:42:28Z"
-  },
-  {
-    "titlu": "Poliția din Capitală, anchetă după ce mai mulți tineri au urcat pe un tramvai",
-    "rezumat": "Oamenii legii investighează imagini apărute online cu un grup de tineri care s-au urcat pe un tramvai în Sectorul 1. Sesizarea a fost făcută de reprezentanții STB.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/bucuresti/ancheta-politie-tineri-tramvai-2054926",
-    "imagine": "https://s2.ziareromania.ro/?mmid=a74de56b43220983b0",
-    "data": "2026-12-21T12:42:28Z"
-  },
-  {
-    "titlu": "Sorin Grindeanu, despre legea lustrației: Ar fi fost utilă în anii '90",
-    "rezumat": "Liderul PSD, Sorin Grindeanu, susține că nu se opune unei legi a lustrației, deși consideră că aceasta și-ar fi produs efectele în anii '90. Acesta a remarcat că mai sunt puțini oameni cu foste funcții comuniste.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/sorin-grindeanu-despre-o-lege-a-lustratiei-nu-am-nimic-impotriva-e-o-chestiune-care-probabil-ca-si-ar-fi-avut-efectul-mai-mult-in-anii-90-nu-stiu-cat-de-multi-or-mai-fi-1922403521542026121423074987",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23074987/1/screenshot-2025-07-23-130614.jpg?width=640",
-    "data": "2026-12-21T12:42:28Z"
-  },
-  {
-    "titlu": "SUA recunosc dificultățile în soluționarea conflictului cu Iranul",
-    "rezumat": "Oficialul american Marco Rubio declară că SUA nu sunt mai aproape de o rezolvare a conflictului. Traficul prin Strâmtoarea Ormuz rămâne la un nivel redus față de perioada de dinainte de criză.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/rubio-no-closer-resolving-iran-war-tankers-burn-122126",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/Marco-Rubio-121026.jpg",
-    "data": "2026-12-21T12:42:28Z"
-  },
-  {
-    "titlu": "Principalele piețe externe pentru produsele agricole din Republica Moldova",
-    "rezumat": "Republica Moldova își exportă produsele agricole pe diverse piețe internaționale. Turcia manifestă interes pentru porumb, în timp ce China solicită importuri de cireșe.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/turcii-ne-vor-porumbul-iar-chinezii-ciresele-unde-isi-exporta-moldova-produsele",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/cirese-moldova.jpg",
-    "data": "2026-12-21T12:42:28Z"
   }
 ]
