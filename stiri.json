@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Votul românilor în funcție de nivelul de educație",
+    "rezumat": "Un sondaj recent arată că opțiunile politice ale românilor variază semnificativ în funcție de nivelul de studii. Alegătorii cu studii primare preferă formațiunea AUR, în timp ce absolvenții de facultate susțin în mare parte USR și PNL.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/vot/educatie-aur-conduce-studii-primare-2055072",
+    "imagine": "https://s1.ziareromania.ro/?mmid=cda0856b435c8fd6f0",
+    "data": "2026-12-22T08:13:00Z"
+  },
+  {
+    "titlu": "Anunțul autorităților de la Chișinău privind aderarea la UE",
+    "rezumat": "Oficialul moldovean Cristina Gherasimov a făcut declarații importante despre parcursul european al țării. Aceasta a menționat detalii legate de viitoarea semnare a Tratatului de Aderare la Uniunea Europeană.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/avem-norocul-sa-nu-avem-acces-la-mare-gherasimov-anunta-cand-moldova-ar-putea-semna-tratatul-de-aderare-la-ue",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/cristina-gherasimov.jpg",
+    "data": "2026-12-22T08:13:00Z"
+  },
+  {
+    "titlu": "Mărfuri contrafăcute și țigări confiscate la Giurgiu",
+    "rezumat": "Polițiștii de frontieră din Giurgiu au oprit în trafic produse de contrabandă în valoare de aproape un milion de lei. Au fost descoperite peste 2.300 de articole susceptibile a fi contrafăcute și peste 166.000 de țigarete.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/peste-2-300-produse-susceptibile-contrafacute-peste-166-000-tigarete-descoperite-politistii-frontiera-giurgiu-cadrul-unei-actiuni-blitz-valoarea-totala-estimata-produselor-aproape-milion-lei-foto-1922405122172026120923077485",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23077485/1/1797924701373-51206-s4.jpg?width=640",
+    "data": "2026-12-22T08:13:00Z"
+  },
+  {
+    "titlu": "Maia Sandu îi ia apărarea ministrului Apărării",
+    "rezumat": "Președintele Republicii Moldova a comentat scandalul recent legat de ministrul Anatolie Nosatîi. Totodată, aceasta a infirmat zvonurile privind posibilii înlocuitori la conducerea ministerului.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/unii-oameni-din-sistem-s-au-dovedit-a-fi-niste-corupti-ordinari-maia-sandu-il-apara-pe-anatolie-nosatii-in-scandalul-de-la-bacioi-si-infirma-numele-vehiculate-pentru-sefia-apararii",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x705x2/large/b4d6c1d5bed4e3be39c0b274599b8eff.webp",
+    "data": "2026-12-22T08:13:00Z"
+  },
+  {
+    "titlu": "Ultimatumul Washingtonului pentru statele europene",
+    "rezumat": "Emisarii speciali ai administrației americane cer Europei să încheie urgent un acord de pace cu Rusia. În caz contrar, Ucraina riscă să piardă sprijinul și protecția Statelor Unite.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/extern/ultimatumul-sua-pentru-europa-incheiati-un-acord-cu-putin-sau-ucraina-nu-va-beneficia-de-protectia-americana-676419.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F22%2F676419%2Ftrump-zele-22ed732c.jpg&w=1200&h=630&c=1",
+    "data": "2026-12-22T08:13:00Z"
+  },
+  {
+    "titlu": "Șofer băut și fără permis, condamnare cu executare",
+    "rezumat": "Un bărbat din Chișinău a fost condamnat la peste doi ani de închisoare după ce a fost găsit dormind beat la volan, fără a deține permis. Ulterior, acesta i-a amenințat pe polițiștii care l-au însoțit la secție.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/b8d7a8584f1658cf/un-sofer-de-bmw-gasit-beat-si-dormind-la-volan-cu-motorul-pornit-a-amenintat-politistii-care-l-au-escortat-la-inspectorat-barbatul-care-nu-are-permis-a-fost-condamnat.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261222091244/ed1250fb87ae55db0bf8d9e7c9c7cfba810cf4c91a9e02108b409604de5feaa9.png",
+    "data": "2026-12-22T08:13:00Z"
+  },
+  {
+    "titlu": "Ghidul fenomenelor astronomice programate pentru 2027",
+    "rezumat": "Anul 2027 va aduce numeroase spectacole pe cer, de la o eclipsă totală de Soare până la ploi de meteoriți. Specialiștii oferă recomandări pentru observarea constelațiilor și crearea propriului instrument astronomic.",
+    "sursa": "New Scientist",
+    "regiune": "INT",
+    "link": "https://www.newscientist.com/article/2595511-how-to-make-star-wheel-your-guide-stargazing-2027",
+    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/New_Scientist_Stargazing_Northern_Hemisphere_chart_f2f96b.png",
+    "data": "2026-12-22T08:13:00Z"
+  },
+  {
+    "titlu": "Moș Crăciun a aterizat cu un avion F-16 în Baza Câmpia Turzii",
+    "rezumat": "Copiii prezenți la Baza 71 Aeriană Câmpia Turzii au avut parte de o surpriză neobișnuită. Moș Crăciun a sos la întâlnirea cu ei la bordul unei aeronave militare de luptă F-16.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/tehnologie-militara/video-mos-craciun-a-ajuns-la-baza-71-aeriana-de-la-campia-turzii-la-bordul-unui-avion-de-lupta-f-16-19291864",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/mos-craciun-avion-lupta-f16-sarbatori.jpg",
+    "data": "2026-12-22T08:13:00Z"
+  },
+  {
+    "titlu": "Recomandarea Băncii Centrale Europene privind numerarul",
+    "rezumat": "Un oficial al BCE le sugerează cetățenilor să păstreze o rezervă de bani cash acasă. Măsura este recomandată din cauza riscului tot mai mare de întrerupere a serviciilor bancare digitale.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/bani-cash-pentru-situatii-de-urgenta-o-oficiala-a-bce-avertizeaza-ca-serviciile-bancare-ar-putea-fi-intrerupte-mai-des",
+    "imagine": "https://bani.md/wp-content/uploads/2026/06/euro.jpg",
+    "data": "2026-12-22T08:13:00Z"
+  },
+  {
+    "titlu": "Șofer fără permis, trimis după gratii pentru doi ani",
+    "rezumat": "Un conducător auto a primit o condamnare de doi ani și două luni de închisoare. El a fost surprins beat la volan și a avut un comportament agresiv față de oamenii legii.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/5643d69e7bb23931/sofer-beat-retinut-in-timp-ce-dormea-la-volan-urcat-pe-bordura-va-petrece-urmatorii-doi-ani-dupa-gratii.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026122210124/3a52fab4-da64-4e6f-b300-4632904da1ab.jpg",
+    "data": "2026-12-22T08:13:00Z"
+  },
+  {
+    "titlu": "Urși polari uciși în Islanda după ce au ajuns pe coastă",
+    "rezumat": "Apariția rară a unor urși polari în zonele locuite din Islanda a pus autoritățile în alertă. Locuitorii au fost sfătuiți să rămână în locuințe pentru propria siguranță.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/iceland-polar-bears-killed-shot-police-b3106851.html",
+    "imagine": "https://static.independent.co.uk/2026/11/18/13/50/iStock-169938294.jpg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-22T08:13:00Z"
+  },
+  {
+    "titlu": "37 de ani de la izbucnirea Revoluției din 1989",
+    "rezumat": "România marchează aniversarea momentului în care a căzut regimul comunist, la 22 decembrie 1989. O zi marcată de sacrificii majore pentru recâștigarea libertății și a democrației.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/istorie/22-decembrie-1989-prima-zi-de-libertate-37-de-ani-de-cand-romanii-au-strigat-am-invins-23864200",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/img_20241110_183704.jpg",
+    "data": "2026-12-22T08:13:00Z"
+  },
+  {
     "titlu": "Un nou mecanism explică flexibilitatea pe termen lung a creierului",
     "rezumat": "Cercetătorii au descoperit un mecanism inovator prin care creierul reușește să învețe pe perioade îndelungate. Această descoperire depășește celebra teorie conform căreia neuronii care se activează împreună se și conectează.",
     "sursa": "Quanta Magazine",
@@ -6190,113 +6298,5 @@
     "link": "https://deschide.md/video-o-filiera-de-migratie-ilegala-destructurata-la-prut-un-moldovean-si-trei-nepalezi-retinuti-de-politia-de-frontiera",
     "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797859994748-5v6wevgeu18.jpg",
     "data": "2026-12-21T13:42:08Z"
-  },
-  {
-    "titlu": "Guvernul de la Chișinău ripostează la acuzițiile Moscovei",
-    "rezumat": "Executivul moldovean califică drept „sperietori” declarațiile oficialilor ruși privind parcursul european al țării. Chișinăul denunță constant tentativele de intimidare și provocările venite din Rusia.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93188/-sperietori-de-la-moscova--guvernul-reactioneaza-la-declaratiile-potrivit-carora-r-moldova-ar-fi-urmatoarea-tinta-a-rusiei",
-    "imagine": "https://storage.moldova1.md/images/70c512fc-ec36-4597-80cd-13bd66d54125.jpg",
-    "data": "2026-12-21T13:42:08Z"
-  },
-  {
-    "titlu": "Remus Guțea este aproape de un transfer important",
-    "rezumat": "Atacantul Remus Guțea de la FC Voluntari se pregătește pentru o schimbare de echipă. Impresarul jucătorului a confirmat existența unor discuții avansate privind viitoarea sa destinație.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/se-vinde-remus-gutea-destinatie-neasteptata-si-suma-record-de-transfer-pot-confirma.html",
-    "imagine": "https://www.sport.ro/img/2026/12/21/125904/remus-gutea.jpg?fm=jpg&q=80&fit=crop&crop=5519%2C3101%2C0%2C113&w=1280",
-    "data": "2026-12-21T13:42:08Z"
-  },
-  {
-    "titlu": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
-    "rezumat": "Scientists have discovered a previously unknown genetic cause of diabetes in babies lurking within an overlooked region of human DNA. Mutations in two genes that do not produce proteins were found to disrupt around 800 o...",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/biological-dna-structure-with-gene-mutation.webp",
-    "data": "2026-12-21T13:32:39Z"
-  },
-  {
-    "titlu": "Ghid al pacientului cu ficat gras metabolic (MASLD), realizat de CNAS/ Identificarea precoce a persoanelor cu risc previne apariţia complicaţiilor/ Care sunt serviciile medicale decontate prin sistemul de asigurări sociale de sănătate",
-    "rezumat": "Casa Naţională de Asigurări de Sănătate (CNAS) publică, în seria ”Ghidul pacientului”, un material informativ dedicat bolii hepatice steatotice asociate disfuncţiei metabolice (MASLD), cunoscută şi sub denumirea de ficat...",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/ghid-pacientului-ficat-gras-metabolic-masld-realizat-cnas-identificarea-precoce-persoanelor-risc-previne-aparitia-complicatiilor-serviciile-medicale-decontate-sistemul-asigurari-sociale-sanatate-1922402621362026121523075097",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23075097/1/ficat.png?width=640",
-    "data": "2026-12-21T13:32:39Z"
-  },
-  {
-    "titlu": "Strategie contra inundaţiilor - Ploi artificiale deasupra mării pentru a limita precipitațiile de pe uscat, în Indonezia - Economica.net",
-    "rezumat": "Mai multe operaţiuni de însămânţare a norilor sunt în curs de desfăşurare luni deasupra insulelor Sumatra şi Java cu scopul de a direcţiona precipitaţiile de pe uscat către mare şi de a atenua astfel inundaţiile, care au...",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/strategie-contra-inundatiilor-ploi-artificiale-deasupra-marii-pentru-a-limita-precipitatiile-de-pe-uscat-in-indonezia_1007090.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/08/jakarta-el-pais-albert-garcia-4354.jpg",
-    "data": "2026-12-21T13:32:39Z"
-  },
-  {
-    "titlu": "Bucureștiul pregătește o nouă centrală pentru căldură și electricitate. Investiția de la CET Progresu avansează",
-    "rezumat": "Sistemul de termoficare al Bucureștiului ar putea beneficia de o nouă capacitate de producere a energiei termice și electrice, printr-un proiect pregătit la CET Progresu. Electrocentrale București (ELCEN) a anunțat luni,...",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/interne/bucuresti-centrala-caldura-electricitate-2054951",
-    "imagine": "https://s2.ziareromania.ro/?mmid=4a55e56b432e87ae4c",
-    "data": "2026-12-21T13:32:39Z"
-  },
-  {
-    "titlu": "Forța banilor străini în Moldova. Mai puțin de 3.000 de companii rulează echivalentul a 45% din PIB",
-    "rezumat": "Întreprinderile cu capital străin și mixt moldo-străin au realizat în anul 2025 o cifră de afaceri cumulată de 159,6 miliarde de lei, echivalentul a 45,1% din Produsul Intern Brut al Republicii Moldova, potrivit calculel...",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/forta-banilor-straini-in-moldova-mai-putin-de-3-000-de-companii-ruleaza-echivalentul-a-45-din-pib",
-    "imagine": "https://bani.md/wp-content/uploads/2026/04/leu_.jpg",
-    "data": "2026-12-21T13:32:39Z"
-  },
-  {
-    "titlu": "Anthropic stock set to slip on first day in the Nasdaq 100",
-    "rezumat": "Premarket trading shows the AI company's stock down close to 2% as index funds prepare to buy, while other AI-linked stocks rise",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/anthropic-stock-slips-first-day-nasdaq-100-index-122126",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/anthropic-ipo-dario-amodei-122126.jpg",
-    "data": "2026-12-21T13:32:39Z"
-  },
-  {
-    "titlu": "Rezultat record pentru „Să fii Moș Crăciun e Simplu!” Peste 500.000 de lei adunați în 9 ore cu sprijinul a peste 30 de persoane publice",
-    "rezumat": "Spiritul sărbătorilor s-a simțit din plin, pe 19 decembrie, la magazinul Kaufland din sectorul Botanica al Capitalei, unde sute de oameni au ales să transforme o zi obișnuită de cumpărături într-un gest de solidaritate. ...",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/rezultat-record-pentru-sa-fii-mos-craciun-e-simplu-peste-500-000-de-lei-adunati-in-9-ore-cu-sprijinul-a-peste-30-de-persoane-publice",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/kaufland-campanie.jpg",
-    "data": "2026-12-21T13:32:39Z"
-  },
-  {
-    "titlu": "Samsung anunță „The First Look 2027” printr-un video teaser",
-    "rezumat": "Samsung dezvăluie primele indicii despre televizoarele din 2027, înainte de CES. O nouă generație de Smart TV cu inteligență artificială se pregătește de debut.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/samsung-anunta-the-first-look-2027-printr-un-video-teaser",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/The-First-Look.jpg",
-    "data": "2026-12-21T13:32:39Z"
-  },
-  {
-    "titlu": "Avertismentul Consiliului Fiscal privind bugetul pe 2027: Deficitul de 5,3% din PIB, necesar, dar greu de atins",
-    "rezumat": "Consiliul Fiscal (CF) a transmis că ținta de deficit de 5,3% din PIB pentru 2027 este necesară, dar greu de atins. Instituția a emis, luni, o opinie preliminară despre proiectul legii bugetului de stat. Veniturile nu con...",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/economie/avertismentul-consiliului-fiscal-privind-bugetul-pe-2027-deficitul-de-53-din-pib-necesar-dar-greu-de-atins-4089789",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjMl/MkYwNyUyRjI2JTJGMTc3MTMzN18xNzcx/MzM3X2JhbmktcHJvY2VudGUtcHJvZmlt/ZWRpYS5qcGcmdz0xMjAwJmg9NjMwJnpj/PTEmaGFzaD0zNmRhNWM3ZmVlOGQ5YmRlMjM3MmUwMTJiNTIwNGE3Ng==.thumb.jpg",
-    "data": "2026-12-21T13:32:39Z"
-  },
-  {
-    "titlu": "Zalujnîi și-a dat demisia din funcția de ambasador al Ucrainei la Londra. Decizia finală îi revine lui Zelenski",
-    "rezumat": "Fostul comandant-șef al Forțelor Armate ale Ucrainei, generalul Valeri Zalujnîi, și-a depus demisia din funcția de ambasador al țării sale în Regatul Unit. Ministrul ucrainean de Externe, Andrii Sybiha, a confirmat luni,...",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93194/zalujnii-si-a-dat-demisia-din-functia-de-ambasador-al-ucrainei-la-londra-decizia-finala-ii-revine-lui-zelenski",
-    "imagine": "https://storage.moldova1.md/images/35e3adaa-e4f2-4db3-95b6-2340dc554e60.jpg",
-    "data": "2026-12-21T13:32:39Z"
   }
 ]
