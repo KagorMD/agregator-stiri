@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Bătrân de 65 de ani reținut pentru tâlhărie în Capitală",
+    "rezumat": "Un bărbat de 65 de ani a fost reținut după ce ar fi furat geanta unei tinere, care conținea 8.000 de lei. În urma perchezițiilor, polițiștii au găsit la domiciliul acestuia droguri, dispozitive de consum și alte cinci persoane în stare de ebrietate.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/03a5354fea75f882/video-jos-la-pamant-un-barbat-de-65-de-ani-incatusat-dupa-ce-ar-fi-furat-geanta-unei-tinere-cu-8-000-de-lei-ce-au-gasit-politistii-la-el-acasa.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261222111240/763b4d66932a10d59eaa44024b669627e5e1b3b1c966b8da0f237b869a06db57.png",
+    "data": "2026-12-22T10:02:14Z"
+  },
+  {
+    "titlu": "Nou concurent pentru Daniel Bîrligea la Frosinone",
+    "rezumat": "Atacantul român Daniel Bîrligea va avea un nou rival pe post la echipa italiană Frosinone. Clubul a ajuns la un acord pentru transferul suedezului Paulos Abraham de la formația Hammarby.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/italia/concurenta-noua-pentru-daniel-birligea-frosinone-plateste-4-milioane-de-euro-pentru-un-atacant-de-top.html",
+    "imagine": "https://www.sport.ro/img/2026/11/28/155602/birligea.jpg?fm=jpg&q=80&fit=crop&crop=4096%2C2304%2C0%2C85&w=1280",
+    "data": "2026-12-22T10:02:14Z"
+  },
+  {
+    "titlu": "Trafic îngreunat și drumuri blocate în vestul României",
+    "rezumat": "Șoselele din vestul țării sunt aglomerate pe sensul de intrare din cauza românilor care se întorc acasă de sărbători. Autoritățile au mobilizat echipaje suplimentare pentru a fluidiza traficul pe autostradă.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/trafic/politia-de-frontiera-aglomeratie-sosele-drumuri-sarbatori-iarna-2026-2055104",
+    "imagine": "https://s1.ziareromania.ro/?mmid=f014e56b420884f7ce",
+    "data": "2026-12-22T10:02:14Z"
+  },
+  {
+    "titlu": "Comerțul cu animale exotice din Guyana intră în declin",
+    "rezumat": "Industria capturării și exportului de animale exotice din Guyana se confruntă cu o scădere semnificativă a numărului de exemplare disponibile. Această piață veche de generații atrage tot mai multe controverse și o vigilență sporită din partea autorităților.",
+    "sursa": "Inside Climate News",
+    "regiune": "INT",
+    "link": "https://insideclimatenews.org/news/22122026/exotic-wildlife-trade-from-guyana",
+    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/10b.jpg",
+    "data": "2026-12-22T10:02:14Z"
+  },
+  {
+    "titlu": "Dezvoltator indie abandonat jocul după o clonare AI",
+    "rezumat": "Un programator independent a decis să renunțe la crearea de jocuri video, frustrat că munca sa de cinci ani a fost copiată complet de ChatGPT în doar 20 de minute.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/jocuri/un-dezvoltator-independent-paraseste-industria-jocurilor-video-dupa-ce-munca-sa-de-cinci-ani-a-fost-clonata-in-20-de-minute-cu-chatgpt-19291867",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/joc-curse-auto-arcade-steam-grafica-retro.jpg",
+    "data": "2026-12-22T10:02:14Z"
+  },
+  {
+    "titlu": "Zelenski avertizează asupra unor noi atacuri rusești",
+    "rezumat": "Președintele ucrainean Volodimir Zelenski a anunțat că serviciile secrete indică pregătirea unor noi atacuri cu rachete din partea Rusiei. El a îndemnat cetățenii să respecte cu strictețe alertele aeriene și măsurile de siguranță.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93253/zelenski-avertizeaza-ca-rusia-pregateste-noi-atacuri-cu-rachete-inainte-de-craciun",
+    "imagine": "https://storage.moldova1.md/images/25ef0ca0-2478-499d-8f7d-c9751fd6d5ba.jpg",
+    "data": "2026-12-22T10:02:14Z"
+  },
+  {
+    "titlu": "Băncile din Republica Moldova finanțează consumul, nu producția",
+    "rezumat": "Portofoliul de credite bancare din Republica Moldova a ajuns la 125,2 miliarde de lei la sfârșitul lunii noiembrie 2026. Peste 75% din această sumă este concentrată la doar trei instituții financiare mari, care susțin cu precădere achiziția de apartamente și consumul.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/bancile-finanteaza-apartamente-si-consum-nu-productie-radiografia-celor-125-de-miliarde-de-lei",
+    "imagine": "https://bani.md/wp-content/uploads/2026/11/credite.jpg",
+    "data": "2026-12-22T10:02:14Z"
+  },
+  {
+    "titlu": "Compania finlandeză Jolla lansează o tabletă inovatoare",
+    "rezumat": "Producătorul finlandez Jolla a anunțat lansarea tabletei SmartPad, care rulează sistemul de operare Sailfish OS și include un ecran secundar cu cerneală electronică. Dispozitivul va fi fabricat în Europa și va ajunge pe piață dacă va atinge ținta de precomenzi.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1060807/a-european-tablet-with-an-optional-e-ink-rear-screen",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/FnhKE0QgpW9RUrEDiZkH2nj3ByI.avif?quality=90&strip=all&crop=0,3.4613147178592,100,93.077370564282",
+    "data": "2026-12-22T10:02:14Z"
+  },
+  {
+    "titlu": "Jurnalistă PressOne, amenințată de Poliție să-și dezvăluie sursele",
+    "rezumat": "Poliția Capitalei i-a cerut unei jurnaliste de la PressOne să predea toate datele despre femeile care au reclamat abuzuri din partea unui psiholog. În caz de refuz, aceasta riscă un dosar penal pentru nedenunțarea unor presupuse infracțiuni.",
+    "sursa": "PressOne",
+    "regiune": "RO",
+    "link": "https://pressone.ro/jurnalista-pressone-care-a-scris-despre-ion-duvac-amenintata-de-politie-cu-dosar-penal-daca-nu-isi-dezvaluie-sursele",
+    "imagine": "https://img.pressone.ro/LB8zGSglW5K6oDtc_ldWBliXBX8=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F22110656%2Fcolaj-pressone-v2.jpg",
+    "data": "2026-12-22T10:02:14Z"
+  },
+  {
+    "titlu": "BCE recomandă cetățenilor să păstreze numerar în locuințe",
+    "rezumat": "În contextul dublării atacurilor cibernetice în anul 2026, Banca Centrală Europeană le sugerează cetățenilor să aibă rezerve de numerar acasă pentru a face față unor eventuale crize ale sistemelor de plată.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/bce-recomanda-europenilor-sa-pastreze-numerar-acasa-dupa-dublarea-atacurilor-cibernetice-in-2026",
+    "imagine": "https://www.ziarulnational.md/getimages/860x581x2/large/6b2a3ed7f3d0a_anneli-tuominen-tw1.webp",
+    "data": "2026-12-22T10:02:14Z"
+  },
+  {
+    "titlu": "Avertisment DNSC privind escrocheriile de sărbători",
+    "rezumat": "Directoratul Național de Securitate Cibernetică atenționează populația cu privire la pericolele ascunse în felicitările digitale și ofertele promoționale de Crăciun. Aceste mesaje pot fi folosite de infractori cibernetici pentru fraude și furt de date.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/mesajele-la-care-romanii-trebuie-sa-fie-atenti-in-perioada-sarbatorilor-avertismentul-transmis-de-dnsc.html",
+    "imagine": "https://stirileprotv.ro/img/2026/10/30/055811/hacker.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C561%2C0%2C104&watermark=og&w=1280",
+    "data": "2026-12-22T10:02:14Z"
+  },
+  {
     "titlu": "Cosmin Dobran, numit ambasador al Uniunii Europene în Serbia",
     "rezumat": "Diplomatul român Cosmin Dobran a fost desemnat ambasador al Uniunii Europene în Serbia. Decizia a fost luată de Kaja Kallas și a fost salutată oficial de Ministerul Afacerilor Externe de la București.",
     "sursa": "Gândul",
@@ -6199,104 +6298,5 @@
     "link": "https://www.digisport.ro/fotbal/a-ajuns-la-terapie-intensiva-in-stare-critica-dupa-ce-s-a-lovit-la-cap-la-un-antrenament-4674731",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyMSUyRjMxMzkxMjJfMzEzOTEyMl9w/cm9maW1lZGlhLTExNjEyNDg0MDcuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/YTVkNGY1NmUxMzQ1ZGRkODk2MjMyM2E4ZTU5NDkxODQ=.thumb.jpg",
     "data": "2026-12-21T15:12:28Z"
-  },
-  {
-    "titlu": "Popeyes deschide mâine un restaurant nou în București, al treilea inaugurat în acest an în Capitală - Economica.net",
-    "rezumat": "Popeyes anunță că inaugurează mâine al nouălea restaurant din București, în cadrul complexului comercial Sun Plaza, ajungând astfel la 33 de unități în 19 localități din România. Este a treia deschidere de anul acesta a ...",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/popeyes-deschide-maine-un-restaurant-nou-in-bucuresti-al-treilea-inaugurat-in-acest-an-in-capitala_1007125.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/Popeyes-web-52-of-187.jpg",
-    "data": "2026-12-21T15:12:28Z"
-  },
-  {
-    "titlu": "Într-o săptămână, ambulanța a fost chemată la 8 pacienți cu hipotermie și 3 cu degerături",
-    "rezumat": "Timp de o săptămână, medicii de pe ambulanță au acordat ajutor la 8 pacienți cu hipotermie și 3 cu degerături. În perioada 14-20 decembrie, la urgență au parvenit 16327 de solicitări, inclusiv la 2488 copii. Din numărul ...",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/intr-o-saptamana-ambulanta-a-fost-chemata-la-8-pacienti-cu-hipotermie-si-3-cu-degeraturi",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/ambulanta.jpeg",
-    "data": "2026-12-21T15:12:28Z"
-  },
-  {
-    "titlu": "IKEA și Flanco, vizate de atacuri cibernetice: ce date ale clienților au ajuns în pericol",
-    "rezumat": "Gigantul suedez al mobilei IKEA a anunțat luni, 21 decembrie, că datele personale ale unor clienți au fost accesate fără autorizație în urma unui atac cibernetic asupra unuia dintre furnizorii săi de servicii, compania Y...",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/ikea-si-flanco-vizate-de-atacuri-cibernetice-ce-2580882.html",
-    "imagine": "https://cdn.adh.reperio.news/image-2/2000efc9-98f1-4844-9bf9-39a48a96dee7/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-21T15:12:28Z"
-  },
-  {
-    "titlu": "(video) Reguli noi pentru alimentele din magazine, din mai 2027: Ce produse din afara UE nu vor mai putea ajunge pe rafturile din Moldova",
-    "rezumat": "Începând cu 8 mai 2027, produsele alimentare provenite din țări din afara Uniunii Europene – precum lactatele, carnea sau peștele – vor putea fi importate în Republica Moldova doar dacă provin de la companii autorizate s...",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/7c8d259416913a5a/video-reguli-noi-pentru-alimentele-din-magazine-din-mai-2027-ce-produse-din-afara-ue-nu-vor-mai-putea-ajunge-pe-rafturile-din-moldova.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261221161236/002de5945e9e37e286e7dd93a327811519115b9d7a8c905aedd66c5478a22633.png",
-    "data": "2026-12-21T15:12:28Z"
-  },
-  {
-    "titlu": "Companiile europene de apărare își sporesc măsurile de securitate, pe fondul intensificării amenințărilor hibride atribuite Rusiei",
-    "rezumat": "Atacurile cibernetice, actele de sabotaj și presupusele comploturi de asasinare a unor directori din industria de apărare determină tot mai multe companii europene care furnizează echipamente militare Ucrainei să își con...",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93193/companiile-europene-de-aparare-isi-sporesc-masurile-de-securitate-pe-fondul-intensificarii-amenintarilor-hibride-atribuite-rusiei",
-    "imagine": "https://storage.moldova1.md/images/69514b6d-99c4-474b-83e4-c4dba3d4f4a8.jpg",
-    "data": "2026-12-21T15:12:28Z"
-  },
-  {
-    "titlu": "Barza albă prosperă în Europa, în timp ce alte păsări dispar",
-    "rezumat": "În timp ce agricultura industrială a decimat populațiile de păsări din zonele de câmpie, barza albă a reușit să se adapteze la mediul transformat de om. Specia înflorește, spre deosebire de alte păsări emblematice care sunt în pragul dispariției.",
-    "sursa": "Yale Environment 360",
-    "regiune": "INT",
-    "link": "https://e360.yale.edu/features/europe-lapwings-storks-agriculture",
-    "imagine": "https://yale-threesixty.transforms.svdcdn.com/production/White-Storks_Getty-HEADER.jpg?w=1200&q=60&auto=format&fit=max&dm=1797500461&s=78546c2f160270b1e647b3e0fed9e20e",
-    "data": "2026-12-21T15:02:27Z"
-  },
-  {
-    "titlu": "Cine conduce ANSC după arestarea Angelei Munteanu",
-    "rezumat": "Vicepreședintele ANSC, Gheorghe Ghidora, a preluat interimar conducerea instituției. Măsura a fost luată după ce Angela Munteanu a fost plasată în arest la domiciliu.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/cine-exercita-atributiile-de-conducere-ale-ansc-dupa-plasarea-angelei-munteanu-in-arest-la-domiciliu",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/11-1.jpeg",
-    "data": "2026-12-21T15:02:27Z"
-  },
-  {
-    "titlu": "Retragere spectaculoasă pentru Carlos Tevez pe stadionul La Bombonera",
-    "rezumat": "Carlos Tevez și-a luat adio de la fotbal printr-un meci demonstrativ memorabil desfășurat la Buenos Aires. Fostul internațional argentinian a marcat patru goluri în fața unui public numeros.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93195/carlos-tevez-a-facut-show-in-meciul-in-care-a-spus-adio-fotbalului",
-    "imagine": "https://storage.moldova1.md/images/2b7627d1-66ea-4553-b15b-272394c338ee.jpg",
-    "data": "2026-12-21T15:02:27Z"
-  },
-  {
-    "titlu": "Tensiuni diplomatice între India și Pakistan după un incident la graniță",
-    "rezumat": "Relațiile deja precare dintre India și Pakistan s-au deteriorat după ce forțele indiene au ucis un cetățean pakistanez. Ostilitățile s-au extins recent și în mediul digital și sportiv.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/05/2025-05-14T171719Z_64379619_RC2CHEAZV0V3_RTRMADP_3_INDIA-PAKISTAN-1779188541.jpg?resize=1920%2C1440",
-    "data": "2026-12-21T15:02:27Z"
-  },
-  {
-    "titlu": "Cerealcom Dolj a câștigat un litigiu istoric la Londra",
-    "rezumat": "Compania românească Cerealcom Dolj a obținut o victorie definitivă într-un proces arbitral desfășurat la Londra. Litigiul împotriva unui partener din Arabia Saudită viza daune estimate la peste 400 de milioane de dolari.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/cerealcom-dolj-a-castigat-la-londra-litigiul-cu-o-firma-din-arabia-saudita-cel-mai-mare-arbitraj-din-istoria-gafta-si-un-prejudiciu-estimat-la-peste-400-de-milioane-de-dolari-americani-1922405521582026121623075428",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23075428/1/grau.jpg?width=640",
-    "data": "2026-12-21T15:02:27Z"
-  },
-  {
-    "titlu": "Producătorii chinezi de cipuri de memorie vor domina piața în 2027",
-    "rezumat": "Deși China face progrese tehnologice rapide, analiștii avertizează că acestea nu vor rezolva deficitul global de cipuri cauzat de expansiunea inteligenței artificiale. Companiile chineze se pregătesc să devină jucători majori peste trei ani.",
-    "sursa": "IEEE Spectrum",
-    "regiune": "INT",
-    "link": "https://spectrum.ieee.org/chinese-memory-industry",
-    "imagine": "https://spectrum.ieee.org/media-library/image.jpg?id=68908422&width=1200&height=600&coordinates=0%2C366%2C0%2C367",
-    "data": "2026-12-21T15:02:27Z"
   }
 ]
