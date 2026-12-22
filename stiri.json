@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "O haită de zeci de câini a atacat o fermă din Giurgiu",
+    "rezumat": "Autoritățile din două comune giurgiuvene sunt în alertă după ce o haită de aproximativ 40 de câini a atacat o fermă pedagogică. Înainte ca angajații să poată interveni, animalele au sfâșiat patru căprioare și doi cerbi.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/autoritatile-din-doua-comune-din-giurgiu-sunt-in-alerta-dupa-atacul-unei-haite-de-40-de-caini-video.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/22/161708/vlcsnap-2026-12-22-18h17m00s316.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-22T17:23:04Z"
+  },
+  {
+    "titlu": "CFR Cluj ia o decizie financiară riscantă în plină criză a datoriilor",
+    "rezumat": "Deși a fost depunctată cu 11 puncte din cauza problemelor financiare, CFR Cluj a decis să continue lupta juridică. Clubul va achita sume importante pentru a merge mai departe pe această cale.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/cfr-cluj-a-luat-decizia-si-plateste-sute-de-mii-de-euro-ne-pregatim-si-vom-merge-pe-aceasta-cale.html",
+    "imagine": "https://www.sport.ro/img/2026/01/04/081822/varga.jpg?fm=jpg&q=80&fit=crop&crop=1200%2C675%2C0%2C0&w=1280",
+    "data": "2026-12-22T17:23:04Z"
+  },
+  {
+    "titlu": "Ministerul Muncii caută soluții pentru deblocarea angajărilor în asistența socială",
+    "rezumat": "Ministrul Muncii, Florin Manole, a anunțat că instituția încearcă să deblocheze posturile vacante din sistemul de asistență socială. Deficitul sever de personal afectează atât calitatea serviciilor pentru beneficiari, cât și condițiile de muncă ale angajaților.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/florin-manole-ministerul-muncii-incearca-sa-deblocheze-angajarile-in-sistemul-de-asistenta-sociala_1007537.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/florin-manole-ministrul-propus-al-muncii-sunt-bani-pentru-pensii-si-salarii-982973.jpg",
+    "data": "2026-12-22T17:23:04Z"
+  },
+  {
+    "titlu": "O nouă alternativă la AUR promite să rezolve problemele de securitate din Arch Linux",
+    "rezumat": "Utilizatorii sistemului de operare Arch Linux sunt îndrumați să renunțe la AUR în favoarea unei alternative noi, denumită VAUR. Aceasta promite să rezolve cele mai mari vulnerabilități de securitate raportate până acum.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/tech/arch-linux-vaur-aur-alternative-pond-os",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/vaurhero.jpg",
+    "data": "2026-12-22T17:23:04Z"
+  },
+  {
+    "titlu": "Patriarhia Română se pronunță împotriva educației sexuale obligatorii",
+    "rezumat": "Patriarhia Română cere respingerea proiectului legislativ aflat în Senat care prevede introducerea obligatorie a disciplinei Educație pentru sănătate. Biserica își exprimă dezacordul față de includerea acestei materii în trunchiul comun.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/patriarhia-romana-se-opune-educatiei-sexuale-obligatorii-in-scoli-23864478",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2025/10/scoala-liceu-pexels-scaled.jpg",
+    "data": "2026-12-22T17:23:04Z"
+  },
+  {
+    "titlu": "Congresul SUA complică menținerea armistițiului comercial cu China",
+    "rezumat": "Parlamentarii americani au adoptat un pachet masiv de controale la export, considerat cel mai sever din istorie. De cealaltă parte, Beijingul a catalogat aceste măsuri drept o formă de constrângere economică.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328.jpg",
+    "data": "2026-12-22T17:23:04Z"
+  },
+  {
+    "titlu": "Revenirea rujeolei stârnește îngrijorare profundă în România",
+    "rezumat": "Scăderea ratei de vaccinare a dus la o revenire alarmantă a rujeolei în România, unde mii de copii s-au îmbolnăvit și zeci și-au pierdut viața în ultimul deceniu. Situația tragică din țară este privită de experți ca un semnal de alarmă și pentru alte state.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/sanatate/reuters-masura-rujeola-revine-forta-tarile-dezvoltate-romania-prefigureaza-viitor-sumbru-stam-privim-neputinciosi-stinge-spune-mama-unui-copil-grav-bolnav-sua-s-ar-putea-indrepta-spre-traiectorie-1922400822502026121923078825",
+    "imagine": "https://i0.1616.ro/media/2/2701/33588/23078825/1/rujeola-tw.jpg?width=640",
+    "data": "2026-12-22T17:23:04Z"
+  },
+  {
+    "titlu": "Tavan prăbușit într-o școală profesională din Chișinău",
+    "rezumat": "O porțiune din tavanul sălii de festivități de la Școala Profesională nr. 3 din Chișinău s-a desprins în timpul unei repetiții. Două eleve au avut nevoie de îngrijiri medicale în urma incidentului.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/incident-la-o-scoala-profesionala-din-capitala-doua-eleve-au-avut-nevoie-de-asistenta-medicala-dupa-ce-o-bucata-de-tavan-s-a-desprins",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797959299277-5ebvu6fxtsw.webp",
+    "data": "2026-12-22T17:23:04Z"
+  },
+  {
+    "titlu": "Jaf violent în apropierea unui centru comercial din capitală",
+    "rezumat": "Un bărbat de 45 de ani a fost reținut pentru 72 de ore după ce ar fi tâlhărit un cetățean lângă un mall din Chișinău. Suspectul i-a furat victimei telefonul, prejudiciul fiind estimat la peste 18.000 de lei.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/video-jaf-in-apropierea-unui-centru-comercial-din-chisinau-un-barbat-a-ramas-fara-telefon",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/barbat-retinut.jpg",
+    "data": "2026-12-22T17:23:04Z"
+  },
+  {
     "titlu": "Primarul Belgradului, reținut sub suspiciunea de nedeclarare a veniturilor",
     "rezumat": "Aleksandar Šapić a fost reținut preventiv pentru 48 de ore. Acesta este bănuit că ar fi ascuns bunuri și venituri în declarația depusă la Agenția Anticorupție.",
     "sursa": "Realitatea.md",
@@ -6217,86 +6298,5 @@
     "link": "https://unimedia.info/ro/news/75f484db3966599b/au-salvat-alte-vieti-devastati-de-propria-tragedie-parintii-baiatului-moldovean-mort-intr-un-accident-in-ungaria-au-donat-organele-fiului-lor.html",
     "imagine": "https://media.unimedia.info/unimedia/20261222081248/db5cb7c73b2113e35fb2174f8a9b8d30ad8aee8deedec6c59bd05eaa17c96d86.png",
     "data": "2026-12-22T07:22:21Z"
-  },
-  {
-    "titlu": "Polițiști români, contestați după ce și-au parcat mașina într-o stație de autobuz pentru covrigi",
-    "rezumat": "Doi agenți de poliție au stârnit un val de critici în mediul online după ce au fost filmați în timp ce își lăsau mașina într-o stație RATB. Oamenii legii opriseră pentru a-și cumpăra produse de patiserie.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/politisti-luati-la-intrebari-dupa-ce-si-au-parcat-2580974.html",
-    "imagine": "https://cdn.adh.reperio.news/image-c/c30bc630-2f76-4df1-bd77-a750abd17baa/index.gif?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-22T07:22:21Z"
-  },
-  {
-    "titlu": "Filantropie cu impact real pentru comunități locale",
-    "rezumat": "Fundația Alwaleed Philanthropies investește în proiecte de lungă durată, de la alimentarea cu apă în Siria, până la sprijinirea femeilor și tinerilor, adaptate la nevoile locale.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/22/making-a-difference-saudi-princess-lamia-on-turning-philanthropy-into-real-world-impact",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/69/32/1200x675_cmsv2_9bac1442-7aa8-5fb6-a275-a5d6322238ce-10026932.jpg",
-    "data": "2026-12-22T07:12:08Z"
-  },
-  {
-    "titlu": "Misterul teroriștilor din decembrie 1989: O amenințare fabricată",
-    "rezumat": "După fuga lui Nicolae Ceaușescu, România a trecut prin zile de panică alimentate de prezența unor presupusi trăgători nevăzuți ai vechiului regim.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/37-de-ani-de-la-revolutie-cine-sunt-teroristii-cum-a-fost-fabricat-intre-22-si-29-decembrie-1989-un-dusman-nevazut.html",
-    "imagine": "https://stirileprotv.ro/img/2025/12/15/220000/62599390.jpg?fm=jpg&q=80&fit=crop&crop=4000%2C2250%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-22T07:12:08Z"
-  },
-  {
-    "titlu": "Kim Jong Un cere extinderea arsenalului nuclear",
-    "rezumat": "Liderul nord-coreean a condus o reuniune plenară de patru zile a Comitetului Central al Partidului Muncitorilor, în cadrul căreia a trasat noi obiective militare.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/asia/east-asia/north-korea-kim-nuclear-weapons-b3106816.html",
-    "imagine": "https://static.independent.co.uk/2026/12/16/09/2026-12-12T003856Z_97015236_RC206PAZKDWJ_RTRMADP_3_NORTHKOREA-POLITICS.JPG?trim=0,9,0,9&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-22T07:12:08Z"
-  },
-  {
-    "titlu": "Cum să îți recuperezi facturile neplătite până la finalul anului",
-    "rezumat": "Creanțele neîncasate pot afecta grav bugetul unei companii, iar întârzierea recuperării lor scade șansele de a mai vedea banii înapoi.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/facturi-neplatite-la-31-decembrie-5-pasi-ca-firma-ta-sa-nu-piarda-banii-in-2027",
-    "imagine": "https://bani.md/wp-content/uploads/2026/12/POZA-PRINCIPALA-1070x600-1.jpg",
-    "data": "2026-12-22T07:12:08Z"
-  },
-  {
-    "titlu": "Cât costă întreținerea animalelor de companie în România",
-    "rezumat": "Un buget anual de prevenție poate ajunge la 2.000 de lei, însă controalele veterinare periodice reduc semnificativ riscul unor cheltuieli majore generate de urgențe medicale.",
-    "sursa": "Start-up.ro",
-    "regiune": "RO",
-    "link": "https://start-up.ro/cat-cheltuiesc-romanii-pentru-animalele-lor-de-companie",
-    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/6/39602/image-39602-760x400-00-65.jpg?v=1797865287",
-    "data": "2026-12-22T07:12:08Z"
-  },
-  {
-    "titlu": "Fostul procuror al Dosarului Revoluției cere asumarea trecutului",
-    "rezumat": "Cătălin Ranco Pițu aduce în discuție aspecte controversate din decembrie 1989, inclusiv circumstanțele morții generalului Vasile Milea și reticența statului român față de adevăr.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/catalin-ranco-pitu-dezvaluiri-dosarul-revolutiei-decembrie-1989-21095674",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2025/08/catalin-ranco-pitu-fostul-sef-al-sectiei-parchetelor-militare.jpg",
-    "data": "2026-12-22T07:12:08Z"
-  },
-  {
-    "titlu": "UE și Marea Britanie amână taxele vamale pentru mașinile electrice",
-    "rezumat": "Aplicarea noilor reguli post-Brexit pentru vehiculele electrice și baterii a fost amânată cu doi ani, evitând astfel introducerea unor tarife de 10%.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/economie/acord-intre-ue-si-marea-britanie-pentru-masinile-electrice-taxele-vamale-de-10-amanate-cu-doi-ani-4090617",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIyJTJGMzEzOTkxOV8zMTM5/OTE5X0dldHR5SW1hZ2VzLTE3MzMyMTMx/MzguanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9ZjhmM2RlZDI4ZDMwNmJkNTI1NWY5YTI3ZDQ1ZmI4MmM=.thumb.jpg",
-    "data": "2026-12-22T07:12:08Z"
-  },
-  {
-    "titlu": "Magia Sărbătorilor a adus bucurie unei familii din Telenești",
-    "rezumat": "O mamă care își crește singură cei patru copii a primit o surpriză emoționantă din partea echipei Jurnal TV și a partenerilor campaniei de Crăciun.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/6821d7b4689b5890/magia-craciunului-a-ajuns-la-banesti-telenesti-echipa-jurnal-tv-a-vizitat-o-mama-care-isi-creste-singura-cei-patru-copii.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026122123124/8c987fb6-a6e7-4f30-b542-0336fda67987.jpg",
-    "data": "2026-12-22T07:12:08Z"
   }
 ]
