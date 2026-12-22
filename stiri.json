@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Prognoza meteo pentru perioada 23–29 decembrie în Republica Moldova",
+    "rezumat": "Meteorologii anunță o vreme mohorâtă și schimbătoare în Republica Moldova pentru ultima săptămână a anului. Cetățenii au la dispoziție online cele mai noi informații despre evenimente politice, economice și sociale.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/vreme-mohorata-si-schimbatoare-in-moldova-intre-23-si-29-decembrie",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b2ad9199fc13_ComfyUIu935.webp",
+    "data": "2026-12-22T21:22:54Z"
+  },
+  {
+    "titlu": "Guvernul a aprobat bugetul pe 2027; premierul cere votul Parlamentului",
+    "rezumat": "Executivul a finalizat proiectul de buget pentru anul 2027 după integrarea unor amendamente substanțiale. Prim-ministrul își va angaja răspunderea în fața Parlamentului.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/guvernul-a-adoptat-forma-finala-a-bugetului-pentru-2027-premierul-isi-va-angaja-miercuri-raspunderea-in-parlament",
+    "imagine": "https://www.datocms-assets.com/43475/1797870447-guvern-luca.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-22T21:22:54Z"
+  },
+  {
+    "titlu": "Supercupa Italiei: Inter – Lazio, meci decisiv pentru trofeu",
+    "rezumat": "Echipele Inter și Lazio se înfruntă în partida pentru Supercupa Italiei. Formația romană conduce în meci, punând probleme echipei conduse de Cristi Chivu.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/inter-lazio-0-2-acum-digisport-ro-dubla-pentru-isaksen-lovitura-pentru-cristi-chivu-4675783",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyMiUyRjMxNDExMTBfMzE0MTExMF9w/cm9maW1lZGlhLTExNjIwNTMzMTMuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/MzY3MDM1Zjg1ZDdmYTFmNGYwZDk4OWE5YjFlZGRmZGE=.thumb.jpg",
+    "data": "2026-12-22T21:22:54Z"
+  },
+  {
+    "titlu": "Cel puțin 23 de morți în urma unei alunecări de teren în Peru",
+    "rezumat": "O nouă alunecare de teren provocată de fenomenele climatice a dus la decesul a cel puțin 23 de persoane. Tragedia vine la doar câteva zile după un incident similar soldat cu 25 de morți.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/56/09/1200x675_cmsv2_545f4c67-c510-5955-b3b1-fef69309afbc-10045609.jpg",
+    "data": "2026-12-22T21:22:54Z"
+  },
+  {
+    "titlu": "Medicul Horațiu Moldovan atrage atenția asupra riscurilor hipertensiunii arteriale",
+    "rezumat": "Specialiștii avertizează că hipertensiunea arterială este o afecțiune des întâlnită, dar adesea ignorată de populație. Aceasta reprezintă un factor de risc major care poate genera complicații severe pentru sănătate.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/sanatate/medicul-horatiu-moldovan-hipertensiunea-arteriala-e-boala-foarte-frecventa-populatie-reprezinta-factor-risc-major-foarte-frecvent-pacate-hipertensiunea-arteriala-neglijata-pericolele-pot-apara-1922404422002026122223080052",
+    "imagine": "https://i0.1616.ro/media/2/2701/33588/23080052/1/whatsapp-image-2026-12-22-at-20-05-51-1.jpg?width=640",
+    "data": "2026-12-22T21:22:54Z"
+  },
+  {
+    "titlu": "Deșeurile de război din Ucraina pot favoriza superbacteriile",
+    "rezumat": "Cercetătorii avertizează că metalele grele și resturile de muniție din Ucraina pot stimula dezvoltarea bacteriilor rezistente la antibiotice. Expunerea la aceste substanțe modifică comportamentul agenților patogeni, crescând riscurile sanitare.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/deseurile-de-munitie-si-metalele-grele-ar-putea-favoriza-aparitia-bacteriilor-rezistente-la-antibiotice-in-ucraina",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/bacterii.jpg",
+    "data": "2026-12-22T21:22:54Z"
+  },
+  {
     "titlu": "Mihai-Răzvan Ungureanu spune că recuperarea tezaurului de la Moscova este puțin probabilă",
     "rezumat": "Fostul ministru de externe consideră că aurul confiscat de bolșevici s-ar putea să nu mai existe fizic. Totuși, el subliniază importanța recuperării documentelor din arhivele rusești pentru istoria României.",
     "sursa": "Adevărul",
@@ -42,15 +96,6 @@
     "regiune": "MD",
     "link": "https://www.ziarulnational.md/maia-sandu-a-inmanat-distinctii-de-stat-unor-personalitati-si-institutii",
     "imagine": "https://www.ziarulnational.md/getimages/800x533x2/large/6b2ad7f8d30c9_6b2ad0f60ea60_DGF_2679.webp",
-    "data": "2026-12-22T21:12:20Z"
-  },
-  {
-    "titlu": "Inflația și prețurile mari umbresc sărbătorile de iarnă în Europa și SUA",
-    "rezumat": "Scumpirile îi determină pe mulți cetățeni din Occident să renunțe la cadouri și la produsele tradiționale de Crăciun. Italienii, spre exemplu, estimează reduceri semnificative ale bugetului alocat cadourilor față de anul trecut.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/craciun-mai-sarac-in-europa-si-sua-scumpirile-ii-obliga-pe-oameni-sa-renunte-la-cadouri-si-la-preparatele-preferate",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/caciun.jpg",
     "data": "2026-12-22T21:12:20Z"
   },
   {
@@ -6252,51 +6297,6 @@
     "regiune": "RO",
     "link": "https://ziare.com/fratii-tate/iesire-izolare-inchisoare-federala-sua-extradare-2055105",
     "imagine": "https://s2.ziareromania.ro/?mmid=29bdc56ac4910537a1",
-    "data": "2026-12-22T10:22:43Z"
-  },
-  {
-    "titlu": "Austria aprobă vânzarea de acțiuni Strabag de către Raiffeisen",
-    "rezumat": "Autoritățile austriece au permis băncii Raiffeisen să finalizeze vânzarea unor acțiuni la grupul de construcții Strabag. Pachetul de acțiuni aparținea unei entități rusești aflate sub incidența sancțiunilor internaționale.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/austria-permite-raiffeisen-sa-vanda-actiuni-strabag-detinute-de-o-societate-rusa-sanctionata",
-    "imagine": "https://www.ziarulnational.md/getimages/860x484x2/large/6b2a3ee3c5d11_raiffeisen-blo.webp",
-    "data": "2026-12-22T10:22:43Z"
-  },
-  {
-    "titlu": "Blocaj în UE privind viitorul industriei auto și standardele verzi",
-    "rezumat": "Statele membre ale Uniunii Europene nu reușesc să ajungă la un consens privind regulile „Made in Europe”. Discuțiile vizează viitorul industriei auto și limitarea emisiilor pentru autovehicule după anul 2035.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/blocaj-bruxelles-viitorul-industriei-auto-reguli-made-in-europe-21096858",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/blocaj-la-bruxelles-europenii-nu-ajung-la-un-acord-privind-viitorul-industriei-auto-scaled.jpg",
-    "data": "2026-12-22T10:22:43Z"
-  },
-  {
-    "titlu": "CreditPrime marchează opt ani de activitate digitală în Moldova",
-    "rezumat": "Compania CreditPrime aniversează opt ani de prezență pe piața din Republica Moldova. Brandul a celebrat această etapă printr-o extindere a bazei de clienți și simplificarea proceselor de creditare online.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/creditprime-aniverseaza-8-ani-in-moldova-cu-aplicari-si-plati-mai-simple",
-    "imagine": "https://bani.md/wp-content/uploads/2026/12/photo_2026-12-22_12-15-10.jpg",
-    "data": "2026-12-22T10:22:43Z"
-  },
-  {
-    "titlu": "Proteste ale drumarilor: Salariile mici stârnesc nemulțumiri la nivel național",
-    "rezumat": "Angajații responsabili de întreținerea infrastructurii rutiere solicită indexarea salariilor cu rata inflației, avertizând cu greve de amploare. Protestatarii au pichetat mai multe instituții publice din țară, numind nivelul actual de salarizare o „rușine națională”.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/salarii-de-2900-de-lei-pentru-angajatii-care-2581022.html",
-    "imagine": "https://cdn.adh.reperio.news/image-c/cbd83aa9-469b-46dc-829f-05edbb1f3072/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0.359%252C1%252C0.535",
-    "data": "2026-12-22T10:22:43Z"
-  },
-  {
-    "titlu": "Succes internațional pentru filmul românesc „Îngerul Păzitor”",
-    "rezumat": "Regizat de Andrei Borțică, filmul „Îngerul Păzitor” a obținut 15 distincții internaționale pe parcursul anului 2026. Pelicula a primit aprecieri semnificative din partea criticilor, culminând cu succesul de la Oslo.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/cultura-media/un-thriller-romanesc-cucereste-juriile-internationale-filmul-ingerul-pazitor-incheie-anul-cu-15-distinctii-23864296",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/filmul-romanesc-ingerul-pazitor-premiat-la-ardelion-awards-gala-2026-oslo-norvegia-2-scaled-e1797934172806.jpeg",
     "data": "2026-12-22T10:22:43Z"
   }
 ]
