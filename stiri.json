@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Alexandru Nazare explică scăderile bugetare pentru ministere din 2027",
+    "rezumat": "Ministrul Finanțelor neagă că reducerile bugetare prevăzute pentru anul 2027 reprezintă tăieri propriu-zise. Acesta a oferit clarificări privind alocările financiare, inclusiv în ceea ce privește sectorul Apărării.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/economie/de-ce-pierd-ministerele-zeci-de-miliarde-de-lei-in-2027-nazare-nu-sunt-taieri-ce-se-intampla-cu-apararea",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2025/08/Nazare-scaled.jpg",
+    "data": "2026-12-22T04:32:34Z"
+  },
+  {
+    "titlu": "Anthropic restricționează utilizarea modelului Claude pentru antrenarea altor AI-uri",
+    "rezumat": "Compania Anthropic a interzis folosirea inteligenței sale artificiale, Claude, pentru dezvoltarea unor noi modele. Decizia, menită să prevină riscurile tehnologice, a generat nemulțumiri în rândul liderilor din domeniu.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/anthropic-va-bloca-utilizarea-claude-pentru-antrenarea-de-noi-modele-ai-provocand-critici-in-industria-tehnologica-1922402322002026120623076424",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23076424/1/anthropic-afp3.jpg?width=640",
+    "data": "2026-12-22T04:32:34Z"
+  },
+  {
+    "titlu": "Australia ia măsuri împotriva atacurilor cibernetice comise de grupări criminale",
+    "rezumat": "Serviciile de informații australiene au identificat grupări criminale care exploatează vulnerabilități pentru atacuri cibernetice. Premierul Anthony Albanese s-a angajat să întărească protecția cetățenilor și a infrastructurii critice.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261222__E37P4CQ__v1__HighRes__AustraliaCybercrimePolitics-1797908903.jpg?resize=1920%2C1440",
+    "data": "2026-12-22T04:32:34Z"
+  },
+  {
     "titlu": "SpaceX donează milioane de acțiuni pentru conturile dedicate copiilor",
     "rezumat": "Compania SpaceX a depus acțiuni în valoare de aproximativ 300 de dolari în peste nouă milioane de conturi Trump destinate copiilor. Informația a fost preluată din relatările postului BBC.",
     "sursa": "News.ro",
@@ -6271,32 +6298,5 @@
     "link": "https://www.theverge.com/news/632718/europe-digital-markets-act-apple-interoperability-smartwatches",
     "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK071_ACastro_apple_0003_a30fb2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
     "data": "2026-12-21T11:12:01Z"
-  },
-  {
-    "titlu": "Decizia EHF privind contestația Norvegiei la EURO 2026",
-    "rezumat": "Federația Europeană de Handbal a oferit un verdict după ce Norvegia a depus o contestație. Aceasta a urmat înfrângerii suferite de norvegieni în fața Ungariei în finala mică a Campionatului European din 2026.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/handbal/verdictul-ehf-dupa-ce-norvegia-a-depus-contestatie-in-urma-bronzului-cucerit-de-ungaria-la-ehf-euro-2026.html",
-    "imagine": "https://www.sport.ro/img/2026/12/21/110343/gettyimages-2310151787.jpg?fm=jpg&q=80&fit=crop&crop=3101%2C1743%2C0%2C0&w=1280",
-    "data": "2026-12-21T11:12:01Z"
-  },
-  {
-    "titlu": "Sindicatele din învățământ amenință cu proteste masive anul viitor",
-    "rezumat": "Vicepreședintele FSLI, George Purcaru, anunță că sindicaliștii se pregătesc pentru acțiuni de protest în 2027. Nemulțumirile vin ca urmare a unor măsuri prevăzute în legislația educației.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/george-purcaru-vicepresedintele-fsli-ne-pregatim-de-proteste-anul-viitor-poate-chiar-mai-dure-decat-in-2023",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2025/02/George-Purcaru.jpg",
-    "data": "2026-12-21T11:02:41Z"
-  },
-  {
-    "titlu": "Comisia Europeană investighează preluarea platformei Hugging Face de către NVIDIA",
-    "rezumat": "Instituția europeană va analiza tranzacția prin care gigantul american NVIDIA intenționează să preia platforma de inteligență artificială Hugging Face. Decizia vine în urma acordului exprimat de statele membre.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/inteligenta-artificiala/comisia-europeana-va-analiza-preluarea-platformei-ai-hugging-face-de-catre-gigantul-american-nvidia-19291833",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/06/nvidia-sediu_prf-e1783003202339.jpg",
-    "data": "2026-12-21T11:02:41Z"
   }
 ]
