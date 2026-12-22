@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "De ce a anulat China evenimentele pentru filmul Dune: Part Three",
+    "rezumat": "Costumele din al treilea film „Dune” au fost inspirate din veșmintele Dalai Lama. Această decizie artistică a stârnit controverse și a dus la anularea evenimentelor de promovare în China.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/arts-entertainment/films/news/dune-3-china-cancelled-dalai-lama-b3106793.html",
+    "imagine": "https://static.the-independent.com/2026/12/19/10/Awards_Season_83_81.jpg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-22T05:02:13Z"
+  },
+  {
+    "titlu": "Anthropic a actualizat setul de reguli morale pentru asistentul Claude",
+    "rezumat": "Compania Anthropic a revizuit ghidul de valori pentru inteligența artificială Claude. Printre noile reguli stricte se numără interdicția de a elimina omenirea sau de a crea arme biologice.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/anthropic-claude-constitution-hard-restraints-dont-kill-humanity-2026-12",
+    "imagine": "https://i.insider.com/6b29e1febf37b7eb32ee0000?width=1200&format=jpeg",
+    "data": "2026-12-22T05:02:13Z"
+  },
+  {
+    "titlu": "Campanie cibernetică periculoasă: iPhone-urile pot fi infectate fără accesarea de linkuri",
+    "rezumat": "Specialiștii Kaspersky au descoperit o campanie cibernetică care exploatează vulnerabilitățile telefoanelor iPhone neactualizate. Atacatorii reușesc să fure criptomonede și să preia controlul asupra conturilor de Instagram și Telegram.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/un-iphone-poate-fi-infectat-fara-sa-accesezi-vreun-link-atacatorii-fura-criptomonede-si-preiau-conturi-de-instagram-si-telegram",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/10/DJI_20261021_123307_185-scaled.jpg",
+    "data": "2026-12-22T05:02:13Z"
+  },
+  {
     "titlu": "Casele Sotheby’s și Christie’s au atins vânzări record în 2026",
     "rezumat": "Marile case de licitații au depășit pragul de 20 de miliarde de dolari în 2026. Creșterea a fost impulsionată de cererea ridicată pentru artă, fosile și obiecte de colecție din partea miliardarilor.",
     "sursa": "News.ro",
@@ -6270,33 +6297,6 @@
     "regiune": "MD",
     "link": "https://protv.md/articol-comercial/premiera-pentru-locuitorii-din-orhei-un-nou-centru-medical-si-a-deschis-usile-ce-servicii-vor-fi-disponibile-video---2774527.html",
     "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/19/1797669260-16daadd2-9dfb-4a5a-b821-e3f6c2e5f568.webp",
-    "data": "2026-12-21T11:12:01Z"
-  },
-  {
-    "titlu": "Povestea fotbalistului brazilian de la Zimbru",
-    "rezumat": "Apărătorul brazilian al echipei Zimbru a acordat un interviu exclusiv despre parcursul său dificil. Acesta a vorbit despre copilăria petrecută în favelzele din Rio de Janeiro și experiențele din carieră.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/marselo-o-detstve-v-favele-nevyplatah-v",
-    "imagine": "https://moldfootball.com/upfiles/info_line/f4da261e6845a1ce9f145354434af64745866737.jpg",
-    "data": "2026-12-21T11:12:01Z"
-  },
-  {
-    "titlu": "Premiera noului sezon „Băieţi Buni: Pe viaţă” la Pro TV",
-    "rezumat": "Serialul „Băieţi Buni: Pe viaţă”, avându-i în rolurile principale pe Dragoş Bucur şi Cabral, revine cu un nou sezon. Producția poate fi urmărită începând de luni la Pro TV și pe platforma de streaming Voyo.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/cultura-media/baieti-buni-pe-viata-cu-dragos-bucur-si-cabral-incepe-luni-la-pro-tv-si-pe-voyo-1922405321102026121223074707",
-    "imagine": "https://i0.1616.ro/media/2/2701/33658/23074707/1/edi-balan-si-calin-boboc.jpg?width=640",
-    "data": "2026-12-21T11:12:01Z"
-  },
-  {
-    "titlu": "Patru cetățeni polonezi arestați pentru sabotaj",
-    "rezumat": "Autoritățile au reținut patru suspecți acuzați de activități de sabotaj în favoarea Rusiei. Operațiunile acestora ar fi fost coordonate de serviciile de informații militare ruse prin intermediul unui intermediar italian.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/21/four-polish-nationals-arrested-for-alleged-sabotage-on-behalf-of-russia-officials-say",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/33/29/1200x675_cmsv2_49f00b8c-72ac-58fe-9024-85beb4ba5c1b-10043329.jpg",
     "data": "2026-12-21T11:12:01Z"
   }
 ]
