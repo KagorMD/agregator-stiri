@@ -1,5 +1,122 @@
 [
   {
+    "titlu": "Creștere alarmantă a abaterilor disciplinare în rândul profesorilor japonezi",
+    "rezumat": "Numărul profesorilor sancționați pentru abateri de ordin sexual în Japonia a crescut cu 25%. Mai mult de jumătate dintre aceste incidente au avut loc în afara programului școlar.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/japan/japan-sexual-misconduct-teachers-students-b3106800.html",
+    "imagine": "https://static.independent.co.uk/2026/12/22/04/1754947099..?trim=0,6,0,6&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-22T06:12:31Z"
+  },
+  {
+    "titlu": "Sfaturi pentru un Crăciun mai ecologic și sustenabil",
+    "rezumat": "Folosirea instalațiilor luminoase pentru mai multe sezoane și replantarea bradului în grădină pot reduce impactul negativ asupra mediului în timpul sărbătorilor. Aceste gesturi simple ajută la transformarea tradițiilor de iarnă în opțiuni mai prietenoase cu natura.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/22/how-to-make-christmas-more-sustainable-without-giving-up-your-favourite-traditions",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/09/45/1200x675_cmsv2_38093369-de62-541c-9370-7693a28988fa-10040945.jpg",
+    "data": "2026-12-22T06:12:31Z"
+  },
+  {
+    "titlu": "Părinții din Chișinău pot evalua anonim școlile și grădinițele",
+    "rezumat": "O nouă platformă online le permite părinților din Chișinău să noteze calitatea educației, siguranța și alimentația din instituțiile de învățământ. Evaluările sunt complet anonime și urmăresc identificarea problemelor din sistem.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93226/scolile-si-gradinitele-din-chisinau-evaluate-anonim-de-parinti-note-pentru-calitatea-predarii-siguranta-si-alimentatie",
+    "imagine": "https://storage.moldova1.md/images/a3870b26-3618-4934-a065-e28114d314d9.jpg",
+    "data": "2026-12-22T06:12:31Z"
+  },
+  {
+    "titlu": "Ministrul Finanțelor evită o garanție fermă privind taxele din 2027",
+    "rezumat": "Întrebat despre posibilele majorări fiscale pentru anul 2027, ministrul Finanțelor, Alexandru Nazare, nu a putut oferi asigurări clare. Oficialul a evitat să garanteze că taxele și impozitele vor rămâne neschimbate.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/economie/vor-creste-din-nou-taxele-in-2027-ce-raspunde-ministrul-finantelor-intrebat-ce-garantii-le-ofera-romanilor",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/01/ghiseu-plata-impozit-ID273907_INQUAM_Photos_George_Calin-scaled.jpg",
+    "data": "2026-12-22T06:12:31Z"
+  },
+  {
+    "titlu": "Maia Sandu cere o nouă conducere responsabilă în Găgăuzia",
+    "rezumat": "Președintele Republicii Moldova a declarat că autoritățile de la Chișinău își doresc o colaborare deschisă cu noua administrație de la Comrat. Aceasta trebuie însă să demonstreze prin fapte că respectă Constituția și interesele țării.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/maia-sandu-despre-cooperarea-cu-noua-conducere-de-la-comrat-speram-sa-existe-o-administratie-care-sa-lucreze-pentru-oamenii-din-autonomie",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797919795288-m1epyx0ipt9.jpg",
+    "data": "2026-12-22T06:12:31Z"
+  },
+  {
+    "titlu": "Anthropic lansează noi modele AI cu restricții controversate",
+    "rezumat": "Compania a lansat modelele Claude Opus 5.6 și Sonnet 5.6 menținând prețurile anterioare, dar introducând filtre stricte. Aceste limitări blochează cercetarea avansată în domenii precum pretrainingul AI și criptografia.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/anthropic-lanseaza-claude-opus-56-si-sonnet-56-cu-restrictii-controversate-pentru",
+    "imagine": "https://www.datocms-assets.com/43475/1797919382-anthropic-lanseaza-claude-sonnet-5-6-si-claude-opus-5-6.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-22T06:12:31Z"
+  },
+  {
+    "titlu": "Irina Rîngaci și Alexandrin Guțu, desemnații anului în sportul moldovenesc",
+    "rezumat": "Luptătorii Irina Rîngaci și Alexandrin Guțu au fost numiți cei mai buni sportivi din Republica Moldova pentru anul 2026. Distincțiile au fost decernate în cadrul Galei Presei Sportive desfășurate la Chișinău.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/irina-ringaci-si-alexandrin-gutu-desemnati-sportiva-si-sportivul-anului-2026-de-asociatia-presei-sportive",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/irina-ringaci.jpg",
+    "data": "2026-12-22T06:12:31Z"
+  },
+  {
+    "titlu": "Ministerul Agriculturii propune noi scheme de finanțare pentru fermieri",
+    "rezumat": "MADR a lansat în dezbatere publică proiectele pentru „Creditul Fermierului II” și „Creditul Fermierului III”. Noile măsuri oferă sprijin prin subvenționarea dobânzii ROBOR, beneficiarii urmând să achite doar o marjă fixă.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/creditul-fermierului-2-si-3-ministerul-agriculturii-a-pus-in-consultare-publica-schemele-de-finantare_1007239.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/fertilizare-agricultura-546.jpg",
+    "data": "2026-12-22T06:12:31Z"
+  },
+  {
+    "titlu": "Victorie clară obținută de Aston Villa pe terenul lui Chelsea",
+    "rezumat": "Formația Aston Villa s-a impus în deplasare pe Stamford Bridge în fața celor de la Chelsea, scor 0-2. Partida din Premier League a fost decisă încă din prima repriză.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/anglia/chelsea-aston-villa-astazi-de-la-22-00-pe-voyo-sport-1-echipele-probabile-tot-ce-trebuie-sa-stii-despre-meci.html",
+    "imagine": "https://www.sport.ro/img/2026/12/21/212850/imago1087454339h.jpg?fm=jpg&q=80&fit=crop&crop=4246%2C2387%2C0%2C295&w=1280",
+    "data": "2026-12-22T06:12:31Z"
+  },
+  {
+    "titlu": "Sorin Grindeanu îi cere președintelui o poziție mai ferma privind dronele",
+    "rezumat": "Liderul PSD, Sorin Grindeanu, susține că șeful statului ar fi trebuit să adopte o atitudine mult mai dură în contextul incidentelor recente. Acesta a subliniat că spațiul aerian este afectat frecvent de pătrunderea dronelor rusești.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/politic/grindeanu-spune-ca-nicusor-dan-trebuie-sa-actioneze-mai-dur-aproape-zilnic-intra-in-tara-drone-rusesti-676400.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F22%2F676400%2Fhepta-9190915-646d0c48.jpg&w=1200&h=630&c=1",
+    "data": "2026-12-22T06:12:31Z"
+  },
+  {
+    "titlu": "Volodimir Zelenski avertizează populația asupra unor noi atacuri rusești",
+    "rezumat": "Președintele Ucrainei a lansat un avertisment privind pregătirea unor noi raiduri cu rachete din partea Rusiei în preajma sărbătorilor. Acesta le-a cerut cetățenilor să fie vigilenți și să respecte alertele aeriene.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/international/avertismentul-lansat-de-zelenski-ce-pregateste-rusia-inainte-de-craciun-va-rog-sa-acordati-atentie-alertelor---2774692.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/22/1797919591-d823ad95-f8fe-4e59-8b1f-6f64b4a02a19.webp",
+    "data": "2026-12-22T06:12:31Z"
+  },
+  {
+    "titlu": "Congresul SUA adoptă restricții drastice la exportul de tehnologie",
+    "rezumat": "Legislatyivul american a aprobat o nouă lege privind controlul exporturilor de echipamente tehnologice. Măsura impune limite stricte statelor care produc dispozitive bazate pe cipuri de inteligență artificială fabricate în SUA.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/f919be01a70398dd/congresul-sua-adopta-o-lege-care-limiteaza-exporturile-de-tehnologie-in-urma-scandalului-in-care-este-implicat-directorul-nvidia.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261222071240/d9d900e2084df69a316cf19c0d0a792b7599429cbb6156dff3314b5c47c7f7e8.png",
+    "data": "2026-12-22T06:12:31Z"
+  },
+  {
+    "titlu": "Ungaria caută o apropiere de standardele europene după era Orbán",
+    "rezumat": "Victoria electorală a lui Péter Magyar a pus capăt anilor de tensiuni diplomatice majore dintre Budapesta și Bruxelles. Totuși, pe măsură ce se apropie anul 2027, diferendele nerezolvate ar putea pune la încercare noua relație.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/22/hungary-after-orban-can-the-eus-magyar-honeymoon-last",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/85/05/1200x675_cmsv2_fa3bdf86-5afb-5c04-be98-c652c3aaa1b1-10028505.jpg",
+    "data": "2026-12-22T06:12:31Z"
+  },
+  {
     "titlu": "Leul moldovenesc s-a apreciat în fața euro și dolarului",
     "rezumat": "Banca Națională a Moldovei a afișat un curs valutar în care leul s-a întărit față de principalele valute. Euro a coborât la 20,0782 lei, iar dolarul american a ajuns la 18,7542 lei.",
     "sursa": "UNIMEDIA",
@@ -6181,122 +6298,5 @@
     "link": "https://moldova.europalibera.org/a/tata-si-fiu-morti-in-incendiul-magazinului-lor-de-produse-pirotehnice-la-falesti/33925005.html",
     "imagine": "https://gdb.rferl.org/4E613BF2-F528-410B-A214-DB78412C1B9A.jpg",
     "data": "2026-12-21T12:02:35Z"
-  },
-  {
-    "titlu": "Totul despre solstițiul de iarnă pe Știrile ProTV",
-    "rezumat": "Platforma prezintă cele mai importante evenimente, analize și transmisiuni live legate de solstițiul de iarnă. Cititorii pot urmări constant știri actualizate pe această temă.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/cautare/solstitiu-de-iarna",
-    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
-    "data": "2026-12-21T12:02:35Z"
-  },
-  {
-    "titlu": "Sorin Paraschiv, reacție tranșantă privind schimbările de la FCSB",
-    "rezumat": "Fostul mijlocaș al echipei FCSB, Sorin Paraschiv, a analitizat situația actuală a clubului. Acesta s-a arătat surprins de ritmul intens al schimbărilor din cadrul lotului.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/fostul-capitan-de-la-fcsb-bulversat-de-schimbari-pe-multi-nu-i-a-apucat-pauza.html",
-    "imagine": "https://www.sport.ro/img/2026/12/21/115848/fcsb-sepsi-osk-sfantu-gheorghe-superliga-superbet-12122026-3.jpg?fm=jpg&q=80&fit=crop&crop=3992%2C2246%2C0%2C94&w=1280",
-    "data": "2026-12-21T12:02:35Z"
-  },
-  {
-    "titlu": "Oglinda digitală: Ce ne spune inteligența artificială despre noi",
-    "rezumat": "Sistemele de inteligență artificială tind să reflecte propriii utilizatori în mod fidel. Această caracteristică ar putea explica de ce mulți oameni consideră tehnologia extrem de inteligentă.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-21T12:02:35Z"
-  },
-  {
-    "titlu": "Bugete majorate pentru Cotroceni și Parlament în 2027",
-    "rezumat": "Administrația Prezidențială și cele două Camere ale Parlamentului se numără printre instituțiile cu bugete crescute pentru anul 2027. Măsura vine în contrast cu scăderea generală a investițiilor din România.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/cotroceniul-camera-deputatilor-si-senatul-isi-cresc-bugetele-in-anul-in-care-sunt-prabusite-investitiile-in-romania-nicusor-dan-va-avea-la-dispozitie-cu-87-mai-multi-bani-decat-in-2025-21096091",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/nicusor-cotroceni-parlament-jpg.jpeg",
-    "data": "2026-12-21T12:02:35Z"
-  },
-  {
-    "titlu": "Creștere a pensiilor de la 1 ianuarie 2027",
-    "rezumat": "Pensionarii vor beneficia de o majorare de aproximativ 7,4% a punctului de referință începând de anul viitor. Această sumă suplimentară vine după o perioadă de doi ani de stagnare.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/pensiile-cresc-de-la-1-ianuarie-2027-cati-bani-vor-primi-in-plus-pensionarii-si-c",
-    "imagine": "https://www.datocms-assets.com/43475/1703162021-pensie.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-21T12:02:35Z"
-  },
-  {
-    "titlu": "Mihai Chirica avertizează că ieșenii ar putea rămâne fără căldură",
-    "rezumat": "Primarul Iașiului a criticat respingerea rectificării bugetare în Consiliul Local de către partidele de opoziție. Edilul susține că această decizie pune în pericol furnizarea agentului termic.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/primarul-mihai-chirica-acuza-psd-usr-curaj-partid-condus-cosette-chichirau-au-votat-consiliul-local-rectificarea-bugetului-iasiului-avertizeaza-ianuarie-iesenii-vor-ingheta-case-1922405321512026121323074883",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23074883/1/chirica.jpg?width=640",
-    "data": "2026-12-21T12:02:35Z"
-  },
-  {
-    "titlu": "Noi reguli pentru examenele auto: Programare online doar cu semnătură electronică",
-    "rezumat": "Agenția Servicii Publice a anunțat că, din februarie 2027, programarea la examenele auto se va face exclusiv online, folosind semnătura electronică. Măsura se aplică atât pentru proba teoretică, cât și pentru cea practică.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93182/reguli-noi-pentru-examenele-auto-programarea-online-doar-cu-semnatura-electronica-din-1-februarie-2027",
-    "imagine": "https://storage.moldova1.md/images/8f4e1126-dfdf-4371-927b-db49a73755bb.jpg",
-    "data": "2026-12-21T12:02:35Z"
-  },
-  {
-    "titlu": "Thailanda: 240 de persoane salvate dintr-o rețea de trafic de ființe umane",
-    "rezumat": "Poliția thailandeză a eliberat sute de migranți, inclusiv cetățeni din Bangladesh și membri ai comunității Rohingya. Aceștia erau ținuți în tabere de detenție amplasate pe insulele din regiune.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b28dc459343-1797839941.jpg?resize=1920%2C1440",
-    "data": "2026-12-21T12:02:35Z"
-  },
-  {
-    "titlu": "Ucraina raportează recucerirea a peste 1.200 km² de teritoriu",
-    "rezumat": "Un comandant militar ucrainean a anunțat recuperarea a încă 100 de kilometri pătrați în regiunile Donețk și Luhansk. Succesul face parte dintr-o operațiune amplă desfășurată pe parcursul acestui an.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/ucraina-spune-ca-a-recuperat-cel-putin-1-200-km%c2%b2-de-teritoriu-in-acest-an",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/ucraina-teritoriu.jpg",
-    "data": "2026-12-21T12:02:35Z"
-  },
-  {
-    "titlu": "Creștere de 18% a despăgubirilor RCA în primul semestru",
-    "rezumat": "Valoarea despăgubirilor RCA a ajuns la 3,3 miliarde de lei în primele șase luni ale anului. Cele mai grave accidente rutiere se înregistrează frecvent în intervalul orar 17:00–18:00.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/despagubiri-rca-33-miliarde-lei-accidente-rutiere_1007017.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/03/accident-57898765432.jpg",
-    "data": "2026-12-21T11:52:33Z"
-  },
-  {
-    "titlu": "Președintele României respinge restrângerea cetățeniei pentru moldoveni",
-    "rezumat": "Șeful statului se opune proiectului PSD care ar îngreuna redobândirea cetățeniei române de către cetățenii Republicii Moldova. El subliniază că fraudele trebuie combătute prin alte mijloace, nu prin blocarea dreptului.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/nicusor-dan-intervine-de-partea-moldovenilor-in-contextul-proiectului-psd-care-vizeaza-restrictionarea-redobandirii-cetateniei-romane",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797853546438-knugghl6dr.jpg",
-    "data": "2026-12-21T11:52:33Z"
-  },
-  {
-    "titlu": "Emmanuel Macron vizitează trupele ONU pe fondul tensiunilor din Liban",
-    "rezumat": "Președintele Franței va efectua o vizită laFORȚELE ONU din Liban. Deplasarea are loc pe fondul escaladării tensiunilor dintre guvernul de la Beirut și gruparea Hezbollah.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T083929Z_1688839212_RC2KBPAW5PMG_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1797766147.jpg?resize=1920%2C1440",
-    "data": "2026-12-21T11:52:33Z"
-  },
-  {
-    "titlu": "Tragedie în Sălaj: trei copii au murit într-un incendiu",
-    "rezumat": "Un incendiu violent izbucnit la o colibă din localitatea Someș-Odorhei s-a soldat cu moartea a trei frați. Micuții aveau vârste de 3, 5 și 7 ani.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/eveniment/tragedie-cumplita-inainte-de-craciun-in-salaj-trei-copii-au-murit-intrun-incendiu-izbucnit-la-o-coliba-676322.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F21%2F676322%2Fscreenshot-2026-12-21-132520-8dfe5a51.png&w=1200&h=630&c=1",
-    "data": "2026-12-21T11:52:33Z"
   }
 ]
