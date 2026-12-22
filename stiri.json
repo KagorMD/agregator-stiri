@@ -1,5 +1,131 @@
 [
   {
+    "titlu": "Constantin Popovici, din nou campion mondial la sărituri de la mare înălțime",
+    "rezumat": "Sportivul român s-a impus din nou în competițiile mondiale de sărituri de la înălțime. De pe platforma de 27 de metri, el plonjează în apă cu o viteză de aproximativ 90 km/h.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/cum-e-sa-sari-in-apa-de-la-27-de-metri-cu-90-kmh-in-3-secunde-dublul-campion-mond",
+    "imagine": "https://www.datocms-assets.com/43475/1797942314-constantin-popovici.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-22T13:02:18Z"
+  },
+  {
+    "titlu": "Românii reduc bugetul pentru cadouri și călătorii de sărbători din cauza prețurilor",
+    "rezumat": "Deși cei mai mulți români întâmpină sărbătorile cu optimism, peste jumătate dintre ei intenționează să cheltuiască mai puțin decât anul trecut. Creșterea prețurilor îi determină să taie din cheltuielile pentru cadouri și vacanțe.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/romanii-strang-cureaua-de-sarbatori-preturile-mai-mari-ii-determina-sa-reduca-cheltuielile-pentru-cadouri-si-calatorii.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/04/084254/shutterstock-oameni-pe-strada-unirii.jpg?fm=jpg&q=80&fit=crop&crop=6000%2C3375%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-22T13:02:18Z"
+  },
+  {
+    "titlu": "Atac ucrainean asupra unui pod strategic dintre Crimeea și Herson",
+    "rezumat": "Forțele armate ucrainene au lovit în cursul nopții un pod care leagă Peninsula Crimeea de regiunea Herson. Informația a fost confirmată de autoritățile locale instalate de Moscova.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/ucraina-a-atacat-un-pod-intre-crimeea-si-herson",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797944031339-1lozdq94ox9.jpg",
+    "data": "2026-12-22T13:02:18Z"
+  },
+  {
+    "titlu": "Mii de gospodării din Republica Moldova, excluse de la compensații din cauza dobânzilor",
+    "rezumat": "Peste 14.000 de familii nu au primit ajutor la energie deoarece au încasat venituri din dobânzi de peste 4.000 de lei pe an. Criteriul a stârnit critici dure în rândul pensionarilor pe rețelele de socializare.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/peste-14-000-de-gospodarii-excluse-de-la-compensatiile-la-energie-pentru-ca-au-castigat-peste-4-000-de-lei-din-dobanda/33925778.html",
+    "imagine": "https://gdb.rferl.org/DE1A00B0-ACF1-41A2-B969-6B20F3A08B14.jpg",
+    "data": "2026-12-22T13:02:18Z"
+  },
+  {
+    "titlu": "Digi24, cea mai citită sursă media din România în noiembrie 2026",
+    "rezumat": "Postul Digi24 s-a clasat pe primul loc în topul celor mai citate instituții de presă din România. Clasamentul a fost stabilit în urma unei analize efectuate de compania mediaTRUST.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/digi24-cea-mai-citata-sursa-media-din-romania-in-luna-noiembrie-2026-4091271",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIyJTJGMzE0MDYxNV8zMTQw/NjE1X1BXTXlZamhrT1Rnd00yTTVOekF6/WlRnNU5tTmtZVFk0Tnpjek4yVmhZelps/X3RodW1iXy5qcGcmdz0xMjAwJmg9NjMw/JnpjPTEmaGFzaD1iYjU4YzBlY2ZjMjY4NjM2NjVhZGEwMjRiZjVlNDBmZQ==.thumb.jpg",
+    "data": "2026-12-22T13:02:18Z"
+  },
+  {
+    "titlu": "Parcursul remarcabil al unei tinere din Ștefan Vodă, laureată a Bursei Președintelui",
+    "rezumat": "Pasiunea pentru teatru din copilărie a ajutat-o pe Iana Ciolpan să obțină una dintre cele mai importante distincții pentru studenți. Tânăra studiază teatrologia și managementul teatral la AMTAP.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93225/de-la-scoala-de-arte-din-stefan-voda-la-bursa-presedintelui-parcursul-studentei-iana-ciolpan",
+    "imagine": "https://storage.moldova1.md/images/b43ba3af-98c7-43b0-8b7b-b228865a1873.jpg",
+    "data": "2026-12-22T13:02:18Z"
+  },
+  {
+    "titlu": "Digitalizarea listelor electorale din India generează controverse privind siguranța datelor",
+    "rezumat": "Algoritmii introduși pentru eficientizarea procesului electoral au șters din greșeală numeroși alegători din registre. Situația ridică semne de întrebare cu privire la încrederea cetățenilor în noile tehnologii.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/india-sir-voter-rolls-algorithms",
+    "imagine": "https://spectrum.ieee.org/media-library/image.jpg?id=68976422&width=1200&height=600&coordinates=0%2C281%2C0%2C282",
+    "data": "2026-12-22T13:02:18Z"
+  },
+  {
+    "titlu": "Uniunea Europeană acordă Ucrainei un nou sprijin financiar de zece miliarde de dolari",
+    "rezumat": "Comisia Europeană a efectuat un transfer de fonduri în valoare de aproape zece miliarde de dolari către Ucraina. Banii sunt destinați susținerii țării în fața agresiunii ruse.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/ue-transfera-aproape-zece-miliarde-de-dolari-catre-ucraina_1007402.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/ucraina-ue.jpeg",
+    "data": "2026-12-22T13:02:18Z"
+  },
+  {
+    "titlu": "Tragedie rutieră în raionul Anenii Noi: un pieton și-a pierdut viața",
+    "rezumat": "Un bărbat în vârstă de 29 de ani a murit după ce a fost spulberat de un autoturism. Accidentul a avut loc la ieșirea din localitatea Albinița, victima traversând strada prin loc nepermis.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/accident-tragic-in-raionul-anenii-noi-un-barbat-a-murit-dupa-ce-a-fost-lovit-de-o-masina---2774726.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/22/1797943806-74bf948d-2a11-4efc-bae6-97c560c00753.webp",
+    "data": "2026-12-22T13:02:18Z"
+  },
+  {
+    "titlu": "Cadou extravagant pentru influencerița Jenika Guțu: trandafiri și un inel de lux",
+    "rezumat": "Tânăra a primit o surpriză spectaculoasă, constând într-un aranjament uriaș cu flori roșii și o bijuterie scumpă. Valoarea inelului primit se ridică la zeci de mii de euro.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/2378299fbd0e0864/foto-jenika-gutu-rasfatata-cu-un-cadou-de-lux-a-primit-un-cos-urias-cu-trandafiri-rosii-si-un-inel-de-zeci-de-mii-de-euro.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261222141236/83f40f35-382f-48c8-a1e9-37e5f451bce0.png",
+    "data": "2026-12-22T13:02:18Z"
+  },
+  {
+    "titlu": "Browserul Arc a fost retras de pe piață, dar continuă să influențeze industria",
+    "rezumat": "După mai bine de cinci ani de existență, primul produs al companiei TheBrowser a fost închis. Mai multe alternative noi încearcă acum să ocupe locul lăsat liber.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-22T13:02:18Z"
+  },
+  {
+    "titlu": "Sorin Grindeanu anunță posibile fonduri pentru educație începând din septembrie 2027",
+    "rezumat": "Liderul PSD s-a arătat optimist cu privire la identificarea resurselor financiare necesare reformelor din învățământ. Termenul avansat coincide cu solicitările venite din partea sindicatelor profesorilor.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/presedintele-psd-sorin-grindeanu-spune-ca-este-optimist-ca-din-septembrie-2027-va-exista-spatiu-fiscal-pentru-reasezari-in-educatie-exact-termenul-cerut-de-sindi",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/dreamstime_s_467493916.jpg",
+    "data": "2026-12-22T13:02:18Z"
+  },
+  {
+    "titlu": "Un judecător american a respins procesul cumpărătorilor de PS5 împotriva Sony",
+    "rezumat": "Instanța din Statele Unite le-a oferit reclamanților un termen de 45 de zile pentru a-și revizui acuzațiile legate de prețurile consolei PlayStation 5. Decizia a fost pronunțată de judecătorul districtual Charles Breyer.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/sony-ps5-tariff-refund-lawsuit-dismissed-122226",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/ps5-gta-6-122126.jpg",
+    "data": "2026-12-22T13:02:18Z"
+  },
+  {
+    "titlu": "Strategia lui Vladimir Putin pentru a menține ofensiva pe timpul iernii în Ucraina",
+    "rezumat": "Liderul de la Kremlin mizează pe distrugerea rezistenței ucrainene în sezonul rece pentru a obține victoria. Analiștii consideră însă că această tactică ignoră lecțiile istoriei și determinarea populației locale.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/putin-ukraine-trump-war-donbas-b3103133.html",
+    "imagine": "https://static.independent.co.uk/2026/12/18/09/2309652144..?trim=0,37,0,37&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-22T13:02:18Z"
+  },
+  {
     "titlu": "Zelenski avertizează asupra unor noi atacuri rusești de sărbători",
     "rezumat": "Președintele Ucrainei a atras atenția că Rusia pregătește noi bombardamente. Kievul a respins propunerea Moscovei pentru un armistițiu de Crăciun, numind-o o capcană cinică.",
     "sursa": "Independent World",
@@ -6172,131 +6298,5 @@
     "link": "https://unimedia.info/ro/news/c7d5451562c7bb2d/fotbalistul-moldovean-vasile-luchita-suspendat-de-uefa-pentru-trei-meciuri-ce-incalcare-a-comis-in-partida-cu-kazahstanul.html",
     "imagine": "https://media.unimedia.info/unimedia/20261220151232/b1dce23af311a6a45eed4c81d13fa7909edb27cf1b59ba069c2522060dd8bd5f.png",
     "data": "2026-12-21T19:02:28Z"
-  },
-  {
-    "titlu": "Datele personale ale clienților IKEA, vizate într-o posibilă breșă de securitate",
-    "rezumat": "Clienții magazinelor IKEA sunt avertizați că datele lor personale ar fi putut cădea în mâinile unor hackeri. Compania investighează situația pentru a stabili amploarea potențialului incident cibernetic.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/ai-cumparat-ceva-de-la-ikea-s-ar-putea-ca-datele-tale-personale-sa-fi-ajuns-la-hackeri",
-    "imagine": "https://realitatea.md/wp-content/uploads/2024/03/cover-ikea.jpg",
-    "data": "2026-12-21T18:52:45Z"
-  },
-  {
-    "titlu": "Sindicatele din Educație amenință cu greve din cauza bugetului pe 2027",
-    "rezumat": "Reprezentanții din învățământ sunt nemulțumiți de proiectul bugetului pentru 2027 și cer fonduri suplimentare pentru salarii. Aceștia avertizează că bugetul actual adâncește problemele din sistem și anunță proteste.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/buget-educatie-2027-proteste-sindicate-21096531",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/https___www-gandul-ro_wp-content_uploads_2026_06_protest-masiv-in-bucuresti-al-sindicalistilor-din-educatie14.webp",
-    "data": "2026-12-21T18:52:45Z"
-  },
-  {
-    "titlu": "Comandant Kata'ib Hezbollah, ucis într-un atac în Irak",
-    "rezumat": "Un lider al grupării Kata'ib Hezbollah și-a pierdut viața în urma unui atac comis în Irak. Autoritățile locale menționează că circumstanțele exacte ale incidentului încă nu au fost clarificate.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/21/iraq-car-attack-kills-kataib-hezbollah-commander-report",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/41/56/1200x675_cmsv2_40b05f97-8580-5362-94ce-c5fb397692b0-10044156.jpg",
-    "data": "2026-12-21T18:52:45Z"
-  },
-  {
-    "titlu": "Tragedie la Spitalul din Edineț: femeie cu fătul decedat la două zile de la internare",
-    "rezumat": "O femeie însărcinată din Edineț acuză medicii de neglijență după ce a născut un făt fără suflare, deși fusese asigurată că totul este în regulă. Ministerul Sănătății a declanșat o anchetă oficială pentru a elucida cazul.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/747ca64b9ae90869/video-la-internare-mi-au-spus-ca-fatul-este-bine-o-femeie-din-edinet-a-nascut-un-copil-fara-suflare-la-doua-zile-dupa-ce-a-venit-la-spital-ministerul-sanatatii-a-pornit-o-ancheta.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261221201228/49a69399ff55be432160688b2fbcd289c6ecddeed230be851cde9e030ad55500.png",
-    "data": "2026-12-21T18:52:45Z"
-  },
-  {
-    "titlu": "Ministrul Finanțelor explică scăderea bugetului Educației prin finalizarea fondurilor PNRR",
-    "rezumat": "Alexandru Nazare susține că bugetul Educației pentru 2027 nu a fost tăiat, ci reflectă încheierea finanțărilor prin PNRR. Oficialul a precizat că se caută soluții pentru a răspunde cererilor venite din partea sindicatelor.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/ministrul-finantelor-alexandru-nazare-despre-bugetul-educatiei-pe-2027-nu-sunt-taieri-ci-disparitia-naturala-a-pnrr-ului-anexele-bugetului-arata-insa-scaderi-si-la-cheltuielile-de-personal-plat",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/11/alexandru-nazare-24-nov-2026-gov.ro_.jpeg",
-    "data": "2026-12-21T18:52:45Z"
-  },
-  {
-    "titlu": "Legea matematică din spatele formării râurilor și a curgerii apei",
-    "rezumat": "O lege simplă de scalare explică dinamica complexă a apei, rocilor și sedimentelor în albiele râurilor. Noi cercetări extind aplicabilitatea acestui principiu matematic în hidrologie.",
-    "sursa": "Quanta Magazine",
-    "regiune": "INT",
-    "link": "https://www.quantamagazine.org/why-are-rivers-so-mathematical-20260810",
-    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/08/Qualia-River-Fractals-cr-Ada-Zejun-Shen-Social.jpg",
-    "data": "2026-12-21T18:52:45Z"
-  },
-  {
-    "titlu": "Maia Sandu respinge criticile Moscovei privind parcursul european al Republicii Moldova",
-    "rezumat": "Președinta Republicii Moldova susține că declarațiile oficialilor ruși reprezintă încercări de intimidare. Reacția vine după ce Moscova a criticat apropierea Chișinăului de România și Uniunea Europeană.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93223/-nu-este-treaba-rusiei--maia-sandu-despre-criticile-moscovei-privind-apropierea-r-moldova-de-romania-si-ue",
-    "imagine": "https://storage.moldova1.md/images/b0d1cd93-c6d7-47cc-b6a7-c8be1478c4ad.jpg",
-    "data": "2026-12-21T18:52:45Z"
-  },
-  {
-    "titlu": "Exporturile de gaze ale Rusiei ar putea crește ușor în acest an",
-    "rezumat": "Rusia estimează că va exporta 155 de miliarde de metri cubi de gaze naturale, în creștere cu 2% față de anul anterior. Anunțul a fost făcut de vicepremierul Alexander Novak, pe baza datelor actuale.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/rusia-ar-putea-sa-exporte-in-acest-an-155-de-miliarde-de-metri-cubi-de-gaze-naturale-in-usoara-crestere-fata-de-2025_1007211.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/06/gazprom-5678765432.jpg",
-    "data": "2026-12-21T18:52:45Z"
-  },
-  {
-    "titlu": "Guvernul a aprobat proiectul bugetului de stat pentru anul 2027",
-    "rezumat": "Executivul a adoptat proiectul de buget pentru 2027, pe care îl va trimite Parlamentului pentru dezbatere. Premierul a subliniat că documentul este unul realist și include indexarea pensiilor și a alocațiilor.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/update-guvernul-aprobat-proietul-bugent-anul-2027-niculescu-buget-echilibrat-realist-prioritatile-pachetul-legislativ-trimis-parlament-sedinta-stabilirea-datei-asumarea-raspunderii-video-1922404221002026121823075864",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23075864/2/luca-niculescu1.jpg?width=640",
-    "data": "2026-12-21T18:52:45Z"
-  },
-  {
-    "titlu": "Școli și grădinărit din R. Moldova, dotate cu mobilier nou datorită sprijinului românesc",
-    "rezumat": "Mai multe instituții de învățământ din Bălți, Șoldănești și Rezina au primit mobilier modern și rechizite oferite de Guvernul României. Donația face parte dintr-un proiect amplu dedicat elevilor și preșcolarilor moldoveni.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/foto-scoli-si-gradinite-din-balti-soldanesti-si-rezina-dotate-cu-mobilier-cu-sprijinul-drrm",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797876795034-0yanb46k17en.jpg",
-    "data": "2026-12-21T18:52:45Z"
-  },
-  {
-    "titlu": "Avertismentul ministrului Finanțelor: instabilitatea politică poate afecta ratingul României",
-    "rezumat": "Alexandru Nazare avertizează că o nouă criză politică ar putea periclita evaluarea ratingului suveran al României în vara anului viitor. Declarația a fost făcută imediat după aprobarea bugetului pe 2027.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/ministrul-finantelor-avertizeaza-ca-o-noua-perioada-de-instabilitate-politica-ar-putea-afecta-ratingul-romaniei-in-2027-4090245",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOCUyRjA3JTJGMjg5NjMyN18yODk2/MzI3Xzc2OTE4OTgxNl8xNjI1MjU5NDky/NDk0NDA0XzI1MzA1NzU0NDE3MjU4NzY1/NThfbi5qcGcmdz0xMjAwJmg9NjMwJnpj/PTEmaGFzaD04NWU1M2ZhM2MzNTg5ODM0MTM4ODY2ZjBmMTRjNTNjYQ==.thumb.jpg",
-    "data": "2026-12-21T18:52:45Z"
-  },
-  {
-    "titlu": "Șeful Coinbase consideră majoritatea tokenurilor crypto drept simple zgomote de fond",
-    "rezumat": "Brian Armstrong susține că doar Bitcoin, dolarii digitali și acțiunile tokenizate au o utilitate reală. Poziția sa este susținută și de alți lideri din industrie, precum șeful OKX.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/coinbase-ceo-armstrong-crypto-tokens-noise-bitcoin-122126",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/coinbase-ceo-armstrong.jpg",
-    "data": "2026-12-21T18:42:29Z"
-  },
-  {
-    "titlu": "Ministrul Finanțelor detaliază primul buget post-PNRR pentru anul 2027",
-    "rezumat": "Alexandru Nazare a explicat arhitectura bugetului stabilit de Guvern și modul în care vor fi distribuite fondurile către instituții. Totodată, oficialul a prezentat soluțiile pentru acoperirea deficitului bugetar.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/politic/ministrul-finantelor-explica-structura-legii-bugetului-e-un-prim-buget-post-pnrr-cum-acopera-guvernul-gaura-deficitului-in-2027-23864065",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2025/07/8054772-mediafax_foto-alexandru_dobre-scaled.jpg",
-    "data": "2026-12-21T18:42:29Z"
-  },
-  {
-    "titlu": "Ghid util pentru pasagerii afectați de întârzieri sau anulări de zboruri de Crăciun",
-    "rezumat": "Furtunile amenință să perturbe traficul aerian din Statele Unite în perioada sărbătorilor. Află ce trebuie să faci dacă rămâi blocat pe aeroport din cauza vremii nefavorabile.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/what-to-do-if-your-flight-is-delayed-or-canceled",
-    "imagine": "https://i.insider.com/6b29472569b90d54ee11d542?width=1200&format=jpeg",
-    "data": "2026-12-21T18:42:29Z"
   }
 ]
