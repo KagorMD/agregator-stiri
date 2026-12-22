@@ -1,12 +1,57 @@
 [
   {
-    "titlu": "De ce a anulat China evenimentele pentru filmul Dune: Part Three",
-    "rezumat": "Costumele din al treilea film „Dune” au fost inspirate din veșmintele Dalai Lama. Această decizie artistică a stârnit controverse și a dus la anularea evenimentelor de promovare în China.",
-    "sursa": "Independent World",
+    "titlu": "Zelenski avertizează că Rusia pregătește atacuri masive de sărbători",
+    "rezumat": "Președintele ucrainean Volodimir Zelenski a lansat un avertisment privind riscul unor noi lovituri cu rachete rusești înainte de Crăciun. Autoritățile sunt în alertă pentru a preveni posibile atacuri asupra infrastructurii critice.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/zelenski-avertizeaza-asupra-unor-noi-atacuri-rusesti-cu-rachete-inainte-de-craciun",
+    "imagine": "https://www.ziarulnational.md/getimages/1043x695x2/large/6b29f86599f01_zelenski-13-oct-2026.webp",
+    "data": "2026-12-22T05:12:25Z"
+  },
+  {
+    "titlu": "Ari Emanuel: Inteligența Artificială nu poate replica abilitățile umane esențiale",
+    "rezumat": "Ari Emanuel susține că anumite competențe umane, adesea ignorate la locul de muncă, rămân vitale chiar și în plină eră a tehnologiei AI. Acesta subliniază limitele actuale ale inteligenței artificiale în gestionarea relațiilor și a talentului.",
+    "sursa": "Business Insider",
     "regiune": "INT",
-    "link": "https://www.independent.co.uk/arts-entertainment/films/news/dune-3-china-cancelled-dalai-lama-b3106793.html",
-    "imagine": "https://static.the-independent.com/2026/12/19/10/Awards_Season_83_81.jpg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-22T05:02:13Z"
+    "link": "https://www.businessinsider.com/hollywood-exec-ari-emanuel-ai-greatest-average-lacks-soft-skills-2026-12",
+    "imagine": "https://i.insider.com/6b29dfdfbf37b7eb32edfffa?width=1200&format=jpeg",
+    "data": "2026-12-22T05:12:25Z"
+  },
+  {
+    "titlu": "Bugetarii vor avea o minivacanță de cinci zile la începutul anului 2027",
+    "rezumat": "Guvernul a decis să acorde ziua de vineri, 8 ianuarie 2027, ca zi liberă suplimentară pentru angajații din sistemul bugetar. Această măsură asigură o perioadă de repaus de cinci zile consecutive la începutul anului.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/social/minivacanta-de-cinci-zile-pentru-angajati-chiar-in-prima-saptamana-din-2027-calendarul-complet-al-sarbatorilor-legale-4089293",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIxJTJGMzEzODMxOF8zMTM4/MzE4X1ppbGUtbGliZXJlLTIwMjdfLUdl/dHR5LUltYWdlcy0xLmpwZyZ3PTEyMDAm/aD02MzAmemM9MSZoYXNoPWFhNDY1MjI3ZmZhZTQ1YWVlNmExMDEwYWYxNGZkODNh.thumb.jpg",
+    "data": "2026-12-22T05:12:25Z"
+  },
+  {
+    "titlu": "Mitul teroriștilor din 1989: Cum a fost creat un inamic invizibil",
+    "rezumat": "La 37 de ani de la Revoluție, este analizat modul în care presa a contribuit la propagarea ideii existenței unor „teroriști” în decembrie 1989. S-a demonstrat că amenințarea a fost, în mare parte, o construcție mediatică fără dovezi concrete.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/37-de-ani-de-la-revolutie-cine-sunt-teroristii-cum-a-fabricat-presa-intre-22-si-29-decembrie-1989-un-dusman-pe-care-nu-l-a-vazut-nimeni-1922400522002026120723076480",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23076480/1/tvr1.png?width=640",
+    "data": "2026-12-22T05:12:25Z"
+  },
+  {
+    "titlu": "„Ai Draci”: Jocul românesc care a supraviețuit 16 ani online",
+    "rezumat": "Laurențiu Parnică Cheșcu dezvăluie cum a reușit să mențină jocul „Ai Draci” activ timp de peste un deceniu. Creatorul subliniază rolul crucial al noilor tehnologii AI în eficientizarea procesului de dezvoltare.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/povestea-ai-draci-jocul-romanesc-care-a-rezistat-16-ani-pe-internet-munca-pe-care-am-facut-o-cu-ai-in-doua-luni-nu-o-faceam-singuri-in-doi-ani-interviu-cu-laurentiu-parni",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/personaje-1.jpg",
+    "data": "2026-12-22T05:12:25Z"
+  },
+  {
+    "titlu": "Katie Miller, figura discretă cu mare influență în administrația Trump",
+    "rezumat": "Soția noului șef de cabinet de la Casa Albă, Katie Miller, a devenit o prezență extrem de influentă în cercurile puterii de la Washington. Deși nu deține o funcție oficială, implicarea sa culise este considerată esențială în mecanismele administrației actuale.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/54bc53b55d26bb8a/cea-mai-temuta-femeie-din-washington-cum-a-ajuns-katie-miller-sa-exercite-o-influenta-discreta-dar-considerabila-asupra-administratiei-trump.html",
+    "imagine": "https://media.unimedia.info/unimedia/2026122207124/a27e1c4b971504744b6a4e99dc7c3cc5952b3cedf56706504731506b922862f7.png",
+    "data": "2026-12-22T05:12:25Z"
   },
   {
     "titlu": "Anthropic a actualizat setul de reguli morale pentru asistentul Claude",
@@ -6253,50 +6298,5 @@
     "link": "https://www.economica.net/consiliul-fiscal-despre-legea-bugetului-veniturile-nu-vor-contribui-la-consolidarea-fiscala-in-2027-deci-atingerea-tintei-de-deficit-de-53-depinde-de-respectarea-plafoanelor-de-cheltuieli_1007012.html",
     "imagine": "https://www.economica.net/wp-content/uploads/2026/12/daniel-daianu-1.png",
     "data": "2026-12-21T11:22:15Z"
-  },
-  {
-    "titlu": "Mod comunitate pentru GTA VI pe PS5 Pro",
-    "rezumat": "Un proiect open-source destinat consolelor PlayStation 5 modificate introduce o funcție de generare a cadrelor pentru GTA VI. Această tehnologie ar putea permite rularea jocului la un nivel superior de performanță.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/gta-vi-poate-ajunge-la-120-fps-pe-ps5-pro-cu-ajutorul-unui-mod-creat-de-comunitate",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/gta-6-playtech.jpg",
-    "data": "2026-12-21T11:12:01Z"
-  },
-  {
-    "titlu": "Noi cazuri de virus MERS confirmate în China",
-    "rezumat": "Organizația Mondială a Sănătății a anunțat confirmarea a trei cazuri de infecție cu virusul MERS-CoV în orașul chinez Urumqi. Din nefericire, una dintre persoanele infectate și-a pierdut viața.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/09753bb2282668f6/primele-cazuri-de-infectie-cu-virusul-mers-din-2015-confirmate-in-china-o-persoana-a-decedat-anuntul-oms.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261221121244/ba54049d21c94c397b3767e7eb60c815649a9cf22cfe139408e5309655e7ba92.png",
-    "data": "2026-12-21T11:12:01Z"
-  },
-  {
-    "titlu": "Finalizarea Centrului de Mari Arși din Timișoara",
-    "rezumat": "Construcția Centrului de Mari Arși din Timișoara s-a încheiat după o perioadă de trei ani. Urmează etapa de dotare cu echipamente medicale, iar primii pacienți ar putea fi tratați aici la începutul anului 2026.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/sanatate/lucrarile-la-centrul-de-mari-arsi-din-timisoara-2580745.html",
-    "imagine": "https://cdn.adh.reperio.news/image-1/13bbd32b-75fd-49cf-885a-ace4e68072d7/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-21T11:12:01Z"
-  },
-  {
-    "titlu": "Fostul premier sârb Miloš Vučević, arestat pentru corupție",
-    "rezumat": "Procurorii îl suspectează pe Miloš Vučević de implicare într-o schemă ilegală de expropriere a unor terenuri. Acesta ar fi ocolit procedurile legale pentru un proiect rutier care nu a mai fost realizat niciodată.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/21/serbias-former-pm-milos-vucevic-arrested-for-alleged-corruption-officials-say",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/34/74/1200x675_cmsv2_a06eeed8-82e5-5ef0-a0ab-7ed1dc447820-10043474.jpg",
-    "data": "2026-12-21T11:12:01Z"
-  },
-  {
-    "titlu": "Centru medical nou inaugurat în orașul Orhei",
-    "rezumat": "Locuitorii din Orhei beneficiază de noi servicii medicale prin deschiderea clinicii Mostelle. Aceasta va oferi consultații de specialitate și investigații medicale variate într-o nouă filială din oraș.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/articol-comercial/premiera-pentru-locuitorii-din-orhei-un-nou-centru-medical-si-a-deschis-usile-ce-servicii-vor-fi-disponibile-video---2774527.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/19/1797669260-16daadd2-9dfb-4a5a-b821-e3f6c2e5f568.webp",
-    "data": "2026-12-21T11:12:01Z"
   }
 ]
