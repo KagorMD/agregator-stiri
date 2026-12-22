@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "SpaceX a recuperat cu succes atât racheta Starship, cât și propulsorul",
+    "rezumat": "Elon Musk a anunțat o premieră istorică în industria aerospațială. Întregul sistem orbital a fost recuperat în siguranță de SpaceX.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/56/25/1200x675_cmsv2_72570ea6-f8c4-5e5c-806d-58b9cf32812f-10045625.jpg",
+    "data": "2026-12-22T20:52:15Z"
+  },
+  {
+    "titlu": "Moment istoric: SpaceX a recuperat ambele trepte ale rachetei Starship",
+    "rezumat": "Pentru prima dată în istorie, atât treapta superioară, cât și propulsorul unei rachete orbitale au fost recuperate intacte.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/videos/cq988yn96773o",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
+    "data": "2026-12-22T20:52:15Z"
+  },
+  {
+    "titlu": "Guvernul a aprobat amendamente bugetare de peste 600 de milioane de lei",
+    "rezumat": "Executivul a suplimentat bugetul pe 2027 cu 639 de milioane de lei prin redistribuiri interne. Măsura nu afectează ținta de deficit.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/guvernul-a-aprobat-amendamente-de-639-de-milioane-de-lei-la-bugetul-pe-2027-unde-vor-ajunge-banii-23864555",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8176662-mediafax_foto-alexandru_dobre-scaled-e1797279736566.jpg",
+    "data": "2026-12-22T20:52:15Z"
+  },
+  {
+    "titlu": "Agresiune armată în Trenul Prieteniei pe ruta București-Chișinău",
+    "rezumat": "Un bărbat a fost înjunghiat în timpul călătoriei cu trenul spre Chișinău. Forțele de ordine au intervenit de urgență la fața locului.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/un-barbat-a-fost-injunghiat-in-trenul-prieteniei-pe-ruta-bucuresti-nord-chisinau-politia-a-intervenit-de-urgenta-21097380",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/befunky-collage-2026-12-22t224738-229.jpg",
+    "data": "2026-12-22T20:52:15Z"
+  },
+  {
+    "titlu": "Bătălie pentru Supercupa Italiei: Inter întâlnește formația Lazio",
+    "rezumat": "Cele două echipe se luptă direct pentru trofeul Supercupei Italiei. Partida a început sub semnul ocaziilor importante.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/inter-lazio-0-1-acum-digisport-ro-bara-pentru-lautaro-martinez-4675783",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyMiUyRjMxNDExMTBfMzE0MTExMF9w/cm9maW1lZGlhLTExNjIwNTMzMTMuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/MzY3MDM1Zjg1ZDdmYTFmNGYwZDk4OWE5YjFlZGRmZGE=.thumb.jpg",
+    "data": "2026-12-22T20:52:15Z"
+  },
+  {
+    "titlu": "Raiffeisen Bank reduce limita zilnică pentru retragerile de numerar la bancomat",
+    "rezumat": "Banca a anunțat că plafonul zilnic de retragere de la ATM va scădea la 10.000 de lei începând din 28 decembrie.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/noua-limitare-a-cashului-raiffeisen-bank-reduce-limita-zilnica-de-retragere-de-numerar-de-la-atm-la-10-000-de-lei_1007522.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/02/raiffeisen_0_0_468X10000.jpg",
+    "data": "2026-12-22T20:52:15Z"
+  },
+  {
+    "titlu": "Ministrul Muncii susține că amendamentele bugetare nu modifică liniile principale",
+    "rezumat": "Florin Manole a explicat că schimbările aduse bugetului pe 2027 nu afectează direcțiile strategice stabilite inițial.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/ministrul-muncii-amendamentele-la-legea-bugetului-pe-2027-nu-schimba-major-arhitectura-initiala-temele-foarte-mari-au-fost-decise-4091801",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNCUyRjI4JTJGMjcwMTY5MV8yNzAx/NjkxX3Bob3RvLWNvbGxhZ2VfcG5nLTIw/MjUtMDctMjJUMjEyNzIwXzM5My5wbmcm/dz0xMjAwJmg9NjMwJnpjPTEmaGFzaD1j/OTRmMDhjN2E2Y2YyOWU1MjBkODFmZTgyZjJkN2M4Yw==.thumb.jpg",
+    "data": "2026-12-22T20:52:15Z"
+  },
+  {
     "titlu": "Guvernul a aprobat amendamente de 639 milioane de lei pentru anul 2027",
     "rezumat": "Executivul a aprobat noi amendamente la pachetul fiscal-bugetar pentru 2027, fără a crește deficitul. Fondurile sunt asigurate prin redistribuirea unor sume din bugetul Ministerului Finanțelor.",
     "sursa": "News.ro",
@@ -6235,68 +6298,5 @@
     "link": "https://www.theverge.com/gadgets/1060814/samsung-announces-the-chip-thatll-power-some-galaxy-s27-phones",
     "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/processor-moproc-exynos2700-kv-pc.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
     "data": "2026-12-22T10:12:36Z"
-  },
-  {
-    "titlu": "Katherina Reiche: Germania are nevoie de o reformă economică",
-    "rezumat": "Eksperta germană subliniază importanța investițiilor în tehnologii AI și în sectorul de apărare pentru revitalizarea economiei. Aceasta pledează pentru o relaxare a reglementărilor europene stricte.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/46/17/1200x675_cmsv2_4a919ded-ec96-527c-84e3-728c63f480a0-10044617.jpg",
-    "data": "2026-12-22T10:12:36Z"
-  },
-  {
-    "titlu": "Presa internațională scrie despre probleme în căsnicia cuplului Ian Somerhalder - Nikki Reed",
-    "rezumat": "După peste zece ani de relație, cuplul format din actorul Ian Somerhalder și Nikki Reed ar traversa o perioadă dificilă. Informația a fost preluată din presa internațională, care citează surse apropiate celor doi.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/9c4cc0a9e3e828b5/probleme-in-paradis-pentru-ian-somerhalder-si-nikki-reed-ce-se-intampla-in-casnicia-celebrului-actor-din-the-vampire-diaries.html",
-    "imagine": "https://media.unimedia.info/unimedia/2026122212128/c2ac97363141f5aa361824987af4ff7e20957f66f15953a1bea7de29adb82fb6.png",
-    "data": "2026-12-22T10:12:36Z"
-  },
-  {
-    "titlu": "Bătrân de 65 de ani reținut pentru tâlhărie în Capitală",
-    "rezumat": "Un bărbat de 65 de ani a fost reținut după ce ar fi furat geanta unei tinere, care conținea 8.000 de lei. În urma perchezițiilor, polițiștii au găsit la domiciliul acestuia droguri, dispozitive de consum și alte cinci persoane în stare de ebrietate.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/03a5354fea75f882/video-jos-la-pamant-un-barbat-de-65-de-ani-incatusat-dupa-ce-ar-fi-furat-geanta-unei-tinere-cu-8-000-de-lei-ce-au-gasit-politistii-la-el-acasa.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261222111240/763b4d66932a10d59eaa44024b669627e5e1b3b1c966b8da0f237b869a06db57.png",
-    "data": "2026-12-22T10:02:14Z"
-  },
-  {
-    "titlu": "Nou concurent pentru Daniel Bîrligea la Frosinone",
-    "rezumat": "Atacantul român Daniel Bîrligea va avea un nou rival pe post la echipa italiană Frosinone. Clubul a ajuns la un acord pentru transferul suedezului Paulos Abraham de la formația Hammarby.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/italia/concurenta-noua-pentru-daniel-birligea-frosinone-plateste-4-milioane-de-euro-pentru-un-atacant-de-top.html",
-    "imagine": "https://www.sport.ro/img/2026/11/28/155602/birligea.jpg?fm=jpg&q=80&fit=crop&crop=4096%2C2304%2C0%2C85&w=1280",
-    "data": "2026-12-22T10:02:14Z"
-  },
-  {
-    "titlu": "Trafic îngreunat și drumuri blocate în vestul României",
-    "rezumat": "Șoselele din vestul țării sunt aglomerate pe sensul de intrare din cauza românilor care se întorc acasă de sărbători. Autoritățile au mobilizat echipaje suplimentare pentru a fluidiza traficul pe autostradă.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/trafic/politia-de-frontiera-aglomeratie-sosele-drumuri-sarbatori-iarna-2026-2055104",
-    "imagine": "https://s1.ziareromania.ro/?mmid=f014e56b420884f7ce",
-    "data": "2026-12-22T10:02:14Z"
-  },
-  {
-    "titlu": "Comerțul cu animale exotice din Guyana intră în declin",
-    "rezumat": "Industria capturării și exportului de animale exotice din Guyana se confruntă cu o scădere semnificativă a numărului de exemplare disponibile. Această piață veche de generații atrage tot mai multe controverse și o vigilență sporită din partea autorităților.",
-    "sursa": "Inside Climate News",
-    "regiune": "INT",
-    "link": "https://insideclimatenews.org/news/22122026/exotic-wildlife-trade-from-guyana",
-    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/10b.jpg",
-    "data": "2026-12-22T10:02:14Z"
-  },
-  {
-    "titlu": "Dezvoltator indie abandonat jocul după o clonare AI",
-    "rezumat": "Un programator independent a decis să renunțe la crearea de jocuri video, frustrat că munca sa de cinci ani a fost copiată complet de ChatGPT în doar 20 de minute.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/jocuri/un-dezvoltator-independent-paraseste-industria-jocurilor-video-dupa-ce-munca-sa-de-cinci-ani-a-fost-clonata-in-20-de-minute-cu-chatgpt-19291867",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/joc-curse-auto-arcade-steam-grafica-retro.jpg",
-    "data": "2026-12-22T10:02:14Z"
   }
 ]
