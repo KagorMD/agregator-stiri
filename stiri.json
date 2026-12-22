@@ -1,5 +1,50 @@
 [
   {
+    "titlu": "Mădălin Hodor: Ceaușescu a ezitat să fugă pe 22 decembrie 1989",
+    "rezumat": "Istoricul Mădălin Hodor susține că Nicolae Ceaușescu nu a vrut să părăsească sediul CC. Dictatorul a „înghețat” în momentul în care a aflat că mulțimea a intrat în piață.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/evenimente/istoricul-madalin-hodor-daca-nicolae-ceausescu-nu-ar-fi-inghetat-la-intrarea-oamenilor-in-piata-el-n-ar-fi-plecat-din-sediul-cc-4091859",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIzJTJGMzE0MTE2MV8zMTQx/MTYxX3Byb2ZpbWVkaWEtMDU2Njk5MzQ2/NS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1mMjdmYWI2MWE2ZDUzZjhkOGU2ZDdkZTQ5ZDdmMTI4OA==.thumb.jpg",
+    "data": "2026-12-22T22:32:14Z"
+  },
+  {
+    "titlu": "Reacția presei din Italia după eșecul lui Cristi Chivu în Supercupă",
+    "rezumat": "Jurnaliștii italieni au analizat prestația echipei conduse de Cristi Chivu. Inter a pierdut Supercupa Italiei în fața celor de la Lazio, scor 1-2.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/ce-nota-a-primit-cristi-chivu-de-la-italieni-dupa-ce-a-pierdut-supercupa-cu-inter-toate-carentele-4676727",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyMiUyRjMxNDExNDhfMzE0MTE0OF9j/cmlzdGktY2hpdnUtaW50ZXIuanBnJnc9/MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9ZmU4/ZjM3NGE2NDlmNzk4Y2ExYWQ2YThlNTQ3MjVlMTU=.thumb.jpg",
+    "data": "2026-12-22T22:32:14Z"
+  },
+  {
+    "titlu": "SpaceX a recuperat un component esențial pentru rachetele sale",
+    "rezumat": "Compania SpaceX a reușit să recupereze o piesă extrem de importantă pentru tehnologia rachetelor. Aceasta a fost găsită înmlăștinită în sudul statului Texas.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450.jpg",
+    "data": "2026-12-22T22:32:14Z"
+  },
+  {
+    "titlu": "Lazio a învins-o pe Inter Milano și a câștigat Supercupa Italiei",
+    "rezumat": "Lazio și-a adjudecat Supercupa Italiei după un meci disputat împotriva lui Inter Milano pe stadionul Giuseppe Meazza. Partida s-a încheiat cu scorul de 2-1 pentru formația romană.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/italia/nota-primita-de-cristi-chivu-dupa-ce-inter-a-pierdut-supercupa-italiei.html",
+    "imagine": "https://www.sport.ro/img/2026/12/22/222723/imago1087473051h.jpg?fm=jpg&q=80&fit=crop&crop=6000%2C3375%2C0%2C500&w=1280",
+    "data": "2026-12-22T22:32:14Z"
+  },
+  {
+    "titlu": "Noi atacuri rusești asupra orașelor Kiev și Zaporojie",
+    "rezumat": "Forțele ruse au lansat noi raiduri aeriene asupra Ucrainei, vizând capitala Kiev și Zaporojie. Anterior, președintele Volodimir Zelenski avertizase că Moscova încearcă să divizeze regiunea Zaporojie.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/22/russia-launches-strikes-on-kyiv-and-zaporizhzhia-ahead-of-holiday-truces",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/56/65/1200x675_cmsv2_74ada1aa-0a9c-5e08-9db6-eda19c7b4bba-10045665.jpg",
+    "data": "2026-12-22T22:32:14Z"
+  },
+  {
     "titlu": "Chivu a ratat Supercupa Italiei după eșecul cu Lazio",
     "rezumat": "Echipa Inter Milano, condusă de Cristi Chivu, a pierdut finala Supercupei Italiei pe teren propriu. Formația Lazio Roma s-a impus cu scorul de 2-1 pe stadionul Giuseppe Meazza.",
     "sursa": "Mediafax",
@@ -6252,51 +6297,6 @@
     "regiune": "MD",
     "link": "https://unimedia.info/ro/news/e909f9039c011833/video-toti-tac-si-se-ascund-cu-capul-in-nisip-primaria-cere-guvernului-clarificari-pe-calitate-aerului-din-chisinau-dupa-arderea-pacurii-de-termoelectrica-cine-a-verificat-ce-respira-oamenii.html",
     "imagine": "https://media.unimedia.info/unimedia/2026122212128/eedaa4a600edf2e26b1475578f94e683e2a6cd8d326c17647d5d55a85c7f756f.png",
-    "data": "2026-12-22T10:52:24Z"
-  },
-  {
-    "titlu": "Replica Ministrului Energiei pentru Ion Ceban despre calitatea asfaltului",
-    "rezumat": "Ministrul Energiei, Dorin Junghietu, a explicat că starea carosabilului nu depinde de arderea păcurii. Acesta a clarificat că fenomenele meteo și diferențele termice sunt adevăratele cauze pentru formarea poleiului.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/politic/dorin-junghietu-ii-da-lui-ion-ceban-o-lectie-de-fizica-pacura-nu-are-legatura-cu-asfaltul-alunecos-video---2774714.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/22/1797935308-896df59c-602d-4fc5-bd33-ac4d03264b4f.webp",
-    "data": "2026-12-22T10:52:24Z"
-  },
-  {
-    "titlu": "Iranul suspendă din nou activitatea instituțiilor publice pentru economisirea energiei",
-    "rezumat": "Autoritățile iraniene au închis instituțiile publice pentru a treia oară în ultimele două săptămâni. Măsura a fost luată pentru a face față crizei energetice, cursurile fiind mutate în mediul online.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/iranul-inchide-din-nou-institutiile-publice-pentru-a-economisi-energie_1007349.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/03/iran-teheran-2543565.jpg",
-    "data": "2026-12-22T10:52:24Z"
-  },
-  {
-    "titlu": "Proteste masive ale drumarilor: cer salarii decente și condiții mai bune",
-    "rezumat": "Angajații de la drumuri au început o serie de proteste la nivel național. Aceștia sunt nemulțumiți de reticența autorităților în a le soluționa revendicările salariale.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/eveniment/la-inaugurari-sunteti-toti-la-deszapeziri-suntem-doar-noi-drumarii-protesteaza-pentru-salarii-mai-mari-676436.html",
-    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/22/5TV8shfvhCh_3O.jpg",
-    "data": "2026-12-22T10:52:24Z"
-  },
-  {
-    "titlu": "Conducerea Uzinei Mecanice Cugir, trimisă în judecată pentru corupție",
-    "rezumat": "Directorul general și cel adjunct al Uzinei Mecanice Cugir au fost trimiși în judecată de DNA. Aceștia sunt acuzați că au primit mită în valoare de 10.000 de euro de la reprezentanții unei firme colaboratoare.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/justitie/directorul-uzinei-mecanice-cugir-si-adjunctul-trimisi-in-judecata-de-dna-cei-doi-sunt-acuzati-ca-au-primit-10-000-de-euro-mita-4091077",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOSUyRjE1JTJGMjk1Nzk5M18yOTU3/OTkzX1NjcmVlbnNob3QtMjAyNi0wOS0x/NC0yMzUzNDgucG5nJnc9MTIwMCZoPTYz/MCZ6Yz0xJmhhc2g9NzdmOTc0MjBmNGFkYWE3ZjFmYTcyM2I0NjI5OGYzNWU=.thumb.jpg",
-    "data": "2026-12-22T10:52:24Z"
-  },
-  {
-    "titlu": "Moldovenii din Irlanda vor beneficia oficial de pensii și prestații sociale",
-    "rezumat": "Acordul privind securitatea socială dintre Republica Moldova și Irlanda a fost publicat în Monitorul Oficial. Documentul permite cetățenilor moldoveni care au lucrat în Irlanda să își valorifice stagiul de cotizare pentru pensie.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/moldovenii-care-muncesc-sau-au-muncit-in-irlanda-vor-putea-primi-pensii-documentul-publicat-in-monitorul-oficial",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/10/irlanda-moldova.jpg",
     "data": "2026-12-22T10:52:24Z"
   }
 ]
