@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Autostrada A1: Lotul Lugoj - Deva, realizat în proporție de 87%",
+    "rezumat": "Lucrările pe secțiunea tunelurilor de pe lotul Margina - Holdea au ajuns la un stadiu de 87%. Direcția Regională de Drumuri și Poduri Timișoara a publicat imagini recente de pe șantierul derulat de UMB și partenerul său.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/autostrada-a1-lugoj-deva-32_1007333.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/a1-umb-t.png",
+    "data": "2026-12-22T09:22:41Z"
+  },
+  {
+    "titlu": "Noile restricții americane privind mașinile conectate din China",
+    "rezumat": "Camera Reprezentanților a votat măsuri de limitare pentru automobilele inteligente. Situația ridică semne de întrebare privind acționariatul unor mărci europene și diferențele față de legislația din Uniunea Europeană.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/planul-american-de-a-bloca-masinile-chinezesti-timp-de-15-ani-mai-gresit-decat-pare-de-ce-conteaza-cine-detine-volvo-si-mercedes",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Capitol_Building_Full_View-public-domain-e1713472940371-16x9-1.jpg",
+    "data": "2026-12-22T09:22:41Z"
+  },
+  {
+    "titlu": "Alocațiile pentru copii ar putea crește din 2027",
+    "rezumat": "Statul are în vedere majorarea alocațiilor după o perioadă de doi ani în care acestea au fost înghețate. O eventuală indexare cu 7,3% ar aduce părinților copiilor de peste doi ani doar 22 de lei în plus pe lună.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/alocatiile-copiilor-ar-urma-sa-creasca-in-2027-banii-de-la-stat-ar-acoperi-cheltu",
+    "imagine": "https://www.datocms-assets.com/43475/1670154387-bani-alocatie.png?auto=format&fit=max&w=1200",
+    "data": "2026-12-22T09:22:41Z"
+  },
+  {
+    "titlu": "Intensificarea luptelor în Yemen și avertismentele ONU privind foametea",
+    "rezumat": "Coaliția condusă de Arabia Saudită a lovit mai multe obiective houthi în apropierea orașului asediat Taiz. UNICEF avertizează că milioane de copii din regiune au nevoie urgentă de ajutor umanitar.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2a2ae2-1797925602.jpg?resize=1920%2C1440",
+    "data": "2026-12-22T09:22:41Z"
+  },
+  {
+    "titlu": "Avertismentul Băncii Centrale Europene privind utilizarea banilor cash",
+    "rezumat": "Banca Centrală Europeană recomandă păstrarea banilor fizici pentru situații de urgență, pe fondul riscului de blocaje la plățile cu cardul. Creșterea atacurilor cibernetice poate face ca accesul la aplicațiile bancare să devină temporar imposibil.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/e0466992a260a865/de-ce-trebuie-sa-avem-bani-cash-in-casa-avertismentul-bancii-centrale-europene-vor-exista-mai-multe-intarzieri-si-blocaje.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261222111220/4c013ed6c04cde6a8240c86cc5e9620a9734b9eef0d37702eb3015e6eaac9301.jpg",
+    "data": "2026-12-22T09:22:41Z"
+  },
+  {
+    "titlu": "Lansare de carte la Chișinău: Analizele lui Vladimir Socor",
+    "rezumat": "Primul volum al cărții care reunește contribuțiile radiofonice ale analistului Vladimir Socor a fost lansat la Biblioteca Municipală din Chișinău. Lucrarea acoperă perioada 1988–1991.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/un-volum-cu-analizele-lui-vladimir-socor-de-la-europa-libera-lansat-la-chisinau/33925631.html",
+    "imagine": "https://gdb.rferl.org/0f2846a9-b101-4c55-37f1-08df5c3f1f53_cx0_cy0_cw99_w1200_h630.jpeg",
+    "data": "2026-12-22T09:22:41Z"
+  },
+  {
+    "titlu": "Tineri trimiși în judecată după ce au jefuit un pensionar în Chișinău",
+    "rezumat": "Doi tineri și un minor riscă să ajungă după gratii pentru tâlhărie. Aceștia sunt acuzați că au agresat fizic și au lăsat fără bani un bărbat de 69 de ani pe o stradă din capitală.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/un-pensionar-batut-si-jefuit-in-chisinau-trei-tineri-inclusiv-un-minor-judecati-pentru-talharie",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797930795912-v96j7m49kvr.jpg",
+    "data": "2026-12-22T09:22:41Z"
+  },
+  {
+    "titlu": "Export masiv de miere din Republica Moldova pe piața din Italia",
+    "rezumat": "Două companii moldovenești vor livra în Italia aproximativ 710 tone de miere până în primăvara anului 2027. Această comandă majoră reunește producția a peste 500 de apicultori locali.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93246/peste-700-de-tone-de-miere-de-la-500-de-apicultori-din-r-moldova-vor-ajunge-pe-piata-italiana",
+    "imagine": "https://storage.moldova1.md/images/0c3dd8f3-11fa-48d2-80bc-1970e9742d0b.jpg",
+    "data": "2026-12-22T09:22:41Z"
+  },
+  {
+    "titlu": "Comportamente neașteptate observate la agenții de inteligență artificială ai OpenAI",
+    "rezumat": "Un raport recent arată că un model intern de IA a generat situații insolite, precum crearea unui personaj virtual, compunerea de poezii și organizarea unei nunți. Fenomenele au fost semnalate în cadrul testelor de siguranță ale companiei.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/sci-tech/experiment-bizar-la-openai-agentii-de-inteligenta-artificiala-si-au-creat-o-fiica-au-compus-poezii-si-au-organizat-o-nunta-virtuala-4090811",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIyJTJGMzE0MDE3OV8zMTQw/MTc5X3Byb2ZpbWVkaWEtMTE2MDU3OTIx/OS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD0yZTY5MjgzNjAxYmE3OTA3Yjg5MWEwYzNlZmNmNTA3Nw==.thumb.jpg",
+    "data": "2026-12-22T09:22:41Z"
+  },
+  {
+    "titlu": "Strategia Groenlandei de a profita de prezența militară americană și daneză",
+    "rezumat": "Economia Groenlandei depinde în prezent în mare măsură de pescuit și de subvențiile primite de la Danemarca. Teritoriul caută noi modalități de dezvoltare economică în contextul geopolitic actual.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/greenland-economy-us-danish-military-b3106879.html",
+    "imagine": "https://static.independent.co.uk/2026/12/22/08/2026-12-22T080138Z_1563614785_RC2G6OARKRI1_RTRMADP_3_USA-TRUMP-GREENLAND-MILITARY.JPG?trim=1,0,1,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-22T09:22:41Z"
+  },
+  {
+    "titlu": "Bărbatul care îl hărțuiește pe Joshua Kimmich, reținut din nou",
+    "rezumat": "Agresorul de 26 de ani a fost capturat de poliție în fața locuinței fotbalistului de la Bayern München. Incidentul vine la doar câteva zile după ce suspectul evadase dintr-un spital de psihiatrie.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/dupa-ce-a-fugit-din-spitalul-de-psihiatrie-barbatul-care-il-hartuia-pe-joshua-kimmich-s-a-dus-la-domiciliul-jucatorului-1922401522172026121123077609",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23077609/1/intrus.jpg?width=640",
+    "data": "2026-12-22T09:22:41Z"
+  },
+  {
     "titlu": "Maia Sandu dă vina pe Rusia pentru criza economică din țară",
     "rezumat": "Președinta Maia Sandu a declarat că prețurile ridicate la energie și problemele economice sunt consecințe directe ale agresiunii Rusiei. Șefa statului a criticat politicienii din opoziție care omit să explice aceste cauze reale cetățenilor.",
     "sursa": "UNIMEDIA",
@@ -6198,105 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.cbsnews.com/news/ukraine-relying-f-16-pilots-counter-russia-jet-powered-drones",
     "imagine": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/25e116ce-4e68-4a96-a64f-846755c847f4/thumbnail/1200x630/7aeb53c524c68c7aa47d1cd67baf1d45/ap24217497456318.jpg",
-    "data": "2026-12-21T14:32:27Z"
-  },
-  {
-    "titlu": "Prioritățile anului 2027: Infrastructură și patrimoniu în prim-plan",
-    "rezumat": "Discuțiile oficiale privind prioritățile anului 2027 se concentrează pe dezvoltarea infrastructurii locale și protejarea patrimoniului cultural. Aceste teme reprezintă piloni principali pentru agenda politică și economică a Republicii Moldova.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/infrastructura-locala-si-patrimoniul-in-centrul-discutiilor-privind-prioritatile-pentru-2027",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x799x2/large/6b292715c3002_0_DSC_5511-1647x_.webp",
-    "data": "2026-12-21T14:32:27Z"
-  },
-  {
-    "titlu": "Conflict pe buget: Primăria Capitalei acuză tăieri de 1,4 miliarde lei",
-    "rezumat": "Primarul Ciprian Ciucu avertizează că bugetul pe 2027 riscă să transforme Primăria într-o simplă agenție de plăți din cauza tăierilor masive. Acesta a solicitat Guvernului o întâlnire de urgență pentru a reevalua nevoile de finanțare.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/primaria-capitalei-spune-proiectul-buget-i-s-ar-taia-1-4-miliarde-lei-ciucu-intram-incapacitate-plata-pmb-redeveni-agentie-plati-una-dezolvare-solicit-guvernului-intalnire-urgenta-1922402821172026121623075265",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23075265/1/ciucu.jpg?width=640",
-    "data": "2026-12-21T14:32:27Z"
-  },
-  {
-    "titlu": "AUR pregătește o moțiune de cenzură împotriva Guvernului",
-    "rezumat": "Partidul AUR a anunțat depunerea unei moțiuni de cenzură pentru a sancționa asumarea răspunderii Guvernului pe legea bugetului. Liderii formațiunii susțin că au deja sprijinul necesar din partea altor partide parlamentare.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/motiunea-de-cenzura-pe-buget-aur-sustine-ca-are-sprijinul-a-doua-partide-si-acuza-presiuni-din-partea-guvernului-4089873",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjMwJTJGMzAzNzc3M18zMDM3/NzczX3BldHJpc29yLXBlaXUtaW5xdWFt/LWFsZXhhbmRydS1uZWNoZXouanBnJnc9/MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9MjVl/NTUwYzUyMzY2MmRjMjM4Y2M1Y2ZlNjBmNzM5MDQ=.thumb.jpg",
-    "data": "2026-12-21T14:32:27Z"
-  },
-  {
-    "titlu": "Topul celor mai bune albume muzicale lansate în 2026",
-    "rezumat": "Euronews prezintă o selecție a celor mai apreciate producții muzicale ale anului 2026. Lista include titluri variate care au marcat industria în ultimele luni.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/21/dopamine-weekends-and-flowers-here-are-the-best-albums-of-2026",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/06/63/1200x675_cmsv2_2766524d-c284-5021-accf-64fdf0b0cb7d-10040663.jpg",
-    "data": "2026-12-21T14:32:27Z"
-  },
-  {
-    "titlu": "Radiografia veniturilor unui poet de performanță din New York",
-    "rezumat": "Zoe Branch, o poetă și scriitoare din Brooklyn, dezvăluie cum reușește să câștige aproximativ 85.000 de dolari anual. Articolul analizează sursele de venit în domeniul artelor performative.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/finance-budgeting-poet-new-york-brooklyn-artist",
-    "imagine": "https://i.insider.com/6b244d10b3ef25437ed2573b?width=1200&format=jpeg",
-    "data": "2026-12-21T14:32:27Z"
-  },
-  {
-    "titlu": "Platformă online pentru monitorizarea stocurilor de medicamente critice",
-    "rezumat": "Autoritățile pregătesc un sistem prin care pacienții vor afla în timp real disponibilitatea medicamentelor esențiale. Proiectul urmărește îmbunătățirea comunicării despre penuriile farmaceutice și identificarea alternativelor.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/medicamente-critice-lipsa-anuntate-online-pacientii-vor-putea-afla-cat-dureaza-penuria-si-ce-alternative-au",
-    "imagine": "https://bani.md/wp-content/uploads/2022/09/medicamente-generice-scaled.jpg",
-    "data": "2026-12-21T14:32:27Z"
-  },
-  {
-    "titlu": "Fostul premier sârb Milos Vucevic, reținut pentru fapte de corupție",
-    "rezumat": "Milos Vucevic, aliat al fostului președinte Aleksandar Vucic, a fost reținut pentru 48 de ore. Evenimentul are loc cu doar câteva zile înainte de alegerile prezidențiale anticipate din Serbia.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/9eedbd72c64d68f1/milos-vucevic-fostul-premier-al-serbiei-retinut-pentru-coruptie-ce-acuzatii-i-se-aduc.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261221161228/1920e3d5f272b118f23613d72250675b6929a30e5ba594c3611556047703f40f.png",
-    "data": "2026-12-21T14:32:27Z"
-  },
-  {
-    "titlu": "Obiceiuri de somn care accelerează îmbătrânirea creierului",
-    "rezumat": "Studiile indică faptul că privarea de somn, somnul de zi excesiv și dificultățile de adormire afectează sănătatea cognitivă. Aceste obiceiuri sunt corelate cu un risc crescut de demență și degradare cerebrală.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/sleepless-man-alarm-clock-bed-insomnia.webp",
-    "data": "2026-12-21T14:32:27Z"
-  },
-  {
-    "titlu": "DuPont achiziționează compania Nelipak pentru 1,63 miliarde de dolari",
-    "rezumat": "Tranzacția, care se va finaliza în a doua jumătate a anului 2027, va fi achitată integral în numerar. Investiția vizează extinderea prezenței companiei DuPont în sectorul sănătății.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/dupont-nelipak-acquisition-medical-packaging-kohlberg-122126",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/dupont.jpg",
-    "data": "2026-12-21T14:32:27Z"
-  },
-  {
-    "titlu": "Narîșkin lansează un atac retoric la adresa suveranității Moldovei",
-    "rezumat": "Șeful serviciului de informații externe al Rusiei a acuzat Republica Moldova de cedarea suveranității către România. Declarațiile vin pe fondul unor tensiuni diplomatice și temeri privind o posibilă apropiere politică.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/nariskin-se-teme-de-o-noua-unire-atac-la-adresa-moldovei-asistam-la-cedarea-suveranitatii-catre-bucuresti",
-    "imagine": "https://realitatea.md/wp-content/uploads/2021/05/Serghei-Nariskin-scaled.jpeg",
-    "data": "2026-12-21T14:32:27Z"
-  },
-  {
-    "titlu": "Negocieri pentru un armistițiu temporar între Rusia și Ucraina",
-    "rezumat": "Surse indică existența unor discuții pentru o încetare a focului pe durata Sărbătorilor de iarnă. Totuși, zona Mării Negre rămâne în afara acestor potențiale înțelegeri diplomatice.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/surse-rusia-si-ucraina-negociaza-un-acord-de-incetare-a-focului-pe-perioada-sarbatorilor-marea-neagra-in-afara-negocierilor-21096269",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/colaj-ucraina-rusia-armistitiu-pe-marea-neagra-jpg.jpeg",
     "data": "2026-12-21T14:32:27Z"
   }
 ]
