@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Roboții autonomi construiesc parcuri solare în SUA din cauza crizei de personal",
+    "rezumat": "Companiile americane utilizează roboți dotați cu inteligență artificială pentru a accelera construcția parcurilor solare. Această tehnologie vine ca o soluție la deficitul acut de personal din sector.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/energie-regenerabila/robotii-construiesc-parcuri-solare-in-sua-pe-fondul-unui-deficit-de-forta-de-munca-19291892",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/robot-maximo-instalare-panouri-solare-scaled.jpg",
+    "data": "2026-12-22T18:12:30Z"
+  },
+  {
+    "titlu": "Nvidia pregătește un plan de urgență pentru succesiunea conducerii",
+    "rezumat": "Directorul general Jensen Huang a declarat că îndepărtarea sa de la conducere ar fi o lovitură puternică pentru companie. În acest context, Nvidia și Consiliul de Administrație au creat o echipă de criză pentru continuitatea afacerii.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/jensen-huang-nvidia-emergency-succession-plan-hit-by-bus-2026-12",
+    "imagine": "https://i.insider.com/6b2aae79bf37b7eb32ee0212?width=1200&format=jpeg",
+    "data": "2026-12-22T18:12:30Z"
+  },
+  {
+    "titlu": "Secretarul Apărării din SUA, convocat în Congres pentru explicații privind Iranul",
+    "rezumat": "Pete Hegseth trebuie să se prezinte în fața Congresului american pe 12 ianuarie. Audierea a fost solicitată de un senator democrat pentru clarificări legate de conflictul cu Iranul.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/seful-pentagonului-pete-hegseth-a-fost-convocat-sa-se-prezinte-in-ianuarie-in-fata-congresului-sua-pentru-a-da-socoteala-cu-privire-la-razboiul-cu-iranul_1007545.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/03/Pete-Hegseth.jpg",
+    "data": "2026-12-22T18:12:30Z"
+  },
+  {
+    "titlu": "Cele mai apreciate gadgeturi tehnologice pentru cadourile de sărbători",
+    "rezumat": "Specialiștii au selectat și testat cele mai bune produse tech ideale pentru cadouri. Recomandările vin în sprijinul celor care caută cadouri potrivite înainte de finalul sezonului.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/home-and-office/best-tech-gift-2026",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/Tech-Gifts-Guide.jpg",
+    "data": "2026-12-22T18:12:30Z"
+  },
+  {
+    "titlu": "Primarul Belgradului, vizat de o anchetă privind nedeclararea unor proprietăți",
+    "rezumat": "Edilul capitalei Serbiei a fost reținut în urma unor nereguli legate de nedeclararea unei vile de lux din Trieste. Cazul a stârnit un interes intens în presa regională.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/primarul-belgradului-arestat-pentru-nedeclararea-vilei-din-trieste-si-a-altor-bunuri",
+    "imagine": "https://www.ziarulnational.md/getimages/860x541x2/large/6b2aaf422a80d_aleksandar-sapic-tw.webp",
+    "data": "2026-12-22T18:12:30Z"
+  },
+  {
+    "titlu": "Condamnări grele în dosarul morții legendarului fotbalist Diego Maradona",
+    "rezumat": "Un tribunal din Argentina a condamnat șase cadre medicale la pedepse de până la 10 ani de închisoare. Instanța a stabilit că neglijența în îngrijirea la domiciliu a dus la decesul fostului sportiv.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/22/maradonas-personal-doctor-sentenced-to-10-years-in-prison",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/44/88/1200x675_cmsv2_e8b2a65c-ac90-53e9-a005-c848996bde97-10044488.jpg",
+    "data": "2026-12-22T18:12:30Z"
+  },
+  {
+    "titlu": "Prognoza meteo pentru Crăciun și Revelion: Temperaturile scad în toată țara",
+    "rezumat": "Administrația Națională de Meteorologie a publicat estimările pentru perioada sărbătorilor de iarnă. Meteorologii anunță răcirea vremii și precipitații în mai multe regiuni.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/meteo/anm-anunta-cum-va-fi-vremea-de-craciun-si-de-2581197.html",
+    "imagine": "https://cdn.adh.reperio.news/image-8/8ae02091-69da-462b-a922-e76ee2d83594/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-22T18:12:30Z"
+  },
+  {
+    "titlu": "Ucraina a lovit ținte rusești cu prima sa rachetă balistică națională",
+    "rezumat": "Forțele ucrainene au utilizat cu succes o rachetă balistică de fabricație proprie împotriva unei baze militare din Herson. Este prima utilizare confirmată a acestei tehnologii militare autohtone.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93302/ucraina-loveste-tinte-militare-rusesti-cu-prima-sa-racheta-balistica-de-productie-proprie",
+    "imagine": "https://storage.moldova1.md/images/9bd8dca3-75f1-4b6a-8b2f-f80c5aeca8fd.jpg",
+    "data": "2026-12-22T18:12:30Z"
+  },
+  {
+    "titlu": "Un fost politician fugar, capturat într-o vilă de lux cu buncăr secret",
+    "rezumat": "Un fost consilier județean din Bacău, urmărit internațional timp de patru ani, a fost prins de autorități. Acesta se ascundea într-o locuință dotată cu spații ingenioase de refugiu.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/politicianul-fugar-laurentiu-ganea-prins-dupa-un-pont-traia-intro-vila-de-lux-cu-o-ascunzatoare-secreta-676495.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F22%2F676495%2Ffotojet-92-fc1bbb4c.jpg",
+    "data": "2026-12-22T18:12:30Z"
+  },
+  {
+    "titlu": "Performanța unui alpinist român de 20 de ani pe un traseu dificil",
+    "rezumat": "Darius Râpă a reușit să cucerească unul dintre cele mai dificile trasee de escaladă din Mallorca. Tânarul sportiv își propune să ajungă la Jocurile Olimpice și își continuă antrenamentele extreme.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/sporturi/romanul-de-20-de-ani-care-a-cucerit-cel-mai-greu-traseu-din-mallorca-esti-un-gandac-pe-perete-poti-sa-cazi-foarte-mult-e-locul-meu-de-joaca.html",
+    "imagine": "https://www.sport.ro/img/2026/12/22/175930/darius-rapa-foto.png?fm=jpg&q=80&fit=crop&crop=862%2C484%2C0%2C17&w=1280",
+    "data": "2026-12-22T18:12:30Z"
+  },
+  {
     "titlu": "Doliu în scrimă: A murit fostul antrenor Ioan Halmagyi",
     "rezumat": "Ioan Halmagyi, fost selecționer al lotului național de spadă, s-a stins din viață la vârsta de 86 de ani. Federația Română de Scrimă a transmis un mesaj emoționant de adio.",
     "sursa": "Gândul",
@@ -6208,95 +6298,5 @@
     "link": "https://protv.md/actualitate/ion-ceban-leaga-pacura-de-drumurile-alunecoase-din-chisinau-termoelectrica-vine-cu-explicatii-din-19-decembrie-ardem-doar-gaz---2774704.html",
     "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/22/1797925572-09a53ecc-4489-489c-a01e-9404e832f93b.webp",
     "data": "2026-12-22T08:02:14Z"
-  },
-  {
-    "titlu": "Mihai Stoica a analizat parcursul și secretul succesului echipei Rapid",
-    "rezumat": "Oficialul FCSB a vorbit despre forma bună a giuleștenilor în campionat. El a subliniat rolul important pe care îl are Daniel Pancu în ascensiunea echipei după victoria cu Dinamo.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/mihai-stoica-a-identificat-secretul-ascensiunii-rapidului-este-exact-ceea-ce-ii-trebuie-echipei.html",
-    "imagine": "https://www.sport.ro/img/2025/07/31/080333/mihai-stoica-fcsb.jpg?fm=jpg&q=80&fit=crop&crop=1232%2C693%2C0%2C48&w=1280",
-    "data": "2026-12-22T08:02:14Z"
-  },
-  {
-    "titlu": "Condiția pusă de SUA Europei pentru garantarea securității Ucrainei",
-    "rezumat": "Un reprezentant al administrației americane a transmis că Ucraina nu va primi protecție din partea Statelor Unite fără un acord de securitate încheiat cu Rusia. Această poziție pune presiune pe statele europene să negocieze o nouă ordine regională.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/mesajul-lui-kushner-pentru-europa-fara-un-acord-de-securitate-cu-rusia-ucraina-nu-va-beneficia-de-protectia-sua",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/1-8.jpg",
-    "data": "2026-12-22T08:02:14Z"
-  },
-  {
-    "titlu": "Bugetul Ministerului Culturii va crește semnificativ în următorii ani",
-    "rezumat": "Ministrul de resort a anunțat o majorare de aproape 30% a bugetului pentru anul 2027. Fondurile suplimentare vor fi direcționate către proiecte culturale naționale de amploare, precum restaurarea unor opere de artă.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/cultura-media/ioana-ciocan-bugetul-ministerului-culturii-creste-cu-29-92-restaurarea-covorului-de-la-ada-kaleh-si-restaurarea-tabloului-mihai-viteazul-de-mihail-lapaty-intre-proiectele-angajate-in-2027-1922405722472026120923077368",
-    "imagine": "https://i0.1616.ro/media/2/2701/33658/23077368/1/screenshot-2026-11-12-140401.png?width=640",
-    "data": "2026-12-22T08:02:14Z"
-  },
-  {
-    "titlu": "Financial Times: Republica Moldova, exemplu de rezistență pentru statele mici",
-    "rezumat": "O analiză publicată de presa internațională subliniază provocările cu care se confruntă Chișinăul. Într-o lume marcată de interesele marilor puteri, statul mic încearcă să navigheze printre numeroase riscuri de securitate.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93241/analiza-ft-r-moldova-un-exemplu-al-modului-in-care-statele-mici-incearca-sa-reziste-intr-o-lume-tot-mai-nesigura",
-    "imagine": "https://storage.moldova1.md/images/d166278d-ca65-4bae-8ef5-8cb6d9be7aac.jpg",
-    "data": "2026-12-22T08:02:14Z"
-  },
-  {
-    "titlu": "Mii de companii din Republica Moldova și-au reluat activitatea economică",
-    "rezumat": "Datele statistice arată o revigorare a mediului de afaceri moldovenesc pe parcursul ultimului an. Aproape 8.800 de firme considerate inactive au revenit pe piață, depășind considerabil cifrele din perioada precedentă.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/firmele-adormite-revin-la-viata-aproape-8800-de-companii-au-devenit-active-intr-un-singur-an",
-    "imagine": "https://bani.md/wp-content/uploads/2021/04/business-concept-signing-a-business-contract-busin-PGWLHBQ-1-scaled.jpg",
-    "data": "2026-12-22T08:02:14Z"
-  },
-  {
-    "titlu": "SUA promite sprijin Mitropoliei Basarabiei pentru recuperarea imobilelor",
-    "rezumat": "Mitropolia Basarabiei anunță că ambasadorul SUA în Republica Moldova i-a promis susținere pentru recuperarea proprietăților pierdute în perioada sovietică.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/mitropolia-basarabiei-spune-ca-ambasada-sua-o-sprijina-in-efortul-de-a-si-recupera-proprietatile/33925581.html",
-    "imagine": "https://gdb.rferl.org/912af798-c287-491f-f5f6-08df5c40fe43_w1200_h630.jpg",
-    "data": "2026-12-22T07:52:19Z"
-  },
-  {
-    "titlu": "Programul metroului de sărbători: trenurile vor circula la intervale de 9 minute",
-    "rezumat": "Metrorex a anunțat orarul trenurilor pentru Crăciun și Revelzon. Circulația se va face după graficul de weekend, cu excepția Magistralei 4.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/metroul-circula-zilele-sarbatori-interval-9-minute-exceptand-magistrala-4-intre-gara-nord-straulesti-unde-trenurile-vor-sosi-statii-12-minute-vor-circula-noaptea-revelion-1922403422032026120923077384",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23077384/1/metrou.jpg?width=640",
-    "data": "2026-12-22T07:52:19Z"
-  },
-  {
-    "titlu": "Burse lunare de 6.000 de lei pentru tinerii care lucrează în agricultură",
-    "rezumat": "Clubul Fermierilor Români lansează un program prin care oferă burse generoase tinerilor dispuși să muncească în ferme moderne.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/burse-de-6000-de-lei-pe-luna-pentru-tinerii-care-aleg-sa-munceasca-in-ferme-21096767",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2025/10/apia-incepe-platile-catre-fermierii-care-au-terenuri-cu-suprafete-de-peste-10-hectare-cati-bani-vor-incasa-si-cand-se-fac-primele-transferuri-scaled.jpg",
-    "data": "2026-12-22T07:52:19Z"
-  },
-  {
-    "titlu": "Tehnologie pe bază de lumină UV pentru eliminarea chimicalelor din apă",
-    "rezumat": "Cercetătorii de la Universitatea Yale testează o metodă inovatoare și eficientă pentru a curăța apa de substanțele poluante persistente.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/o-metoda-bazata-pe-lumina-uv-ar-putea-elimina-aproape-complet-chimicalele-eterne-din-apa-ce-au-descoperit-cercetatorii",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/raze-uv.jpg",
-    "data": "2026-12-22T07:52:19Z"
-  },
-  {
-    "titlu": "Giganții din tehnologie recrutează experți în energie pentru centrele de date",
-    "rezumat": "Cele mai mari companii din domeniul inteligenței artificiale caută specialiști în energie pentru a-și asigura electricitatea necesară funcționării.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/setea-de-energie-pentru-inteligenta-artificiala-declanseaza-cursa-gigantilor-din-ai-pentru-recrutarea-de-experti-in-energie-care-sa-ii-ajute-sa-isi-acopere-necesitatile-uriase-de-electricitate_1007262.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/02/centre-date.webp",
-    "data": "2026-12-22T07:52:19Z"
   }
 ]
