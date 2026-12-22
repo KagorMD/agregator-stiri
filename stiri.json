@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Vreme mai caldă decât media și precipitații de Sărbători",
+    "rezumat": "Administrația Națională de Meteorologie anunță temperaturi ridicate pentru această perioadă, valabile în toată țara până la mijlocul lunii ianuarie. De Crăciun și de Anul Nou sunt așteptate precipitații excedentare în anumite regiuni.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/anm-temperaturi-ridicate-cele-normale-pana-jumatatea-lunii-ianuarie-toata-tara-craciun-precipitatii-excedentare-sudul-sud-estul-tarii-iar-saptamana-anului-vest-nord-vest-local-munte-1922404122222026120723077143",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23077143/1/captura-de-ecran-2026-01-12-124454.png?width=640",
+    "data": "2026-12-22T05:52:35Z"
+  },
+  {
+    "titlu": "Euro și dolarul scad în fața leului moldovenesc",
+    "rezumat": "Moneda națională s-a apreciat marți în raport cu principalele valute, conform cursului oficial afișat de Banca Națională a Moldovei. Euro a coborât la 20,07 lei, iar dolarul american la 18,75 lei.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/2fda42efb297f8a7/euro-si-dolarul-in-scadere-cursul-valutar-afisat-de-bnm-astazi.html",
+    "imagine": "https://media.unimedia.info/unimedia/20230724230756/54de4ce5baa29312ef1d18aed18ccd6365933dd95d52105cec5bfd53a000f48a.jpg",
+    "data": "2026-12-22T05:52:35Z"
+  },
+  {
+    "titlu": "Campanie de solidaritate de Crăciun pentru copiii din Iași",
+    "rezumat": "Sute de copii din familii aflate în dificultate din Iași au primit cadouri consistente. Acțiunea a adus bucurie și sprijin pentru aproximativ 800 de minori nevoiași.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/craciunul-solidaritatii-la-iasi-sute-de-copii-din-familii-aflate-in-dificultate-au-primit-cadouri-consistente.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/22/054825/screenshot-2026-12-22-074802.png?fm=jpg&q=80&fit=crop&crop=1591%2C896%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-22T05:52:35Z"
+  },
+  {
+    "titlu": "Prognoză meteo: Temperaturi ridicate și ploi până la jumătatea lui ianuarie",
+    "rezumat": "Meteorologii indică o perioadă de patru săptămâni cu temperaturi peste media normală în România. În anumite zone din sud, est și vest sunt prognozate precipitații mai abundente.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/meteo/vreme-mai-calda-decat-normalul-pana-la-jumatatea-lunii-ianuarie-cum-vor-fi-temperaturile-in-romania-23864172",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8178202-mediafax_foto-alex_nicodim.jpg",
+    "data": "2026-12-22T05:52:35Z"
+  },
+  {
+    "titlu": "Insulele tropicale riscă să devină nelocuibile până în 2100",
+    "rezumat": "Cel puțin o treime din suprafața actuală a atolilor tropicali ar putea deveni nesigură din cauza creșterii nivelului mării. Până la sfârșitul secolului, aceste teritorii joase riscă inundații permanente.",
+    "sursa": "Carbon Brief",
+    "regiune": "INT",
+    "link": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
+    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/12/A6T74X.webp",
+    "data": "2026-12-22T05:52:35Z"
+  },
+  {
+    "titlu": "Revista presei: China anulează premiera „Dune 3”",
+    "rezumat": "Euronews România prezintă sinteza principalelor evenimente ale zilei. Printre subiecte se numără decizia Chinei privind filmul „Dune. Partea a treia” și situația livrărilor de cipuri Nvidia.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/pe-scurt-china-anuleaza-premiera-filmului-dune-partea-a-treia-china-ramane-fara-c-22-decembrie-2026",
+    "imagine": "https://www.datocms-assets.com/43475/1797918164-cinci-articole-cu-care-sa-incepi-ziua.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-22T05:52:35Z"
+  },
+  {
+    "titlu": "Maia Sandu: Aș analiza unirea cu România în caz de pericol rus",
+    "rezumat": "Președintele Republicii Moldova a declarat că ar lua în calcul orice mijloc pentru a proteja cetățenii în fața unei amenințări ruse. Șeful statului a subliniat că siguranța populației rămâne prioritatea principală.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/maia-sandu-despre-unirea-cu-romania-in-cazul-unei-amenintari-din-partea-rusiei-as-analiza-toate-mijloacele-pentru-a-proteja-cetatenii",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797918385913-ipd71kyrea.jpg",
+    "data": "2026-12-22T05:52:35Z"
+  },
+  {
+    "titlu": "Racheta Starship a celor de la SpaceX a devenit operațională",
+    "rezumat": "Vehiculul spațial a atins stadiul operațional, urmând să intre într-o etapă de extindere a activității. Specialiștii menționează totuși că există o serie de rezerve tehnice.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293.jpg",
+    "data": "2026-12-22T05:52:35Z"
+  },
+  {
+    "titlu": "Expert-Grup: Progrese instituționale majore în economia Moldovei în 2026",
+    "rezumat": "Anul 2026 a fost marcat de un șoc energetic extern gestionat cu o creștere economică modestă. Economiștii remarcă însă progrese la nivel instituțional, în contextul revenirii inflației cu două cifre.",
+    "sursa": "Mold-Street",
+    "regiune": "MD",
+    "link": "https://www.mold-street.com/noutate/top-5-succese-ale-anului-2026-progrese-institutionale-nu-macroeconomice",
+    "imagine": "https://www.mold-street.com/storage/news_img/2019/11/01/news0_mediu.jpg",
+    "data": "2026-12-22T05:52:35Z"
+  },
+  {
     "titlu": "Verificarea taloanelor de pensie în 2027: ce trebuie să urmărească beneficiarii",
     "rezumat": "Pensionarii trebuie să verifice atent rubricile de pe cupon pentru a înțelege cum au fost calculate majorările sau diferențele lunare. Compararea datelor cu decizia de pensionare clarifică sumele primite.",
     "sursa": "Adevărul",
@@ -6217,86 +6298,5 @@
     "link": "https://www.news.ro/politic-intern/senatorii-pnl-cer-schimbarea-senatorului-aur-mircia-chelaru-functia-presedinte-comisiei-aparare-senatului-reprezinta-vulnerabilitate-apararea-romaniei-iar-psd-retraga-urgenta-sprijinul-1922403421562026121323074804",
     "imagine": "https://i0.1616.ro/media/2/2701/33605/23074804/1/897384335-1687701989382372-4104899996592433052-n.jpg?width=640",
     "data": "2026-12-21T11:42:23Z"
-  },
-  {
-    "titlu": "A murit legendarul cântăreț egiptean Mohamed Mounir",
-    "rezumat": "Artistul egiptean Mohamed Mounir s-a stins din viață la vârsta de 72 de ani. Ministerul Culturii din Egipt a transmis că dispariția sa reprezintă o pierdere uriașă pentru lumea artistică.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-06T162423Z_284775108_RC2B3N9LP21B_RTRMADP_3_EGYPT-MOUNIR-1797850982.jpg?resize=1920%2C1440",
-    "data": "2026-12-21T11:42:23Z"
-  },
-  {
-    "titlu": "Doi suspecți reținuți în Franța pentru un atac terorist dejucat",
-    "rezumat": "Autoritățile franceze au zădărnicit un plan de atac care viza politicieni și instituții de presă. Doi suspecți au fost reținuți în cadrul acestei operațiuni de securitate.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/french-france-paris-fbi-europe-b3106317.html",
-    "imagine": "https://static.independent.co.uk/2026/12/21/11/France_Attack_Thwarted_2_141.jpg?width=1200&height=800&crop=1200:800",
-    "data": "2026-12-21T11:42:23Z"
-  },
-  {
-    "titlu": "Cum a reconectat gătitul o mamă cu fiica ei la facultate",
-    "rezumat": "O mamă a reușit să îmbunătățească relația cu fiica sa plecată la studii, după ce a renunțat la mesajele obișnuite și a început să împărtășească rețete culinare pe rețelele sociale. Această schimbare simplă a apropiat-o din nou de tânără.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/sharing-recipes-helped-me-reconnect-with-my-child-at-college-2026-12",
-    "imagine": "https://i.insider.com/6b2177901d46fc6a7bdf83be?width=1200&format=jpeg",
-    "data": "2026-12-21T11:42:23Z"
-  },
-  {
-    "titlu": "Tragedie în Sălaj: trei frați au murit într-un incendiu devastator",
-    "rezumat": "Trei copii cu vârste de 1, 3 și 6 ani și-au pierdut viața după ce locuința în care se aflau a fost cuprinsă de flăcări. Potrivit pompierilor, incendiul ar fi fost provocat de un coș de fum neprotejat termic.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/trei-frati-de-un-an-3-si-6-ani-au-murit-dupa-ce-2580781.html",
-    "imagine": "https://cdn.adh.reperio.news/image-a/a64ae011-e21a-46e7-8e4d-3435fc3e3c15/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0%252C1%252C0.651",
-    "data": "2026-12-21T11:42:23Z"
-  },
-  {
-    "titlu": "Accident rutier grav în Emiratele Arabe Unite: 12 morți",
-    "rezumat": "Un autobuz și un camion s-au ciocnit violent în emiratul Sharjah, lăsând în urmă 12 morți și 31 de răniți. Acesta este al treilea accident rutier major înregistrat în țară în ultima lună.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/accident-grav-in-emiratele-arabe-unite-12-morti-si-31-de-raniti-dupa-ce-un-camion-a-lovit-un-autobuz",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/11-1-2.png",
-    "data": "2026-12-21T11:42:23Z"
-  },
-  {
-    "titlu": "Sorin Grindeanu prezintă măsurile principale pentru bugetul din 2027",
-    "rezumat": "Sorin Grindeanu a anunțat șapte decizii cheie pentru bugetul de anul viitor, printre care se numără majorarea pensiilor și a alocațiilor cu 7,3%. De asemenea, este vizată și creșterea salariului minim pe economie.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/sorin-grindeanu-prioritati-2027-sapte-decizii-noul-buget-21096079",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/sorin-grindeanu.png",
-    "data": "2026-12-21T11:42:23Z"
-  },
-  {
-    "titlu": "România, mult sub țintele europene privind electrificarea consumului",
-    "rezumat": "Ponderea electricității în consumul final de energie din România este de doar 15,9%, conform unei analize Energy Policy Group. Țara noastră se află la mare distanță de ținta asumată de Uniunea Europeană pentru anul 2040, fixată la 46%.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/romania-ramane-in-evul-mediu-la-rata-de-electrificare-suntem-la-159-fata-de-tinta-ue-pentru-2040-de-46-energy-policy-group_1007044.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/electrificare-romania-423465878.jpg",
-    "data": "2026-12-21T11:42:23Z"
-  },
-  {
-    "titlu": "Ancheită după ce mai mulți tineri au călătorit pe un tramvai în Capitală",
-    "rezumat": "Poliția din București investighează un incident în care cinci tineri s-au urcat pe acoperișul unui tramvai în mers, după ce au sărit de pe copertina unei stații din Sectorul 1. Imaginile au atras atenția autorităților.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/social/scene-periculoase-in-sectorul-1-cinci-tineri-au-sarit-pe-acoperisul-unui-tramvai-si-au-plecat-cu-el-politia-face-verificari-4089521",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIxJTJGMzEzODUzNF8zMTM4/NTM0X3RyYW12YWktY29jb3RhdGktU1RC/LmpwZyZ3PTEyMDAmaD02MzAmemM9MSZo/YXNoPTMwNWZlOTA0NTBkNzgzM2YzZjgzMzVlNWRjNzVlNTQ2.thumb.jpg",
-    "data": "2026-12-21T11:42:23Z"
-  },
-  {
-    "titlu": "Un intermediar criminal colaborează cu autoritățile SUA în ancheta Nvidia",
-    "rezumat": "Ting-Wei Sun a simulat un depozit plin de servere false cu cipuri Nvidia pentru a înșela Departamentul Comerțului. În prezent, acesta ajută autoritățile federale în investigația privind traficul ilegal de cipuri.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/chip-smuggler-helps-doj-commerce-megaspeed-nvidia-china-investigations-2026-12",
-    "imagine": "https://i.insider.com/6b25a752480751c4521e040f?width=1200&format=jpeg",
-    "data": "2026-12-21T11:32:05Z"
   }
 ]
