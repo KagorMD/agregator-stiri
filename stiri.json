@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Noi kilometri din Autostrada Moldovei se deschid înainte de Crăciun",
+    "rezumat": "Un nou tronson de peste 30 de kilometri din Autostrada A7, între Bacău și Roman, va fi deschis circulației miercuri, la ora 13:00. Astfel, șoferii vor putea circula în regim de autostradă de la Roman până la București.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/autostrada-moldovei/30-kilometri-deschisi-craciun-2055084",
+    "imagine": "https://s1.ziareromania.ro/?mmid=6af3356b4360033090",
+    "data": "2026-12-22T09:02:21Z"
+  },
+  {
+    "titlu": "Avertisment de haos pe aeroporturile din SUA din cauza vremii",
+    "rezumat": "Aeroporturile americane se pregătesc pentru cel mai aglomerat sezon din ultimii 20 de ani. O furtună de iarnă iminentă amenință însă să perturbe mii de zboruri și să provoace haos pentru călători.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/haos-pe-aeroporturile-din-sua-inainte-de-craciun-o-furtuna-de-iarna-ameninta-mii-de-zboruri",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797929813311-mzblkk0vto.jpg",
+    "data": "2026-12-22T09:02:21Z"
+  },
+  {
+    "titlu": "Prețul cărbunelui a explodat în Republica Moldova din cauza conflictului regional",
+    "rezumat": "Tona de cărbune a ajuns la 12.000 de lei în Republica Moldova, pe fondul creșterii cererii și a costurilor de transport. Situația este agravată de conflictul din Marea Neagră și de prețurile ridicate la gazele naturale.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/razboiul-din-marea-neagra-scumpeste-focul-din-sobele-moldovenilor-tona-de-carbune-a-ajuns-la-12-mii-de-lei",
+    "imagine": "https://bani.md/wp-content/uploads/2025/09/carbune.jpg",
+    "data": "2026-12-22T09:02:21Z"
+  },
+  {
+    "titlu": "Top zece cărți remarcabile despre mediu și conservare publicate recent",
+    "rezumat": "O selecție a celor mai importante zece volume dedicate științei de mediu și conservării naturii, apărute în anul 2026. Lista evidențiază lucrări esențiale pentru înțelegerea provocărilor ecologice actuale.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/10-notable-books-on-conservation-and-the-environment-published-in-2026__trashed",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18152455/Copy-of-10.-Female-jumping-spider-feeding-on-a-fly.jpg",
+    "data": "2026-12-22T09:02:21Z"
+  },
+  {
+    "titlu": "Încă 30 de kilometri din Autostrada A7, deschiși circulației de miercuri",
+    "rezumat": "CNAIR anunță inaugurarea unui nou segment de 30,3 kilometri pe Autostrada Moldovei, situat între Bacău și Roman Sud. Traficul pe acest tronson va fi deschis miercuri, începând cu ora 13:00.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/autostrada-moldovei-a7-82_1007314.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/a7-bacau-roman.jpg",
+    "data": "2026-12-22T09:02:21Z"
+  },
+  {
+    "titlu": "Moscova cere o anchetă obiectivă în Serbia și denunță un atac informațional",
+    "rezumat": "Ministrul rus al Dezvoltării Economice, Maksim Reșetnikov, a solicitat o investigație corectă privind exploziile recente din Serbia. Oficialul a acuzat existența unui atac informațional îndreptat împotriva relațiilor ruso-sârbe.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/rusia-vrea-sa-participe-la-ancheta-privind-exploziile-devastatoare-din-serbia-mos",
+    "imagine": "https://www.datocms-assets.com/43475/1797160818-profimedia-explozie-serbia.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-22T09:02:21Z"
+  },
+  {
+    "titlu": "Motivul surprinzător pentru care juristul Teodor Cârnaț a început să se vopsească",
+    "rezumat": "Teodor Cârnaț a recunoscut că își vopsește părul după ce una dintre fiicele sale l-a întrebat dacă este tatăl ei sau bunicul. Această întrebare l-a determinat să acorde o atenție mai mare aspectului său fizic.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/62a4f94885bb8a17/video-stiti-ce-mi-a-zis-mia-intrebarea-care-l-a-blocat-pe-teodor-carnat-si-l-a-determinat-sa-faca-vizite-regulate-la-coafor.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261222101256/f01febb1-ce91-44e4-851c-4c5a16254efa.png",
+    "data": "2026-12-22T09:02:21Z"
+  },
+  {
+    "titlu": "Magazinele Carrefour din România își schimbă numele după preluare",
+    "rezumat": "Pavăl Holding a anunțat că noua denumire pentru rețeaua Carrefour va fi ZECE. Tranziția se va face treptat, printr-un proces de dual-branding la nivel național.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/magazinele-carrefour-primesc-un-nou-nume-dupa-preluarea-de-catre-fratii-paval-patronii-dedeman-zece-tranzitia-are-loc-etapizat-si-vizeaza-intreaga-retea-de-magazine-1922405122432026121023077684",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23077684/1/prima-decizie-luata-de-fratii-paval-in-privinta-carrefour.jpg?width=640",
+    "data": "2026-12-22T09:02:21Z"
+  },
+  {
+    "titlu": "O profesoară în vârstă de 85 de ani a murit în urma unui bombardament",
+    "rezumat": "O fostă profesoare de 85 de ani și-a pierdut viața într-un incendiu izbucnit în locuința sa din Harkov, în urma unui atac armat. Vârstnicii rămași blocați în zona bombardată nu au putut fi evacuați la timp.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/ue/o-profesoara-de-85-de-ani-a-ars-de-vie-in-casa-sa-din-harkov-in-urma-unui-bombardament-al-rusilor-nu-a-putut-fi-evecuata-4090741",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIyJTJGMzE0MDEzOF8zMTQw/MTM4X2RvYW1uYS1mbGFjYXJpLS5qcGcm/dz0xMjAwJmg9NjMwJnpjPTEmaGFzaD1h/ZGZiMzI1ZTMxMzc1YTc2MjY3YTZkNDY3ZWQwZjIyZQ==.thumb.jpg",
+    "data": "2026-12-22T09:02:21Z"
+  },
+  {
+    "titlu": "Povestea emoționantă a tinerilor din Baimaclia care speră la o locuință proprie",
+    "rezumat": "Cinci beneficiari ai serviciului social „Locuință protejată” din satul Baimaclia împart aceeași casă de aproape trei ani. Aceștia încearcă să depășească anii petrecuți în instituții rezidențiale și își doresc un viitor stabil.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93248/campanie-moldova-1--cheia-spre-acasa--cel-mai-mare-vis-al-meu-este-sa-mi-cumpar-o-casa-si-sa-mi-fac-o-familie-",
+    "imagine": "https://storage.moldova1.md/images/995d2323-41b8-4ec3-8cd6-e64f5fda5e2c.jpg",
+    "data": "2026-12-22T09:02:21Z"
+  },
+  {
     "titlu": "Șeful Coinbase anunță sfârșitul erei speculative pentru criptomonede",
     "rezumat": "Directorul platformei Coinbase susține că piața criptomonedelor a depășit faza speculațiilor excesive. Cu toate acestea, el este acuzat de ipocrizie după ani de practici comerciale controversate.",
     "sursa": "Playtech",
@@ -6208,95 +6298,5 @@
     "link": "https://www.sport.ro/italia/lovitura-pentru-rivala-lui-cristi-chivu-in-lupta-pentru-titlu-din-italia.html",
     "imagine": "https://www.sport.ro/img/2026/12/18/200057/cristi-chivu-16-1.webp?fm=jpg&q=80&fit=crop&crop=1280%2C720%2C0%2C0&w=1280",
     "data": "2026-12-21T14:22:33Z"
-  },
-  {
-    "titlu": "Un nou tronson din Autostrada A0 Nord a fost deschis",
-    "rezumat": "Șoferii pot circula pe încă 10 kilometri din lotul care leagă Joița de Corbeanca. Noul sector asigură legătura rutieră directă cu importante artere de circulație.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/s-a-deschis-un-nou-tronson-din-autostrada-a0-nord-soferii-circula-de-astazi-de-la-ora-1600-23863953",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/autostrada-a0.jpeg",
-    "data": "2026-12-21T14:22:33Z"
-  },
-  {
-    "titlu": "Metodă inovatoare pentru crearea materialelor fosforescente",
-    "rezumat": "Cercetătorii au descoperit o modalitate eficientă de a produce materiale care strălucesc în întuneric fără a folosi elemente rare. Această tehnologie poate fi utilizată în sisteme de siguranță și securitate.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/organic-glow-in-the-dark-materials.webp",
-    "data": "2026-12-21T14:22:33Z"
-  },
-  {
-    "titlu": "Amenzi usturătoare aplicate de inspectorii ANTA în transporturi",
-    "rezumat": "Inspectorii auto din Republica Moldova au aplicat sancțiuni de aproape 235.000 de lei în urma unor controale recente. Mai multe vehicule au fost oprite din circulație din cauza neregulilor depistate.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/amenzi-de-aproape-235-000-de-lei-in-transport-ce-abateri-au-depistat-inspectorii-anta",
-    "imagine": "https://bani.md/wp-content/uploads/2026/10/ANTA.jpg",
-    "data": "2026-12-21T14:22:33Z"
-  },
-  {
-    "titlu": "Reacția Uniunii Europene privind explozia din Serbia",
-    "rezumat": "Bruxellesul și-a exprimat îngrijorarea profundă după apariția unor informații care sugerează implicarea Rusiei în explozia de la un depozit de armament sârb. Cazul este atent monitorizat de oficialii europeni.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/ue-dupa-ce-nyt-a-relatat-ca-serviciile-secrete-americane-atribuie-rusiei-exploziile-din-serbia-rapoartele-sunt-ingrijoratoare",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797862638334-1vnglyuz0gu.jpg",
-    "data": "2026-12-21T14:22:33Z"
-  },
-  {
-    "titlu": "Portugal’s largest bank latest victim in string of cyber attacks across Europe",
-    "rezumat": "Caixa Geral de Depositos temporarily suspended access to its website and app following the incident",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/portugal-caixa-geral-de-depositos-cyber-attack-b3106426.html",
-    "imagine": "https://static.independent.co.uk/2026/12/21/13/2203745515..?trim=210,0,210,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-21T14:12:56Z"
-  },
-  {
-    "titlu": "Alertă InfoCons: Mașină de tuns din China, retrasă pentru risc grav",
-    "rezumat": "O mașină de tuns din China face obiectul unei alerte europene de risc grav, după ce analizele au depistat plumb și substanțe cancerigene.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/accesorii/alerta-de-risc-grav-pentru-o-masina-de-tuns-fabricata-in-china-retrasa-de-pe-piata-dupa-ce-analizele-au-depistat-substante-toxice-si-cancerigene-19291818",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/aparat-tuns-barba-contur-vintage-t-blade-cablu-usb-scaled.jpeg",
-    "data": "2026-12-21T14:12:56Z"
-  },
-  {
-    "titlu": "Dincolo de ușile liftului. Oamenii care asigură funcționarea ascensoarelor din Chișinău",
-    "rezumat": "Întreprinderea Municipală Specializată „Liftservice” deservește peste două mii de ascensoare din municipiul Chișinău, dintre care majoritatea sunt instalate în blocurile locative. Activitatea întreprinderii presupune înt...",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/dincolo-de-usile-liftului-oamenii-care-asigura-functionarea-ascensoarelor-din-chisinau",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/coperta-1.jpg",
-    "data": "2026-12-21T14:12:56Z"
-  },
-  {
-    "titlu": "Cercetătorii japonezi au descoperit un compus din usturoi care ar putea încetini îmbătrânirea musculară. Rezultatele spectaculoase obținute în laborator",
-    "rezumat": "Un ingredient familiar din bucătărie ar putea ascunde un mecanism biologic important pentru combaterea declinului fizic asociat îmbătrânirii.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/cercetatorii-japonezi-au-descoperit-un-compus-din-usturoi-care-ar-putea-incetini-imbatranirea-musculara-rezultatele-spectaculoase-obtinute-in-laborator",
-    "imagine": "https://playtech.ro/wp-content/uploads/2025/10/usturoi-scaled.jpg",
-    "data": "2026-12-21T14:12:56Z"
-  },
-  {
-    "titlu": "Bilanț Wolt 2026: România ocupă locul al doilea între piețele Wolt la creșterea comenzilor programate, iar comenzile-cadou s-au dublat - Economica.net",
-    "rezumat": "Comenzile programate plasate pe platforma de livrări rapide Wolt au crescut cu peste 180% între 1 ianuarie și 30 noiembrie, al doilea cel mai rapid ritm de creștere dintre toate piețele Wolt, iar comenzile-cadou s-au dub...",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/bilant-wolt-2026-romania-ocupa-locul-al-doilea-intre-pietele-wolt-la-cresterea-comenzilor-programate-iar-comenzile-cadou-s-au-dublat_1007074.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Wolt-Unpacked-People-3_KV.jpg",
-    "data": "2026-12-21T14:12:56Z"
-  },
-  {
-    "titlu": "Trei frați de 1, 3 și 6 ani au murit în flăcări, după ce coliba în care locuiau a ars din temelii. Tragedie înainte de Crăciun, în Sălaj",
-    "rezumat": "Trei copii de un an, trei și șase ani și-au pierdut viața luni, 21 decembrie, în comuna Someș-Odorhei din județul Sălaj, după ce coliba în care locuiau a ars din temelii.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/incendiu-salaj/trei-frati-morti-flacari-somes-odorhei-2054958",
-    "imagine": "https://s2.ziareromania.ro/?mmid=ebd6f56b433004d7d7",
-    "data": "2026-12-21T14:12:56Z"
   }
 ]
