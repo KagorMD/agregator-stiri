@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Comisiile parlamentare au dat aviz favorabil pentru trei ambasadori",
+    "rezumat": "Comisiile de specialitate din Parlament au audiat trei candidați propuși de Ministerul Afacerilor Externe pentru posturile de ambasadori ai României în străinătate. Printre aceștia se numără Ana-Cristina Tinca, desemnată pentru conducerea Delegației României.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/aviz-favorabil-pentru-trei-ambasadori-propusi-in-comisiile-de-specialitate-din-parlament-1922402722002026121923079353",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23079353/1/corlatean-01-inq-octav-ganea.jpg?width=640",
+    "data": "2026-12-22T17:32:22Z"
+  },
+  {
+    "titlu": "Apple a lansat o actualizare de urgență pentru o vulnerabilitate critică",
+    "rezumat": "Utilizatorii Apple sunt sfătuiți să își actualizeze imediat dispozitivele. Compania a remediat o o problemă de securitate de tip zero-day folosită în atacuri țintite.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/Apple-ios-2731-update.jpg",
+    "data": "2026-12-22T17:32:22Z"
+  },
+  {
+    "titlu": "Tucker Carlson îl compară pe Donald Trump cu Nicolae Ceaușescu",
+    "rezumat": "Fostul prezentator Fox News Tucker Carlson a invocat căderea regimului Ceaușescu pentru a ilustra pierderea autorității unui lider. Jurnalistul le-a cerut apropiaților președintelui american să ia în calcul înlăturarea acestuia.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/tucker-carlson-il-compara-pe-donald-trump-cu-nicolae-ceausescu-si-cere-inlaturarea-presedintelui-american-din-functie",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797958261042-n45rf1goqc.jpg",
+    "data": "2026-12-22T17:32:22Z"
+  },
+  {
+    "titlu": "Bursa de la București a închis în creștere ședința de marți",
+    "rezumat": "Bursa de Valori București a încheiat ședința de tranzacționare în teritoriu pozitiv. Valoarea totală a tranzacțiilor a ajuns la 141 de milioane de lei, echivalentul a 26,36 milioane de euro.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/bursa-de-la-bucuresti-a-inchis-in-crestere-sedinta-de-tranzactionare-de-marti-rulajul-a-ajuns-la-141-de-milioane-de-lei_1007535.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/BVB.jpg",
+    "data": "2026-12-22T17:32:22Z"
+  },
+  {
+    "titlu": "Ministerul Muncii caută soluții pentru deblocarea angajărilor în asistența socială",
+    "rezumat": "Ministrul Muncii, Florin Manole, a anunțat că autoritățile încearcă să deblocheze posturile vacante din sistemul de asistență socială. Anunțul a fost făcut în urma unor discuții purtate cu reprezentanții sindicali ai angajaților din sector.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/florin-manole-dupa-discutiile-cu-sindicalistii-din-asistenta-sociala-incercam-sa-deblocam-angajarile-in-sistem-4091629",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIyJTJGMzE0MTAyNl8zMTQx/MDI2Xzk0MTE5MjI0NV8xNDc3MzI4NTM3/OTM2OTgyXzY5MTYwOTI4MTk0MDMzNjQx/ODFfbi5qcGcmdz0xMjAwJmg9NjMwJnpj/PTEmaGFzaD05ZTlkODRmMjIwZTdiOTI4NzIzZTZjY2NjZmViYTA4ZA==.thumb.jpg",
+    "data": "2026-12-22T17:32:22Z"
+  },
+  {
+    "titlu": "Bilanțul tragic al exploziei de la fabrica de muniții din Serbia",
+    "rezumat": "Numărul persoanelor decedate în urma deflagrației de la fabrica „Prva Iskra” a ajuns la 20, după ce un rănit a murit la spital. Autoritățile sârbe nu exclud ipoteza unui sabotaj în acest caz.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/bilantul-exploziei-de-la-fabrica-de-munitii-din-serbia-a-ajuns-la-20-de-morti-autoritatile-nu-exclud-un-sabotaj",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/serbia-explozie.jpg",
+    "data": "2026-12-22T17:32:22Z"
+  },
+  {
+    "titlu": "AmCham: România are nevoie de reforme profunde și investiții în tehnologie",
+    "rezumat": "Reprezentantul AmCham Ionuț Sas subliniază necesitatea reformării statului și a trecerii de la servicii de outsourcing la proprietate intelectuală. De asemenea, el a evidențiat importanța integrării inteligenței artificiale în economie și administrație.",
+    "sursa": "CursDeGuvernare",
+    "regiune": "RO",
+    "link": "https://cursdeguvernare.ro/interviu-ionut-sas-amcham-romania-trebuie-sa-reformeze-statul-investitiile-in-trecerea-de-la-outsourcing-la-proprietate-intelectuala-proprie-despre-integrarea-a-i-in-administratie-si-economie.html",
+    "imagine": "https://cdn.cursdeguvernare.ro/wp-content/uploads/2026/12/ionut-sas-amcham.jpg",
+    "data": "2026-12-22T17:32:22Z"
+  },
+  {
+    "titlu": "AQUA Carpatica s-a alăturat programului umanitar „Adoptă o Cantină”",
+    "rezumat": "Reprezentanții companiei au participat ca voluntari la pregătirea și servirea maselor calde la cantina socială OMINIS din Capitală. Inițiativa face parte din campania de susținere a persoanelor vulnerabile în perioada sărbătorilor de iarnă.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/aqua-carpatica-s-a-alaturat-programului-adopta-o-2581191.html",
+    "imagine": "https://cdn.adh.reperio.news/image-7/72f4e412-a1f3-4125-b67a-612c65734c18/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-22T17:32:22Z"
+  },
+  {
+    "titlu": "Atenție la insectele invazive care se pot ascunde în bradul de Crăciun",
+    "rezumat": "Oamenii de știință avertizează că brazii naturali pot aduce în locuințe oaspeți nepoftiți, cum ar fi specii invazive de afide. Cetățenii sunt îndemnați să semnaleze autorităților orice astfel de descoperire.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/22/is-your-christmas-tree-carrying-an-invasive-species-scientists-issue-warning",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/48/11/1200x675_cmsv2_fe31b5aa-343e-5837-bcb3-726f83922866-10044811.jpg",
+    "data": "2026-12-22T17:32:22Z"
+  },
+  {
     "titlu": "O haită de zeci de câini a atacat o fermă din Giurgiu",
     "rezumat": "Autoritățile din două comune giurgiuvene sunt în alertă după ce o haită de aproximativ 40 de câini a atacat o fermă pedagogică. Înainte ca angajații să poată interveni, animalele au sfâșiat patru căprioare și doi cerbi.",
     "sursa": "Știrile ProTV",
@@ -6216,87 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.digi24.ro/stiri/actualitate/dupa-mai-bine-de-un-an-de-la-explozia-din-rahova-locuitorii-revin-in-apartamente-in-ce-conditii-isi-pot-recupera-bunurile-4090577",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIyJTJGMzEzOTg5NV8zMTM5/ODk1X05qQTBNV1ExTUROak4yVmlOV1k0/TjJFell6STJaV0ZtWXpCaE5qazBfdGh1/bWJfLmpwZyZ3PTEyMDAmaD02MzAmemM9/MSZoYXNoPWRkZTc5ZDRlYmFhNDllNmNjYjMwYjYzZDgzMTE3NzVm.thumb.jpg",
-    "data": "2026-12-22T07:22:21Z"
-  },
-  {
-    "titlu": "Republica Moldova introduce facilități majore pentru mari investitori",
-    "rezumat": "Investițiile de cel puțin 10 milioane de euro vor primi statut strategic și proceduri simplificate. Proiectele mai mari de 20 de milioane vor beneficia de facilități privind terenurile pe o perioadă de până la 49 de ani.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93227/r-moldova-schimba-regulile-pentru-investitori-dupa-mai-bine-de-doua-decenii-noi-facilitati-pentru-companiile-autohtone-si-straine",
-    "imagine": "https://storage.moldova1.md/images/d5b80680-1798-4b47-8ede-da99c20f23e4.jpg",
-    "data": "2026-12-22T07:22:21Z"
-  },
-  {
-    "titlu": "Accident rutier în cartierul Berceni: O mașină s-a răsturnat, iar șoferul a ajuns la spital",
-    "rezumat": "Un șofer a pierdut controlul volanului pe carosabilul umed din cartierul Berceni, provocând un accident violent. Autoturismul s-a răsturnat, iar conducătorul auto a fost transportat la spital.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/masina-rasturnata-in-cartierul-berceni-din-bucuresti-soferul-transportat-la-spital-ce-spun-martorii-despre-accident.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/22/060628/accident-berceni.png?fm=jpg&q=80&fit=crop&crop=1601%2C901%2C310%2C0&watermark=og&w=1280",
-    "data": "2026-12-22T07:22:21Z"
-  },
-  {
-    "titlu": "Noi atacuri israeliene în Fâșia Gaza după discuțiile privind pacea",
-    "rezumat": "Cel puțin șapte persoane și-au pierdut viața în urma unor raiduri israeliene în Gaza. Evenimentul vine pe fondul consultărilor oficiale legate de viitorul regiunii.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/atacurile-israeliene-din-gaza-au-ucis-cel-putin-sapte-persoane-dupa-discutiile-lui-eisenkot-cu-consiliul-pentru-pace",
-    "imagine": "https://www.ziarulnational.md/getimages/860x573x2/large/6b2a14b67cc98_gaza-procesiune-funebra-24-nov-afp.webp",
-    "data": "2026-12-22T07:22:21Z"
-  },
-  {
-    "titlu": "Bărbat din Chișinău, condamnat la închisoare pentru conducere sub influența alcoolului și ultraj",
-    "rezumat": "Un șofer de 31 de ani a primit o condamnare de doi ani și două luni de detenție. Acesta a fost prins la volan fără permis și în stare de ebrietate, amenințând ulterior doi polițiști.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/un-barbat-din-chisinau-condamnat-la-peste-2-ani-de-inchisoare-pentru-conducere-in-stare-de-ebrietate-si-amenintarea-politistilor---2774699.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/22/1797922203-41083820-c7d2-47ee-b766-99d6e3eb8c27.webp",
-    "data": "2026-12-22T07:22:21Z"
-  },
-  {
-    "titlu": "Cea mai nouă operă a artistului Banksy, protejată cu o structură din lemn",
-    "rezumat": "Autoritățile au construit o cutie de protecție din lemn în jurul celei mai recente lucrări semnate de Banksy. Opera din Newport este păzită în permanență de agenți de securitate.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/cultura-media/cea-mai-recenta-opera-de-arta-a-lui-banksy-acoperita-de-o-cutie-de-lemn-langa-o-toaleta-portabila-video-1922401722222026120923077283",
-    "imagine": "https://i0.1616.ro/media/2/2701/33658/23077283/2/the-office-party.jpg?width=640",
-    "data": "2026-12-22T07:22:21Z"
-  },
-  {
-    "titlu": "Condiția pusă de Washington Europei pentru protejarea Ucrainei post-conflict",
-    "rezumat": "Emisarul special al administrației americane a transmis că SUA ar putea refuza să protejeze Ucraina după război. Condiția este ca Europa să nu ajungă la un nou acord de securitate cu Rusia.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/ultimatumul-lui-kushner-adresat-europei-fara-un-acord-cu-rusia-privind-o-noua-arhitectura-de-securitate-sua-nu-vor-proteja-ucraina",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797924104587-98hay5ema4k.jpg",
-    "data": "2026-12-22T07:22:21Z"
-  },
-  {
-    "titlu": "Programul „Masă sănătoasă” continuă în 2027 cu un tarif neschimbat de 16,5 lei",
-    "rezumat": "Ministerul Educației a lansat în dezbatere publică proiectul prin care programul va fi reluat în ianuarie 2027. Bugetul alocat menține suma de 16,5 lei per elev, extinzând numărul beneficiarilor.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/masa-sanatoasa-2027-valoarea-zilnica-a-mesei-ramane-la-16-5-lei-per-elev-proiect-de-hg-programul-va-fi-extins-la-peste-53-000-de-beneficiari-anunta-ministerul-educatiei",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2024/10/dreamstime_m_90454286-e1728122678238.jpg",
-    "data": "2026-12-22T07:22:21Z"
-  },
-  {
-    "titlu": "Uniunea Europeană pregătește măsuri pentru facilitarea mobilității forței de muncă",
-    "rezumat": "Consiliul European a aprobat introducerea unui pașaport social european și extinderea atribuțiilor Autorității Europene a Muncii. Măsurile fac parte dintr-un pachet amplu destinat echității pe piața muncii.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/22/faster-fairer-recognition-of-social-rights-and-skills-the-eus-plan-to-boost-cross-border-l",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/04/15/1200x675_cmsv2_6d4a4acd-a57d-571f-9c09-41d27500b349-10040415.jpg",
-    "data": "2026-12-22T07:22:21Z"
-  },
-  {
-    "titlu": "Gest emoționant: Părinții unui băiat decedat în Ungaria au donat organele fiului",
-    "rezumat": "Un copil de 12 ani și-a pierdut viața într-un accident rutier în timp ce mergea în vizită la bunici. Părințiiîndurerați au decis să doneze organele acestuia, salvând astfel alte vieți.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/75f484db3966599b/au-salvat-alte-vieti-devastati-de-propria-tragedie-parintii-baiatului-moldovean-mort-intr-un-accident-in-ungaria-au-donat-organele-fiului-lor.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261222081248/db5cb7c73b2113e35fb2174f8a9b8d30ad8aee8deedec6c59bd05eaa17c96d86.png",
     "data": "2026-12-22T07:22:21Z"
   }
 ]
