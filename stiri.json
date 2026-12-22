@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Consiliul de Securitate ONU propune un lider interimar",
+    "rezumat": "Diviziunile profunde din cadrul Consiliului de Securitate au blocat procesul de găsire a unui succesor pentru secretarul general Antonio Guterres. În acest context, Catherine Pollard a fost recomandată pentru funcția de conducere interimară.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-21T215152Z_1077104380_RC2ICPALJ0S6_RTRMADP_3_UN-SECRETARYGENERAL-1797902718.jpg?resize=1920%2C1440",
+    "data": "2026-12-22T03:22:24Z"
+  },
+  {
+    "titlu": "De ce se descarcă telefonul tău Android în standby",
+    "rezumat": "Un telefon Android poate pierde energie chiar și atunci când nu este utilizat și are ecranul închis. De cele mai multe ori, această problemă este cauzată de aplicațiile care rulează în fundal și consumă resurse inutile.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/telefonul-android-pierde-bateria-chiar-si-cand-nu-il-folosesti-verifica-aplicatiile-care-ruleaza-in-fundal",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/06/malware-android.jpg",
+    "data": "2026-12-22T03:22:24Z"
+  },
+  {
     "titlu": "OpenAI lansează programul Voyager pentru acces la modele avansate de AI",
     "rezumat": "OpenAI a prezentat programul Voyager, destinat unui grup select de companii și cercetători. Acesta oferă acces exclusiv la capacități avansate de inteligență artificială, inclusiv la noul model GPT-Ada.",
     "sursa": "News.ro",
@@ -6279,24 +6297,6 @@
     "regiune": "MD",
     "link": "https://moldova1.md/p/93173/r-moldova-incheie-anul-cu-o-inflatie-de-doua-cifre-si-investitii-in-stagnare-cinci-provocari-majore-pentru-2027",
     "imagine": "https://storage.moldova1.md/images/07b90e09-5fea-4eaf-b6b1-2a5142dc7076.jpg",
-    "data": "2026-12-21T10:52:35Z"
-  },
-  {
-    "titlu": "Fostul premier sârb Miloš Vučević, reținut pentru fapte de corupție",
-    "rezumat": "Parchetul din Novi Sad a dispus arestarea a nouă persoane, inclusiv a fostului premier Miloš Vučević. Aceștia sunt bănuiți de spălare de bani, abuz în serviciu și trafic de influență.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/fostul-prim-ministru-sarb-milo%C5%A1-vu%C4%8Devi%C4%87-arestat-sub-acuzatii-de-coruptie/33924953.html",
-    "imagine": "https://gdb.rferl.org/66B9C3D9-6BB2-4C8D-8A10-823E7E0B3DE6.jpg",
-    "data": "2026-12-21T10:52:35Z"
-  },
-  {
-    "titlu": "Guvernul a stabilit noi zile libere pentru anul 2027",
-    "rezumat": "Românii vor beneficia de trei zile libere suplimentare anul viitor. Este vorba despre dates de 8 ianuarie, 31 mai și 29 noiembrie, stabilite printr-o hotărâre a Executivului.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/8-ianuarie-31-mai-29-noiembrie-zile-libere-in-2027",
-    "imagine": "https://www.datocms-assets.com/43475/1796386473-calendar-2027-canva.png?auto=format&fit=max&w=1200",
     "data": "2026-12-21T10:52:35Z"
   }
 ]
