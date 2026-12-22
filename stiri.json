@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Companiile aeriene din SUA se pregătesc de furtuni masive de Crăciun",
+    "rezumat": "Operatorii aerieni americani au luat măsuri preventive din cauza prognozelor meteo severe. Pasagerii își pot modifica biletele fără costuri suplimentare.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/aeroporturile-si-companiile-aeriene-din-sua-se-pregatesc-pentru-un-craciun-cu-vreme-extrema-1922400423452026120123080263",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23080263/1/aeroport-seattle.jpg?width=640",
+    "data": "2026-12-22T23:12:30Z"
+  },
+  {
+    "titlu": "Atacuri rusești soldate cu șase morți în Zaporojie",
+    "rezumat": "Orașul ucrainean Zaporojie a fost ținta unor bombardamente rusești care au provocat moartea a șase persoane. Evenimentul a generat reacții în presa regională.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/sase-morti-in-urma-atacurilor-rusesti-asupra-orasului-zaporojie",
+    "imagine": "https://www.ziarulnational.md/getimages/887x500x2/large/6b2af5877155e_zaporojie-masina-arzand.webp",
+    "data": "2026-12-22T23:12:30Z"
+  },
+  {
+    "titlu": "Noi documente din Dosarul Revoluției îl plasează pe Lucian Pahonțu la Intercontinental",
+    "rezumat": "Investigațiile Recorder aduc probe noi care confirmă prezența lui Lucian Pahonțu în zona fierbinte a represiunii din noaptea de 21 decembrie 1989.",
+    "sursa": "Recorder",
+    "regiune": "RO",
+    "link": "https://recorder.ro/noi-dovezi-ale-prezentei-lui-pahontu-la-baricada-de-la-intercontinental",
+    "imagine": "https://recorder.ro/wp-content/uploads/2026/12/Main-Pahontu-Recorder.png",
+    "data": "2026-12-22T23:12:30Z"
+  },
+  {
+    "titlu": "Lazio a învins-o pe Inter în Supercupa Italiei",
+    "rezumat": "Formația Lazio a câștigat Supercupa Italiei după ce s-a impus cu 2-1 în fața echipei lui Cristi Chivu. Meciul a fost transmis în direct pe VOYO.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-extern/a-dat-de-pamant-cu-inter-si-cu-cristi-chivu-dupa-esecul-din-supercupa-confuzie-totala-nota-4.html",
+    "imagine": "https://www.sport.ro/img/2026/12/22/230243/chivu-2.jpg?fm=jpg&q=80&fit=crop&crop=3500%2C1968%2C0%2C73&w=1280",
+    "data": "2026-12-22T23:12:30Z"
+  },
+  {
     "titlu": "Grammarly a ajuns la o înțelegere în procesul privind inteligența artificială",
     "rezumat": "Compania din spatele platformei Grammarly a soluționat un proces intentat de autori din cauza funcției sale de inteligență artificială. Aceasta folosea numele unor jurnaliști și experți fără acordul lor prealabil.",
     "sursa": "The Verge",
@@ -6261,42 +6297,6 @@
     "regiune": "MD",
     "link": "https://deschide.md/kremlinul-respinge-acuzatiile-ca-rusia-s-ar-fi-aflat-in-spatele-exploziilor-din-serbia",
     "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797936706761-e0q9z67moif.jpg",
-    "data": "2026-12-22T11:02:32Z"
-  },
-  {
-    "titlu": "Bilanțul tragic al exploziei de la fabrica sârbă a crescut",
-    "rezumat": "Numărul deceselor provocate de explozia de la uzina Prva Iskra din Barič a ajuns la 20. Deflagrația produsă în zori a rănit peste 1.700 de persoane și a dus la evacuarea a mii de localnici.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/22/death-toll-from-serbian-explosives-factory-blasts-climbs-to-20-interior-minister-says",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/49/67/1200x675_cmsv2_2ff9d448-0828-5839-ba25-169be71cab96-10044967.jpg",
-    "data": "2026-12-22T11:02:32Z"
-  },
-  {
-    "titlu": "Studiu revoluționar despre realitatea astronomică a Stelei din Betleem",
-    "rezumat": "O cercetare bazată pe 1,5 miliarde de simulări pune sub semnul întrebării existența istorică a Stelei din Betleem. Studiul a stârnit controverse aprinse în rândul astronomilor și teologilor.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/steaua-din-betleem-imposibilitate-astronomica-studiu-relatarea-biblica-21096852",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/profimedia-0796153146-e1797937278223.jpg",
-    "data": "2026-12-22T11:02:32Z"
-  },
-  {
-    "titlu": "Europa domină topul destinațiilor mondiale pentru detoxifiere digitală",
-    "rezumat": "Islanda, Austria și Germania ocupă primele poziții într-un nou clasament global pentru vacanțe fără tehnologie în 2027. Țările europene domină detașat această nouă tendință turistică.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/22/where-to-go-for-a-digital-detox-in-2027-europe-dominates-new-global-ranking",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/38/00/1200x675_cmsv2_f7f53f5b-2d2b-5e6f-a3e1-c232931fde3e-10043800.jpg",
-    "data": "2026-12-22T11:02:32Z"
-  },
-  {
-    "titlu": "Republica Moldova cere fonduri uriașe pentru apă potabilă",
-    "rezumat": "Autoritățile de la Chișinău estimează la cinci miliarde de euro costurile pentru conformarea la standardele europene privind apa potabilă. Cea mai mare parte a sumei va fi direcționată către modernizarea rețelelor rurale.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93259/cinci-miliarde-de-euro-pentru-apa-potabila-la-standarde-europene-r-moldova-solicita-pana-la-20-de-ani-pentru-aplicarea-unor-norme-ale-ue",
-    "imagine": "https://storage.moldova1.md/images/8ba64fe7-78b0-42b7-90ec-9a68f0f975e5.jpg",
     "data": "2026-12-22T11:02:32Z"
   }
 ]
