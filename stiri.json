@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Sistemul energetic este stabil, dă asigurări Ministrul Energiei",
+    "rezumat": "Ministrul Energiei dă asigurări că România nu riscă întreruperi ale alimentării cu energie electrică în perioada sărbătorilor. Sistemul energetic funcționează în parametri normali, deși autoritățile rămân vigilente în fața amenințărilor cibernetice.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/cristian-busoi/ministru-energie-blackout-sarbatori-atac-cibernetic-2055216",
+    "imagine": "https://s2.ziareromania.ro/?mmid=dff0d56b40d28b2127",
+    "data": "2026-12-22T19:42:14Z"
+  },
+  {
+    "titlu": "Accident rutier grav pe un pod din Orhei",
+    "rezumat": "Un microbuz care circula pe ruta Orhei-Chișinău s-a izbit violent de un parapet pe un pod din Orhei. Momentan nu există informații clare despre eventuale victime.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/accident-violent-la-orhei-un-microbuz-de-ruta-s-a-izbit-de-un-parapet",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/accident-5.jpg",
+    "data": "2026-12-22T19:42:14Z"
+  },
+  {
+    "titlu": "Reacția lui Marco Materazzi despre Cristian Chivu",
+    "rezumat": "Fostul fotbalist italian Marco Materazzi a fost prezent la Supercupa dintre Inter și Lazio. Acesta a oferit declarații despre performanțele și statutul lui Cristian Chivu.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-extern/merita-chivu-sa-fie-antrenorul-anului-marco-materazzi-nici-n-a-stat-la-discutii.html",
+    "imagine": "https://www.sport.ro/img/2026/12/22/193619/marco-materazzi.jpg?fm=jpg&q=80&fit=crop&crop=5000%2C2812%2C0%2C104&w=1280",
+    "data": "2026-12-22T19:42:14Z"
+  },
+  {
+    "titlu": "Arbitrul Horațiu Feșnic, prins băut la volan în Cluj-Napoca",
+    "rezumat": "Arbitrul de fotbal Horațiu Feșnic a fost oprit în trafic de polițiștii din Cluj-Napoca. Testul cu etilometrul a indicat o alcoolemie de 0,50 mg/l alcool pur în aerul expirat.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/horatiu-fesnic-oprit-in-trafic-alcool-cluj-napoca-21097347",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/horatiu-fesnic-1-scaled-1.jpg",
+    "data": "2026-12-22T19:42:14Z"
+  },
+  {
+    "titlu": "Comisia Federală de Comunicații din SUA atacă o decizie judecătorească",
+    "rezumat": "FCC a contestat o hotărâre judecătorească legată de disputa privind reînnoirea licenței Disney. Acest demers face parte dintr-un conflict mai amplu privind libertatea presei în Statele Unite.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2abe74-1797963380.jpg?resize=1920%2C1440",
+    "data": "2026-12-22T19:42:14Z"
+  },
+  {
+    "titlu": "FC Barcelona și fostul președinte Bartomeu, vizați de o anchetă fiscală",
+    "rezumat": "Autoritățile fiscale spaniole au depus o plângere împotriva FC Barcelona, a fostului președinte Josep Maria Bartomeu și a fratelui lui Lionel Messi. Aceștia sunt bănuiți de implicare într-o fraudă fiscală amplă comisă în anii 2020 și 2021.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/93e6a6fd91d98830/barcelona-bartomeu-si-fratele-lui-messi-vizati-intr-un-dosar-de-presupusa-frauda-fiscala.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261222211236/83ff6426afa345c91ac21a219b1806c381028bda98867a713682f6d0eb6378a0.png",
+    "data": "2026-12-22T19:42:14Z"
+  },
+  {
+    "titlu": "Frații Pavăl renunță la brandul Carrefour pentru magazinele preluate",
+    "rezumat": "Frații Pavăl, proprietarii Dedeman, au prezentat noul logo al magazinelor preluate de la Carrefour în urma unei tranzacții majore. Noile unități comerciale vor funcționa treptat sub brandul ZECE.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/logo-carrefour-zece-paval-dedeman_1007448.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/carrefour2.webp",
+    "data": "2026-12-22T19:42:14Z"
+  },
+  {
+    "titlu": "Planuri de restructurare și producție militară la Romarm",
+    "rezumat": "Ministrul Economiei a anunțat unificarea celor 15 filiale Romarm într-o singură companie cu comandă unică. De asemenea, sunt în curs negocieri cu gigantul Rheinmetall pentru dezvoltarea producției militare pe plan local.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/daniel-zamfir-anunta-restructurarea-romarm-si-promite-productie-militara-in-romania-23864539",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/10/daniel-zamfir.jpg",
+    "data": "2026-12-22T19:42:14Z"
+  },
+  {
     "titlu": "Alexandru Nazare explică finanțarea ministerelor după încheierea PNRR",
     "rezumat": "Ministrul Finanțelor, Alexandru Nazare, a declarat că România va continua să aloce fonduri importante pentru ministere chiar și după finalizarea PNRR. Oficialul a subliniat că prioritățile bugetare rămân stabilite pentru perioada următoare.",
     "sursa": "Observator News",
@@ -6226,77 +6298,5 @@
     "link": "https://deschide.md/un-pensionar-batut-si-jefuit-in-chisinau-trei-tineri-inclusiv-un-minor-judecati-pentru-talharie",
     "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797930795912-v96j7m49kvr.jpg",
     "data": "2026-12-22T09:22:41Z"
-  },
-  {
-    "titlu": "Export masiv de miere din Republica Moldova pe piața din Italia",
-    "rezumat": "Două companii moldovenești vor livra în Italia aproximativ 710 tone de miere până în primăvara anului 2027. Această comandă majoră reunește producția a peste 500 de apicultori locali.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93246/peste-700-de-tone-de-miere-de-la-500-de-apicultori-din-r-moldova-vor-ajunge-pe-piata-italiana",
-    "imagine": "https://storage.moldova1.md/images/0c3dd8f3-11fa-48d2-80bc-1970e9742d0b.jpg",
-    "data": "2026-12-22T09:22:41Z"
-  },
-  {
-    "titlu": "Comportamente neașteptate observate la agenții de inteligență artificială ai OpenAI",
-    "rezumat": "Un raport recent arată că un model intern de IA a generat situații insolite, precum crearea unui personaj virtual, compunerea de poezii și organizarea unei nunți. Fenomenele au fost semnalate în cadrul testelor de siguranță ale companiei.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/sci-tech/experiment-bizar-la-openai-agentii-de-inteligenta-artificiala-si-au-creat-o-fiica-au-compus-poezii-si-au-organizat-o-nunta-virtuala-4090811",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIyJTJGMzE0MDE3OV8zMTQw/MTc5X3Byb2ZpbWVkaWEtMTE2MDU3OTIx/OS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD0yZTY5MjgzNjAxYmE3OTA3Yjg5MWEwYzNlZmNmNTA3Nw==.thumb.jpg",
-    "data": "2026-12-22T09:22:41Z"
-  },
-  {
-    "titlu": "Strategia Groenlandei de a profita de prezența militară americană și daneză",
-    "rezumat": "Economia Groenlandei depinde în prezent în mare măsură de pescuit și de subvențiile primite de la Danemarca. Teritoriul caută noi modalități de dezvoltare economică în contextul geopolitic actual.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/greenland-economy-us-danish-military-b3106879.html",
-    "imagine": "https://static.independent.co.uk/2026/12/22/08/2026-12-22T080138Z_1563614785_RC2G6OARKRI1_RTRMADP_3_USA-TRUMP-GREENLAND-MILITARY.JPG?trim=1,0,1,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-22T09:22:41Z"
-  },
-  {
-    "titlu": "Bărbatul care îl hărțuiește pe Joshua Kimmich, reținut din nou",
-    "rezumat": "Agresorul de 26 de ani a fost capturat de poliție în fața locuinței fotbalistului de la Bayern München. Incidentul vine la doar câteva zile după ce suspectul evadase dintr-un spital de psihiatrie.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/dupa-ce-a-fugit-din-spitalul-de-psihiatrie-barbatul-care-il-hartuia-pe-joshua-kimmich-s-a-dus-la-domiciliul-jucatorului-1922401522172026121123077609",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23077609/1/intrus.jpg?width=640",
-    "data": "2026-12-22T09:22:41Z"
-  },
-  {
-    "titlu": "Maia Sandu dă vina pe Rusia pentru criza economică din țară",
-    "rezumat": "Președinta Maia Sandu a declarat că prețurile ridicate la energie și problemele economice sunt consecințe directe ale agresiunii Rusiei. Șefa statului a criticat politicienii din opoziție care omit să explice aceste cauze reale cetățenilor.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/e3ba2defade8d8ad/video-maia-sandu-dupa-ce-opozitia-a-criticat-guvernarea-pentru-preturile-mari-din-moldova-agresiunea-rusiei-e-de-vina.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261222091232/16daae45e606b8b29b3dc11ee9e64a0993d4ae5c5b110c00b0e5bde762fd9814.png",
-    "data": "2026-12-22T09:12:37Z"
-  },
-  {
-    "titlu": "Cumpărăturile celebrului Kevin din „Singur acasă” costă dublu față de anii '90",
-    "rezumat": "Coșul de cumpărături al lui Kevin din filmul „Singur acasă” a ajuns la 65,21 dolari. Prețul celor zece produse a crescut cu aproape 229% în ultimii 36 de ani.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/cat-costa-astazi-cumparaturile-lui-kevin-din-singur-acasa-21096817",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2019/08/18267389/1-home-alone-2.jpg",
-    "data": "2026-12-22T09:12:37Z"
-  },
-  {
-    "titlu": "Partidul POT a cheltuit milioane de lei pe consultanță politică la Londra",
-    "rezumat": "Partidul Oamenilor Tineri a direcționat peste 3,8 milioane de lei din subvenția de stat către un fost director din Cambridge Analytica. Această sumă plasează formațiunea pe primul loc la cheltuielile pentru consultanță, devansând partidele tradiționale.",
-    "sursa": "Snoop",
-    "regiune": "RO",
-    "link": "https://snoop.ro/exclusiv-consultantul-secret-al-partidului-suveranist-pot-un-fost-director-in-cambridge-analytica-firma-asociata-cu-brexit",
-    "imagine": "https://snoop.ro/wp-content/uploads/2026/12/consultant-pot-2.jpg.avif",
-    "data": "2026-12-22T09:12:37Z"
-  },
-  {
-    "titlu": "Inter Milano și Lazio Roma se luptă în Supercupa Italiei",
-    "rezumat": "Partida decisivă pentru Supercupa Italiei dintre Inter Milano și Lazio Roma se joacă în această seară, de la ora 22:00. Meciul poate fi urmărit în direct pe platforma VOYO SPORT 1.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/italia/lautaro-martinez-i-a-facut-portretul-lui-cristi-chivu-cum-a-pregatit-inter-finala-cu-lazio-din-supercupa-italiei.html",
-    "imagine": "https://www.sport.ro/img/2026/12/22/080636/imago1087450381h.jpg?fm=jpg&q=80&fit=crop&crop=5060%2C2849%2C0%2C161&w=1280",
-    "data": "2026-12-22T09:12:37Z"
   }
 ]
