@@ -1,5 +1,14 @@
 [
   {
+    "titlu": "SpaceX a reușit recuperarea propulsorului după testul Starship",
+    "rezumat": "Compania SpaceX a reușit să prindă cu succes propulsorul gigant în timpul celui mai recent test Starship. Lansarea a avut loc la doar o zi după ce fusese amânată din cauza unor scurgeri de combustibil la rampă.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/videos/cqg77970yn5lo",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
+    "data": "2026-12-22T00:42:15Z"
+  },
+  {
     "titlu": "Scepticismul faţă de inteligenţa artificială creşte în rândul americanilor",
     "rezumat": "Un sondaj Ipsos realizat pentru The Washington Post arată că o majoritate a americanilor consideră că inteligenţa artificială va avea efecte negative asupra societății. Există însă opinii împărțite între republicani și democrați în privința modului în care ar trebui reglementată această tehnologie.",
     "sursa": "News.ro",
@@ -6288,15 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.businessinsider.com/how-davids-bridal-ceo-kelly-cook-uses-ai-run-workday-2026-12",
     "imagine": "https://i.insider.com/6b25608a480751c4521e018d?width=1200&format=jpeg",
-    "data": "2026-12-21T10:42:48Z"
-  },
-  {
-    "titlu": "Ministrul Energiei asigură că nu vor exista pene generale de curent",
-    "rezumat": "Cristian Bușoi a declarat că rețeaua energetică este stabilă și nu există riscul unui blackout național. Deși sunt posibile întreruperi locale, autoritățile au echipe pregătite să intervină pe durata sărbătorilor.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/cat-de-sigura-este-reteaua-de-sarbatori-ministrul-2580723.html",
-    "imagine": "https://cdn.adh.reperio.news/image-1/1013fbb1-2c36-48ae-b9f2-9879b5c526ba/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
     "data": "2026-12-21T10:42:48Z"
   }
 ]
