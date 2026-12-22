@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Guvernul extinde accesul la un medicament vital împotriva supradozelor",
+    "rezumat": "Autoritățile lărgesc accesul la un tratament care poate salva viețile persoanelor afectate de supradoze de opioide. Măsura vine în sprijinul reducerii numărului de decese cauzate de aceste substanțe.",
+    "sursa": "Channel 4 News",
+    "regiune": "INT",
+    "link": "https://www.channel4.com/news/could-wider-access-to-this-drug-prevent-thousands-of-opioid-overdoses",
+    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/OPIOIDS-FAWCETT-vtr.transfer_frame_1221.jpeg",
+    "data": "2026-12-22T19:02:37Z"
+  },
+  {
+    "titlu": "Justiția blochează legea privind livrările pentru Uber și Amazon",
+    "rezumat": "Un judecător a emis o ordonanță președințială care suspendă aplicarea unei legi contestate din New York. Decizia îi vizează direct pe giganții din industrie și afiliații acestora pe parcursul procesului.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/nyc-judge-blocks-delivery-deactivation-law-uber-amazon-instacart-122226",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/delivery-worker-122226.jpg",
+    "data": "2026-12-22T19:02:37Z"
+  },
+  {
+    "titlu": "Atenționare MAE pentru românii care merg în Bulgaria de Crăciun",
+    "rezumat": "Ministerul Afacerilor Externe avertizează asupra traficului intens și a aglomerației așteptate la frontieră. Sunt vizate în special trecerea prin Podul Giurgiu-Ruse și restricțiile de circulație de pe drumurile bulgare.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/avertizare-mae-bulgaria-trafic-restrictii-craciun-revelion-2026-21097316",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/index-6.webp",
+    "data": "2026-12-22T19:02:37Z"
+  },
+  {
+    "titlu": "MAE emite avertisment de călătorie în Bulgaria pentru sărbători",
+    "rezumat": "Românii care își petrec vacanța de iarnă în Bulgaria sunt atenționați cu privire la blocajele din trafic. Autoritățile estimează timpi de așteptare ridicați la punctele de trecere a frontierei.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/atentionare-de-calatorie-emisa-de-mae-pentru-bulgaria-trafic-intens-si-restrictii-de-circulatie-in-perioada-sarbatorilor-4091701",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNyUyRjAzJTJGMjgzMDA0NV8yODMw/MDQ1X21hZS1taW5pc3RlcnVsLWRlLWV4/dGVybmUtaW5xdWFtLW9jdGF2LWdhbmVh/LmpwZyZ3PTEyMDAmaD02MzAmemM9MSZo/YXNoPThlYjNmOTQxYzZlYmVkMDliMWViMzQ4MTlhZDM5MDQ1.thumb.jpg",
+    "data": "2026-12-22T19:02:37Z"
+  },
+  {
+    "titlu": "Polițiști condamnați la închisoare pentru mită după o decizie a Curții de Apel",
+    "rezumat": "Doi ofițeri achitați inițial au primit pedepse de câte cinci ani de închisoare cu suspendare pentru corupție. Aceștia ceruseră 500 de euro mită pentru a trece cu vederea o infracțiune.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/409f86cb85f588f5/doi-politisti-condamnati-la-cate-5-ani-de-inchisoare-de-ca-dupa-ce-au-fost-achitati-in-prima-instanta-au-cerut-500-euro-de-la-un-barbat-pentru-a-inchide-ochii-la-o-infractiune.html",
+    "imagine": "https://media.unimedia.info/unimedia/2026122212124/a7de411310b343f3ae048478d71aa0033fcbbfa51f7d29f2b876fcabcab9aa44.jpg",
+    "data": "2026-12-22T19:02:37Z"
+  },
+  {
+    "titlu": "Un al șaselea bărbat, condamnat pentru abuz sexual în Marea Britanie",
+    "rezumat": "Prim-ministrul Andy Burnham a anunțat colaborarea cu victima pentru îmbunătățirea legislației privind consimțământul. Cazul a stârnit ecouri puternice în Regatul Unit.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ab64f50ba-1797961295.jpg?resize=1920%2C1440",
+    "data": "2026-12-22T19:02:37Z"
+  },
+  {
+    "titlu": "Descoperire arheologică excepțională la școala lui Aristotel din Grecia",
+    "rezumat": "Arheologii au scos la lumină grădina antică unde a studiat Alexandru cel Mare sub îndrumarea lui Aristotel. Locul istoric a fost redescoperit după mai bine de două milenii.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/foto-video-descoperire-istorica-in-grecia-la-scoala-lui-aristotel-unde-a-invatat-alexandru-cel-mare-gradina-paradisului-a-iesit-la-lumina-dupa-mai-bine-de-2-300-de-ani",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Mozaic-grecia-Aristotel-Alexandru-cel-Mare.jpg",
+    "data": "2026-12-22T19:02:37Z"
+  },
+  {
+    "titlu": "Dinamo încheie cu victorie parcursul european în FIBA Europe Cup",
+    "rezumat": "Gruparea bucureșteană s-a impus pe teren propriu în ultimul meci din faza grupelor. În aceeași competiție, SCMU Craiova a suferit o înfrângere în deplasare.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/baschet-masculin-dinamo-bucuresti-incheie-parcursul-in-fiba-europe-cup-cu-victorie-scmu-craiova-esec-in-deplasare-1922404922092026122023079625",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23079625/2/din-zie.jpg?width=640",
+    "data": "2026-12-22T19:02:37Z"
+  },
+  {
     "titlu": "Elevii din Afganistan încheie anul școlar sub interdicția talibană",
     "rezumat": "Copiii din Afganistan se pregătesc pentru vacanța de la sfârșitul anului academic. Aceasta este ultima zi de școală pentru fete sub regimul impus de talibani.",
     "sursa": "Channel 4 News",
@@ -6226,77 +6298,5 @@
     "link": "https://protv.md/actualitate/maia-sandu-despre-recrutarea-moldovenilor-pentru-fotografierea-unor-obiective-aceste-lucruri-se-sanctioneaza---2774705.html",
     "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/22/1797925765-423ed3ce-071f-4561-919b-e62adcb50927.webp",
     "data": "2026-12-22T08:42:40Z"
-  },
-  {
-    "titlu": "Șofer de 19 ani, reținut după moartea fetiței accidentate în Oradea",
-    "rezumat": "Conducătorul auto implicat în accidentul de pe trecerea de pietoni din Oradea a fost reținut pentru 24 de ore. Copila de 6 ani a decedat la spital în urma rănilor grave.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/justitie/noi-detalii-in-cazul-accidentului-grav-din-oradea-in-care-o-fetita-de-6-ani-a-murit-soferul-de-19-ani-a-fost-retinut-4090731",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIyJTJGMzE0MDA3N18zMTQw/MDc3X0FSSC1OMTctQUNDSURFTlQtVFJF/Q0VSRS1QSUVUT05JLU9SQURFQS1FTEVW/QS1DVS1JTlZBVEFUT0FSRUEtTE9WSVRF/LVZPLTE5MTIyNi0yMTEyMjZfMDEwNTIu/anBnJnc9MTIwMCZoPTYzMCZ6Yz0xJmhh/c2g9OGQ5MWM2NzgxNmM1Zjk1MDA1N2IyMjNhNmJlOTllYTI=.thumb.jpg",
-    "data": "2026-12-22T08:42:40Z"
-  },
-  {
-    "titlu": "Nico Paz este dorit de un alt club gigant din Europa",
-    "rezumat": "Considerat unul dintre cei mai promițători tineri fotbaliști ai momentului, jucătorul în vârstă de 22 de ani ar putea face un nou pas important în carieră.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/ce-lovitura-dupa-ce-a-refuzat-real-madrid-nico-paz-se-poate-transfera-la-un-alt-colos-al-europei-4675729",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyMiUyRjMxNDAwNzVfMzE0MDA3NV9w/cm9maW1lZGlhLTExNTY1Njk2OTQuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/MWJkY2IwY2Q3OTE5MmE2YTBmNGJmMGI0MzI3YjkzYzc=.thumb.jpg",
-    "data": "2026-12-22T08:42:40Z"
-  },
-  {
-    "titlu": "Aleși americani cer vânzarea a cel puțin 100 de avioane F-16 Ucrainei",
-    "rezumat": "Un grup numeros de parlamentari din Congresul SUA a trimis o scrisoare oficială către administrația de la Washington. Aceștia solicită sprijin aerian urgent pentru Ucraina.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/100-de-avioane-f-16-pentru-ucraina-scrisoare-deschisa-semnata-de-zeci-de-alesi-americani",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797928497617-gznwbjeuyo.png",
-    "data": "2026-12-22T08:42:40Z"
-  },
-  {
-    "titlu": "Fost politician din Bacău, găsit ascuns în pereții propriei case",
-    "rezumat": "Un fost consilier județean din Bacău, dat în urmărire națională după o condamnare definitivă la șase ani de închisoare, a fost descoperit de polițiști într-un ascunziș din locuință.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/eveniment/politician-din-bacau-urmarit-in-tara-condamnat-la-6-ani-de-inchisoaregasit-ascuns-in-peretii-casei-676407.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F22%2F676407%2Fascuns-2bb3883e.jpg",
-    "data": "2026-12-22T08:42:40Z"
-  },
-  {
-    "titlu": "Procedură accelerată în Parlament pentru adoptarea bugetului pe 2027",
-    "rezumat": "Proiectul de buget reduce alocările pentru Învățământ și Cercetare. Aleșii pot depune amendamente în termen restrâns, fără a beneficia de dezbateri parlamentare extinse.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/proceduri-pe-repede-inainte-pentru-bugetul-pe-2027-care-reduce-alocarile-pentru-invatamant-si-cercetare-prin-mec-parlamentarii-pot-depune-amendamente-pana-marti-la-ora-1400-dar-nu-vor-exista-dezb",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2025/05/1747904578original_01_2.jpg",
-    "data": "2026-12-22T08:42:40Z"
-  },
-  {
-    "titlu": "Kim Jong-un promite extinderea arsenalului nuclear al Coreei de Nord",
-    "rezumat": "Liderul de la Phenian a subliniat că țara nu are nicio intenție să renunțe la armele nucleare. Declasarea sugerează o continuare a programului militar nord-coreean.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/47/05/1200x675_cmsv2_eb0db580-4d6f-5f0a-8735-b34e15a28850-10044705.jpg",
-    "data": "2026-12-22T08:42:40Z"
-  },
-  {
-    "titlu": "Mărfuri contrafăcute și țigări de contrabandă confiscate la Giurgiu",
-    "rezumat": "Polițiștii de frontieră din Giurgiu au oprit de la comercializare peste 160.000 de țigarete și mii de produse suspectate de contrafacere. Valoarea totală a bunurilor ilegale se ridică la aproximativ 920.000 de lei.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/captura-la-giurgiu-peste-166-000-de-tigarete-si-2-345-de-produse-suspecte-de-contrafacere-in-valoare-de-920-000-de-lei.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/22/082932/marfa-tigari.png?fm=jpg&q=80&fit=crop&crop=1071%2C601%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-22T08:32:33Z"
-  },
-  {
-    "titlu": "SpaceX încearcă o nouă premieră în programul rachetei Starship",
-    "rezumat": "Compania lui Elon Musk a reușit recuperarea primei trepte a rachetei Starship la turnul de lansare. Acum, reprezentanții companiei încearcă să aducă în siguranță și nava spațială de pe orbită.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/afd50d190a36a836/cea-mai-puternica-racheta-construita-vreodata-a-decolat-din-nou-ce-incearca-in-premiera-compania-spacex.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261222091232/206051da1a86e702fc19ffafc64333ba865b9bb07a634ee7a7b606439adf445b.png",
-    "data": "2026-12-22T08:32:33Z"
   }
 ]
