@@ -1,5 +1,122 @@
 [
   {
+    "titlu": "De ce evită un oficial Google DeepMind asistenții AI personali",
+    "rezumat": "Logan Kilpatrick critică asistenții AI personali, spunând că notificările lor constante pentru diverse sarcini îi transformă viața într-un al doilea loc de muncă part-time. Acesta consideră că insistența tehnologiei creează o presiune inutilă în viața cotidiană.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/google-deepmind-logan-kilpatrick-beef-personal-ai-agents-productivity-2026-12",
+    "imagine": "https://i.insider.com/6b2b5f413a1d80f3ecacfc35?width=1200&format=jpeg",
+    "data": "2026-12-23T08:02:27Z"
+  },
+  {
+    "titlu": "Conturi Xbox suspendate din cauza unei misiuni din GTA VI",
+    "rezumat": "Mai mulți jucători de GTA VI s-au trezit cu accesul blocat pe platforma Xbox. Măsura a fost luată după ce deblocarea unei anumite performanțe în joc a facilitat raportarea automată a utilizatorilor.",
+    "sursa": "Zona IT",
+    "regiune": "RO",
+    "link": "https://zonait.ro/grand-theft-auto-vi-gta",
+    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/Grand-Theft-Auto-VI-GTA.jpg",
+    "data": "2026-12-23T08:02:27Z"
+  },
+  {
+    "titlu": "Samsung lansează Galaxy S26 Defence Edition, un telefon militar",
+    "rezumat": "Noul smartphone rugged dezvoltat de Samsung a fost lansat oficial pe piața din Europa. Dispozitivul este destinat utilizării militare și include funcții avansate, precum mod nocturn și compatibilitate cu două stații radio.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/telefoane-mobile/samsung-lanseaza-in-europa-smartphone-ul-militar-galaxy-s26-defence-edition-cu-mod-de-operare-nocturn-si-conectare-simultana-la-doua-statii-radio-tactice-19291911",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/smartphone-tactic-montat-vesta-militara-juggernaut.jpg",
+    "data": "2026-12-23T08:02:27Z"
+  },
+  {
+    "titlu": "Sunt rachetele reutilizabile o soluție verde pentru viitorul spațial?",
+    "rezumat": "Mai multe companii dezvoltă rachete reutilizabile pentru a reduce costurile și impactul ecologic al zborurilor spațiale. Specialiștii analizează însă dacă aceste tehnologii aduc cu adevărat beneficii reale pentru mediul înconjurător.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/23/reusable-rockets-the-key-to-a-more-sustainable-space-industry-euronews-tech-talks",
+    "imagine": "https://images.euronews.com/articles/stories/10/02/66/28/1200x675_cmsv2_31272526-4afe-5e81-ae83-42e112b4aebe-10026628.jpg",
+    "data": "2026-12-23T08:02:27Z"
+  },
+  {
+    "titlu": "Avertisment privind creșterea ratelor la creditele prin programul Prima Casă",
+    "rezumat": "Majorarea ratelor pentru creditele Prima Casă va exercita o presiune financiară suplimentară asupra familiilor. Oficialii sugerează că statul ar putea interveni cu măsuri de compensare parțială a acestor costuri.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/marcel-spatari-cresterea-ratelor-la-creditele-prima-casa-o-presiune-suplimentara-pe-bugetele-familiilor",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798012876607-ddi4f245y0a.jpg",
+    "data": "2026-12-23T08:02:27Z"
+  },
+  {
+    "titlu": "CNAM preia listele de așteptare pentru implanturile cohleare",
+    "rezumat": "Compania Națională de Asigurări în Medicină va gestiona listele de așteptare pentru implanturile cohleare și anumite intervenții de cardiochirurgie. Autoritățile promit mai multă transparență și un acces mai facil al pacienților la aceste servicii medicale.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93315/listele-de-asteptare-pentru-implanturile-cohleare-vor-fi-preluate-de-cnam-ministrul-gasnas-promite-mai-multa-transparenta-in-programare",
+    "imagine": "https://storage.moldova1.md/images/f12c773d-f65e-4146-a10a-54cb0a0c859d.jpg",
+    "data": "2026-12-23T08:02:27Z"
+  },
+  {
+    "titlu": "Impactul economic redus al mobilității forței de muncă în Europa",
+    "rezumat": "Uniunea Europeană dorește să stimuleze mobilitatea transfrontalieră a angajaților, care rămâne la un nivel scăzut. Această stagnare afectează economia blocului comunitar, în contextul în care populația în vârstă de muncă este în scădere.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/23/working-across-borders-what-is-labour-mobility-worth-to-europes-economy",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/96/85/1200x675_cmsv2_e9d65f08-8826-59ee-bf9a-19873d8bf997-10039685.jpg",
+    "data": "2026-12-23T08:02:27Z"
+  },
+  {
+    "titlu": "Avertisment dur din Israel privind utilizarea armamentului neconvențional de către Iran",
+    "rezumat": "Noul premier israelian, Gadi Eisenkot, i-a transmis președintelui american Donald Trump că Iranul va suporta consecințe majore dacă va recurge la arme chimice sau neconvenționale. Declarația a fost făcută în cadrul unei întâlniri recente care a avut loc la Mar-a-Lago.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/iranul-va-plati-un-pret-foarte-greu-daca-foloseste-armament-neconventional-ameninta-eisenkot-dupa-intalnirea-cu-trump-1922404523002026120923080809",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23080809/1/trump-eisenkot-tw.jpg?width=640",
+    "data": "2026-12-23T08:02:27Z"
+  },
+  {
+    "titlu": "Guvernul caută fonduri suplimentare pentru indexarea pensiilor",
+    "rezumat": "Pensiile vor trebui indexate în funcție de inflație la sfârșitul anului 2026, ceea ce va necesita fonduri suplimentare de la buget. Autoritățile recunosc că această măsură ar putea duce la creșterea deficitului bugetar.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/indexarea-pensiilor-pune-guvernul-la-cheltuiala-mai-trebuie-gasite-pana-la-700-de-milioane-de-lei",
+    "imagine": "https://bani.md/wp-content/uploads/2022/04/inflatied.v1.png",
+    "data": "2026-12-23T08:02:27Z"
+  },
+  {
+    "titlu": "Încrederea românilor în Uniunea Europeană a urcat la 55%",
+    "rezumat": "Sondajul Eurobarometru arată că încrederea românilor în UE a crescut cu șapte puncte procentuale, depășind media europeană. Cu toate acestea, inflația rămâne o preocupare majoră, iar majoritatea cetățenilor se declară nemulțumiți de starea democrației.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/increderea-romanilor-in-ue-a-crescut-la-55-este-peste-media-europeana-59-sunt-totusi-nemultumiti-de-modul-in-care-functioneaza-democratia-eurobarometru_1007606.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/06/comisia-europeana-567654.jpg",
+    "data": "2026-12-23T08:02:27Z"
+  },
+  {
+    "titlu": "Cod galben de ceață densă emis pentru întreg teritoriul țării",
+    "rezumat": "Meteorologii au emis o avertizare de cod galben de ceață valabilă până joi la prânz. Fenomenul va reduce vizibilitatea sub 200 de metri pe arii extinse din Republica Moldova.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/cod-galben-de-ceata-densa-in-toata-tara-vizibilitatea-ar-putea-scadea-sub-200-de-metri",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/COD-GALBEN-1.jpg",
+    "data": "2026-12-23T08:02:27Z"
+  },
+  {
+    "titlu": "Atenționare meteo: Vizibilitate redusă din cauza cetții dense",
+    "rezumat": "O avertizare de cod galben de ceață a fost emisă pentru șoferi, vizibilitatea urmând să scadă sub 200 de metri. Avertismentul rămâne în vigoare până joi la ora 12:00.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/24b8c6966506dadc/atentie-soferi-a-fost-emis-cod-galben-de-ceata.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026122310120/735e2eed-211f-4b4b-9312-081307d4e6a2.jpg",
+    "data": "2026-12-23T08:02:27Z"
+  },
+  {
+    "titlu": "Creștere a încrederii în UE și principalele provocări pentru români",
+    "rezumat": "Datele Eurobarometru indică o urcare a încrederii în Uniunea Europeană la 55% în rândul românilor. Raportul subliniază totodată principalele îngrijorări economice și sociale ale populației pentru anul 2026.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/social/eurobarometru-increderea-romanilor-in-ue-a-cresut-la-55-care-e-principala-problema-a-romanilor-in-2026-676543.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F23%2F676543%2Fprofimedia-1009143303-c62628db.jpg&w=1200&h=630&c=1",
+    "data": "2026-12-23T08:02:27Z"
+  },
+  {
     "titlu": "S-a stins din viață regizorul și actorul Clint Eastwood",
     "rezumat": "Legendarul cineast american a murit la vârsta de 96 de ani. Cinematografia mondială pierde unul dintre cei mai importanți artiști din istoria sa.",
     "sursa": "Playtech",
@@ -6181,122 +6298,5 @@
     "link": "https://bani.md/moldova-a-cumparat-aproape-jumatate-din-faina-de-grau-exportata-de-ucraina-in-ultimele-cinci-luni",
     "imagine": "https://bani.md/wp-content/uploads/2022/07/grau-pret.jpg",
     "data": "2026-12-22T14:02:30Z"
-  },
-  {
-    "titlu": "Atac cu dronă în Gaza: Trei victime raportate",
-    "rezumat": "Trei persoane și-au pierdut viața într-un atac cu dronă al armatei israeliene în centrul Fâșiei Gaza. Bilanțul total al victimelor de marți a ajuns la cinci.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-4.47.46-PM-1797947297.png?resize=1920%2C1440",
-    "data": "2026-12-22T14:02:30Z"
-  },
-  {
-    "titlu": "Dispută între un investitor din diaspora și Fisc",
-    "rezumat": "Un moldovean stabilit în Elveția refuză să mai investească în țara natală, acuzând presiuni din partea Fiscului privind proveniența banilor. Autoritățile fiscale au fost solicitate să ofere o explicație oficială.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/video-nu-mai-investesc-in-tara-natala-un-moldovean-acuza-presiuni-din-partea-fiscului-reactia-institutiei",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/mycollages-2026-12-22_14-43-51.jpg",
-    "data": "2026-12-22T14:02:30Z"
-  },
-  {
-    "titlu": "Samsung pregătește o nouă gamă de televizoare cu inteligență artificială",
-    "rezumat": "Samsung a publicat un teaser pentru evenimentul „The First Look 2027” din cadrul CES. Compania va prezenta o nouă generație de televizoare dotate cu tehnologii bazate pe inteligență artificială.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/televizoare/video-samsung-a-lansat-un-teaser-pentru-noile-televizoare-pe-care-le-va-prezenta-la-ces-2027-19291898",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/the-next-era-of-tv-begins-teaser-lansare.jpg",
-    "data": "2026-12-22T13:52:28Z"
-  },
-  {
-    "titlu": "Tiraspolul respinge decizia Curții Supreme de Justiție privind lăcașurile de cult",
-    "rezumat": "Administrația de la Tiraspol se opune deciziei CSJ referitoare la biserici. Liderii separatisti susțin că toate bunurile din regiunea transnistreană aparțin propriei „republici”.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/tiraspolul-se-opune-deciziei-csj-privind-bisericile-tot-ce-se-afla-in-transnistria-apartine-republicii-noastre",
-    "imagine": "https://realitatea.md/wp-content/uploads/2025/09/CSJ.jpg",
-    "data": "2026-12-22T13:52:28Z"
-  },
-  {
-    "titlu": "Tensiuni majore între Moscova și Erevan pe fondul unor avertismente dure",
-    "rezumat": "Șeful Consiliului de Securitate al Armeniei a criticat dur declarațiile șefului spionajului rus. Acesta a avertizat anterior că Armenia riscă să împărtășească soarta Ucrainei.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/un-nou-razboi-in-caucaz-conflict-intre-rusia-si-armenia-declaratii-dure-de-la-moscova-replici-de-la-erevan_1007437.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/05/armenia-erevan-546.webp",
-    "data": "2026-12-22T13:52:28Z"
-  },
-  {
-    "titlu": "Creșteri semnificative ale ratelor pentru programul „Prima Casă” din 2027",
-    "rezumat": "Dobânda anuală pentru creditele „Prima Casă” va urca la aproape 11% de la 1 ianuarie 2027. Beneficiarii sunt revoltați de noile majorări ale ratelor lunare comunicate de bănci.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/789c3339177268cc/conceptele-frumoase-se-cam-duc-pe-ratele-la-prima-casa-se-majoreaza-simtitor-din-2027-beneficiarii-revoltati-in-doi-ani-au-crescut-cu-7-500-de-lei-wtf.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261222151240/c76751ac-e6ae-4bac-a51a-1a05755a7fee.jpg",
-    "data": "2026-12-22T13:52:28Z"
-  },
-  {
-    "titlu": "România, în fruntea statelor UE cu cele mai mari scumpiri la carburanți",
-    "rezumat": "Datele Eurostat arată că România se află printre țările din Uniunea Europenă cu cele mai mari creșteri ale prețurilor la carburanți. Scumpirile au ajuns la 25,1% în luna noiembrie 2026.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/romania-in-topul-statelor-europene-la-cresterea-semnificativa-a-preturilor-la-carburanti-21097029",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/romania-in-topul-statelor-europene-la-cresterea-semnificativa-a-preturilor-la-carburanti-ce-arata-datele-eurostat-scaled.jpg",
-    "data": "2026-12-22T13:52:28Z"
-  },
-  {
-    "titlu": "Intensificarea atacurilor israeliene în Fâșia Gaza înaintea discuțiilor cu Trump",
-    "rezumat": "Noul prim-ministru israelian refuză să oprească atacurile din Gaza înainte de întâlnirea programată în Florida. Între timp, numărul victimelor zilnice este în creștere.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b292982-1797859714.jpg?resize=1920%2C1440",
-    "data": "2026-12-22T13:52:28Z"
-  },
-  {
-    "titlu": "OpenAI și Anthropic lansează noi modele AI și introduc restricții de siguranță",
-    "rezumat": "Cele două companii au prezentat modele noi de inteligență artificială destinate programării și activităților profesionale. Odată cu acestea, au fost impuse și restricții suplimentare de siguranță.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/openai-si-anthropic-accelereaza-cursa-ai-cu-modele-noi-de-ce-apar-tot-mai-multe-restrictii-de-siguranta",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/10/inteligenta-artificiala.jpg",
-    "data": "2026-12-22T13:52:28Z"
-  },
-  {
-    "titlu": "Viceprimarul din Oravița, arestat preventiv pentru fraudă cu fonduri europene",
-    "rezumat": "Viceprimarul și administratorul public din Oravița au fost reținuți la cererea Parchetului European. Cei doi sunt suspectați de corupție și divulgare de informații secrete la licitații publice.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/viceprimarul-din-oravita-arestat-preventiv-ar-fi-cerut-mita-de-314-000-de-euro-pentru-un-contract-cu-fonduri-europene.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/04/111311/eppo-profimedia-0615685437.jpg?fm=jpg&q=80&fit=crop&crop=1800%2C1013%2C0%2C38&watermark=og&w=1280",
-    "data": "2026-12-22T13:52:28Z"
-  },
-  {
-    "titlu": "Tensiuni armate în Orientul Mijlociu după un atac cu dronă în Irak",
-    "rezumat": "Un atac cu dronă în Irak s-a soldat cu cel puțin patru morți, provocând condamnarea Guvernului de la Bagdad. În același timp, Garda Revoluționară iraniană susține că a lovit o bază din Kuweit.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/22/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/43/57/1200x675_cmsv2_aa3e3364-e767-5f51-9cce-b6f30e097fc9-10044357.jpg",
-    "data": "2026-12-22T13:52:28Z"
-  },
-  {
-    "titlu": "Vânzările de brazi de Crăciun reflectă prudența consumatorilor americani",
-    "rezumat": "Majoritatea comercianților de brazi din New York se așteaptă la vânzări stagnante sau în scădere. Această tendință indică un comportament mult mai precaut al consumatorilor în acest sezon.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/christmas-tree-sales-warning-sign-cautious-consumer-122226",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2309847909.jpg",
-    "data": "2026-12-22T13:52:28Z"
-  },
-  {
-    "titlu": "Bilanțul exploziilor din Serbia ajunge la 20 de morți; Moscova neagă implicarea",
-    "rezumat": "Numărul victimelor în urma exploziilor produse în apropierea capitalei Serbiei a urcat la 20 de morți. În paralel, Kremlinul a respins categoric orice acuzație privind implicarea Rusiei în acest incident.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2a61dc47e11-1797939676.jpg?resize=1920%2C1440",
-    "data": "2026-12-22T13:42:28Z"
   }
 ]
