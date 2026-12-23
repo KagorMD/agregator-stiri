@@ -1,12 +1,120 @@
 [
   {
-    "titlu": "Inițiative legislative AUR pentru sprijinirea pensionarilor vulnerabili și reducerea risipei alimentare",
-    "rezumat": "Un parlamentar AUR a depus două proiecte de lege menite să sprijine pensionarii cu venituri reduse. Primul le va permite acestora să își vândă produsele în spații special amenajate de autorități. A doua inițiativă propune sancțiuni pentru retailerii care nu respectă normele privind combaterea risipei alimentare.",
+    "titlu": "Cum am reparat aparatul de gheață folosind noul mod video ChatGPT",
+    "rezumat": "Noua funcție video live din ChatGPT permite asistenței inteligente să vadă prin camera telefonului pentru a oferi soluții practice. Această tehnologie poate fi utilizată în diverse moduri pentru a rezolva probleme casnice.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/innovation/chatgpt-live-1-2-video-feature-hands-on",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/Figure-Top-5-ways-ChatGPTs-live-video-mode-can-help-you-by-watching-what-you-see-or-do.jpg",
+    "data": "2026-12-23T14:32:35Z"
+  },
+  {
+    "titlu": "Kremlinul amenință cu o replică dură în caz de încălcare a armistițiului",
+    "rezumat": "Moscova a lansat avertismente ferme privind o reacție imediată și de amploare dacă armistițiul de Crăciun va fi încălcat de partea ucraineană. Situația rămâne extrem de tensionată pe fondul evenimentelor politice recente.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/kremlinul-ameninta-cu-riposta-imediata-si-masiva-daca-kievul-incalca-armistitiul-de-craciun",
+    "imagine": "https://www.ziarulnational.md/getimages/860x619x2/large/6b2bd6a0bc9b8_kremlin-afp.webp",
+    "data": "2026-12-23T14:32:35Z"
+  },
+  {
+    "titlu": "Apel pentru simplificarea regulilor de declarare a banilor din diaspora",
+    "rezumat": "Premierul Vasile Tofan a cerut Ministerului Finanțelor proceduri mai simple pentru fondurile aduse de moldoveni din străinătate. Solicitarea vine după ce un investitor din Elveția a renunțat să mai investească în Republica Moldova.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/bd8b8dc0423fb8f5/vasile-tofan-cere-reguli-mai-simple-pentru-declararea-banilor-din-diaspora-sa-nu-i-descurajam-pe-moldovenii-de-buna-credinta-sa-i-aduca-in-tara.html",
+    "imagine": "https://media.unimedia.info/unimedia/2026122313120/f13c665a-7264-4db0-89f3-8a2fd94ef715.png",
+    "data": "2026-12-23T14:32:35Z"
+  },
+  {
+    "titlu": "Noile reguli stabilite de NASA pentru utilizarea mărcii și a media",
+    "rezumat": "NASA a publicat ghiduri clare privind folosirea brandului, a produselor oficiale și a materialelor media. Aceste reglementări sunt menite să protejeze identitatea și imaginea instituției.",
+    "sursa": "NASA News",
+    "regiune": "INT",
+    "link": "https://www.nasa.gov/nasa-brand-center",
+    "imagine": "https://www.nasa.gov/wp-content/uploads/2023/07/lrc-2016-h1-p-meatball-092805.jpg",
+    "data": "2026-12-23T14:32:35Z"
+  },
+  {
+    "titlu": "Semnal de alarmă privind starea igienică a vehiculelor STB",
+    "rezumat": "Administratorul judiciar al STB a afirmat că mijloacele de transport sunt murdare și pline de dăunători. În acest context, el a solicitat o majorare a tarifului pentru călătorii.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/vehiculele-stb-sunt-infecte-si-pline-de-plosnite-administratorul-judiciar-al-comp",
+    "imagine": "https://www.datocms-assets.com/43475/1798033777-stb.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-23T14:32:35Z"
+  },
+  {
+    "titlu": "Reorganizarea Romsilva a trecut de prima instanță a justiției",
+    "rezumat": "Curtea de Apel București a respins cererile formulate de Federația Silva privind anularea hotărârii de guvern. Astfel, procesul de reorganizare a Romsilva a fost validat în primă instanță.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/justitie/reorganizarea-romsilva-validata-in-prima-instanta-curtea-de-apel-bucuresti-respinge-cererea-de-anulare-depusa-de-federatia-silva-23864943",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/sediul-regiei-nationale-a-padurilor-romsilva-din-bucuresti-1.jpg",
+    "data": "2026-12-23T14:32:35Z"
+  },
+  {
+    "titlu": "Noi produse Lorgar pregătite pentru lansare pe piața IT",
+    "rezumat": "Brandul Lorgar, prezent pe piață din 2022, aparține grupului internațional ASBIS Enterprises. Noi echipamente ale mărcii urmează să fie disponibile în curând pentru utilizatori.",
+    "sursa": "Zona IT",
+    "regiune": "RO",
+    "link": "https://zonait.ro/am-pus-mana-pe-niste-gear-lorgar-mic-preview-a-ce-urmeaza-soon",
+    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/DSC09122.jpg",
+    "data": "2026-12-23T14:32:35Z"
+  },
+  {
+    "titlu": "Ce se întâmplă când o scrisoare ANAF este predată familiei",
+    "rezumat": "Înalta Curte a clarificat procedura aplicată în cazul în care destinatarul nu este găsit la domiciliu de către poștaș. Actul oficial poate fi înmânat unei persoane majore din locuința acestuia.",
     "sursa": "Gândul",
     "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/un-deputat-aur-a-depus-proiecte-pentru-ca-legea-sa-permita-pensionarilor-cu-venituri-modeste-sa-vanda-in-spatii-amenajate-de-autoritati-cea-de-a-doua-initiativa-vizeaza-amenzi-pentru-retailerii-care-21097969",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/senat-jpg.jpeg",
-    "data": "2026-12-23T14:22:26Z"
+    "link": "https://www.gandul.ro/actualitate/ce-se-intampla-daca-nu-esti-acasa-cand-postasul-iti-aduce-o-scrisoare-de-la-anaf-iccj-a-dat-sentinta-21097978",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/10/anaf-lei-jpg.jpeg",
+    "data": "2026-12-23T14:32:35Z"
+  },
+  {
+    "titlu": "Rusia promite respectarea armistițiului după noi atacuri sângeroase",
+    "rezumat": "Moscova a anunțat că va opri atacurile dacă Ucraina procedează la fel, în pofida bombardamentelor recente. Valul de rachete și drone lansat anterior a provocat numeroase victime în mai multe orașe.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/rusia-promite-sa-respecte-armistitiul-de-craciun-daca-il-respecta-ucraina-dupa-noi-atacuri-rusesti-cu-morti-si-raniti/33926575.html",
+    "imagine": "https://gdb.rferl.org/668C0A7C-48CF-4C67-B094-BB39D3C8E3ED.jpg",
+    "data": "2026-12-23T14:32:35Z"
+  },
+  {
+    "titlu": "Deian Sorescu negociază transferul la o echipă de top",
+    "rezumat": "Fotbalistul român în vârstă de 29 de ani ar putea pleca de la formația Gaziantep. Jucătorul a început deja discuțiile pentru o mutare în perioada de mercato din iarnă.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/deian-sorescu-a-ales-si-a-inceput-negocierile-echipa-de-64-000-000e-4677535",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI1JTJGMDkl/MkYyOCUyRjIzNjI0MzRfMjM2MjQzNF9z/b3Jlc2N1ZGVpYW5fMTc1NjA1Mzk2Ml8z/NzA2MzcxNzMyNDY4MTk3NzQzXzcyODg4/Nzg1Mi5qcGcmdz0xMjAwJmg9NjMwJnpj/PTEmaGFzaD1kOGQ1ZjRhN2I5YTg5NWI4YjZkZDgwZDlkMjQ5NGQ0Yg==.thumb.jpg",
+    "data": "2026-12-23T14:32:35Z"
+  },
+  {
+    "titlu": "Avertisment privind riscul unei noi crize hidrologice în 2027",
+    "rezumat": "Ministrul Mediului, Gheorghe Hajder, a declarat că deficitul de apă rămâne o problemă nerezolvată în Republica Moldova. O nouă criză hidrologică ar putea debuta mai devreme decât în anul curent.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/gheorghe-hajder-o-noua-criza-hidrologica-ar-putea-incepe-in-2027-mai-devreme-decat-anul-acesta",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798035989684-ho14dtqwcjh.jpg",
+    "data": "2026-12-23T14:32:35Z"
+  },
+  {
+    "titlu": "Statul american Kansas declară stare de urgență după un atac cibernetic",
+    "rezumat": "Guvernatorul Laura Kelly a emis un ordin care permite acceptarea cererilor retroaktive pentru șomaj. Măsura a fost luată în timp ce sistemul informatic afectat este menținut offline.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/kansas-disaster-declaration-ai-cyberattack-unemployment-122326",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2302784704.jpg",
+    "data": "2026-12-23T14:32:35Z"
+  },
+  {
+    "titlu": "Trump afirmă că Israelul va înapoia teritoriile ocupate Siriei",
+    "rezumat": "Președintele SUA a făcut această declarație în urma unei întrevederi cu noul premier israelian, Gadi Eisenkot. Liderul american și-a exprimat convingerea că va exista o înțelegere în acest sens.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/israelul-va-inapoia-siriei-teritoriile-pe-care-le-ocupa-spune-trump-dupa-intalnirea-cu-premierul-israelian",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/09/donald-trump-popularitate.jpg",
+    "data": "2026-12-23T14:32:35Z"
   },
   {
     "titlu": "Zece persoane au fost trimise în judecată după o bătaie violentă în județul Brașov",
@@ -15,15 +123,6 @@
     "regiune": "RO",
     "link": "https://www.news.ro/eveniment/brasov-zece-persoane-trimise-judecata-urma-unei-batai-strada-localitatea-ticusu-vechi-patru-dintre-inculpati-au-batut-cinci-persoane-unele-victime-avand-nevoie-zeci-zile-ingrijiri-medicale-1922400423332026121623082351",
     "imagine": "https://i0.1616.ro/media/2/2701/33631/23082351/1/instanta.jpg?width=640",
-    "data": "2026-12-23T14:22:26Z"
-  },
-  {
-    "titlu": "Se cere reducerea atribuțiilor Consiliului Național al Monumentelor Istorice din Republica Moldova",
-    "rezumat": "Consilierul Tofan a solicitat urgentarea demersurilor pentru restrângerea competențelor Consiliului Național al Monumentelor Istorice. Inițiativa își propune să simplifice anumite proceduri administrative legate de patrimoniul istoric. Propunerea a fost înaintată autorităților competente pentru a fi analizată.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/va-rog-frumos-sa-avansati-cu-asta-tofan-cere-restrangerea-atributiilor-consiliului-national-al-monumentelor-istorice",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/premier-Vasile-Tofan.jpeg",
     "data": "2026-12-23T14:22:26Z"
   },
   {
@@ -6199,104 +6298,5 @@
     "link": "https://www.digisport.ro/fotbal/inter-lazio-0-2-acum-digisport-ro-dubla-pentru-isaksen-lovitura-pentru-cristi-chivu-4675783",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyMiUyRjMxNDExMTBfMzE0MTExMF9w/cm9maW1lZGlhLTExNjIwNTMzMTMuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/MzY3MDM1Zjg1ZDdmYTFmNGYwZDk4OWE5YjFlZGRmZGE=.thumb.jpg",
     "data": "2026-12-22T21:22:54Z"
-  },
-  {
-    "titlu": "Cel puțin 23 de morți în urma unei alunecări de teren în Peru",
-    "rezumat": "O nouă alunecare de teren provocată de fenomenele climatice a dus la decesul a cel puțin 23 de persoane. Tragedia vine la doar câteva zile după un incident similar soldat cu 25 de morți.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/56/09/1200x675_cmsv2_545f4c67-c510-5955-b3b1-fef69309afbc-10045609.jpg",
-    "data": "2026-12-22T21:22:54Z"
-  },
-  {
-    "titlu": "Medicul Horațiu Moldovan atrage atenția asupra riscurilor hipertensiunii arteriale",
-    "rezumat": "Specialiștii avertizează că hipertensiunea arterială este o afecțiune des întâlnită, dar adesea ignorată de populație. Aceasta reprezintă un factor de risc major care poate genera complicații severe pentru sănătate.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/sanatate/medicul-horatiu-moldovan-hipertensiunea-arteriala-e-boala-foarte-frecventa-populatie-reprezinta-factor-risc-major-foarte-frecvent-pacate-hipertensiunea-arteriala-neglijata-pericolele-pot-apara-1922404422002026122223080052",
-    "imagine": "https://i0.1616.ro/media/2/2701/33588/23080052/1/whatsapp-image-2026-12-22-at-20-05-51-1.jpg?width=640",
-    "data": "2026-12-22T21:22:54Z"
-  },
-  {
-    "titlu": "Deșeurile de război din Ucraina pot favoriza superbacteriile",
-    "rezumat": "Cercetătorii avertizează că metalele grele și resturile de muniție din Ucraina pot stimula dezvoltarea bacteriilor rezistente la antibiotice. Expunerea la aceste substanțe modifică comportamentul agenților patogeni, crescând riscurile sanitare.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/deseurile-de-munitie-si-metalele-grele-ar-putea-favoriza-aparitia-bacteriilor-rezistente-la-antibiotice-in-ucraina",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/bacterii.jpg",
-    "data": "2026-12-22T21:22:54Z"
-  },
-  {
-    "titlu": "Mihai-Răzvan Ungureanu spune că recuperarea tezaurului de la Moscova este puțin probabilă",
-    "rezumat": "Fostul ministru de externe consideră că aurul confiscat de bolșevici s-ar putea să nu mai existe fizic. Totuși, el subliniază importanța recuperării documentelor din arhivele rusești pentru istoria României.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/ma-indoiesc-ca-mai-exista-ceva-mihai-razvan-2581227.html",
-    "imagine": "https://cdn.adh.reperio.news/image-6/6bc88df8-570b-43c8-ba3c-06491684f5c5/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-22T21:12:20Z"
-  },
-  {
-    "titlu": "Administrația Prezidențială a lansat platforma Just.AI pentru digitalizarea justiției",
-    "rezumat": "Noua platformă națională urmărește integrarea inteligenței artificiale în sistemul judiciar românesc. Rapoartele de diagnostic realizate până în decembrie vor fi supuse dezbaterii publice până în luna ianuarie.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/stirile-zilei/inteligenta-artificiala-in-justitia-din-romania-administratia-prezidentiala-a-lansat-platforma-just-ai-23864549",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/dap_3264.jpg",
-    "data": "2026-12-22T21:12:20Z"
-  },
-  {
-    "titlu": "Armata SUA efectuează exerciții militare ample în apropierea Cubei",
-    "rezumat": "Comandamentul Sudic al SUA a anunțat începerea unor manevre militare majore lângă Cuba. Acestea vin pe fondul intensificării tensiunilor bilaterale și al speculațiilor privind o potențială intervenție.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/sua-isi-flexeaza-muschii-langa-cuba-exercitii-militare-masive-pe-fondul-tensiunilor-si-speculatiilor-de-razboi-4091811",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNCUyRjA4JTJGMjY3NzQ2M18yNjc3/NDYzX0dldHR5SW1hZ2VzLTIyNTY1NDMz/NDYuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9YmU4YjFjNGNmNjdmYjg5MTk1Zjc3MmM3OGExOGZhY2M=.thumb.jpg",
-    "data": "2026-12-22T21:12:20Z"
-  },
-  {
-    "titlu": "Florin Manole exclude orice colaborare cu reprezentanții partidului AUR",
-    "rezumat": "Social-democratul Florin Manole a criticat dur conducerea AUR din Senat și a declarat că refuză să aibă vreo legătură cu Sorin Lavric. El s-a arătat totodată mulțumit că nu face parte din Comisia de Apărare.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/florin-manole-aur-partid-interiorul-niste-oameni-alaturi-ma-vad-niciodata-lucrand-domnul-lavric-vreau-niciodata-nimic-face-ma-bucur-membru-comisia-aparare-senat-1922405322002026122223080059",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23080059/1/poza-sigla-aur.jpg?width=640",
-    "data": "2026-12-22T21:12:20Z"
-  },
-  {
-    "titlu": "Maia Sandu a acordat distincții de stat mai multor personalități și instituții",
-    "rezumat": "Președintele Republicii Moldova a oferit distincții oficiale unor figuri marcante și organizații. Evenimentul a reunit reprezentanți din diverse domenii de activitate.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/maia-sandu-a-inmanat-distinctii-de-stat-unor-personalitati-si-institutii",
-    "imagine": "https://www.ziarulnational.md/getimages/800x533x2/large/6b2ad7f8d30c9_6b2ad0f60ea60_DGF_2679.webp",
-    "data": "2026-12-22T21:12:20Z"
-  },
-  {
-    "titlu": "Un analist sugerează înlocuirea lui Jensen Huang la conducerea Nvidia",
-    "rezumat": "Acțiunile Nvidia au înregistrat scăderi după revenirea lui Jensen Huang în funcția de director general. Potrivit unui specialist în cercetare, o schimbare la vârf ar putea restabili încrederea investitorilor.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/research-chief-jensen-huang-nvidia-ceo-replacement-nvda-tech-2026-12",
-    "imagine": "https://i.insider.com/6b2ae159f01f46e4f1d6db59?width=1200&format=jpeg",
-    "data": "2026-12-22T21:12:20Z"
-  },
-  {
-    "titlu": "Tehnologii inedite pentru toaletarea arborilor: roboți versus elicoptere",
-    "rezumat": "Întreținerea spațiilor verzi apelează tot mai des la soluții neconvenționale. Comparația vizează eficiența roboților cu brațe multiple din Japonia față de elicopterele echipate cu ferăstraie circulare.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws.jpg",
-    "data": "2026-12-22T21:02:23Z"
-  },
-  {
-    "titlu": "Carrefour România devine ZECE sub noua conducere",
-    "rezumat": "Rețeaua de magazine Carrefour a dezvăluit noul logo și rebrandingul în „ZECE”. Această schimbare strategică are loc în urma preluării companiei de către frații Pavăl.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/carrefour-a-prezentat-noul-logo-dupa-ce-a-anuntat-ca-isi-schimba-numele-in-zece-inceputul-unui-nou-capitol.html",
-    "imagine": "https://stirileprotv.ro/img/2014/03/31/210000/61492217.jpg?fm=jpg&q=80&fit=crop&crop=1920%2C1080%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-22T21:02:23Z"
   }
 ]
