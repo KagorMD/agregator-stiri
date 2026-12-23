@@ -1,5 +1,131 @@
 [
   {
+    "titlu": "Turiștii experimentați nu renunță la călătorii în 2027",
+    "rezumat": "În ciuda îngrijorărilor tot mai mari legate de securitate, călătorii cu experiență internațională își mențin planurile de vacanță pentru anul 2027. Un nou raport arată că pasiunea pentru explorare rămâne la fel de puternică.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/23/nearly-nine-in-10-seasoned-travellers-plan-to-maintain-or-increase-global-travel-in-2027",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/61/81/1200x675_cmsv2_239b5542-c03c-5522-9359-88c4ba178630-10046181.jpg",
+    "data": "2026-12-23T12:42:13Z"
+  },
+  {
+    "titlu": "Protecție la energie pentru beneficiarii de compensații",
+    "rezumat": "Consumatorii vulnerabili care primesc compensații nu vor fi debranșați de la utilități în sezonul rece. Măsura se aplică dacă aceștia respectă anumite condiții stabilite de autorități.",
+    "sursa": "Diez.md",
+    "regiune": "MD",
+    "link": "https://diez.md/2026/12/23/persoanele-care-primesc-compensatii-la-energie-nu-vor-putea-fi-deconectate-de-la-gaz-electricitate-sau-caldura-ce-conditii-trebuie-sa-respecte",
+    "imagine": "https://diez.md/wp-content/uploads/2026/12/Compensatii-3-3.webp",
+    "data": "2026-12-23T12:42:13Z"
+  },
+  {
+    "titlu": "Sute de cereri depuse pentru iluminat public eficient",
+    "rezumat": "Administrația Fondului pentru Mediu a înregistrat 500 de solicitări de finanțare în prima oră de la deschiderea programului. Bugetul este destinat modernizării rețelelor de iluminat din localități.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/programul-iluminat-public-2026-500-de-cereri-de-finantare-in-valoare-de-circa-631-de-milioane-de-lei-depuse-in-prima-ora.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/23/122322/shutterstock-2806426623.jpg?fm=jpg&q=80&fit=crop&crop=6000%2C3375%2C0%2C125&watermark=og&w=1280",
+    "data": "2026-12-23T12:42:13Z"
+  },
+  {
+    "titlu": "Sorin Grindeanu anunță adoptarea bugetului pentru 2027",
+    "rezumat": "Guvernul a reușit să adopte bugetul pentru anul viitor prin angajarea răspunderii. Liderul PSD a subliniat că promisiunea a fost respectată, iar România are un buget înainte de finalul anului.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/sorin-grindeanu-dupa-adoptarea-bugetului-pentru-2027-ne-am-tinut-de-cuvant-romania-va-avea-buget-inainte-de-sfarsitul-anului-23864900",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/08/8144164-mediafax_foto-alexandru_nechez-1-scaled.jpg",
+    "data": "2026-12-23T12:42:13Z"
+  },
+  {
+    "titlu": "Milioane de euro pentru infrastructura rutieră din Moldova",
+    "rezumat": "Ministerul Transporturilor a semnat acorduri de finanțare în valoare de 4,2 miliarde de euro. Fondurile vor fi utilizate pentru construcția și modernizarea a peste 200 de kilometri de drumuri rapide.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/moldova-investitii-42-miliarde-euro-autostrazi-drumuri-expres-safe-21097821",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/980886877_1540372931239133_5278979359818082296_n.jpg",
+    "data": "2026-12-23T12:42:13Z"
+  },
+  {
+    "titlu": "Moștenirea și ultima mare decizie a lui Warren Buffett",
+    "rezumat": "Celebru investitor a asigurat o tranziție lină la conducerea companiei Berkshire Hathaway. Înainte de retragere, acesta a reușit să realizeze o ultimă investiție majoră.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/warren-buffett-death-will-succession-berkshire-stocks-investing-leadership-transition-2026-12",
+    "imagine": "https://i.insider.com/6b2b0cbef01f46e4f1d6dc30?width=1200&format=jpeg",
+    "data": "2026-12-23T12:42:13Z"
+  },
+  {
+    "titlu": "Directorul Penitenciarului Pruncul, trimis în judecată",
+    "rezumat": "Șeful instituției penitenciare a fost deferit justiției sub acuzațiile de viol și hărțuire sexuală. Cazul a intrat în atenția procurorilor și a opiniei publice.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/directorul-penitenciarului-pruncul-trimis-in-judecata-pentru-viol-si-hartuire-sexuala",
+    "imagine": "https://www.ziarulnational.md/getimages/635x358x2/large/6b2ba0d01fba2_judecata-trimis.webp",
+    "data": "2026-12-23T12:42:13Z"
+  },
+  {
+    "titlu": "Reacția lui Gigi Becali după petrecerea fotbaliștilor",
+    "rezumat": "Patronul FCSB a avut o primă intervenție publică după apariția imaginilor cu Drăguș, Tănase și Coman la o petrecere. Omul de afaceri a comentat situația în stilul caracteristic.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/reactia-lui-gigi-becali-dupa-ce-a-aflat-ca-dragus-tanase-si-coman-au-chefuit-pe-manele-ce-au-facut.html",
+    "imagine": "https://www.sport.ro/img/2026/11/09/123916/gigi-becali-deschidere.jpg?fm=jpg&q=80&fit=crop&crop=1200%2C675%2C0%2C0&w=1280",
+    "data": "2026-12-23T12:42:13Z"
+  },
+  {
+    "titlu": "Dispozitiv inovator pentru controlul apetitului alimentar",
+    "rezumat": "Cercetătorii dezvoltă un gadget portabil care stimulează un nerv din zona gâtului în timpul mesei. Tehnologia ajută utilizatorii să consume mai puțină hrană fără un efort constant de monitorizare.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/23/new-wearable-device-may-help-people-eat-less-by-stimulating-a-nerve-in-the-neck",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/18/76/1200x675_cmsv2_003140b1-da76-5cad-a890-a45cad7430d7-10041876.jpg",
+    "data": "2026-12-23T12:42:13Z"
+  },
+  {
+    "titlu": "TAROM are un nou director general",
+    "rezumat": "Isabela Leca preia conducerea companiei aeriene de stat din România, înlocuindu-l pe Cristian Anghel. Aceasta este a treia persoană care ocupă această funcție în decurs de un an.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/compania-aeriana-care-zboara-si-in-republica-moldova-a-ajuns-la-al-treilea-director-general-intr-un-an",
+    "imagine": "https://bani.md/wp-content/uploads/2022/06/TAROM-suplineste-numarul-curselor-intre-Chisinau-si-Bucuresti-dar-biletele-raman-scumpe.jpg",
+    "data": "2026-12-23T12:42:13Z"
+  },
+  {
+    "titlu": "Turneul Țiriac Open se mută la Otopeni",
+    "rezumat": "Ediția aniversară a competiției de tenis se va desfășura primăvara viitoare într-o nouă locație modernă. Organizatorii au pus deja în vânzare primele bilete pentru iubitorii sportului alb.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/turneul-atp-250-tiriac-open-se-muta-la-otopeni-editia-cu-numarul-25-se-va-desfasura-intre-28-martie-si-4-aprilie-2027-1922403723012026121423082023",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23082023/1/atp-250-allianz-tiriac-open-presented-by-unicredit-bank-2027-3.jpg?width=640",
+    "data": "2026-12-23T12:42:13Z"
+  },
+  {
+    "titlu": "Condiție dură pentru ruși și belaruși în Lituania",
+    "rezumat": "Parlamentul de la Vilnius a decis ca cetățenii din Rusia și Belarus care organizează evenimente publice să semneze o declarație împotriva războiului. Măsura vizează domeniile științifice, culturale și sportive.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/lituania-le-va-cere-unor-categorii-de-cetateni-rusi-si-belarusi-sa-condamne-in-scris-razboiul-impotriva-ucrainei/33926502.html",
+    "imagine": "https://gdb.rferl.org/2287867D-AC20-4DB0-BF49-D6BE4C65B033.jpg",
+    "data": "2026-12-23T12:42:13Z"
+  },
+  {
+    "titlu": "Nouă linie feroviară europeană spre Republica Moldova",
+    "rezumat": "Lucrările de construcție pentru calea ferată electrificată cu ecartament european vor începe la Ungheni. Proiectul face parte dintr-o serie de priorități majore pentru modernizarea transporturilor.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93360/cale-ferata-electrificata-cu-ecartament-european-in-r-moldova-lucrarile-de-constructie-la-ungheni-ar-urma-sa-inceapa-in-2027",
+    "imagine": "https://storage.moldova1.md/images/b03bce65-37c4-4972-9bec-3430e44349a4.jpg",
+    "data": "2026-12-23T12:42:13Z"
+  },
+  {
+    "titlu": "Încasările cinematografice din SUA au depășit 10 miliarde",
+    "rezumat": "Vânzările de bilete au crescut semnificativ față de anul precedent, impulsionate de succesul unor producții majore. Este pentru prima dată din 2019 când piața de film atinge acest prag.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/us-box-office-10-billion-avengers-doomsday-dune-122326",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/us-entertainment-film-dune-avengers-doomsday.jpg",
+    "data": "2026-12-23T12:42:13Z"
+  },
+  {
     "titlu": "Doar șase contestații privind compensațiile la căldură au fost acceptate",
     "rezumat": "Sute de cetățeni au contestat valoarea ajutorului pentru încălzire sau lipsa acestuia. Ministrul Muncii a anunțat că, până în prezent, doar șase dosare au fost recalculate.",
     "sursa": "ProTV Chișinău",
@@ -51,15 +177,6 @@
     "regiune": "MD",
     "link": "https://www.ziarulnational.md/salariatii-vor-primi-indemnizatii-de-la-stat-daca-angajatorul-devine-insolvabil",
     "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b2b9cece51f9_6b2b949c4a9fe_20261223-1ES_1132.webp",
-    "data": "2026-12-23T12:32:33Z"
-  },
-  {
-    "titlu": "Cum ar putea noul joc GTA 6 influența relațiile de cuplu",
-    "rezumat": "Viitorul joc produs de Rockstar introduce o dinamică inedită centrată pe relația dintre personaje. Noua abordare pune accent pe parteneriat și colaborare, dincolo de acțiunea specifică seriei.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/gta-6-ar-putea-salva-relatiile-de-cuplu-de-ce-noul-joc-rockstar-ii-invata-pe-gameri-sa-fie-parteneri-mai-buni-nu-doar-infractori-virtuali",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-1.10.51-PM-4.jpeg",
     "data": "2026-12-23T12:32:33Z"
   },
   {
@@ -6181,122 +6298,5 @@
     "link": "https://adevarul.ro/stiri-interne/evenimente/restrictii-de-circulatie-in-bulgaria-inainte-de-2581204.html",
     "imagine": "https://cdn.adh.reperio.news/image-7/73a2e5c2-575a-4e39-8e26-531b2eb422d6/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
     "data": "2026-12-22T18:42:14Z"
-  },
-  {
-    "titlu": "Patriarhia Română cere respingerea educației sexuale obligatorii în școli",
-    "rezumat": "Reprezentanții Bisericii se opun introducerii obligatorii a acestei materii în unitățile de învățământ. Aceștia au adresat un apel oficial parlamentarilor pentru a respinge proiectul.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/patriarhia-romana-se-opune-educatiei-pentru-sanatate-obligatorii-in-scoli-21097258",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/colaj-patriarh-elevi-scl-jpg.jpeg",
-    "data": "2026-12-22T18:42:14Z"
-  },
-  {
-    "titlu": "Google pregătește o funcție Bluetooth pentru sistemele de divertisment din avioane",
-    "rezumat": "Compania modernizează o tehnologie veche de două decenii pentru a facilita conectarea căștilor și dispozitivelor audio în timpul zborurilor. Noua funcție se numește Transitive Pairing.",
-    "sursa": "ZDNET",
-    "regiune": "INT",
-    "link": "https://www.zdnet.com/tech/android-transitive-pairing-bluetooth-airplane-how-it-works",
-    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/6532e132-afe4-4b37-9bdd-7c30200f03ba.jpg",
-    "data": "2026-12-22T18:42:14Z"
-  },
-  {
-    "titlu": "Emmanuel Macron propune o forță multinatională pentru stabilitate în Liban",
-    "rezumat": "Președintele Franței cere retragerea trupelor israeliene din sudul Libanului și promite sprijin pentru Beirut. Anunțul vine pe fondul încheierii misiunii de menținere a apei a ONU.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2aa248275c-1797956168.jpg?resize=1920%2C1440",
-    "data": "2026-12-22T18:42:14Z"
-  },
-  {
-    "titlu": "Prețurile locuințelor ar putea scădea considerabil pe fondul cererii scăzute",
-    "rezumat": "Piața imobiliară trece printr-o perioadă dificilă, marcată de dobânzi ridicate la creditele ipotecare. Deși vânzătorii au ezitat să scadă prețurile, tendința s-ar putea schimba anul viitor.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/home-price-drops-2027-us-housing-market-outlook-2026-12",
-    "imagine": "https://i.insider.com/6b2a9e6d3a1d80f3ecacf8e5?width=1200&format=jpeg",
-    "data": "2026-12-22T18:42:14Z"
-  },
-  {
-    "titlu": "Familia lui Diego Maradona, mulțumită de condamnările din procesul morții starului",
-    "rezumat": "Șase cadre medicale au primit pedepse de până la zece ani de închisoare în dosarul privind moartea fotbalistului. Fiica sa cea mare a declarat că verdictul îi permite tatălui ei să se odihnească în pace.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/aceasta-condamnare-ii-permite-sa-se-odihneasca-in-pace-familia-lui-diego-maradona-este-multumita-de-pedepsele-severe-pronuntate-in-procesul-privind-moartea-starului-argentinian-1922403422052026122023079546",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23079546/1/maradona.jpg?width=640",
-    "data": "2026-12-22T18:42:14Z"
-  },
-  {
-    "titlu": "SUA efectuează exerciții militare în apropierea Cubei, pe fondul presiunilor",
-    "rezumat": "Administrația de la Washington menține presiunea politică asupra Havanei. Donald Trump s-a arătat recent optimist cu privire la viitoare evoluții pozitive în relația cu Cuba.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/55/72/1200x675_cmsv2_62feb7ee-0471-5bad-9502-3eb83583ce2f-10045572.jpg",
-    "data": "2026-12-22T18:42:14Z"
-  },
-  {
-    "titlu": "Gigi Becali a confirmat că un transfer dorit la FCSB a căzut",
-    "rezumat": "Patronul roș-albaștrilor a anunțat că negocierile pentru o nouă achiziție au eșuat. Decizia a fost luată în aceeași seară în care a revenit Florin Tănase.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/a-picat-transferul-la-fcsb-gigi-becali-am-zis-nu-atat-mi-au-cerut.html",
-    "imagine": "https://www.sport.ro/img/2026/12/17/061547/giorgios-malekkidis.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C576%2C0%2C107&w=1280",
-    "data": "2026-12-22T18:42:14Z"
-  },
-  {
-    "titlu": "Un bărbat a fost reținut după ce a furat un telefon scump",
-    "rezumat": "Un suspect de 45 de ani a fost prins de poliție în apropierea unui centru comercial din capitală. Acesta este acuzat că a furat un smartphone în valoare de 18.000 de lei și riscă ani grei de închisoare.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/2c453d8a2b7dbac1/video-jaf-langa-un-centru-comercial-din-capitala-un-barbat-a-ramas-fara-telefonul-de-18-000-de-lei-dupa-ce-un-necunoscut-s-a-apropiat-de-el-si-i-l-a-furat.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261222171252/10eace98f5cafd623ec5193ca5e19ac5798b81092ecf91839655a0a14543dbf1.png",
-    "data": "2026-12-22T18:42:14Z"
-  },
-  {
-    "titlu": "Guvernul analizează compensarea ratelor majorate pentru programul Prima Casă",
-    "rezumat": "Autoritățile iau în calcul acordarea de ajutoare financiare beneficiarilor programului. Măsura vine ca răspuns la creșterea semnificativă a ratelor lunare pentru creditele ipotecare.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93320/statul-ar-putea-compensa-o-parte-din-ratele-majorate-la-prima-casa--spataru--nu-este-normal-sa-coste-cat-un-credit-obisnuit-",
-    "imagine": "https://storage.moldova1.md/images/07c07f5e-18bd-4409-8c7b-a758439ec01e.jpg",
-    "data": "2026-12-22T18:42:14Z"
-  },
-  {
-    "titlu": "Un fotbalist a pierdut 260.000 de euro în afacerea unui apartament",
-    "rezumat": "Kornel Szucs, fundașul celor de la Vojvodina Novi Sad, a fost victima unei escrocherii în Ungaria. Jucătorul a plătit o sumă imensă pentru o locuință în Miskolc, dar a rămas fără bani.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/kornel-szucs-a-dat-260-000e-pentru-un-apartament-si-a-ajuns-sa-traiasca-un-cosmar-4676339",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyMiUyRjMxNDEwNjBfMzE0MTA2MF9r/b3JuZWwtc3p1Y3MucG5nJnc9MTIwMCZo/PTYzMCZ6Yz0xJmhhc2g9MTQ1ZTliNTAxYjZjYzZjODkyNDk0MjI2MjVkYmE4NTI=.thumb.jpg",
-    "data": "2026-12-22T18:42:14Z"
-  },
-  {
-    "titlu": "Zelenski și Trump au discutat telefonic despre apărarea antiaeriană",
-    "rezumat": "Președintele ucrainean Volodimir Zelenski a avut o convorbire telefonică cu omologul său american, Donald Trump. Liderul de la Kiev i-a mulțumit pentru reluarea livrărilor de sisteme de apărare antiaeriană.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/aaacdf5adba1d87b/zelenski-a-vorbit-cu-trump-la-telefon-pe-fondul-relatiilor-tensionate-ce-au-discutat-despre-sistemele-de-aparare-antiaeriana.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261222201220/1ebbcbe5-57c1-4efd-9980-af98e4e3d236.png",
-    "data": "2026-12-22T18:32:15Z"
-  },
-  {
-    "titlu": "Popeyes a deschis al nouălea restaurant din București",
-    "rezumat": "Lanțul de fast-food Popeyes a inaugurat o nouă unitate în centrul comercial Sun Plaza din Capitală. Aceasta este a treia deschidere a brandului în București de la începutul acestui an.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/popeyes-a-deschis-astazi-al-noualea-restaurant-din-bucuresti_1007539.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Foto-Sun-Plaza.jpeg",
-    "data": "2026-12-22T18:32:15Z"
-  },
-  {
-    "titlu": "Machedon, proiectul post-punk născut într-un garaj din Cluj",
-    "rezumat": "Artistul originar din Cluj-Napoca își împarte timpul între București și orașul natal. Acolo își înregistrează piesele într-un studio improvizat, găsindu-și inspirația în momentele dificile.",
-    "sursa": "PressOne",
-    "regiune": "RO",
-    "link": "https://pressone.ro/machedon-post-punk-dintr-un-garaj-din-cluj-doar-atunci-cand-imi-atarna-greu-sufletul-gasesc-inspiratia-sa-scriu",
-    "imagine": "https://img.pressone.ro/bDSaiBvcpqunP67DN7dEYREZF0c=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F17135915%2Fmache-2.jpeg",
-    "data": "2026-12-22T18:32:15Z"
   }
 ]
