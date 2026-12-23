@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Inflația PCE din SUA a crescut ușor în noiembrie",
+    "rezumat": "Indicele prețurilor PCE a urcat cu 0,1% în noiembrie, ajungând la o rată anuală de 3,8%. Prețurile de bază au înregistrat o creștere de 3,4% comparativ cu aceeași perioadă a anului trecut.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/core-pce-price-index-november-inflation-122326",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/holiday-shopping-122326.jpg",
+    "data": "2026-12-23T13:42:38Z"
+  },
+  {
+    "titlu": "Investitorii europeni își măresc participația la maib",
+    "rezumat": "Compania lituaniană MD Partners a preluat o participație de 25% de la Horizon Capital în HEIM Partners. Această mutare consolidează prezența investitorilor europeni în cadrul celei mai mari bănci din Republica Moldova.",
+    "sursa": "Mold-Street",
+    "regiune": "MD",
+    "link": "https://www.mold-street.com/noutate/investitorii-europeni-intentioneaza-sa-isi-majoreze-participatia-in-maib-cea-mai-mare-banca-din-republica-moldova",
+    "imagine": "https://www.mold-street.com/storage/mediu_gallery//1798032473.jpg",
+    "data": "2026-12-23T13:42:38Z"
+  },
+  {
+    "titlu": "Andreea Berecleanu, cucerită de atmosfera de la Stejarii",
+    "rezumat": "Prezentatoare TV Andreea Berecleanu a petrecut o zi liniștită, plină de momente de răsfăț. Vedeta s-a lăsat fascinată de facilitățile și universul oferite de complexul Stejarii.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/craciun/o-zi-fara-graba-cu-momente-de-rasfat-andreea-berecleanu-fascinata-de-universul-stejarii-21097933",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/berecleanu-stejarii-jpg.jpeg",
+    "data": "2026-12-23T13:42:38Z"
+  },
+  {
+    "titlu": "Jumbo cumpără fosta fabrică Haier de lângă Ploieşti",
+    "rezumat": "Retailerul grec de jucării a achiziționat fosta unitate de producție de frigidere pentru a o transforma în centru de distribuție. Noul hub logistic va deveni pe deplin operațional până în iunie 2027.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/retailerul-grec-de-jucarii-jumbo-cumpara-fosta-fabrica-de-frigidere-haier-de-langa-ploiesti-care-va-deveni-centru-de-distributie-unitatea-era-inchisa-din-2025-1922403623502026121523082264",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23082264/1/jumbo.jpg?width=640",
+    "data": "2026-12-23T13:42:38Z"
+  },
+  {
+    "titlu": "Amazon reduce semnificativ prețul dispozitivului Fitbit Air",
+    "rezumat": "Popularul tracker de fitness poate fi achiziționat la un preț minim istoric pe platforma Amazon. Clienții care plasează comanda acum vor primi coletul înainte de Crăciun.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/tech/google-fitbit-air-lowest-price-deal",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/b3af8861-b6f8-4368-b73b-97d07c8a1894-1-201-a.jpg",
+    "data": "2026-12-23T13:42:38Z"
+  },
+  {
+    "titlu": "Statul va garanta salariile angajaților în caz de insolvabilitate",
+    "rezumat": "Ministerul Muncii și Protecției Sociale propune un mecanism prin care salariații afectați de insolvabilitatea firmei vor primi indemnizații garantate. Această măsură reprezintă o premieră legislativă în Republica Moldova.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/ce-se-intampla-daca-angajatorul-tau-intra-in-insolvabilitate-si-nu-iti-achita-salariul-cum-va-interveni-statul",
+    "imagine": "https://realitatea.md/wp-content/uploads/2021/09/oportunitati-de-angajare.png",
+    "data": "2026-12-23T13:42:38Z"
+  },
+  {
+    "titlu": "Șeful Vămii Constanța Sud, trimis în judecată de DNA",
+    "rezumat": "Lică Octavian Parfenie, șeful Biroului Vamal de Frontieră Constanța Sud, a fost trimis în judecată de procurorii anticorupție. Acesta este acuzat de luare de mită în legătură cu containerele din port.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/spaga-pentru-containerele-din-portul-constanta-seful-biroului-vamal-trimis-in-judecata-de-dna",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2024/09/DNA-intrare.jpg",
+    "data": "2026-12-23T13:42:38Z"
+  },
+  {
+    "titlu": "Autostrada Moldovei s-a extins în județul Neamț",
+    "rezumat": "Un nou tronson de 30 de kilometri din A7, situat între Bacău și Roman Sud, a fost deschis circulației. CNAIR continuă lucrările pentru ca autostrada să ajungă în curând la Pașcani.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/autostrada-moldovei-a-ajuns-in-judetul-neamt-un-2581386.html",
+    "imagine": "https://cdn.adh.reperio.news/image-d/d058669b-a726-4497-952b-1647d866c1e4/index.gif?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-23T13:42:38Z"
+  },
+  {
+    "titlu": "Simu Liu s-a întâlnit cu Volodimir Zelenski la sală",
+    "rezumat": "Actorul din universul Marvel, Simu Liu, l-a întâlnit pe președintele ucrainean în timp ce se antrena la bandă. Starul i-a transmis un mesaj de susținere și i-a urmat succesul.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/avengers-zelensky-ukraine-gym-doomsday-b3107587.html",
+    "imagine": "https://static.independent.co.uk/2026/12/23/12/50/Screenshot-2026-12-23-at-12-09-56.png?trim=0,141,0,35&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-23T13:42:38Z"
+  },
+  {
+    "titlu": "Moldova, pe locul doi la cele mai scumpe gaze",
+    "rezumat": "Consumatorii casnici din Republica Moldova achită unele dintre cele mai ridicate prețuri la gaze din Comunitatea Energetică. Valoresa medie plătită anul acesta a ajuns la 9,52 eurocenți pe kilowatt-oră.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/mai-putina-caldura-gaze-mai-scumpe-moldova-pe-locul-doi-in-clasamentul-preturilor",
+    "imagine": "https://bani.md/wp-content/uploads/2024/01/gaz.jpg",
+    "data": "2026-12-23T13:42:38Z"
+  },
+  {
+    "titlu": "Cutremur de 3,1 grade pe Valea Oltului",
+    "rezumat": "Un seism cu magnitudinea 3,1 s-a produs în județul Vâlcea, la o adâncime redusă. Potrivit INFP, cutremurul a fost resimțit în zona Făgăraș-Câmpulung, aproape de șantierul autostrăzii A1.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/cutremur-romania/3-1-grade-richter-valcea-fagaras-campulung-2055348",
+    "imagine": "https://s1.ziareromania.ro/?mmid=0c23856b40f4057842",
+    "data": "2026-12-23T13:42:38Z"
+  },
+  {
+    "titlu": "Guvernul introduce verificarea gratuită a evaluărilor imobiliare",
+    "rezumat": "Cetățenii și autoritățile vor putea cere gratuit verificarea rapoartelor de evaluare pentru case, apartamente și terenuri. Un consiliu specializat va analiza dacă prețurile stabilite respectă normele legale.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93363/guvernul-introduce-un-mecanism-de-control-pentru-a-preveni-supraevaluarea-terenurilor-la-expropriere-si-subevaluarea-la-privatizare",
+    "imagine": "https://storage.moldova1.md/images/5a7d8f73-9486-488a-88f2-8f08f618169c.jpg",
+    "data": "2026-12-23T13:42:38Z"
+  },
+  {
     "titlu": "Afacerile din Franța, lovite de proteste înainte de Crăciun",
     "rezumat": "Comercianții francezi au înregistrat o scădere dramatică a veniturilor cu 40% în ultima sâmbătă dinaintea Crăciunului. De vină sunt protestele recente și bugetele restrânse ale populației.",
     "sursa": "Euronews Green",
@@ -114,15 +222,6 @@
     "regiune": "MD",
     "link": "https://realitatea.md/doc-alexandr-stoianoglo-si-a-depus-demisia-din-parlament",
     "imagine": "https://realitatea.md/wp-content/uploads/2026/12/stoianoglo-parlament-.jpg",
-    "data": "2026-12-23T13:32:21Z"
-  },
-  {
-    "titlu": "De ce reclamele la inteligența artificială par filmate în IKEA",
-    "rezumat": "Companiile din domeniul tech adoptă un design cald și minimalist în materialele promoționale. Această strategie vizuală urmărește să facă tehnologia mai prietenoasă și mai puțin intimidantă.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/why-ai-ads-demos-ikea-design-marketing-openai-anthropic-2026-12",
-    "imagine": "https://i.insider.com/6b2abbea3a1d80f3ecacfa15?width=1200&format=jpeg",
     "data": "2026-12-23T13:32:21Z"
   },
   {
@@ -6199,104 +6298,5 @@
     "link": "https://deschide.md/350-de-elevi-din-clasele-primare-de-la-liceul-lucian-blaga-din-capitala-vor-invata-intr-o-cladire-renovata",
     "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797955658542-a9dmkwl6e3v.jpg",
     "data": "2026-12-22T20:12:35Z"
-  },
-  {
-    "titlu": "Progrese în chirurgia cardiovasculară: Detalii despre limitele de timp în transplant",
-    "rezumat": "Profesorul Horațiu Moldovan a explicat că timpul optim pentru transplantul cardiac este de patru ore, subliniind progresele României în logistica transportului de organe. Intervenția chirurgicală propriu-zisă durează, în medie, o oră.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/sanatate/prof-univ-dr-habil-horatiu-moldovan-timpul-ischemie-acceptabil-transplantul-cardiac-4-ore-inregistrat-progrese-nivel-national-transportul-medicalizat-organele-transplant-1922403522082026122123079766",
-    "imagine": "https://i0.1616.ro/media/2/2701/33588/23079766/1/whatsapp-image-2026-12-22-at-20-05-51-1.jpg?width=640",
-    "data": "2026-12-22T20:12:35Z"
-  },
-  {
-    "titlu": "Critici europene la adresa propunerii lui Jared Kushner privind Ucraina",
-    "rezumat": "Sugestia trimisului american Jared Kushner că garanțiile de securitate pentru Ucraina depind de un acord cu Vladimir Putin a stârnit nemulțumirea oficialilor europeni. Această condiționare a fost catalogată drept inacceptabilă de către liderii de pe continent.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/garantiile-sua-pentru-ucraina-conditionate-de-un-acord-cu-putin-reactii-dure-din-europa-la-propunerea-lui-kushner-4091733",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIyJTJGMzE0MTA5OF8zMTQx/MDk4X0dldHR5SW1hZ2VzLTIyNDA0NDE4/MzkuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9OTdmZmU3ZjU3YWQxZTk3MjEwODA2OTVmOWMxYmYzMjQ=.thumb.jpg",
-    "data": "2026-12-22T20:02:30Z"
-  },
-  {
-    "titlu": "Dispozitive speciale pentru accesul persoanelor în scaun rulant la evenimente",
-    "rezumat": "Evenimentele culturale și sportive din București devin mai accesibile datorită dispozitivelor mobile pentru urcat scările. Astfel, câteva trepte nu mai reprezintă un obstacol pentru participarea persoanelor cu dizabilități.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/festivaluri-concerte-si-competitii-mai-accesibile-2581224.html",
-    "imagine": "https://cdn.adh.reperio.news/image-0/01d23a71-128f-4cfb-87de-bd3289ae9746/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-22T20:02:30Z"
-  },
-  {
-    "titlu": "O macara s-a prăbușit peste un bloc în apropiere de Istanbul",
-    "rezumat": "O macara dintr-un șantier situat în cartierul Silivri din Istanbul s-a prăbușit peste o clădire rezidențială de șase etaje. Din fericire, incidentul spectaculos nu s-a soldat cu victime.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/o-macara-de-pe-un-santier-s-a-prabusit-peste-un-bloc-de-sase-etaje-in-turcia-video-1922404022002026122123079744",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23079744/1/macara-turcia.jpg?width=640",
-    "data": "2026-12-22T20:02:30Z"
-  },
-  {
-    "titlu": "Andrei Martin preia conducerea tehnică a echipei Turan Tovuz",
-    "rezumat": "Tehnicianul Andrei Martin este noul antrenor al clubului azer Turan Tovuz, semnând un contract valabil pe un an și jumătate. Fostul antrenor de la Petrocub Hîncești a fost deja prezentat oficial la noua sa echipă.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93322/andrei-martin-noul-antrenor-al-echipei-turan-tovuz-din-azerbaidjan",
-    "imagine": "https://storage.moldova1.md/images/e16cc8a0-bd90-4126-86d2-df75bf98cc07.jpg",
-    "data": "2026-12-22T20:02:30Z"
-  },
-  {
-    "titlu": "Petru Popescu, desemnat cel mai bun fotbalist moldovean din 2026",
-    "rezumat": "Suporterii l-au votat pe Petru Popescu drept cel mai bun fotbalist al Moldovei în cadrul tradiționalei anketă organizate pe Moldfootball.com. Este pentru prima dată când această distincție revine unui jucător din campionatul intern.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/kto-luchsii-futbolist-moldovy-2026-golos",
-    "imagine": "https://moldfootball.com/upfiles/info_line/04bf76256319a1320e8a8ab6872ff01e81535735.png",
-    "data": "2026-12-22T20:02:30Z"
-  },
-  {
-    "titlu": "Guvernul pregătește asumarea răspunderii pentru legile bugetului",
-    "rezumat": "Executivul s-a reunit într-o ședință pentru a analiza amendamentele aduse proiectelor de buget pentru anul 2027. Miercuri, guvernul își va angaja răspunderea în fața parlamentului pe cele două legi bugetare.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/guvernul-niculescu-s-a-reunit-in-sedinta-miercuri-isi-va-asuma-raspunderea-pe-cele-doua-legi-de-proiecte-de-buget_1007575.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Guvernul-Romaniei.png",
-    "data": "2026-12-22T20:02:30Z"
-  },
-  {
-    "titlu": "Condamnări în dosarul morții legendarului fotbalist Diego Maradona",
-    "rezumat": "Justiția din Argentina a dictat condamnări pentru cele șase cadre medicale judecate în cazul decesului lui Diego Armando Maradona. Tribunalul a stabilit vinovăția medicilor implicați în îngrijirea fostului fotbalist.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/sase-cadre-medicale-condamnate-in-cazul-mortii-lui-diego-maradona-ce-au-decis-judecatorii",
-    "imagine": "https://realitatea.md/wp-content/uploads/2025/03/Diego-Maradona.jpg",
-    "data": "2026-12-22T20:02:30Z"
-  },
-  {
-    "titlu": "Meci decisiv pentru Supercupa Italiei între Inter și Lazio",
-    "rezumat": "Formațiile Inter Milano și Lazio se întâlnesc în direct într-un duel extrem de important pentru trofeul Supercupei Italiei. Partida stârnește un interes uriaș în rândul fanilor fotbalului.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/inter-lazio-0-0-acum-digisport-ro-duel-de-foc-in-supercupa-italiei-4675783",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDUl/MkYyNSUyRjI3NDY1NjdfMjc0NjU2N19j/aGl2dS1nYXR0dXNvLnBuZyZ3PTEyMDAm/aD02MzAmemM9MSZoYXNoPWY3YjI0NTYwMGY3ZWQzN2JkZjVlZjU5Mzg5MjM1ZGMw.thumb.jpg",
-    "data": "2026-12-22T20:02:30Z"
-  },
-  {
-    "titlu": "Hackerii grupării ShinyHunters, puși sub acțiune de justiția americană",
-    "rezumat": "Autoritățile din Statele Unite au făcut publice capetele de acuzare împotriva a doi presupusi hackeri importanți din grupare. Dacă vor fi găsiți vinovați, aceștia riscă pedepse lungi cu închisoarea.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927.jpg",
-    "data": "2026-12-22T20:02:30Z"
-  },
-  {
-    "titlu": "Tradițiile de iarnă și calendarul colindatului la români",
-    "rezumat": "Sărbătorile de iarnă sunt marțea aceasta marcate de un calendar nescris al colindatului. Sezonul acestor cântece ritualice a început deja și va continua până la începutul noului an.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/colindele-la-romani-cand-merg-copiii-sa-ureze-2578561.html",
-    "imagine": "https://cdn.adh.reperio.news/image-f/f6685286-f327-47ce-ad57-aee22eb43227/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-22T19:52:09Z"
   }
 ]
