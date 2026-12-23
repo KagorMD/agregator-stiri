@@ -1,5 +1,122 @@
 [
   {
+    "titlu": "Cele mai importante inovații în robotică din 2026",
+    "rezumat": "Publicația IEEE Spectrum a selectat cele mai importante realizări în domeniul robotică din acest an. Topul include progrese semnificative la roboții umanoizi, inteligența artificială încorporată și sistemele destinate domeniului militar.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/top-robots-stories-2026",
+    "imagine": "https://spectrum.ieee.org/media-library/image.jpg?id=68941855&width=1200&height=600&coordinates=0%2C199%2C0%2C69",
+    "data": "2026-12-23T15:02:28Z"
+  },
+  {
+    "titlu": "Solicitări privind importul de cereale din Ucraina",
+    "rezumat": "Asociația „Agrocereale” cere Ministerului Agriculturii să publice analiza tehnică care a stat la baza neprelungirii licențierii importurilor de cereale. Totodată, sectorul solicită instituirea unui mecanism de monitorizare săptămânală a pieței.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/liber-la-cerealele-din-ucraina-agrocereale-ii-cere-ministrului-sa-puna-cifrele-pe-masa",
+    "imagine": "https://bani.md/wp-content/uploads/2022/07/export-cereale-pe-mare.jpg",
+    "data": "2026-12-23T15:02:28Z"
+  },
+  {
+    "titlu": "Prognoza meteo pentru Crăciun și Ajun",
+    "rezumat": "Meteorologii au actualizat prognoza pentru perioada sărbătorilor de iarnă, indicând vreme mai caldă decât de obicei și ploi. De asemenea, sunt active numeroase atenționări de ceață și polei în mai mult de jumătate de țară.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/vremea/unde-ninge-de-craciun-meteorologii-au-actualizat-prognoza-pentru-ajun-si-zilele-de-sarbatoare-676589.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/23/mXSHy1iosIp_3O.jpg",
+    "data": "2026-12-23T15:02:28Z"
+  },
+  {
+    "titlu": "Finanțări rusești pentru biserici din Republica Moldova",
+    "rezumat": "Documente interne din Rusia demonstrează că mai multe eparhii și organizații bisericești din Republica Moldova au cerut și primit fonduri substanțiale. Ancheta scoate la iveală legături financiare directe cu structurile de la Moscova.",
+    "sursa": "RISE Moldova",
+    "regiune": "MD",
+    "link": "https://www.rise.md/articol/ruble-pentru-altar",
+    "imagine": "https://www.rise.md/wp-content/uploads/2026/09/Biserici_cover_03.jpg",
+    "data": "2026-12-23T15:02:28Z"
+  },
+  {
+    "titlu": "Rolul și limitele filantropiei în conservarea naturii",
+    "rezumat": "Cristián Samper de la Bezos Earth Fund discută despre impactul real al fondurilor private în protejarea mediului înconjurător. Specialistul analizează oportunitățile, dar și provocările majore cu care se confruntă proiectele ecologice.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/bezos-earth-funds-cristian-samper-on-the-promise-and-limits-of-conservation-philanthropy",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17152154/Image-2.jpg",
+    "data": "2026-12-23T15:02:28Z"
+  },
+  {
+    "titlu": "Trafic reluat pe Bulevardul Dimitrie Pompeiu din Capitală",
+    "rezumat": "Primăria Capitalei a redeschis circulația rutieră pe Bulevardul Dimitrie Pompeiu după finalizarea lucrărilor la rețeaua de apă. Măsura vine în urma închiderii temporare a unei benzi pentru reparații.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/bulevardul-corporatistilor_1007744.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/pompeiu.png",
+    "data": "2026-12-23T15:02:28Z"
+  },
+  {
+    "titlu": "Detaliile din culise despre finalul jocului GTA 6",
+    "rezumat": "Rockstar Games a explicat motivele pentru care povestea din Grand Theft Auto 6 se încheie brusc după misiunea finală. Dezvoltatorii au analizat mai multe opțiuni înainte de a lua această decizie creativă.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/rockstar-explica-de-ce-povestea-din-gta-6-nu-continua-dupa-misiunea-finala-ce-variante-a-luat-in-calcul-studioul",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/gta6-playtech.jpg",
+    "data": "2026-12-23T15:02:28Z"
+  },
+  {
+    "titlu": "Noi reglementări pentru specialiștii în construcții",
+    "rezumat": "Guvernul a aprobat actualizarea normelor privind atestarea profesioniștilor din domeniul construcțiilor. Schimbările au rolul de a crește standardele de calitate și siguranță în domeniu.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/guvernul-actualizeaza-regulile-de-atestare-a-specialistilor-din-constructii",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x799x2/large/6b2bca18ee6b4_0_DSC_8796-1647x_.webp",
+    "data": "2026-12-23T15:02:28Z"
+  },
+  {
+    "titlu": "Răsturnare de situație în privința unui transfer la FCSB",
+    "rezumat": "Un jucător care părea ca și transferat la FCSB poartă acum negocieri cu o altă grupare. Această evoluție neașteptată reprezintă o problemă pentru planurile echipei înainte de perioada de mercato.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/de-nicaieri-transferul-la-fcsb-era-dat-ca-sigur-dar-acum-ar-negocia-cu-alt-club.html",
+    "imagine": "https://www.sport.ro/img/2026/12/19/122224/deschidere-becali-2.jpg?fm=jpg&q=80&fit=crop&crop=1138%2C641%2C0%2C0&w=1280",
+    "data": "2026-12-23T15:02:28Z"
+  },
+  {
+    "titlu": "Idei de cadouri de ultim moment pentru investitori",
+    "rezumat": "Un ghid festiv prezintă propuneri de cadouri potrivite pentru managerii fondurilor de hedging. Materialul include și perspective financiare de la experți din industrie privind evoluția pieței.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/hedge-fund-insider-holiday-gift-guide-cadian-eric-bannasch-12",
+    "imagine": "https://i.insider.com/6b05d73d0b69407d788a6261?width=1200&format=jpeg",
+    "data": "2026-12-23T15:02:28Z"
+  },
+  {
+    "titlu": "Starea de alertă în sectorul energetic a fost prelungită",
+    "rezumat": "Guvernul a decis prelungirea stării de alertă în domeniul energetic cu încă 30 de zile. Măsura a fost luată din cauza vulnerabilităților legate de importurile de curent electric și a riscurilor geopolitice din zonă.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/jurnale-de-stiri/stirile-pro-tv-de-la-ora-17-00-cu-diana-ambros-23-12-2026---2774840.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/23/1798037304-406ae318-c480-45e7-a89c-169f99d08726.webp",
+    "data": "2026-12-23T15:02:28Z"
+  },
+  {
+    "titlu": "Parlamentul schimbă regulile pentru creditele ipotecare",
+    "rezumat": "Deputații au aprobat în prima lectură un proiect care oferă consumatorilor mai mult timp de gândire la accesarea unui credit imobiliar. Ofertele bancare vor deveni obligatorii timp de șase zile, iar clienții vor primi fișe comparative clare.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93377/mai-mult-timp-pentru-decizii-si-protectie-in-fata-executarii-silite-parlamentul-modifica-regulile-creditarii-imobiliare",
+    "imagine": "https://storage.moldova1.md/images/fa47ba11-747a-4eae-870c-1df1a1461a08.jpg",
+    "data": "2026-12-23T15:02:28Z"
+  },
+  {
+    "titlu": "Probleme grave de igienă în mijloacele de transport STB",
+    "rezumat": "Administratorul judiciar al STB a recunoscut că vehiculele din București se confruntă cu probleme serioase de curățenie și infestări cu dăunători. Compania nu are însă suficiente fonduri pentru igienizare completă și investiții majore.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/economie/administratorul-judiciar-al-stb-recunoaste-conditiile-in-care-circula-bucurestenii-vehiculele-sunt-pline-de-plosnite-de-gandaci-4092741",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMSUyRjA3JTJGMjQzMjMzN18yNDMy/MzM3X3N0Yi5qcGcmdz0xMjAwJmg9NjMw/JnpjPTEmaGFzaD04YjdiZTIzNTIwY2I2MTllMWFkZjNmNWZhODM5NGM5ZQ==.thumb.jpg",
+    "data": "2026-12-23T15:02:28Z"
+  },
+  {
     "titlu": "Zborul lui Nicușor Dan și Dacian Cioloș a costat 500.000 de euro",
     "rezumat": "Zborul special care i-a dus pe Nicușor Dan și Dacian Cioloș în Cambodgia, la Summitul Francofoniei, a costat aproximativ 2,6 milioane de lei. Numai deplasarea primarului Capitalei a depășit suma de 2,4 milioane de lei din bani publici.",
     "sursa": "Gândul",
@@ -6181,122 +6298,5 @@
     "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas",
     "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450.jpg",
     "data": "2026-12-22T22:32:14Z"
-  },
-  {
-    "titlu": "Lazio a învins-o pe Inter Milano și a câștigat Supercupa Italiei",
-    "rezumat": "Lazio și-a adjudecat Supercupa Italiei după un meci disputat împotriva lui Inter Milano pe stadionul Giuseppe Meazza. Partida s-a încheiat cu scorul de 2-1 pentru formația romană.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/italia/nota-primita-de-cristi-chivu-dupa-ce-inter-a-pierdut-supercupa-italiei.html",
-    "imagine": "https://www.sport.ro/img/2026/12/22/222723/imago1087473051h.jpg?fm=jpg&q=80&fit=crop&crop=6000%2C3375%2C0%2C500&w=1280",
-    "data": "2026-12-22T22:32:14Z"
-  },
-  {
-    "titlu": "Noi atacuri rusești asupra orașelor Kiev și Zaporojie",
-    "rezumat": "Forțele ruse au lansat noi raiduri aeriene asupra Ucrainei, vizând capitala Kiev și Zaporojie. Anterior, președintele Volodimir Zelenski avertizase că Moscova încearcă să divizeze regiunea Zaporojie.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/22/russia-launches-strikes-on-kyiv-and-zaporizhzhia-ahead-of-holiday-truces",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/56/65/1200x675_cmsv2_74ada1aa-0a9c-5e08-9db6-eda19c7b4bba-10045665.jpg",
-    "data": "2026-12-22T22:32:14Z"
-  },
-  {
-    "titlu": "Chivu a ratat Supercupa Italiei după eșecul cu Lazio",
-    "rezumat": "Echipa Inter Milano, condusă de Cristi Chivu, a pierdut finala Supercupei Italiei pe teren propriu. Formația Lazio Roma s-a impus cu scorul de 2-1 pe stadionul Giuseppe Meazza.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/sport/cristi-chivu-a-pierdut-duelul-cu-gattuso-lazio-a-castigat-supercupa-italiei-dupa-2-1-cu-inter-23864568",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8166195-hepta_mediafax_foto-zuma_press_hepta-1-scaled.jpg",
-    "data": "2026-12-22T22:22:44Z"
-  },
-  {
-    "titlu": "Nvidia va închiria cipuri AI în loc să le vândă",
-    "rezumat": "Directorul general al companiei a anunțat că Nvidia își va păstra dreptul de proprietate asupra tehnologiei în cazul clienților considerați mai puțin siguri. Măsura se aplică de-a lungul întregului lanț de aprovizionare.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/jensen-huang-nvidia-rent-ai-chips-trust-122226",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/jensen-huang-121126.jpg",
-    "data": "2026-12-22T22:22:44Z"
-  },
-  {
-    "titlu": "Noi arestări în cazul crimei pentru avere din județ",
-    "rezumat": "Asistenta suspectată de complicitate în dosarul în care o femeie și-a ucis mama pentru moștenire rămâne în închisoare. Judecătorii au prelungit mandatele de arestare preventivă pentru persoanele implicate.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/complicele-amianei-pastina-acuzate-de-sprijin-in-uciderea-mamei-pentru-avere-raman-in-arest-preventiv-4091889",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYwNyUyRjAzJTJGMjAxNjMzN18yMDE2/MzM3X2ZlbWVpZS1jYXR1c2UtZ2V0dHlp/bWFnZXMuanBnJnc9MTIwMCZoPTYzMCZ6/Yz0xJmhhc2g9ZDM4Nzg2ZTEzMzExOWVjNmQwZTg3M2Y3NjFmOWRjODA=.thumb.jpg",
-    "data": "2026-12-22T22:22:44Z"
-  },
-  {
-    "titlu": "Accident grav în Brăila: doi morți și trei răniți",
-    "rezumat": "Un autoturism s-a răsturnat pe un drum comunal din județul Brăila, accident soldat cu decesul a doi tineri și rănirea altor trei persoane. Printre victime se află minori, iar poliția a stabilit că mașina era condusă de un șofer de 18 ani.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/eveniment/update-doi-morti-trei-raniti-intr-accident-produs-judetul-braila-doua-dintre-victime-coma-masina-s-rasturnat-drum-comunal-victimele-au-intre-15-23-ani-accidentul-provocat-sofer-18-ani-1922403622002026122323080145",
-    "imagine": "https://i0.1616.ro/media/2/2701/33631/23080145/1/whatsapp-image-2026-12-22-at-23-01-17.jpg?width=640",
-    "data": "2026-12-22T22:22:44Z"
-  },
-  {
-    "titlu": "Lazio a învins-o pe Inter și a cucerit trofeul",
-    "rezumat": "Inter Milano și Lazio s-au duelat pentru Supercupa Italiei într-o partidă decisivă. În urma acestui meci, formația romană și-a adjudecat trofeul după un succes cu 2-1.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/inter-lazio-1-2-cristi-chivu-a-pierdut-supercupa-italiei-isaksen-eroul-lazialilor-4675783",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyMiUyRjMxNDExMTBfMzE0MTExMF9w/cm9maW1lZGlhLTExNjIwNTMzMTMuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/MzY3MDM1Zjg1ZDdmYTFmNGYwZDk4OWE5YjFlZGRmZGE=.thumb.jpg",
-    "data": "2026-12-22T22:22:44Z"
-  },
-  {
-    "titlu": "Premierul albanez îi cere lui Farage să oprească criticile",
-    "rezumat": "Reacția oficialului din Albania vine după ce politicianul britanic a propus interdicții de vize pentru cetățenii din anumite state. Premierul i-a cerut public să înceteze declarațiile defăimătoare la adresa țării sale.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/uk/politics/farage-albania-edi-rama-curse-b3107349.html",
-    "imagine": "https://static.independent.co.uk/2026/12/14/07/4b18e9029f142e49386f460f1fb1bf4bY29udGVudHNlYXJjaGFwaSwxNzk3MzE4OTQ0-2.86750307.jpg?width=1200&height=800&crop=1200:800",
-    "data": "2026-12-22T22:22:44Z"
-  },
-  {
-    "titlu": "Noi reguli și amenzi uriașe pregătite pentru trotinetiști",
-    "rezumat": "Un proiect legislativ depus în Senat propune ca utilizatorii de trotinete electrice să își înregistreze vehiculele la primărie. Nerespectarea noilor obligații rutiere ar putea fi sancționată cu amenzi de peste 1.000 de lei.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/codul-rutier-s-ar-putea-schimba-pentru-2581238.html",
-    "imagine": "https://cdn.adh.reperio.news/image-5/522dc893-0c51-4ecd-a0f6-7a446267c636/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-22T22:22:44Z"
-  },
-  {
-    "titlu": "Lazio a învins-o pe Inter și a câștigat Supercupa Italiei",
-    "rezumat": "Formația Lazio Roma a cucerit Supercupa Italiei după ce s-a impus în fața celor de la Inter Milano pe stadionul Giuseppe Meazza, cu scorul de 2-1.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/gattuso-s-a-dus-direct-la-chivu-imagini-spectaculoase-imediat-dupa-supercupa-italiei.html",
-    "imagine": "https://www.sport.ro/img/2026/12/22/220916/inter-lazio-final-3.png?fm=jpg&q=80&fit=crop&crop=1920%2C1080%2C0%2C0&w=1280",
-    "data": "2026-12-22T22:12:35Z"
-  },
-  {
-    "titlu": "Complicele ucigașei din Sibiu rămân în arest preventiv",
-    "rezumat": "Asistenta și psiholoaga acuzate că au ajutat-o pe femeia care și-a ucis mama pentru a-i moșteni averea rămân în spatele gratiilor. Instanța le-a prelungit mandatele de arestare preventivă în acest caz șocant.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/justitie/cele-doua-femei-suspectate-ca-au-fost-complicele-sibiencei-care-si-a-ucis-mama-pentru-avere-si-s-a-sinucis-in-inchisoare-raman-in-arest-preventiv-1922404922002026122323080167",
-    "imagine": "https://i0.1616.ro/media/2/2701/33598/23080167/1/catuse-inquam-photos-virgil-simonescu.jpg?width=640",
-    "data": "2026-12-22T22:12:35Z"
-  },
-  {
-    "titlu": "Cristi Chivu a ratat Supercupa Italiei, pierdută în fața lui Lazio",
-    "rezumat": "Inter Milano a cedat trofeul Supercupei Italiei în fața celor de la Lazio, care s-au impus cu 2-1 într-un meci decisiv pe teren propriu.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/inter-lazio-1-2-cristi-chivu-a-pierdut-supercupa-italiei-isaksen-eroul-romanilor-4675783",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyMiUyRjMxNDExMTBfMzE0MTExMF9w/cm9maW1lZGlhLTExNjIwNTMzMTMuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/MzY3MDM1Zjg1ZDdmYTFmNGYwZDk4OWE5YjFlZGRmZGE=.thumb.jpg",
-    "data": "2026-12-22T22:12:35Z"
-  },
-  {
-    "titlu": "Români acuzați de spargeri de milioane în locuințe de lux din Marea Britanie",
-    "rezumat": "Trei cetățeni români au fost puși sub acuzare în Marea Britanie pentru o serie de furturi de amploare din reședințe exclusiviste. Printre victimele spărgătorilor se numără și colecționara de artă Shafira Huang.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/trei-romani-acuzati-de-furturi-de-milioane-de-lire-sterline-din-locuintele-unor-persoane-bogate-din-marea-britanie-4091863",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIzJTJGMzE0MTE1MF8zMTQx/MTUwX3Byb2ZpbWVkaWEtMTE2MTU3Mjcy/OC5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD01ZDRlZmQ2NGExNDkxODhhMzAzOGE2ZDYzOTQ3NDcwMw==.thumb.jpg",
-    "data": "2026-12-22T22:12:35Z"
   }
 ]
