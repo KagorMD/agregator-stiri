@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Misterul supernovei dispărute din Europa, elucidat după un mileniu",
+    "rezumat": "În anul 1054, o explozie stelară a fost vizibilă pe jumătate din glob. Cercetătorii au descoperit acum motivul pentru care cealaltă jumătate a lumii a ignorat complet fenomenul.",
+    "sursa": "New Scientist",
+    "regiune": "INT",
+    "link": "https://www.newscientist.com/article/2590719-negligence-or-cover-up-solving-the-mystery-of-europes-missing-supernova",
+    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321916414.jpg",
+    "data": "2026-12-23T19:43:23Z"
+  },
+  {
+    "titlu": "Proiectul „Istorii despre ceea ce contează” aduce în prim-plan teme esențiale",
+    "rezumat": "Inițiativa abordează subiecte de maxim interes public, precum schimbările climatice, tranziția verde, educația digitală și impactul corupției politice.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/32531322.html",
+    "imagine": "https://gdb.rferl.org/01000000-0aff-0242-4a51-08db9362e0d4_w1200_h630.jpg",
+    "data": "2026-12-23T19:43:23Z"
+  },
+  {
+    "titlu": "Kenya a fost declarată oficial liberă de Ebola",
+    "rezumat": "Ministerul Sănătății din Kenya a anunțat că țara a depășit perioada de 42 de zile fără niciun caz nou. Primul diagnostic fusese înregistrat în octombrie, fiind provenit din R.D. Congo.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2bd06d-1798033517.jpg?resize=1920%2C1440",
+    "data": "2026-12-23T19:43:23Z"
+  },
+  {
+    "titlu": "Ottawa acuză Rusia: O clădire diplomatică canadiană din Kiev, avariată de drone",
+    "rezumat": "Ministerul Afacerilor Externe din Canada a confirmat că un atac cu drone rusești a lovit o clădire care găzduia personal diplomatic la Kiev. Incidentul a avut loc în cursul zilei de marți.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/ottawa-acuza-ca-un-atac-cu-drone-rusesti-a-avariat-o-cladire-in-care-sunt-gazduiti-diplomati-canadieni-la-kiev",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798054877519-w12xbgaa7rr.jpg",
+    "data": "2026-12-23T19:43:23Z"
+  },
+  {
+    "titlu": "Proteste ample ale studenților la Seul",
+    "rezumat": "Mii de studenți au ieșit pe străzile din Seul pentru a protesta față de procedura de destituire a președintelui Curții Supreme. Măsura a generat temeri privind afectarea separației puterilor în stat.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/studentii-din-coreea-de-sud-au-iesit-in-strada-care-este-motivul",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/protest-coreea-de-sud.jpg",
+    "data": "2026-12-23T19:43:23Z"
+  },
+  {
+    "titlu": "Nicuşor Dan recunoaște că întârzie raportul privind influenţa Rusiei",
+    "rezumat": "Preşedintele Nicuşor Dan a declarat că lipsa raportului privind influența Rusiei în alegerile prezidențiale rămâne o restanță din prima parte a mandatului său. El a dat asigurări că documentul va fi publicat.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/nicusor-dan-intrebat-despre-restantele-din-prima-parte-a-mandatului-sau-cel-mai-important-este-acel-raport-pe-influenta-rusiei-desigur-ca-va-veni-1922402323002026122123083490",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23083490/1/alege3ganea.jpg?width=640",
+    "data": "2026-12-23T19:43:23Z"
+  },
+  {
+    "titlu": "Noi probleme pentru Ofri Arad la FCSB",
+    "rezumat": "Aflat deja pe lista jucătorilor de care Gigi vrea să se despargă, Ofri Arad a primit o nouă veste nefavorabilă. Fotbalistul israelian în vârstă de 28 de ani nu mai este dorit în echipă.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/nu-pentru-ofri-arad-pus-pe-lista-neagra-la-fcsb-israelianul-a-mai-primit-o-veste-proasta.html",
+    "imagine": "https://www.sport.ro/img/2026/12/23/193052/ofri-arad.jpg?fm=jpg&q=80&fit=crop&crop=3537%2C1987%2C0%2C67&w=1280",
+    "data": "2026-12-23T19:43:23Z"
+  },
+  {
+    "titlu": "Președintele acuză prioritizarea intereselor de partid în criza din 2026",
+    "rezumat": "Nicuşor Dan a afirmat că anul 2026 a fost marcat de punerea intereselor politice mai presus de cele naționale. Șeful statului a dat drept exemplu criza politică prelungită, care ar fi putut fi rezolvată mult mai rapid.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/nicusor-dan-despre-criza-politica-din-2026-interesul-de-partid-a-prevalat-fata-de-interesul-national-23865062",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8133217-mediafax_foto-alexandru_dobre-1-scaled.jpg",
+    "data": "2026-12-23T19:43:23Z"
+  },
+  {
+    "titlu": "Lansarea unui nou buletin informativ despre evoluțiile din sănătate",
+    "rezumat": "Publicația oferă zilnic, începând de la ora 6:00, analize și perspective pentru cei care urmăresc transformările din sistemul medical. Înscrierile sunt deschise pentru profesioniștii din domeniu.",
+    "sursa": "Politico Europe",
+    "regiune": "INT",
+    "link": "https://www.politico.eu/politico-pro-gesundheit-newsletter-trial",
+    "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2025/10/21/Health-Care-FA.png",
+    "data": "2026-12-23T19:43:23Z"
+  },
+  {
+    "titlu": "Atenție la drum: O groapă apărută pe traseul M-1 lângă Condrița",
+    "rezumat": "O groapă s-a format pe carosabilul traseului M-1 din cauza ploilor recente. Autoritățile îi îndeamnă pe șoferi să circule cu prudență sporită în zona respectivă pentru a evita accidentele.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/28a3944a6ef1c9b7/groapa-aparuta-pe-traseul-m-1-in-apropiere-de-condrita-soferii-sunt-indemnati-sa-circule-cu-prudenta.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261223211236/fa5e9063-4a9b-404c-926b-c99752020211.jpg",
+    "data": "2026-12-23T19:43:23Z"
+  },
+  {
     "titlu": "Inflația generată de inteligența artificială va scumpi electronicele în 2027",
     "rezumat": "Economiștii de la Goldman Sachs avertizează că dezvoltarea accelerată a inteligenței artificiale va continua să pună presiune pe prețurile dispozitivelor electronice. Acestea ar putea înregistra o scumpire de până la 10% până în anul 2027.",
     "sursa": "Business Insider",
@@ -69,15 +159,6 @@
     "regiune": "MD",
     "link": "https://tv8.md/2026/12/23/tva-de-12-pentru-mancare-si-bauturi-nealcoolice-in-restaurante-guvernul-cedeaza-dupa-consultarile-cu-ho-re-ca/315017",
     "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F23%2F0927dd0a-9cb9-4ff4-90de-ac9fd586dbe4_Emilia-2026-12-23T185754.713.webp&width=1200&height=630",
-    "data": "2026-12-23T19:32:34Z"
-  },
-  {
-    "titlu": "MApN preia gestionarea unui fond de 220 de milioane de dolari de la SUA",
-    "rezumat": "Executivul a aprobat transferul responsabilității privind gestionarea a 220 de milioane de dolari din acordul FMF Loan de la compania ROMARM către Ministerul Apărării Naționale. Fondurile sunt alocate prin parteneriatul militar extern încheiat cu Statele Unite.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/guvernul-a-decis-ca-mapn-sa-gestioneze-suma-de-220-de-milioane-de-dolari-din-acordul-foreign-military-financing-fmf-loan-incheiat-cu-sua-in-locul-romarm_1007870.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/01/mapn-fb-oficial.jpg",
     "data": "2026-12-23T19:32:34Z"
   },
   {
@@ -6217,86 +6298,5 @@
     "link": "https://adevarul.ro/stiri-interne/societate/o-femeie-care-a-disparut-dintr-un-azil-de-batrani-2581295.html",
     "imagine": "https://cdn.adh.reperio.news/image-5/557e7251-8969-475a-b98e-1716b0562934/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0.13%252C1%252C0.283",
     "data": "2026-12-23T09:02:40Z"
-  },
-  {
-    "titlu": "Guvernul de la Chișinău prelungește starea de alertă în energie",
-    "rezumat": "Autoritățile din Republica Moldova au prelungit starea de alertă în sectorul energetic cu încă 30 de zile. Decizia a fost luată din cauza riscurilor persistente privind aprovizionarea stabilă cu energie și carburanți în sezonul rece.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/4df3b45935a86817/republica-moldova-ramane-in-stare-de-alerta-in-sectorul-energetic-guvernul-a-aprobat-prelungirea-acesteia-cu-30-de-zile.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261223101256/a7a159ae-b242-4fe3-9b7b-e9b85bce389f.jpg",
-    "data": "2026-12-23T09:02:40Z"
-  },
-  {
-    "titlu": "Atac armat și jaf la o casă de schimb valutar în Arad",
-    "rezumat": "O casă de schimb valutar din Arad a fost prădată de un individ mascat care a amenințat-o pe angajată și a obținut o sumă de bani. Oamenii legii efectuează cercetări pentru a-l depista și reține pe autorul faptei.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/infractiuni/jaf-casa-schimb-valutar-arad-talharie-calificata-ancheta-politie-2055271",
-    "imagine": "https://s1.ziareromania.ro/?mmid=e86e156af0560f6d9f",
-    "data": "2026-12-23T09:02:40Z"
-  },
-  {
-    "titlu": "Guvernul ia în calcul împrumuturi în euro din cauza crizei de lei",
-    "rezumat": "Pentru a diminua costurile de finanțare și presiunea pe sistemul bancar, statul ar putea contracta împrumuturi în euro pe piața internă. Anunțul a fost făcut de premierul Vasile Tofan pe fondul scumpirii creditelor.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93335/-exista-o-criza-de-lei-in-piata--guvernul-vrea-sa-se-imprumute-in-euro-pe-fondul-scumpirii-creditelor",
-    "imagine": "https://storage.moldova1.md/images/1c2e6ebe-f16b-4c1c-a9ea-69b658dde8ab.jpg",
-    "data": "2026-12-23T09:02:40Z"
-  },
-  {
-    "titlu": "Parlamentul dezbate pachetul de legi bugetare pentru anul 2027",
-    "rezumat": "Camera Deputaților și Senatul s-au reunit pentru ca Executivul să-și angajeze răspunderea asupra bugetului pe 2027. Premierul Luca Niculescu a subliniat că prioritățile includ relansarea economică și protejarea puterii de cumpărare.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/update-inceput-sedinta-parlamentului-guvernul-isi-asuma-raspunderea-pachetul-legi-bugetare-2027-niculescu-prioritatile-bugetului-relansarea-economiei-protejarea-puterii-cumparare-continuarea-1922400023002026121023080124",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23080124/1/plen.jpg?width=640",
-    "data": "2026-12-23T09:02:40Z"
-  },
-  {
-    "titlu": "Carambol cu nouă autovehicule pe Autostrada A7, spre Capitală",
-    "rezumat": "Nouă mașini au fost implicate într-un accident rutier pe Autostrada A7, la kilometrul 170, pe sensul de mers către București. În urma impactului, un șofer în vârstă de 33 de ani a suferit leziuni.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/accident-cu-9-masini-pe-autostrada-a7-sensul-spre-bucuresti-o-persoana-a-fost-ranita-21097581",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/acc.jpg",
-    "data": "2026-12-23T09:02:40Z"
-  },
-  {
-    "titlu": "Performanță și inovație la Centrul Județean de Excelență Alba",
-    "rezumat": "Elevii înscriși la centrul din Alba se remarcă prin proiecte ambițioase, de la robotică și astrofizică până la studii muzicale. Instituția sprijină dezvoltarea tinerilor talentați prin activități practice și de cercetare.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/cum-se-pregatesc-pentru-performanta-elevii-inscrisi-la-centrul-judetean-de-excelenta-alba-de-la-astrofizica-si-robotica-la-muzica-si-cercetare-stiintifica-proiectul-15-ani-15-povesti-15-visuri",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/Foto-de-proiect-2.jpg",
-    "data": "2026-12-23T09:02:40Z"
-  },
-  {
-    "titlu": "Firmă conectată politic, implicată în servicii de curățenie la SIS",
-    "rezumat": "Birourile Serviciului de Informații și Securitate au fost curățate de o companie aparținând soției unui consilier municipal din partea MAN. Situația ridică semne de întrebare privind accesul în instituțiile cu regim special.",
-    "sursa": "CU SENS",
-    "regiune": "MD",
-    "link": "https://cusens.md/ro/investigatii/companie-afiliata-man-a-facut-curat-la-sis",
-    "imagine": "https://cusens.md/wp-content/uploads/2026/11/cover-clean-7-2.jpg",
-    "data": "2026-12-23T09:02:40Z"
-  },
-  {
-    "titlu": "Noi măsuri de securitate energetică: Alertă prelungită în Republica Moldova",
-    "rezumat": "Starea de alertă pe piața energetică moldovenească a fost extinsă începând cu 25 decembrie. Măsura garantează continuitatea furnizării de gaze, căldură și electricitate în pofida incertitudinilor regionale.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/7a4a36550124e8b1/ultima-ora-starea-de-alerta-in-domeniul-energetic-prelungita-cu-inca-30-de-zile-de-guvern.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261223101248/b7ed4a8ea6b44f0c63c60581b8f7341ffb9f04b68d558dcd9e8d0e03e129d5a8.png",
-    "data": "2026-12-23T09:02:40Z"
-  },
-  {
-    "titlu": "BNM sporește supravegherea băncilor din cauza riscurilor cibernetice",
-    "rezumat": "Banca Națională a Moldovei intensifică verificările privind securitatea informatică în sectorul bancar. Măsura vine pe fondul amplificării atacurilor cibernetice la nivel regional și global pentru a proteja datele clienților.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/atacurile-cibernetice-pun-bancile-in-alerta-bnm-intensifica-supravegherea",
-    "imagine": "https://bani.md/wp-content/uploads/2023/06/bnm.v1-scaled.jpg",
-    "data": "2026-12-23T08:52:54Z"
   }
 ]
