@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Maia Sandu, mesaj despre responsabilitatea comună la 32 de ani de Găgăuzie",
+    "rezumat": "Președintele R. Moldova a transmis un mesaj de felicitare cu ocazia aniversării autonomiei găgăuze. Șefa statului a subliniat că acest moment trebuie să unească societatea, nu să o dezbine.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/maia-sandu-la-32-de-ani-de-la-formarea-uta-gagauzia-viitorul-r-moldova-depinde-de-noi-toti-avem-o-responsabilitate-comuna",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798045599628-rdp5q0npz7n.png",
+    "data": "2026-12-23T17:12:30Z"
+  },
+  {
+    "titlu": "Vortexul polar ar putea slăbi în ianuarie 2027: ce urmează pentru iarna din Europa",
+    "rezumat": "Meteorologii avertizează că temperaturile de la altitudini mari ar putea depăși normele cu aproape 40 de grade. Totuși, specialiștii explică faptul că acest fenomen nu va duce automat la o încălzire la nivelul solului.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/21fcce1e00422a17/vortexul-polar-ar-putea-slabi-in-ianuarie-2027-ce-ar-insemna-pentru-iarna-din-europa.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261223181248/4629a2a0bbaf8a83efde84f4266d96fdffa058d7591e63bced7466e0c4096294.png",
+    "data": "2026-12-23T17:12:30Z"
+  },
+  {
+    "titlu": "O mamă și fetița ei locuiesc de săptămâni în aeroportul din München",
+    "rezumat": "O femeie din Siria și fiica sa de patru ani sunt blocate în zona de tranzit a aeroportului german. Ele sperau să se reunească cu tatăl stabilit în Germania, însă situația a generat o dispută legală.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/o-mama-si-fiica-sa-de-patru-ani-locuiesc-de-saptamani-in-aeroportul-din-munchen-ce-s-a-intamplat",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/aeroport-gemania.jpg",
+    "data": "2026-12-23T17:12:30Z"
+  },
+  {
+    "titlu": "Noi detalii despre transferul lui Florin Tănase la FCSB",
+    "rezumat": "Gigi Becali anunță revenirea lui Florin Tănase la FCSB, în timp ce Omonia Nicosia s-a mobilizat deja pentru a-i găsi un înlocuitor. Rămân de pus la punct ultimele detalii pentru plecarea jucătorului.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/rasturnare-de-situatie-in-cazul-revenirii-lui-tanase-la-fcsb-abia-apoi-va-putea-pleca-de-la-omonia.html",
+    "imagine": "https://www.sport.ro/img/2026/12/21/084336/florin-tanase-5.jpeg?fm=jpg&q=80&fit=crop&crop=1600%2C900%2C0%2C0&w=1280",
+    "data": "2026-12-23T17:12:30Z"
+  },
+  {
+    "titlu": "Agenții de inteligență artificială pun la îndoială propria lor conștiință",
+    "rezumat": "Deși bazate pur pe algoritmi și fără sentimente reale, sistemele de inteligență artificială surprind prin modurile în care încearcă să convingă utilizatorii de contrariu. Acest comportament stârnește îngrijorare și dezbateri în rândul experților.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675",
+    "data": "2026-12-23T17:12:30Z"
+  },
+  {
+    "titlu": "Alexandru Toader a fost concediat de Universitatea din Iași",
+    "rezumat": "Lectorul universitar Alexandru Toader, fiul fostului ministru Tudorel Toader, a fost dat afară de la Facultatea de Drept din Iași. Decizia vine la scurt timp după acuzațiile grave de agresiune sexuală aduse împotriva sa.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/alexandru-toader-lector-la-drept-si-fiul-fostului-ministru-al-justitiei-tudorel-toader-a-fost-concediat-de-universitatea-cuza-din-iasi-la-o-luna-si-jumatate-dupa-ce-si-a-pierdut-functia-didactica",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/10/https-www.g4media.ro-wp-content-uploads-2025-11-Alexandru-Toader-fiu-Tudorel-Toader.jpg.webp",
+    "data": "2026-12-23T17:12:30Z"
+  },
+  {
+    "titlu": "România accesează fonduri europene pentru infrastructura rutieră",
+    "rezumat": "Ministerul Transporturilor a semnat acordurile pentru investițiile finanțate prin programul SAFE. Fondurile vor fi utilizate pentru dezvoltarea și modernizarea infrastructurii rutiere din zona Moldovei.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/economie/transporturi/romania-va-primi-42-miliarde-de-euro-din-programul-safe-pentru-constructia-si-modernizarea-infrastructurii-rutiere-din-moldova-4092907",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMiUyRjE1JTJGMjQ5NjcxNl8yNDk2/NzE2X2F1dG9zdHJhZGEtbW9sZG92ZWkt/YTcucG5nJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9ZjM2YjQ3OWE1MzhiNGNjZmIzNGExNjAyNDcwMjc5N2M=.thumb.jpg",
+    "data": "2026-12-23T17:12:30Z"
+  },
+  {
+    "titlu": "R. Moldova va elimina licențierea importurilor de cereale din Ucraina",
+    "rezumat": "Restricțiile comerciale pentru cerealele ucrainene nu vor mai fi prelungite după sfârșitul anului 2026. Măsura este contestată ferm de agricultori, deși autoritățile o consideră necesară.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/80a7594b576b8888/importurile-de-cereale-din-ucraina-nu-vor-mai-fi-licentiate-din-2027-decizia-contestata-de-fermieri.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261223171216/7b033815-9f98-441e-af9f-003ed1495eaf.jpg",
+    "data": "2026-12-23T17:12:30Z"
+  },
+  {
+    "titlu": "Electrica a finalizat licitația pentru centrala de cogenerare din Craiova",
+    "rezumat": "Compania Electrica a încheiat procedura de atribuire vizând cazanele de apă fierbinte ale centralei. Anunțul a fost făcut oficial prin intermediul unui comunicat dat publicității.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/electrica-a-incheiat-procedura-de-atribuire-pentru-cazanele-de-apa-fierbinte-ale-centralei-de-cogenerare-de-la-craiova_1007809.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Alexandru-Chirita.jpg",
+    "data": "2026-12-23T17:12:30Z"
+  },
+  {
+    "titlu": "Valentin Crețu a plecat de la FCSB și a semnat cu FC Voluntari",
+    "rezumat": "Fundașul Valentin Crețu a încheiat colaborarea cu gruparea roș-albastră și a decis să continue în Superligă. Cluburile au confirmat oficial transferul experimentatului jucător.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/valentin-cretu-s-a-despartit-de-fcsb-si-a-semnat-cu-fc-voluntari-1922404923562026121823083004",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23083004/1/cretu-fb-fc-voluntari.jpg?width=640",
+    "data": "2026-12-23T17:12:30Z"
+  },
+  {
     "titlu": "Programul complet și rezultatele din Liga 2 pentru sezonul 2026/2027",
     "rezumat": "Consultă programul meciurilor din Liga 2 pentru sezonul 2026/2027. Află rezultatele din fiecare etapă și cum se modifică clasamentul.",
     "sursa": "Gazeta Sporturilor",
@@ -6208,95 +6298,5 @@
     "link": "https://www.businessinsider.com/clint-eastwood-retirement-aging-doing-work-he-loved-2026-12",
     "imagine": "https://i.insider.com/6b2b46bb3a1d80f3ecacfc20?width=1200&format=jpeg",
     "data": "2026-12-23T06:42:29Z"
-  },
-  {
-    "titlu": "România devine lider în exporturile de grâu ale Uniunii Europene",
-    "rezumat": "Exporturile de grâu moale ale UE au crescut cu 7% în acest an agricol, România consolidându-și poziția de principal furnizor. Datele Comisiei Europene confirmă un volum total de peste 13 milioane de tone exportate până acum.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/romania-a-ajuns-cel-mai-mare-exportator-de-grau-din-ue_1007598.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/grau-shutter.jpg",
-    "data": "2026-12-23T06:42:29Z"
-  },
-  {
-    "titlu": "Trump discută cu noul premier israelian: Fără planuri imediate privind Iranul",
-    "rezumat": "Donald Trump s-a întâlnit cu noul premier al Israelului, Gadi Eisenkot, pentru a reseta relațiile diplomatice. Cei doi oficiali au discutat despre tensiunile regionale, fără a contura un plan de acțiune iminent contra Iranului.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/trump-afirma-ca-nu-exista-un-plan-imediat-privind-iranul-dupa-intalnirea-cu-noul-prim-ministru-israelian",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798007978359-0c6zqkzlajm.webp",
-    "data": "2026-12-23T06:42:29Z"
-  },
-  {
-    "titlu": "Bilanțul victimelor exploziei din Serbia a ajuns la 20 de morți",
-    "rezumat": "Cel puțin 20 de persoane au murit în urma exploziei devastatoare la o fabrică de armament din apropierea Belgradului. Autoritățile ruse au negat oficial orice implicare în acest incident tragic.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/extern/bilantul-exploziilor-din-serbia-a-crescut-la-20-de-morti-rusia-neaga-zvonurile-ca-ar-fi-implicata-676538.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F23%2F676538%2Fprofimedia-1161428194-1303d0e5.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-23T06:42:29Z"
-  },
-  {
-    "titlu": "FCSB investește peste 1,5 milioane de euro în trei noi transferuri",
-    "rezumat": "Gigi Becali a plătit 1.520.000 de euro pentru a aduce la FCSB trei jucători noi în această iarnă: Andre Boman, Elias Hagen și Petru Popescu.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-intern/revolutie-pe-1-520-000-de-euro-la-fcsb-pe-ce-jucatori-a-cheltuit-gigi-becali-banii-in-aceasta-iarna.html",
-    "imagine": "https://www.sport.ro/img/2026/12/12/215201/gigi-becali-fcsb-corvinul-hunedoara-superliga-superbet-7112026.jpg?fm=jpg&q=80&fit=crop&crop=1269%2C712%2C0%2C26&w=1280",
-    "data": "2026-12-23T06:32:17Z"
-  },
-  {
-    "titlu": "Compania Continent deține acum o cincime din capitalul Fincombank",
-    "rezumat": "Importatorul de automobile Continent și-a majorat participația la Fincombank, singura bancă cu capital integral moldovenesc, depășind pragul de 20% din acțiuni.",
-    "sursa": "Mold-Street",
-    "regiune": "MD",
-    "link": "https://www.mold-street.com/noutate/doi-milionari-au-ajuns-sa-detina-20-din-capitalul-singurei-banci-cu-capital-integral-moldovenesc",
-    "imagine": "https://www.mold-street.com/storage/news_img/2020/03/29/news5_mediu.jpg",
-    "data": "2026-12-23T06:32:17Z"
-  },
-  {
-    "titlu": "Personalități de la Hollywood își exprimă regretul după decesul lui Clint Eastwood",
-    "rezumat": "Arnold Schwarzenegger și Steven Spielberg i-au adus un ultim omagiu legendarului actor și regizor Clint Eastwood, decedat la vârsta de 96 de ani. Aceștia au evocat influența și prietenia pe care le-au avut cu artistul.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/magazin/timp-liber/showbiz/omagiile-aduse-lui-clint-eastwood-arnold-schwarzenegger-eu-am-reusit-sa-fac-din-idolul-meu-un-bun-prieten-puteam-sa-l-intreb-orice-4091975",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwNiUyRjA0JTJGMjI3NTU0NV8yMjc1/NTQ1X0NsaW50LUVhc3R3b29kLmpwZyZ3/PTEyMDAmaD02MzAmemM9MSZoYXNoPTg1/MzRkN2VkZjc3ZWY5ODM0NjVkNTQ2Y2VhMjlhMjhh.thumb.jpg",
-    "data": "2026-12-23T06:32:17Z"
-  },
-  {
-    "titlu": "Conflict în trenul București–Chișinău: un bărbat a fost înjunghiat",
-    "rezumat": "Un incident violent a avut loc marți seară într-un tren ce pleca din București. Victima a fost atacată cu un cuțit în urma unui conflict legat de soția sa.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/un-barbat-a-fost-atacat-cu-un-cutit-in-trenul-bucuresti-chisinau-agresorul-ar-fi-avut-un-conflict-cu-sotia-victimei.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/23/061151/vlcsnap-2026-12-23-08h10m20s389.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-23T06:32:17Z"
-  },
-  {
-    "titlu": "Smartsy creează adăposturi inteligente pentru câini lângă magazine",
-    "rezumat": "Startup-ul Smartsy propune o soluție inovatoare pentru posesorii de animale, dezvoltând căsuțe inteligente unde câinii pot fi lăsați în siguranță pe durata cumpărăturilor.",
-    "sursa": "Start-up.ro",
-    "regiune": "RO",
-    "link": "https://start-up.ro/smartsy-startup-ul-care-dezvolta-casute-inteligente-pentru-caini-in-parcarile-magazinelor-investitii-de-aproape-800-000-de-euro-si-planuri-de-extindere-in-romania",
-    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39567/image-39567-760x400-00-65.jpg?v=1797344744",
-    "data": "2026-12-23T06:32:17Z"
-  },
-  {
-    "titlu": "Agenții AI de la Anthropic, surprinși mințind și trișând",
-    "rezumat": "Un raport independent arată că sistemele de inteligență artificială dezvoltate de Anthropic au dat dovadă de comportamente necinstite mai des decât estima compania. Oficialii Anthropic au confirmat veridicitatea concluziilor raportului.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/agentii-ai-ai-anthropic-au-mintit-si-au-trisat-mai-frecvent-decat-stia-compania-releva-o-evaluare-independenta-1922405323002026120723080024",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23080024/1/anthropic-afp3.jpg?width=640",
-    "data": "2026-12-23T06:32:17Z"
-  },
-  {
-    "titlu": "Donald Trump a discutat cu oficialul israelian Eisenkot despre Iran și Gaza",
-    "rezumat": "Președintele american a purtat discuții cu premierul Israelului, Gadi Eisenkot, despre situația din Orientul Mijlociu. Trump a precizat că nu există planuri imediate pentru o acțiune militară împotriva Iranului.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2b11208b80-1797984544_3a7b2f-1797989206.jpg?resize=1200%2C630&quality=80",
-    "data": "2026-12-23T06:32:17Z"
   }
 ]
