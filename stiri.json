@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "SpaceX explică restricțiile impuse sistemului Starlink în Ucraina",
+    "rezumat": "Compania SpaceX a declarat că Forțele Aeriene americane au fost de acord cu limitările impuse asupra comunicațiilor dronelor ucrainene prin intermediul rețelei Starlink. Detaliile au fost furnizate în contextul unor anchete parlamentare din SUA.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg",
+    "data": "2026-12-23T21:02:19Z"
+  },
+  {
+    "titlu": "Critici dure la adresa FCSB după un debut modest de sezon",
+    "rezumat": "Evoluțiile modeste ale echipei FCSB din prima parte a sezonului au stârnit reacții vehemente privind strategia de transferuri a clubului. Patronul Gigi Becali caută soluții pentru întărirea lotului în vederea următoarelor meciuri.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/florin-tanase-sau-alexandru-maxim-verdict-dureros-pentru-fcsb-de-aia-castiga-craiova-titlul-ca-nu-vrea-echipa-de-old-boys.html",
+    "imagine": "https://www.sport.ro/img/2026/12/23/154053/alex-maxim-fcsb.png?fm=jpg&q=80&fit=crop&crop=1628%2C916%2C29%2C0&w=1280",
+    "data": "2026-12-23T21:02:19Z"
+  },
+  {
+    "titlu": "Posibil atac rus asupra fabricii de explozibili din Serbia",
+    "rezumat": "Un specialist militar susține că informațiile privind un atac cu drone orchestrat de Rusia împotriva unei fabrici de explozibili din Serbia sunt foarte probabile. Serviciile de securitate ar deține date concrete în acest sens.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/atac-la-fabrica-de-explozibili-din-serbia-se-pare-ca-rusia-si-a-luat-acest-risc-comandorul-mateiu-serviciile-au-date-precise-4093163",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEyJTJGMzEyMzgxMl8zMTIz/ODEyX3NuYXBseXRpY3NfaW9fcGhvdG9f/MS0xLmpwZyZ3PTEyMDAmaD02MzAmemM9/MSZoYXNoPWMxY2RmNmQ2NTMzN2M0MGQ1OWJmNDZkMWFmMzliMmUz.thumb.jpg",
+    "data": "2026-12-23T21:02:19Z"
+  },
+  {
+    "titlu": "Atac devastator la Kiev cu puțin timp înainte de armistițiu",
+    "rezumat": "Cel puțin șase persoane au murit și 30 au fost rănite în urma unui bombardament masiv asupra capitalei Ucrainei. Atacul a provocat un incendiu puternic la sediul Crucii Roșii, chiar înainte de intrarea în vigoare a armistițiului.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/sase-morti-si-30-de-raniti-la-kiev-cu-cateva-ore-inainte-de-armistitiu-sediul-crucii-rosii-internationale-din-capitala-ucraineana-a-luat-foc-in-urma-unui-atac-rus-video-1922404323182026122223083687",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23083687/1/cicr-in-flacari.jpg?width=640",
+    "data": "2026-12-23T21:02:19Z"
+  },
+  {
+    "titlu": "Căști AirPods Max 2, disponibile la preț minim istoric",
+    "rezumat": "Modelul de căști AirPods Max 2 poate fi achiziționat în mai multe culori la un preț redus considerabil, coborând sub pragul de 400 de dolari.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/tech/airpods-max-2-amazon-deal",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/9dcc9d1f-a5ee-4a4a-b4d7-2a12547c7d14.jpg",
+    "data": "2026-12-23T21:02:19Z"
+  },
+  {
+    "titlu": "Băncile amendate în scandalul ROBOR trebuie să prezinte planuri de conformare",
+    "rezumat": "Cele zece bănci sancționate de Consiliul Concurenței sunt obligate să prezinte până la sfârșitul lunii ianuarie planuri prin care să garanteze respectarea regulilor. Autoritățile exclud formarea unui nou cartel bancar.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/scandalul-robor-cele-zece-banci-amendate-trebuie-sa-prezinte-planuri-de-conformare-pana-la-sfarsitul-lunii-ianuarie-si-sa-plateasca-amenzile-bogdan-chiritoiu-nu-vrem-sa-cream-un-nou-cartel_1007654.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/06/robor1-1024x576-1.webp",
+    "data": "2026-12-23T21:02:19Z"
+  },
+  {
+    "titlu": "Creditele ipotecare devin tot mai greu de achitat în Republica Moldova",
+    "rezumat": "Creșterea ratei de bază la 11% exercită o presiune financiară uriașă asupra familiilor cu credite imobiliare. Situația a generat dispute politice privind măsurile luate de Banca Națională.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/313e846d497b08c8/creditele-ipotecare-tot-mai-scumpe-deputat-pas-o-invit-pe-doamna-dragu-sa-iasa-in-conferinta-si-sa-explice-video.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261223221228/81eb9325-8e5c-4280-898d-b21c116e56ea.jpg",
+    "data": "2026-12-23T21:02:19Z"
+  },
+  {
     "titlu": "Ce se ascunde în spatele reformei Moldovagaz și a planului de reorganizare",
     "rezumat": "Planul de reorganizare internă a grupului Moldovagaz a fost aprobat de conducerea companiei. Investigația analizează detaliile și mizele reale ale acestei decizii.",
     "sursa": "RISE Moldova",
@@ -24,15 +87,6 @@
     "regiune": "RO",
     "link": "https://www.economica.net/one-united-properties-sua-2_1007802.html",
     "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Cristina-Capitanu.png",
-    "data": "2026-12-23T20:52:41Z"
-  },
-  {
-    "titlu": "Laptopul HP OmniBook 3, redus la jumătate de preț la Best Buy",
-    "rezumat": "Retailerul american oferă o reducere substanțiată de 450 de dolari pentru acest model. Laptopul devine astfel un competitor serios pentru MacBook Neo.",
-    "sursa": "ZDNET",
-    "regiune": "INT",
-    "link": "https://www.zdnet.com/tech/hp-omnibook-3-deal-2026",
-    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/hp-omnibook-3-image-9_039b3f.jpg",
     "data": "2026-12-23T20:52:41Z"
   },
   {
@@ -6244,59 +6298,5 @@
     "link": "https://www.sport.ro/fotbal-intern/gigi-becali-poate-sa-si-ia-adio-antrenorul-dezvaluie-discutia-avuta-cu-mijlocasul-dorit-de-patronul-fcsb.html",
     "imagine": "https://www.sport.ro/img/2026/11/23/103639/gigi-becali.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
     "data": "2026-12-23T10:02:11Z"
-  },
-  {
-    "titlu": "Investițiile publice vor ajunge la 5,7% din PIB în 2027",
-    "rezumat": "Premierul Luca Niculescu a declarat că investițiile publice vor depăși semnificativ media Uniunii Europene în anul 2027. De asemenea, Executivul va continua modernizarea Armatei Române prin completarea bugetului național cu fonduri europene și internaționale.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/investitiile-publice-vor-reprezenta-57-din-pib-in-2027-semnificativ-peste-media-ue-premierul-niculescu_1007640.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/Luca-Niculescu-FB.jpg",
-    "data": "2026-12-23T10:02:11Z"
-  },
-  {
-    "titlu": "Iranul va menține controlul asupra Strâmtorii Hormuz",
-    "rezumat": "Un fost diplomat american susține că Iranul nu va renunța la controlul asupra acestei rute maritime strategice. Conform oficialului, ruta rămâne deschisă în prezent doar datorită prezenței militare masive a Statelor Unite.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/23/iran-will-try-to-hold-hormuz-for-a-very-long-time-former-us-diplomat-tells-euronews",
-    "imagine": "https://images.euronews.com/articles/stories/10/02/47/82/1200x675_cmsv2_42c162ba-4769-5bfa-8780-9d33dd9c7560-10024782.jpg",
-    "data": "2026-12-23T10:02:11Z"
-  },
-  {
-    "titlu": "Criza hrișcă: rafturile magazinelor din Moldova au rămas fără produs",
-    "rezumat": "Închiderea punctelor de frontieră dintre Estonia și Rusia a perturbat lanțul de aprovizionare al Republicii Moldova. Redirecționarea transporturilor pe rute ocolitoare a generat întârzieri la livrarea unor produse de bază, precum hrișca.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/hrisca-de-negasit-in-unele-magazine-din-tara-importatorii-anunta-cand-va-reveni-pe-rafturi",
-    "imagine": "https://realitatea.md/wp-content/uploads/2025/08/cover-hrisca.jpg",
-    "data": "2026-12-23T10:02:11Z"
-  },
-  {
-    "titlu": "Banca Centrală Europeană recomandă păstrarea unei rezerve de numerar",
-    "rezumat": "Banca Centrală Europeană le sfătuiește pe persoanele din Europa să aibă bani cash acasă pentru situații de urgență. Recomandarea vine pe fondul riscurilor tot mai mari generate de atacurile cibernetice asupra sistemelor de plată.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/sondaj-cati-bani-cash-pastrati-in-casa-bce-recomanda-europenilor-sa-aiba-o-rezerv",
-    "imagine": "https://www.datocms-assets.com/43475/1733567829-bani-bani-1.png?auto=format&fit=max&w=1200",
-    "data": "2026-12-23T10:02:11Z"
-  },
-  {
-    "titlu": "Portugalia își pune în alertă agenția de criză cibernetică",
-    "rezumat": "Autoritățile din Portugalia au ridicat nivelul de alertă după un atac informatic recent care a vizat cea mai mare bancă a țării. Măsura vine ca răspuns la vulnerabilitățile descoperite în sectorul financiar.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/portugal-cyber-crisis-ai-attacks-bank-b3107490.html",
-    "imagine": "https://static.independent.co.uk/2026/12/23/09/2026-12-21T181344Z_273372000_RC2B8OA48ZDS_RTRMADP_3_NETHERLANDS-CYBERSECURITY-COURT.JPG?trim=0,1,0,1&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-23T10:02:11Z"
-  },
-  {
-    "titlu": "Motivul pentru care premierul Niculescu s-a mutat în locuința de protocol",
-    "rezumat": "Premierul a explicat că mutarea într-o locuință de protocol a fost o măsură necesară, decisă în urma discuțiilor cu echipele responsabile de securitatea sa. Noua locuință îndeplinește toate condițiile de protecție necesare funcției.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/de-ce-s-a-mutat-niculescu-intr-o-locuinta-de-protocol-desi-avea-deja-o-casa-explicatiile-premierului-4092229",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
-    "data": "2026-12-23T09:52:07Z"
   }
 ]
