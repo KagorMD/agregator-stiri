@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Cum să creezi un stick USB multifațetat cu Ventoy",
+    "rezumat": "Transformă un stick USB obișnuit într-o unealtă versatilă pentru mai multe sisteme de operare și programe de utilitate. Aplicația Ventoy simplifică procesul de scriere a imaginilor ISO fără a fi nevoie de formatări repetate.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/un-singur-stick-usb-pentru-windows-linux-si-programe-de-recuperare-cum-il-pregatesti-cu-ventoy",
+    "imagine": "https://playtech.ro/wp-content/uploads/2025/10/IMG_6743-scaled.jpeg",
+    "data": "2026-12-23T04:22:28Z"
+  },
+  {
+    "titlu": "A murit legendarul actor și regizor Clint Eastwood la 96 de ani",
+    "rezumat": "Lumea cinematografiei este în doliu după dispariția lui Clint Eastwood, una dintre cele mai emblematice figuri din istoria filmului. Acesta s-a stins din viață la vârsta de 96 de ani, lăsând în urmă o carieră impresionantă.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/a-murit-clint-eastwood-o-legenda-a-cinematografiei-mondiale-avea-96-de-ani",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/Clint-Eastwood-hepta_8726977-scaled.jpg",
+    "data": "2026-12-23T04:22:28Z"
+  },
+  {
+    "titlu": "Personalități de la Hollywood aduc omagii după moartea lui Clint Eastwood",
+    "rezumat": "Regizori și actori celebri, precum Steven Spielberg, Arnold Schwarzenegger și Morgan Freeman, au transmis mesaje emoționante în memoria lui Clint Eastwood. Renumitul artist a încetat din viață la 96 de ani, fiind omagiat pentru contribuția sa uriașă la cinematografia mondială.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/entertainment/update-clint-eastwood-actor-si-regizor-laureat-al-premiilor-oscar-a-murit-la-varsta-de-96-de-ani-steven-spielberg-arnold-schwarzenegger-viola-davis-morgan-freeman-il-omagiaza-pe-clint-eastwood-1922402323002026120523080363",
+    "imagine": "https://i0.1616.ro/media/2/2701/33647/23080363/1/dirty-harry.jpg?width=640",
+    "data": "2026-12-23T04:22:28Z"
+  },
+  {
     "titlu": "Guvernul își asumă miercuri răspunderea pe bugetul pentru 2027",
     "rezumat": "Parlamentul se reuniteste miercuri înședințe separate pentru cele trei legi bugetare. Executivul a aprobat amendamente de peste 600 de milioane de lei, încadrându-se în ținta de deficit.",
     "sursa": "News.ro",
@@ -6270,33 +6297,6 @@
     "regiune": "MD",
     "link": "https://unimedia.info/ro/news/030e0231a3be3869/foto-imaginea-zilei-la-ialoveni-la-multi-ani-2025.html",
     "imagine": "https://media.unimedia.info/unimedia/20261222131216/e23a535950ce90d756241e4b941516d075ed01ad499d6a2f6d19acb30c883999.jpg",
-    "data": "2026-12-22T11:32:36Z"
-  },
-  {
-    "titlu": "Chelsea Londra, învinsă de Aston Villa în Premier League",
-    "rezumat": "Formația Chelsea Londra continuă parcursul slab din acest sezon. Echipa a pierdut meciul cu Aston Villa și se menține pe locul 10 în clasament.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93261/chelsea-londra-nu-se-regaseste-in-sezonul-actual",
-    "imagine": "https://storage.moldova1.md/images/31a6ed45-1dd2-4ba9-b77d-19b527abe1fa.jpg",
-    "data": "2026-12-22T11:32:36Z"
-  },
-  {
-    "titlu": "Cum să alegi un calculator de gaming pentru adolescenți",
-    "rezumat": "Un PC de gaming este un cadou popular printre adolescenți. Părinții ar trebui să țină cont de preferințele în materie de jocuri și de bugetul disponibil.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/articol-comercial/pc-de-gaming-cadou-pentru-adolescent-ce-se-joaca-el---2774666.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/21/1797871391-d49bf561-6996-4c56-9fc4-4cdeddcc93d8.webp",
-    "data": "2026-12-22T11:32:36Z"
-  },
-  {
-    "titlu": "Politician fugar din Bacău, găsit ascuns în pereții casei",
-    "rezumat": "Un fost consilier județean din Bacău, urmărit internațional după o condamnare definitivă, a fost capturat de polițiști. Acesta se ascundea în pereții propriei locuințe.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/un-politician-din-bacau-aflat-pe-lista-celor-mai-cautati-fugari-din-romania-a-fost-gasit-de-politisti-ascuns-in-peretii-propriei-case-4091119",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE0JTJGMzEyNjI5Nl8zMTI2/Mjk2X3BvbGl0aWEtbWFzaW5hLW5vdS1p/bnNjcmlwdGlvbmF0YS5qcGcmdz0xMjAw/Jmg9NjMwJnpjPTEmaGFzaD0yNzEzMzZh/YWU0YmJlZjU0MmIyNDg5MGYzZjE5MjA2OA==.thumb.jpg",
     "data": "2026-12-22T11:32:36Z"
   }
 ]
