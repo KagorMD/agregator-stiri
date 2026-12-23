@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Parlamentul Spaniei se reunește pe fondul negocierilor pentru o coaliție",
+    "rezumat": "Partidul Popular și formațiunea Vox au încheiat primul lor acord de împărțire a puterii de după alegeri. În cadrul ședinței, a fost ales un nou președinte al Parlamentului, în timp ce discuțiile pentru formarea guvernului continuă.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/23/spains-new-parliament-opens-amid-talks-on-right-wing-coalition",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/64/57/1200x675_cmsv2_7e36b857-22d4-52dc-a7ce-0ee0fab41e1f-10046457.jpg",
+    "data": "2026-12-23T16:12:15Z"
+  },
+  {
+    "titlu": "Popularitatea aplicațiilor lui Trump crește după investiția masivă a SpaceX",
+    "rezumat": "Platformele asociate lui Donald Trump au urcat în topul App Store. Evoluția vine după ce Elon Musk și compania SpaceX au redirecționat fonduri importante către acest program.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/trump-accounts-top-apple-app-store-2026-12",
+    "imagine": "https://i.insider.com/6b2be8b90d57e526fdfce5d7?width=1200&format=jpeg",
+    "data": "2026-12-23T16:12:15Z"
+  },
+  {
+    "titlu": "Informații economice și politice actualizate pe BURSA.ro",
+    "rezumat": "Portalul oferă știri în timp real din domenii diverse, precum economia, finanțele, politica și tehnologia. Publicația pune accent pe relatări riguroase și informații verificate.",
+    "sursa": "Bursa.ro",
+    "regiune": "RO",
+    "link": "https://www.bursa.ro/comunicate-de-presa",
+    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
+    "data": "2026-12-23T16:12:15Z"
+  },
+  {
+    "titlu": "Marc Bernal și-a prelungit contractul cu FC Barcelona până în 2031",
+    "rezumat": "Tânărul jucător de perspectivă și-a reînnoit angajamentul cu gruparea catalană. Noua înțelegere îi garantează prezența pe Camp Nou pentru următoarele sezoane.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/marc-bernal-si-a-prelungit-contractul-cu-fc-barcelona-pana-in-2031-1922400523402026121823082791",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23082791/1/marc-bernal-fb-fc-barcelona.jpg?width=640",
+    "data": "2026-12-23T16:12:15Z"
+  },
+  {
+    "titlu": "Analiza celor 10 variante Ubuntu: de la începători la experți",
+    "rezumat": "Ecosistemul Ubuntu oferă o gamă variată de versiuni adaptate pentru orice tip de utilizator. Toate variantele sistemului de operare sunt disponibile gratuit.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/tech/how-to-choose-ubuntu-flavor",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/edubuntu.jpg",
+    "data": "2026-12-23T16:12:15Z"
+  },
+  {
+    "titlu": "Franța intensifică măsurile de securitate în Paris de sărbători",
+    "rezumat": "Militari din cadrul Operațiunii Sentinelle patrulează pe străzile Parisului pentru a asigura protecția turiștilor și a credincioșilor în perioada sărbătorilor de iarnă.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/23/france-tightens-security-in-paris-ahead-of-christmas-and-new-year",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/65/12/1200x675_cmsv2_e0d31018-1121-5c30-9fd1-744639ac9cd5-10046512.jpg",
+    "data": "2026-12-23T16:12:15Z"
+  },
+  {
+    "titlu": "România cumpără a doua navă de luptă și sisteme antidronă din Turcia",
+    "rezumat": "Statul român își consolidează dotările militare prin achiziția unei noi nave de război și a unor sisteme de apărare antiaeriană. Echipamentele sunt menite să contracareze amenințările reprezentate de drone.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/romania-cumpara-o-a-doua-nava-de-razboi-si-sisteme-2581424.html",
+    "imagine": "https://cdn.adh.reperio.news/image-7/724a52ed-d76c-4618-8bb8-c2d2f16c4759/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-23T16:12:15Z"
+  },
+  {
+    "titlu": "Premieră medicală: Un cimpanzeu a primit un stimulator cardiac",
+    "rezumat": "Roger, un cimpanzeu din Florida, a devenit prima primată care a beneficiat de un stimulator cardiac fără sonde. Procedura medicală inovatoare a fost un succes.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/stiinta/roger-un-cimpanzeu-in-varsta-de-35-de-ani-a-intrat-in-istorie-dupa-ce-a-devenit-primul-reprezentant-al-speciei-sale-care-a-primit-un-stimulator-cardiac-19291930",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/cimpanzeu-selfie-in-aer-liber.jpg",
+    "data": "2026-12-23T16:12:15Z"
+  },
+  {
+    "titlu": "Trafic restricționat pe podul de pe bulevardul Renașterii din Chișinău",
+    "rezumat": "Circulația va fi parțial suspendată pe timpul nopții, timp de două zile, pentru lucrări de mentenanță. Transportul public nu va fi afectat de aceste restricții rutiere.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/0f155a8c1a5e0b6f/trafic-restrictionat-pe-podul-de-pe-bulevardul-renasterii-nationale-din-chisinau-timp-de-doua-nopti.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026122317120/63c53109-7cb9-45dc-90f4-afd82c0b7e96.jpg",
+    "data": "2026-12-23T16:12:15Z"
+  },
+  {
+    "titlu": "LG lansează o interfață redesenată pentru televizoarele inteligente",
+    "rezumat": "Actualizarea webOS 27 introduce un meniu transparent, mai intuitiv și personalizat. Noile funcții includ recomandări pentru sport, jocuri și aplicații preferate.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1062092/lg-reveals-a-redesigned-homepage-for-2027-smart-tvs",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-23-at-10.49.56-AM.png?quality=90&strip=all&crop=0%2C1.9994192746377%2C100%2C96.001161450725&w=1200",
+    "data": "2026-12-23T16:12:15Z"
+  },
+  {
+    "titlu": "Îngrijorare în China după raportarea unor cazuri de MERS",
+    "rezumat": "Oamenii de știință încearcă să identifice sursa unor infecții cu virusul MERS, care au provocat un deces. Acestea sunt primele cazuri confirmate în țară în ultimul deceniu.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/cazurile-de-mers-din-china-starnesc-ingrijorari-oamenii-de-stiinta-nu-pot-identifica-sursa-infectarilor",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/china-2.jpg",
+    "data": "2026-12-23T16:12:15Z"
+  },
+  {
+    "titlu": "Iustin Doicaru se califică în Cupa Turciei cu o prestație remarcabilă",
+    "rezumat": "Tânărul fotbalist de 19 ani, supranumit „noul Hagi”, a avut o evoluție spectaculoasă în cel mai recent meci. Acesta a reușit să contribuie decisiv la calificarea echipei sale.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/6-goluri-calificare-pentru-noul-hagi-4677677",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDkl/MkYxNCUyRjI5NTc3MTZfMjk1NzcxNl9w/cm9maW1lZGlhLTExMzM5Mzc0OTUuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/ZGQ1YjljNzBmYjQxNTIyNWYwNGY1MTUzNTA2ZjI5OWE=.thumb.jpg",
+    "data": "2026-12-23T16:12:15Z"
+  },
+  {
     "titlu": "Rapid vrea să se despartă în iarnă de un jucător dezamăgitor",
     "rezumat": "Conducerea clubului Rapid intenționează să renunțe în pauza de iarnă la un fotbalist care a venit cu mari așteptări, dar nu a confirmat pe teren.",
     "sursa": "Sport.ro",
@@ -24,15 +132,6 @@
     "regiune": "RO",
     "link": "https://www.gandul.ro/justitie/constanta-imprumuturi-cu-semnaturi-false-prejudiciu-525000-lei-21098101",
     "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/un-barbat-de-61-de-ani-retinut-de-politie-pentru-24-de-ore-dupa-ce-ar-fi-distrus-mai-multe-motociclete-in-sectorul-6-din-bucuresti-1053217-2.webp",
-    "data": "2026-12-23T16:02:43Z"
-  },
-  {
-    "titlu": "Solicitare privind verificarea integrității datelor economice în SUA",
-    "rezumat": "Mai mulți senatori democrați cer o investigație din cauza reducerilor masive de personal și a modificării unor seturi de date statistice.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/warren-gao-review-federal-statistics-integrity-122326",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/Elizabeth%20Warren.jpg",
     "data": "2026-12-23T16:02:43Z"
   },
   {
@@ -6199,104 +6298,5 @@
     "link": "https://www.news.ro/economic/increderea-consumatorilor-americani-a-scazut-puternic-in-decembrie-pe-fondul-ingrijorarilor-privind-locurile-de-munca-si-inflatia-1922402823002026120723080022",
     "imagine": "https://i0.1616.ro/media/2/2701/33613/23080022/1/sua-economie.jpg?width=640",
     "data": "2026-12-23T05:32:10Z"
-  },
-  {
-    "titlu": "Parlamentul se reunit pentru angajarea răspunderii Guvernului pe buget",
-    "rezumat": "Senatul și Camera Deputaților desfășoară ședințe comune pentru a dezbate și a vota angajarea răspunderii executivului asupra proiectelor legislative importante. Printre acestea se numără și legea bugetului de stat.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/economic/parlamentul-se-reuneste-azi-in-sedinta-comuna-pentru-angajarea-raspunderii-guvernului-pe-bugetul-de-stat-676532.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F23%2F676532%2Fhepta-9232186-313eec94.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-23T05:32:10Z"
-  },
-  {
-    "titlu": "Alertă de vreme severă în SUA înainte de sărbători",
-    "rezumat": "O furtună puternică amenință transporturile și siguranța cetățenilor din mai multe state americane. Autoritățile le recomandă oamenilor să își facă provizii de apă, alimente și produse esențiale pentru eventuale pene de curent.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/e5d0259f4ce009fd/alerta-de-iarna-in-sua-inainte-de-craciun-locuitorii-din-cinci-state-indemnati-sa-se-pregateasca-pentru-zile-fara-curent-apa-sau-alimente.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261223071224/dfa281673c5a3baa2b04427f90291372d008fed54ec9fe94f3e0d8540efed67b.png",
-    "data": "2026-12-23T05:32:10Z"
-  },
-  {
-    "titlu": "Agricultura din Republica Moldova, dependentă de îngrășămintele rusești",
-    "rezumat": "Fertilizanții din Rusia rămân o vulnerabilitate majoră pentru sectorul agricol moldovenesc. Deși fermierii încearcă să găsească alternative, înlocuirea completă a acestor importuri se dovedește a fi dificilă.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93309/agricultura-r-moldova-ramane-dependenta-de-ingrasamintele-rusesti-ce-alternative-au-la-dispozitie-fermierii",
-    "imagine": "https://storage.moldova1.md/images/e13ab34e-88dc-4cbf-9a5a-44bfd7f29fbe.jpg",
-    "data": "2026-12-23T05:32:10Z"
-  },
-  {
-    "titlu": "Impactul economic uriaș generat de turneul trupei BTS în Singapore",
-    "rezumat": "Singapore a creat campanii turistice dedicate fanilor formației K-pop BTS. Vizitatorii au avut la dispoziție o gamă largă de oferte culinare și de cumpărături pe parcursul concertelor sold-out.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/how-singapore-sold-out-bts-concert-tourism-push-2026-12",
-    "imagine": "https://i.insider.com/6b28ad8955deaf2aeb0a8e32?width=1200&format=jpeg",
-    "data": "2026-12-23T05:32:10Z"
-  },
-  {
-    "titlu": "Tragedie la Chișinău: un adolescent a murit după o căzătură",
-    "rezumat": "Un băiat de 14 ani și-a pierdut viața după ce a căzut de pe un pod dintr-o suburbie a Capitalei. Înainte de incident, minorul și-ar fi anunțat gestul într-un grup de mesagerie.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/tragedie-intr-o-suburbie-a-capitalei-un-adolescent-de-14-ani-a-murit-dupa-ce-ar-fi-cazut-de-pe-un-pod",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/politie.jpg",
-    "data": "2026-12-23T05:32:10Z"
-  },
-  {
-    "titlu": "Doina Ruști, la 37 de ani de la Revoluție: Ne îndoim de autenticitatea informațiilor",
-    "rezumat": "Scriitoarea Doina Ruşti subliniază că libertatea de expresie și accesul la informație sunt câștiguri uriașe ale ultimilor 37 de ani. Totodată, ji atrage atenția că trăim într-o perioadă în care ne îndoim constant de autenticitatea datelor primite.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/cultura-media/37-de-ani-de-la-revolutie-scriitoarea-doina-rusti-avem-acces-la-multe-informatii-dar-ne-indoim-constant-de-autenticitatea-lor-1922400523002026120723072152",
-    "imagine": "https://i0.1616.ro/media/2/2701/33658/23072152/1/doina-rusti.png?width=640",
-    "data": "2026-12-23T05:22:35Z"
-  },
-  {
-    "titlu": "Atacuri aeriene rusești soldate cu morți în Ucraina înaintea armistițiului",
-    "rezumat": "Cel puțin șapte persoane au fost ucise în urma unor bombardamente rusești în Ucraina, chiar înainte de intrarea în vigoare a unui armistițiu. Cele două tabere și-au intensificat atacurile asupra podurilor în orele precedente.",
-    "sursa": "BBC News",
-    "regiune": "INT",
-    "link": "https://www.bbc.com/news/articles/cqgkk722013zo",
-    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg",
-    "data": "2026-12-23T05:22:35Z"
-  },
-  {
-    "titlu": "37 de ani de la tragicele evenimente din decembrie 1989",
-    "rezumat": "Se împlinesc 37 de ani de la Revoluția română care a dărâmat dictatura comunistă. Această perioadă amintește atât de câștigarea libertății, cât și de cele mai sângeroase episoade din istoria recentă, precum masacrul de la Otopeni.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/revolutia-in-cifre-si-personaje-23-decembrie-1989-masacrul-de-la-otopeni-si-cererea-de-ajutor-militar-sovietic.html",
-    "imagine": "https://stirileprotv.ro/img/2025/12/15/220000/62599498.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C575%2C0%2C85&watermark=og&w=1280",
-    "data": "2026-12-23T05:22:35Z"
-  },
-  {
-    "titlu": "File de calendar: Premiera primului tranzistor și episodul tragic al lui Van Gogh",
-    "rezumat": "La data de 23 decembrie sunt amintite două momente istorice importante. Este prezentat primul tranzistor din istorie și este consemnat momentul în care pictorul Vincent van Gogh și-a tăiat o parte din ureche.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/23-decembrie-calendarul-zilei-este-conceput-primul-tranzistor-vincent-van-gogh-isi-taie-o-parte-din-urechea-stanga-21096042",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/23d.jpg",
-    "data": "2026-12-23T05:22:35Z"
-  },
-  {
-    "titlu": "Prognoza meteo: Vreme închisă, ploi slabe și ceață densă",
-    "rezumat": "Meteorologii anunță cer înnorat și ploi slabe pentru ziua de 23 decembrie. Pe arii extinse va fi ceață care va reduce vizibilitatea în trafic, iar vântul va sufla moderat dinspre sud-est.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/prognoza-meteo-pentru-23-decembrie-ploi-slabe-si-ceata-pe-arii-extinse",
-    "imagine": "https://realitatea.md/wp-content/uploads/2025/01/ceata-1.jpg",
-    "data": "2026-12-23T05:22:35Z"
-  },
-  {
-    "titlu": "Sfaturi de la nutriționist pentru masa de Crăciun",
-    "rezumat": "Specialiștii în nutriție recomandă prudență la cantități și modul de preparare a bucatelor tradiționale de Sărbători. Astfel, pot fi evitate problemele digestive neplăcute după mesele îmbelșugate de Crăciun.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/sanatate/ce-si-cat-mancam-la-masa-de-craciun-sfaturile-specialistului-in-nutritie-pentru-a-evita-problemele-digestive-4091805",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMSUyRjIxJTJGMjQ1MzMxMV8yNDUz/MzExX3Bob3RvLWNvbGxhZ2VfcG5nLTIw/MjUtMTEtMjFUMTQyMDQ0XzE0MS5wbmcm/dz0xMjAwJmg9NjMwJnpjPTEmaGFzaD1j/ZGNkYWQ0NmZjMGFjNTBlZmZkODBkOTdlN2U3YWE4ZA==.thumb.jpg",
-    "data": "2026-12-23T05:22:35Z"
   }
 ]
