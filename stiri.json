@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Arhivă și actualități despre Revoluția din 1989",
+    "rezumat": "Platforma prezintă zilnic evenimente importante, analize, anchete, reportaje și transmisiuni live dedicate Revoluției din 1989.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/cautare/revolutia-din-1989",
+    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
+    "data": "2026-12-23T21:12:21Z"
+  },
+  {
+    "titlu": "Prognoza meteo pentru perioada 24–30 decembrie",
+    "rezumat": "Meteorologii anunță o vreme mohorâtă la început, urmată de o ușoară încălzire a vremii în ultimele zile din an.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/vreme-mohorata-apoi-mai-blanda-prognoza-pentru-2430-decembrie",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b2c2a9938967_ComfyUIu235.webp",
+    "data": "2026-12-23T21:12:21Z"
+  },
+  {
+    "titlu": "Spiru Haret este modelul politic al lui Nicușor Dan",
+    "rezumat": "Președintele Nicușor Dan afirmă că Spiru Haret este personalitatea care îl inspiră cel mai mult. El a apreciat viziunea și coerența reformelor aplicate în educație timp de aproape 15 ani.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/nicusor-dan-intrebat-personalitatea-il-inspira-cel-mult-spiru-haret-personalitatea-politica-administrativa-cea-interesanta-schimbat-modul-s-facut-scoala-romania-1922402723002026122223083706",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23083706/1/520170347-18148981537385573-1825720892040383340-n.jpg?width=640",
+    "data": "2026-12-23T21:12:21Z"
+  },
+  {
+    "titlu": "Armistițiul de Crăciun de 48 de ore dintre Ucraina și Rusia",
+    "rezumat": "A intrat în vigoare primul armistițiu festiv dintre Ucraina și Rusia, care va suspenda luptele pentru 48 de ore. Încetarea focului se va încheia pe 25 decembrie, la ora 23:00.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/armistitiul-de-craciun-dintre-ucraina-si-rusia-a-intrat-in-vigoare-luptele-vor-fi-suspendate-timp-de-48-de-ore",
+    "imagine": "https://www.datocms-assets.com/43475/1785773111-zelenski-si-putin.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-23T21:12:21Z"
+  },
+  {
+    "titlu": "A început armistițiul de Crăciun între Ucraina și Rusia",
+    "rezumat": "Ucrainenii speră că primul armistițiu național de primăvară încoace va aduce o oarecare alinare la finalul unui nou an de conflict. Încetarea temporară a focului oferă o pauză binemeritată populației afectate de război.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/articles/c9m228j70d4go",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
+    "data": "2026-12-23T21:12:21Z"
+  },
+  {
+    "titlu": "Viața în Oimiakon, cel mai friguros sat din lume",
+    "rezumat": "Aproximativ 900 de oameni supraviețuiesc la temperaturi de până la -71,2 grade Celsius în satul Oimiakon. Locul atrage anual numeroși turiști curioși să experimenteze condițiile extreme de viață.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/in-satul-in-care-apa-nu-ingheata-traiesc-900-de-oameni-cum-supravietuiesc-la-minus-71-de-grade-celsius-21098231",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/screenshot-2026-12-23-225716.png",
+    "data": "2026-12-23T21:12:21Z"
+  },
+  {
+    "titlu": "România pregătește un răspuns ferm la acuzațiile Rusiei",
+    "rezumat": "Președintele Nicușor Dan a declarat că serviciile secrete indică o intensificare a acțiunilor hibride rusești. Totuși, riscul unui conflict convențional cu un stat NATO rămâne redus.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/romania-pregateste-un-raspuns-la-onu-dupa-acuzatiile-rusiei-nicusor-dan-nu-ne-jucam-cu-dreptul-international",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/nicusor-dan.webp",
+    "data": "2026-12-23T21:12:21Z"
+  },
+  {
+    "titlu": "Remiză dramatică în derby-ul AEK - Olympiacos",
+    "rezumat": "AEK Atena a egalat în minutul 90+7, stabilind scorul de 1-1 în derby-ul cu Olympiacos. Mijlocașul Răzvan Marin a evoluat integralist pentru echipa sa în această partidă din campionatul Greciei.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/aek-a-marcat-in-minutul-907-ce-nota-a-primit-razvan-marin-dupa-derby-ul-cu-olympiacos-4677979",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyMyUyRjMxNDIxOTJfMzE0MjE5Ml9y/YXp2YW4tbWFyaW4ucG5nJnc9MTIwMCZo/PTYzMCZ6Yz0xJmhhc2g9NzEyMWZmMTM0NWRmYzQ5MTA5YzI5ZWMwNjczNmM5Yzg=.thumb.jpg",
+    "data": "2026-12-23T21:12:21Z"
+  },
+  {
     "titlu": "SpaceX explică restricțiile impuse sistemului Starlink în Ucraina",
     "rezumat": "Compania SpaceX a declarat că Forțele Aeriene americane au fost de acord cu limitările impuse asupra comunicațiilor dronelor ucrainene prin intermediul rețelei Starlink. Detaliile au fost furnizate în contextul unor anchete parlamentare din SUA.",
     "sursa": "Ars Technica",
@@ -6225,78 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.businessinsider.com/ex-microsoft-vp-buyout-offer-declined-next-steps-job-safety-2026-12",
     "imagine": "https://i.insider.com/6b2ab6c2f01f46e4f1d6da2e?width=1200&format=jpeg",
-    "data": "2026-12-23T10:02:11Z"
-  },
-  {
-    "titlu": "Patriarhia Română se opune educației sexuale obligatorii în școli",
-    "rezumat": "Patriarhia Română și-a exprimat îngrijorarea față de introducerea educației sexuale obligatorii prin modificarea Legilor educației. Instituția susține că pregătirea tofiilor pentru viața de familie revine în primul rând părinților.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/patriarhia-romana-isi-anunta-opozitia-fata-de-educatia-sexuala-obligatorie-in-scoli-si-si-exprima-profunda-ingrijorare-in-contextul-dezbaterilor-din-senat-pe-un-proiect-de-modificar",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2024/12/dreamstime_m_45771133-e1735075698663.jpg",
-    "data": "2026-12-23T10:02:11Z"
-  },
-  {
-    "titlu": "Statul va garanta plata salariilor în caz de insolvabilitate",
-    "rezumat": "Ministerul Muncii propune un mecanism prin care angajații își vor putea recupera salariile neplătite din cauza insolvabilității firmei. Aceasta este o premieră pentru Republica Moldova, menită să protejeze drepturile salariaților fără a mai aștepta finalizarea procedurilor juridice.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/statul-va-garanta-plata-salariilor-restante-in-cazul-insolvabilitatii-angajatorilor-anunta-ministerul-muncii-video---2774803.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/23/1798018394-df3370ea-8ba2-4572-9f37-46d7e322fd31.webp",
-    "data": "2026-12-23T10:02:11Z"
-  },
-  {
-    "titlu": "Exportul de deșeuri de plastic afectează țările în curs de dezvoltare",
-    "rezumat": "State precum Guatemala se confruntă cu volume uriașe de deșeuri de plastic pe care nu le pot gestiona eficient. Cu toate acestea, importul de deșeuri continuă să pună presiune pe infrastructura locală de reciclare.",
-    "sursa": "Inside Climate News",
-    "regiune": "INT",
-    "link": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise",
-    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/Guatemala-Plastic-Waste-0828.jpg",
-    "data": "2026-12-23T10:02:11Z"
-  },
-  {
-    "titlu": "Un nou tronson din Autostrada Moldovei se deschide circulației",
-    "rezumat": "Sectorul Bacău-Roman Sud, cu o lungime de peste 30 de kilometri, devine operativ miercuri, 23 decembrie. Astfel, șoferii vor putea circula în regim de autostradă pe o distanță neîntreruptă de 340 de kilometri, de la București până la Roman.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/autostrada-moldovei/deschidere-tronson-bacau-roman-sud-2055290",
-    "imagine": "https://s1.ziareromania.ro/?mmid=669de56b43a704a109",
-    "data": "2026-12-23T10:02:11Z"
-  },
-  {
-    "titlu": "Samsung lansează primul televizor QD-OLED de 83 de inch",
-    "rezumat": "Samsung Display va prezenta la CES un nou panou QD-OLED de 83 de inch, cel mai mare de până acum. Noile ecrane folosesc tehnologia „Nano Gap” pentru a reduce pierderile de lumină și a atinge o luminozitate maximă de 5.200 de niți.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/news/1061900/samsung-display-is-bringing-the-first-83-inch-qd-oled-to-ces",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Photo-3.-Samsung-Display_5200-nit-QD-OLED.jpg?quality=90&strip=all&crop=0%2C5.3783912422656%2C100%2C89.243217515469&w=1200",
-    "data": "2026-12-23T10:02:11Z"
-  },
-  {
-    "titlu": "Donald Trump transferă sediul Crucii Roșii către propria fundație",
-    "rezumat": "Liderul de la Casa Albă a vândut clădirea istorică a Crucii Roșii către propria fundație pentru 25 de milioane de dolari. Democrații critică dur tranzacția, în timp ce Casa Albă promite că imobilul va fi folosit pentru birouri și donat statului la finalul mandatului.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/16ddb8589cc548f3/donald-trump-vinde-sediul-istoric-al-crucii-rosii-catre-propria-fundatie-cu-25-000-000-de-dolari-democratii-acuza-un-furt.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261223101236/ea801936af9844493e50310d428287b27bd57bc06ccedf354c2ab794b97b20dd.png",
-    "data": "2026-12-23T10:02:11Z"
-  },
-  {
-    "titlu": "Scandal la AGEPI privind interesele externe în drepturile de autor",
-    "rezumat": "Agenția de Stat pentru Proprietatea Intelectuală din Republica Moldova este în mijlocul unui conflict legat de gestionarea drepturilor de autor. Conducerea interimară este acuzată că favorizează interese rusești în detrimentul organizațiilor naționale.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/scandal-la-agepi-directorul-natalia-mogol-acuzata-de-interese-rusesti-in-detrimentul-organizatiilor-nationale",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798019750038-ctqmwhsixj.jpg",
-    "data": "2026-12-23T10:02:11Z"
-  },
-  {
-    "titlu": "Negocierile pentru transferul dorit de Gigi Becali riscă să eșueze",
-    "rezumat": "Un jucător aflat pe lista de transferuri a FCSB ar putea ajunge la o altă echipă. Antrenorul actual a dezvăluit detalii despre discuțiile purtate cu mijlocașul curtat de patronul roș-albaștrilor.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-intern/gigi-becali-poate-sa-si-ia-adio-antrenorul-dezvaluie-discutia-avuta-cu-mijlocasul-dorit-de-patronul-fcsb.html",
-    "imagine": "https://www.sport.ro/img/2026/11/23/103639/gigi-becali.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
     "data": "2026-12-23T10:02:11Z"
   }
 ]
