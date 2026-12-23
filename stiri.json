@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Repere istorice de 23 decembrie în Moldova",
+    "rezumat": "Ziua de 23 decembrie marchează momente istorice importante, de la unificarea administrativă sub domnia lui Cuza până la instituirea statutului special pentru Găgăuzia.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/2ecd64b728ddb9e3/astazi-in-istorie-tranzistorul-prinde-viata-si-schimba-lumea-moderna.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261222221256/729cb8ec86a4a43c0ea79d1ebabe2405eb5b55b26176c6e3bb8d2adbb0abc1d3.jpg",
+    "data": "2026-12-23T07:02:09Z"
+  },
+  {
+    "titlu": "Hollywood-ul își ia rămas bun de la Clint Eastwood",
+    "rezumat": "Legendarul actor și regizor Clint Eastwood a încetat din viață la vârsta de 96 de ani. Vedete de talie mondială, precum Steven Spielberg și Arnold Schwarzenegger, i-au adus omagii emoționante artistului.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/23/steven-spielberg-morgan-freeman-and-arnold-schwarzenegger-lead-tributes-for-clint-eastwood",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/58/60/1200x675_cmsv2_950865b5-276c-5555-941d-8bd06169ed01-10045860.jpg",
+    "data": "2026-12-23T07:02:09Z"
+  },
+  {
+    "titlu": "Presiune la Inter Milano: Fanii cer demiterea lui Cristi Chivu",
+    "rezumat": "După înfrângerea cu 1-2 în fața echipei Lazio în Supercupa Italiei, suporterii lui Inter Milano solicită pe rețelele sociale plecarea antrenorului Cristi Chivu.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-extern/nu-poate-fi-antrenor-punct-italienii-cer-demiterea-lui-cristi-chivu-de-la-inter-a-venit-momentul.html",
+    "imagine": "https://www.sport.ro/img/2026/11/28/081232/chivuuuu-digi.png?fm=jpg&q=80&fit=crop&crop=1209%2C680%2C0%2C23&w=1280",
+    "data": "2026-12-23T07:02:09Z"
+  },
+  {
+    "titlu": "Doi bărbați, condamnați pentru fraudă cu acte de identitate",
+    "rezumat": "Doi indivizi din Chișinău au primit pedepse cu închisoarea după ce au folosit buletinul unei alte persoane pentru a obține un telefon mobil prin abonament, pe care nu aveau intenția să-l plătească.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/doi-barbati-din-chisinau-condamnati-la-inchisoare-dupa-ce-au-folosit-buletinul-altcuiva-pentru-a-obtine-un-telefon---2774775.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/23/1798008642-5a9aa157-df2c-4b5f-ac5e-839eea35e1e4.webp",
+    "data": "2026-12-23T07:02:09Z"
+  },
+  {
+    "titlu": "Noile teorii controversate ale fotbalistului Marcos Llorente",
+    "rezumat": "Fotbalistul Marcos Llorente a stârnit din nou controverse după ce a dezvăluit detalii neobișnuite despre stilul său de viață și obiceiurile zilnice, într-un interviu recent.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/fara-mese-dupa-apusul-soarelui-unde-electromagnetice-marcos-llorente-prezinta-noile-sale-teorii-1922403023002026120823078068",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23078068/1/llorente.jpg?width=640",
+    "data": "2026-12-23T07:02:09Z"
+  },
+  {
+    "titlu": "Tragedie la Chișinău: Un minor a murit după ce a căzut de pe un pod",
+    "rezumat": "Un adolescent de 14 ani a decedat după ce a căzut de la înălțimea unui pod dintr-o suburbie a sectorului Ciocana. Poliția a demarat o anchetă pentru a stabili circumstanțele exacte ale incidentului.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/un-minor-a-decedat-dupa-ce-ar-fi-cazut-de-pe-un-pod-politia-investigheaza-cazul",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798007124376-suejeob8y48.jfif",
+    "data": "2026-12-23T07:02:09Z"
+  },
+  {
+    "titlu": "Cod galben de ceață în București și jumătate din țară",
+    "rezumat": "Administrația Națională de Meteorologie a emis avertizări de tip nowcasting de ceață densă pentru București și localități din 29 de județe, valabile pentru intervalul imediat următor.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/meteo/cod-galben-de-ceata-in-bucuresti-si-29-de-judete-ce-zone-sunt-vizate-de-avertizarile-meteo-imediate-4091981",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIzJTJGMzE0MTIzNF8zMTQx/MjM0X0dldHR5SW1hZ2VzLTEyMzA0OTEy/NDcuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9NDZjNzM3NmQ3NDI0MjU0M2U5MDNiY2E1MzVjYzNkYjM=.thumb.jpg",
+    "data": "2026-12-23T07:02:09Z"
+  },
+  {
+    "titlu": "Superluna va lumina cerul de Ajunul Crăciunului în 2026",
+    "rezumat": "În 2026, fenomemul de Superlună va fi vizibil chiar în Ajunul Crăciunului, satelitul natural urmând să fie cu 16% mai strălucitor decât de obicei.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/superluna-anului-2026-va-rasari-in-ajunul-craciunului-va-fi-cu-16-mai-stralucitoare-decat-in-mod-obisnuit-21097492",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2021/05/Superluna.png",
+    "data": "2026-12-23T07:02:09Z"
+  },
+  {
+    "titlu": "Atac violent într-un tren pe ruta București-Chișinău",
+    "rezumat": "Un pasager a fost înjunghiat în zona gâtului într-un tren internațional, determinând oprirea de urgență a garniturii în gara Chitila. Victima a fost transportată la spital pentru îngrijiri medicale.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/calator-injunghiat-in-gat-in-trenul-2581257.html",
+    "imagine": "https://cdn.adh.reperio.news/image-6/6eaa9da5-9444-4f18-96b5-e6238426ee94/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0.02%252C1%252C0.694",
+    "data": "2026-12-23T07:02:09Z"
+  },
+  {
     "titlu": "Maia Sandu a acordat distincții de stat unor personalități remarcabile",
     "rezumat": "Președinta Republicii Moldova a oferit distincții de stat unor cetățeni remarcați în domenii precum educația, medicina și cultura. Printre cei decorați cu „Ordinul Republicii” se numără și ministrul Ala Nemerenco.",
     "sursa": "UNIMEDIA",
@@ -6217,86 +6298,5 @@
     "link": "https://www.jurnal.md/ro/news/68783edd1e04c89f/tragedie-la-iesirea-din-localitatea-albinita-un-barbat-de-29-de-ani-lovit-mortal-de-o-masina.html",
     "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026122215120/650af63d-2298-4ca8-8e3b-fdff22faf263.jpg",
     "data": "2026-12-22T13:12:13Z"
-  },
-  {
-    "titlu": "Novak Djokovic se desparte de antrenorul Viktor Troicki",
-    "rezumat": "Tenismenul sârb a încheiat colaborarea cu Viktor Troicki la finalul anului 2026. Djokovic lucrează deja la formarea unei noi echipe tehnice pentru sezonul competițional 2027.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/b12e48ba98ed1867/novak-djokovic-si-a-dat-afara-antrenorul-la-final-de-2026-nume-surpriza-pe-lista-sarbului-pentru-2027.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261222141252/f1f5c81a9ae1aa0f65ea70d0636254a61e88f68451b45e8e3b7aae31425be7aa.png",
-    "data": "2026-12-22T13:12:13Z"
-  },
-  {
-    "titlu": "MEC inaugurează un bloc de studii modernizat la Chișinău",
-    "rezumat": "Ministerul Educației și Cercetării a finalizat lucrările de modernizare la un nou bloc de studii. Facilitatea oferă 500 de locuri pentru elevi și studenți în cadrul infrastructurii educaționale locale.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/mec-transmite-chisinaului-un-bloc-de-studii-modernizat-cu-500-de-locuri",
-    "imagine": "https://www.ziarulnational.md/getimages/900x600x2/large/6b2a6b01f411f_3x5a2764.webp",
-    "data": "2026-12-22T13:12:13Z"
-  },
-  {
-    "titlu": "Constantin Popovici, din nou campion mondial la sărituri de la mare înălțime",
-    "rezumat": "Sportivul român s-a impus din nou în competițiile mondiale de sărituri de la înălțime. De pe platforma de 27 de metri, el plonjează în apă cu o viteză de aproximativ 90 km/h.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/cum-e-sa-sari-in-apa-de-la-27-de-metri-cu-90-kmh-in-3-secunde-dublul-campion-mond",
-    "imagine": "https://www.datocms-assets.com/43475/1797942314-constantin-popovici.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-22T13:02:18Z"
-  },
-  {
-    "titlu": "Românii reduc bugetul pentru cadouri și călătorii de sărbători din cauza prețurilor",
-    "rezumat": "Deși cei mai mulți români întâmpină sărbătorile cu optimism, peste jumătate dintre ei intenționează să cheltuiască mai puțin decât anul trecut. Creșterea prețurilor îi determină să taie din cheltuielile pentru cadouri și vacanțe.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/romanii-strang-cureaua-de-sarbatori-preturile-mai-mari-ii-determina-sa-reduca-cheltuielile-pentru-cadouri-si-calatorii.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/04/084254/shutterstock-oameni-pe-strada-unirii.jpg?fm=jpg&q=80&fit=crop&crop=6000%2C3375%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-22T13:02:18Z"
-  },
-  {
-    "titlu": "Atac ucrainean asupra unui pod strategic dintre Crimeea și Herson",
-    "rezumat": "Forțele armate ucrainene au lovit în cursul nopții un pod care leagă Peninsula Crimeea de regiunea Herson. Informația a fost confirmată de autoritățile locale instalate de Moscova.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/ucraina-a-atacat-un-pod-intre-crimeea-si-herson",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1797944031339-1lozdq94ox9.jpg",
-    "data": "2026-12-22T13:02:18Z"
-  },
-  {
-    "titlu": "Mii de gospodării din Republica Moldova, excluse de la compensații din cauza dobânzilor",
-    "rezumat": "Peste 14.000 de familii nu au primit ajutor la energie deoarece au încasat venituri din dobânzi de peste 4.000 de lei pe an. Criteriul a stârnit critici dure în rândul pensionarilor pe rețelele de socializare.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/peste-14-000-de-gospodarii-excluse-de-la-compensatiile-la-energie-pentru-ca-au-castigat-peste-4-000-de-lei-din-dobanda/33925778.html",
-    "imagine": "https://gdb.rferl.org/DE1A00B0-ACF1-41A2-B969-6B20F3A08B14.jpg",
-    "data": "2026-12-22T13:02:18Z"
-  },
-  {
-    "titlu": "Digi24, cea mai citită sursă media din România în noiembrie 2026",
-    "rezumat": "Postul Digi24 s-a clasat pe primul loc în topul celor mai citate instituții de presă din România. Clasamentul a fost stabilit în urma unei analize efectuate de compania mediaTRUST.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/digi24-cea-mai-citata-sursa-media-din-romania-in-luna-noiembrie-2026-4091271",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIyJTJGMzE0MDYxNV8zMTQw/NjE1X1BXTXlZamhrT1Rnd00yTTVOekF6/WlRnNU5tTmtZVFk0Tnpjek4yVmhZelps/X3RodW1iXy5qcGcmdz0xMjAwJmg9NjMw/JnpjPTEmaGFzaD1iYjU4YzBlY2ZjMjY4NjM2NjVhZGEwMjRiZjVlNDBmZQ==.thumb.jpg",
-    "data": "2026-12-22T13:02:18Z"
-  },
-  {
-    "titlu": "Parcursul remarcabil al unei tinere din Ștefan Vodă, laureată a Bursei Președintelui",
-    "rezumat": "Pasiunea pentru teatru din copilărie a ajutat-o pe Iana Ciolpan să obțină una dintre cele mai importante distincții pentru studenți. Tânăra studiază teatrologia și managementul teatral la AMTAP.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93225/de-la-scoala-de-arte-din-stefan-voda-la-bursa-presedintelui-parcursul-studentei-iana-ciolpan",
-    "imagine": "https://storage.moldova1.md/images/b43ba3af-98c7-43b0-8b7b-b228865a1873.jpg",
-    "data": "2026-12-22T13:02:18Z"
-  },
-  {
-    "titlu": "Digitalizarea listelor electorale din India generează controverse privind siguranța datelor",
-    "rezumat": "Algoritmii introduși pentru eficientizarea procesului electoral au șters din greșeală numeroși alegători din registre. Situația ridică semne de întrebare cu privire la încrederea cetățenilor în noile tehnologii.",
-    "sursa": "IEEE Spectrum",
-    "regiune": "INT",
-    "link": "https://spectrum.ieee.org/india-sir-voter-rolls-algorithms",
-    "imagine": "https://spectrum.ieee.org/media-library/image.jpg?id=68976422&width=1200&height=600&coordinates=0%2C281%2C0%2C282",
-    "data": "2026-12-22T13:02:18Z"
   }
 ]
