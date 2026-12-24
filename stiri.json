@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Sărbători de Crăciun sub amenințarea conflictelor în Orientul Mijlociu",
+    "rezumat": "Creștinii din Orientul Mijlociu au început celebrarea Crăciunului în timp ce în regiune au avut loc noi atacuri armate, afectând Gaza și Arabia Saudită. Tensiunile regionale umbresc atmosfera sărbătorilor.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/christians-gaza-saudi-arabia-houthi-yemen-b3108064.html",
+    "imagine": "https://static.independent.co.uk/2026/12/24/10/Israel_Palestinians_West_Bank_Christmas_988_4.jpg?width=1200&height=800&crop=1200:800",
+    "data": "2026-12-24T10:12:09Z"
+  },
+  {
+    "titlu": "Șofer de autobuz împușcat mortal după o urmărire dramatică în Singapore",
+    "rezumat": "Un șofer de autobuz în vârstă de 40 de ani a fost ucis de poliție în urma unei urmăriri de două ore pe autostradă. Bărbatul a lovit 45 de vehicule și a rănit 21 de persoane înainte de a fi oprit.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/impuscat-mortal-dupa-doua-ore-de-urmarire-un-sofer-de-autobuz-a-lovit-45-de-vehicule-in-singapore",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/cover-singapore.jpg",
+    "data": "2026-12-24T10:12:09Z"
+  },
+  {
+    "titlu": "Amintiri din fotbalul moldovenesc al anilor '90 cu Ruslan Screlea",
+    "rezumat": "Fostul jucător Ruslan Screlea își amintește de perioada sa la Zimbru Chișinău și Agro, povestind despre condițiile specifice din fotbalul anilor '90. Acesta a menționat că primele salarii erau uneori achitate în produse alcoolice.",
+    "sursa": "Moldfootball",
+    "regiune": "MD",
+    "link": "https://moldfootball.com/ru/news/ruslan-skrelia-o-zimbru-agro-i-pereezde",
+    "imagine": "https://moldfootball.com/upfiles/info_line/c18c0f6e5af3e61a355e6b8f5e11d38121821782.jpg",
+    "data": "2026-12-24T10:12:09Z"
+  },
+  {
+    "titlu": "Zelenski propune extinderea armistițiului cu Rusia până la 8 ianuarie",
+    "rezumat": "Președintele ucrainean Volodimir Zelenski cere prelungirea armistițiului actual până la Crăciunul pe stil vechi, marcat la 7 ianuarie. Uniunea Europeană susține de asemenea această inițiativă diplomatică.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/zelenski-propune-o-prelungire-a-armistitiului-pana-la-8-ianuarie-ue-cere-acelasi-lucru-intr-un-comunicat-1922405924002026121123085084",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23085084/1/zele-suparat.jpg?width=640",
+    "data": "2026-12-24T10:12:09Z"
+  },
+  {
+    "titlu": "Tehnologie americană descoperită în dronele militare folosite de Iran",
+    "rezumat": "Autoritățile din SUA au identificat cipuri fabricate de compania NVIDIA în interiorul unor drone iraniene. Acestea au fost utilizate în atacuri îndreptate împotriva bazelor americane din regiune.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/tehnologie-militara/tehnologie-americana-in-armamentul-statelor-sanctionate-cipuri-nvidia-descoperite-in-dronele-iraniene-19291976",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/drona-iran.jpg",
+    "data": "2026-12-24T10:12:09Z"
+  },
+  {
+    "titlu": "Fonduri de mediu redirecționate către școlile publice din North Carolina",
+    "rezumat": "Un acord legal a pus capăt unui conflict de trei ani privind destinația unor fonduri provenite de la producătorul de carne de porc Smithfield. Milioane de dolari destinați mediului vor ajunge astfel în școlile publice.",
+    "sursa": "Inside Climate News",
+    "regiune": "INT",
+    "link": "https://insideclimatenews.org/news/24122026/north-carolina-smithfield-agreement-settlement",
+    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/GettyImages-688007740.jpg",
+    "data": "2026-12-24T10:12:09Z"
+  },
+  {
+    "titlu": "Tesla instalează sute de baterii de stocare într-un port olandez",
+    "rezumat": "Compania Tesla montează 372 de unități Megapack în portul Vlissingen din Olanda. Proiectul evidențiază capacități uriașe de stocare a energiei la nivel european.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/tesla-instaleaza-372-de-baterii-intr-un-port-olandez-cat-ar-reprezenta-din-capacitatea-de-stocare-a-romaniei",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/tesla-megapack-mufasa-vlissingen-16x9-1.jpg",
+    "data": "2026-12-24T10:12:09Z"
+  },
+  {
+    "titlu": "Alexandru Maxim este la un pas să se despartă de Gaziantep",
+    "rezumat": "Mijlocașul român în vârstă de 36 de ani este aproape de plecarea de la Gaziantep din cauza problemelor financiare ale clubului. Situația sa a atras atenția celor de la FCSB și a finanțatorului Gigi Becali.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/alexandru-maxim-out-de-la-gaziantep-4678467",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDkl/MkYxNCUyRjI5NTc5MzdfMjk1NzkzN19w/cm9maW1lZGlhLTExMzQ2MTk1NTEuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/MmNlODExNjc2NzdlYjliYzQ2OWNmYTBiMTkxMzdmNWQ=.thumb.jpg",
+    "data": "2026-12-24T10:12:09Z"
+  },
+  {
+    "titlu": "Curierul unei grupări de escroci, condamnat la ani grei de închisoare",
+    "rezumat": "Un cetățean străin care a ridicat peste 500.000 de lei de la victimele unei escrocherii a fost condamnat la aproape șapte ani de detenție. El trebuie să plătească și o amendă substanțială, precum și despăgubiri.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/1babe0f7003dd9a9/a-preluat-peste-500-000-de-lei-de-la-doua-victime-inselate-de-o-grupare-de-escroci-tanar-condamnat-la-ani-grei-de-detentie.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261224111220/26740635-527e-41f9-9083-8caf4395b076.jpg",
+    "data": "2026-12-24T10:12:09Z"
+  },
+  {
+    "titlu": "Sute de pompieri și salvatori mobilizați pentru siguranța de Crăciun",
+    "rezumat": "Inspectoratul General pentru Situații de Urgență a mobilizat aproximativ 300 de salvatori și pompieri în perioada sărbătorilor. Măsura are rolul de a asigura intervenția rapidă și siguranța cetățenilor.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/craciun-in-siguranta-circa-300-de-salvatori-si-pompieri-vor-fi-la-datorie-de-sarbatori",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798106685695-m9fmes2g7uk.jpg",
+    "data": "2026-12-24T10:12:09Z"
+  },
+  {
+    "titlu": "Trafic aglomerat și măsuri speciale la granițele României de Crăciun",
+    "rezumat": "Poliția de Frontieră a implementat măsuri suplimentare pentru fluidizarea traficului la frontierele de nord și de est ale țării. Numărul călătorilor a crescut semnificativ odată cu debutul sărbătorilor de iarnă.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/stirile-zilei/aglomeratie-la-granitele-de-nord-si-est-de-craciun-ce-masuri-a-luat-politia-de-frontiera-la-albita-si-la-halmeu-23865249",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/barbat-urmarit-international-depistat-de-politistii-de-frontiera-la-granita-romaniei.jpg",
+    "data": "2026-12-24T10:12:09Z"
+  },
+  {
+    "titlu": "Un elev de 12 ani, rănit de o petardă în Ialoveni",
+    "rezumat": "Un elev din clasa a VI-a a fost rănit la ochi după ce o petardă a explodat în apropierea unui liceu din satul Bardar. Incidentul a avut loc pe un stadion local înaintea sărbătorilor.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/o-petarda-a-ranit-un-elev-de-12-ani-in-apropierea-unui-liceu-din-bardar/33927079.html",
+    "imagine": "https://gdb.rferl.org/ddc8621e-f43f-462b-f69c-08df5c40fe43_w1200_h630.jpeg",
+    "data": "2026-12-24T10:12:09Z"
+  },
+  {
     "titlu": "Maia Sandu îndeamnă cetățenii să ajute Ucraina de sărbători",
     "rezumat": "Președinta Republicii Moldova solicită solidaritate din partea populației pentru campania „Lumină și căldură pentru Ucraina”. Inițiativa vizează sprijinirea poporului ucrainean în perioada sărbătorilor de iarnă.",
     "sursa": "Moldova 1 (TRM)",
@@ -6190,113 +6298,5 @@
     "link": "https://www.euronews.com/2026/12/23/france-tightens-security-in-paris-ahead-of-christmas-and-new-year",
     "imagine": "https://images.euronews.com/articles/stories/10/04/65/12/1200x675_cmsv2_e0d31018-1121-5c30-9fd1-744639ac9cd5-10046512.jpg",
     "data": "2026-12-23T16:12:15Z"
-  },
-  {
-    "titlu": "România cumpără a doua navă de luptă și sisteme antidronă din Turcia",
-    "rezumat": "Statul român își consolidează dotările militare prin achiziția unei noi nave de război și a unor sisteme de apărare antiaeriană. Echipamentele sunt menite să contracareze amenințările reprezentate de drone.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/romania-cumpara-o-a-doua-nava-de-razboi-si-sisteme-2581424.html",
-    "imagine": "https://cdn.adh.reperio.news/image-7/724a52ed-d76c-4618-8bb8-c2d2f16c4759/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-23T16:12:15Z"
-  },
-  {
-    "titlu": "Premieră medicală: Un cimpanzeu a primit un stimulator cardiac",
-    "rezumat": "Roger, un cimpanzeu din Florida, a devenit prima primată care a beneficiat de un stimulator cardiac fără sonde. Procedura medicală inovatoare a fost un succes.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/stiinta/roger-un-cimpanzeu-in-varsta-de-35-de-ani-a-intrat-in-istorie-dupa-ce-a-devenit-primul-reprezentant-al-speciei-sale-care-a-primit-un-stimulator-cardiac-19291930",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/cimpanzeu-selfie-in-aer-liber.jpg",
-    "data": "2026-12-23T16:12:15Z"
-  },
-  {
-    "titlu": "Trafic restricționat pe podul de pe bulevardul Renașterii din Chișinău",
-    "rezumat": "Circulația va fi parțial suspendată pe timpul nopții, timp de două zile, pentru lucrări de mentenanță. Transportul public nu va fi afectat de aceste restricții rutiere.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/0f155a8c1a5e0b6f/trafic-restrictionat-pe-podul-de-pe-bulevardul-renasterii-nationale-din-chisinau-timp-de-doua-nopti.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026122317120/63c53109-7cb9-45dc-90f4-afd82c0b7e96.jpg",
-    "data": "2026-12-23T16:12:15Z"
-  },
-  {
-    "titlu": "LG lansează o interfață redesenată pentru televizoarele inteligente",
-    "rezumat": "Actualizarea webOS 27 introduce un meniu transparent, mai intuitiv și personalizat. Noile funcții includ recomandări pentru sport, jocuri și aplicații preferate.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1062092/lg-reveals-a-redesigned-homepage-for-2027-smart-tvs",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-23-at-10.49.56-AM.png?quality=90&strip=all&crop=0%2C1.9994192746377%2C100%2C96.001161450725&w=1200",
-    "data": "2026-12-23T16:12:15Z"
-  },
-  {
-    "titlu": "Îngrijorare în China după raportarea unor cazuri de MERS",
-    "rezumat": "Oamenii de știință încearcă să identifice sursa unor infecții cu virusul MERS, care au provocat un deces. Acestea sunt primele cazuri confirmate în țară în ultimul deceniu.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/cazurile-de-mers-din-china-starnesc-ingrijorari-oamenii-de-stiinta-nu-pot-identifica-sursa-infectarilor",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/china-2.jpg",
-    "data": "2026-12-23T16:12:15Z"
-  },
-  {
-    "titlu": "Iustin Doicaru se califică în Cupa Turciei cu o prestație remarcabilă",
-    "rezumat": "Tânărul fotbalist de 19 ani, supranumit „noul Hagi”, a avut o evoluție spectaculoasă în cel mai recent meci. Acesta a reușit să contribuie decisiv la calificarea echipei sale.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/6-goluri-calificare-pentru-noul-hagi-4677677",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDkl/MkYxNCUyRjI5NTc3MTZfMjk1NzcxNl9w/cm9maW1lZGlhLTExMzM5Mzc0OTUuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/ZGQ1YjljNzBmYjQxNTIyNWYwNGY1MTUzNTA2ZjI5OWE=.thumb.jpg",
-    "data": "2026-12-23T16:12:15Z"
-  },
-  {
-    "titlu": "Rapid vrea să se despartă în iarnă de un jucător dezamăgitor",
-    "rezumat": "Conducerea clubului Rapid intenționează să renunțe în pauza de iarnă la un fotbalist care a venit cu mari așteptări, dar nu a confirmat pe teren.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/a-costat-o-avere-iar-rapid-ii-arata-acum-usa-poate-pleca-inca-din-decembrie-n-a-confirmat.html",
-    "imagine": "https://www.sport.ro/img/2026/12/23/154915/timotej-jambor.jpg?fm=jpg&q=80&fit=crop&crop=3819%2C2149%2C0%2C90&w=1280",
-    "data": "2026-12-23T16:02:43Z"
-  },
-  {
-    "titlu": "Am testat pulovere similare de la Gap, Banana Republic și Old Navy",
-    "rezumat": "Am purtat timp de o zi pulovere de la trei branduri cunoscute și le-am evaluat în funcție de stil, preț și calitate.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/trying-turtleneck-sweaters-gap-old-navy-banana-republic-review-2026-12",
-    "imagine": "https://i.insider.com/6b29762df01f46e4f1d6d66a?width=1200&format=jpeg",
-    "data": "2026-12-23T16:02:43Z"
-  },
-  {
-    "titlu": "Două femei din Constanța, anchetate pentru credite obținute cu acte false",
-    "rezumat": "Două persoane din Constanța sunt suspectate că au contractat împrumuturi folosind semnături false, cauzând un prejudiciu de 525.000 de lei.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/justitie/constanta-imprumuturi-cu-semnaturi-false-prejudiciu-525000-lei-21098101",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/un-barbat-de-61-de-ani-retinut-de-politie-pentru-24-de-ore-dupa-ce-ar-fi-distrus-mai-multe-motociclete-in-sectorul-6-din-bucuresti-1053217-2.webp",
-    "data": "2026-12-23T16:02:43Z"
-  },
-  {
-    "titlu": "Replica acidă a Armeniei după amenințările venite de la Moscova",
-    "rezumat": "Un oficial armean a răspuns ironic amenințărilor lansate de un reprezentant al serviciilor secrete ruse pe fondul tensiunilor bilaterale.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/va-bombarda-rusia-erevanul-cu-rachete-kinjal-si-oresnik-raspunsul-curajos-al-armeniei-dupa-amenintarile-cu-razboiul-de-la-moscova-4092845",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwMiUyRjEyJTJGMjE4ODcyM18yMTg4/NzIzX2FybWVuaWEuanBnJnc9MTIwMCZo/PTYzMCZ6Yz0xJmhhc2g9ZDUyNjZmYmFjMmM3YmE5ZGQ5MDljYjg5ZjJjNWNiNWM=.thumb.jpg",
-    "data": "2026-12-23T16:02:43Z"
-  },
-  {
-    "titlu": "Orange Moldova lansează un spațiu dedicat tehnologiei Smart Home",
-    "rezumat": "Operatorul telecom le propune clienților să descopere soluții moderne pentru controlul locuinței direct de pe telefonul mobil.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/orange-moldova-te-invita-sa-explorezi-viitorul-casei-inteligente-intr-un-spatiu-dedicat-smart-home",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/Resize_SmartHome_1070x600.jpg",
-    "data": "2026-12-23T16:02:43Z"
-  },
-  {
-    "titlu": "Cum ar putea SUA să reglementeze inteligența artificială",
-    "rezumat": "Expertul Alondra Nelson discută despre provocările și măsurile pe care Statele Unite le iau în considerare pentru reglementarea domeniului AI.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401.jpg",
-    "data": "2026-12-23T16:02:43Z"
   }
 ]
