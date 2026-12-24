@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Aplicația de organizare Things se integrează cu ChatGPT și Claude",
+    "rezumat": "Utilizatorii pot folosi asistenții AI preferați pentru a crea sarcini, a organiza proiecte și a-și gestiona programul direct în aplicația Things.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+    "data": "2026-12-24T17:02:27Z"
+  },
+  {
+    "titlu": "Parc fotovoltaic nou în Dobrogea dezvoltat de austriecii de la Verbund",
+    "rezumat": "Compania austriacă Verbund a primit autorizația pentru un parc fotovoltaic de 60 MW lângă o centrală eoliană existentă. Noua unitate hibridă va beneficia și de stocare în baterii.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/centrala-electrica-hibrida-in-dobrogea-austriecii-de-la-verbund-au-luat-autorizatia-pentru-un-parc-fotovoltaic-de-60-mw-pe-care-il-pun-langa-cel-eolian-existent_1008139.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/07/vant-soare-2.jpg",
+    "data": "2026-12-24T17:02:27Z"
+  },
+  {
+    "titlu": "Ministrul Energiei a făcut anunțul privind facturile la gaze din 2027",
+    "rezumat": "Ministerul Energiei prelungește schema de sprijin pentru consumatori cu încă un an. Oficialii au explicat cum vor evolua facturile începând din luna aprilie 2027.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/energie/ce-se-intampla-cu-facturile-la-gaze-din-aprilie-2027-anuntul-ministrului-energiei-in-ajunul-craciunului-23865373",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/cristian-busoi-ministrul-energiei-imagine-de-arhiva-scaled-e1798130180826.jpg",
+    "data": "2026-12-24T17:02:27Z"
+  },
+  {
+    "titlu": "Mesajul de Crăciun al Majestății Sale Margareta pentru români",
+    "rezumat": "Custodele Coroanei a transmis că solidaritatea și implicarea pot vindeca diviziunile din societate. Mesajul a inclus referiri la problemele comunităților din țară și la românii din Diaspora.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/mesajul-de-craciun-al-majestatii-sale-margareta-2581661.html",
+    "imagine": "https://cdn.adh.reperio.news/image-0/037c0100-f857-439c-b34a-3f2a68866aa1/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0.058%252C0%252C0.871%252C1",
+    "data": "2026-12-24T17:02:27Z"
+  },
+  {
+    "titlu": "Doliu în familia antrenorului FC Argeș, Bogdan Andone",
+    "rezumat": "Tehnicianul Bogdan Andone trece prin momente dificile după pierderea tatălui său. Clubul FC Argeș a transmis un mesaj de susținere pentru antrenor.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/tragedie-in-familia-lui-bogdan-andone.html",
+    "imagine": "https://www.sport.ro/img/2026/04/05/051843/bogdan-andone-2.jpg?fm=jpg&q=80&fit=crop&crop=2078%2C1170%2C0%2C154&w=1280",
+    "data": "2026-12-24T17:02:27Z"
+  },
+  {
+    "titlu": "Poluarea aerului din Chișinău a depășit limitele admise",
+    "rezumat": "Nivelul particulelor în suspensie din aer a trecut peste pragul admis în Chișinău, în perioada 23-24 decembrie. Cea mai ridicată concentrație a fost înregistrată în noaptea de 24 decembrie.",
+    "sursa": "Diez.md",
+    "regiune": "MD",
+    "link": "https://diez.md/2026/12/24/aerul-din-chisinau-poluat-peste-limita-admisa-ce-valori-au-inregistrat-specialistii",
+    "imagine": "https://diez.md/wp-content/uploads/2022/12/moon-app-com-Nn8fCF0LV2M-unsplash.jpg",
+    "data": "2026-12-24T17:02:27Z"
+  },
+  {
+    "titlu": "Tatăl antrenorului Bogdan Andone s-a stins din viață",
+    "rezumat": "Reprezentanții clubului FC Argeș au anunțat joi decesul tatălui tehnicianului Bogdan Andone. Clubul și suporterii sunt alături de antrenor în această perioadă grea.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/tehnicianul-bogdan-andone-in-doliu-a-incetat-din-viata-tatal-sau-1922400624382026121823086056",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23086056/1/andone.jpg?width=640",
+    "data": "2026-12-24T17:02:27Z"
+  },
+  {
+    "titlu": "Republica Moldova depășește România la digitalizarea serviciilor publice",
+    "rezumat": "Ministrul Claudiu Năsui a remarcat că Republica Moldova stă mai bine decât România la anumite capitole ale digitalizării. Oficialul s-a arătat surprins plăcut de accesul facil al cetățenilor la serviciile publice.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93437/republica-moldova-inaintea-romaniei-la-unele-servicii-ce-l-a-surprins-pe-ministrul-claudiu-nasui-la-chisinau",
+    "imagine": "https://storage.moldova1.md/images/9fed8b3a-3b0a-453c-b7ce-22ad006833d6.jpg",
+    "data": "2026-12-24T17:02:27Z"
+  },
+  {
     "titlu": "SUA intenționează să construiască nave de război în Turcia",
     "rezumat": "Ministerul Apărării de la Ankara a anunțat că Statele Unite plănuiesc să construiască nave de război pe șantierele navale turcești. Această decizie marchează o nouă etapă în apropierea strategică dintre cei doi aliați din NATO.",
     "sursa": "Economica.net",
@@ -6226,77 +6298,5 @@
     "link": "https://www.euronews.ro/articole/pe-scurt-franta-sporeste-securitatea-la-paris-ue-pregateste-relansarea-relatiilor",
     "imagine": "https://www.datocms-assets.com/43475/1798091832-digest-poza-main-12.jpg?auto=format&fit=max&w=1200",
     "data": "2026-12-24T06:12:08Z"
-  },
-  {
-    "titlu": "Tradiții și obiceiuri de Crăciun în tradiția ortodoxă românească",
-    "rezumat": "Ajunul Crăciunului îmbină practicile religioase specifice calendarului ortodox cu tradițiile populare transmise din generație în generație. Sărbătoarea este marcată prin obiceiuri adânc înrădăcinate în cultura românească.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/magazin/ce-este-bine-sa-faci-in-ajunul-craciunului-2026-cum-recomanda-preotul-sa-intampini-sarbatoarea-nasterii-domnului-4092529",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIzJTJGMzE0MTcxOF8zMTQx/NzE4X0NlbGUtbWFpLWZydW1vYXNlLXRy/YWRpdGlpLXNpLW9iaWNlaXVyaS1yZXNw/ZWN0YXRlLXBlLTI0LWRlY2VtYnJpZV8t/U3Vyc2EtRm90by1HZXR5eS1JbWFnZXMu/anBnJnc9MTIwMCZoPTYzMCZ6Yz0xJmhh/c2g9YWIzNzk0OGM4NDgyMjZhNTYxZDg1ZmM1NTM5MzU5YmE=.thumb.jpg",
-    "data": "2026-12-24T06:02:24Z"
-  },
-  {
-    "titlu": "Poveștile a trei românce stabilite în Coreea de Sud, Anglia și Emirate",
-    "rezumat": "Maria Telescu își crește familia în Coreea de Sud cu gândul la o locuință în România. Între timp, Teodora Sava a cucerit publicul din Londra prin activitatea sa.",
-    "sursa": "Start-up.ro",
-    "regiune": "RO",
-    "link": "https://start-up.ro/intre-seul-londra-si-dubai-ce-inseamna-acasa-pentru-trei-romance-plecate-din-tara-romani-din-lume",
-    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39573/image-39573-760x400-00-65.jpg?v=1797421051",
-    "data": "2026-12-24T06:02:24Z"
-  },
-  {
-    "titlu": "Costurile transportatorilor moldoveni pentru standardele UE vor fi evaluate",
-    "rezumat": "Cheltuielile necesare alinierii transportatorilor din Republica Moldova la normele Uniunii Europene vor fi stabilite în urma consultărilor cu asociațiile de profil. Anunțul a fost făcut de vicepremierul Vladimir Bolea după finalizarea legislației specifice.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/costurile-alinierii-transportatorilor-din-r-moldova-la-normele-ue-vor-fi-evaluate-impreuna-cu-asociatiile-de-profil-afirma-vicepremierul-vladimir-bolea",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798091775801-luezycygeq.jpg",
-    "data": "2026-12-24T06:02:24Z"
-  },
-  {
-    "titlu": "Cum își poate proteja Europa industria de apărare împotriva sabotajului?",
-    "rezumat": "Un val de atacuri suspecte a scos în evidență vulnerabilitatea producătorilor europeni de armament. Guvernele și companiile caută soluții urgente pentru securizarea sectorului în contextul creșterii bugetelor militare.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/24/can-europe-shield-its-defence-industry-from-russian-sabotage",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/89/18/1200x675_cmsv2_b5f9fccf-eddb-5503-97c3-3e9f1733419c-10038918.jpg",
-    "data": "2026-12-24T06:02:24Z"
-  },
-  {
-    "titlu": "Cele mai performante console portabile de jocuri ale momentului",
-    "rezumat": "Piața dispozitivelor portabile pentru gaming oferă opțiuni variate, de la mini-sisteme puternice bazate pe Windows până la aparate dedicate emulării mobile.",
-    "sursa": "Engadget",
-    "regiune": "INT",
-    "link": "https://www.engadget.com/gaming/best-handheld-gaming-system-140018863.html",
-    "imagine": "https://www.engadget.com/engadget/best-handheld-gaming-system-140018863/334895b0-fe02-11f0-9c5d-7d55a45299a4.jpg",
-    "data": "2026-12-24T06:02:24Z"
-  },
-  {
-    "titlu": "Studiu privind valoarea științifică a dietelor personalizate pe bază de ADN",
-    "rezumat": "Cercetătorii avertizează că nutriția bazată pe ADN are nevoie de o bază științifică mult mai solidă. Cu toate acestea, specialiștii nu exclud utilitatea viitoare a acestor servicii în sistemul medical, dacă vor fi mai bine reglementate.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/24/study-questions-scientific-basis-of-dna-based-personalised-diet-plans",
-    "imagine": "https://images.euronews.com/articles/stories/10/01/92/78/1200x675_cmsv2_88c36b1e-1449-5b5b-9afd-514b803ebf77-10019278.jpg",
-    "data": "2026-12-24T06:02:24Z"
-  },
-  {
-    "titlu": "Strategia de transferuri pregătită de Daniel Pancu pentru Rapid",
-    "rezumat": "Tehnicianul Daniel Pancu a început deja planificarea campaniei de achiziții din perioada de iarnă pentru echipă. Conducerea clubului analizează opțiunile pentru întărirea lotului.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-intern/ce-transferuri-planuieste-daniel-pancu-la-rapid.html",
-    "imagine": "https://www.sport.ro/img/2026/06/01/061831/daniel-pancu-sport-pictures-01.jpg?fm=jpg&q=80&fit=crop&crop=5036%2C2832%2C0%2C420&w=1280",
-    "data": "2026-12-24T06:02:24Z"
-  },
-  {
-    "titlu": "Profesorii pensionari pot cumula pensia cu salariul și pe parcursul anului 2027",
-    "rezumat": "Guvernul a decis prelungirea acestei excepții legislative prin intermediul ordonanței trenuleț. Personalul didactic și contractual din învățământ va putea încasa simultan ambele venituri din fonduri publice.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/oficial-profesorii-pensionari-pot-cumula-pensia-cu-salariul-si-in-2027-guvernul-a-prelungit-exceptia-pana-la-31-decembrie-2027-prin-ordonanta-trenulet",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2023/09/dreamstime_m_52215829-e1739520570390.jpg",
-    "data": "2026-12-24T06:02:24Z"
   }
 ]
