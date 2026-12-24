@@ -1,5 +1,122 @@
 [
   {
+    "titlu": "Despre tehnologie și impactul ei la The Verge",
+    "rezumat": "Fondată în 2011, publicația oferă știri de ultimă oră, recenzii și investigații din lumea tehnologiei. Conținutul este disponibil pe site, în format video și sub formă de podcasturi.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/version-history-podcast",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/commodorePET_OO.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-24T07:22:17Z"
+  },
+  {
+    "titlu": "Evoluția averilor membrilor CSM după evaluarea Pre-Vetting",
+    "rezumat": "Membrii Consiliului Superior al Magistraturii au înregistrat salarii aproape duble după procesul de evaluare. De asemenea, aceștia raportează achiziționarea de apartamente noi și contractarea unor credite bancare substanțiale.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/24/cum-s-au-schimbat-averile-membrilor-csm-dupa-pre-vetting-salarii-aproape-duble-apartamente-noi-si-credite-de-milioane/314910",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F22%2F9e558271-a25d-42ce-8b9e-d1b0283cfe13_cristi39.webp&width=1200&height=630",
+    "data": "2026-12-24T07:22:17Z"
+  },
+  {
+    "titlu": "Asistență medicală de urgență asigurate în Capitală de Crăciun",
+    "rezumat": "Nouă spitale din București și Serviciul de Ambulanță vor asigura asistența medicală în perioada 25-27 decembrie. Măsura a fost anunțată oficial de Direcția de Sănătate Publică a Capitalei.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/noua-spitale-din-capitala-si-ambulanta-vor-asigura-asistenta-medicala-de-urgenta-in-perioada-25-27-decembrie_1007934.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/08/bucuresti-aviatiei_19743800.jpg",
+    "data": "2026-12-24T07:22:17Z"
+  },
+  {
+    "titlu": "Viitorul schimburilor comerciale în Sahel după tensiunile din ECOWAS",
+    "rezumat": "Statele din regiunea Sahel își mențin legăturile economice și de transport cu foștii parteneri din comunitatea ECOWAS. Rămâne de văzut dacă schimburile comerciale vor rezista actualelor diviziuni politice.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2025/12/AP25357451476873-1766555210.jpg?resize=1200%2C675",
+    "data": "2026-12-24T07:22:17Z"
+  },
+  {
+    "titlu": "Companie japoneză externalizează aproape toate sarcinile către inteligența artificială",
+    "rezumat": "Angajații unei firme din Japonia au voie să efectueze doar trei activități specifice, restul sarcinilor fiind preluate de AI. Cei care doresc să execute o sarcină personal trebuie să treacă printr-un proces strict de aprobare.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/japanese-firm-mandate-ai-do-work-employees-careers-automated-metareal-2026-12",
+    "imagine": "https://i.insider.com/6b2ca43a616bd8d572a45f84?width=1200&format=jpeg",
+    "data": "2026-12-24T07:22:17Z"
+  },
+  {
+    "titlu": "Noi reglementări pentru etichetarea cărnii de porc în magazine",
+    "rezumat": "Autoritățile române propun reguli actualizate pentru trasabilitatea și etichetarea cărnii de porc. Măsurile urmăresc informarea corectă a consumatorilor privind prospețimea produselor pe care le achiziționează.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/carnea-de-porc-va-avea-reguli-noi-de-etichetare-ce-informatii-vor-trebui-sa-apara-obligatoriu-pe-ambalaje.html",
+    "imagine": "https://stirileprotv.ro/img/2026/11/17/163519/carne-de-porc.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C561%2C0%2C63&watermark=og&w=1280",
+    "data": "2026-12-24T07:22:17Z"
+  },
+  {
+    "titlu": "Declarațiile lui Nicușor Dan privind unirea României cu Moldova",
+    "rezumat": "Nicușor Dan a afirmat că își dorește unirea României cu Republica Moldova. El a subliniat însă că un astfel de demers depinde exclusiv de voința cetățenilor moldoveni.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/politic/mesajul-lui-nicusor-dan-despre-posibilitatea-unirii-romaniei-cu-republica-moldova---2774881.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/24/1798095019-1a124ffa-d652-4065-b680-28f0514d30aa.webp",
+    "data": "2026-12-24T07:22:17Z"
+  },
+  {
+    "titlu": "Elev din Ialoveni rănit grav de explozia unei petarde",
+    "rezumat": "Un copil de 12 ani a fost rănit pe un stadion din apropierea școlii după ce i-a explodat o petardă în mână. Poliția trage un semnal de alarmă către părinți să le interzică minorilor utilizarea materialelor pirotehnice.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/27a46eab5943787a/un-elev-din-ialoveni-a-ajuns-la-spital-dupa-explozia-unei-petarde-avertismentul-politiei.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026122409128/4c86eaf2-dd9d-4c29-bbf9-6b35503f3437.jpg",
+    "data": "2026-12-24T07:22:17Z"
+  },
+  {
+    "titlu": "Stare de alertă instituită în Slobozia și localități din Ialomița",
+    "rezumat": "O zonă din județul Ialomița a intrat în stare de alertă pentru 30 de zile din cauza riscului de sistare a serviciilor de apă și canalizare. Măsura vizează municipiul Slobozia și patru comune învecinate.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/stare-de-alerta-declarata-pentru-30-de-zile-in-slobozia-si-patru-comune-din-ialomita-23865182",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/08/apa-robinet.jpg",
+    "data": "2026-12-24T07:22:17Z"
+  },
+  {
+    "titlu": "Noi obligații pentru comercianții care vând carne de porc",
+    "rezumat": "Ministerul Agriculturii introduce cerințe suplimentare privind afișarea datelor despre sacrificare și procesul de decongelare. Noile norme vin în sprijinul transparenței pe piața produselor din carne.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/ministerul-agriculturii-noi-reguli-comercianti-carne-de-porc-21098303",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/ministerul-agriculturii-vine-cu-noi-reguli-pentru-comerciantii-de-carne-de-porc-ce-informatii-vor-trebui-sa-afiseze.jpg",
+    "data": "2026-12-24T07:22:17Z"
+  },
+  {
+    "titlu": "Campionul Moto2 Manu Gonzalez va concura în MotoGP",
+    "rezumat": "Pilotul spaniol va face pasul spre clasa regină a motociclismului începând din 2027. El a semnat un acord oficial cu echipa americană Trackhouse.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/campionul-moto2-manu-gonzalez-se-alatura-echipei-de-motogp-trackhouse-1922401724522026120923083604",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23083604/1/manu-gonzalez-x.jpg?width=640",
+    "data": "2026-12-24T07:22:17Z"
+  },
+  {
+    "titlu": "Trafic aglomerat în punctele de frontieră în perioada sărbătorilor",
+    "rezumat": "Poliția de Frontieră lucrează la capacitate maximă din cauza fluxului mare de călători. Autoritățile au suplimentat personalul și deschis piste noi pentru a fluidiza traficul la granițe.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93404/aglomeratie-la-frontiera-de-sarbatori-punctele-de-trecere-in-care-risti-sa-ramai-blocat-mai-mult-timp",
+    "imagine": "https://storage.moldova1.md/images/41dff6d4-3ff4-4377-b856-7123215b820e.jpg",
+    "data": "2026-12-24T07:22:17Z"
+  },
+  {
+    "titlu": "Schimbări importante în noua listă a marilor contribuabili",
+    "rezumat": "Serviciul Fiscal de Stat a actualizat lista companiilor care dețin statutul de mari contribuabili în economie. Aproape o cincime dintre entitățile economice au fost înlocuite în urma noului exercițiu de selecție.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/schimb-de-garda-in-clubul-granzilor-economiei-111-companii-intra-in-noua-lista-a-fiscului-alte-111-nu-se-mai-regasesc",
+    "imagine": "https://bani.md/wp-content/uploads/2021/11/business-plan-scaled.jpg",
+    "data": "2026-12-24T07:22:17Z"
+  },
+  {
     "titlu": "Idei de mesaje personalizate pentru urările de Crăciun pe WhatsApp",
     "rezumat": "Sărbătorile aduc adesea distanța față de cei dragi, iar WhatsApp devine principalul instrument pentru mesaje. Acest articol oferă zeci de sugestii originale și sfaturi pentru a evita urările impersonale.",
     "sursa": "Euronews Green",
@@ -6181,122 +6298,5 @@
     "link": "https://moldova1.md/p/93362/parcursul-profesional-al-absolventilor-de-universitati-va-fi-monitorizat-timp-de-trei-ani-programele-de-studii-adaptate-la-cerintele-pietei-muncii",
     "imagine": "https://storage.moldova1.md/images/49058dd2-d6ce-41bb-9198-a92c3d10839c.jpg",
     "data": "2026-12-23T13:22:36Z"
-  },
-  {
-    "titlu": "Impactul imobiliar al extinderii A7 spre județul Neamț",
-    "rezumat": "Deschiderea noului tronson din Autostrada Moldovei până la Roman va impulsiona piața imobiliară locală. Îmbunătățirea infrastructurii rutiere va face ca terenurile și locuințele din zonă să devină mai valoroase.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/autostrada-moldovei-ajunge-la-roman-ce-terenuri-si-locuin-e-ar-putea-creste-in-valoare-odata-cu-extinderea-a7.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/14/153748/autostrada-moldovei-se-apropie-de-nordul-tarii.jpg?fm=jpg&q=80&fit=crop&crop=851%2C479%2C15%2C0&watermark=og&w=1280",
-    "data": "2026-12-23T13:22:36Z"
-  },
-  {
-    "titlu": "Aproape 360.000 de locuințe din Kiev, lăsate în întuneric de bombardamente",
-    "rezumat": "Un nou val de atacuri rusești a avariat infrastructura critică din capitala Ucrainei. În urma exploziilor, aproximativ 360.000 de gospodării au rămas fără energie electrică, președintele Zelenski denunțând o cruzime irațională.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/video-aproape-360-000-de-locuinte-din-kiev-fara-electricitate-dupa-bombardamentele-rusesti-zelenski-o-cruzime-irationala",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798031795804-q63inezzubj.jpg",
-    "data": "2026-12-23T13:22:36Z"
-  },
-  {
-    "titlu": "Reacție ironică la SNSPA privind bugetul alocat Educației pentru 2027",
-    "rezumat": "Un profesor de la SNSPA a criticat public declarațiile rectorului instituției referitoare la bugetul pentru educație și cercetare din 2027. Acesta a catalogat drept ironice evaluările care descriu finanțarea drept una generoasă.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/se-pare-ca-ceea-ce-unii-dintre-noi-ca-prostii-am-considerat-a-fi-un-buget-rusinos-alocat-educatiei-nu-e-asa-ci-dimpotriva-privit-de-pe-luna-poate-fi-citit-drept-unul-generos-p",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2025/11/Catalin-Stiuca-SNSPA.jpg",
-    "data": "2026-12-23T13:22:36Z"
-  },
-  {
-    "titlu": "Șansele AUR de a bloca la CCR bugetul de stat pe 2027",
-    "rezumat": "Partidul AUR intenționează să atace la Curtea Constituțională legea bugetului pe 2027, adoptată prin asumarea răspunderii Guvernului. Fostul ministru Tudorel Toader consideră însă puțin probabil ca acest demers să reușească blocarea bugetului.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/aur-vrea-sa-blocheze-bugetul-pe-2027-la-ccr-ce-spune-tudorel-toader-despre-sansele-demersului-4092571",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMyUyRjIzJTJGMjY0OTU4OF8yNjQ5/NTg4X2Njci1pbnF1YW0tZ2VvcmdlLWNh/bGluLmpwZyZ3PTEyMDAmaD02MzAmemM9/MSZoYXNoPTk4MmM2MzAyNDU0ZWNmNGZkNzY3YWVlNzAwYWRmNDkx.thumb.jpg",
-    "data": "2026-12-23T13:22:36Z"
-  },
-  {
-    "titlu": "Luca Niculescu ironizează criticile lui Ilie Bolojan privind bugetul pe 2027",
-    "rezumat": "Premierul Luca Niculescu a replicat sarcastic la adresa fostului premier Ilie Bolojan, după ce acesta a catalogat proiectul bugetului pentru 2027 drept unul mediocru.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/politic/luca-niculescu-raspuns-pentru-ilie-bolojan-dupa-ce-fostul-premier-a-descris-bugetul-pe-2027-drept-unul-mediocru-o-iau-aproape-ca-pe-un-compliment-23864798",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/8168429-mediafax_foto-alexandru_dobre-scaled.jpg",
-    "data": "2026-12-23T13:12:41Z"
-  },
-  {
-    "titlu": "Directorul Aeroportului Chișinău evită explicațiile privind o achiziție controversată",
-    "rezumat": "Sergiu Spoială a refuzat să comenteze o licitație de peste 900.000 de lei destinată serviciilor de igienizare a aeroportului. Oficialul a părăsit discuția cu jurnaliștii imediat ce a fost întrebat despre acest contract.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/o-intrebare-de-aproape-un-milion-de-lei-l-a-pus-pe-fuga-pe-directorul-aeroportului-chisinau",
-    "imagine": "https://bani.md/wp-content/uploads/2026/12/spoiala.jpg",
-    "data": "2026-12-23T13:12:41Z"
-  },
-  {
-    "titlu": "Schimbări în educație: Monitorizarea absolvenților și digitalizarea manualelor",
-    "rezumat": "Sistemul educațional din Republica Moldova trece prin reforme ce includ digitalizarea evaluării manualelor și o monitorizare pe termen lung a parcursului absolvenților.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/absolventii-vor-fi-monitorizati-timp-de-trei-ani-iar-evaluarea-manualelor-va-fi-digitalizata",
-    "imagine": "https://www.ziarulnational.md/getimages/720x900x2/large/6b2bbc7bb5da8_mec_4_5_2026_0.webp",
-    "data": "2026-12-23T13:12:41Z"
-  },
-  {
-    "titlu": "China pledează pentru diplomație în contextul tensiunilor din Marea Neagră",
-    "rezumat": "Beijingul cere soluții negociate pentru războiul din Ucraina și se declară dispus să colaboreze pentru protejarea lanțurilor de aprovizionare, după atacurile asupra navelor comerciale.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/china-cere-negocieri-care-sa-pastreze-comertul-in-contextul-tensiunilor-in-crestere-din-marea-neagra_1007715.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/07/nava-christina-b-marea-neagra-5465.jpg",
-    "data": "2026-12-23T13:12:41Z"
-  },
-  {
-    "titlu": "Generalul Nicolae Alexei, condus pe ultimul drum cu onoruri militare",
-    "rezumat": "Generalul Nicolae Alexei a fost înmormântat astăzi în satul său natal, Recea, în cadrul unei ceremonii oficiale organizate cu onoruri militare de către Ministerul de Interne.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/c6eab3c996032a85/video-ultimul-omagiu-pentru-nicolae-alexei-in-acorduri-de-fanfara-generalul-a-fost-condus-astazi-pe-ultimul-drum-cu-onoruri-militare.html",
-    "imagine": "https://media.unimedia.info/unimedia/2026122315124/883e7a056c2512925ad1362476b490d3b7a40b1ed487d7260e84e33f94a639b2.jpg",
-    "data": "2026-12-23T13:12:41Z"
-  },
-  {
-    "titlu": "Poliția a identificat tinerii care s-au urcat pe un tramvai în București",
-    "rezumat": "Autoritățile i-au depistat pe adolescenții care au escaladat un tramvai în sectorul 1 al Capitalei, după ce anterior au fost surprinși așteptând pe acoperișul stației.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/adolescentii-care-s-au-urcat-pe-un-tramvai-in-capitala-identificati-de-politisti-alti-doi-au-intrat-in-cabina-unui-metrou.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/21/170610/19pe_tramvai-t9017.webp?fm=jpg&q=80&fit=crop&crop=768%2C432%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-23T13:12:41Z"
-  },
-  {
-    "titlu": "Apple testează o interfață nouă pentru aplicația Photos",
-    "rezumat": "Gigantul tehnologic Apple pregătește o actualizare majoră pentru aplicația Photos, menită să îmbunătățească experiența utilizatorilor în gestionarea și accesarea galeriei media.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/aplicatii/video-apple-pregateste-o-schimbare-majora-pentru-aplicatia-photos-19291931",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/apple-photos.jpg",
-    "data": "2026-12-23T13:12:41Z"
-  },
-  {
-    "titlu": "Nicuşor Dan avertizează despre influențele externe asupra alegerilor",
-    "rezumat": "În cadrul unui interviu, Nicușor Dan a atras atenția asupra riscurilor de manipulare a scrutinului electoral din România de către actori statali externi.",
-    "sursa": "Antena 3 CNN",
-    "regiune": "RO",
-    "link": "https://www.antena3.ro/politica/interviu-eveniment-cu-presedintele-romaniei-la-sinteza-zilei-nicusor-dan-raspunde-la-cele-mai-importante-intrebari-despre-2027-815895.html",
-    "imagine": "https://www.antena3.ro/thumbs/amp/2026/12/23/interviu-eveniment-cu-presedintele-romaniei-la-sinteza-zilei-nicusor-dan-raspunde-la-cele-mai-importante-intrebari-despre-2027-1129447.webp",
-    "data": "2026-12-23T13:12:41Z"
-  },
-  {
-    "titlu": "Alertă aeriană în Marea Neagră: Avioane F-16, ridicate de la sol",
-    "rezumat": "MApN a activat protocoalele de siguranță după ce radarele au detectat o țintă suspectă lângă Insula Șerpilor. Două aeronave F-16 au fost trimise pentru monitorizarea zonei.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/alerta-de-drone-in-marea-neagra-in-apropiere-de-insula-serpilor-avioane-f-16-au-fost-ridicate-de-la-sol",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/10/drona.jpg",
-    "data": "2026-12-23T13:12:41Z"
   }
 ]
