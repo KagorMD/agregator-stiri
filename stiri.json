@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Descoperirea celor mai înalte știuli de arbori din Tasmania",
+    "rezumat": "Cele mai recente cercetări și știri din domeniul științei mediului aduc în prim-plan conservarea pădurilor seculare din Tasmania și uriașii lor arbori. Jurnaliștii de la Mongabay explorează îndeaproape ecosistemele fragile și eforturile depuse pentru protejarea acestor habitate unice.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22221217/sleeping-in-canopy.jpg",
+    "data": "2026-12-24T01:12:42Z"
+  },
+  {
+    "titlu": "Explozie devastatoare la o uzină chimică din China",
+    "rezumat": "O deflagrație puternică a afectat grav o fabrică de substanțe chimice din nordul Chinei, soldându-se cu cel puțin două decese. Peste 1.000 de localnici au fost evacuați de urgență din cauza pericolului iminent de noi explozii.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/externe/explozie-fabrica-chimica-china-doi-morti-23865125",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/captura-video-cctv-explozie-china.png",
+    "data": "2026-12-24T01:12:42Z"
+  },
+  {
     "titlu": "ONU are un secretar general interimar în premieră istorică",
     "rezumat": "Organizaţia Națiunilor Unite a numit-o pe Catherine Pollard în funcția de secretar general interimar. Decizia vine după ce Consiliul de Securitate nu a reușit să ajungă la un consens privind un nou lider, o situație rară în istoria organizației.",
     "sursa": "News.ro",
@@ -6279,24 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.euronews.ro/articole/sondaje-curs-si-avangarde-cum-vad-romanii-romania-la-finalul-unui-an-cu-crize-pol",
     "imagine": "https://www.datocms-assets.com/43475/1798021623-oleksandrpidvalnyi-christmas-6895856.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-23T10:52:38Z"
-  },
-  {
-    "titlu": "Amenzi uriașe pentru articole pirotehnice ilegale în perioada sărbătorilor",
-    "rezumat": "Autoritățile emit avertismente severe privind comercializarea și utilizarea ilegală a articolelor pirotehnice înainte de Crăciun și Reveljon. Nerespectarea legislației poate atrage amenzi de până la 550.000 de lei.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/avertisment-inainte-de-craciun-si-revelion-articolele-pirotehnice-aduc-amenzi-de-pana-la-550-000-de-lei-ce-va-fi-interzis-si-unde",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/e5fada587c9b924be3a44eb8397a04a6.webp",
-    "data": "2026-12-23T10:52:38Z"
-  },
-  {
-    "titlu": "Aproape 17% dintre deținătorii de carduri din Moldova au încredere în agenții AI",
-    "rezumat": "Un studiu Mastercard arată că plățile digitale și tehnologia NFC sunt tot mai popularizate în Republica Moldova. Aproape jumătate dintre utilizatori sunt dispuși să renunțe complet la cardul fizic.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/58346e5f434c9877/fiecare-al-saselea-detinator-de-card-din-moldova-este-gata-sa-incredinteze-cumparaturile-unui-agent-ai-studiu-mastercard.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261223121240/0ccd6814-2687-4a2c-a330-3c991f0c4e9d.png",
     "data": "2026-12-23T10:52:38Z"
   }
 ]
