@@ -1,5 +1,14 @@
 [
   {
+    "titlu": "SpaceX a restricționat accesul Ucrainei la Starlink din cauza dronelor",
+    "rezumat": "Compania SpaceX a limitat utilizarea serviciului Starlink de către armata ucraineană. Măsura a fost luată după ce Kievul ar fi folosit sistemul pentru operațiuni neautorizate extinse cu drone.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/articles/cxyvv777r1rdo",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+    "data": "2026-12-24T00:32:22Z"
+  },
+  {
     "titlu": "Negocierile climatice COP31 din Antalya s-au încheiat fără un acord final",
     "rezumat": "Conferința ONU pentru climă COP31, desfășurată în orașul turc Antalya, a eșuat în încercarea de a ajunge la un consens privind noul pact climatic. Discuțiile s-au blocat din cauza divergențelor legate de menționarea clară a obiectivelor de tranziție.",
     "sursa": "Carbon Brief",
@@ -6288,15 +6297,6 @@
     "regiune": "MD",
     "link": "https://unimedia.info/ro/news/1d196e691d36d80c/video-a-trecut-un-an-nu-avem-raspunsuri-elena-gritco-a-cerut-audierea-mai-sis-si-pg-pe-ancheta-in-cazul-contrabandei-cu-armament-de-la-albita-lilian-carp-ati-cam-intarziat.html",
     "imagine": "https://media.unimedia.info/unimedia/20261223121244/f53f6be81059d3fbc81d1d5ab1511a7d9d24bfa5c98fca9719c7235d3dc00875.jpg",
-    "data": "2026-12-23T10:52:38Z"
-  },
-  {
-    "titlu": "Elveția a plasat peste 70 de persoane în carantină din cauza pojarului",
-    "rezumat": "Mai multe zeci de persoane au fost carantinate în Elveția în urma unui focar de pojar. Specialiștii avertizează că scepticismul față de vaccinuri ar putea provoca revenirea bolii în țările dezvoltate.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/switzerland-basel-measles-outbreak-quarantine-b3107539.html",
-    "imagine": "https://static.independent.co.uk/2026/12/14/16/download..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
     "data": "2026-12-23T10:52:38Z"
   }
 ]
