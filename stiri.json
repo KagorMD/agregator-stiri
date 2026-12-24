@@ -1,5 +1,14 @@
 [
   {
+    "titlu": "Cererile de ajutor pentru atacuri cibernetice au crescut masiv",
+    "rezumat": "Compania Cloudflare raportează o creștere spectaculoasă, de 3.000%, a solicitărilor de asistență în securitate cibernetică. Explozia atacurilor este alimentată în ultima perioadă de utilizarea inteligenței artificiale.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12",
+    "imagine": "https://i.insider.com/6b2c4a8a0d57e526fdfce7e4?width=1200&format=jpeg",
+    "data": "2026-12-24T00:52:07Z"
+  },
+  {
     "titlu": "SpaceX a restricționat accesul Ucrainei la Starlink din cauza dronelor",
     "rezumat": "Compania SpaceX a limitat utilizarea serviciului Starlink de către armata ucraineană. Măsura a fost luată după ce Kievul ar fi folosit sistemul pentru operațiuni neautorizate extinse cu drone.",
     "sursa": "BBC News",
@@ -6288,15 +6297,6 @@
     "regiune": "RO",
     "link": "https://playtech.ro/2026/un-coronavirus-mortal-se-raspandeste-in-china-si-provoaca-ingrijorare-in-randul-medicilor",
     "imagine": "https://playtech.ro/wp-content/uploads/2026/12/un-nou-coronavirus.jpg",
-    "data": "2026-12-23T10:52:38Z"
-  },
-  {
-    "titlu": "Scandal politic la Chișinău privind contrabanda cu armament de la Albița",
-    "rezumat": "O deputată a cerut audierea urgentă a instituțiilor statului cu privire la ancheta armelor de la frontieră. Solicitarea a fost însă catalogată drept tardivă de către un alt parlamentar, dosarul fiind deja în instanță.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/1d196e691d36d80c/video-a-trecut-un-an-nu-avem-raspunsuri-elena-gritco-a-cerut-audierea-mai-sis-si-pg-pe-ancheta-in-cazul-contrabandei-cu-armament-de-la-albita-lilian-carp-ati-cam-intarziat.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261223121244/f53f6be81059d3fbc81d1d5ab1511a7d9d24bfa5c98fca9719c7235d3dc00875.jpg",
     "data": "2026-12-23T10:52:38Z"
   }
 ]
