@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Parcul Național Făgăraș: oportunitate economică sau teamă locală?",
+    "rezumat": "Proiectul noului parc național din Munții Făgăraș stârnește dezbateri aprinse. Pe de o parte sunt promise beneficii economice, pe de altă parte comunitățile locale își exprimă îngrijorarea.",
+    "sursa": "Green Report",
+    "regiune": "RO",
+    "link": "https://green-report.ro/parcul-national-fagaras-intre-promisiunea-prosperitatii-si-temerile-comunitatilor-locale",
+    "imagine": "https://green-report.ro/wp-content/uploads/2026/07/Dezbatere-Fagaras-Fest-ok.jpg",
+    "data": "2026-12-24T05:12:44Z"
+  },
+  {
+    "titlu": "Ada Solomon, la 37 de ani de la Revoluție: România este o țară divizată",
+    "rezumat": "Producătoarea de film Ada Solomon afirmă, la 37 de ani de la căderea comunismului, că România a devenit o țară dominată de ură și dezbinare. Ea amintește că fenomenul Piața Universității rămâne cel mai puternic moment de solidaritate postrevoluționară.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/cultura-media/37-ani-revolutie-producatoarea-ada-solomon-cel-puternic-moment-dupa-revolutie-mine-ramane-fenomenul-piata-universitatii-romania-azi-e-tara-vorba-calda-empatica-auzi-urlete-1922400524002026120723072183",
+    "imagine": "https://i0.1616.ro/media/2/2701/33658/23072183/1/premiile-ucin-2022-838.jpg?width=640",
+    "data": "2026-12-24T05:12:44Z"
+  },
+  {
+    "titlu": "Vreme închisă și mohorâtă în Ajunul Crăciunului în Republica Moldova",
+    "rezumat": "Meteorologii anunță o zi ploioasă și cu ceață pentru Ajunul Crăciunului. Vremea este neobișnuit de blândă pentru această perioadă a anului.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/31ee39cbdc7b78ea/zi-umeda-si-mohorata-meteorologii-anunta-ceata-burnita-si-ploi-slabe-in-ajun-de-craciun.html",
+    "imagine": "https://media.unimedia.info/unimedia/20230724190740/303e7bc2b1f7d0b883fb1a20565ad2f07d615f546709600a9bee29b5ecd0cd12.jpg",
+    "data": "2026-12-24T05:12:44Z"
+  },
+  {
+    "titlu": "Campanie civică în SUA pentru candidatura lui Jon Stewart la președinție",
+    "rezumat": "Un grup de activiști americani dorește ca renumitul prezentator TV Jon Stewart să candideze la alegerile prezidențiale din 2028. Inițiativa face parte dintr-o mișcare civică menită să aducă o nouă dinamică pe scena politică.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/sua/jon-stewart-intre-satira-si-politica-cum-incearca-o-miscare-civica-sa-l-transforme-din-vedeta-tv-in-candidat-la-presedintie-4078465",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE0JTJGMzEyNTUxMl8zMTI1/NTEyX3Byb2ZpbWVkaWEtMTEzMjcyODI3/Ni5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1kM2FmYTU2OTgwNmVlNTZkZDJhMTVhNWM4ODJjMGQ4Zg==.thumb.jpg",
+    "data": "2026-12-24T05:12:44Z"
+  },
+  {
+    "titlu": "Cursul valutar BNM pentru 24 decembrie 2026",
+    "rezumat": "Banca Națională a Moldovei a stabilit un curs de 20,08 lei pentru un euro și 18,80 lei pentru un dolar american. Leul românesc este cotat la 3,75 lei.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/curs-valutar-24-decembrie-2026-cat-valoreaza-un-euro-si-un-dolar",
+    "imagine": "https://realitatea.md/wp-content/uploads/2024/11/dolari-mita.jpg",
+    "data": "2026-12-24T05:12:44Z"
+  },
+  {
+    "titlu": "Volodimir Zelenski amenință cu represalii în cazul încălcării armistițiului",
+    "rezumat": "Președintele ucrainean avertizează că armata va riposta ferm dacă Rusia va încălca armistițiul de Crăciun. Avertismentul vine în contextul tensiunilor continue de pe front.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/zelenski-avertizeaza-ca-ucraina-va-riposta-daca-rusia-incalca-armistitiul-de-craciun",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x674x2/large/6b2c9b6b211af_zele-suparat.webp",
+    "data": "2026-12-24T05:12:44Z"
+  },
+  {
     "titlu": "SpaceX confirmă limitarea rețelei Starlink în Ucraina din cauza dronelor",
     "rezumat": "Compania SpaceX a recunoscut că a limitat accesul Ucrainei la internetul Starlink în octombrie, invocând utilizarea neautorizată a tehnologiei pentru coordonarea dronelor.",
     "sursa": "News.ro",
@@ -6243,60 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.euronews.com/2026/12/23/the-art-of-protesting-how-placards-became-the-symbol-of-frances-student-movement",
     "imagine": "https://images.euronews.com/articles/stories/10/04/07/57/1200x675_cmsv2_581063b8-21b4-5508-8c9c-81637a8346f0-10040757.jpg",
-    "data": "2026-12-23T11:32:30Z"
-  },
-  {
-    "titlu": "România, codașă în UE la abandonul școlar",
-    "rezumat": "Rata abandonului școlar rămâne critică, în special în zonele rurale, situând România pe ultimul loc în Uniunea Europeană. Experții subliniază nevoia urgentă de investiții în educație.",
-    "sursa": "Context.ro",
-    "regiune": "RO",
-    "link": "https://context.ro/abandonul-scolar-in-romania-pentru-a-vedea-societatea-noastra-peste-20-de-ani-trebuie-sa-ne-uitam-la-cum-investim-in-educatie-acum-p",
-    "imagine": "https://context.ro/wp-content/uploads/2026/12/pexels-boom-12716111.jpg",
-    "data": "2026-12-23T11:32:30Z"
-  },
-  {
-    "titlu": "BNM înăsprește supravegherea securității informatice în sistemul bancar",
-    "rezumat": "Banca Națională a Moldovei impune măsuri stricte pentru protejarea datelor clienților. Decizia vizează consolidarea sistemelor informatice bancare la standarde internaționale.",
-    "sursa": "Mold-Street",
-    "regiune": "MD",
-    "link": "https://www.mold-street.com/noutate/banca-nationala-intensifica-monitorizarea-masurilor-de-securitate-informatica-in-sectorul-bancar",
-    "imagine": "https://www.mold-street.com/storage/news_img/2022/01/24/news0_mediu.jpg",
-    "data": "2026-12-23T11:32:30Z"
-  },
-  {
-    "titlu": "Noutăți pe Netflix în ianuarie 2027: seriale și producții de top",
-    "rezumat": "Platforma Netflix începe anul 2027 cu o listă bogată de premiere. Printre titlurile așteptate se numără continuări de succes și blockbustere cu actori de renume.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/ce-apare-pe-netflix-in-ianuarie-2027-lista-filmelor-si-serialelor-noi-de-la-3-body-problem-la-thrillerul-cu-denzel-washington-si-robert-pattinson",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/07/Recomandari-Netflix.jpg",
-    "data": "2026-12-23T11:32:30Z"
-  },
-  {
-    "titlu": "Românii sunt tot mai sceptici față de democrația locală, dar susțin UE",
-    "rezumat": "Încrederea în Uniunea Europeană a crescut în România, însă inflația și nemulțumirea față de politica internă rămân principalele preocupări. Peste jumătate din cetățeni sunt critici la adresa democrației.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/incredere-romani-ue/crestere-eurobarometru-nemultumire-democratie-2055300",
-    "imagine": "https://s2.ziareromania.ro/?mmid=6b5e956b11ea8beda4",
-    "data": "2026-12-23T11:32:30Z"
-  },
-  {
-    "titlu": "Atracții turistice europene emblematice care se închid în 2027",
-    "rezumat": "Mai multe obiective turistice celebre, precum Biblioteca din Dublin sau sera Kew Gardens din Londra, vor fi închise publicului pe termen nelimitat pentru renovări.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/23/last-chance-these-top-european-attractions-are-set-to-close-for-renovations-in-2027",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/61/80/1200x675_cmsv2_2369dcca-305f-5537-80e2-d69ddb0a0d08-10046180.jpg",
-    "data": "2026-12-23T11:32:30Z"
-  },
-  {
-    "titlu": "Fost jurnalist Radio Europa Liberă, condamnat în Rusia pentru trădare",
-    "rezumat": "Un fost reporter a primit o pedeapsă de 13 ani de închisoare. Acesta a fost acuzat de trădare în favoarea Ucrainei de către autoritățile ruse.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/rusia-condamna-un-fost-jurnalist-de-la-radio-europa-libera-la-13-ani-de-inchisoar",
-    "imagine": "https://www.datocms-assets.com/43475/1797615261-o-inchisoare-din-bruxelles.jpg?auto=format&fit=max&w=1200",
     "data": "2026-12-23T11:32:30Z"
   }
 ]
