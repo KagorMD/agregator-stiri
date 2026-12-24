@@ -1,20 +1,110 @@
 [
   {
+    "titlu": "Andi Moisescu, blocat în parcarea unui mall din Capitală",
+    "rezumat": "Prezentatorul PRO TV s-a arătat nemulțumit de organizarea unui centru comercial din București, după ce a rămas blocat în parcare timp de o oră în Ajunul Crăciunului.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/andi-moisescu-blocat-in-parcarea-mallului-promenada-in-ajunul-craciunului-21098872",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/moisescu-jpg-1.jpeg",
+    "data": "2026-12-24T17:32:07Z"
+  },
+  {
+    "titlu": "Colectarea gunoiului în Chișinău de Crăciun",
+    "rezumat": "Regia „Autosalubritate” anunță că deșeurile din Capitală vor fi ridicate conform programului obișnuit în ziua de Crăciun. Aproximativ 120 de angajați și 45 de autospeciale vor fi mobilizate pe teren.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/in-ziua-de-craciun-deseurile-din-capitala-vor-fi-colectate-conform-graficului-obisnuit",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798132890667-95vy9pzbwwc.jpg",
+    "data": "2026-12-24T17:32:07Z"
+  },
+  {
+    "titlu": "Program special la ANTA pentru autorizațiile CEMT",
+    "rezumat": "Agenția Națională Transport Auto va activa sâmbătă, 26 decembrie, pentru a procesa cererile transportatorilor. Ghișeul va fi deschis între orele 09:00 și 17:00.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/program-special-la-anta-in-data-de-26-decembrie-transportatorii-vor-putea-ridica-autorizatiile-cemt",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/autorizatii.jpg",
+    "data": "2026-12-24T17:32:07Z"
+  },
+  {
+    "titlu": "Tradiții și obiceiuri de Crăciun în satul Breb",
+    "rezumat": "Localitatea maramureșeană Breb păstrează vie atmosfera sărbătorilor de iarnă autentice. Turiștii pot descoperi aici colindători, obiceiuri străvechi și un stil de viață neschimbat de timp.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/la-tara-se-traieste-altfel-craciunul-sarbatori-autentice-in-breb-cu-obiceiuri-stravechi-colindatori-si-traditii.html",
+    "imagine": "https://stirileprotv.ro/img/2025/12/26/220000/62602047.jpg?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-24T17:32:07Z"
+  },
+  {
+    "titlu": "Rusia amenință Lituania după închiderea frontierei",
+    "rezumat": "Moscova a reacționat la decizia autorităților lituaniene de a închide granița. Kremlinul a promis măsuri de răspuns cu caracter politic, diplomatic și militar.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/rusia-ameninta-lituania-cu-masuri-militare-si-diplomatice-dupa-inchiderea-frontierei",
+    "imagine": "https://www.datocms-assets.com/43475/1798132807-profimedia-1156881168.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-24T17:32:07Z"
+  },
+  {
+    "titlu": "Chișinăul cere perioade de tranziție la normele UE",
+    "rezumat": "Republica Moldova solicită Uniunii Europene un termen de până la zece ani pentru adaptarea agriculturii. Sunt vizate regulile din sectorul vitivinicol, subvențiile și normele de siguranță alimentară.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93454/r-moldova-cere-timp-pentru-adaptarea-agriculturii-la-normele-ue-masuri-tranzitorii-negociate-cu-bruxelles-ul",
+    "imagine": "https://storage.moldova1.md/images/55fc44fd-0a33-408e-bf5b-e43bafdf204b.jpg",
+    "data": "2026-12-24T17:32:07Z"
+  },
+  {
+    "titlu": "Tentativă bizară de jaf la Lipcani cu un pistol de jucărie",
+    "rezumat": "O femeie de 38 de ani a amenințat un casier de la o casă de schimb valutar folosind o armă de jucărie. Suspecta pretindea că ar fi angajată a Serviciului de Informații și Securitate.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/84629ef6eada68fa/video-tentativa-de-jaf-de-la-lipcani-momentul-in-care-presupusa-ofitera-sis-scoate-pistolul-de-jucarie-si-ameninta-casierul-de-la-un-curs-valutar.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261224191220/2eeff4d16bcd524a3e9bfc305d8c441fa7fb91c0da6221aea93471f5ba5c6694.jpg",
+    "data": "2026-12-24T17:32:07Z"
+  },
+  {
+    "titlu": "Javier Milei mizează pe sprijinul lui Donald Trump",
+    "rezumat": "Președintele Argentinei susține că liderul de la Casa Albă va ajuta țara sa să preia controlul asupra Insulelor Falkland. Liderul de la Buenos Aires a catalogat Regatul Unit drept o națiune slăbită.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/anunt-neasteptat-facut-de-excentricul-javier-milei-presedintele-argentian-spune-ca-donald-trump-va-ajuta-tara-sa-sa-preia-insulele-falkland-de-la-marea-britanie_1008141.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/02/milei-javier-milei-argentina-54657.webp",
+    "data": "2026-12-24T17:32:07Z"
+  },
+  {
+    "titlu": "Colinde și mesaje de sărbători de la MAI",
+    "rezumat": "Angajații structurilor de forță au adus spiritul Crăciunului în centrul Chișinăului. Orchestra Ministerului Afacerilor Interne și Poliția de Frontieră au interpretat colinde tradiționale.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/pace-lumina-si-bucurii-alaturi-de-cei-dragi-colinde-si-felicitari-de-craciun-din-partea-mai-si-politiei-de-frontiera-video---2774953.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/24/1798132980-99788654-66b7-4715-9c08-de44e8764c9b.webp",
+    "data": "2026-12-24T17:32:07Z"
+  },
+  {
+    "titlu": "Lucrări istorice de restaurare în Peștera Nașterii Domnului",
+    "rezumat": "Peștera din Betleem, locul unde se consideră că a început povestea Crăciunului, trece printr-un amplu proces de renovare. Este prima intervenție de acest fel din ultimii 600 de ani.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/magazin/pestera-unde-ar-fi-inceput-povestea-craciunului-trece-prin-lucrari-de-restaurare-pentru-prima-data-in-600-de-ani-un-moment-istoric-4093981",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI0JTJGMzE0Mjc0MV8zMTQy/NzQxX2dyb3RhLUJldGxlZW0uanBnJnc9/MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9YWQw/MjkyMmFlOWJhYTMzNTQ2OGYwNTA0YzI3MWZhNDk=.thumb.jpg",
+    "data": "2026-12-24T17:32:07Z"
+  },
+  {
+    "titlu": "Microsoft a dezvăluit discuții dintre hackeri și agenți AI",
+    "rezumat": "Compania Microsoft a recuperat o serie de conversații purtate între atacatori cibernetici și agenți bazați pe inteligență artificială. Acestea au avut loc în timpul unor atacuri informatice recente.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/ai-agents-hackers-conversations-cyberattacks-microsoft-2026-12",
+    "imagine": "https://i.insider.com/6b2d3c750d57e526fdfce9dd?width=1200&format=jpeg",
+    "data": "2026-12-24T17:32:07Z"
+  },
+  {
     "titlu": "Betleemul sărbătorește Crăciunul în Cisiordania, marcat de absența turiștilor",
     "rezumat": "Cercetașii creștini au defilat în Ajunul Crăciunului în Piața Ieslei din Betleem, un oraș ocolit de turiști din cauza conflictelor din Orientul Mijlociu. Comunitatea locală speră la zile mai bune după ani de război.",
     "sursa": "News.ro",
     "regiune": "RO",
     "link": "https://www.news.ro/externe/betleemul-sarbatoreste-craciunul-cu-sperana-unor-zile-mai-bune-dupa-ani-de-razboii-in-o-mijlociu-1922400024462026121923086163",
     "imagine": "https://i0.1616.ro/media/2/2701/33639/23086163/1/betleem-fanfara-fr24.jpg?width=640",
-    "data": "2026-12-24T17:22:14Z"
-  },
-  {
-    "titlu": "Azerbaidjanul își propune o creștere de 40% a energiei verzi până în 2030",
-    "rezumat": "Azerbaidjanul țintește o majorare de 40% a ponderii energiei electrice verzi până în 2030. Totodată, autoritățile urmăresc extinderea parteneriatelor cu Uniunea Europeană, Statele Unite și statele din regiune.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/24/azerbaijan-targets-40-green-electricity-rise-by-2030-pursuing-giant-project",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/76/34/1200x675_cmsv2_df0b090b-1dd2-58e0-aab2-b59fc69bd90e-10047634.jpg",
     "data": "2026-12-24T17:22:14Z"
   },
   {
@@ -6208,95 +6298,5 @@
     "link": "https://tv8.md/2026/12/24/o-petarda-i-a-explodat-in-mana-un-copil-de-12-ani-la-spital-dupa-o-serata-la-un-liceu-din-ialoveni/315038",
     "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F24%2F3f0aeb7a-9772-4a47-ba8f-c2939e7daba1_Emilia-2026-12-24T082816.057.webp&width=1200&height=630",
     "data": "2026-12-24T06:32:18Z"
-  },
-  {
-    "titlu": "Incident grav cu o petardă la un liceu din Ialoveni",
-    "rezumat": "Un elev de 12 ani a fost rănit la față și la mâini după ce o petardă a explodat în preajma sa. Copilul s-ar fi apropiat de un dispozitiv care nu s-a declanșat inițial, pe stadionul liceului unde participa la o serată.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/8bd007613986b811/incident-grav-la-o-serata-organizata-intr-un-liceu-din-ialoveni-un-copil-de-12-ani-ranit-la-fata-dupa-ce-o-petarda-i-a-explodat-in-mana-pe-stadionul-institutiei.html",
-    "imagine": "https://media.unimedia.info/unimedia/20231229151216/1180b4977c9191ff1345bdcc396c61bc78da3a3cbac0c97749cb999423b61176.jpg",
-    "data": "2026-12-24T06:32:18Z"
-  },
-  {
-    "titlu": "Platformă online pentru găsirea locului de muncă ideal",
-    "rezumat": "Serviciul de recrutare ajută candidații să își găsească rolul profesional potrivit pe piața muncii. Platforma oferă opțiuni variate de căutare pentru diverse domenii de activitate.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/bi-job-scout",
-    "imagine": "https://www.businessinsider.com/public/assets/bi-job-scout/og-image.png",
-    "data": "2026-12-24T06:32:18Z"
-  },
-  {
-    "titlu": "Elev rănit după ce o petardă i-a explodat în mână",
-    "rezumat": "Un băiat de 12 ani a ajuns la spital în urma unui accident produs la un liceu din raionul Ialoveni. Incidentul s-a petrecut în timpul unei activități festive organizate de instituția de învățământ.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/incident-grav-la-un-liceu-din-ialoveni-un-copil-a-ajuns-la-spital-dupa-ce-o-petarda-i-a-explodat-in-mana---2774875.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/24/1798092695-d107ad60-52fa-4b23-8823-d34e3c257317.webp",
-    "data": "2026-12-24T06:32:18Z"
-  },
-  {
-    "titlu": "Creștere a anunțurilor de angajare sezoniere în Marea Britanie",
-    "rezumat": "Numărul locurilor de muncă sezoniere a crescut temporar în Marea Britanie înainte de sărbători. Angajatorii din întreaga Europă recrutează personal suplimentar pentru a face față cererii din perioada festivă.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/24/christmas-jobs-why-did-uk-ads-jump-and-is-europe-hiring-too",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/97/14/1200x675_cmsv2_4ffda1db-a841-58b3-963e-ff1b8ee3096d-10039714.jpg",
-    "data": "2026-12-24T06:32:18Z"
-  },
-  {
-    "titlu": "Trageri speciale Loto de Crăciun cu reporturi mari",
-    "rezumat": "Loteria Română organizează joi Tragerile Speciale Loto de Crăciun, punând în joc un report de peste 1,15 milioane de euro la Loto 6/49. Fondul de câștiguri pentru primele categorii a fost suplimentat la mai multe jocuri.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/trageri-speciale-loto-de-craciun-report-de-peste-2581511.html",
-    "imagine": "https://cdn.adh.reperio.news/image-2/2e7620fd-e99c-4ea7-82cf-cf86939299ec/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-24T06:32:18Z"
-  },
-  {
-    "titlu": "STB anunță programul de transport pentru sărbătorile de iarnă",
-    "rezumat": "Societatea de Transport București va asigura circulația mijloacelor de transport în comun după un program special. Noile orare vor fi aplicate pentru autobuze, tramvaie și troleibuze în perioada 25 decembrie – 10 ianuarie.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/stb-anunta-programul-de-craciun-si-revelion-2026-2027-cum-vor-circula-autobuzele",
-    "imagine": "https://www.datocms-assets.com/43475/1787064283-stb-autobuz-troleu.jpeg?auto=format&fit=max&w=1200",
-    "data": "2026-12-24T06:32:18Z"
-  },
-  {
-    "titlu": "Ediții speciale de Crăciun și programe festive la Kanal D",
-    "rezumat": "Postul TV pregătește pentru telespectatori ediții speciale ale emisiunilor cunoscute și reportaje tematice de sărbători. La finalul anului, publicul se va putea bucura și de un concert extraordinar susținut de Damian Drăghici & Brothers.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/cultura-media/casa-iubirii-asta-i-romania-follow-us-editii-speciale-de-craciun-la-kanal-d-1922400024002026120823080623",
-    "imagine": "https://i0.1616.ro/media/2/2701/33658/23080623/1/concert-damian-draghici-brothers-kanal-d.jpg?width=640",
-    "data": "2026-12-24T06:32:18Z"
-  },
-  {
-    "titlu": "Suplimentarea fondului de câștiguri la tragerile loto de Crăciun",
-    "rezumat": "Loteria Română suplimentează fondul de câștiguri pentru tragerile speciale organizate de Crăciun. Măsura vizează primele categorii ale jocurilor Loto 6/49, Joker și Loto 5/40.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/fondul-de-castiguri-a-fost-suplimentat-joi-la-tragerile-speciale-loto-de-craciun-ce-premii-pot-castiga-romanii.html",
-    "imagine": "https://stirileprotv.ro/img/2026/01/17/220000/62606917.jpg?fm=jpg&q=80&fit=crop&crop=4000%2C2250%2C0%2C375&watermark=og&w=1280",
-    "data": "2026-12-24T06:32:18Z"
-  },
-  {
-    "titlu": "Recenzii și ghiduri pentru dispozitive de locuințe inteligente",
-    "rezumat": "Tehnologia pentru case inteligente a devenit accesibilă pentru tot mai mulți utilizatori. Analizele celor mai noi termostate, boxe inteligente și sisteme de securitate ajută la alegerea produselor potrivite.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/smart-home-review",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7134.jpeg?quality=90&strip=all&crop=0%2C21.465968586387%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-24T06:32:18Z"
-  },
-  {
-    "titlu": "Apelul lui Trump la respectarea armistițiului de Crăciun",
-    "rezumat": "Președintele american Donald Trump a cerut Rusiei și Ucrainei să respecte pe deplin armistițiul de Crăciun. Acesta a intrat în vigoare miercuri seară, pe fondul unor bombardamente intense.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/trump-spune-ca-se-asteapta-ca-ucraina-si-rusia-sa-respecte-pe-deplin-armistitiul-4093303",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjA2JTJGMzA1NTAyMV8zMDU1/MDIxX0RvbmFsZC1UcnVtcC1pbi1CaXJv/dWwtT3ZhbF8tRm90by1Qcm9maW1lZGlh/LmpwZyZ3PTEyMDAmaD02MzAmemM9MSZo/YXNoPTQ1N2FmZTc0ODIzZjIzZWJhNDNjN2I2MTA2OTBiZGY1.thumb.jpg",
-    "data": "2026-12-24T06:22:21Z"
   }
 ]
