@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Tensiuni la graniță: atacuri cu drone dinspre Etiopia în Sudan",
+    "rezumat": "Premierul etiopian Abiy Ahmed a avertizat paramilitarii RSF din Sudan să evite zona de frontieră. Anunțul vine după ce armata sudaneză a raportat atacuri cu drone lansate de pe teritoriul etiopian, crescând riscul unui conflict regional.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-29T173713Z_1539961249_RC2KCOAHPS92_RTRMADP_3_RUSSIA-AFRICA-SUMMIT-1798129632.jpg?resize=1920%2C1440",
+    "data": "2026-12-24T18:32:28Z"
+  },
+  {
+    "titlu": "ÎCCJ a decis acordarea unui spor de mii de euro pentru magistrați",
+    "rezumat": "Înalta Curte a extins la toți magistrații în activitate între 2018 și 2022 un spor salarial inițial destinat procurorilor SIIJ. Decizia a fost publicată recent în Monitorul Oficial.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/lia-savonea/cadou-craciun-magistrati-spor-2055567",
+    "imagine": "https://s1.ziareromania.ro/?mmid=d92fa56afe6a05f8d2",
+    "data": "2026-12-24T18:32:28Z"
+  },
+  {
+    "titlu": "Jurnalistul Răzvan Dumitrescu avertizează asupra riscurilor unei directive europene",
+    "rezumat": "Răzvan Dumitrescu atrage atenția că noua directivă europeană privind sancțiunile ar putea genera abuzuri. Jurnalistul a exemplificat situația prin cazul Poloniei.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/razvan-dumitrescu-avertisment-directiva-europeana-sanctiuni-ue-romania-21098892",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/06/razvan-dumitrescu-gandul.png",
+    "data": "2026-12-24T18:32:28Z"
+  },
+  {
+    "titlu": "Moscova critică anularea unui concert coral la Roma",
+    "rezumat": "Rusia a calificat drept ostilă decizia de mutare a concertului Corului Sretensky la Roma. Evenimentul a fost rediscutat în urma presiunilor exercitate de grupuri ucrainene din cauza legăturilor corului cu Kremlinul.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/24/russia-slams-cancellation-of-its-choir-concert-at-catholic-church-in-rome-over-lobbying-by",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/77/43/1200x675_cmsv2_ffbd1c18-957f-5dad-b6fd-f1601f3bcaef-10047743.jpg",
+    "data": "2026-12-24T18:32:28Z"
+  },
+  {
+    "titlu": "Cercetătorii de la Stanford au descoperit cum pot fi inversate problemele de memorie",
+    "rezumat": "O cercetare recentă arată că reglarea florei intestinale poate reface comunicarea dintre intestin și creier la șoareci. Această descoperire oferă speranțe pentru combaterea declinului cognitiv legat de vârstă la oameni.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/anatomy-vagus-nerve-digestive-system.webp",
+    "data": "2026-12-24T18:32:28Z"
+  },
+  {
+    "titlu": "Vladimir Putin susține că armistițiul de Crăciun este respectat",
+    "rezumat": "Președintele rus a declarat că încetarea focului timp de 48 de ore de Crăciun este respectată în general de ambele tabere. El a menționat totuși că au existat unele încălcări minore.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/putin-da-asigurari-ca-armistitiul-de-craciun-este-respectat-de-ambele-parti-si-evoca-incalcari-minore-1922400024002026122023086385",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23086385/1/putin-armistitiu-tw.jpg?width=640",
+    "data": "2026-12-24T18:32:28Z"
+  },
+  {
+    "titlu": "Sute de pompieri și salvatori IGSU, la datorie de Crăciun",
+    "rezumat": "Peste 300 de pompieri și salvatori monitorizează situația non-stop în perioada sărbătorilor. IGSU a lansat totodată un apel către populație să respecte regulile de prevenire a incendiilor.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/08276b80f557c97e/verificati-instalatiile-electrice-si-supravegheati-copiii-300-de-salvatori-si-pompieri-ai-igsu-la-datorie-de-craciun.html",
+    "imagine": "https://media.unimedia.info/unimedia/20250106160124/fbe980bf-d6bf-47e3-ba20-47a820ad0fe9.jpg",
+    "data": "2026-12-24T18:32:28Z"
+  },
+  {
     "titlu": "Servicii publice online indisponibile în nopțile de sărbători",
     "rezumat": "Mai multe servicii digitale, precum cazierul judiciar și apostila electronică, vor fi oprite temporar între orele 20:00 și 08:00. Întreruperile sunt programate în nopțile de 24-25, 25-26 și 26-27 decembrie pentru lucrări de mentenanță.",
     "sursa": "Realitatea.md",
@@ -69,15 +132,6 @@
     "regiune": "RO",
     "link": "https://www.digi24.ro/stiri/externe/rusia/putin-vorbeste-despre-incalcari-minore-ale-armistitiului-cu-ucraina-dar-sustine-ca-acesta-e-respectat-vom-vedea-ce-se-va-intampla-4093997",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEwJTJGMzEyMTMzOV8zMTIx/MzM5X3B1dGluLXByb2FzcGF0LS5qcGcm/dz0xMjAwJmg9NjMwJnpjPTEmaGFzaD05/NjBkNTNhMDY5MWY3ZDJjMmY1ZjZjMTZhOWVhYmZhYg==.thumb.jpg",
-    "data": "2026-12-24T18:22:42Z"
-  },
-  {
-    "titlu": "Bilanțul pozitiv al parteneriatului dintre Uniunea Europeană și Republica Moldova",
-    "rezumat": "Șefa Delegației UE la Chișinău a subliniat că anul 2026 a adus progrese majore în parcursul european al țării. Proiectele finanțate de Uniunea Europeană au inclus renovarea spitalelor, a grădinițelor și dezvoltarea infrastructurii locale.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93474/uniunea-europeana-alaturi-de-r-moldova-si-in-2027-mesajul-ambasadoarei-ue-la-chisinau",
-    "imagine": "https://storage.moldova1.md/images/ae0b7589-8c34-4490-9f1a-7dcc0449958a.jpg",
     "data": "2026-12-24T18:22:42Z"
   },
   {
@@ -6243,60 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.businessinsider.com/japanese-firm-mandate-ai-do-work-employees-careers-automated-metareal-2026-12",
     "imagine": "https://i.insider.com/6b2ca43a616bd8d572a45f84?width=1200&format=jpeg",
-    "data": "2026-12-24T07:22:17Z"
-  },
-  {
-    "titlu": "Noi reglementări pentru etichetarea cărnii de porc în magazine",
-    "rezumat": "Autoritățile române propun reguli actualizate pentru trasabilitatea și etichetarea cărnii de porc. Măsurile urmăresc informarea corectă a consumatorilor privind prospețimea produselor pe care le achiziționează.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/carnea-de-porc-va-avea-reguli-noi-de-etichetare-ce-informatii-vor-trebui-sa-apara-obligatoriu-pe-ambalaje.html",
-    "imagine": "https://stirileprotv.ro/img/2026/11/17/163519/carne-de-porc.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C561%2C0%2C63&watermark=og&w=1280",
-    "data": "2026-12-24T07:22:17Z"
-  },
-  {
-    "titlu": "Declarațiile lui Nicușor Dan privind unirea României cu Moldova",
-    "rezumat": "Nicușor Dan a afirmat că își dorește unirea României cu Republica Moldova. El a subliniat însă că un astfel de demers depinde exclusiv de voința cetățenilor moldoveni.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/politic/mesajul-lui-nicusor-dan-despre-posibilitatea-unirii-romaniei-cu-republica-moldova---2774881.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/24/1798095019-1a124ffa-d652-4065-b680-28f0514d30aa.webp",
-    "data": "2026-12-24T07:22:17Z"
-  },
-  {
-    "titlu": "Elev din Ialoveni rănit grav de explozia unei petarde",
-    "rezumat": "Un copil de 12 ani a fost rănit pe un stadion din apropierea școlii după ce i-a explodat o petardă în mână. Poliția trage un semnal de alarmă către părinți să le interzică minorilor utilizarea materialelor pirotehnice.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/27a46eab5943787a/un-elev-din-ialoveni-a-ajuns-la-spital-dupa-explozia-unei-petarde-avertismentul-politiei.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026122409128/4c86eaf2-dd9d-4c29-bbf9-6b35503f3437.jpg",
-    "data": "2026-12-24T07:22:17Z"
-  },
-  {
-    "titlu": "Stare de alertă instituită în Slobozia și localități din Ialomița",
-    "rezumat": "O zonă din județul Ialomița a intrat în stare de alertă pentru 30 de zile din cauza riscului de sistare a serviciilor de apă și canalizare. Măsura vizează municipiul Slobozia și patru comune învecinate.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/stare-de-alerta-declarata-pentru-30-de-zile-in-slobozia-si-patru-comune-din-ialomita-23865182",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/08/apa-robinet.jpg",
-    "data": "2026-12-24T07:22:17Z"
-  },
-  {
-    "titlu": "Noi obligații pentru comercianții care vând carne de porc",
-    "rezumat": "Ministerul Agriculturii introduce cerințe suplimentare privind afișarea datelor despre sacrificare și procesul de decongelare. Noile norme vin în sprijinul transparenței pe piața produselor din carne.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/ministerul-agriculturii-noi-reguli-comercianti-carne-de-porc-21098303",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/ministerul-agriculturii-vine-cu-noi-reguli-pentru-comerciantii-de-carne-de-porc-ce-informatii-vor-trebui-sa-afiseze.jpg",
-    "data": "2026-12-24T07:22:17Z"
-  },
-  {
-    "titlu": "Campionul Moto2 Manu Gonzalez va concura în MotoGP",
-    "rezumat": "Pilotul spaniol va face pasul spre clasa regină a motociclismului începând din 2027. El a semnat un acord oficial cu echipa americană Trackhouse.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/campionul-moto2-manu-gonzalez-se-alatura-echipei-de-motogp-trackhouse-1922401724522026120923083604",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23083604/1/manu-gonzalez-x.jpg?width=640",
     "data": "2026-12-24T07:22:17Z"
   }
 ]
