@@ -1,5 +1,122 @@
 [
   {
+    "titlu": "Despre platforma de tehnologie și știri The Verge",
+    "rezumat": "Fondată în 2011, publicația oferă știri de ultimă oră, recenzii și investigații din domeniul tehnologiei, fiind disponibilă pe site, în format video și podcast.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/verge-product-updates",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268925_What_we_built_what_we_learned_and_what_were_taking_into_2027_CVirginia2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-24T08:52:34Z"
+  },
+  {
+    "titlu": "Provocările gestionării zilnice a mai multor agenți AI",
+    "rezumat": "Amrita Bhasin coordonează până la opt agenți inteligenți pentru sarcini de design și web, însă recunoaște că alternarea constantă a contextului îi afectează capacitatea de concentrare.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12",
+    "imagine": "https://i.insider.com/6b23f2b14ded2f4fadf42ead?width=1200&format=jpeg",
+    "data": "2026-12-24T08:52:34Z"
+  },
+  {
+    "titlu": "Exporturile de mere moldovenești pe piața rusă sunt în pericol",
+    "rezumat": "Autoritatea rusă de supraveghere avertizează că ar putea restricționa importurile de mere din Republica Moldova. Msurova invocă identificarea repetată a unor organisme de carantină în loturile aduse.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/merele-moldovenesti-risca-sa-piarda-piata-rusa-moscova-avertizeaza-ca-poate-limita-importurile",
+    "imagine": "https://bani.md/wp-content/uploads/2022/07/mere-produs-in-moldova.jpg",
+    "data": "2026-12-24T08:52:34Z"
+  },
+  {
+    "titlu": "Epic Games interzice folosirea jocurilor pentru antrenarea inteligenței artificiale",
+    "rezumat": "Compania a introdus o restricție privind utilizarea codului și conținutului din jocurile sale pentru antrenarea sistemelor AI. Această decizie vine în contradicție cu propria utilizare a tehnologiei.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/epic-games-interzice-folosirea-jocurilor-sale-pentru-antrenarea-ai-desi-compania-utilizeaza-aceeasi-tehnologie",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/05/epic-games.jpg",
+    "data": "2026-12-24T08:52:34Z"
+  },
+  {
+    "titlu": "Clarificări oficiale din partea AGEPI privind tranzacția recentă",
+    "rezumat": "Agenția de Stat pentru Proprietatea Intelectuală a emis o serie de precizări legate de informațiile apărute în presă. Subiectul vizează circumstanțele încheierii și executării acordului de împăcare.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/agepi-vine-cu-precizari-privind-informatiile-aparute-in-spatiul-public",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798101074458-5ztpbqdb44.jpg",
+    "data": "2026-12-24T08:52:34Z"
+  },
+  {
+    "titlu": "Componentă de luptă a unei drone, descoperită la Soroca",
+    "rezumat": "Fragmente de dronă și o încărcătură explozivă cu efect termobaric au fost găsite pe un teren agricol din raionul Soroca. Forțele de ordine se pregătesc să efectueze o detonare controlată.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93376/componenta-de-lupta-cu-efect-termobaric-descoperita-la-soroca-autoritatile-pregatesc-detonarea-controlata",
+    "imagine": "https://storage.moldova1.md/images/0d2cb96d-7c55-4653-9eb2-35ee0be3e0ef.jpg",
+    "data": "2026-12-24T08:52:34Z"
+  },
+  {
+    "titlu": "Geniștii intervin pentru distrugerea dronei prăbușite în Soroca",
+    "rezumat": "Poliția a confirmat descoperirea mai multor bucăți dintr-o dronă pe un teren arat din apropierea satului Țepilova. Specialiștii vor neutraliza elementele periculoase printr-o explozie controlată.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/59c048c17fa51a5d/foto-genistii-vor-efectua-o-detonare-controlata-a-dronei-cazuta-la-soroca-detalii-oferite-de-politie.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261224101244/7d77a619-a484-4b31-90a4-04d2aa9963cf.jpg",
+    "data": "2026-12-24T08:52:34Z"
+  },
+  {
+    "titlu": "Jurnal de criză și actualizări economice în timp real",
+    "rezumat": "Platforma oferă știri verificate și relatări riguroase din domenii precum economia, finanțele, politica și tehnologia. Publicația asigură o revistă a presei actualizată în mod constant.",
+    "sursa": "Bursa.ro",
+    "regiune": "RO",
+    "link": "https://www.bursa.ro/jurnal-de-criza",
+    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
+    "data": "2026-12-24T08:52:34Z"
+  },
+  {
+    "titlu": "Economia României ar putea crește moderat în 2027",
+    "rezumat": "Analiștii estimează o revenire a economiei românești cu 2,4% anul viitor, după o perioadă de stagnare. Redresarea va fi susținută de creșterea puterii de cumpărare și menținerea investițiilor.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/economia-romaniei-ar-putea-creste-cu-24-in-2027-dupa-aproape-trei-ani-de-stagnare-leul-va-continua-sa-se-deprecieze-moderat-ing-bank_1007631.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/moneda-leu-56784934875.jpg",
+    "data": "2026-12-24T08:52:34Z"
+  },
+  {
+    "titlu": "Instituirea stării de alertă în Slobozia și localitățile vecine",
+    "rezumat": "Autoritățile au decretat stare de alertă pentru o perioadă de 30 de zile. Măsura a fost luată din cauza riscului iminent de sistare a furnizării apei potabile.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/stare-de-alerta-in-slobozia-si-patru-comune-din-ialomita-pentru-30-de-zile-21098400",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/stare-de-alerta-in-slobozia-si-patru-comune-din-ialomita-pentru-30-de-zile-scaled.jpg",
+    "data": "2026-12-24T08:52:34Z"
+  },
+  {
+    "titlu": "Atacurile aeriene pakistaneze provoacă victime printre civili",
+    "rezumat": "Autoritățile din Afganistan raportează că majoritatea celor uciși în urma bombardamentelor sunt femei și copii. India a condamnat ferm atacul îndreptat împotriva populației civile.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/south-asia/pakistan-afghanistan-attack-women-killed-b3107954.html",
+    "imagine": "https://static.independent.co.uk/2026/12/23/14/Afghanistan_Pakistan_82389.jpg?width=1200&height=800&crop=1200:800",
+    "data": "2026-12-24T08:52:34Z"
+  },
+  {
+    "titlu": "Un copil a fost rănit grav de o petardă",
+    "rezumat": "Un minor de 12 ani a ajuns la spital cu leziuni la față după ce un articol pirotehnic i-a explodat în mână. Incidentul a avut loc în timpul unui eveniment organizat la un liceu din Ialoveni.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/un-copil-de-12-ani-a-fost-ranit-dupa-ce-o-petarda-i-a-explodat-in-mana",
+    "imagine": "https://realitatea.md/wp-content/uploads/2022/10/petarde.png",
+    "data": "2026-12-24T08:52:34Z"
+  },
+  {
+    "titlu": "Avertisment privind folosirea ilegală a articolelor pirotehnice",
+    "rezumat": "Utilizarea neautorizată a petardelor și artificiilor se pedepsește cu amenzi sau ani de închisoare. Legislația permite achiziționarea produselor cu risc scăzut doar de către persoanele de peste 16 ani.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/artificii/petarde-trimite-romani-inchisoare-2055457",
+    "imagine": "https://s1.ziareromania.ro/?mmid=d68ba56ac6580bdc8b",
+    "data": "2026-12-24T08:52:34Z"
+  },
+  {
     "titlu": "Impactul geopolitic și ecologic al conflictului din Ucraina asupra Deltei Dunării",
     "rezumat": "Adâncirea canalului de pe brațul Chilia afectează grav ecosistemul Deltei Dunării. România resimte direct consecințele ecologice ale conflictului armat din regiune.",
     "sursa": "Green Report",
@@ -6181,122 +6298,5 @@
     "link": "https://www.gandul.ro/actualitate/aproape-500-000-de-euro-a-platit-administratia-prezidentiala-pentru-inchirierea-avionului-care-i-a-dus-pe-nicusor-dan-si-pe-dacian-ciolos-in-cambodgia-la-summitul-francofoniei-gandul-prezinta-costur-21097907",
     "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/original_summit_francofonie_15_nov_2026-51-scaled.jpg",
     "data": "2026-12-23T14:52:37Z"
-  },
-  {
-    "titlu": "Peste 17 milioane de euro cash, descoperiți într-o pădure din Ungaria",
-    "rezumat": "Anchetatorii maghiari au dezgropat aproximativ 17 milioane de euro ascunși într-o pădure, în scorburi și în hrănitori pentru păsări. Operațiunea de recuperare a numerarului a durat două zile, banii fiind găsiți și în depozite sau seifuri.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/c9db327553a0186f/17-milioane-de-euro-cash-descoperiti-intr-o-padure-in-hranitoare-de-pasari-si-scorburi-in-ungaria-anchetatorii-maghiari-au-dezgropat-banii-doua-zile.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261223161236/071def36a41b9e9f64ba655c988e71e61c2b1cfb7f32f761a4c83472697e5bde.png",
-    "data": "2026-12-23T14:52:37Z"
-  },
-  {
-    "titlu": "Bărbat reținut după ce a furat bani de la pacienții spitalului din Deva",
-    "rezumat": "Un bărbat de 51 de ani din localitatea Vulcan a fost reținut de polițiști după ce ar fi furat bani și acte din cabinetele medicale ale unui spital din Deva. Una dintre victime a rămas fără 900 de euro și 1.000 de lei.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/un-barbat-ar-fi-furat-bani-de-la-pacientii-unui-spital-din-deva-o-victima-avea-900-de-euro-si-1-000-de-lei-in-portofel.html",
-    "imagine": "https://stirileprotv.ro/img/2026/11/11/150716/politie-2.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-23T14:52:37Z"
-  },
-  {
-    "titlu": "Electrica se extinde în Republica Moldova pe piața de trading de energie",
-    "rezumat": "Grupul român Electrica a obținut licența pentru tradingul de energie electrică în Republica Moldova. Această mutare reprezintă primul pas dintr-un plan mai amplu care vizează ulterior producția și furnizarea de energie în regiune.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/economic/electrica-intra-pe-piata-de-trading-de-energie-in-republica-moldova-alexandru-chirita-ceo-incepem-cu-tradingul-continuam-cu-productia-si-furnizarea-23864946",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/alexandru-chirita_ceo-electrica.jpg",
-    "data": "2026-12-23T14:52:37Z"
-  },
-  {
-    "titlu": "Trafic aerian la niveluri record în perioada sărbătorilor de iarnă",
-    "rezumat": "Transportul aerian de pasageri este estimat să atingă un nou maxim istoric de sărbători. Evoluția are loc în pofida costurilor mai mari la combustibil și a presiunilor financiare asupra bugetelor călătorilor.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/trafic-aerian-record-in-perioada-sarbatorilor-cum-ar-putea-evolua-preturile-biletelor-de-avion-in-2027-1924404623582026121623082485",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23082485/1/record-bilete-de-avion.jpg?width=640",
-    "data": "2026-12-23T14:52:37Z"
-  },
-  {
-    "titlu": "Proiectul AI al Oracle este finanțat, dar depinde de veniturile OpenAI",
-    "rezumat": "Dezvoltarea proiectului de inteligență artificială de la Oracle este complet finanțată, însă încasările sunt strâns legate de rezultatele financiare ale OpenAI. În această toamnă, veniturile anuale ale OpenAI au fost cu aproape 20% sub țintele propuse.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/oracle-openai-ai-funding-data-centers-payment-122326",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/oracle.jpg",
-    "data": "2026-12-23T14:52:37Z"
-  },
-  {
-    "titlu": "Tendințe în design interior: culori vii și mese de joc în sufragerie",
-    "rezumat": "Designerii de interior anunță o schimbare de stil în reamenajarea sufrageriilor, unde culorile aprinse și mesele de joc devin foarte populare. În schimb, spațiile decorate exclusiv în tonuri neutre încep să piardă teren.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/living-room-trends-styles-in-out-interior-designer-2027",
-    "imagine": "https://i.insider.com/6b298ec5f01f46e4f1d6d6f9?width=1200&format=jpeg",
-    "data": "2026-12-23T14:52:37Z"
-  },
-  {
-    "titlu": "Zelenski aprobă un buget militar uriaș pentru 2027 și cere sprijin aliaților",
-    "rezumat": "Președintele ucrainean Volodimir Zelenski a aprobat un buget alocat apărării de 100 de miliarde de euro pentru anul 2027. Totodată, autoritățile de la Kiev solicită partenerilor externi un ajutor suplimentar de 48,5 miliarde de euro.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/zelenski-aproba-un-buget-militar-de-100-de-miliarde-de-euro-pentru-2027-iar-kievul-cere-aliatilor-inca-485-miliarde",
-    "imagine": "https://www.ziarulnational.md/getimages/860x570x2/large/6b2bc87fbfa50_zele-tw7.webp",
-    "data": "2026-12-23T14:52:37Z"
-  },
-  {
-    "titlu": "Medicamentele s-ar putea scumpi pentru milioane de români de la 1 ianuarie",
-    "rezumat": "Producătorii de medicamente generice avertizează că noile reguli CNAS privind decontarea tratamentelor ar putea crește cheltuielile suportate direct de pacienți. Schimbările care vizează medicamentele din sublista C sunt prevăzute să intre în vigoare la 1 ianuarie 2027.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/sanatate/tratamentele-ar-putea-deveni-mai-scumpe-pentru-2581399.html",
-    "imagine": "https://cdn.adh.reperio.news/image-c/c9d9d048-02c8-435b-a925-6ead38355053/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-23T14:52:37Z"
-  },
-  {
-    "titlu": "Guvernul testează împrumuturi interne în euro pentru a reduce dobânzile",
-    "rezumat": "Ministerul Finanțelor analizează posibilitatea ca statul să se împrumute cu 309 milioane de euro de pe piața internă în următorii trei ani. Această măsură face parte dintr-un program de gestionare a datoriei publice pentru perioada 2027–2029.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/statul-testeaza-credite-de-309-mil-de-euro-de-pe-piata-interna-cat-ar-economisi-la-dobanzi-si-ce-riscuri-isi-asuma",
-    "imagine": "https://bani.md/wp-content/uploads/2026/01/euro-1.jpg",
-    "data": "2026-12-23T14:42:44Z"
-  },
-  {
-    "titlu": "NBA acordă o nouă echipă la Las Vegas moștenitoarei Walmart",
-    "rezumat": "Liga americană de baschet va include a 31-a sa echipă începând cu sezonul 2029-2030. Pentru aceasta, urmează să fie construită o nouă arenă modernă în oraș.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/nba-las-vegas-expansion-team-walmart-heiress-122326",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/commissioner-of-the-nba-adam-silver-speaks.jpg",
-    "data": "2026-12-23T14:42:44Z"
-  },
-  {
-    "titlu": "Sistemul RO-ALERT ar putea fi extins la cinci niveluri de avertizare",
-    "rezumat": "Un nou proiect legislativ propune ca mesaje de alertă să fie clasificate în cinci trepte distincte. Fiecare notificare va oferi detalii clare despre pericol, localizare și măsurile de siguranță necesare.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/proiect-lege/nicoleta-pauliuc-pnl-propunere-niveluri-sunet-ro-alert-avertizari-2055353",
-    "imagine": "https://s1.ziareromania.ro/?mmid=bc78756b33b98cf347",
-    "data": "2026-12-23T14:42:44Z"
-  },
-  {
-    "titlu": "Protestatarii din Beirut blochează accesul către aeroportul internațional",
-    "rezumat": "Susținătorii Hezbollah au blocat drumurile principale spre aeroportul din capitala Libanului. Manifestațiile vin ca răspuns la intensificarea presiunilor pentru dezarmarea grupării.",
-    "sursa": "BBC News",
-    "regiune": "INT",
-    "link": "https://www.bbc.com/news/articles/cme33zrnk2ero",
-    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
-    "data": "2026-12-23T14:42:44Z"
-  },
-  {
-    "titlu": "Prima camionetă electrică ieftină de la Slate intră oficial în producție",
-    "rezumat": "Vehiculul electric cu un preț de sub 25.000 de dolari a ajuns în faza de fabricație. Urmează să se verifice câte dintre precomenzile înregistrate se vor transforma în achiziții efective.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro.jpg",
-    "data": "2026-12-23T14:42:44Z"
   }
 ]
