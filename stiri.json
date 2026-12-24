@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Polițist scăpat ca prin minune după ce o mașină a lovit autospeciala",
+    "rezumat": "Un polițist aflat pe traseul M5 a scăpat nevătămat după ce un automobil a intrat în mașina de serviciu oprită lângă el. Autospeciala avea semnalele de avertizare pornite, iar din fericire nu s-au înregistrat victime.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/un-politist-la-un-pas-de-a-fi-lovit-de-o-masina-pe-traseul-m5-un-automobil-a-izbit-autospeciala-oprita-chiar-langa-agent-video---2774967.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/24/1798141921-6565fa5f-2ba2-45f7-85e8-a447e89c0472.webp",
+    "data": "2026-12-24T20:02:12Z"
+  },
+  {
+    "titlu": "Banii alocați pentru programul „Prima Casă”, considerați insuficienti de autorități",
+    "rezumat": "Președintele Parlamentului a recunoscut că cele 133 de milioane de lei din buget sunt prea puține pentru a acoperi majorările ratelor ipotecare din 2027. Autoritățile caută noi soluții de sprijin pentru beneficiari.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93481/noi-solutii-pentru-beneficiarii-prima-casa--igor-grosu-recunoaste-ca-cele-133-de-milioane-de-lei-prevazute-in-buget-sunt-insuficiente",
+    "imagine": "https://storage.moldova1.md/images/5d6dcc1e-8d6f-4346-afca-0aa0b1395695.jpg",
+    "data": "2026-12-24T20:02:12Z"
+  },
+  {
+    "titlu": "Poluarea aerului depășește limitele admise în Chișinău și Bălți",
+    "rezumat": "Măsurătorile recente arată niveluri ridicate de dioxid de azot și aldehidă formică în aerul din Chișinău și Bălți. Poluarea a depășit limitele legale stabilite pentru protecția sănătății publice.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/aerul-din-chisinau-si-balti-poluat-peste-limitele-admise-ce-substante-au-fost-depistate",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/poluare.png",
+    "data": "2026-12-24T20:02:12Z"
+  },
+  {
+    "titlu": "Vremea extremă provoacă inundații și haos în transporturi de Ajun în SUA",
+    "rezumat": "Ploile abundente și ninsorile au generat avertizări de inundații, anularea a sute de zboruri și pene de curent majore în SUA. Un avion a ieșit de pe pistă din cauza poleiului pe aeroportul din Minneapolis.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/sua-avertizari-inundatii-considerabile-zboruri-anulate-sute-mii-oameni-electricitate-ajunul-craciunului-avion-iesit-pista-aeroportul-international-minneapolis-saint-paul-cauza-poleiului-video-1922405524282026122123086627",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23086627/1/captura-de-ecran-2026-12-24-215735.png?width=640",
+    "data": "2026-12-24T20:02:12Z"
+  },
+  {
+    "titlu": "Hillary Clinton dezvăluie că fiica ei a fost uitată temporar la Kremlin",
+    "rezumat": "Hillary Clinton a povestit că familia prezidențială americană și-a lăsat din greșeală fiica adolescentă la Kremlin. Aceasta a fost recuperată ulterior cu sprijinul unei asistente, în perioada mandatului lui Boris Elțin.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/dezvaluire-incredibila-familia-prezidentiala-americana-si-a-uitat-fiica-adolescenta-la-kremlin-23865414",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/01/8018203-hepta_mediafax_foto-zuma_press_wire_hepta-scaled.jpg",
+    "data": "2026-12-24T20:02:12Z"
+  },
+  {
+    "titlu": "Elevul de 12 ani rănit de o petardă la Ialoveni este în stare stabilă",
+    "rezumat": "Băiatul căruia i-a explodat o petardă în mână se află internat la un spital din Chișinău cu stare de sănătate stabilă. Diriginta a menționat că materialul pirotehnic ar fi fost adus la școală de un alt coleg.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/8f8cc632f06bc89f/video-de-unde-ar-fi-avut-elevul-de-12-ani-petarda-care-i-a-explodat-in-mana-la-ialoveni-ce-spune-diriginta.html",
+    "imagine": "https://media.unimedia.info/unimedia/2026122421120/74eda0b10cb2ebecdb8d052caa8d9fa7f8042bc9814ae8cbc1b8373670ae2ea8.png",
+    "data": "2026-12-24T20:02:12Z"
+  },
+  {
+    "titlu": "SpaceX confirmă restricționarea rețelei Starlink în Ucraina și oferă explicații",
+    "rezumat": "Compania SpaceX a recunoscut că a limitat accesul la internetul Starlink pe teritoriul Ucrainei. Decizia a stârnit controverse și nemulțumiri la Kiev, în timp ce reprezentanții companiei încearcă să o giustifice.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/spacex-recunoaste-ca-a-restrictionat-internetul-starlink-in-ucraina-si-incearca-sa-explice-logica-din-spatele-deciziei",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Starlink-Ucraina.jpg",
+    "data": "2026-12-24T20:02:12Z"
+  },
+  {
     "titlu": "Accident grav pe traseul M5: Polițist la un pas de moarte în timpul intervenției",
     "rezumat": "Un automobil a intrat în coliziune cu un BMW oprit pentru o neregulă rutieră pe traseul M5. În urma impactului, viața polițistului aflat la fața locului a fost pusă în pericol.",
     "sursa": "UNIMEDIA",
@@ -6235,68 +6298,5 @@
     "link": "https://romania.europalibera.org/a/rferl-radio-free-europe-75-years-history-photos/33463136.html",
     "imagine": "https://gdb.rferl.org/fb74e0f1-6514-40be-190b-08ddb85f8d7b_cx0_cy13_cw0_w1200_h630.jpg",
     "data": "2026-12-24T08:22:14Z"
-  },
-  {
-    "titlu": "Salariile profesorilor din Republica Moldova cresc cu până la 15% din 2027",
-    "rezumat": "Ministrul Dan Perciun a anunțat o majorare salarială de 11-15% pentru cadrele didactice începând cu 1 ianuarie 2027. De asemenea, vor fi acordate sporuri de performanță pentru profesorii implicați în activități speciale și prevenirea bullyingului.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/cresc-salariile-profesorilor-din-republica-moldova-de-la-1-ianuarie-2027-cresterea-generala-e-de-11-15-spune-ministrul-dan-perciun-care-anunta-si-ca-sporul-de-performanta-va-fi-acordat-profesorilo",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/watermark_990a848f8f3e33210195d64d3ffc574d_dsc-9626-resize_6b2a631de7703.jpg",
-    "data": "2026-12-24T08:22:14Z"
-  },
-  {
-    "titlu": "Conceptul Strategiei naționale de dezvoltare a mass-mediei 2035, dezbătut la Chișinău",
-    "rezumat": "Reprezentanți ai autorităților, presei și societății civile au analizat proiectul noii strategii media. Evenimentul a fost organizat la Chișinău de International Media Support și grupul de lucru responsabil.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/conceptul-strategiei-nationale-de-dezvoltare-a-mass-mediei-2035-discutat-la-chisinau-eveniment-organizat-de-ims",
-    "imagine": "https://bani.md/wp-content/uploads/2026/12/principala.jpg",
-    "data": "2026-12-24T08:22:14Z"
-  },
-  {
-    "titlu": "O tonă de articole pirotehnice confiscate în Capitală înainte de Crăciun",
-    "rezumat": "Polițiștii din București și Ilfov au confiscat aproximativ o tonă de petarde și artificii de la un bărbat care le vindea ilegal pe internet. Anul trecut, circa 500 de persoane au ajuns la spital din cauza rănilor provocate de astfel de materiale.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/o-tona-de-petarde-si-artificii-confiscata-inainte-de-craciun-un-barbat-voia-sa-le",
-    "imagine": "https://www.datocms-assets.com/43475/1798097659-26089-firework-1156808.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-24T08:22:14Z"
-  },
-  {
-    "titlu": "Ultima zi de cursuri și începutul vacanței de iarnă pentru elevi",
-    "rezumat": "Elevii din întreaga țară intră în vacanța de iarnă, având la dispoziție 17 zile libere. Perioada de odihnă include atât zilele de Crăciun, cât și cele de Anul Nou.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/ultima-zi-de-scoala-inainte-de-vacanta-de-iarna-elevii-vor-avea-17-zile-libere",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/vacanta.png",
-    "data": "2026-12-24T08:22:14Z"
-  },
-  {
-    "titlu": "Un asteroid botezat oficial cu un nume românesc",
-    "rezumat": "Un corp ceresc aflat la sute de milioane de kilometri de Pământ a primit oficial o denumire românească. Descoperirea a avut loc în cadrul unui proiect internațional de cercetare.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/stiinta/un-asteroid-aflat-la-432-de-milioane-de-kilometri-de-pamant-poarta-de-acum-un-nume-romanesc-19291971",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/urseanu.jpg",
-    "data": "2026-12-24T08:12:09Z"
-  },
-  {
-    "titlu": "Crăciun cald și fără zăpadă în Republica Moldova",
-    "rezumat": "Meteorologii prognozează vreme neobișnuit de caldă în ajunul sărbătorilor. Temperaturile vor urca până la 10 grade în sudul țării, fiind însoțite de cer variabil și precipitații slabe.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/meteo/ajunul-craciunului-fara-zapada-si-fara-ger-temperaturile-vor-ajunge-la-10-grade-in-republica-moldova---2774890.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/24/1798099455-acde1876-4c68-4312-9c1b-37dae9dbb0dc.webp",
-    "data": "2026-12-24T08:12:09Z"
-  },
-  {
-    "titlu": "DN Agrar reduce estimările financiare pentru anul 2026",
-    "rezumat": "Cel mai mare producător de lapte din Europa și-a revizuit în scădere bugetul consolidat pentru 2026. Compania estimează o diminuare a cifrei de afaceri și a profitului net.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/dn-agrar-reduce-estimarile-pentru-2026-minus-5-la-cifra-de-afaceri-si-minus-21-la-profitul-net-pretul-laptelui-se-va-redresa-in-2027_1007947.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/04/fabrica-dn-agrar.jpg",
-    "data": "2026-12-24T08:12:09Z"
   }
 ]
