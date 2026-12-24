@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Inteligența artificială schimbă ierarhia limbajelor de programare",
+    "rezumat": "Deși Python rămâne cel mai popular limbaj de programare, inteligența artificială transformă radical modul în care se scrie codul. Această tehnologie redefinesc complet criteriile prin care măsurăm popularitatea unui limbaj.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/top-programming-languages",
+    "imagine": "https://spectrum.ieee.org/media-library/image.jpg?id=61631330&width=1200&height=600&coordinates=0%2C236%2C0%2C384",
+    "data": "2026-12-24T04:02:29Z"
+  },
+  {
+    "titlu": "Zelenski amenință cu represalii în caz de încălcare a armistițiului",
+    "rezumat": "Președintele ucrainean Volodimir Zelenski a declarat că va da o replică fermă dacă Rusia va încălca armistițiul de Crăciun. Acordul de încetare a focului este programat să dureze 48 de ore.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/razboiul-din-ucraina-volodimir-zelenski-promite-sa-raspunda-cu-aceeasi-moneda-la-orice-incalcare-a-armistitiului-de-craciun-din-partea-rusiei-1922405024122026120523084243",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23084243/1/zele-suparat.jpg?width=640",
+    "data": "2026-12-24T04:02:29Z"
+  },
+  {
     "titlu": "Lupta marilor companii pentru supremația în inteligența artificială vocală",
     "rezumat": "OpenAI, Anthropic și Meta își intensifică rivalitatea pe piața AI prin lansarea unor funcții bazate pe comenzi vocale. Noile tehnologii le permit utilizatorilor să controleze computerele prin voce, în loc să folosească tastatura.",
     "sursa": "News.ro",
@@ -6279,24 +6297,6 @@
     "regiune": "MD",
     "link": "https://deschide.md/directorul-penitenciarului-nr9-pruncul-trimis-pe-banca-acuzatilor-intr-un-dosar-de-viol-si-hartuire-sexuala",
     "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798021644915-e00vdt3dngi.jpg",
-    "data": "2026-12-23T11:02:31Z"
-  },
-  {
-    "titlu": "Succes istoric pentru SpaceX: ambele trepte ale rachetei Starship, recuperate",
-    "rezumat": "Inginerii SpaceX au reușit o premieră tehnică prin recuperarea cu succes atât a vehiculului orbital Starship, cât și a propulsorului Super Heavy. Această realizare marchează un progres major în reutilizarea rachetelor spațiale.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/internet/tech-news/premiera-istorica-pentru-spacex-ambele-trepte-ale-rachetei-starship-au-fost-recuperate-cu-succes-in-aceeasi-misiune-19291921",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2021/04/starship-spacex-scaled.jpg",
-    "data": "2026-12-23T11:02:31Z"
-  },
-  {
-    "titlu": "Republica Moldova prelungește starea de alertă energetică",
-    "rezumat": "Guvernul de la Chișinău a decis prelungirea stării de alertă în sectorul energetic. Măsura a fost luată pe fondul diminuării exporturilor de energie electrică din România.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/starea-de-alerta-in-domeniul-energetic-a-fost-prelungita-in-republica-moldova-romania-a-redus-exporturile-de-energie-catre-chisinau-21097711",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/watermark_990a848f8f3e33210195d64d3ffc574d_dsc-2820-resize_6b2b8b21de0b5.jpg",
     "data": "2026-12-23T11:02:31Z"
   }
 ]
