@@ -1,5 +1,122 @@
 [
   {
+    "titlu": "Hezbollah suspendează protestele de Crăciun în Liban",
+    "rezumat": "Gruparea Hezbollah a oprit temporar protestele pe perioada Crăciunului. Între timp, premierul Nawaf Salam cere măsuri mai dure împotriva manifestanților violenți.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d5a8a1ead-1798134410.jpg?resize=1920%2C1440",
+    "data": "2026-12-24T18:52:34Z"
+  },
+  {
+    "titlu": "Tânăr decedat în Chișinău în timp ce fugea de agenții de pază",
+    "rezumat": "Un tânăr de aproximativ 25 de ani a murit în centrul capitalei după ce a sărit de la etajul doi al unui bloc. Acesta încerca să scape de agenții de pază ai unui magazin, fiind bănuit de tentativă de furt.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93477/tanar-mort-in-centrul-capitalei-ar-fi-sarit-de-la-etajul-doi-in-timp-ce-fugea-de-agentii-de-paza-ai-unui-magazin",
+    "imagine": "https://storage.moldova1.md/images/f993146a-4c25-40b2-aa89-17d61ccfc7ff.jpg",
+    "data": "2026-12-24T18:52:34Z"
+  },
+  {
+    "titlu": "Tineri reținuți după ce au furat plăcuțe auto și au alimentat gratis",
+    "rezumat": "Doi tineri din Giurgiu au fost reținuți după ce au furat plăcuțele de înmatriculare ale unei mașini. Ei le-au montat pe un alt autoturism cu care au alimentat la o benzinărie, fără să achite contravaloarea carburantului.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/placute-inmatriculare/furate-masina-alimentata-tineri-retinuti-giurgiu-2055566",
+    "imagine": "https://s1.ziareromania.ro/?mmid=e0ad456b327c85f60c",
+    "data": "2026-12-24T18:52:34Z"
+  },
+  {
+    "titlu": "Val de căldură extremă: 43 de grade în Rio de Janeiro",
+    "rezumat": "Orașul brazilian Rio de Janeiro se confruntă cu temperaturi extreme, atingând 43 de grade Celsius. Autoritățile au instituit alertă maximă pentru a proteja populația.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/val-de-caldura-extrema-in-brazilia-temperatura-a-ajuns-la-43-de-grade-celsius-in-rio-de-janeiro_1008153.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/01/Cristo_Redentor_-_Rio_de_Janeiro_-_20230321170502.jpg",
+    "data": "2026-12-24T18:52:34Z"
+  },
+  {
+    "titlu": "Ryan Reynolds revine cu un nou documentar despre animale",
+    "rezumat": "Actorul Ryan Reynolds este naratorul unei noi serii documentare produse pentru National Geographic. Proiectul explorează viețile unor animale neobișnuite și fascinante din natură.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13.jpg",
+    "data": "2026-12-24T18:52:34Z"
+  },
+  {
+    "titlu": "Dezvăluirile lui Gigi Becali despre cel mai slab transfer",
+    "rezumat": "Patronul FCSB a recunoscut recent că a comis o eroare majoră de transfer în trecut. Declarația vine în contextul evoluției financiare a jucătorilor din lot.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/nici-gratis-nu-l-iau-fotbalistul-facut-praf-de-becali-a-ajuns-sa-valoreze-cat-cel-mai-scump-de-la-fcsb.html",
+    "imagine": "https://www.sport.ro/img/2026/12/24/182928/gigi-becali-3.jpg?fm=jpg&q=80&fit=crop&crop=2560%2C1440%2C0%2C0&w=1280",
+    "data": "2026-12-24T18:52:34Z"
+  },
+  {
+    "titlu": "Noi detalii despre moartea tânărului căzut de la etaj în Chișinău",
+    "rezumat": "Poliția a oferit precizări suplimentare despre incidentul în care un tânăr a decedat în sectorul Centru. Victima ar fi fugit de agenții de a căror pază încerca să scape după un presupus furt.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/tragedie-in-centrul-capitalei-un-tanar-de-aproximativ-25-de-ani-a-murit-dupa-ce-ar-fi-fugit-de-agentii-de-paza-precizarile-politiei---2774959.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/24/1798138273-0114dd44-9589-45ee-bc72-6bfd763ebcfc.webp",
+    "data": "2026-12-24T18:52:34Z"
+  },
+  {
+    "titlu": "Naționala Moldovei și-a aflat adversarii din preliminariile Euro 2028",
+    "rezumat": "Tragerea la sorți pentru Campionatul European din 2028 a avut loc la Belfast. Echipa națională a Moldovei a fost repartizată în grupa L.",
+    "sursa": "Moldfootball",
+    "regiune": "MD",
+    "link": "https://moldfootball.com/ru/news/opredelilisi-korziny-pered-zherebievkoi",
+    "imagine": "https://moldfootball.com/upfiles/info_line/0bc0b0b6cdd621cd2d9764d7ab7e619e68932344.jpg",
+    "data": "2026-12-24T18:52:34Z"
+  },
+  {
+    "titlu": "Imagini de arhivă cu viața fastuoasă a magnaților americani",
+    "rezumat": "Fotografiile de epocă scot la iveală stilul de viață extravagant al celor mai bogați oameni de afaceri din America secolului al XIX-lea. Aceștia nu ezitau să își etaleze marile averi acumulate.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/vintage-photos-how-americas-rich-tycoons-lived-during-gilded-age-2023-3",
+    "imagine": "https://i.insider.com/6b2d50f20d57e526fdfcea5f?width=1200&format=jpeg",
+    "data": "2026-12-24T18:52:34Z"
+  },
+  {
+    "titlu": "Mesajul liderilor AUR de Ajunul Crăciunului",
+    "rezumat": "Liderii formațiunii AUR au transmis un mesaj video dedicat sărbătorilor de iarnă. Aceștia au subliniat importanța familiei, a solidarității și a sprijinului pentru cei aflați în dificultate.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/mesajul-liderilor-aur-inainte-de-sarbatoarea-nasterii-domnului-21098894",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/simion-main-jpg.jpeg",
+    "data": "2026-12-24T18:52:34Z"
+  },
+  {
+    "titlu": "Mesajul lui Raed Arafat de Crăciun pentru personalul de serviciu",
+    "rezumat": "Șeful DSU, Raed Arafat, a transmis urări de bine populației și a mulțumit celor care sunt la datorie de sărbători. El a făcut totodată un apel la unitate și solidaritate în această perioadă.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/raed-arafat-permiteti-mi-urez-craciun-linistit-fericit-acelasi-timp-spun-exista-multi-au-ales-petreaca-sarbatorile-facandu-datoria-multumiri-cei-aflati-munca-sarbatori-video-1922404624002026122023086525",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23086525/1/arafat.jpg?width=640",
+    "data": "2026-12-24T18:52:34Z"
+  },
+  {
+    "titlu": "Bărbat decedat după o cădere de la etaj în timpul unei fugi",
+    "rezumat": "Un tânăr a murit în centrul Chișinăului după ce a sărit de la etajul doi al unei clădiri. Incidentul a avut loc în timp ce acesta fugea de agenții de pază care îl suspectau de furt.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/76d251706c37384a/tragedie-in-capitala-un-tanar-a-murit-dupa-ce-a-sarit-de-la-etajul-doi-al-unui-bloc-acesta-fugea-de-agentii-de-paza-care-au-incercat-sa-il-retina-pentru-furt.html",
+    "imagine": "https://media.unimedia.info/unimedia/20230724210756/117ebb6eb724ac24c61c3e2f49fa6761b7834e14422cbb8f7634ed7cd127bd40.jpg",
+    "data": "2026-12-24T18:52:34Z"
+  },
+  {
+    "titlu": "Dobânzile la creditele ipotecare pe 30 de ani continuă să crească",
+    "rezumat": "Rata medie pentru creditele ipotecare pe 30 de ani a urcat la 7,21%. Aceasta se menține peste pragul de 7% de mai multe luni consecutiv.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/mortgage-rates-edge-up-7-21-freddie-mac-122426",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/housing%20market%20mortgages.jpg",
+    "data": "2026-12-24T18:52:34Z"
+  },
+  {
     "titlu": "Rovinieta se scumpește din 2027: Cât va costa taxa anuală",
     "rezumat": "Ministerul Transporturilor a publicat un proiect care prevede majorarea tarifelor pentru rovinietă cu aproximativ 6% începând din 2027. Astfel, prețul unei vignete anuale pentru autoturisme va ajunge la 350 de lei.",
     "sursa": "Adevărul",
@@ -6181,122 +6298,5 @@
     "link": "https://playtech.ro/2026/asus-a-creat-un-robot-umanoid-care-lucreaza-deja-intr-o-fabrica-gallop-invata-sa-impacheteze-componente-pentru-placi-de-baza-cand-ar-putea-ajunge-pe-piata",
     "imagine": "https://playtech.ro/wp-content/uploads/2026/12/robot-asus.jpg",
     "data": "2026-12-24T07:42:33Z"
-  },
-  {
-    "titlu": "Retragere de urgență a mai multor sortimente de pâine",
-    "rezumat": "Compania „Șapte spice” a retras de pe piață 20 de sortimente de pâine. Măsura a fost luată în urma unei defecțiuni tehnice care a putut genera prezența unor fragmente metalice de la o sită industrială.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93415/alerta-alimentara-mai-multe-sortimente-de-paine-rechemate-de-pe-piata",
-    "imagine": "https://storage.moldova1.md/images/e3249a4e-dc98-48df-aa5b-6a707f6c17e8.jpg",
-    "data": "2026-12-24T07:42:33Z"
-  },
-  {
-    "titlu": "Troleibuzele din Chișinău, blocate în centru",
-    "rezumat": "Un incident la rețeaua de contact din intersecția bulevardului Ștefan cel Mare cu strada Ismail a dat peste cap traficul. Șase rute principale au fost redirecționate pe străzi adiacente.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/9c0a4192259ff849/circulatia-troleibuzelor-data-peste-cap-in-centrul-capitalei-sase-rute-redirectionate-dupa-un-deranjament-la-reteaua-de-contact.html",
-    "imagine": "https://media.unimedia.info/unimedia/20230724220732/ca5bc73c55a611a249148a3f8b86680d197f97614c67c0aef9e0564eecd6440f.jpg",
-    "data": "2026-12-24T07:42:33Z"
-  },
-  {
-    "titlu": "Ministerul Finanțelor vrea blocarea plăților crypto ilegale",
-    "rezumat": "Autoritățile propun ca furnizorii de active digitale să blocheze transferurile către platformele de jocuri de noroc neautorizate. Inițiativa legislativă vizează direct protejarea utilizatorilor din Republica Moldova.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/robinetul-cripto-se-poate-inchide-pentru-jocurile-de-noroc-ilegale-finantele-propun-blocarea-transferurilor",
-    "imagine": "https://bani.md/wp-content/uploads/2021/09/bitcoin-crypto.jpg",
-    "data": "2026-12-24T07:42:33Z"
-  },
-  {
-    "titlu": "EssilorLuxottica preia grupul canadian New Look Vision",
-    "rezumat": "Gigantul italo-francez EssilorLuxottica a achiziționat retailerul canadian New Look Vision Group. Tranzacția aduce în portofoliul cumpărătorului aproape 500 de magazine noi.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/70/52/1200x675_cmsv2_da3c0edf-a7b8-581b-9534-0cacd4137d20-10047052.jpg",
-    "data": "2026-12-24T07:32:16Z"
-  },
-  {
-    "titlu": "Idei și mesaje originale pentru urările de Crăciun pe WhatsApp",
-    "rezumat": "Sărbătorile de iarnă aduc adesea mesaje trimise de la distanță prin aplicații de chat. Ghidul include peste 40 de modele pentru familie și prieteni, alături de sfaturi utile pentru a evita mesajele impersonale.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/24/whatsapp-christmas-messages-guidelines-and-examples-to-personalise-your-greetings",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/19/28/1200x675_cmsv2_a297bc18-e6c2-5d88-9343-3d01390be408-10031928.jpg",
-    "data": "2026-12-24T07:32:16Z"
-  },
-  {
-    "titlu": "Stare de alertă în Slobozia și patru comune ialomițene",
-    "rezumat": "Autoritățile au instituit starea de alertă pentru 30 de zile în Slobozia și localitățile învecinate. Măsura a fost luată după suspendarea autorizației operatorului de apă pentru a garanta continuitatea serviciilor.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/stare-de-alerta/slobozia-comune-romania-instanta-suspendat-autorizatie-2055441",
-    "imagine": "https://s2.ziareromania.ro/?mmid=cc1f456b43d5883643",
-    "data": "2026-12-24T07:32:16Z"
-  },
-  {
-    "titlu": "Compania 7 Spice retrage de pe piață zeci de sortimente de pâine",
-    "rezumat": "Producătorul 7 Spice retrage preventiv 20 de sortimente de panificație din cauza unor probleme tehnice. Clienții sunt sfătuiți să returneze produsele în magazinele de unde le-au achiziționat.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/compania-7-spice-retrage-20-de-sortimente-de-paine-si-franzela-de-pe-piata",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798097320794-keugnct7mp.jpg",
-    "data": "2026-12-24T07:32:16Z"
-  },
-  {
-    "titlu": "Regele Malaeziei le cere miniștrilor demisionari să rămână în funcții",
-    "rezumat": "Criza politică din Malaezie reprezintă cel mai sever test pentru premierul Anwar Ibrahim de la preluarea mandatului. Monarhul a intervenit pentru a asigura stabilitatea guvernamentală în plină dispută politică.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-10T025421Z_1148469582_RC220OAFH483_RTRMADP_3_MALAYSIA-EGYPT-1798096127.jpg?resize=1920%2C1440",
-    "data": "2026-12-24T07:32:16Z"
-  },
-  {
-    "titlu": "Cum arăta Crăciunul în România acum un secol",
-    "rezumat": "Presa românească din decembrie 1926 reflecta preocupările societății de la acea vreme. Jurnalele de epocă surprind atmosfera sărbătorilor la scurt timp după formarea României Mari.",
-    "sursa": "PressOne",
-    "regiune": "RO",
-    "link": "https://pressone.ro/craciunul-in-romania-anului-1926-cum-traiau-romanii-sarbatorile-acum-100-de-ani",
-    "imagine": "https://img.pressone.ro/FLMZq5DRopKOBb9XzInkMhpHMFk=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F18195031%2FDeschidere.jpg",
-    "data": "2026-12-24T07:32:16Z"
-  },
-  {
-    "titlu": "Termoelectrica riscă blocaje financiare pentru achiziția de gaze",
-    "rezumat": "Compania Termoelectrica a epuizat o mare parte din rezerva de păcură pentru a reduce costurile cu gazele. Conducerea avertizează că riscurile financiare se mențin pentru primul trimestru al anului viitor.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/termoelectrica-risca-sa-ramana-fara-bani-pentru-gaze-intreprinderea-a-ars-deja-circa-2-000-de-tone-de-pacura",
-    "imagine": "https://bani.md/wp-content/uploads/2024/12/termoelectrica-scaled.jpg",
-    "data": "2026-12-24T07:32:16Z"
-  },
-  {
-    "titlu": "Elevii din Republica Moldova intră în vacanța de iarnă",
-    "rezumat": "Copiii din instituțiile de învățământ general încep vacanța de iarnă. Aceștia vor avea o pauză de 17 zile, urmând să revină la cursuri la mijlocul lunii ianuarie.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/d9f4d0d80b98380f/gata-cu-lectiile-elevii-din-moldova-intra-de-maine-in-vacanta-de-iarna-cate-zile-vor-sta-acasa.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261224091220/4b63d945e770a7a373c3378dba979184e21de1bcadbf2d8c7ecbfa89d70384cb.png",
-    "data": "2026-12-24T07:32:16Z"
-  },
-  {
-    "titlu": "Contradicțiile legale privind statutul de spațiu verde al cimitirelor",
-    "rezumat": "Cimitirele rămân încadrate oficial ca spații verzi doar la nivel birocratic. Autoritățile mențin această discrepanță legislativă, ignorând realitățile din teren.",
-    "sursa": "Green Report",
-    "regiune": "RO",
-    "link": "https://green-report.ro/cimitirele-sunt-spatii-verzi-doar-pe-hartie-cum-perpetueaza-autoritatile-o-contradictie-legala",
-    "imagine": "https://green-report.ro/wp-content/uploads/2026/01/cimitero-kerepesi.jpg",
-    "data": "2026-12-24T07:32:16Z"
-  },
-  {
-    "titlu": "Bilanțul investigațiilor publicate de Europa Liberă România",
-    "rezumat": "În ultimii șapte ani, jurnaliștii platformei au analizat modul în care sunt cheltuite fondurile publice. Anchetele s-au concentrat pe funcționarea instituțiilor statului și cazurile de eșec administrativ.",
-    "sursa": "Europa Liberă România",
-    "regiune": "RO",
-    "link": "https://romania.europalibera.org/a/restul-e-arhiva-52-341-de-motive-sa-cititi-ce-ramane-dupa-europa-libera-romania/33713552.html",
-    "imagine": "https://gdb.rferl.org/beebbf3d-9a2e-493d-441a-08de3c92853e_w1200_h630.jpg",
-    "data": "2026-12-24T07:32:16Z"
   }
 ]
