@@ -1,5 +1,50 @@
 [
   {
+    "titlu": "Serviciul Fiscal a publicat noua listă a contribuabililor mari",
+    "rezumat": "Serviciul Fiscal de Stat a actualizat listele cu cei mai importanți contribuabili pentru perioada 2027-2028. În timp ce lista companiilor este publică, cea a persoanelor fizice rămâne confidențială.",
+    "sursa": "Mold-Street",
+    "regiune": "MD",
+    "link": "https://www.mold-street.com/noutate/lista-contribuabililor-mari-pentru-anii-2027-2028-cine-sunt-si-dupa-ce-criterii-au-fost-selectati-de-serviciul-fiscal",
+    "imagine": "https://www.mold-street.com/storage/news_img/2019/11/11/news2_mediu.jpg",
+    "data": "2026-12-24T04:12:10Z"
+  },
+  {
+    "titlu": "Strategia UE pentru open-source și reducerea dependenței digitale",
+    "rezumat": "Noua strategie europeană open-source își propune să ofere administrațiilor publice un control sporit asupra datelor și serviciilor digitale. Inițiativa vizează diminuarea dependenței de mariți furnizori americani de tehnologie.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/strategia-europeana-pentru-open-source-poate-administratia-publica-sa-reduca-dependenta-de-furnizorii-americani",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Strategia_europeana_open_source.jpg",
+    "data": "2026-12-24T04:12:10Z"
+  },
+  {
+    "titlu": "Tradiții, colinde și obiceiuri de Ajun și Crăciun la români",
+    "rezumat": "Sărbătoarea Naşterii Domnului este marcată prin colinde și urări tradiționale dedicate belşugului, sănătății și vieții lui Iisus. Aceste obiceiuri se păstrează cu sfințenie în mai multe regiuni istorice ale țării.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/cultura-media/obiceiuri-de-ajun-si-de-craciun-la-romani-1922400024002026120623080826",
+    "imagine": "https://i0.1616.ro/media/2/2701/33658/23080826/1/brad-mntr.jpg?width=640",
+    "data": "2026-12-24T04:12:10Z"
+  },
+  {
+    "titlu": "Protest amplu al studenților sud-coreeni în fața parlamentului",
+    "rezumat": "Mii de studenți din Coreea de Sud au organizat un marș de protest în fața sediului parlamentului. Acțiunea a avut loc în urma unor manifestații pașnice desfășurate într-un cunoscut cartier universitar.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/east-asia/south-korea-students-march-parliament-judge-b3107924.html",
+    "imagine": "https://static.independent.co.uk/2026/12/24/03/download..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-24T04:12:10Z"
+  },
+  {
+    "titlu": "Afacerist moldovean căutat de Interpol, implicat în afaceri în România",
+    "rezumat": "Un om de afaceri din Republica Moldova, urmărit internațional de 14 ani, a început să preia companii strategice pe piața din România. Investigatorii semnalează legături ale acestuia în apropierea cercurilor diplomatice ruse.",
+    "sursa": "RISE Moldova",
+    "regiune": "MD",
+    "link": "https://www.rise.md/articol/fugarul-moldovean-de-langa-ambasadorul-rus",
+    "imagine": "https://www.rise.md/wp-content/uploads/2026/11/tripadus_rise_zezvaz_16x9_2.jpg",
+    "data": "2026-12-24T04:12:10Z"
+  },
+  {
     "titlu": "Inteligența artificială schimbă ierarhia limbajelor de programare",
     "rezumat": "Deși Python rămâne cel mai popular limbaj de programare, inteligența artificială transformă radical modul în care se scrie codul. Această tehnologie redefinesc complet criteriile prin care măsurăm popularitatea unui limbaj.",
     "sursa": "IEEE Spectrum",
@@ -6253,50 +6298,5 @@
     "link": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza",
     "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T143509Z_1661543675_RC2TCPAYZLZJ_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1798019815.jpg?resize=1920%2C1440",
     "data": "2026-12-23T11:12:33Z"
-  },
-  {
-    "titlu": "Carburanții se scumpesc din nou în Republica Moldova",
-    "rezumat": "Agenția Națională pentru Reglementare în Energetică a anunțat o nouă scumpire a carburanților. Litrul de benzină și de motorină va costa cu trei bani mai mult.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/f3ab5512f7f6c9eb/carburantii-se-scumpesc-maine-vezi-cat-vor-costa-si-la-ce-statii-peco-gasesti-cele-mai-mici-preturi.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261223111244/385af70f3ec96a91b5e57b6a308e3fde092994423db749c55f0807089503e7d1.png",
-    "data": "2026-12-23T11:12:33Z"
-  },
-  {
-    "titlu": "Gazonul stadionului San Siro va fi înlocuit după criticile antrenorului Cristi Chivu",
-    "rezumat": "Lucrările de înlocuire a suprafeței de joc de pe San Siro încep de urgență. Decizia a fost luată după ce antrenorul Cristi Chivu a criticat dur starea terenului la finalul meciului pierdut cu Lazio.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/dezastruos-cristi-chivu-i-a-pus-la-treaba-pe-italieni-decizia-autoritatilor-dupa-iesirea-nervoasa-a-antrenorului.html",
-    "imagine": "https://www.sport.ro/img/2026/12/15/072009/cristi-chivu-22.jpg?fm=jpg&q=80&fit=crop&crop=5568%2C3132%2C0%2C116&w=1280",
-    "data": "2026-12-23T11:12:33Z"
-  },
-  {
-    "titlu": "Studiu Mastercard: Moldovenii adoptă rapid plățile digitale și tehnologia NFC",
-    "rezumat": "Plățile digitale devin tot mai populare în Republica Moldova, unde 64% dintre deținătorii de carduri plătesc deja cu smartphone-ul sau alte dispozitive NFC. În plus, aproape jumătate dintre consumatori sunt pregătiți să renunțe complet la cardul fizic.",
-    "sursa": "Mold-Street",
-    "regiune": "MD",
-    "link": "https://www.mold-street.com/noutate/fiecare-al-saselea-detinator-de-card-din-moldova-este-gata-sa-incredinteze-cumparaturile-unui-agent-ai-studiu-mastercard",
-    "imagine": "https://www.mold-street.com/storage/mediu_gallery//1798020950.jpg",
-    "data": "2026-12-23T11:12:33Z"
-  },
-  {
-    "titlu": "Peste 45.000 de locuri de muncă vacante disponibile în România",
-    "rezumat": "Agenția Națională pentru Ocuparea Forței de Muncă anunță disponibilitatea a peste 45.000 de posturi vacante la nivel național. Informațiile centralizate arată o ofertă variată pentru persoanele aflate în căutarea unui loc de muncă.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/angajatorii-din-romania-ofera-45-158-de-locuri-de-munca-la-nivel-national-anofm_1007665.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/05/anofm_01658700_59931700_85374100_01849800.jpg",
-    "data": "2026-12-23T11:02:31Z"
-  },
-  {
-    "titlu": "Directorul Penitenciarului nr. 9, trimis în judecată pentru infracțiuni sexuale",
-    "rezumat": "Procuratura Anticorupție a finalizat dosarul în care directorul Penitenciarului „Pruncul” este acuzat de viol și hărțuire sexuală. Acesta ar fi profitat de funcția sa pentru a comite actele de agresiune asupra unei femei.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/directorul-penitenciarului-nr9-pruncul-trimis-pe-banca-acuzatilor-intr-un-dosar-de-viol-si-hartuire-sexuala",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798021644915-e00vdt3dngi.jpg",
-    "data": "2026-12-23T11:02:31Z"
   }
 ]
