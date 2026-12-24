@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Crăciun sub alertă militară pe frontul din Ucraina",
+    "rezumat": "Militarii ucraineni de pe linia frontului din apropierea orașului Sumy rămân în alertă constantă. Aceștia declară că vor reacționa imediat dacă forțele ruse vor încerca vreun atac.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/articles/cmd77n2q87qno",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/3b43/live/6ef62210-ffd4-11f1-83aa-1be806eb3ef7.jpg",
+    "data": "2026-12-24T21:02:11Z"
+  },
+  {
+    "titlu": "A murit cel mai vârstnic cetățean român, la 111 ani",
+    "rezumat": "Iosif Rus, veteran de război născut înainte de Marea Unire din 1918, s-a stins din viață la vârsta de 111 ani. Decesul a fost anunțat de primarul municipiului Gherla.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/a-murit-cel-mai-in-varsta-roman-s-a-nascut-inainte-de-unirea-din-1918-si-a-luptat-in-cel-de-al-doilea-razboi-mondial_1008168.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/iosif-rus-768x1024-1.webp",
+    "data": "2026-12-24T21:02:11Z"
+  },
+  {
     "titlu": "Putin neagă că ar fi primit o propunere de armistițiu prelungit",
     "rezumat": "Liderul de la Kremlin susține că armistițiul de Crăciun este respectat. Totodată, acesta a infirmat primirea unei propuneri privind o încetare a focului până pe 8 ianuarie.",
     "sursa": "Mediafax",
@@ -6279,24 +6297,6 @@
     "regiune": "RO",
     "link": "https://green-report.ro/65-metri-care-sufoca-delta-dunarii-cum-plateste-romania-pretul-razboiului-din-ucraina",
     "imagine": "https://green-report.ro/wp-content/uploads/2015/06/DSC2776b.jpg",
-    "data": "2026-12-24T08:42:09Z"
-  },
-  {
-    "titlu": "Clasamentul Rotten Tomatoes: Pelicula care detronează celebrul film „Home Alone”",
-    "rezumat": "Un top actualizat al celor mai apreciate producții cinematografice de iarnă scoate în evidență un nou lider. Topul include zece filme emblematice pentru perioada sărbătorilor.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/muzica-si-filme/top-10-cele-mai-bune-filme-de-craciun-din-toate-timpurile-potrivit-rotten-tomatoes-19291993",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/vizionare-film-craciun-proiector-cuplu-brad-decorat-scaled.jpeg",
-    "data": "2026-12-24T08:42:09Z"
-  },
-  {
-    "titlu": "Statele Unite și China prelungesc armistițiul comercial în plină dispută tehnologică",
-    "rezumat": "Washingtonul și Beijingul au convenit să prelungească înțelegerea comercială cu șase luni. Decizia vine pe fondul tensiunilor legate de restricțiile privind exportul de cipuri AI.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/americas/us-china-trade-truce-extension-chip-curbs-b3108001.html",
-    "imagine": "https://static.independent.co.uk/2026/12/18/20/2309447015..?trim=0,2,0,2&width=1200&height=800&crop=1200:800",
     "data": "2026-12-24T08:42:09Z"
   }
 ]
