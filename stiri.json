@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Portalul Bursa.ro oferă știri economice și financiare actualizate în timp real",
+    "rezumat": "Platforma prezintă informații de primă mână și relatări riguroase din domenii precum economie, finanțe, afaceri și politică. De asemenea, cititorii au acces la revista presei și la ultimele noutăți din tehnologie, sport și cultură.",
+    "sursa": "Bursa.ro",
+    "regiune": "RO",
+    "link": "https://www.bursa.ro/ziar/2026-12-21",
+    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
+    "data": "2026-12-24T21:42:22Z"
+  },
+  {
+    "titlu": "Polițist din Republica Moldova, la un pas de moarte pe traseul M5",
+    "rezumat": "Un polițist aflat în misiune pe traseul M5 a scăpat ca prin minune după ce o mașină a intrat în coliziune cu un vehicul oprit pe carosabil. Oamenii legii documentau o neregulă în trafic în momentul în care s-a produs impactul violent.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/video-viata-unui-politist-pusa-in-pericol-in-timpul-serviciului-dupa-ce-un-automobil-a-lovit-o-masina-oprita-pe-traseul-m5",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/11/politia-girofar.jpg",
+    "data": "2026-12-24T21:42:22Z"
+  },
+  {
+    "titlu": "Papa Leon al XIV-lea conduce Liturghia din Ajunul Crăciunului",
+    "rezumat": "Suveranul Pontif oficiază joi cea de-a doua sa Liturghie din Ajunul Crăciunului. Ceremonia religioasă are loc la Bazilica Sfântul Petru din Vatican.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/papa-leon-al-xiv-lea-oficiaza-cea-de-a-doua-sa-liturghie-din-ajunul-craciunului-la-bazilica-sfantul-petru-din-vatican-video-1922402124002026122323086745",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23086745/1/captura-de-ecran-2026-12-24-232516.png?width=640",
+    "data": "2026-12-24T21:42:22Z"
+  },
+  {
     "titlu": "Reacția lui Cristiano Ronaldo după ce a ratat trofeul de cel mai bun jucător",
     "rezumat": "Deși a câștigat Supercupa Arabiei Saudite cu Al-Nassr și a marcat în finală, Cristiano Ronaldo a fost ocolit la premiul pentru cel mai bun jucător al turneului. Distincția i-a revenit colegului său de echipă, Sadio Mane.",
     "sursa": "Digi Sport",
@@ -6270,33 +6297,6 @@
     "regiune": "RO",
     "link": "https://stirileprotv.ro/cautare/taloane-de-pensii",
     "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
-    "data": "2026-12-24T09:02:12Z"
-  },
-  {
-    "titlu": "Tânără din Sîngerei, accident grav după ce a urcat băută la volan",
-    "rezumat": "O șoferiță de 25 de ani este cercetată penal după ce a pierdut controlul mașinii și s-a izbit de un copac. Incidentul s-a produs la intrarea în satul Bilicenii Vechi.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/accident-in-singerei-o-tanara-a-urcat-beata-la-volan-si-s-a-izbit-cu-masina-intr-un-copac",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798102703660-zm75rw7onu.jpg",
-    "data": "2026-12-24T09:02:12Z"
-  },
-  {
-    "titlu": "Vacanța de iarnă a elevilor și recomandările autorităților pentru siguranță",
-    "rezumat": "Elevii au intrat în vacanța de iarnă, iar pompierii le cer părinților vigilență sporită. Supravegherea copiilor este esențială pentru prevenirea oricăror evenimente neplăcute în această perioadă.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/81170ea110c279f8/elevii-intra-in-vacanta-de-iarna-recomandarile-salvatorilor-pentru-ca-timpul-liber-sa-fie-petrecut-in-siguranta.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261224101224/d50f0bef-b8a5-4f9c-9d10-f247120a1790.jpg",
-    "data": "2026-12-24T09:02:12Z"
-  },
-  {
-    "titlu": "SpaceX recunoaște impactul restricțiilor Starlink asupra Ucrainei",
-    "rezumat": "Compania SpaceX a confirmat că a limitat accesul Ucrainei la rețeaua Starlink din cauza utilizării acesteia în războiul cu drone. Kievul contestă însă legalitatea acestei decizii luate de operatorul american.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/spacex-admite-ca-restrictiile-impuse-starlink-afecteaza-efortul-de-razboi-al-ucrainei-kievul-contesta-legalitatea-acestora/33926995.html",
-    "imagine": "https://gdb.rferl.org/17B4D505-0C57-4DFA-9D15-3C1859A226BB.jpg",
     "data": "2026-12-24T09:02:12Z"
   }
 ]
