@@ -1,12 +1,57 @@
 [
   {
-    "titlu": "Armistițiu fragil de Crăciun pe frontul din Ucraina",
-    "rezumat": "Bilanțul primelor zile de armistițiu temporar între Rusia și Ucraina arată o reducere a atacurilor aeriene. Această pauză pe front este programată să se încheie vineri seară.",
-    "sursa": "Deschide.md",
+    "titlu": "Crăciun fără zăpadă și cu temperaturi de până la 8 grade",
+    "rezumat": "Sărbătorile de iarnă vor fi lipsite de zăpadă, meteorologii prognozând ploi și lapoviță. Spre sfârșitul anului, vremea se va răci treptat, iar temperaturile nocturne vor coborî până la minus două grade Celsius.",
+    "sursa": "Moldova 1 (TRM)",
     "regiune": "MD",
-    "link": "https://deschide.md/liniste-fragila-de-craciun-in-ucraina-cum-arata-armistitiul-in-a-cincea-iarna-de-razboi-si-semnalul-dat-de-kremlin",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798183568408-3mzqypypm8.webp",
-    "data": "2026-12-25T07:32:29Z"
+    "link": "https://moldova1.md/p/93490/craciun-fara-zapada-temperaturi-de-pana-la-8-grade-si-ploi-care-se-vor-transforma-in-lapovita",
+    "imagine": "https://storage.moldova1.md/images/8b11f252-dad4-4d82-ac8e-a993f587d2f9.jpg",
+    "data": "2026-12-25T07:42:29Z"
+  },
+  {
+    "titlu": "Două străzi din Ialoveni, reabilitate printr-un proiect guvernamental",
+    "rezumat": "Două străzi din orașul Ialoveni, cu o lungime totală de peste 1,2 kilometri, au fost reabilitate capital în cadrul programului „Europa este aproape”. Investiția totală în valoare de 15,6 milioane de lei a inclus asfaltarea carosabilului, precum și amenajarea de trotuare și parcări.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/doua-strazi-din-ialoveni-reabilitate-capital-au-fost-amenajate-si-trotuare-parcari-si-cai-de-acces",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/drum-ialoveni.jpeg",
+    "data": "2026-12-25T07:42:29Z"
+  },
+  {
+    "titlu": "Mesaje RO-Alert în județul Tulcea din cauza unor posibile drone",
+    "rezumat": "Locuitorii din nordul județului Tulcea au primit vineri dimineață două mesaje RO-Alert privind posibile incursiuni de drone. MApN a detectat un contact radar la circa 35 de kilometri nord de Insula Șerpilor, iar alerta a încetat la ora 09:29.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/update-mesaje-ro-alert-pentru-zona-de-nord-a-judetului-tulcea-vizand-posibile-incursiuni-de-drone-mapn-contact-radar-detectat-la-aproximativ-35-de-kilometri-nord-de-insula-serpilor-1922402325002026120823087083",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23087083/1/tulcea11.jpg?width=640",
+    "data": "2026-12-25T07:42:29Z"
+  },
+  {
+    "titlu": "Scad exporturile de floarea-soarelui din Republica Moldova către piața UE",
+    "rezumat": "Republica Moldova se menține principalul furnizor de semințe de floarea-soarelui din afara Uniunii Europene, deși exporturile au înregistrat o scădere de 22%. De la începutul sezonului și până la 20 decembrie, țara a livrat pe piața comunitară aproape 159 de mii de tone.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/moldova-pierde-teren-pe-piata-europeana-a-florii-soarelui-ucraina-si-argentina-ii-calca-pe-urme",
+    "imagine": "https://bani.md/wp-content/uploads/2024/04/floarea-soarelui.jpg",
+    "data": "2026-12-25T07:42:29Z"
+  },
+  {
+    "titlu": "Rolul strategic al CNCIR în siguranța instalațiilor industriale",
+    "rezumat": "Compania Națională pentru Controlul Cazanelor, Instalațiilor de Ridicat și Recipientelor sub Presiune reprezintă o entitate de interes strategic național. Ministrul Cristian Bușoi a subliniat importanța esențială a companiei în garantarea siguranței în exploatarea echipamentelor industriale.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/busoi-cncir-este-o-companie-de-interes-strategic-national-cu-un-rol-esential-in-siguranta-exploatarii-echipamentelor-industriale_1008186.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Crsitian-Busoi-cCristian-Busoi.jpg",
+    "data": "2026-12-25T07:42:29Z"
+  },
+  {
+    "titlu": "Alertă de drone în județul Tulcea în ziua de Crăciun",
+    "rezumat": "Inspectoratul pentru Situații de Urgență Tulcea a emis o alertă RO-Alert în prima zi de Crăciun. Măsura a fost luată după ce Ministerul Apărării Naționale a detectat o posibilă incursiune de drone în zonă.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/roalert-de-craciun-in-judetul-tulcea-mapn-a-detectat-o-posibila-incursiune-de-drone-676694.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F25%2F676694%2Fscreenshot-2026-12-25-093147-07d69113.png&w=1200&h=630&c=1",
+    "data": "2026-12-25T07:42:29Z"
   },
   {
     "titlu": "Creștinii de rit ortodox sărbătoresc Crăciunul pe stil nou",
@@ -6253,50 +6298,5 @@
     "link": "https://www.economica.net/regele-bateriilor-din-romania-pune-inca-una-grupul-lui-teofil-muresan-a-luat-autorizatia-pentru-inca-o-capacitate-de-stocare-uriata-de-400-mwh_1008041.html",
     "imagine": "https://www.economica.net/wp-content/uploads/2026/07/nova-power-gas-53456.jpg",
     "data": "2026-12-24T11:42:07Z"
-  },
-  {
-    "titlu": "Ancheită în Ungaria privind prima fabrică europeană BYD",
-    "rezumat": "Guvernul ungar a deschis o investigație la uzina BYD din Szeged. Fabrica este suspectată că ar fi asamblat automobile fără a deține autorizațiile necesare.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/prima-fabrica-byd-din-europa-anchetata-in-ungaria-ar-fi-asamblat-masini-fara-autorizatie",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/byd-fabrica.jpg",
-    "data": "2026-12-24T11:42:07Z"
-  },
-  {
-    "titlu": "Artistul german Frank Zander a organizat masa de Crăciun pentru oamenii străzii",
-    "rezumat": "Cântărețul german a oferit tradiționala masă de Crăciun pentru 2.500 de persoane fără adăpost în Berlin. La eveniment, politicieni de rang înalt s-au implicat în servirea mesei.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/24/german-singer-serves-christmas-goose-to-2500-homeless-people-in-berlin",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/51/15/1200x675_cmsv2_65adee0d-41ed-55e5-8bf8-b921d1ed08c1-10045115.jpg",
-    "data": "2026-12-24T11:42:07Z"
-  },
-  {
-    "titlu": "Portarul Roman Dumenko, cel mai bun fotbalist din Faza I",
-    "rezumat": "Portarul în vârstă de 22 de ani de la Dacia Buiucani, Roman Dumenko, a fost desemnat cel mai bun fotbalist al primei faze de către portalul SofaScore. Acesta a obținut o notă medie impresionantă de 7,78.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/golkiper-dachii-buiucani-roman-dumenko-l",
-    "imagine": "https://moldfootball.com/upfiles/info_line/ea7bfc82c7606c56601db295f281114235509187.webp",
-    "data": "2026-12-24T11:32:34Z"
-  },
-  {
-    "titlu": "Piero Hincapie și-a prelungit contractul cu Arsenal Londra",
-    "rezumat": "Fotbalistul ecuadorian Piero Hincapie va continua la Arsenal Londra, semnând prelungirea înțelegerii până în anul 2032. Clubul britanic a marcat momentul printr-un anunț inedit.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93445/piero-hincapie-si-a-prelungit-contractul-cu-clubul-arsenal-londra",
-    "imagine": "https://storage.moldova1.md/images/f4da2f42-599a-429b-89f9-3cd0deefe111.jpg",
-    "data": "2026-12-24T11:32:34Z"
-  },
-  {
-    "titlu": "Kremlinul respinge apelul privind prelungirea armistițiului de Crăciun",
-    "rezumat": "Moscova a anunțat că extinderea armistițiului de Crăciun din Ucraina nu a fost pusă în discuție. Anunțul vine după solicitările venite din partea președintelui Volodimir Zelenski și a liderilor europeni.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/raspunsul-rusiei-dupa-ce-zelenski-si-liderii-europeni-au-cerut-prelungirea-armistitiului-de-craciun-din-ucraina-4093591",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI0JTJGMzE0MjUyMl8zMTQy/NTIyX2RtaXRyaS1wZXNrb3YtMS1zY2Fs/ZWQtMS5qcGcmdz0xMjAwJmg9NjMwJnpj/PTEmaGFzaD1mODVkMGExZTNlNzgzNWVjYjk1NjI1NjExNDkzMzllMw==.thumb.jpg",
-    "data": "2026-12-24T11:32:34Z"
   }
 ]
