@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Prognoza meteo: Vreme mai caldă în următoarele patru săptămâni",
+    "rezumat": "Meteorologii anunță temperaturi ușor mai ridicate decât media normală pe întreg teritoriul României, în intervalul 28 decembrie – 25 ianuarie. Cantitățile de precipitații vor fi în general apropiate de valorile specifice perioadei.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/temperaturi-peste-cele-normale-in-romania-in-urmatoarea-perioada-prognoza-meteo_1008180.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/01/iarna-657483947640.jpg",
+    "data": "2026-12-25T08:12:47Z"
+  },
+  {
+    "titlu": "Ilie Dumitrescu i-a dat un sfat lui Denis Drăguș la FCSB",
+    "rezumat": "Atacantul Denis Drăguș nu s-a ridicat deocamdată la nivelul așteptărilor lui Gigi Becali după transferul său la FCSB. Fostul internațional Ilie Dumitrescu a intervenit cu un sfat pentru jucătorul în vârstă de 27 de ani.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/pus-la-zid-de-gigi-becali-denis-dragus-primeste-un-sfat-de-la-ilie-dumitrescu-ii-recomand-asta.html",
+    "imagine": "https://www.sport.ro/img/2026/12/25/080209/denis-dragus.jpg?fm=jpg&q=80&fit=crop&crop=6593%2C3708%2C0%2C549&w=1280",
+    "data": "2026-12-25T08:12:47Z"
+  },
+  {
+    "titlu": "Mesaje de speranță de la autorități pentru cetățenii moldoveni",
+    "rezumat": "Reprezentanții autorităților centrale și locale le-au transmis cetățenilor mesaje de încurajare și urări de bine de Nașterea Domnului. Oficialii au subliniat importanța unității în depășirea momentelor dificile din ultimul an.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/mesaje-de-speranta-si-incredere-pentru-moldoveni-din-partea-autoritatilor-centrale-si-locale",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798185845782-sdp9rusof.jpg",
+    "data": "2026-12-25T08:12:47Z"
+  },
+  {
+    "titlu": "Mesajul de Crăciun transmis de președintele Nicușor Dan",
+    "rezumat": "Președintele României le-a urat cetățenilor pace și bucurie alături de familie cu ocazia Crăciunului. Șeful statului i-a îndemnat pe români să păstreze generozitatea specifică sărbătorilor și în viitor.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/nicusor-dan-mesaj-de-craciun-pentru-romani-unde-2581713.html",
+    "imagine": "https://cdn.adh.reperio.news/image-0/06228ca4-a271-461a-a4b4-dcc3070658c9/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-25T08:12:47Z"
+  },
+  {
+    "titlu": "Trafic intens și aglomerație la frontierele Republicii Moldova",
+    "rezumat": "Numărul persoanelor care tranzitează frontiera moldovenească a crescut semnificativ în ajunul Crăciunului, aproape 68.000 de oameni trecând granița într-o singură zi. De asemenea, traficul rutier s-a intensificat considerabil odată cu plecarea cetățenilor la drum.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/aglomeratie-la-frontiera-de-sarbatori-ce-puncte-de-trecere-sunt-cele-mai-solicitate",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/frontiera-1.jpeg",
+    "data": "2026-12-25T08:12:47Z"
+  },
+  {
+    "titlu": "Rusia amenință Lituania și 37 de ani de la Revoluție",
+    "rezumat": "Euronews România prezintă principalele evenimente ale zilei, printre care amenințările Rusiei la adresa Lituaniei și comemorarea a 37 de ani de la Revoluția română. Pe lista subiectelor se află și o posibilă intervenție militară în Cuba luată în calcul de Donald Trump.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/pe-scurt-rusia-ameninta-lituania-romania-comemoreaza-37-de-ani-de-la-revolutie-tr",
+    "imagine": "https://www.datocms-assets.com/43475/1798186226-1.png?auto=format&fit=max&w=1200",
+    "data": "2026-12-25T08:12:47Z"
+  },
+  {
+    "titlu": "Efectele devastatoare ale demenței asupra lui Bruce Willis",
+    "rezumat": "Soția actorului a dezvăluit că demența frontotemporală îl împiedică pe Bruce Willis să mai rostească celebra sa replică din filmul „Die Hard”. Aceasta a făcut totodată un apel către Congresul SUA privind sprijinul pentru această afecțiune.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/magazin/timp-liber/showbiz/bruce-willis-nu-mai-poate-spune-o-replica-celebra-din-greu-de-ucis-actorul-sufera-de-dementa-apelul-sotiei-catre-congresul-sua-4094219",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYwNSUyRjA0JTJGMTk2NzAzM18xOTY3/MDMzX3Byb2ZpbWVkaWEtMDg2MzQxNDgy/Ny5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD04NTMyNDc5NjhlNDMxOTFkZTMyYjZlMDMzZDJjMjAxYw==.thumb.jpg",
+    "data": "2026-12-25T08:12:47Z"
+  },
+  {
+    "titlu": "Cel mai scump brad din lume, evaluat la 13 milioane de euro",
+    "rezumat": "Un hotel din New Delhi expune cel mai scump brad de Crăciun din lume, decorat cu diamante, smaralde și rubine. Pomul a fost realizat în doar șapte zile pentru a doborî precedentul record stabilit în Abu Dhabi.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93494/video--pom-de-craciun-de-13-milioane-de-euro-impodobit-cu-diamante-si-smaralde",
+    "imagine": "https://storage.moldova1.md/images/0acbc46a-d26d-4ae5-bd22-5307aac88208.jpg",
+    "data": "2026-12-25T08:12:47Z"
+  },
+  {
     "titlu": "Cele mai importante inovații din tehnologie și sănătate în 2026",
     "rezumat": "Anul 2026 a adus progrese majore în inteligența artificială și medicină, de la rezolvarea unor ecuații complexe până la vaccinuri inovatoare. Un nou podcast analizează aceste realizări și anticipează tendințele pentru anul 2027.",
     "sursa": "Euronews Business",
@@ -6226,77 +6298,5 @@
     "link": "https://unimedia.info/ro/news/e93cec5d3dd48ba5/video-cand-eu-faceam-lectii-tu-umblai-cu-bicicleta-pe-sub-masa-scandal-intre-cebotari-si-melnic-la-cmc-inchide-gura-nota-2-sezi-jos.html",
     "imagine": "https://media.unimedia.info/unimedia/20261224131220/a6db286341148c17c6d55e67f85f45ecfbeb49a9e9f5a89425b29a4dd9538d92.jpg",
     "data": "2026-12-24T12:02:16Z"
-  },
-  {
-    "titlu": "Directorul OpenAI cere reglementarea inteligenței artificiale",
-    "rezumat": "Sam Altman a solicitat autorităților din Washington impunerea unor norme de supraveghere în domeniul AI. Compania a încetinit dezvoltarea noilor tehnologii pentru a prioritiza securitatea utilizatorilor.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/24/open-ai-boss-altman-asks-washington-for-a-regulator-europe-already-has-one",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/71/89/1200x675_cmsv2_46a72ed0-49d3-59f1-96d9-7ccddde9f593-10047189.jpg",
-    "data": "2026-12-24T12:02:16Z"
-  },
-  {
-    "titlu": "Experiența unei însoțitoare de zbor care alege să lucreze de sărbători",
-    "rezumat": "O fostă stewardesă povestește cum a profitat de perioadele de Crăciun și Anul Nou pentru a lucra pe zboruri internaționale. Aceasta a beneficiat de bonusuri financiare și de oportunitatea de a vizita orașe exotice.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/long-haul-flight-attendant-who-volunteered-work-holidays-loved-it-2026-12",
-    "imagine": "https://i.insider.com/6b1af493cc2b68f64e73268f?width=1200&format=jpeg",
-    "data": "2026-12-24T12:02:16Z"
-  },
-  {
-    "titlu": "Alexandru Golban: De la criticile din teren la visul împlinit",
-    "rezumat": "Fostul atacant al naționalei Moldovei vorbește într-un interviu sincer despre provocările carierei, lipsa tehnicii și determinarea de a nu renunța la visul său.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/aleksandr-golban-dazhe-kogda-ia-zabival",
-    "imagine": "https://moldfootball.com/upfiles/info_line/fca295df00bc385d85bc51b19c60770374714435.jpg",
-    "data": "2026-12-24T11:52:32Z"
-  },
-  {
-    "titlu": "Expertiză tehnică la o școală din Chișinău după ce tencuiala a căzut peste eleve",
-    "rezumat": "Inspectoratul Național pentru Supraveghere Tehnică cere o evaluare amănunțită a clădirii Școlii Profesionale nr. 3. Măsura vine după ce două eleve au fost rănite recent de bucăți de tencuială căzute din tavan.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93442/doua-eleve-ranite-intr-o-cladire-veche-de-80-de-ani-scoala-profesionala-nr-3-din-chisinau-va-fi-supusa-unei-expertize-tehnice",
-    "imagine": "https://storage.moldova1.md/images/a3fbf87d-42f2-45d8-8841-2145f61d0e4b.jpg",
-    "data": "2026-12-24T11:52:32Z"
-  },
-  {
-    "titlu": "OpenAI pregătește lansarea unor magazine fizice cu salarii uriașe pentru angajați",
-    "rezumat": "Compania din spatele ChatGPT își extinde activitatea dincolo de mediul digital. Aceasta recrutează personal pentru viitoare spații comerciale fizice, oferind remunerații de până la 423.000 de dolari.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/openai-physical-retail-job-listings-2026-12",
-    "imagine": "https://i.insider.com/6b2ce64f616bd8d572a45fc2?width=1200&format=jpeg",
-    "data": "2026-12-24T11:52:32Z"
-  },
-  {
-    "titlu": "Autostrada care va conecta România de Republica Moldova prinde contur",
-    "rezumat": "Tronsonul A8 Târgu Neamț–Iași–Ungheni are asigurate fonduri europene substanțiale. Proiectul beneficiază de o alocare de 2,56 miliarde de euro prin programul european destinat infrastructurii rutiere.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/autostrada-care-leaga-romania-de-republica-moldova-prinde-contur-cnir-anunta-ca-obiectivul-a-primit-256-miliarde-euro-din-programul-safe-21098551",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2025/10/autostrada-a8-buna.png",
-    "data": "2026-12-24T11:52:32Z"
-  },
-  {
-    "titlu": "Noi reguli pregătite de ANSVSA pentru comerțul cu carne de porc",
-    "rezumat": "Autoritățile au refăcut ordinul privind comercializarea cărnii de porc, după ce prima variantă a fost suspendată în instanță. Noua reglementare trebuie notificată la Comisia Europeană înainte de a putea fi aplicată.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/economie/reguli-noi-pentru-comercializarea-carnii-de-porc-seful-ansvsa-am-refacut-ordinul-dar-trebuie-notificat-la-comisia-europeana-4093623",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjIl/MkYxMCUyRjI0JTJGMTYwODA4Ml8xNjA4/MDgyX2Nhcm5lLWRlLXBvcmMtdml0cmlu/YS1zdXBlcm1hcmtldC1tYWdhemluLWdl/dHR5aW1hZ2VzLmpwZyZ3PTEyMDAmaD02/MzAmemM9MSZoYXNoPTE5OWMwMTkxMTg1NDRhZjNmODEwMzQ5MGNiYWE2ZDM2.thumb.jpg",
-    "data": "2026-12-24T11:52:32Z"
-  },
-  {
-    "titlu": "Trafic lejer pe DN1 în Ajunul Crăciunului din cauza vremii nefavorabile",
-    "rezumat": "Ploaia și ceața au determinat mulți turiști să amâne plecarea spre stațiunile montane de pe Valea Prahovei. Astfel, Drumul Național 1 a înregistrat o valoare a traficului neobișnuit de redusă.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/dn1-neasteptat-de-liber-in-ajunul-craciunului-vremea-rea-i-a-determinat-pe-multi-turisti-sa-amane-plecarea-la-munte.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/24/110010/vlcsnap-2026-12-24-12h59m57s071.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-24T11:52:32Z"
   }
 ]
