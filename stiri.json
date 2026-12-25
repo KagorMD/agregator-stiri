@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Ucraina dezvoltă sisteme radio proprii pentru a reduce dependența de Starlink",
+    "rezumat": "Ucraina a creat sisteme radio pentru a controla roboții de aprovizionare și dronele din apropierea frontului. Totuși, interceptoarele rapide care zboară pe distanțe mari au în continuare nevoie de acoperire prin satelit.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/ukraine-drone-networks-starlink-alternatives-starshield-122426",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2303474825.jpg",
+    "data": "2026-12-25T20:52:02Z"
+  },
+  {
+    "titlu": "Un nou avion militar misterios a fost fotografiat în zbor în China",
+    "rezumat": "Imagini cu o aeronavă militară necunoscută, surprinsă deasupra provinciei Guizhou, au alimentat speculațiile privind dezvoltarea unui rival chinezesc pentru avionul american F-35B. Specialiștii cred că este vorba despre un aparat invizibil pe radar, cu capabilități de decolare scurtă.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/un-avion-de-vanatoare-misterios-a-fost-surprins-in-zbor-in-china-beijingul-ar-putea-dezvolta-un-rival-pentru-f-35b-american-4095027",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI1JTJGMzE0MzQwOV8zMTQz/NDA5X3Byb2ZpbWVkaWEtMTE1NTU4NzM0/OS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1hMWFhNzE5MjA4ZTgzZTk3MDBkNjQzYTFmNTZmNDg3Yg==.thumb.jpg",
+    "data": "2026-12-25T20:52:02Z"
+  },
+  {
+    "titlu": "Genoa, condusă de Dan Șucu, este aproape să transfere un atacant de la Napoli",
+    "rezumat": "Genoa este aproape de a-l împrumuta pe atacantul Lorenzo Lucca de la Napoli, campioana Italiei de acum două sezoane. Mutarea este dorită de antrenorul Daniele De Rossi pentru întărirea lotului până în vară.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/dan-sucu-la-un-pas-sa-faca-transferul-imprumut-pana-in-vara-4680739",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDcl/MkYwNSUyRjI4MzM5ODFfMjgzMzk4MV9k/YW4tc3VjdS5qcGcmdz0xMjAwJmg9NjMw/JnpjPTEmaGFzaD0yM2NhZWExNjMyYTBjZTlkZWJmM2MyMDgxYWJhZGU4ZQ==.thumb.jpg",
+    "data": "2026-12-25T20:52:02Z"
+  },
+  {
+    "titlu": "Mesajul de Crăciun al Regelui Charles al III-lea: Avertisment dur privind riscurile inteligenței artificiale",
+    "rezumat": "În discursul său de Crăciun, Regele Charles al III-lea a atras atenția asupra pericolelor pe care le prezintă dezvoltarea inteligenței artificiale. Monarhul a subliniat elementele care fac diferența fundamentală dintre ființa umană și mașinărie.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/international/regele-charles-al-iii-lea-lanseaza-un-avertisment-privind-dezvoltarea-inteligentei-artificiale-in-discursul-de-craciun-21099420",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/charles-jpg.jpeg",
+    "data": "2026-12-25T20:52:02Z"
+  },
+  {
+    "titlu": "Șapte cutremure produse în zona Vrancea în ziua de Crăciun",
+    "rezumat": "Regiunea seismică Vrancea a înregistrat șapte cutremure în ziua de Crăciun, cel mai important având o magnitudine de 4.3. Mișcarea tectonică principală s-a produs la ora 17:53, conform datelor oficiale.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/stirile-zilei/val-de-cutremure-in-vrancea-in-ziua-de-craciun-sapte-seisme-inregistrate-cel-mai-puternic-de-4-3-23865655",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/01/profimedia-0325427777-5-scaled.jpg",
+    "data": "2026-12-25T20:52:02Z"
+  },
+  {
+    "titlu": "Specialiștii avertizează asupra riscurilor majore ale consumului de alcool la adolescenți",
+    "rezumat": "Consumul excesiv de alcool la vârste fragede provoacă intoxicații grave și drame greu de gestionat, avertizează psihologul clinician Eduard Bondoc. Potrivit specialistului, adolescenții își pierd controlul și pot amesteca băuturile fără a conștientiza pericolul.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/sanatate/eduard-bondoc-adolescentul-momentul-da-alcool-conteaza-bea-le-amesteca-vazut-intoxicatii-grave-produc-adevarate-drame-momentul-alcoolul-ales-varste-tinere-cantitati-depasite-1922404625372026122223088984",
+    "imagine": "https://i0.1616.ro/media/2/2701/33588/23088984/1/captura-de-ecran-2026-12-25-213820.png?width=640",
+    "data": "2026-12-25T20:52:02Z"
+  },
+  {
     "titlu": "Ilie Dumitrescu vorbește despre posibila revenire a lui Florin Tănase la FCSB",
     "rezumat": "Informațiile privind o eventuală întoarcere a fotbalistului Florin Tănase la FCSB sunt în continuare contradictorii. Fostul internațional Ilie Dumitrescu a comentat această ipoteză.",
     "sursa": "Sport.ro",
@@ -6244,59 +6298,5 @@
     "link": "https://playtech.ro/2026/samsung-pregateste-ochelarii-inteligenti-care-iti-vor-pune-un-ecran-direct-in-fata-ochilor-cand-ar-putea-fi-lansati-si-ce-tehnologii-vor-integra",
     "imagine": "https://playtech.ro/wp-content/uploads/2026/11/ochelari-smart-samsung.jpg",
     "data": "2026-12-25T06:22:22Z"
-  },
-  {
-    "titlu": "Prețurile alimentelor de Crăciun în Europa: ce s-a scumpit și ce s-a ieftinit",
-    "rezumat": "Datele recente arată cum au evoluat prețurile alimentelor tradiționale de sărbători în țările europene. De la carne și brânzeturi până la vin, costurile pentru masa de Crăciun variază semnificativ anul acesta.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/25/christmas-food-prices-what-costs-more-in-europe-and-whats-cheaper",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/97/30/1200x675_cmsv2_a3ee319a-251e-5ad6-8575-75fe6725ebe6-10039730.jpg",
-    "data": "2026-12-25T06:12:18Z"
-  },
-  {
-    "titlu": "Apelul la pace al Papei Leon al XIV-lea în contextul armistițiului din Ucraina",
-    "rezumat": "Suveranul Pontif s-a rugat pentru pacea de Crăciun, în timp ce armistițiul dintre Ucraina și Rusia este respectat pe front. Situația rămâne în atenția presei internaționale și regionale.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/papa-leon-al-xivlea-se-roaga-pentru-pacea-craciunului-in-timp-ce-armistitiul-dintre-ucraina-si-rusia-este-respectat",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x791x2/large/6b2dfafd0660b_papa-vatican-media.webp",
-    "data": "2026-12-25T06:12:18Z"
-  },
-  {
-    "titlu": "Canotajul și natația au dominat sportul românesc în anul 2026",
-    "rezumat": "Anul 2026 a confirmat natația și canotajul drept piloni principali ai performanței sportive din România. Sportivi de renume precum David Popovici și Simona Radiș au obținut rezultate remarcabile.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/retrospectiva-canotajul-si-natatia-fortele-dominante-ale-sportului-romanesc-in-2026-david-popovici-si-simona-radis-au-stralucit-din-nou-1922400025002026120823081266",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23081266/1/fb-david-popovici-raed-krishan.jpg?width=640",
-    "data": "2026-12-25T06:12:18Z"
-  },
-  {
-    "titlu": "A renunțat la doctorat și s-a mutat în Taiwan după ce a învins cancerul",
-    "rezumat": "După o lungă recuperare în urma bolii, un tânăr cercetător a decis să renunțe la studiile doctorale în inteligență artificială. El s-a mutat în Taiwan pentru a o lua de la zero și a învăța mandarină.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/cambridge-doctorate-quit-after-cancer-relocated-taiwan-learn-mandarin-2026-12",
-    "imagine": "https://i.insider.com/6b23b081bcb528b2c13f7a9a?width=1200&format=jpeg",
-    "data": "2026-12-25T06:12:18Z"
-  },
-  {
-    "titlu": "Ghidul generației Alpha: ce înseamnă termenii folosiți de copii",
-    "rezumat": "Cuvinte precum „Skibidi”, „Sigma” sau „Rizz” au devenit parte din limbajul zilnic al copiilor și adolescenților. Aceste expresii, preluate din mediul online și jocuri, sunt adesea greu de înțeles de către părinți.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/social/dictionarul-generatiei-alpha-ce-inseamna-cuvintele-si-expresiile-pe-care-copiii-le-folosesc-dar-parintii-nu-le-inteleg-4093635",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI0JTJGMzE0MjU0OV8zMTQy/NTQ5X0N1dmludGUtc2ktZXhwcmVzaWkt/Zm9sb3NpdGUtZGUtY29waWktcGUtY2Fy/ZS1wYXJpbnRpaS1udS1sZS1pbnRlbGVn/Xy1TdXJzYS1Gb3RvLUdldHR5LUltYWdl/cy5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD03YmJkNmExM2I4MDUwNWNmNTY3ZmU4MmEyMjM3NGYyOA==.thumb.jpg",
-    "data": "2026-12-25T06:12:18Z"
-  },
-  {
-    "titlu": "Ofertă de 1,5 milioane de dolari pentru FCSB în ziua de Crăciun",
-    "rezumat": "Gigi Becali a pregătit schimbări importante în lotul echipei FCSB în această iarnă. Clubul a oficializat deja primele transferuri pentru a întări formația în a doua parte a sezonului.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/au-pus-pe-masa-1-5-milioane-de-dolari-veste-mare-pentru-gigi-becali-in-ziua-de-craciun.html",
-    "imagine": "https://www.sport.ro/img/2026/12/02/074322/deschidere-becali.jpeg?fm=jpg&q=80&fit=crop&crop=1042%2C586%2C0%2C0&w=1280",
-    "data": "2026-12-25T06:12:18Z"
   }
 ]
