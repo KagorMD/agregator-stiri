@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Finlanda confirmă că obiectul doborât este o rachetă rusă",
+    "rezumat": "Avioanele de vânătoare finlandeze au doborât ceea ce se credea inițial a fi o dronă. Autoritățile au confirmat ulterior că este vorba despre o rachetă de croazieră rusească.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/finland-russian-cruise-missile-stubb-b3108394.html",
+    "imagine": "https://static.independent.co.uk/2026/12/23/13/Finland_Drone_Shot_Down_5544_.jpg?trim=0,0,1,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-25T12:42:31Z"
+  },
+  {
+    "titlu": "Bucătăria moldovenească, pe locul 82 în clasamentul internațional TasteAtlas",
+    "rezumat": "Republica Moldova ocupă poziția 82 în topul mondial al gastronomiei, fiind devansată considerabil de România. Platforma TasteAtlas a acordat bucătăriei moldovenești un punctaj de 3,91.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/bucataria-moldoveneasca-la-coada-clasamentului-mondial-romania-ne-devanseaza-cu-58-de-pozitii",
+    "imagine": "https://bani.md/wp-content/uploads/2026/12/2a07ff00-19c5-4d77-806d-6339dbd8fbfb.jpg",
+    "data": "2026-12-25T12:42:31Z"
+  },
+  {
+    "titlu": "Mesajul de Crăciun al Papei Leon al XIV-lea pentru pace",
+    "rezumat": "Suveranul Pontif s-a rugat pentru victimele din Ucraina, Fâșia Gaza și Sudan. El a atras atenția asupra numărului tot mai mare de civili afectați și a ajutorului umanitar insuficient.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/82/93/1200x675_cmsv2_ed41dfc6-f3ce-5c9e-8c82-38b90af7f529-10048293.jpg",
+    "data": "2026-12-25T12:42:31Z"
+  },
+  {
+    "titlu": "Avertismentul IGSU privind pericolele din vacanța de iarnă",
+    "rezumat": "Inspectoratul General pentru Situații de Urgență le cere părinților să-și supravegheze atent copiii. Cele mai mari riscuri sunt legate de gheața subțire a lacurilor, articolele pirotehnice și sobele nesupravegheate.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/928d52553a37bbbc/aveti-grija-la-sobe-si-petarde-si-nu-lasati-copiii-pe-gheata-lacurilor-recomandarile-igsu-pentru-parinti-in-perioada-vacantei-de-iarna.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261225141236/cf2f996bff8877aa6c6f7d9b09cb588276fb754b55b5709ce480f35ce715a086.png",
+    "data": "2026-12-25T12:42:31Z"
+  },
+  {
+    "titlu": "Două seisme au avut loc vineri în Vrancea",
+    "rezumat": "Zona seismică Vrancea a fost activată vineri de două cutremure. Cel mai recent dintre acestea a înregistrat o magnitudine de 3,6.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/doua-cutremure-vineri-in-zona-vrancea-1922403525222026121423087925",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23087925/1/cutremur.jpg?width=640",
+    "data": "2026-12-25T12:42:31Z"
+  },
+  {
+    "titlu": "Apelul Papei Leon al XIV-lea privind riscurile inteligenței artificiale",
+    "rezumat": "Suveranul Pontif a avertizat că demnitatea umană nu trebuie sacrificată de dragul profitului. Mesajul a fost transmis cu ocazia sărbătorilor de Crăciun.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/papa-leon-al-xiv-lea-avertizeaza-asupra-riscurilor-inteligentei-artificiale-demni",
+    "imagine": "https://www.datocms-assets.com/43475/1798200041-ap26359412670323.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-25T12:42:31Z"
+  },
+  {
+    "titlu": "Ultima Superlună din 2026 a luminat cerul de Crăciun",
+    "rezumat": "Ajunul Crăciunului a oferit un spectacol astronomic rar, fiind cea mai mare și strălucitoare Lună plină din ultimii opt ani. Un fenomen similar va mai avea loc abia în 2045.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/sci-tech/ultima-superluna-din-2026-urmatorul-moment-similar-va-avea-loc-in-2045-ce-planete-pot-fi-vazute-pe-cer-dupa-ora-2300-4094603",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI1JTJGMzE0MzA5NF8zMTQz/MDk0X3Byb2ZpbWVkaWEtMTE2MjM1MDY3/My5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD0yNzYyY2NjMGE1MjYwYTA4MGZlZjllZWE2OWQ3YWI2OA==.thumb.jpg",
+    "data": "2026-12-25T12:42:31Z"
+  },
+  {
+    "titlu": "Descoperire arheologică excepțională în Egipt după 3.200 de ani",
+    "rezumat": "Arheologii au scos la lumină sarcofagele aparținând fiului faraonului Ramses al II-lea și mamei sale. Descoperirea aduce noi lămuriri privind misterele familiei regale antice.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/descoperire-arheologica-spectaculoasa-in-egipt-dupa-mai-bine-de-3-200-de-ani-au-fost-gasite-sarcofagele-fiului-faraonului-ramses-al-ii-lea-si-ale-mamei-sale",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/arheologie-egipt.jpg",
+    "data": "2026-12-25T12:42:31Z"
+  },
+  {
     "titlu": "Cele mai populare experimente și instrumente AI din 2026",
     "rezumat": "O retrospectivă a celor mai apreciate teste și aplicații de inteligență artificială din ultimul an. Articolul analizează ce au citit cel mai mult pasionații și care este perspectiva actuală a experților în domeniu.",
     "sursa": "ZDNET",
@@ -6226,77 +6298,5 @@
     "link": "https://adevarul.ro/stiri-interne/evenimente/ce-l-a-facut-pe-ceausescu-sa-fuga-din-sediul-2581649.html",
     "imagine": "https://cdn.adh.reperio.news/image-7/7b4684ec-904f-408f-a7b8-98a8d128526e/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
     "data": "2026-12-24T16:02:12Z"
-  },
-  {
-    "titlu": "Chimcomplex convoacă acționarii pentru extinderea activității",
-    "rezumat": "Consiliul de Administrație al Chimcomplex Borzești a decis convocarea Adunării Generale Extraordinare a Acționarilor pentru luna februarie 2027. Compania intenționează să deschidă două sucursale noi și să își lărgească domeniul de activitate.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/chimcomplex-vrea-sa-si-deschida-doua-sucursale-noi-si-sa-si-extinda-domeniul-de-activitate_1008122.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/02/Chimcomplex-Sucursala-Rm.-Valcea.jpg",
-    "data": "2026-12-24T16:02:12Z"
-  },
-  {
-    "titlu": "Proiectul „CulturVillage” aduce concerte gratuite în satele din Moldova",
-    "rezumat": "Locuitorii din mediul rural au acces la evenimente culturale gratuite prin intermediul proiectului „CulturVillage”. Inițiativa sprijină tinerii muzicieni și apropie arta de comunitățile satelor din Republica Moldova.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93440/cultura-mai-aproape-de-oamenii-de-la-sate-concerte-gratuite-pentru-localnici-si-oportunitati-pentru-tinerii-muzicieni",
-    "imagine": "https://storage.moldova1.md/images/c615fb74-f05c-4b6d-b16a-24cec11fc749.jpg",
-    "data": "2026-12-24T16:02:12Z"
-  },
-  {
-    "titlu": "Amenzi usturătoare pentru tăierea ilegală a brazilor de Crăciun",
-    "rezumat": "Tăierea ilegală a brazilor din păduri, parcuri sau spații verzi se sancționează cu amenzi de până la 25.000 de lei. Inspectoratul pentru Protecția Mediului recomandă achiziționarea pomilor din pepiniere autorizate.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/amenzi-de-pana-la-25-de-mii-de-lei-pentru-taierea-ilegala-a-brazilor",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798127152485-94wwk6dy0ym.jpeg",
-    "data": "2026-12-24T15:52:34Z"
-  },
-  {
-    "titlu": "Programul naționalei Moldovei în preliminariile Campionatului European din 2028",
-    "rezumat": "UEFA a stabilit programul meciurilor din grupa L pentru preliminariile Euro 2028. Reprezentativa Moldovei va debuta pe teren propriu împotriva Gibraltarului, pe 26 martie 2027.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/programul-meciurilor-nationalei-moldovei",
-    "imagine": "https://moldfootball.com/upfiles/info_line/72e13363886fdb1afc84460d62efe5a784910499.jpg",
-    "data": "2026-12-24T15:52:34Z"
-  },
-  {
-    "titlu": "Vremea de Crăciun: Cer noros și temperaturi de până la 4 grade",
-    "rezumat": "De Crăciun, vremea va fi predominant norosă, cu slabe precipitații în anumite regiuni. Temperaturile vor ajunge, atât ziua, cât și noaptea, la cel mult 4 grade Celsius.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/fara-fulgi-de-nea-de-craciun-cum-va-fi-vremea-vineri",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/jucarie-brad.jpg",
-    "data": "2026-12-24T15:52:34Z"
-  },
-  {
-    "titlu": "Alertă aeriană în județul Tulcea după posibila pătrundere a unor drone",
-    "rezumat": "Locuitorii din nordul județului Tulcea au primit un mesaj RO-Alert joi seară, din cauza unei posibile incursiuni de drone. Autoritățile le cer cetățenilor să rămână calmi și să sune la 112 dacă observă obiecte căzute.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/social/mesaj-ro-alert-emis-in-nordul-judetului-tulcea-dupa-o-posibila-incursiune-a-unor-drone-recomandarile-autoritatilor-4093913",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIzJTJGMzE0MTc3NF8zMTQx/Nzc0X0NvcHktb2YtVW50aXRsZWQtMjYu/cG5nJnc9MTIwMCZoPTYzMCZ6Yz0xJmhh/c2g9N2U5M2QyZGVjZjU5MWRlMzAzYWJhMDYxNzI1NjIxZGI=.thumb.jpg",
-    "data": "2026-12-24T15:52:34Z"
-  },
-  {
-    "titlu": "Surpriză emoționantă pentru un băiețel bolnav de cancer din SUA",
-    "rezumat": "O comunitate din statul Georgia s-a mobilizat exemplar și a montat zeci de reni uriași pe străzi. Gestul a fost făcut pentru a-i aduce zâmbetul pe buze unui băiat în vârstă de 9 ani diagnosticat cu cancer.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/copil-cancer-reni-gonflabili-georgia-21095332",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/bosko-sekulovic-11.jpg",
-    "data": "2026-12-24T15:52:34Z"
-  },
-  {
-    "titlu": "15 orașe mici din SUA care organizează sărbători spectaculoase de Crăciun",
-    "rezumat": "De la piețe tradiționale de Crăciun până la spectaculoase jocuri de lumini, mai multe localități mici din Statele Unite marchează sărbătorile de iarnă în moduri deosebite.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/best-christmas-towns-usa",
-    "imagine": "https://i.insider.com/6b298a283a1d80f3ecacf688?width=1200&format=jpeg",
-    "data": "2026-12-24T15:52:34Z"
   }
 ]
