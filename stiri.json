@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Trump va semna legea privind restricționarea exportului de cipuri AI",
+    "rezumat": "Președintele american Donald Trump a confirmat că va promulga legea care limitează exportul de cipuri avansate pentru inteligență artificială. Decizia vine în pofida temerilor legate de impactul negativ asupra economiei SUA și a relațiilor cu China.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/trump-anunta-ca-va-semna-legea-care-restrictioneaza-exporturile-de-cipuri-avansate-1922402025362026120623086944",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23086944/1/g20-doral-trump-reut-lef.jpg?width=640",
+    "data": "2026-12-25T04:42:24Z"
+  },
+  {
+    "titlu": "Vânători indigeni din Canada ajută la detectarea unei boli la caribu",
+    "rezumat": "Comunitățile indigene din Canada sprijină cercetătorii în monitorizarea unei boli care afectează caribucii, o problemă agravată probabil de schimbările climatice. Această colaborare aduce contribuții esențiale pentru conservarea mediului în zonă.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/22233406/BGC1.jpg",
+    "data": "2026-12-25T04:42:24Z"
+  },
+  {
     "titlu": "Ford avertizează privind riscul scurgerilor de monoxid de carbon la două modele SUV",
     "rezumat": "Producătorul auto Ford a semnalat că defecțiuni la sistemul de evacuare al modelelor Bronco Sport și Escape pot genera scurgeri periculoase de monoxid de carbon chiar și în timpul deplasării. Problema, asociată deja cu două decese, extinde riscurile semnalate anterior, care vizau doar funcționarea la ralanti.",
     "sursa": "News.ro",
@@ -6279,24 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz",
     "imagine": "https://images.euronews.com/articles/stories/10/04/69/72/1200x675_cmsv2_f30f7c25-2282-57d3-8db6-cdcc1fd580a5-10046972.jpg",
-    "data": "2026-12-24T09:32:30Z"
-  },
-  {
-    "titlu": "Noi descoperiri la Soroca: componentă de luptă de 90 kg găsită lângă drona căzută",
-    "rezumat": "Poliția a oferit detalii noi despre drona prăbușită în raionul Soroca, în satul Țepilova. La fața locului au fost găsite fragmente din motor și aripi, precum și o componentă de luptă de 90 kg.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/noi-detalii-despre-drona-cazuta-la-soroca-o-componenta-de-lupta-de-90-kg-gasita-la-fata-locului",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/drona-.jpg",
-    "data": "2026-12-24T09:32:30Z"
-  },
-  {
-    "titlu": "Actualizări de ultimă oră din economie și finanțe pe Bursa.ro",
-    "rezumat": "Platforma oferă știri și relatări riguroase din domeniul economic, financiar, politic și tehnologic. Utilizatorii au acces la informații de primă mână actualizate în timp real.",
-    "sursa": "Bursa.ro",
-    "regiune": "RO",
-    "link": "https://www.bursa.ro/omul-sminteste-locul",
-    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
     "data": "2026-12-24T09:32:30Z"
   }
 ]
