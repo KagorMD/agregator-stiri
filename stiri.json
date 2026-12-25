@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Racheta balistică FP-7, noul avantaj strategic al Ucrainei pe front",
+    "rezumat": "Ucraina a folosit în luptă, încă din luna octombrie, propria sa rachetă balistică, numită FP-7. Această armă dezvoltată intern oferă un sprijin esențial operațiunilor militare ale Kievului.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/ukraine-ballistic-missile-fp-7-russia-strike-b3108330.html",
+    "imagine": "https://static.independent.co.uk/2026/12/24/11/33/fp-7-698f196f.jpeg?trim=0,1,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-25T04:52:35Z"
+  },
+  {
+    "titlu": "China a transmis OMS datele privind cele trei cazuri de MERS",
+    "rezumat": "Autoritățile chineze au finalizat analizele pentru cele trei cazuri de infecție cu virusul MERS, dintre care unul s-a soldat cu un deces. Informațiile au fost comunicate oficial Organizației Mondiale a Sănătății.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/coronavirusul-mers-china-a-comunicat-rezultatele-analizelor-in-cazul-celor-trei-persoane-infectate-dintre-care-una-a-murit-1922405925402026120523086923",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23086923/1/covid.jpg?width=640",
+    "data": "2026-12-25T04:52:35Z"
+  },
+  {
     "titlu": "Trump va semna legea privind restricționarea exportului de cipuri AI",
     "rezumat": "Președintele american Donald Trump a confirmat că va promulga legea care limitează exportul de cipuri avansate pentru inteligență artificială. Decizia vine în pofida temerilor legate de impactul negativ asupra economiei SUA și a relațiilor cu China.",
     "sursa": "News.ro",
@@ -6279,24 +6297,6 @@
     "regiune": "RO",
     "link": "https://stirileprotv.ro/stiri/actualitate/ministerul-transporturilor-a-estimat-la-152-2-milioane-de-euro-costul-restaurarii-bratului-bala-de-pe-dunare.html",
     "imagine": "https://stirileprotv.ro/img/2026/08/08/090305/barje-dunare-inquam-photos-ovidiu-micsik.jpg?fm=jpg&q=80&fit=crop&crop=3840%2C2160%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-24T09:32:30Z"
-  },
-  {
-    "titlu": "Zelenski propune prelungirea armistițiului de Crăciun până pe 8 ianuarie",
-    "rezumat": "Președintele ucrainean Volodimir Zelenski a cerut extinderea armistițiului actual până la Crăciunul de rit vechi, pe 8 ianuarie. Măsura vine în continuarea încetării focului convenite recent.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/zelenski-a-propus-prelungirea-armistitiului-de-craciun-pana-pe-8-ianuarie",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798104122628-0zmziu7vgv79.webp",
-    "data": "2026-12-24T09:32:30Z"
-  },
-  {
-    "titlu": "Tancuri petroliere avariate în Strâmtoarea Ormuz în urma unor explozii",
-    "rezumat": "Patru tancuri petroliere au lovit mine maritime și au luat foc în Strâmtoarea Ormuz. Incidentul a fost confirmat de autoritățile iraniene, care au anunțat și distrugerea unei drone americane.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/69/72/1200x675_cmsv2_f30f7c25-2282-57d3-8db6-cdcc1fd580a5-10046972.jpg",
     "data": "2026-12-24T09:32:30Z"
   }
 ]
