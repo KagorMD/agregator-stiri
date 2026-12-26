@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Premieră istorică în NBA: LeBron James a jucat împotriva fiului său",
+    "rezumat": "LeBron James a evoluat într-un meci oficial împotriva fiului său, Bronny. Veteranul a marcat 24 de puncte în confruntarea dintre echipele lor.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93572/s-a-scris-istorie-in-nba-lebron-james-implicat-in-primul-duel-tata--fiu",
+    "imagine": "https://storage.moldova1.md/images/f484558c-c7b2-4a07-aa31-565d10408203.jpg",
+    "data": "2026-12-26T14:02:36Z"
+  },
+  {
+    "titlu": "Descoperire arheologică rară în Dunăre: lingouri celtice de acum 2.200 de ani",
+    "rezumat": "Aproximativ o tonă de fier celtic, constând din cel puțin 500 de bare, a fost descoperită în Austria Superioară. Această găsire arheologică oferă noi detalii despre economia vechilor celți.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/26/500-celtic-iron-bars-found-in-the-danube-hint-at-2200-year-old-shipwreck",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/90/50/1200x675_cmsv2_439e7890-25c4-57e8-b1af-4761b8474583-10049050.jpg",
+    "data": "2026-12-26T14:02:36Z"
+  },
+  {
+    "titlu": "Cele mai importante subiecte spațiale ale anului 2026",
+    "rezumat": "Viitorul orbitei joase a Pământului și explorarea Lunii de către echipaje umane au dominat principalele știri din domeniul cosmonauticii în acest an.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/top-space-news-2026",
+    "imagine": "https://spectrum.ieee.org/media-library/detailed-illustration-mapping-the-orbital-paths-of-planets-asteroids-and-comets-around-the-sun.jpg?id=68963214&width=1200&height=600&coordinates=0%2C559%2C0%2C618",
+    "data": "2026-12-26T14:02:36Z"
+  },
+  {
+    "titlu": "Noi nume adăugate pe lista artiștilor interziși în Republica Moldova",
+    "rezumat": "Ministerul Culturii de la Chișinău a extins registrul persoanelor culturale a căror prezență nu este recomandată în țară. Lista a ajuns la un total de 35 de poziții.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/4ba52a4819f408f6/ministerul-culturii-a-extins-lista-artistilor-nerecomandati-pe-teritoriul-moldovei-navai-alexei-panin-si-didula-printre-ei.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261224211248/079e55b68aad942c4bb7ebda1d963ead69d3daa50a64558e5b09398ebccf5c7a.png",
+    "data": "2026-12-26T14:02:36Z"
+  },
+  {
+    "titlu": "Rețeaua secretă care îi ajută pe soldații ruși să dezerteze",
+    "rezumat": "Organizația condusă de Grigori Sverdlin sprijină cetățenii ruși să scape de pe frontul din Ucraina. Inițiativa oferă alternative pentru evitarea conflictului armat.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/get-lost-russia-ukraine-war-b3103835.html",
+    "imagine": "https://static.independent.co.uk/2026/12/20/19/21/A-Russian-soldier-who-spent-18-months-fighting-against-Ukraine-and-used-his-familys-entire-savings-t-867e6028.png?trim=50,3,42,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-26T14:02:36Z"
+  },
+  {
+    "titlu": "Avertisment de la Kiev: Rusia pregătește un atac masiv de sărbători",
+    "rezumat": "Președintele Volodimir Zelenski trage un semnal de alarmă pe baza datelor serviciilor secrete. Liderul ucrainean solicită o implicare mai consistentă din partea Statelor Unite.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/zelenski-semnal-de-alarma-rusia-pregateste-un-nou-atac-masiv-liderul-de-la-kiev-cere-o-implicare-mai-activa-a-sua-21099719",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/08/8135581-hepta_mediafax_foto-dpa_hepta-scaled.jpg",
+    "data": "2026-12-26T14:02:36Z"
+  },
+  {
+    "titlu": "Cadourile primite de Maia Sandu în a doua jumătate a anului",
+    "rezumat": "Președinta Republicii Moldova a primit 13 cadouri protocolare în valoare totală de peste 23.000 de lei. Printre obiecte se numără piese vestimentare și diverse simboluri culturale.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/moldova/cadouri-pentru-maia-sandu-ce-obiecte-de-lux-arta-si-simboluri-culturale-a-primit-presedinta-republicii-moldova-in-2026-4095537",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwNyUyRjIzJTJGMjMxMjYzN18yMzEy/NjM3X01haWEtU2FuZHUtMS5qcGcmdz0x/MjAwJmg9NjMwJnpjPTEmaGFzaD0zM2Vk/ZWEyNjRlYWQ3MWQ4ODNhYjA5MzU3Yzc4NDkyMQ==.thumb.jpg",
+    "data": "2026-12-26T14:02:36Z"
+  },
+  {
+    "titlu": "Impactul integrării europene asupra vieții cetățenilor moldoveni în 2026",
+    "rezumat": "Anul 2026 a adus beneficii concrete pentru cetățenii din Republica Moldova, precum tarife reduse la roaming și transferuri ieftine în euro. De asemenea, fondurile europene au finanțat investiții importante în spitale și infrastructură.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/politic/zece-schimbari-prin-care-apropierea-de-ue-s-a-facut-simtita-in-republica-moldova-in-2026-de-la-roaming-si-transferuri-in-euro-la-investitii-in-spitale-si-drumuri---2775070.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/26/1798293302-27f6da0c-8302-4888-86fa-492dcabe80a2.webp",
+    "data": "2026-12-26T14:02:36Z"
+  },
+  {
+    "titlu": "Viscol puternic în Japonia: Peste 200 de zboruri anulate de sărbători",
+    "rezumat": "Ninsorile abundente au creat probleme majore de transport în nordul Japoniei. Autoritățile au emis avertizări de vreme severă, afectând planurile de vacanță a mii de pasageri.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/ninsori-puternice-in-japonia-si-avertisment-de-viscol-violent-in-nord-peste-200-de-zboruri-anulate-aeroporturi-intesate-in-perioada-vacantei-1922405226102026121523090664",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23090664/1/japonia-ninsoare-sapporo-26-dec-afp.jpg?width=640",
+    "data": "2026-12-26T14:02:36Z"
+  },
+  {
     "titlu": "Meniul de Crăciun al fotbalistului Marcos Llorente a stârnit controverse",
     "rezumat": "Mijlocașul lui Atletico Madrid a atras numeroase critici pe rețelele de socializare din cauza alegerilor culinare pentru cina de Crăciun. Gestul său a devenit rapid un subiect viral, comentat intens în presa internațională.",
     "sursa": "Economica.net",
@@ -6217,86 +6298,5 @@
     "link": "https://www.digi24.ro/stiri/externe/fostul-ministru-britanic-al-apararii-convocat-pe-mail-in-fata-unui-tribunal-militar-din-moscova-acuzat-de-terorism-reactia-londrei-4094815",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI1JTJGMzE0MzIxM18zMTQz/MjEzX3Byb2ZpbWVkaWEtMDc4Nzc4MjA4/MS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD05YTk1YmMyYmUwNzExY2FjMDQ5ZjQ4NDg0MzZjNjJkZg==.thumb.jpg",
     "data": "2026-12-25T14:42:25Z"
-  },
-  {
-    "titlu": "Atac armat sângeros în Franța în ziua de Crăciun",
-    "rezumat": "O persoană a murit și alta a fost rănită grav în urma unui schimb de focuri produs la Villejuif, lângă Paris. Trei suspecți au reușit să fugă de la locul faptei și sunt căutați de autorități.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/0191e8a79c675997/video-atac-armat-in-franta-chiar-in-ziua-de-craciun-un-mort-si-un-ranit-grav-dupa-un-schimb-de-focuri-in-apropiere-de-paris.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261225161232/f89122c22528a3abe2e55646bad865ec5bf4c0c8105a79487f069e99f2e64bc3.png",
-    "data": "2026-12-25T14:42:25Z"
-  },
-  {
-    "titlu": "Uzbekistanul își propune un PIB de miliarde și își laudă campionii",
-    "rezumat": "Președintele Shavkat Mirziyoyev a folosit titlul mondial obținut de șahistul Javokhir Sindarov pentru a sublinia importanța educației. Totodată, liderul a evidențiat obiectivele economice majore ale țării.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/25/uzbekistans-president-honours-world-chess-champion-sindarov-and-sets-430bn-gdp-target-in-a",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/79/91/1200x675_cmsv2_38fa35ec-aba7-5dac-be51-e29594e55b62-10047991.jpg",
-    "data": "2026-12-25T14:42:25Z"
-  },
-  {
-    "titlu": "Antoni Ivanov vrea să plece de la UTA Arad după doar patru luni",
-    "rezumat": "Fotbalistul în vârstă de 31 de ani este nemulțumit că a primit un singur salariu de la sosirea la club. El ia în calcul despărțirea de formația arădeană în perioada de transferuri din această iarnă.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/vrea-sa-plece-dupa-doar-4-luni-e-nemultumit-ca-a-primit-un-singur-salariu.html",
-    "imagine": "https://www.sport.ro/img/2025/09/13/070612/mihalcea-uta-imago1065903112.jpg?fm=jpg&q=80&fit=crop&crop=4502%2C2533%2C0%2C106&w=1280",
-    "data": "2026-12-25T14:42:25Z"
-  },
-  {
-    "titlu": "Andrea Compagno este gata să semneze cu o nouă echipă",
-    "rezumat": "Atacantul italian în vârstă de 30 de ani este liber de contract după despărțirea de formația sud-coreeană Jeonbuk Hyundai. Acesta poartă discuții pentru a-și continua cariera tot în Asia.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/andrea-compagno-a-luat-decizia-si-e-gata-de-revenire-4680247",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwNyUyRjMxMTQ3MzBfMzExNDczMF9j/b21wYWduby5wbmcmdz0xMjAwJmg9NjMw/JnpjPTEmaGFzaD00MjdlYzM1Y2RmMWY4ZWQzYjQxNGI3M2JlNjg5MjU4Yw==.thumb.jpg",
-    "data": "2026-12-25T14:42:25Z"
-  },
-  {
-    "titlu": "Limbajul generației Alpha creează bariere de comunicare cu părinții",
-    "rezumat": "Termeni precum „Skibidi”, „Sigma” sau „Delulu” au devenit foarte populari în rândul copiilor și adolescenților. Expresiile, preluate din mediul online și jocuri video, sunt adesea greu de înțeles de către adulți.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/copiii-vorbesc-parintii-nu-inteleg-dictionarul-generatiei-alpha-explicat-pe-intelesul-tuturor",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/parinti-copii.png",
-    "data": "2026-12-25T14:42:25Z"
-  },
-  {
-    "titlu": "Pompierii din Căușeni au primit autospeciale noi cu fonduri europene",
-    "rezumat": "Direcția Regională Situații Excepționale Căușeni a intrat în posesia a patru vehicule noi, în valoare de peste 531.000 de euro. Echipamentele vor fi folosite pentru stingerea incendiilor forestiere și intervenții în zone greu accesibile.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/salvatorii-si-pompierii-din-causeni-au-primit-patru-vehicule-noi-cu-sprijinul-ue",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798209438551-ihfvrm99mv.jpg",
-    "data": "2026-12-25T14:42:25Z"
-  },
-  {
-    "titlu": "Doliu în atletism: Clarence Munyai a încetat din viață la 28 de ani",
-    "rezumat": "Atletul sud-african, campion național la proba de 200 de metri, a murit la vârsta de 28 de ani. Vestea tragică a fost confirmată oficial de familia sportivului printr-un comunicat.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/atletism-clarence-munyai-campion-sud-african-la-200-m-a-murit-la-28-de-ani-1922401225132026121623087963",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23087963/1/122526-patent4.jpg?width=640",
-    "data": "2026-12-25T14:42:25Z"
-  },
-  {
-    "titlu": "Iga Świątek, calificare în semifinalele turneului demonstrativ de la Seul",
-    "rezumat": "Jucătoarea poloneză de tenis s-a calificat în careul de ași al competiției „The Six” după ce a învins-o pe italianca Jasmine Paolini. Świątek a reușit o revenire spectaculoasă pe parcursul setului secund.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93519/iga-świątek-s-a-calificat-in-semifinalele-turneului-demonstrativ-de-la-seul",
-    "imagine": "https://storage.moldova1.md/images/a77c69d2-d7da-411f-85ee-09926e9513ee.jpg",
-    "data": "2026-12-25T14:42:25Z"
-  },
-  {
-    "titlu": "Final de armistițiu pe frontul din Ucraina",
-    "rezumat": "Armistițiul temporar de Crăciun dintre Rusia și Ucraina se apropie de final, ambele tabere acuzându-se reciproc de încălcarea înțelegerii. Răgazul pe front urmează să expire vineri seară.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/armistitiul-de-craciun-dintre-rusia-si-ucraina-se-apropie-de-sfarsit-ambele-tabere-se-acuza-de-incalcarea-intelegeri",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/680ad2288e1f7e6f0fe12dab39591fb9-1.jpg",
-    "data": "2026-12-25T14:32:21Z"
   }
 ]
