@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Avertismente pentru Trump privind o intervenție militară în Cuba",
+    "rezumat": "Presiunea tot mai mare exercitată de administrația Trump asupra Cubei stârnește îngrijorări cu privire la o posibilă intervenție militară americană în America Latină.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2fdf083f83-1798299400.jpg?resize=1920%2C1440",
+    "data": "2026-12-26T17:52:25Z"
+  },
+  {
+    "titlu": "Inteligența artificială ar putea rezolva o mare enigmă matematică",
+    "rezumat": "Matematicianul Levent Alpöge a folosit inteligența artificială pentru a genera o demonstrație a ipotezei lui Riemann. Deși experții cred că este corectă, demonstrația în cod nu este complet înțeleasă de oameni.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/humanoid-ai-robot-hologram-screen-solving-physics-math-problems.webp",
+    "data": "2026-12-26T17:52:25Z"
+  },
+  {
+    "titlu": "Atac cibernetic asupra grupului Nexi: mii de tranzacții compromise",
+    "rezumat": "Compania italiană de plăți Nexi a anunțat că un atac cibernetic din 10 decembrie a afectat datele bancare pentru circa 42.000 de tranzacții. Incidentul a fost confirmat oficial pe baza datelor furnizate de Reuters.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/atacul-cibernetic-asupra-grupului-italian-nexi-a-compromis-datele-bancare-aferente-unui-numar-de-42-000-de-tranzactii-1922403926082026121923091163",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23091163/1/nexi.jpg?width=640",
+    "data": "2026-12-26T17:52:25Z"
+  },
+  {
+    "titlu": "ANAF reia controalele de averi în rândul maneliștilor",
+    "rezumat": "Inspectorii fiscali vor relua verificările averilor în rândul unor interpreți de manele începând din ianuarie 2027. Măsura vine după ce s-a constatat că aceștia dețin bunuri a căror proveniență a veniturilor trebuie clarificată.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/anaf/controale-manelisti-venituri-2055832",
+    "imagine": "https://s1.ziareromania.ro/?mmid=f1c6956b14ff85891e",
+    "data": "2026-12-26T17:52:25Z"
+  },
+  {
+    "titlu": "Cuba avertizează că este pregătită să se apere în fața SUA",
+    "rezumat": "Ambasadorul Cubei în Franța susține că insula este gata să se apere până la capăt în cazul unei intervenții militare americane. Totodată, Havana a lansat un apel ferm pentru reluarea negocierilor.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/cuba-pregatita-sa-se-apere-in-cazul-unei-interventii-militare-a-sua-21099909",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/615fba5631be7e51886b77bf137ad4a9.webp",
+    "data": "2026-12-26T17:52:25Z"
+  },
+  {
+    "titlu": "A câștigat la loterie a doua oară și a ajuns la spital",
+    "rezumat": "Un american din Maryland a câștigat pentru a doua oară un premiu substanțial la loto, de 30.000 de dolari. Emoțiile copleșitoare l-au făcut însă să creadă că suferă un infarct și a avut nevoie de îngrijiri medicale.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/un-american-a-castigat-30-000-de-dolari-la-loterie-pentru-a-doua-oara-dar-a-ajuns-la-spital-am-crezut-ca-fac-infarct-4095655",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI2JTJGMzE0Mzg3NV8zMTQz/ODc1X0dldHR5SW1hZ2VzLTExMzA3MDgz/MjUuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9YjhjOGViMTMxNjVlY2NlMTlkNGEzZjU2YjcwZjliZDk=.thumb.jpg",
+    "data": "2026-12-26T17:52:25Z"
+  },
+  {
+    "titlu": "Alertă RO-Alert de drone în județul Tulcea",
+    "rezumat": "Locuitorii din nordul și estul județului Tulcea au primit mesaje RO-Alert în a doua zi de Crăciun. Avertismentul semnala riscul unei posibile incursiuni de drone în zonă.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/alerta-in-nordul-si-estul-judetului-tulcea-locuitorii-avertizati-asupra-unei-posibile-incursiuni-de-drone.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/26/172127/armata-romana-id156562-inquam-photos-ovidiu-dumitru-matiu.webp?fm=jpg&q=80&fit=crop&crop=1920%2C1080%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-26T17:52:25Z"
+  },
+  {
+    "titlu": "Bilanț tragic: peste 7.000 de morți din cauza Ebola în Congo",
+    "rezumat": "Guvernul Republicii Democrate Congo raportează că epidemia de Ebola a provocat moartea a peste 7.000 de persoane. Virusul continuă să se răspândească rapid în această regiune.",
+    "sursa": "Channel 4 News",
+    "regiune": "INT",
+    "link": "https://www.channel4.com/news/more-than-7000-people-killed-in-rapidly-growing-drc-ebola-outbreak",
+    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/CONGO-EBOLA-STILL.jpg",
+    "data": "2026-12-26T17:52:25Z"
+  },
+  {
+    "titlu": "Tot mai mulți moldoveni declară limba română ca maternă",
+    "rezumat": "Datele recensământului din 2024 arată o creștere de aproximativ 10% a numărului celor care consideră limba română drept limbă maternă în Republica Moldova. În același timp, limbile minorităților sunt menționate din ce în ce mai rar.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93570/tot-mai-multi-locuitori-ai-republicii-moldova-declara-romana-drept-limba-materna",
+    "imagine": "https://storage.moldova1.md/images/ea88971f-102c-4817-8231-fec8a72ee7fc.jpg",
+    "data": "2026-12-26T17:52:25Z"
+  },
+  {
     "titlu": "Alertă aeriană în Tulcea și avioane F-16 ridicate de la sol",
     "rezumat": "Locuitorii din nordul și estul județului Tulcea au primit un mesaj RO-Alert sâmbătă seară. Două avioane militare F-16 au fost ridicate de la sol în urma unei notificări privind o țintă aeriană.",
     "sursa": "Gândul",
@@ -6217,86 +6298,5 @@
     "link": "https://www.digi24.ro/stiri/actualitate/misiune-de-salvare-pe-mare-in-ziua-de-craciun-un-pacient-a-fost-evacuat-de-pe-o-nava-aflata-in-largul-portului-constanta-4094923",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI1JTJGMzE0MzMyN18zMTQz/MzI3Xzk4MTY1ODA1M18xNTQwNjc2NTcx/NTQxMzM3XzIxODg4Mjc4OTc1NDI1OTcw/ODlfbi5qcGcmdz0xMjAwJmg9NjMwJnpj/PTEmaGFzaD01M2VjNDgxZDI1ZmVmN2ZhMWQyNWFhOWM5YjhkMTQyNw==.thumb.jpg",
     "data": "2026-12-25T18:02:23Z"
-  },
-  {
-    "titlu": "Reacția companiei „Șapte Spice” după retragerea unor sortimente de pâine",
-    "rezumat": "Reprezentanții companiei „Șapte Spice” au explicat că retragerea mai multor sortimente de pâine a fost o măsură preventivă. Decizia a venit în urma unei defecțiuni tehnice apărute în timpul procesului de producție de pe 23 decembrie.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/76323247813128b8/prima-reactie-a-sapte-spice-dupa-retragerea-de-pe-piata-a-20-de-sortimente-de-paine-ce-spune-compania.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261225181228/5963b2436f1223556d14fb190d0e449d12ed9f26255516356fb1f65f01bfdcd0.png",
-    "data": "2026-12-25T18:02:23Z"
-  },
-  {
-    "titlu": "Avertismentul regelui Charles privind inteligența artificială în mesajul de Crăciun",
-    "rezumat": "În mesajul său tradițional de Crăciun, regele Charles al Marii Britanii a atras atenția asupra riscurilor tehnologiei. El a subliniat că avansul inteligenței artificiale nu trebuie să umbrească niciodată valorile și empatia umană.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/tehnologia-nu-trebuie-sa-eclipseze-niciodata-lumina-umanitatii-a-spus-regele-charles-in-mesajul-de-craciun-1922404825302026121923088584",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23088584/1/regele-charles-x.jpg?width=640",
-    "data": "2026-12-25T18:02:23Z"
-  },
-  {
-    "titlu": "Sărbătoarea Crăciunului în Republica Moldova",
-    "rezumat": "Moldovenii au sărbătorit Crăciunul participând la slujbele religioase de dimineață. Ulterior, aceștia s-au adunat alături de familii și cei dragi pentru a petrece această zi de sărbătoare.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/jurnale-de-stiri/stirile-pro-tv-de-la-ora-20-00-cu-valeria-capra-25-12-2026---2775022.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/25/1798221165-34c42708-eab9-4e57-a853-57b661feff47.webp",
-    "data": "2026-12-25T18:02:23Z"
-  },
-  {
-    "titlu": "Cum și-au petrecut liderii politici ziua de Crăciun",
-    "rezumat": "Liderii politici au pus deoparte disputele politice pe durata sărbătorilor de iarnă. Președintele Nicușor Dan și alți decidenți s-au concentrat pe tradiții, familie și acțiuni de caritate pentru copii.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/politic/de-la-colinde-in-familie-la-daruri-pentru-copiii-din-spitale-cum-au-sarbatorit-craciunul-liderii-politici-676758.html",
-    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/25/w16MJO9AxNt_3O.jpg",
-    "data": "2026-12-25T18:02:23Z"
-  },
-  {
-    "titlu": "Cutremur de 4,5 grade produs în Vrancea în ziua de Crăciun",
-    "rezumat": "Un seism cu magnitudinea 4,5 a avut loc vineri, în ziua de Crăciun, la o adâncime de 15 kilometri în zona seismică Vrancea. Acesta este al treilea cutremur înregistrat în ultimele 24 de ore.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/al-treilea-cutremur-s-a-produs-vineri-dupa-amiaza-de-craciun-a-fost-mult-mai-mare-decat-celelalte",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/07/cutremur.jpg",
-    "data": "2026-12-25T17:52:07Z"
-  },
-  {
-    "titlu": "Cum a salvat o bonă vacanța unei familii la Paris",
-    "rezumat": "Călătoria la Paris alături de părinții în vârstă de 82 de ani și copilul mic a fost o provocare. Angajarea unei bone a îmbunătățit considerabil experiența întregii familii.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/sandwich-generation-multigenerational-vacation-travel-2026-12",
-    "imagine": "https://i.insider.com/6b2301354ded2f4fadf42c9f?width=1200&format=jpeg",
-    "data": "2026-12-25T17:52:07Z"
-  },
-  {
-    "titlu": "Misiune medicală a ARSVOM pentru un membru al echipajului navei Elandra Eagle",
-    "rezumat": "Nava SAR Artemis a Agenției Române de Salvare a Vieții Omenești pe Mare a efectuat vineri o intervenție medicală în zona de ancoraj a Portului Constanța.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/eveniment/misiune-medicala-pentru-acordarea-de-ajutor-medical-unui-membru-al-echipajului-navei-elandra-eagle-aflata-in-zona-de-ancoraj-a-portului-constanta-1922404425102026121923088605",
-    "imagine": "https://i0.1616.ro/media/2/2701/33631/23088605/1/976049396-1540676538208007-698766184324086057-n.jpg?width=640",
-    "data": "2026-12-25T17:52:07Z"
-  },
-  {
-    "titlu": "19 morți într-o busculadă din Nigeria cauzată de un fals anunț alimentar",
-    "rezumat": "Cel puțin 19 persoane și-au pierdut viața într-o îmbulzeală produsă în orașul nigerian Calabar. Tragedia a fost declanșată de un anunț fals privind distribuirea de ajutoare alimentare de Crăciun.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/19-persoane-au-murit-calcate-in-picioare-in-nigeria-in-urma-unui-anunt-fals-privind-impartirea-de-alimente-inainte-de-craciun_1008298.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Scene-of-the-rice-stampede-on-Christmas-Day-in-Calabar-696x677-1.jpg",
-    "data": "2026-12-25T17:52:07Z"
-  },
-  {
-    "titlu": "Fotbalistul trecut pe lângă moarte devenit om de bază pentru Edi Iordănescu",
-    "rezumat": "Edi Iordănescu a dezvăluit care este jucătorul pe care se bazează cel mai mult în vestiarul echipei Watford. Dezvăluirea a fost făcută înaintea meciului de Boxing Day cu Portsmouth.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/a-fost-la-un-pas-de-moarte-pe-teren-iar-acum-e-omul-de-baza-al-lui-edi-iordanescu-in-vestiarul-lui-watford.html",
-    "imagine": "https://www.sport.ro/img/2026/11/28/170124/edi-iordanescu-22.jpg?fm=jpg&q=80&fit=crop&crop=5769%2C3246%2C0%2C120&w=1280",
-    "data": "2026-12-25T17:52:07Z"
   }
 ]
