@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Rusia repune în funcțiune rafinării pentru a stabiliza piața de carburanți",
+    "rezumat": "Guvernul rus a pus în funcțiune noi unități de producție în mai multe rafinării. Măsura vine în sprijinul aprovizionării interne, afectată recent de atacurile cu drone asupra infrastructurii petroliere.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/rusia-instaleaza-noi-unitati-de-productie-in-rafinarii-pentru-a-suplimenta-oferta-de-carburanti-1922403626002026120923088844",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23088844/1/rusia-carburanti.jpg?width=640",
+    "data": "2026-12-26T07:42:47Z"
+  },
+  {
+    "titlu": "Tragedie familială: Bebeluș decedat după o naștere acasă, în piscină gonflabilă",
+    "rezumat": "Un caz cutremurător a avut loc în preajma sărbătorilor, după ce doi părinți au încercat o naștere neasistată. Copilul a murit, iar autoritățile investighează circumstanțele evenimentului.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/bebelus-mort-dupa-o-nastere-neasistata-intro-piscina-gonflabila-parintii-ar-fi-fugit-din-tara-676770.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/25/LOR0AIQ9u7n_3O.jpg",
+    "data": "2026-12-26T07:42:47Z"
+  },
+  {
+    "titlu": "Prognoza meteo: Weekend mohorât și precipitații în mai multe regiuni",
+    "rezumat": "Meteorologii anunță o vreme închisă pentru acest sfârșit de săptămână. În mai multe zone din Moldova sunt așteptate ploi și condiții meteo nefavorabile.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/26/meteo-vremea-azi-26-decembrie-2026-weekend-posomorat-si-ploi-in-mai-multe-zone-din-moldova/315155",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2022%2F11%2F27%2Faee8a526-7155-4c6c-ba69-856008fcab3b_Meteo13.jpg&width=1200&height=630",
+    "data": "2026-12-26T07:42:47Z"
+  },
+  {
+    "titlu": "Noi seisme în Vrancea, după o serie de nouă cutremure de Crăciun",
+    "rezumat": "Activitatea seismică din zona Vrancea continuă și sâmbătă, fiind înregistrate deja două cutremure. Cu o zi înainte, specialiștii au raportat un val de nouă seisme succesive.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/seria-de-cutremure-continua-in-vrancea-si-sambata-dupa-un-val-de-noua-seisme-in-prima-zi-de-craciun-4095201",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIzJTJGMzE0MTU4N18zMTQx/NTg3X3NlaXNtb2dyYWYtY3V0cmVtdXIt/R2V0dHlJbWFnZXMtODc1NTM0MTEwLXNj/YWxlZC0xLTEuanBnJnc9MTIwMCZoPTYz/MCZ6Yz0xJmhhc2g9Y2ZlMjA2MzQzNjU3ZGI3N2RlZjBhMzMxMDRlYTBiNWM=.thumb.jpg",
+    "data": "2026-12-26T07:42:47Z"
+  },
+  {
+    "titlu": "Activitatea seismică persistă în Vrancea cu două noi seisme matinale",
+    "rezumat": "Pământul continuă să se agite în zona Vrancea, unde au fost înregistrate alte două cutremure sâmbătă. Fenomenul vine după seria de nouă seisme consemnată în prima zi de Crăciun.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/noua-serie-de-cutremure-in-vrancea-doar-azi-au-fost-doua_1008320.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/06/cutremur-65342436.jpg",
+    "data": "2026-12-26T07:42:47Z"
+  },
+  {
+    "titlu": "Târguri de iarnă deschise în Chișinău pentru cumpărăturile de ultimă oră",
+    "rezumat": "Locuitorii Chișinăului pot vizita târgurile organizate în toate sectoarele orașului în acest weekend. Acestea oferă produse autohtone, decorațiuni și articole tradiționale pentru masa de sărbătoare.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/mai-cauti-cadouri-sau-bunatati-pentru-masa-de-sarbatoare-ce-targuri-poti-vizita-in-chisinau",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/mycollages-2026-12-25_20-45-05.jpg",
+    "data": "2026-12-26T07:42:47Z"
+  },
+  {
+    "titlu": "Burse de studiu în China pentru studenții din Republica Moldova",
+    "rezumat": "Republica Populară Chineză oferă burse de licență, masterat și doctorat pentru studenții moldoveni în anul academic 2027/2028. Candidații își pot pregăti dosarele pentru a studia gratuit în sistemul educațional chinez.",
+    "sursa": "Diez.md",
+    "regiune": "MD",
+    "link": "https://diez.md/2026/12/26/studentii-moldoveni-pot-invata-gratuit-in-china-datorita-burselor-de-licenta-masterat-si-doctorat-ce-acte-trebuie-sa-contina-dosarul",
+    "imagine": "https://diez.md/wp-content/uploads/2024/12/ling-tang-yBroAF1cN3I-unsplash.jpg",
+    "data": "2026-12-26T07:42:47Z"
+  },
+  {
     "titlu": "Motivul pentru care Lincoln City a plătit o sumă record pe Andrei Coubiș",
     "rezumat": "Clubul Lincoln City a explicat în raportul financiar motivele din spatele transferului record pentru fundașul român. Investiția a fost confirmată de evoluțiile sale recente din Championship.",
     "sursa": "Sport.ro",
@@ -6234,69 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-mesaj-de-craciun-sa-pastram-generozitatea-acestor-zile-si-dupa-sabatori-ce-poza-a-publicat-presedintele-pe-facebook-4094269",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjE5JTJGMzA3ODUzNV8zMDc4/NTM1X0lOU1RBTlRfQ09UUk9DRU5JX1VS/U1VMQV9EQU5fMDI1X0lOUVVBTV9QaG90/b3NfT2N0YXZfR2FuZWEtMS5qcGcmdz0x/MjAwJmg9NjMwJnpjPTEmaGFzaD1jYzFl/ZDE4NGY1ODZjNmVhM2ZmNWUxMDVjNjhhOTFhMg==.thumb.jpg",
-    "data": "2026-12-25T09:22:21Z"
-  },
-  {
-    "titlu": "Explozie a importurilor de acumulatori în Republica Moldova",
-    "rezumat": "Republica Moldova a importat acumulatori electrici de peste 68 de milioane de euro în primele zece luni ale anului 2026. Această valoare depășește de patru ori nivelul înregistrat în aceeași perioadă a anului trecut.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/afacerea-energetica-de-68-de-milioane-de-euro-importurile-de-acumulatori-au-explodat",
-    "imagine": "https://bani.md/wp-content/uploads/2022/08/baterii-electrice.jpg",
-    "data": "2026-12-25T09:22:21Z"
-  },
-  {
-    "titlu": "Noi reguli pentru șoferii români care merg în Grecia",
-    "rezumat": "Începând cu 1 ianuarie 2027, autoritățile din Grecia impun cerințe noi pentru trusa medicală auto. Șoferii români care călătorească în această țară trebuie să se conformeze noilor reglementări.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/soferii-romani-care-merg-cu-masina-in-grecia-2581726.html",
-    "imagine": "https://cdn.adh.reperio.news/image-1/1eedc899-e4e3-4636-9e69-06ce2247d6c5/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-25T09:22:21Z"
-  },
-  {
-    "titlu": "Incident armat pe bulevardul Decebal din Capitală",
-    "rezumat": "Un bărbat de 32 de ani a fost rănit în urma unor focuri de armă trase pe bulevardul Decebal din Chișinău. Un suspect de 24 de ani a fost reținut de poliție pentru 72 de ore.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/392935621b186869/focuri-de-arma-pe-bd-decebal-un-barbat-a-ajuns-la-spital-dupa-ce-ar-fi-fost-impuscat-de-un-tanar-de-24-de-ani-de-la-ce-ar-fi-pornit-conflictul.html",
-    "imagine": "https://media.unimedia.info/unimedia/20230724180728/a8e77eefe288ede8e0a3cf9d7bafc8b7f44474f2f593aa26e07d109e41f8e5dd.jpg",
-    "data": "2026-12-25T09:22:21Z"
-  },
-  {
-    "titlu": "Zeci de mii de suporteri au cântat colinde pe stadionul Union Berlin",
-    "rezumat": "Aproape 29.000 de fani ai echipei Union Berlin s-au adunat pe stadion pentru a sărbători Crăciunul prin cântec. Această tradiție a devenit populară în mai multe orașe din Germania.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/peste-25-000-de-suporteri-ai-echipei-union-berlin-s-au-adunat-in-stadion-pentru-a-sarbatori-craciunul-video-1922401225482026121123086223",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23086223/1/union-berlin-capt-vid.png?width=640",
-    "data": "2026-12-25T09:22:21Z"
-  },
-  {
-    "titlu": "Focar de rujeolă în Elveția: zeci de persoane în carantină",
-    "rezumat": "Autoritățile sanitare elvețiene gestionează un focar de rujeolă apărut în regiunea Basel. Copiii mici sunt cei mai vulnerabili, iar riscul unor noi îmbolnăviri rămâne ridicat.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/81/10/1200x675_cmsv2_a5f50c51-fb43-50ad-96c3-ed6c24bb2aac-10048110.jpg",
-    "data": "2026-12-25T09:22:21Z"
-  },
-  {
-    "titlu": "Valentin Gheorghe este gata să semneze cu o nouă echipă",
-    "rezumat": "Jucătorul Valentin Gheorghe, aflat fără echipă din vară, a ajuns la un acord de principiu. El urmează să semneze contractul imediat după Revelion.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/stranieri/acord-de-principiu-cu-valentin-gheorghe-fostul-jucator-de-la-fcsb-semneaza-dupa-revelion.html",
-    "imagine": "https://www.sport.ro/img/2026/12/25/091152/imago1009837536h.jpg?fm=jpg&q=80&fit=crop&crop=6244%2C3518%2C0%2C129&w=1280",
-    "data": "2026-12-25T09:22:21Z"
-  },
-  {
-    "titlu": "Germania cere concesii pentru operațiunile TikTok din Europa",
-    "rezumat": "Statele europene își propun să preia controlul asupra operațiunilor TikTok, urmând modelul american. Germania a început deja demersurile pentru a găsi investitori interesați de această rețea.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/ultimatum-pentru-tiktok-in-europa-chinezii-au-la-dispozitie-trei-luni-sa-accepte-negocierile",
-    "imagine": "https://realitatea.md/wp-content/uploads/2025/05/tiktok.webp",
     "data": "2026-12-25T09:22:21Z"
   }
 ]
