@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Noi ninsori și ploi abundente pe Coasta de Vest a SUA",
+    "rezumat": "Regiunea de pe Coasta de Vest se pregătește pentru noi episoade de ploi și ninsori la începutul săptămânii. Condițiile meteorologice nefavorabile continuă să afecteze zona.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms",
+    "imagine": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/edab51f5-5795-4ad7-9da3-9302fae41c7b/thumbnail/1200x630/5e80582e363257bc6405df96b3821923/gettyimages-2311556987.jpg",
+    "data": "2026-12-26T21:02:47Z"
+  },
+  {
+    "titlu": "Autoritățile mexicane au capturat peste o tonă de cocaină",
+    "rezumat": "Guvernul din Mexic a confiscat 1,2 tone de cocaină în apropierea coastei Oceanului Pacific. Operațiunea vine pe fondul presiunilor exercitate de administrația Trump pentru o abordare militarizată împotriva drogurilor.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2011/06/2011610462514734_20.jpeg?resize=1200%2C675",
+    "data": "2026-12-26T21:02:47Z"
+  },
+  {
+    "titlu": "Bayern Munchen vrea să îl transfere pe Marcus Rashford",
+    "rezumat": "Clubul german caută soluții pentru a acoperi absența pe termen lung a lui Harry Kane. Conducerea bavareză ia în considerare aducerea atacantului englez Marcus Rashford.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/mercato-pentru-a-compensa-absenta-lui-kane-bayern-munchen-se-gandeste-sa-il-aduca-pe-rashford-1922405826012026122223091541",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23091541/1/980714869-1713693147205819-8236129915223155044-n.jpg?width=640",
+    "data": "2026-12-26T21:02:47Z"
+  },
+  {
     "titlu": "O dronă rusească a pătruns în spațiul aerian al Poloniei",
     "rezumat": "Armata poloneză a anunțat că spațiul aerian al țării a fost încălcat de o dronă rusească. Aparatul de zbor s-ar fi prăbușit pe teritoriul polonez.",
     "sursa": "Digi24",
@@ -6271,32 +6298,5 @@
     "link": "https://www.digisport.ro/fotbal/7-000-000e-pentru-transferul-lui-otto-hindrich-4680165",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyNSUyRjMxNDMxNzFfMzE0MzE3MV9w/cm9maW1lZGlhLTExNTY0MDg5NjguanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/MmI4NmI3ZGM4ZmUzNTY4MzU5ZjMwNDNlNThkZjgyZDM=.thumb.jpg",
     "data": "2026-12-25T21:12:38Z"
-  },
-  {
-    "titlu": "Actualități și transmisiuni live despre Al Jazeera în Pakistan",
-    "rezumat": "Portalul Știrile ProTV oferă cele mai recente știri, anchete și transmisiuni live referitoare la subiecte difuzate de Al Jazeera din Pakistan. Utilizatorii au acces zilnic la analize detaliate ale evenimentelor din regiune.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/cautare/al-jazeera-pakistan",
-    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
-    "data": "2026-12-25T21:12:38Z"
-  },
-  {
-    "titlu": "Prognoză meteo variabilă pentru perioada 26 decembrie – 1 ianuarie",
-    "rezumat": "Publicația oferă actualizări de ultimă oră privind evoluția vremii la trecerea dintre ani. De asemenea, platforma pune la dispoziție știri din politică, economie, sport și Actualități mondene.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/vreme-schimbatoare-la-trecerea-dintre-ani-26-decembrie1-ianuarie",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b2ecd994a87b_ComfyUIu327.webp",
-    "data": "2026-12-25T21:12:38Z"
-  },
-  {
-    "titlu": "Mesajul politic de Crăciun transmis de Donald Trump",
-    "rezumat": "Președintele american a transmis o urare de Crăciun în care a criticat infractorii, imigrația și rezultatele recente ale partidului său. Postarea sa a combinat spiritul sărbătorilor cu teme politice majore.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/donald-trump-mesaj-de-craciun-axat-pe-criminalitate-imigratie-si-alegerile-de-la-jumatatea-mandatului-1922405525472026122223088963",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23088963/2/g20-doral-trump-semnare-ap.jpg?width=640",
-    "data": "2026-12-25T21:02:15Z"
   }
 ]
