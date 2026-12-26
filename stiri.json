@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Incendiu în Chișinău: Un bărbat de 61 de ani a fost salvat de pompieri",
+    "rezumat": "Un apartament de pe strada Nicolae Dimo din capitală a fost cuprins de flăcări în seara de 25 decembrie. Proprietarul în vârstă de 61 de ani s-a ales cu arsuri ușoare și a fost preluat de medici pentru îngrijiri medicale.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/38dab83683647937/incendiu-intr-un-apartament-din-chisinau-un-barbat-de-61-de-ani-salvat-de-pompieri-a-suferit-doar-arsuri-usoare.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261226101252/464c382f-d8d8-4f28-8710-ecff2e3e2776.jpg",
+    "data": "2026-12-26T09:12:16Z"
+  },
+  {
+    "titlu": "Tragedie rutieră în raionul Drochia: Un șofer a murit după ce s-a izbit de un camion",
+    "rezumat": "Un bărbat de 49 de ani și-a pierdut viața într-un accident produs pe traseul dintre satele Sofia și Pelinia. Microbuzul pe care îl conducea s-a ciocnit frontal cu un camion într-o curbă, puțin după miezul nopții.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/foto-accident-grav-la-drochia-un-barbat-a-murit-dupa-ce-microbuzul-pe-care-il-conducea-s-a-izbit-de-un-camion",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/mycollages-2026-12-26_11-05-36.jpg",
+    "data": "2026-12-26T09:12:16Z"
+  },
+  {
+    "titlu": "China zguduie piața globală a diamantelor cu pietre ieftine de laborator",
+    "rezumat": "Piața mondială a diamantelor trece prin schimbări majore din cauza producției masive de pietre sintetice din China. În același timp, consumatorii chinezi își pierd interesul pentru diamantele naturale și se orientează spre achiziția de aur.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/china-da-tonul-schimbarii-radicale-a-industriei-diamantelor-gigantul-asiatic-a-inundat-piata-cu-diamente-ieftine-produse-in-laborator-iar-cumparatorii-chinezi-se-indreapta-tot-mai-mult-catre-aur_1008340.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/inel-diamant.jpeg",
+    "data": "2026-12-26T09:12:16Z"
+  },
+  {
+    "titlu": "Guvernul de la Chișinău a cheltuit doar 58% din fondurile pentru investiții capitale",
+    "rezumat": "Datele Ministerului Finanțelor arată că, până la finele lunii noiembrie, autoritățile au valorificat doar o parte din bugetul destinat investițiilor. Din cele 2,82 miliarde de lei planificate, o mare parte a rămas neexecutată cu o lună înainte de încheierea anului.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/deficit-mai-mic-pe-seama-investitiilor-statul-a-executat-doar-58-din-plan-pana-la-sfarsitul-lui-noiembrie",
+    "imagine": "https://bani.md/wp-content/uploads/2022/06/economie.jpeg",
+    "data": "2026-12-26T09:12:16Z"
+  },
+  {
+    "titlu": "Partidele pro-reunificare din Ciprul de Nord au ajuns la un acord pentru un nou guvern",
+    "rezumat": "O coaliție de centru-stânga se pregătească să preia puterea în regiune. Aceasta va înlocui actualul cabinet de dreapta condus de Unal Ustel.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/26/pro-reunification-parties-agree-to-form-new-government-in-northern-cyprus",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/85/85/1200x675_cmsv2_7067d78d-4996-59e4-a65b-1742318b48b7-10048585.jpg",
+    "data": "2026-12-26T09:12:16Z"
+  },
+  {
+    "titlu": "Accident mortal la Drochia: Un șofer a decedat după impactul cu un camion",
+    "rezumat": "Un șofer de 49 de ani a murit pe loc în urma coliziunii frontale dintre mașina sa și un camion, pe drumul dintre localitățile Sofia și Pelinia. Celălalt conducător auto implicat în accident a fost transportat la spital pentru îngrijiri medicale.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/e35b929a12f51992/foto-accident-mortal-intre-sofia-si-pelinia-un-sofer-de-49-de-ani-a-decedat-dupa-ce-s-a-izbit-de-un-camion-celalalt-conducator-auto-transportat-la-spital.html",
+    "imagine": "https://media.unimedia.info/unimedia/2026122611124/9e0a06a2e3faf6ddcb2ff8e188c58ce1bb42298eb1d0c4976c812fc9f31b7c4e.jpg",
+    "data": "2026-12-26T09:12:16Z"
+  },
+  {
+    "titlu": "Ninsori abundente și risc major de avalanșe în Alpi",
+    "rezumat": "Zeci de centimetri de zăpadă nouă și vânturi puternice au creat condiții periculoase în mai multe regiuni alpine de Crăciun. Autoritățile au fost nevoite să închidă drumuri și să izoleze mai multe localități montane.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/26/avalanche-warning-triggers-road-closures-cuts-off-alpine-towns",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/85/35/1200x675_cmsv2_8e277a37-9294-5e40-a16b-7675a06bcf35-10048535.jpg",
+    "data": "2026-12-26T09:12:16Z"
+  },
+  {
+    "titlu": "Bilanț tragic în Drochia: Un șofer a murit în urma coliziunii cu un camion",
+    "rezumat": "Un grav accident rutier s-a produs în noaptea de Crăciun pe traseul dintre satele Sofia și Pelinia. Un microbuz și un camion s-au izbit frontal, lăsând un mort și un rănit care a fost transportat de urgență la spital.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/accident-grav-la-drochia-un-sofer-a-murit-dupa-ce-mercedesul-pe-care-il-conducea-s-a-izbit-frontal-de-un-camion-foto---2775050.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/26/1798276016-a8c60e86-8877-4f7c-b30c-dbe542e69631.webp",
+    "data": "2026-12-26T09:12:16Z"
+  },
+  {
     "titlu": "Indonezia infirmă achiziția sistemelor antirachetă S-400 din Turcia",
     "rezumat": "Autoritățile de la Jakarta au negat informațiile privind un potențial transfer al sistemelor antirachetă rusești din Turcia. O astfel de mișcare ar fi putut influența relațiile diplomatice și economice din regiune.",
     "sursa": "Digi24",
@@ -6226,77 +6298,5 @@
     "link": "https://stirileprotv.ro/stiri/actualitate/mesajul-patriarhului-daniel-in-ziua-de-craciun-cine-daruieste-saracului-imprumuta-pe-dumnezeu.html",
     "imagine": "https://stirileprotv.ro/img/2025/10/26/220000/62586586.jpg?fm=jpg&q=80&fit=crop&crop=7353%2C4136%2C0%2C460&watermark=og&w=1280",
     "data": "2026-12-25T10:52:32Z"
-  },
-  {
-    "titlu": "Previziuni astrale și noutăți pentru toate zodiile",
-    "rezumat": "Portalul de știri oferă cele mai recente informații astrologice pentru ziua de 25 decembrie 2026. Secțiunea include evenimente politice, economice și sociale.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/horoscopul-zilei-25122026",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b2e3c4a3ddb0_horoscop_8.webp",
-    "data": "2026-12-25T10:52:32Z"
-  },
-  {
-    "titlu": "Trafic îngreunat din cauza ceții dense pe drumurile din republică",
-    "rezumat": "Vizibilitatea scăzută afectează circulația rutieră pe mai multe trasee din Republica Moldova. Poliția le recomandă șoferilor să circule cu prudență maximă și să adapteze viteza.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/ceata-densa-pe-drumurile-din-tara-soferii-sunt-indemnati-sa-circule-cu-prudenta---2775000.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/25/1798194584-7dc0aa65-2775-4f5c-b0be-720597f7338a.webp",
-    "data": "2026-12-25T10:52:32Z"
-  },
-  {
-    "titlu": "Ion Țiriac a vândut ultimul avion privat din flota sa",
-    "rezumat": "Compania aeriană a omului de afaceri a renunțat la ultimul aparat de zbor business pe care îl deținea. Astfel, miliardarul a încheiat operațiunile directe cu avioane private.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/tiriac-avion-flota_1008220.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/yr-tik.jpg",
-    "data": "2026-12-25T10:52:32Z"
-  },
-  {
-    "titlu": "Cele mai frumoase șapte reclame de Crăciun din acest an",
-    "rezumat": "Marile companii internaționale lansează anual campanii publicitare emoționante dedicate sărbătorilor de iarnă. Această selecție reunește șapte spoturi care surprind cel mai bine magia și spiritul Crăciunului.",
-    "sursa": "Diez.md",
-    "regiune": "MD",
-    "link": "https://diez.md/2026/12/25/sapte-reclame-de-craciun-care-surprind-magia-sarbatorilor-de-iarna",
-    "imagine": "https://diez.md/wp-content/uploads/2026/12/photo_5292182303712944569_y-e1798194876428.jpg",
-    "data": "2026-12-25T10:42:43Z"
-  },
-  {
-    "titlu": "Cum își dă seama creierul când simțurile ne înșeală",
-    "rezumat": "Cercetătorii de la MIT au descoperit că creierul uman nu se limitează la a procesa informațiile din mediu. Acesta evaluează în permanență și gradul de încredere în propriile concluzii despre realitate.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/creierul-tau-stie-cand-simturile-te-pot-insela-descoperirea-cercetatorilor-de-la-mit-despre-modul-in-care-percepem-realitatea",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/05/sanatate-creier.jpg",
-    "data": "2026-12-25T10:42:43Z"
-  },
-  {
-    "titlu": "Armata din Sudan a respins un atac al luptătorilor RSF",
-    "rezumat": "Forțele armate sudaneze au anunțat că au dejucat un atac transfrontalier al luptătorilor RSF veniți dinspre Etiopia. Incidentul amplifică tensiunile din această zonă a regiunii.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZE364__v1__HighRes__SudanEthiopiaConflict-1798187194.jpg?resize=1920%2C1440",
-    "data": "2026-12-25T10:42:43Z"
-  },
-  {
-    "titlu": "Bilanțul autostrăzilor inaugurate în România în 2026",
-    "rezumat": "România a inaugurat aproape 180 de kilometri de autostradă în 2026, o mare parte dintre aceștia în luna decembrie. Lucrările pe autostrăzile A0, A1, A3 și A7 vor continua și în 2027.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/autostrada-constructie-romania/2027-calendar-inaugurari-drumuri-expres-2055638",
-    "imagine": "https://s2.ziareromania.ro/?mmid=5790f56b427405d6ca",
-    "data": "2026-12-25T10:42:43Z"
-  },
-  {
-    "titlu": "Reacția Majestății Sale Margareta despre mitul aurului românesc",
-    "rezumat": "Într-o ediție aniversară dedicată celor 160 de ani de la stabilirea Coroanei României, MS Margareta a demontat miturile istorice persistente. Aceasta a subliniat importanța de a nu fi exagerați sau prea modești cu propria istorie.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/ce-spune-ms-margareta-despre-mitul-trenului-cu-aur-si-al-viorii-stradivarius-este-ilogic-de-ce-suntem-asa-modesti-4094295",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjMl/MkYxMiUyRjI1JTJGMTg2NzYxOV8xODY3/NjE5X21hcmdhcmV0YS5qcGcmdz0xMjAw/Jmg9NjMwJnpjPTEmaGFzaD1iYTg5Yjk5/YTIyMDk2YjI5N2RiOGM0ZDMwYzI5NDZmYw==.thumb.jpg",
-    "data": "2026-12-25T10:42:43Z"
   }
 ]
