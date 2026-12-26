@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Atacuri rusești cu rachete și drone asupra Kievului",
+    "rezumat": "Rusia a reluat atacurile asupra Ucrainei imediat după expirarea armistițiului de Crăciun. În urma bombardamentelor cu rachete balistice și drone din Kiev, 11 persoane au fost rănite și s-au înregistrat pagube materiale.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/ucraina/rusia-a-atacat-ucraina-imediat-dupa-incheierea-armistitiului-de-craciun-kievul-lovit-cu-rachete-balistice-si-drone-11-persoane-au-fost-ranite---2775040.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/26/1798266537-cf89200d-57fe-4325-afec-e091bdbe3eed.webp",
+    "data": "2026-12-26T06:32:29Z"
+  },
+  {
+    "titlu": "Tradiții și obiceiuri respectate de români în a doua zi de Crăciun",
+    "rezumat": "A doua zi de Crăciun este dedicată vizitelor la rude, întâlnirilor dintre nași și fini, precum și reuniunilor de familie, conform tradiției românești.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/a-doua-zi-de-craciun-ziua-impacarilor-si-a-vizitelor-in-familie-ce-obiceiuri-pastreaza-romanii-pe-26-decembrie-23863582",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/pexels-rdne-6517972-scaled.jpg",
+    "data": "2026-12-26T06:32:29Z"
+  },
+  {
+    "titlu": "Kievul, bombardat de Rusia imediat după armistițiul de Crăciun",
+    "rezumat": "Capitala Ucrainei a fost lovită de rachete rusești la scurt timp după miezul nopții, la câteva ore de la încheierea armistițiului. Cel puțin 11 oameni au fost răniți, iar infrastructura și o clădire rezidențială au fost avariate.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/kievul-a-fost-lovit-de-rusia-cu-rachete-la-scurt-timp-dupa-incheierea-armistitiului-de-craciun-11-oameni-raniti-4095161",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI2JTJGMzE0MzQ3MV8zMTQz/NDcxX3Byb2ZpbWVkaWEtMTE2MjM5MjIw/My5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1iN2E1NmNkNDQ5YzgyZThhOTNlM2ExZmY0ZTgzZTNjMA==.thumb.jpg",
+    "data": "2026-12-26T06:32:29Z"
+  },
+  {
+    "titlu": "Gigi Becali anunță revenirea lui Florin Tănase la FCSB",
+    "rezumat": "Florin Tănase se va despărți de Omonia Nicosia după doar patru luni și va reveni la FCSB. Mutarea urmează să fie finalizată în următoarele două săptămâni.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-extern/inlocuitor-pentru-florin-tanase-totul-se-va-rezolva-in-urmatoarele-10-15-zile.html",
+    "imagine": "https://www.sport.ro/img/2026/12/21/084337/florin-tanase-7.jpeg?fm=jpg&q=80&fit=crop&crop=1600%2C900%2C0%2C0&w=1280",
+    "data": "2026-12-26T06:32:29Z"
+  },
+  {
+    "titlu": "Serie de zece cutremure în România în decurs de 24 de ore",
+    "rezumat": "Un nou seism a avut loc în zona Vrancea sâmbătă dimineață, fiind al zecelea cutremur înregistrat în ultimele 24 de ore. Primele nouă seisme s-au produs chiar în ziua de Crăciun.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/cutremur/zece-romania-24-ore-seisme-ziua-craciun-2055744",
+    "imagine": "https://s1.ziareromania.ro/?mmid=401ab56b3b348586cb",
+    "data": "2026-12-26T06:32:29Z"
+  },
+  {
+    "titlu": "Zece seisme înregistrate în România în mai puțin de o zi",
+    "rezumat": "Activitatea seismică din România s-a intensificat, cu zece cutremure produse în mai puțin de 24 de ore. Ultimul seism a avut loc în zorii zilei de sâmbătă, în Vrancea.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/pamantul-continua-sa-se-cutremure-in-romania-al-2581823.html",
+    "imagine": "https://cdn.adh.reperio.news/image-c/cbe26686-2b44-436b-8543-466dad964610/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-26T06:32:29Z"
+  },
+  {
     "titlu": "Atac cibernetic la grupul italian Nexi: date bancare furate",
     "rezumat": "Grupul italian de plăți Nexi a fost ținta unui atac cibernetic la începutul lunii decembrie. Hackerii au reușit să sustragă date despre tranzacții și informații referitoare la cardurile bancare.",
     "sursa": "News.ro",
@@ -6244,59 +6298,5 @@
     "link": "https://ziare.com/mesaj-craciun/sri-gluma-mosul-cadouri-2055613",
     "imagine": "https://s2.ziareromania.ro/?mmid=0f60b56b440a08718e",
     "data": "2026-12-25T08:32:39Z"
-  },
-  {
-    "titlu": "Creștere alarmantă a insolvențelor pentru companiile din România",
-    "rezumat": "Numărul insolvențelor în rândul firmele românești continuă să crească accelerat, depășind media globală. Prognozele indică noi majorări dificile și pentru anii următori.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/firmele-romanesti-sub-presiune-insolventele-continua-sa-creasca-si-in-2027-ce-inseamna-concret-pentru-populatie",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/11/profimedia-0747258059.jpg",
-    "data": "2026-12-25T08:32:39Z"
-  },
-  {
-    "titlu": "Transportul public din Chișinău circulă normal de Crăciun",
-    "rezumat": "Troleibuzele și autobuzele din capitală circulă vineri, 25 decembrie 2026, după programul obișnuit. Nu sunt înregistrate modificări sau restricții în traficul public.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/de-craciun-transportul-public-circula-in-regim-obisnuit---2774986.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/25/1798185539-edf7f223-bc5f-4fc6-b9b6-f86cfe91aa64.webp",
-    "data": "2026-12-25T08:22:45Z"
-  },
-  {
-    "titlu": "Mesajul președintelui României, Nicușor Dan, de Crăciun",
-    "rezumat": "Președintele Nicușor Dan le-a urat românilor pace și bucurie de Sărbători. El i-a îndemnat pe cetățeni să păstreze generozitatea și solidaritatea și după încheierea acestei perioade.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/politic/mesajul-de-craciun-transmis-de-nicusor-dan-sa-pastram-deschiderea-si-generozitatea-acestor-zile-si-in-perioada-de-dupa-sarbatori-23865543",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/nicusor-dan-2.jpeg",
-    "data": "2026-12-25T08:22:45Z"
-  },
-  {
-    "titlu": "Riscurile consumului de alcool oferit copiilor doar pentru gust",
-    "rezumat": "Un studiu recent arată că obiceiurile aparent inofensive de a lăsa copiii să guste alcool de sărbători pot avea consecințe negative pe termen lung. Practica poate influența comportamentul viitor al minorilor.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/alcoolul-oferit-copiilor-doar-sa-guste-poate-avea-efecte-mai-tarziu-ce-arata-un-studiu",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/copii-alcool.png",
-    "data": "2026-12-25T08:22:45Z"
-  },
-  {
-    "titlu": "Un robot umanoid chinezesc execută un triplu salt mortal",
-    "rezumat": "Modelul T800, dezvoltat de compania EngineAI, reușește în premieră un triplu salt mortal fără elan. Imaginile video cu această performanță au devenit virale pe internet.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/modelul-de-robot-umanoid-chinezesc-care-reuseste-sa-faca-un-triplu-salt-mortal-21099057",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/untitled-1-jpg-2.jpeg",
-    "data": "2026-12-25T08:22:45Z"
-  },
-  {
-    "titlu": "Ce face și cum arată actrița din „Singur acasă” la 48 de ani",
-    "rezumat": "Daiana Câmpeanu, româncă cunoscută pentru apariția sa din filmul cult „Singur acasă”, a ajuns la vârsta de 48 de ani. Viața ei a intrat din nou în atenția publicului odată cu reluarea tradiționalelor difuzări de iarnă.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/a3f4e30a57a3b809/foto-cum-s-a-schimbat-viata-romancei-din-singur-acasa-daiana-campeanu-a-ajuns-la-48-de-ani-cu-ce-se-ocupa-acum.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261222171220/69393438-be22-45d9-8b82-3fce29e68365",
-    "data": "2026-12-25T08:22:45Z"
   }
 ]
