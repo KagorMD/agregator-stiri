@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "O nouă dronă a survolat spațiul aerian al Republicii Moldova",
+    "rezumat": "Un aparat de zbor neidentificat a intrat în țară dinspre Ucraina. Drona a trecut pe deasupra mai multor localități din raioanele Soroca și Ocnița, părăsind ulterior teritoriul național.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/o-noua-drona-a-survolat-republica-moldova-ce-traseu-a-urmat-aparatul-de-zbor---2775102.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/27/1798356362-0020d288-e68a-464d-9c03-5f170d016f90.webp",
+    "data": "2026-12-27T07:42:19Z"
+  },
+  {
+    "titlu": "Explozie și incendiu la Briceni după prăbușirea unei drone",
+    "rezumat": "Poliția a fost sesizată în această dimineață despre o deflagrație în extravilanul satului Mihăileni. La fața locului au fost găsite fragmente care provin de la o dronă de tip „Geran”.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/322bdf834c298a67/foto-explozie-urmata-de-un-incendiu-in-toiul-noptii-la-briceni-o-drona-geran-s-a-prabusit-la-aproximativ-250-m-de-o-gospodarie.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261227091228/ee4e67eae4701a6d11895d41be374e626af5551f5606d31461bbfe006c88f8a8.jpg",
+    "data": "2026-12-27T07:42:19Z"
+  },
+  {
+    "titlu": "Deflagrație într-un bloc din Suceava: Patru victime rănite",
+    "rezumat": "O explozie a avut loc într-un apartament dintr-un bloc sucevean, fără să fie urmată de un incendiu. Trei persoane au suferit arsuri, iar a patra a primit îngrijiri medicale pentru atac de panică.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/explozie/bloc-suceava-persoane-spital-arsuri-2055883",
+    "imagine": "https://s2.ziareromania.ro/?mmid=667bb56b445f8b4524",
+    "data": "2026-12-27T07:42:19Z"
+  },
+  {
+    "titlu": "Ar putea deveni Titan prima destinație pentru scufundări extraterestre?",
+    "rezumat": "Un scafandru experimentat analizează alături de cercetători posibilitatea unor explorări subacvatice pe alte corpuri cerești. Deși momentan imposibil, discuția deschide perspective noi pentru știința viitorului.",
+    "sursa": "New Scientist",
+    "regiune": "INT",
+    "link": "https://www.newscientist.com/article/2603699-will-titan-be-the-first-place-humans-dive-in-the-ocean-of-another-world",
+    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323499962.jpg",
+    "data": "2026-12-27T07:42:19Z"
+  },
+  {
+    "titlu": "Crimă cutremurătoare în Florida: O mamă și trei copii uciși",
+    "rezumat": "O tragedie familială a avut loc în a doua zi de Crăciun, într-un apartament din SUA. O mamă și cei trei copii ai săi au fost ucisi cu armă albă.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/crima-oribila-in-sua-in-a-doua-zi-de-craciun-o-mama-si-trei-copii-ucisi-cu-cutitul-intr-un-apartament-din-florida-21100066",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2023/01/police-850054_1280.jpg",
+    "data": "2026-12-27T07:42:19Z"
+  },
+  {
+    "titlu": "Aproape 120 de pacienți internați cu gripă și COVID la „Victor Babeș”",
+    "rezumat": "Spitalul de Boli Infecțioase din Capitală se confruntă cu un număr mare de internări din cauza infecțiilor respiratorii. Potrivit conducerii unității medicale, niciunul dintre acești pacienți nu era vaccinat.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/sanatate/aproape-120-de-pacienti-internati-cu-gripa-si-covid-la-spitalul-victor-babes-din-bucuresti-manager-toti-sunt-nevaccinati-4095917",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI3JTJGMzE0NDAwN18zMTQ0/MDA3X0lEMTMwOTI0LUlOUVVBTS1QSE9U/T1MtVklSR0lMLVNJTU9ORVNDVS5qcGcm/dz0xMjAwJmg9NjMwJnpjPTEmaGFzaD00/MWVkNWIyMGQ5MmVlOWY3YzAwN2RiZWIyNjFiNWU5OQ==.thumb.jpg",
+    "data": "2026-12-27T07:42:19Z"
+  },
+  {
+    "titlu": "O nouă incursiune a unei drone în spațiul aerian moldovenesc",
+    "rezumat": "Ministerul Apărării a confirmat un nou zbor neautorizat pe teritoriul țării. Aparatul a traversat raionul Briceni și s-a îndreptat spre regiunea Cernăuți din Ucraina.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/inca-o-drona-depistata-in-spatiul-aerian-al-republicii-moldova",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798356769113-0hhsnxd1pbto.jpg",
+    "data": "2026-12-27T07:42:19Z"
+  },
+  {
+    "titlu": "Bilanțul politic al anului 2026 în viziunea lui Cristian Pîrvulescu",
+    "rezumat": "Politologul susține că schimbarea guvernului a adus doar o mutare a responsabilității, nu o reformă reală. Societatea a avut cel mai mult de suferit de pe urma acestei crize prelungite.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/bilantul-politic-2026-politologul-cristian-pirvulescu-schimbarea-guvernului-insemnat-schimbare-politicii-ci-mutarea-raspunderii-societatea-cea-castigat-cel-putin-toata-aceasta-criza-1922400027002026120923091783",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23091783/1/ns2.jpg?width=640",
+    "data": "2026-12-27T07:42:19Z"
+  },
+  {
+    "titlu": "Explozii sonice deasupra Vrancei provocate de avioane F-16",
+    "rezumat": "Locuitorii din Focșani și din alte zone ale județului au auzit zgomote puternice și au sunat la 112. MApN a clarificat că două aeronave militare au depășit viteza sunetului în timpul unei misiuni.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/de-ce-s-au-auzit-zgomote-puternice-in-focsani-mapn-doua-avioane-f-16-au-trecut-in-regim-supersonic-23866075",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/08/avion-f-16.jpg",
+    "data": "2026-12-27T07:42:19Z"
+  },
+  {
     "titlu": "Fragmente de dronă și incendiu semnalate în raionul Briceni",
     "rezumat": "Resturile unui aparat de zbor asemănător unei drone Geran au fost găsite pe un teren agricol din satul Mihăileni. Incidentul a survenit în urma unei explozii, iar autoritățile militare au raportat și două survoluri neautorizate.",
     "sursa": "Jurnal.md",
@@ -6217,86 +6298,5 @@
     "link": "https://www.sport.ro/stranieri/englezii-au-facut-anuntul-de-ce-a-doborat-lincoln-city-recordul-de-transferuri-pentru-andrei-coubis.html",
     "imagine": "https://www.sport.ro/img/2026/12/10/123354/andrei-coubis-7.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C575%2C0%2C21&w=1280",
     "data": "2026-12-26T07:32:43Z"
-  },
-  {
-    "titlu": "Tesla lansează în România funcția care transformă mașinile în baterii externe",
-    "rezumat": "Noua actualizare software Tesla aduce funcția Powershare și în România. Astfel, vehiculele electrice pot alimenta diverse gadgeturi și electrocasnice.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/auto/tesla-transforma-masinile-electrice-in-baterii-externe-uriase-functia-powershare-a-ajuns-si-in-romania-19292028",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/Screenshot-2026-12-26-083503.png",
-    "data": "2026-12-26T07:32:43Z"
-  },
-  {
-    "titlu": "Proiect de un miliard de lei pentru reabilitarea brațului Bala al Dunării",
-    "rezumat": "Lucrările de modernizare pentru îmbunătățirea navigației pe brațul Bala au fost scoase la licitație. Valoarea estimată a proiectului se ridică la aproape un miliard de lei.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/bratul-bala-al-dunarii-intra-in-reabilitare-proiect-de-un-miliard-de-lei-lansat-la-licitatie-21099489",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/bratul-bala-al-dunarii-intra-in-reabilitare-proiect-de-un-miliard-de-lei-lansat-la-licitatie.jpg",
-    "data": "2026-12-26T07:32:43Z"
-  },
-  {
-    "titlu": "Sarcofage regale vechi de peste 3.000 de ani, descoperite în Egipt",
-    "rezumat": "Arheologii egeni au scos la iveală un complex funtinar la Saqqara, incluzând morminte ale unor figuri regale. Camera funerară a rămas aproape intactă timp de peste 3.200 de ani.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/26/new-discovery-at-saqqara-one-of-egypts-most-important-burial-grounds-reveals-royal-sarcoph",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/50/03/1200x675_cmsv2_1786e752-a480-5b21-b081-4b83588bfc54-10045003.jpg",
-    "data": "2026-12-26T07:32:43Z"
-  },
-  {
-    "titlu": "Judoka Dayyan Boulemtafes și fratele său au salvat doi schiori dintr-o avalanșă",
-    "rezumat": "Sportivul francez medaliat la judo și fratele său au intervenit rapid și au scos doi schiori îngropați sub zăpadă în Savoia. Victimele au fost salvate după o avalanșă produsă joi.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/sportivul-francez-dayyan-boulemtafes-si-fratele-sau-au-salvat-doi-schiori-prinsi-intr-o-avalansa-1922400926082026120923088926",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23088926/1/judoka-dayyan-boulemtafes-x.jpg?width=640",
-    "data": "2026-12-26T07:32:43Z"
-  },
-  {
-    "titlu": "Rachetă de croazieră rusească, doborâtă deasupra Finlandei în drum spre un depozit",
-    "rezumat": "Forțele aeriene finlandeze au doborât o rachetă care a încălcat spațiul aerian timp de 35 de minute. Președintele Stubb a declarat că incidentul nu pare a fi un act deliberat.",
-    "sursa": "CursDeGuvernare",
-    "regiune": "RO",
-    "link": "https://cursdeguvernare.ro/rcaheta-ruseasca-doborata-fortele-aeriene-in-centrul-finlandei.html",
-    "imagine": "https://cdn.cursdeguvernare.ro/wp-content/uploads/2026/12/racheta-ruseasca-finlanda.jpg",
-    "data": "2026-12-26T07:32:43Z"
-  },
-  {
-    "titlu": "Solicitările Rusiei privind securitatea europeană sunt văzute ca o tactică de diversionare",
-    "rezumat": "Rusia a cerut retragerea trupelor NATO din Europa Centrală și de Est ca o condiție pentru pace. Oficialii europeni consideră aceste cerințe drept o simplă tactică de distragere de la conflictul din Ucraina.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/planurile-europei-pentru-un-acord-de-securitate-cu-rusia-vrem-pace-dar-nu-cu-orice-pret",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798269380176-es258o0mkmb.jpg",
-    "data": "2026-12-26T07:32:43Z"
-  },
-  {
-    "titlu": "Atacuri cu rachete rusești la Kiev după încheierea armistițiului",
-    "rezumat": "Bilanțul armistițiului de Crăciun a arătat o scădere a atacurilor de amploare, deși ambele tabere s-au acuzat reciproc de încălcarea înțelegerii. Odată cu expirarea armistițiului de 48 de ani, capitala ucraineană a devenit din nou ținta rachetelor.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/87/95/1200x675_cmsv2_1d101c8e-9235-5375-aa88-d189ec881d0e-10048795.jpg",
-    "data": "2026-12-26T07:22:46Z"
-  },
-  {
-    "titlu": "Cinci atracții turistice de renume mondial se închid în 2027",
-    "rezumat": "Cinci dintre cele mai căutate destinații turistice din lume își vor închide porțile pentru vizitatori începând din anul 2027. Măsura vizează protejarea acestor obiective emblematice.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/cinci-dintre-cele-mai-cautate-locuri-de-vizitat-de-catre-turisti-se-inchid-in-2027-21099486",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/03/orasele-europene-in-care-turistii-beneficiaza-de-tururi-gratuite-excursii-sau-cafea-daca-merg-cu-autobuzul-sau-strang-gunoiul-de-pe-strada-scaled.jpg",
-    "data": "2026-12-26T07:22:46Z"
-  },
-  {
-    "titlu": "Edi Iordănescu pregătește meciul Portsmouth – Watford în Championship",
-    "rezumat": "Formația lui Edi Iordănescu întâlnește Watford într-o partidă din Championship programată de la ora 17:00. Meciul poate fi urmărit în format live text.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/portsmouth-watford-ora-17-00-live-text-edi-iordanescu-in-cautarea-unei-noi-victorii-in-championship.html",
-    "imagine": "https://www.sport.ro/img/2026/12/26/071403/imago1086473482h.jpg?fm=jpg&q=80&fit=crop&crop=5769%2C3246%2C0%2C120&w=1280",
-    "data": "2026-12-26T07:22:46Z"
   }
 ]
