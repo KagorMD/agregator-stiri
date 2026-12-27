@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Aleksandar Vučić, prima reacție după înfrângerea din alegerile prezidențiale",
+    "rezumat": "Președintele Serbiei a avut o primă reacție după ce a pierdut alegerile prezidențiale din primul tur, conform rezultatelor preliminare. El a declarat că cetățenii au răspuns cu seriozitate și responsabilitate la acest scrutin.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/externe/prima-reactie-a-lui-aleksandar-vucic-dupa-ce-a-pierdut-cursa-electorala-pentru-un-nou-mandat-la-carma-serbiei-cetatenii-serbiei-au-raspuns-cu-seriozitate-si-responsabilitate-23866295",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/03/8040657-mediafax_foto-dpa_hepta-scaled.jpg",
+    "data": "2026-12-27T22:02:10Z"
+  },
+  {
+    "titlu": "„Avengers: Doomsday” domină autoritar box office-ul de Crăciun",
+    "rezumat": "Blockbusterul Marvel a condus detașat în box office-ul nord-american, cu încasări de 118 milioane de dolari în weekendul de Crăciun. La nivel global, producția a depășit pragul de 1,5 miliarde de dolari.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/entertainment/avengers-doomsday-zdrobeste-concurenta-in-box-office-ul-nord-american-1922404827002026122323093944",
+    "imagine": "https://i0.1616.ro/media/2/2701/33647/23093944/1/avengers.jpg?width=640",
+    "data": "2026-12-27T22:02:10Z"
+  },
+  {
+    "titlu": "Elizabeth Holmes a rămas fără echipa de avocați",
+    "rezumat": "Casa de avocatură care a reprezentat-o timp îndelungat pe fondatoare a anuntat că se retrage din echipa sa juridică. Această decizie marchează o nouă turnură în situația legală a acesteia.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2022/11/elizabeth-holmes-sentence-1.jpg?resize=1200,800",
+    "data": "2026-12-27T22:02:10Z"
+  },
+  {
+    "titlu": "O aplicație gratuită de streaming pentru jocuri PC pe Apple TV și Roku",
+    "rezumat": "Aplicația dezvoltată de Backbone permite transferul jocurilor de PC direct pe dispozitivele TV și este disponibilă gratuit. Chiar dacă se află în stadiul de testare, oferă o experiență stabilă pentru jocuri single-player.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/games/1061684/a-cool-and-free-pc-game-streaming-app-on-apple-tv-and-roku-to-try",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/marathonbackbone.jpg?quality=90&strip=all&crop=0%2C10.728191541368%2C100%2C78.543616917264&w=1200",
+    "data": "2026-12-27T22:02:10Z"
+  },
+  {
     "titlu": "Tragedie pe un stadion din Camerun: 21 de morți într-o busculadă",
     "rezumat": "Cel puțin 21 de persoane și-au pierdut viața și alte 31 au fost rănite într-o busculadă produsă pe un stadion din Yaoundé. Incidentul tragic a avut loc înaintea unui concert susținut de rapperul francez Tiakola, majoritatea victimelor fiind femei tinere.",
     "sursa": "Digi24",
@@ -6262,41 +6298,5 @@
     "link": "https://www.news.ro/economic/productia-diamantelor-sintetice-din-china-pune-sub-presiune-industria-mondiala-a-diamantelor-naturale-1922403027172026120523091165",
     "imagine": "https://i0.1616.ro/media/2/2701/33613/23091165/1/china-diamante.jpg?width=640",
     "data": "2026-12-27T03:42:35Z"
-  },
-  {
-    "titlu": "Edi Iordănescu, mesaj emoționant pentru fani din Anglia",
-    "rezumat": "Antrenorul Edi Iordănescu le vorbește românilor despre provocările întâmpinate la conducerea echipei Watford. El subliniază importanța crucială pe care o are sprijinul fanilor în această perioadă dificilă.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/sport/edi-iordanescu-mesaj-pentru-romani-din-anglia-drumul-pe-care-am-pornit-este-cumplit-de-greu-23865983",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/edi-iordanescu-antrenorul-echipei-watford-fc-9-decembrie-2026-e1798326692469.png",
-    "data": "2026-12-27T03:42:35Z"
-  },
-  {
-    "titlu": "Atac israelian în apropiere de Beirut vizând un oficial Hezbollah",
-    "rezumat": "Armata israeliană confirmă că l-a vizat pe Bilal Abu Issa, șeful de stat major al Hezbollah, printr-o lovitură lângă Beirut. Operațiunea a fost justificată drept o măsură necesară pentru eliminarea unei amenințări iminente.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b305698-1798330008.jpg?resize=1920%2C1440",
-    "data": "2026-12-27T03:42:35Z"
-  },
-  {
-    "titlu": "Criză în spitalele din Timișoara din cauza numărului mare de cazuri de gripă",
-    "rezumat": "Un medic din Timișoara avertizează că spitalele se confruntă cu o criză severă de locuri. Unitațiile medicale sunt suprasolicitate din cauza valului de îmbolnăviri, iar personalul este epuizat.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/sanatate/nu-mai-avem-unde-sa-punem-bolnavii-marturia-unui-medic-din-timisoara-in-plin-sezon-gripal-23865976",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/spitalul-clinic-de-boli-infectioase-si-pneumoftiziologie-dr-victor-babes-din-timisoara-e1798324258944.jpg",
-    "data": "2026-12-27T03:32:28Z"
-  },
-  {
-    "titlu": "Proteste violente la Tel Aviv: zeci de polițiști răniți",
-    "rezumat": "Manifestațiile susținătorilor lui Benjamin Netanyahu din Tel Aviv au degenerat în violențe grave. Autoritățile au raportat peste 120 de răniți și 29 de persoane reținute.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/externe/proteste-violente-in-israel-cu-zeci-de-politisti-raniti-sustinatorii-lui-netanyahu-cer-inlaturarea-noului-guvern-23865990",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/protest-al-sustinatorilor-lui-netanyahu-tel-aviv-scaled-e1798332279963.jpg",
-    "data": "2026-12-27T03:22:44Z"
   }
 ]
