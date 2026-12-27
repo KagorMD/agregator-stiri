@@ -1,5 +1,14 @@
 [
   {
+    "titlu": "Trump refuză să semneze legea privind exportul de cipuri AI",
+    "rezumat": "Donald Trump a anunțat că nu va semna proiectul de lege care impune limite stricte la exportul de cipuri pentru inteligență artificială. El consideră că măsura va afecta relațiile SUA cu China, dar va lăsa legea să treacă fără semnătura sa.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+    "data": "2026-12-27T23:02:27Z"
+  },
+  {
     "titlu": "Șeful Microsoft vorbește despre impactul real al inteligenței artificiale",
     "rezumat": "Directorul general al Microsoft, Satya Nadella, consideră că marile companii tehnologice trebuie să se concentreze pe îmbunătățirea calității vieții oamenilor. Acesta a subliniat că beneficiile inteligenței artificiale asupra societății nu sunt garantate automat.",
     "sursa": "Business Insider",
@@ -6289,14 +6298,5 @@
     "link": "https://www.mediafax.ro/externe/ucraina-ataca-o-fabrica-de-armament-din-rusia-cu-rachete-proprii-mesajul-producatorului-ucrainean-urmeaza-si-altele-23866008",
     "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/imagine-de-prezentare-a-unei-rachete-balistice-ucrainene.png",
     "data": "2026-12-27T05:02:50Z"
-  },
-  {
-    "titlu": "Alegeri prezidențiale în Serbia pe fondul exploziilor recente",
-    "rezumat": "Cetățenii sârbi sunt chemați duminică la urne pentru a-și alege președintele. Scrutinul se desfășoară în urma exploziilor soldate cu victime produse la o fabrică de explozibili de lângă Belgrad.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/alegeri-prezidentiale-in-serbia-in-urma-exploziilor-din-apropierea-belgradului-1922404227042026120623091884",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23091884/1/serbia-alegeri-radomir-saicic-stim-cine-ivica-dacic-fara-capitulare-afp.jpg?width=640",
-    "data": "2026-12-27T04:52:43Z"
   }
 ]
