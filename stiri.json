@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Cod galben de ceață în R. Moldova: Vizibilitate redusă sub 200 de metri",
+    "rezumat": "Meteorologii au emis o avertizare de cod galben de ceață densă pentru următoarele ore. Șoferii sunt îndemnați să circule cu prudență pe drumurile din țară din cauza vizibilității scăzute.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/b4cbec19b5c8a8e7/cod-galben-de-ceata-in-r-moldova-vizibilitatea-poate-scadea-sub-200-de-metri-soferii-indemnati-sa-circule-cu-prudenta.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261227131220/90c7eaed-1707-423f-be3d-3f4b4a898377.jpg",
+    "data": "2026-12-27T11:32:33Z"
+  },
+  {
+    "titlu": "Noi reguli de circulație în Italia: Amenzi aspre pentru viteză",
+    "rezumat": "Italia va introduce sancțiuni mai dure pentru depășirea limitei de viteză, conform unui proiect de lege programat pentru primăvara lui 2027. Noile reguli se vor aplica atât șoferilor locali, cât și celor străini.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/f7caa37c7aa37a5d/10-euro-amenda-pentru-fiecare-km-h-depasit-in-noile-reguli-de-circulatie-dintr-o-tara-europeana-unde-locuiesc-si-multi-moldoveni-cand-intra-in-vigoare.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261227111256/81b386a20702908fcbf865b8c7c52162f2c30a37daa3f9ad674ce4c6afceb80c.jpg",
+    "data": "2026-12-27T11:32:33Z"
+  },
+  {
+    "titlu": "Vulnerabilitatea României în fața incursiunilor de drone în spațiul aerian",
+    "rezumat": "România se confruntă cu riscuri majore privind securitatea aeriană din cauza frecvenței tot mai mari a dronelor. Echipamentele militare actuale sunt în mare parte depășite și greu de utilizat în astfel de situații.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/romania-descoperita-in-fata-incursiunilor-de-drone-singurul-avion-intern-care-mai-zboara-iar-99-soim-are-peste-40-de-ani-cat-costa-avionul-pe-vremea-lui-ceausescu-21100257",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/iar-99-soim-incas-stiinta-tehnica-1.jpg",
+    "data": "2026-12-27T11:32:33Z"
+  },
+  {
+    "titlu": "Pakistanul a blocat postul Al Jazeera în urma unui atac armat",
+    "rezumat": "Autoritățile din Pakistan au sistat emisia postului Al Jazeera. Măsura a survenit după relatările despre un atac sângeros revendicat de Frontul de Eliberare din Balochistan.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/south-asia/pakistan-al-jazeera-barrick-mining-attack-b3108785.html",
+    "imagine": "https://static.independent.co.uk/2026/12/27/10/2026-12-09T104706Z_693747716_RC264PAHHBQY_RTRMADP_3_PAKISTAN-SECURITY-MINE.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-27T11:32:33Z"
+  },
+  {
+    "titlu": "Alertă de securitate în Serbia: O dronă doborâtă lângă o fabrică de explozibili",
+    "rezumat": "Armata sârbă ar fi interceptat o dronă în apropierea unei fabrici de explozibili din localitatea Barič. Zona era deja interzisă zborurilor după recentele explozii soldate cu numeroase victime.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/armata-serbiei-ar-fi-doborat-o-drona-in-zona-unei-fabrici-de-explozibili-perimetr",
+    "imagine": "https://www.datocms-assets.com/43475/1798026328-ap26351506951062.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-27T11:32:33Z"
+  },
+  {
+    "titlu": "România a devenit exportator net de apă minerală pentru prima dată",
+    "rezumat": "Livrările de apă minerală peste hotare au crescut semnificativ, depășind importurile în perioada recentă. În același timp, consumul intern de băuturi a atins un maxim al ultimilor cinci ani.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/romania-a-devenit-exportator-net-de-apa-minerala-producatorii-de-sucuri-au-pierdut-insa-125-de-milioane-de-litri-din-productie-intr-un-singur-an_1006237.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/08/apa-plata-minerala-baut.jpg",
+    "data": "2026-12-27T11:32:33Z"
+  },
+  {
+    "titlu": "Ambulanța din București-Ilfov, solicitată intens în perioada Crăciunului",
+    "rezumat": "Serviciul de Ambulanță a înregistrat mii de solicitări în zilele de sărbătoare, cele mai multe fiind urgențe cauzate de probleme digestive. Numărul cazurilor a fost mai mare comparativ cu anul precedent.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/social/serviciul-de-ambulanta-bucuresti-ilfov-a-fost-mai-solicitat-anul-acesta-de-craciun-fata-de-2025-ce-probleme-au-fost-semnalate-4096179",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMiUyRjE4JTJGMjU5NzYzMV8yNTk3/NjMxX2FtYnVsYW50YS1jcm9wLnBuZyZ3/PTEyMDAmaD02MzAmemM9MSZoYXNoPThk/OGE4ODYxMzgxYTVjNzBhOTEzNDhjZDZjYWM3YzE3.thumb.jpg",
+    "data": "2026-12-27T11:32:33Z"
+  },
+  {
+    "titlu": "ISJ Iași: Majorarea normei didactice aduce implicit salarii mai mici",
+    "rezumat": "Creșterea numărului de ore la catedră este privită de reprezentanții educației ca o diminuare mascată a veniturilor profesorilor. Șansele unei revizuiri a normei în viitorul apropiat sunt reduse.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/inspectorul-generaj-adjunct-al-isj-iasi-sergiu-enea-cresterea-normei-didactice-inseamna-indirect-si-o-diminuare-a-salarizarii-despre-revenirea-la-norma-de-18-ore-din-2027-2028-din-pacate-nu-am-s",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/Captura-de-ecran-din-2026-12-27-la-13.24.26.png",
+    "data": "2026-12-27T11:32:33Z"
+  },
+  {
+    "titlu": "Avertizare de cod galben de ceață pentru întreg teritoriul R. Moldova",
+    "rezumat": "Meteorologii au instituit cod galben de ceață densă valabil până duminică dimineață. Vizibilitatea va scădea local sub 200 de metri, îngreunând traficul rutier.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/cod-galben-de-ceata-in-toata-tara-vizibilitatea-va-scadea-sub-200-de-metri",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/02/ceata-1.jpg",
+    "data": "2026-12-27T11:32:33Z"
+  },
+  {
+    "titlu": "O bancă de investiții recomandă acțiuni din tehnologie pentru anul inteligenței artificiale",
+    "rezumat": "Instituția financiară William Blair a selectat titlurile tehnologice de top pentru anul 2027. Analiștii anticipează o perioadă volatilă, dar plină de oportunități pentru piața de inteligență artificială.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/ai-tech-stocks-to-buy-in-2027-rbrk-amzn-2026-12",
+    "imagine": "https://i.insider.com/6b2d513f3b3f4da2086583a7?width=1200&format=jpeg",
+    "data": "2026-12-27T11:32:33Z"
+  },
+  {
     "titlu": "Trei persoane rănite într-un accident rutier lângă Suruceni",
     "rezumat": "Un accident produs în apropiere de Suruceni s-a soldat cu rănirea a trei persoane, printre care un copil de șapte ani. Victimele au fost transportate la spital pentru îngrijiri medicale.",
     "sursa": "ProTV Chișinău",
@@ -6208,95 +6298,5 @@
     "link": "https://www.edupedu.ro/op-ed-profesorul-andrei-avram-despre-limitele-comparatiilor-dintre-sistemele-educationale-recunoasterea-particularitatilor-istorice-ale-sistemului-educational-romanesc-nu-presupune-justificarea-d",
     "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/08/Andrei-Avram-2.jpg",
     "data": "2026-12-26T11:32:36Z"
-  },
-  {
-    "titlu": "Creștere a debitului Dunării estimată pentru următoarea perioadă",
-    "rezumat": "Institutul Național de Hidrologie anunță că debitul Dunării la Baziaș va crește până la 5.300 mc/s. În schimb, celelalte râuri din țară vor înregistra în general scăderi ale nivelurilor.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/inhga-debitul-dunarii-va-fi-in-crestere-pana-in-prima-zi-din-2027-in-timp-ce-pe-rauri-este-de-asteptat-o-scadere-a-nivelurilor_1008362.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/03/dunare-876545678.jpg",
-    "data": "2026-12-26T11:32:36Z"
-  },
-  {
-    "titlu": "Tragedie rutieră în raionul Drochia: Un șofer a murit pe loc",
-    "rezumat": "Un bărbat de 49 de ani și-a pierdut viața după ce autoturismul pe care îl conducea s-a izbit frontal de un camion. Accidentul s-a produs în cursul nopții pe un traseu din raionul Drochia.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/ff3f893ded9cdb52/accident-fatal-la-drochia-un-sofer-a-murit-dupa-ce-mercedesul-pe-care-il-conducea-s-a-ciocnit-frontal-cu-un-camion-foto.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261226131224/a5296d8e-3bd3-4744-8ea7-98d27f4bae9b.png",
-    "data": "2026-12-26T11:32:36Z"
-  },
-  {
-    "titlu": "Bărbat din Piatra Neamț cercetat pentru distrugerea mai multor mașini",
-    "rezumat": "Un bărbat în vârstă de 39 de ani este suspectat că a tăiat cu un cuțit anvelopele a cel puțin zece autoturisme. Poliția a deschis un dosar penal, iar suspectul a fost internat într-o unitate medicală.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/un-barbat-din-piatra-neamt-suspectat-ca-a-taiat-anvelopele-a-11-masini-prejudiciul-se-ridica-la-10-000-de-lei.html",
-    "imagine": "https://stirileprotv.ro/img/2026/09/07/153815/politia-politie.jpg?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-26T11:32:36Z"
-  },
-  {
-    "titlu": "Inelul inteligent Oura poate fi achiziționat prin fondurile FSA și HSA",
-    "rezumat": "Utilizatorii care dispun de fonduri neridicate în conturile FSA și le pot direcționa către achiziționarea unui inel Oura. Această opțiune devine utilă pentru cheltuirea sumelor înainte de finalul anului.",
-    "sursa": "ZDNET",
-    "regiune": "INT",
-    "link": "https://www.zdnet.com/article/buy-oura-ring-fsa-hsa-funds",
-    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/99e15bfd-01ae-4871-867c-52cd07a73876.jpg",
-    "data": "2026-12-26T11:32:36Z"
-  },
-  {
-    "titlu": "Andrei Ursu vorbește despre influența rețelelor fostei Securități",
-    "rezumat": "Cercetătorul Andrei Ursu analizează rolul unor figuri-cheie precum Lucian Pahonțu și acțiunile represive din decembrie 1989. Dezbaterea aduce în discuție continuitatea rețelelor fostei Securități în actualul peisaj politic.",
-    "sursa": "Recorder",
-    "regiune": "RO",
-    "link": "https://recorder.ro/outsider-politic-20-andrei-ursu-nu-e-doar-pahontu-miza-e-salvarea-intregului-sistem",
-    "imagine": "https://recorder.ro/wp-content/uploads/2026/12/Outsider-Politic-Andrei-Ursu.jpg",
-    "data": "2026-12-26T11:32:36Z"
-  },
-  {
-    "titlu": "Îmbătrânirea populației din SUA devine o provocare economică majoră",
-    "rezumat": "Analiștii avertizează că încetinirea creșterii demografice și ponderea ridicată a populației vârstnice vor afecta PIB-ul american. Aceste tendințe au implicații directe asupra forței de muncă și a pieței imobiliare.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/america-population-growth-aging-us-economy-labor-impact-2026-12",
-    "imagine": "https://i.insider.com/6b2bf670616bd8d572a45d37?width=1200&format=jpeg",
-    "data": "2026-12-26T11:32:36Z"
-  },
-  {
-    "titlu": "Vladimir Putin a ordonat recrutarea a aproape 300.000 de cetățeni",
-    "rezumat": "Liderul de la Kremlin a semnat un decret care prevede încorporarea a 286.000 de ruși pentru serviciul militar. Cifra este cu aproximativ 10% mai mare față de contingentul anterior.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/rusia-pregateste-un-nou-val-de-incorporari-putin-a-dispus-recrutarea-a-286-de-mii-de-cetateni",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/1-11.jpg",
-    "data": "2026-12-26T11:32:36Z"
-  },
-  {
-    "titlu": "Marele premiu la extragerea Loto de Crăciun din Franța, câștigat",
-    "rezumat": "O persoană din Franța a câștigat premiul de 20 de milioane de euro pus în joc la extragerea specială de Crăciun. Anunțul a fost făcut public de publicația Le Figaro.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/loto/craciun-franta-castig-20-milioane-euro-2055794",
-    "imagine": "https://s2.ziareromania.ro/?mmid=10de156b4445054ad9",
-    "data": "2026-12-26T11:22:32Z"
-  },
-  {
-    "titlu": "Civili salvați de la frontiera ucraineană cu ajutorul unui robot",
-    "rezumat": "Armata ucraineană a evacuat patru persoane dintr-un sat din Harkov folosind un robot terestru operat de la distanță. Printre cei salvați se află și o femeie în vârstă de 88 de ani.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/stirile-zilei/cum-au-coordonat-soldatii-ucraineni-salvarea-a-patru-civili-fara-a-intra-intr-un-sat-aflat-in-apropierea-frontului-23865862",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8175203-mediafax_foto-abacapress_hepta-1-scaled.jpg",
-    "data": "2026-12-26T11:22:32Z"
-  },
-  {
-    "titlu": "Kazahstanul dezvoltă o nouă rută rutieră pentru comerțul euro-asiatic",
-    "rezumat": "Noul proiect de infrastructură are ca scop îmbunătățirea schimburilor comerciale dintre China și Europa. De asemenea, inițiativa va reduce distanțele de transport de marfă către porturile de la Marea Caspică.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/26/kazakhstan-builds-a-new-road-link-to-strengthen-china-europe-trade",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/80/22/1200x675_cmsv2_14e477b6-6216-5288-a578-16ab8ee414cb-10048022.jpg",
-    "data": "2026-12-26T11:22:32Z"
   }
 ]
