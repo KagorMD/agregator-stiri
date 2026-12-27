@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "A murit celebrul antrenor de patinaj artistic Tatiana Tarasova",
+    "rezumat": "Legendara antrenoare rusă Tatiana Tarasova s-a stins din viață la vârsta de 79 de ani. Și-a început cariera de tehnician la doar 19 ani, după ce a renunțat la activitatea competitivă din cauza unei accidentări.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/sport/general/tatiana-tarasova-death-coach-russia-soviet-union-b3108868.html",
+    "imagine": "https://static.independent.co.uk/2026/12/27/17/687723770..?trim=31,0,31,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-27T17:42:37Z"
+  },
+  {
+    "titlu": "Cartierul din Capitală unde prețurile locuințelor au explodat în șapte ani",
+    "rezumat": "Prețurile apartamentelor din cartierul Militari s-au dublat în ultimii șapte ani. Zona, care în 2019 era considerată cea mai accesibilă din București, a înregistrat o creștere spectaculoasă a valorii imobiliare.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/economic/cartierul-din-bucuresti-in-care-pretul-apartamentelor-sa-dublat-in-sapte-ani-in-2019-era-cel-mai-ieftin-676900.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/27/GwpLtlFomCB_3O.jpg",
+    "data": "2026-12-27T17:42:37Z"
+  },
+  {
+    "titlu": "Fost fotbalist din La Liga, trimis în judecată pentru trafic de droguri",
+    "rezumat": "Fostul jucător spaniol Jonathan Valle va fi judecat pentru trafic de droguri într-un proces programat în februarie 2027. Retras din activitate de un decade, acesta riscă o pedeapsă de până la patru ani de închisoare.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/fotbal-fost-jucator-in-la-liga-spaniolul-jonathan-valle-va-fi-judecat-in-februarie-pentru-trafic-de-droguri-1922403327272026121923093426",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23093426/1/valle.jpg?width=640",
+    "data": "2026-12-27T17:42:37Z"
+  },
+  {
+    "titlu": "Eșec sever pentru Ianis Stoica și Estrela Amadora în campionatul Portugaliei",
+    "rezumat": "Formația Estrela Amadora, cu Ianis Stoica titular, a fost învinsă categoric în deplasare de Santa Clara, scor 0-4. Meciul a contat pentru etapa a 16-a a primei ligi portugheze.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/meci-de-cosmar-pentru-ianis-stoica-4683425",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyNyUyRjMxNDQzNjFfMzE0NDM2MV9w/cm9maW1lZGlhLTExNTk5OTM2OTQuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/MWRhMmE0ZDRiZThkZmJiZDczZTY4YjY1ZGYyYmRiYWY=.thumb.jpg",
+    "data": "2026-12-27T17:42:37Z"
+  },
+  {
+    "titlu": "Zelenski avertizează că Rusia pregătește atacuri masive de Anul Nou",
+    "rezumat": "Președintele ucrainean Volodimir Zelenski a semnalat riscul unor raiduri aeriene de amploare înaintea trecerii în noul an. Liderul de la Kiev a făcut totodată apel la intensificarea eforturilor diplomatice.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/zelenski-avertizeaza-asupra-unor-noi-atacuri-masive-ale-rusiei-inainte-de-anul-nou",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/09/Zelenski-1.webp",
+    "data": "2026-12-27T17:42:37Z"
+  },
+  {
+    "titlu": "Opoziția din Slovacia susține că premierul Robert Fico a mers la Moscova",
+    "rezumat": "Premierul slovac Robert Fico ar fi efectuat o deplasare la Moscova pentru a se întâlni cu Vladimir Putin. Informația a fost făcută publică de liderul opoziției de la Bratislava.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/premierul-slovac-robert-fico-a-plecat-la-moscova-pentru-discutii-cu-putin-21100524",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/8128455-hepta_mediafax_foto-dpa_hepta-scaled.jpg",
+    "data": "2026-12-27T17:42:37Z"
+  },
+  {
+    "titlu": "Reacții în SUA după ce s-a aflat prețul cerut pentru Radaslavescu",
+    "rezumat": "Interesul clubului american Minnesota United pentru Eduard Radaslavescu a generat discuții aprinse printre suporteri. Suma solicitată de clubul Farul Constanța pentru transferul mijlocașului de 22 de ani a fost considerată mult prea mare.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-intern/n-avem-cum-sa-platim-atat-pentru-el-reactii-in-america-dupa-ce-s-a-aflat-pretul-lui-radaslavescu.html",
+    "imagine": "https://www.sport.ro/img/2022/09/25/082904/eduard-radaslavescu-si-a-facut-planul-la-fcsb-trebuie-sa-am-cat-mai-multe-minute.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C562%2C0%2C19&w=1280",
+    "data": "2026-12-27T17:42:37Z"
+  },
+  {
     "titlu": "Bilanț tragic al epidemiei de Ebola în Republica Democrată Congo",
     "rezumat": "Cea mai gravă epidemie de Ebola din istoria țării a provocat moartea a 7.000 de oameni. Conflictele armate și insecuritatea din estul regiunii îngreunează semnificativ eforturile autorităților de a ține virusul sub control.",
     "sursa": "Euronews Green",
@@ -6235,68 +6298,5 @@
     "link": "https://www.news.ro/eveniment/cluj-tanar-salvat-politisti-dupa-i-dat-inteles-unei-cunostinte-vrea-sinucida-plecat-intr-zona-impadurita-il-avea-grija-bebelusul-il-lasase-unei-persoane-barbatul-dus-spital-specialitate-1922401626322026122023091187",
     "imagine": "https://i0.1616.ro/media/2/2701/33631/23091187/1/politia-noua.jpg?width=640",
     "data": "2026-12-26T18:22:14Z"
-  },
-  {
-    "titlu": "Cetățenii din Republica Moldova au economisit aproape 20 de milioane de euro prin SEPA",
-    "rezumat": "Moldovenii și companiile locale au redus semnificativ costurile comisioanelor la transferurile în euro. Economiile au fost înregistrate în primele 14 luni de la aderarea țării la sistemul SEPA.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/5ead4f9e9cd99925/moldovenii-au-economisit-19-8-milioane-de-euro-la-transferurile-prin-sepa-ue-prezinta-bilantul-relatiei-cu-rm-in-2026.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261226181256/38cea630-ee35-4d01-9bef-dedb491b7c8b.jpg",
-    "data": "2026-12-26T18:22:14Z"
-  },
-  {
-    "titlu": "Echipa lui Edi Iordănescu a terminat la egalitate într-un meci spectaculos cu opt goluri",
-    "rezumat": "Formația Watford, condusă de Edi Iordănescu, a remizat 4-4 împotriva celor de la Portsmouth. Partida spectaculoasă a stârnit reacții entuziaste în rândul suporterilor englezi.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/mai-aduceti-romani-nebuni-in-campionat-reactiile-fanilor-englezi-dupa-4-4-reusit-de-edi-iordanescu.html",
-    "imagine": "https://www.sport.ro/img/2026/12/13/154045/deschidere-iordanescu.jpg?fm=jpg&q=80&fit=crop&crop=905%2C510%2C0%2C0&w=1280",
-    "data": "2026-12-26T18:22:14Z"
-  },
-  {
-    "titlu": "Un test de sânge ieftin poate depista cancerul pulmonar cu precizie",
-    "rezumat": "Cercetătorii au creat un test de sânge în valoare de 60 de dolari care identifică amprentele chimice lăsate de tumorile pulmonare. Această tehnologie simplă elimină necesitatea secvențierii ADN-ului și ajută la monitorizarea tratamentului.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261213035452.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/dna-chip-blood-test.webp",
-    "data": "2026-12-26T18:22:14Z"
-  },
-  {
-    "titlu": "Mesaj RO-ALERT emis în județul Tulcea în a doua zi de Crăciun",
-    "rezumat": "Locuitorii din nordul și estul județului Tulcea au primit un mesaj RO-ALERT de avertizare. Ministerul Apărării Naționale a detectat un contact radar în zona Insulei Șerpilor.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/tulcea-ro-alert-pentru-nordul-si-estul-judetului-in-a-doua-seara-de-craciun",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798309302453-n2uksm6flz.jpg",
-    "data": "2026-12-26T18:22:14Z"
-  },
-  {
-    "titlu": "Gafă de proporții în campionatul Scoției după doar șase minute",
-    "rezumat": "Rangers a deschis scorul rapid în meciul cu Kilmarnock, după o eroare uriașă în defensivă. Faza a fost aspru criticată de comentatorii partidei transmise în direct la TV.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/comica-gafa-uriasa-in-a-doua-zi-de-craciun-dupa-doar-6-minute-de-joc-4682083",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyNiUyRjMxNDM4ODZfMzE0Mzg4Nl9T/Y3JlZW5zaG90LTIwMjYtMTItMjYtMTk1/NzE5LnBuZyZ3PTEyMDAmaD02MzAmemM9/MSZoYXNoPWRmY2YxMWQ1YmUxYjQ2MDE1ODE4ZDY2NjUyYzkzYjBl.thumb.jpg",
-    "data": "2026-12-26T18:12:18Z"
-  },
-  {
-    "titlu": "De ce nu se poate vindeca singură inima după un infarct",
-    "rezumat": "Oamenii de știință au descoperit că mecanismul care menține bătăile inimii blochează totodată regenerarea celulelor musculare. Descoperirea ar putea deschide calea către noi metode de tratament pentru afecțiunile cardiace.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/human-heart-anatomy-health-bandage.webp",
-    "data": "2026-12-26T18:12:18Z"
-  },
-  {
-    "titlu": "Peste patru kilograme de heroină descoperite pe Aeroportul Otopeni",
-    "rezumat": "O cetățeană australiană în vârstă de 52 de ani a fost depistată pe Aeroportul Henri Coandă cu 4,1 kilograme de heroină ascunse în bagajul de cală. Drogurile erau împărțite în 24 de pachete.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/captura-de-heroina-pe-aeroportul-otopeni-o-femeie-a-fost-prinsa-cu-peste-patru-kilograme-de-droguri-in-bagaj",
-    "imagine": "https://www.datocms-assets.com/43475/1703581480-caine-politie-otopeni.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-26T18:12:18Z"
   }
 ]
