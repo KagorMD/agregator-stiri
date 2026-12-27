@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Nava militară americană USS Hershel 'Woody' Williams, localizată în apropierea Cubei",
+    "rezumat": "În zilele de 24 și 25 decembrie, nava militară americană USS Hershel „Woody” Williams a fost monitorizată în timp ce se apropia de coasta Cubei. Prezența navei în regiune a fost urmărită îndeaproape de jurnaliști.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T231617Z_1975810226_RC2BFPAAQZFJ_RTRMADP_3_USA-DEFENCE-CUBA-1-1798384641.jpg?resize=1200%2C630",
+    "data": "2026-12-27T16:42:27Z"
+  },
+  {
+    "titlu": "Creștere alarmantă a cazurilor de gripă și COVID-19 în România",
+    "rezumat": "Autoritățile semnalează o creștere continuă a infecțiilor respiratorii, numărul cazurilor majorându-se cu 10% de la o săptămână la alta. Medicii avertizează că gripa debutează brusc și recomandă prudență în zonele aglomerate.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/numarul-cazurilor-de-gripa-covid-19-si-alte-infectii-respiratorii-in-crestere-med",
+    "imagine": "https://www.datocms-assets.com/43475/1794561778-pixabay-spital-pacienti.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-27T16:42:27Z"
+  },
+  {
+    "titlu": "Trafic îngreunat și ceață densă pe Autostrada București-Pitești",
+    "rezumat": "Centrul Infotrafic informează că circulația se desfășoară duminică după-amiază în condiții de vizibilitate redusă din cauza cetții dense. Se înregistrează valori ridicate de trafic pe sensul de mers către Capitală.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/ceata-densa-pe-autostrada-bucuresti-pitesti-trafic-intens-pe-sensul-de-mers-catre-capitala.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/27/164043/id87242-inquam-photos-alexandra-pandrea.jpg?fm=jpg&q=80&fit=crop&crop=5344%2C3009%2C0%2C331&watermark=og&w=1280",
+    "data": "2026-12-27T16:42:27Z"
+  },
+  {
+    "titlu": "Suprafața Lunii ar putea ascunde urme ale unor supernove vechi",
+    "rezumat": "Cercetătorii de la Universitatea din Hawaii au creat un model matematic pentru a analiza praful stelar depus pe Lună în urma impactului cu meteoriții. Această metodă ar putea dezvălui urme de stele explodate vechi de peste 100 de milioane de ani.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/supernova-over-moonlit-earth.webp",
+    "data": "2026-12-27T16:42:27Z"
+  },
+  {
+    "titlu": "Trafic aglomerat și vizibilitate redusă pe Autostrada A1",
+    "rezumat": "Centrul Infotrafic semnalează trafic intens pe sensul de intrare în București, duminică după-amiază. Șoferii sunt sfătuiți să circule cu prudență din cauza cetții dense de pe Autostrada București-Pitești.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/ceata-densa-pe-autostrada-bucuresti-pitesti-valorile-de-trafic-sunt-intense-pe-sensul-catre-capitala-1922405827002026121723093275",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23093275/1/571211472-1151983423778567-8005958328838314102-n-2.jpg?width=640",
+    "data": "2026-12-27T16:42:27Z"
+  },
+  {
+    "titlu": "Trafic intens la frontiera cu Republica Moldova, în vămile Sculeni și Albița",
+    "rezumat": "Punctele de trecere a frontierei Sculeni și Albița înregistrează valori ridicate de trafic pe sensul de ieșire din țară. Poliția de Frontieră a suplimentat personalul și echipamentele pentru a reduce timpul de așteptare.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/trafic-in-crestere-la-iesirea-din-romania-in-punctele-de-frontiera-sculeni-si-albita-23866205",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/ptf-sculeni.jpeg",
+    "data": "2026-12-27T16:42:27Z"
+  },
+  {
+    "titlu": "Atac premieră în Rusia cu rachete fabricate în Ucraina",
+    "rezumat": "Președintele Volodimir Zelenski a anunțat că Ucraina a lovit o fabrică de armament din Rusia folosind exclusiv rachete de producție propriă. Este prima operațiune de acest fel care vizează industria militară rusă cu armament autohton.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/premiera-in-razboiul-din-ucraina-kievul-a-atacat-o-fabrica-de-armament-din-rusia-folosind-exclusiv-rachete-de-productie-proprie-4096489",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI3JTJGMzE0NDMyNV8zMTQ0/MzI1X3Byb2ZpbWVkaWEtMTE2MjUzNDkx/Mi5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1hNGU3YWFkZmM0ODQ1NGEzMzc3ZDYzZjg2NTNmYTNiNw==.thumb.jpg",
+    "data": "2026-12-27T16:42:27Z"
+  },
+  {
     "titlu": "Copil de 10 ani din Italia și-a salvat mama",
     "rezumat": "Un băiat român a sunat la poliție pentru a-și salva mama, amenințată cu moartea de propriul tată. Agresorul, în vârstă de 40 de ani, a fost reținut de carabinieri.",
     "sursa": "Digi24",
@@ -6235,68 +6298,5 @@
     "link": "https://stirileprotv.ro/stiri/actualitate/craciun-cu-mii-de-apeluri-la-112-excesele-alimentare-consumul-de-alcool-si-accidentele-au-tinut-medicii-in-alerta.html",
     "imagine": "https://stirileprotv.ro/img/2026/11/15/065028/ambulanta.png?fm=jpg&q=80&fit=crop&crop=1590%2C895%2C196%2C0&watermark=og&w=1280",
     "data": "2026-12-26T17:22:16Z"
-  },
-  {
-    "titlu": "Majoritatea românilor nu își permit o vacanță de o săptămână",
-    "rezumat": "Situația financiară a românilor s-a înrăutățit în 2025, șase din zece cetățeni declarând că nu au posibilitatea să plătească un concediu de șapte zile. Datele reflectă o scădere a puterii de cumpărare și a nivelului de trai.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/sase-din-zece-romani-nu-isi-permit-o-vacanta-de-o-saptamana-iar-situatia-sa-inrautatit-in-2025",
-    "imagine": "https://www.ziarulnational.md/getimages/906x1737x2/large/6b2fe5d06ca00_Who-Can-Afford-a-Vacation-in-Europe_main.webp",
-    "data": "2026-12-26T17:22:16Z"
-  },
-  {
-    "titlu": "Un star de la Real Madrid ar putea ajunge la Bayern Munchen",
-    "rezumat": "Trent Alexander-Arnold, evaluat la 50 de milionane de euro, este subiectul unor speculații privind un posibil transfer la campioana Germaniei. Situația jucătorului la Madrid este atent monitorizată de granzii din Bundesliga.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/spania/starul-de-50-000-000-de-al-lui-real-madrid-la-bayern-munchen-situatia-sa.html",
-    "imagine": "https://www.sport.ro/img/2026/06/18/093132/real-madrid.webp?fm=jpg&q=80&fit=crop&crop=1280%2C720%2C0%2C0&w=1280",
-    "data": "2026-12-26T17:22:16Z"
-  },
-  {
-    "titlu": "Mesaj RO-Alert emis în județul Tulcea după incidente aeriene",
-    "rezumat": "Populația din nordul și estul județului Tulcea a primit sâmbătă seară un mesaj RO-Alert prin care a fost avertizată să evite obiectele căzute din spațiul aerian. Avertizarea a fost emisă în urma unei notificări transmise de Statul Major al Forțelor Aeriene.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/ro-alert-populatia-din-tulcea-avertizata-sa-nu-se-apropie-de-obiectele-cazute-din-spatiul-aerian-23865916",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/drona-scaled.jpg",
-    "data": "2026-12-26T17:22:16Z"
-  },
-  {
-    "titlu": "Remiză spectaculoasă pentru echipa lui Edi Iordănescu în Championship",
-    "rezumat": "Watford, formația antrenată de Edi Iordănescu, a remizat pe terenul celor de la Portsmouth, scor 4-4, după ce a fost condusă cu 3-0 în prima repriză. Românul a reușit să obțină un punct prețios în runda a 23-a din liga secundă engleză.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/cei-de-la-watford-au-tras-concluzia-dupa-ce-echipa-lui-edi-iordanescu-a-remizat-4-4-cu-portsmouth-4682013",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxMSUyRjMxMjMxMTBfMzEyMzExMF9H/ZXR0eUltYWdlcy0yMzA4ODg4NTg5Lmpw/ZyZ3PTEyMDAmaD02MzAmemM9MSZoYXNo/PWQ2NzZmMmNhNzdmM2JiNjAyZWE4ZTlkYTU3ODMzZTBm.thumb.jpg",
-    "data": "2026-12-26T17:22:16Z"
-  },
-  {
-    "titlu": "Roi seismic neobișnuit înregistrat în zona Vrancea",
-    "rezumat": "Zona Vrancea a fost zguduită de 11 cutremure în doar două zile, în perioada sărbătorilor de Crăciun. Cel mai puternic seism din această serie a atins magnitudinea de 4,3 pe scara Richter.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/eveniment/serie-neobisnuita-de-cutremure-in-vrancea-ce-inseamna-fenomenul-numit-de-specialisti-roi-seismic-676833.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F26%2F676833%2Fcutremur-00-07d35412.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-26T17:22:16Z"
-  },
-  {
-    "titlu": "Toyota lansează SUV-ul Highlander cu tehnologie Huawei și autonomie record",
-    "rezumat": "Toyota pregătește modelul Highlander 9X echipat cu tehnologie Huawei. Noul SUV se remarcă printr-o autonomie estimată la peste 1.000 de kilometri.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/toyota-pregateste-un-highlander-cu-tehnologie-huawei-de-unde-vine-estimarea-de-peste-1-000-km-autonomie",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Toyota-first-extended-range-EV-16x9-1.jpg",
-    "data": "2026-12-26T17:12:39Z"
-  },
-  {
-    "titlu": "Atacuri rusești în Ucraina imediat după încheierea armistițiului de Crăciun",
-    "rezumat": "Cel puțin patru oameni au murit și zeci au fost răniți în Ucraina în urma unor atacuri cu rachete și drone. Agresiunea a început la mai puțin de o oră de la expirarea armistițiului.",
-    "sursa": "Channel 4 News",
-    "regiune": "INT",
-    "link": "https://www.channel4.com/news/at-least-four-killed-in-russian-strikes-on-ukraine-after-christmas-ceasefire-ends",
-    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/UKRAINE-STILL.jpg",
-    "data": "2026-12-26T17:12:39Z"
   }
 ]
