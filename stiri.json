@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Bilanț tragic al epidemiei de Ebola în Republica Democrată Congo",
+    "rezumat": "Cea mai gravă epidemie de Ebola din istoria țării a provocat moartea a 7.000 de oameni. Conflictele armate și insecuritatea din estul regiunii îngreunează semnificativ eforturile autorităților de a ține virusul sub control.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
+    "imagine": "https://images.euronews.com/articles/stories/10/04/97/90/1200x675_cmsv2_97c99fa8-3c2a-5e11-9ca6-fe3c6b7dc58a-10049790.jpg",
+    "data": "2026-12-27T17:32:35Z"
+  },
+  {
+    "titlu": "Provocările inteligenței artificiale în biologia structurală",
+    "rezumat": "Cercetătorul Mohammed AlQuraishi vorbește despre impactul revoluției AI în biologie. Acesta analizează problemele legate de interpretabilitate și viitorul cercetării științifice.",
+    "sursa": "Quanta Magazine",
+    "regiune": "INT",
+    "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214",
+    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Social.jpg",
+    "data": "2026-12-27T17:32:35Z"
+  },
+  {
+    "titlu": "Profețiile atribuite Babei Vanga pentru anul 2027",
+    "rezumat": "Previziunile atribuite celebrei clarvăzătoare bulgare revin în atenția publicului pe măsură ce se apropie anul 2027. Scenariile menționate includ o boală misterioasă, transformări economice majore și alte evenimente cu impact global.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/680483509b0639b6/previziunile-babei-vanga-ce-s-ar-fi-adeverit-in-acesta-an-ce-ne-ar-putea-astepta-in-2027.html",
+    "imagine": "https://media.unimedia.info/unimedia/2026122718124/658318bb-3629-4267-beda-273e6f667cd6.png",
+    "data": "2026-12-27T17:32:35Z"
+  },
+  {
+    "titlu": "Avertisment bipartisan pentru administrația Trump privind Cuba",
+    "rezumat": "Parlamentarii americani din ambele partide avertizează executivul împotriva unei intervenții militare în Cuba. Aceștia susțin că o astfel de acțiune fără aprobarea Congresului ar putea fi neconstituțională.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation",
+    "imagine": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/13/fe825a8e-fa0c-4613-a2ee-7dc868c53ff6/thumbnail/1200x630/3372ee0731237c71147b4b392c9e8921/gettyimages-2308965824.jpg",
+    "data": "2026-12-27T17:32:35Z"
+  },
+  {
+    "titlu": "Locuințe din nordul țării, echipate cu detectoare de fum",
+    "rezumat": "Zeci de locuințe din nordul Republicii Moldova au primit detectoare de fum pentru prevenirea incendiilor în sezonul rece. Autoritățile anunță că alte peste 150 de dispozitive urmează să fie montate în curând.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/peste-90-de-locuinte-din-nord-dotate-cu-detectoare-de-fum-alte-157-urmeaza-sa-fie-instalate",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/detectoare-fum.jpg",
+    "data": "2026-12-27T17:32:35Z"
+  },
+  {
+    "titlu": "Cele mai promițătoare startup-uri din domeniul sănătății și biotech",
+    "rezumat": "Competiția Startup Battlefield a reunit mii de aplicanți din sectorul farmaceutic, medical și biotehnologic. Organizatorii au publicat selecția celor mai inovatoare companii aflate la început de drum.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+    "data": "2026-12-27T17:32:35Z"
+  },
+  {
+    "titlu": "Victime și răniți în urma unor noi atacuri rusești",
+    "rezumat": "Atacurile lansate de Rusia la Kiev și Kremenciuk s-au soldat cu cel puțin doi morți și zeci de răniți. Ucraina a folosit pentru prima dată o rachetă balistică proprie pentru a lovi o țintă pe teritoriul rus.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/cel-putin-doi-morti-si-27-de-raniti-in-atacuri-rusesti-la-kiev-si-kremenciuk",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798392475292-xxc1iv3s2od.jpg",
+    "data": "2026-12-27T17:32:35Z"
+  },
+  {
+    "titlu": "Explozie a cazurilor de gripă și primul deces înregistrat",
+    "rezumat": "Numărul îmbolnăvirilor de gripă în România a crescut cu 144% într-o singură săptămână, medicii vorbind despre o sindemie. Un adolescent de 14 ani a murit la un spital din Capitală din cauza virusului.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/crestere-de-144-a-cazurilor-de-gripa-in-romania-in-doar-o-saptamana-medicii-spun-ca-se-lupta-deja-cu-o-sindemie.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/27/161806/ambulante-id131839-inquam-photos-octav-ganea.jpg?fm=jpg&q=80&fit=crop&crop=6080%2C3420%2C0%2C380&watermark=og&w=1280",
+    "data": "2026-12-27T17:32:35Z"
+  },
+  {
+    "titlu": "Factorul cheie pentru fericire și longevitate, explicat de specialiști",
+    "rezumat": "Sprijinul emoțional din partea celor din jur contează mai mult decât banii pentru fericirea și longevitatea oamenilor. Specialistul în neuroștiințe Dragoș Cîrneci explică importanța relațiilor sociale în momentele dificile.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/sanatate/ce-conteaza-mai-mult-decat-banii-pentru-fericirea-oamenilor-explicatiile-specialistului-in-neurostiinte-dragos-cirneci-4095023",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI1JTJGMzE0MzMzOV8zMTQz/MzM5X0RyYWdvcy1DYXJuZWNpLTEtMS5q/cGcmdz0xMjAwJmg9NjMwJnpjPTEmaGFz/aD1mNjFkOWVlNWJmNDQwZjYyMjc4OTlhZTk5OWJlZTk2Mg==.thumb.jpg",
+    "data": "2026-12-27T17:32:35Z"
+  },
+  {
     "titlu": "Asia-Pacific, sub alertă cibernetică maximă la finalul anului 2026",
     "rezumat": "Regiunea Asia-Pacific încheie anul 2026 pe fondul unei alerte cibernetice majore. Un atac atribuit inteligenței artificiale a vizat sectorul plăților din China, iar numeroase scurgeri de date au pus în pericol informațiile personale a milioane de oameni.",
     "sursa": "TechCrunch",
@@ -6217,86 +6298,5 @@
     "link": "https://www.euronews.ro/articole/captura-de-heroina-pe-aeroportul-otopeni-o-femeie-a-fost-prinsa-cu-peste-patru-kilograme-de-droguri-in-bagaj",
     "imagine": "https://www.datocms-assets.com/43475/1703581480-caine-politie-otopeni.jpg?auto=format&fit=max&w=1200",
     "data": "2026-12-26T18:12:18Z"
-  },
-  {
-    "titlu": "Protest al angajaților CNAIR în fața Ministerului Finanțelor",
-    "rezumat": "Aproximativ 300 de lucrători de la CNAIR vor protesta luni cerând fonduri pentru indexarea salariilor. Angajații solicită adoptarea unei Hotărâri de Guvern în acest sens.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/protest/drumari-ministerul-finantelor-bani-indexare-salarii-2055836",
-    "imagine": "https://s2.ziareromania.ro/?mmid=fe8c656b44500d1fba",
-    "data": "2026-12-26T18:12:18Z"
-  },
-  {
-    "titlu": "Obiceiurile europene care mi-au îmbunătățit stilul de viață în SUA",
-    "rezumat": "Un specialist care petrece mai multe luni pe an în Europa a preluat șase obiceiuri de pe continent pe care le-a dus acasă, în SUA. Aceste schimbări i-au îmbunătățit considerabil viața de zi cu zi.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/habits-learned-in-europe-that-changed-life-in-united-states-2026-12",
-    "imagine": "https://i.insider.com/6b2179f91d46fc6a7bdf83d5?width=1200&format=jpeg",
-    "data": "2026-12-26T18:12:18Z"
-  },
-  {
-    "titlu": "Reacție furibundă a antrenorului de la Portsmouth după meciul cu Edi Iordănescu",
-    "rezumat": "Partida disputată de Boxing Day în Anglia, sub conducerea tehnică a lui Edi Iordănescu, s-a lăsat cu un spectacol total. Antrenorul adversarilor a declarat la final că nu a fost niciodată atât de furios.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/antrenorul-lui-portsmouth-a-explodat-dupa-duelul-cu-edi-iordanescu-nu-am-fost-niciodata-atat-de-furios.html",
-    "imagine": "https://www.sport.ro/img/2026/12/26/180820/john-mousinho.jpg?fm=jpg&q=80&fit=crop&crop=4764%2C2676%2C0%2C99&w=1280",
-    "data": "2026-12-26T18:12:18Z"
-  },
-  {
-    "titlu": "Ultimele informații despre atacul cibernetic Nexi",
-    "rezumat": "Știrile ProTV oferă detalii actualizate despre atacul cibernetic care a vizat compania Nexi. Publicul poate urmări analize și reportaje pe marginea acestui subiect.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/cautare/atac-cibernetic-nexi",
-    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
-    "data": "2026-12-26T18:12:18Z"
-  },
-  {
-    "titlu": "Protest spontan al drumarilor în fața Ministerului de Finanțe",
-    "rezumat": "Aproape 300 de drumari, membri ai Blocului Național Sindical, protestează în fața Ministerului de Finanțe. Acțiunea are loc cu doar câteva zile înainte de Anul Nou.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/cu-cateva-zile-inainte-de-anul-nou-aproape-300-de-drumari-afiliati-bocului-national-sindical-protesteaza-in-fata-ministerului-de-finante-21099918",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/prrotest-luni.jpg",
-    "data": "2026-12-26T18:02:36Z"
-  },
-  {
-    "titlu": "Victorie categorică pentru Brighton pe terenul lui Fulham",
-    "rezumat": "Echipa Brighton s-a impus categoric în deplasare, scor 4-0, în fața formației londoneze Fulham. Meciul a contat pentru etapa a 17-a din Premier League.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/premier-league-brighton-castiga-la-londra-4-0-cu-fulham-1922405126212026121923091108",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23091108/1/premier-league-01.jpg?width=640",
-    "data": "2026-12-26T18:02:36Z"
-  },
-  {
-    "titlu": "Incendiu violent de Crăciun într-un bloc din Chișinău",
-    "rezumat": "Un apartament din sectorul Rîșcani al capitalei a fost cuprins de flăcări în perioada sărbătorilor. Mai mulți locatari au fost evacuați, iar un bărbat de 61 de ani a fost transportat la spital cu arsuri.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/jurnale-de-stiri/stirile-pro-tv-de-la-ora-13-00-cu-daniela-andreev-26-12-2026---2775083.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/26/1798304329-2c122cd6-017f-40fd-9749-e2d96f99ba5b.webp",
-    "data": "2026-12-26T18:02:36Z"
-  },
-  {
-    "titlu": "Chișinăul caută soluții pentru a proteja economia de sancțiunile UE",
-    "rezumat": "Autoritățile de la Chișinău analizează impactul economic al alinierii la sancțiunile UE împotriva Rusiei. Ministrul Mihai Popșoi a declarat că vor avea loc discuții cu partenerii europeni pentru a sprijini sectoarele vulnerabile.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93586/cum-va-proteja-r-moldova-agentii-economici-de-efectele-sanctiunilor-ue-impotriva-rusiei-popsoi-vom-discuta-cu-partenerii-europeni",
-    "imagine": "https://storage.moldova1.md/images/91b23977-82b3-4676-b905-b8de955fb5f1.jpg",
-    "data": "2026-12-26T18:02:36Z"
-  },
-  {
-    "titlu": "SUA acuză Cuba de izolare diplomatică severă",
-    "rezumat": "Ambasadorul SUA la Națiunile Unite, Mike Waltz, a criticat dur regimul de la Havana. Declarațiile vin pe fondul tensiunilor legate de posibile intervenții militare din partea administrației Trump.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/sua/ambasadorul-sua-la-natiunile-unite-despre-cuba-regimul-isi-pierde-echilibrul-se-afla-in-cea-mai-mare-izolare-diplomatica-4095651",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA4JTJGMzExNzkyMV8zMTE3/OTIxX3Byb2ZpbWVkaWEtMTE1NzY4MDM5/My5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1lNTI4Y2VjMmIxM2RhN2RiMWU0NTQzZjU3NzM5ZmEzNA==.thumb.jpg",
-    "data": "2026-12-26T18:02:36Z"
   }
 ]
