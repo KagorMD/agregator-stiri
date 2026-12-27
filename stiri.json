@@ -1,5 +1,50 @@
 [
   {
+    "titlu": "Prognoza meteo pentru ultima săptămână din an",
+    "rezumat": "Meteorologii anunță vreme mai blândă și ploi slabe pentru intervalul 28 decembrie – 3 ianuarie. Consultă cele mai noi știri economice, sociale și politice din Republica Moldova.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/vreme-mai-blanda-si-ploi-slabe-28-decembrie3-ianuarie",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b317099bcc7e_ComfyUIu048.webp",
+    "data": "2026-12-27T21:12:41Z"
+  },
+  {
+    "titlu": "Radomir Saicic este favorit să câștige prezidențialele din Serbia",
+    "rezumat": "Institutul de sondare Crta și Lista Studenților indică victoria lui Radomir Saicic în alegerile prezidențiale din Serbia. Scrutinul a fost marcat de un boicot al opoziției și de o explozie recentă la o fabrică de muniții.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/update-radomir-saicic-castigator-alegerilor-prezidentiale-serbia-conform-institutului-sondare-crta-listei-studentilor-cred-sincer-toti-cei-au-votat-astazi-au-dorit-serbie-buna-frumoasa-1922403027002026122223093748",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23093748/1/saicic-x.jpg?width=640",
+    "data": "2026-12-27T21:12:41Z"
+  },
+  {
+    "titlu": "Bilanț tragic în Himalaya după ninsori și avalanșe record",
+    "rezumat": "Cel puțin 12 persoane și-au pierdut viața în ultimele 48 de ore în vestul munților Himalaya, din cauza ninsorilor și ploilor abundente. În unele zone din Kashmirul administrat de India, stratul de zăpadă a atins niveluri istorice.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/ninsori-record-in-vestul-muntilor-himalaya-cel-putin-12-persoane-au-murit-in-urma-avalanselor-si-alunecarilor-de-teren-4096749",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjMl/MkYwOSUyRjAxJTJGMTc5MjYwNV8xNzky/NjA1X2hpbWFsYXlhLmpwZyZ3PTEyMDAm/aD02MzAmemM9MSZoYXNoPWQ3MWRiN2NkMjI3MjM5ODM0OWNiNGU5ZmE5ODEwMDMy.thumb.jpg",
+    "data": "2026-12-27T21:12:41Z"
+  },
+  {
+    "titlu": "Dezvăluirile lui Dan Alexa despre problemele medicale din carieră",
+    "rezumat": "Antrenorul formației Poli Timișoara, Dan Alexa, a recunoscut că s-a confruntat cu un handicap fizic în perioada în care era fotbalist. Acesta a suferit de platfus, afecțiune care i-a influențat evoluțiile pe teren.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/dan-alexa-eu-am-avut-un-handicap-fizic-4683685",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDgl/MkYyMSUyRjI5MjAyNjVfMjkyMDI2NV9k/YW4tYWxleGEuanBnJnc9MTIwMCZoPTYz/MCZ6Yz0xJmhhc2g9MTcxZTZhNjViZWJiYzFmOTc2ODk5NjVlNTkzYzBlMmM=.thumb.jpg",
+    "data": "2026-12-27T21:12:41Z"
+  },
+  {
+    "titlu": "Amenințările lui Trump privind remitențele către comunitatea somaleză",
+    "rezumat": "Președintele american amenință cu interzicerea transferurilor de bani către Somalia pentru a opri presupusele fraude cu ajutoare sociale. Liderul de la Casa Alba susține, fără a aduce dovezi, că fondurile furate ajung la grupări armate.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2023-02-27T030105Z_359168_RC28SY9Y5TFD_RTRMADP_3_CLIMATE-CHANGE-KENYA-SOMALIA-1798402820.jpg?resize=1920%2C1440",
+    "data": "2026-12-27T21:12:41Z"
+  },
+  {
     "titlu": "Ilie Dumitrescu, despre transferul pregătit de FCSB în această iarnă",
     "rezumat": "Ilie Dumitrescu a analizat strategia de transferuri a celor de la FCSB. Echipa negociază în prezent aducerea mijlocașului brazilian Ronald de la Gremio.",
     "sursa": "Sport.ro",
@@ -6253,50 +6298,5 @@
     "link": "https://www.digisport.ro/fotbal/lovitura-dupa-lovitura-pentru-darius-olaru-4682363",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTAl/MkYwMSUyRjI5ODQ1ODJfMjk4NDU4Ml9w/cm9maW1lZGlhLTExMjIzNTk5MDAuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/MzUxYTI0MGUwNjgxMzRmYzM0NTg3NTg5YjM0YzZmNDc=.thumb.jpg",
     "data": "2026-12-26T21:52:30Z"
-  },
-  {
-    "titlu": "Incendiu la o pensiune din Suceava: zeci de persoane evacuate",
-    "rezumat": "Un incendiu a izbucnit sâmbătă seară la bucătăria unui restaurant din satul Molid, județul Suceava. Aproximativ 50 de persoane s-au autoevacuat, iar incendiul a fost lichidat fără a se înregistra victime.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/eveniment/suceava-incendiu-la-bucataria-restaurantului-de-la-o-pensiune-turistica-din-satul-molid-aproximativ-50-de-persoane-s-au-evacuat-pana-la-sosirea-pompierilor-1922404326172026122323091605",
-    "imagine": "https://i0.1616.ro/media/2/2701/33631/23091605/1/smurd-inquam-photos-cornel-putan-alin.jpg?width=640",
-    "data": "2026-12-26T21:52:30Z"
-  },
-  {
-    "titlu": "Terasament surpat pe DN 12B în Bacău: Trafic rutier restricționat",
-    "rezumat": "O porțiune de aproximativ 12 metri dintr-un drum național din Slănic Moldova s-a surpat din cauza tasării terenului. O bandă de circulație și trotuarul au fost afectate, iar mașinile circulă alternativ pe un singur sens.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/evenimente/surpare-pe-un-drum-national-din-bacau-o-banda-de-circulatie-a-fost-afectata-iar-traficul-se-desfasoara-alternativ-4095795",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI2JTJGMzE0Mzk0OV8zMTQz/OTQ5X0NvcHktb2YtVW50aXRsZWQtMjku/cG5nJnc9MTIwMCZoPTYzMCZ6Yz0xJmhh/c2g9NWNiYWI2ZmNhYjUzZDMxNmI5ODFmZTlhYWIzZjgxNDk=.thumb.jpg",
-    "data": "2026-12-26T21:42:39Z"
-  },
-  {
-    "titlu": "Dronă militară suspectată a fi rusă, prăbușită în Polonia",
-    "rezumat": "O dronă a intrat în spațiul aerian polonez și a zburat circa 20 de kilometri înainte de a căuta un impact departe de zonele locuite. Oficialii de la Varșovia cred că aparatul provine din Rusia.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/o-drona-probabil-ruseasca-a-incalcat-spatiul-aerian-polonez-inainte-de-a-se-prabusi-in-apropierea-frontierei-cu-ucraina-1922403526312026122323091584",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23091584/1/drona-tw.jpg?width=640",
-    "data": "2026-12-26T21:42:39Z"
-  },
-  {
-    "titlu": "Denis Drăguș, aproape de transferul în Azerbaidjan la Neftchi Baku",
-    "rezumat": "Atacantul legitimat la FCSB s-ar fi înțeles deja cu conducerea clubului Neftchi Baku asupra detaliilor contractuale. Finalizarea transferului depinde acum exclusiv de înțelegerea financiară dintre cele două cluburi.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/stranieri/denis-dragus-ar-fi-batut-deja-palma-cu-azerii-mai-lipseste-doar-acordul-lui-gigi-becali.html",
-    "imagine": "https://www.sport.ro/img/2026/12/01/074438/denis-dragus-2.jpg?fm=jpg&q=80&fit=crop&crop=7320%2C4109%2C0%2C290&w=1280",
-    "data": "2026-12-26T21:42:39Z"
-  },
-  {
-    "titlu": "Remiză spectaculoasă pentru Watford-ul lui Edi Iordănescu în Championship",
-    "rezumat": "Formația pregătită de Edi Iordănescu a terminat la egalitate, scor 4-4, în deplasarea de la Portsmouth. Meciul din liga a doua engleză a fost extrem de disputat, cu răsturnări de scor pe tabela de marcaj.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/edi-iordanescu-a-fost-suspendat-4682071",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwNSUyRjMxMTIxODNfMzExMjE4M19w/cm9maW1lZGlhLTExNTc3ODkyMDcuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/ZTY4MjRjNzA2MTFkYjQxNTZlNzY3N2VkYjRjZjM0Mjg=.thumb.jpg",
-    "data": "2026-12-26T21:42:39Z"
   }
 ]
