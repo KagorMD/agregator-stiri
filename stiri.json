@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Răzvan Lucescu, despre primul Crăciun fără tatăl său",
+    "rezumat": "Antrenorul Răzvan Lucescu a vorbit într-un interviu emoționant despre primul an în care l-a pierdut pe tatăl său, Mircea Lucescu. Tehnicianul a mărturisit că a simțit prezența acestuia în momentele dificile.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/sport/primul-craciun-al-lui-razvan-fara-mircea-lucescu-am-simtit-ca-era-pe-langa-noi-4096683",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNCUyRjEwJTJGMjY4MDIzNF8yNjgw/MjM0X0lEMjc2NTMxLUlOUVVBTS1QSE9U/T1MtQk9HREFOLUJVREEuanBnJnc9MTIw/MCZoPTYzMCZ6Yz0xJmhhc2g9NzRjNmI0/MTgyYzNkNWUzMDc3ODJhZTZkYmIwYmU5OWU=.thumb.jpg",
+    "data": "2026-12-27T20:12:36Z"
+  },
+  {
+    "titlu": "Gigantul american Belden se extinde pe piața din România",
+    "rezumat": "Grupul american Belden, specializat în echipamente pentru rețele și automatizări, a intrat pe piața românească prin deschiderea unei subsidiare la București. Compania a început deja recrutările pentru formarea echipei locale.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/americanii-de-la-belden-care-au-investit-in-productia-de-cabluri-din-ungaria-vin-acum-in-romania-ce-angajati-cauta-grupul-cu-venituri-de-miliarde-de-dolari_1008009.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/belden.jpeg",
+    "data": "2026-12-27T20:12:36Z"
+  },
+  {
+    "titlu": "A murit Tatiana Tarasova, legendă a patinajului artistic",
+    "rezumat": "Celebrul antrenor de patinaj artistic Tatiana Tarasova s-a stins din viață la vârsta de 79 de ani. Anunțul decesului a fost făcut duminică de Federația Rusă de Patinaj Artistic.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/patinaj-a-incetat-din-viata-tatiana-tarasova-o-legenda-a-patinajului-artistic-1922405927432026122123093684",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23093684/1/images-4.jpg?width=640",
+    "data": "2026-12-27T20:12:36Z"
+  },
+  {
+    "titlu": "O dronă reactivă a încălcat spațiul aerian al Republicii Moldova",
+    "rezumat": "Autoritățile din Republica Moldova au semnalat pătrunderea neautorizată a unei drone cu propulsie reactivă în spațiul aerian al țării. Incidentul a intrat în atenția instituțiilor abilitate.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/o-drona-cu-propulsie-reactiva-a-intrat-neautorizat-in-spatiul-aerian-al-republicii-moldova",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x749x2/large/6b3162dbbb48d_721777998-1934278197230722-5749760705462861046-n.webp",
+    "data": "2026-12-27T20:12:36Z"
+  },
+  {
+    "titlu": "Sochaux reacționează în cazul lui Aymen Boutoutaou de la FCSB",
+    "rezumat": "Gigi Becali încearcă să se despartă în această iarnă de Aymen Boutoutaou, deși acesta este cel mai bun marcator al echipei. Între timp, clubul francez Sochaux a transmis un mesaj clar cu privire la situația jucătorului.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/in-timp-ce-gigi-becali-incearca-sa-scape-de-el-sochaux-a-transmis-un-mesaj-clar-despre-aymen-boutoutaou.html",
+    "imagine": "https://www.sport.ro/img/2026/09/11/060058/aymen-boutoutaou.jpg?fm=jpg&q=80&fit=crop&crop=6357%2C3572%2C0%2C383&w=1280",
+    "data": "2026-12-27T20:12:36Z"
+  },
+  {
+    "titlu": "Google introduce filtre noi pentru securitatea modelului Gemini",
+    "rezumat": "Google anunță implementarea unor măsuri de siguranță suplimentare pentru sistemul AI Gemini. Aceste limite au rolul de a preveni vulnerabilitățile legate de criptografie.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+    "data": "2026-12-27T20:12:36Z"
+  },
+  {
     "titlu": "Drona prăbușită în Polonia este un aparat rusesc Geran-5",
     "rezumat": "Autoritățile din Polonia au stabilit că drona căzută în estul țării este un model rusesc Geran-5. Aceasta era dotată cu un focos exploziv.",
     "sursa": "Mediafax",
@@ -6244,59 +6298,5 @@
     "link": "https://adevarul.ro/stiri-interne/evenimente/detalii-nestiute-din-viata-premierului-luca-2581961.html",
     "imagine": "https://cdn.adh.reperio.news/image-a/a33e7b19-e8fd-40f4-b90f-9b95b0effa52/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
     "data": "2026-12-26T20:42:33Z"
-  },
-  {
-    "titlu": "Terasament surpat pe DN 12B, în stațiunea Slănic Moldova",
-    "rezumat": "O porțiune de 12 metri din DN 12B, în județul Bacău, s-a surpat sâmbătă. Traficul rutier se desfășoară pe un singur sens, alternativ, fiind afectate trotuarul și o bandă de circulație.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/surpare-drum/slanic-moldova-bacau-2055851",
-    "imagine": "https://s1.ziareromania.ro/?mmid=887b756b44560c72a2",
-    "data": "2026-12-26T20:32:27Z"
-  },
-  {
-    "titlu": "Amintirile lui Luca Niculescu despre Crăciunul din perioada comunistă",
-    "rezumat": "Premierul Luca Niculescu a povestit cum petrecea sărbătorile în comunism, când copiii se ocupau de bradul care rămânea împodobit până în februarie. El și-a amintit cu nostalgie de momentele în familie și de primele banane primite.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/luca-niculescu-amintiri-comunism-seful-traditiilor-cred-era-bunicul-impodobitul-bradului-ne-ocupam-cei-patru-copii-ne-bateam-globuri-imi-amintesc-craciun-unde-avut-banane-cred-una-dintre-primele-1922402426442026122223091504",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23091504/1/845459404-2287303145160027-8245448369752866711-n.jpg?width=640",
-    "data": "2026-12-26T20:32:27Z"
-  },
-  {
-    "titlu": "Cum a primit Luca Niculescu propunerea de a deveni premier",
-    "rezumat": "Într-un interviu recent, Luca Niculescu a dezvăluit că i-a fost foarte greu să refuze propunerea venită din partea președintelui Nicușor Dan. El a recunoscut că a avut nevoie de timp de gândire înainte de a accepta funcția.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/niculescu-despre-momentul-in-care-a-fost-propus-premier-e-foarte-greu-sa-refuzi-il-cunosteam-pe-presedinte-4095761",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjA1JTJGMjk5OTc1OV8yOTk5/NzU5XzIwMjYtMTAtMDUtMzUyNy5qcGcm/dz0xMjAwJmg9NjMwJnpjPTEmaGFzaD0x/NzAzNTZjMjI0MjVhOTk5NDlkOTNkODFhNDlmNWU2Mg==.thumb.jpg",
-    "data": "2026-12-26T20:32:27Z"
-  },
-  {
-    "titlu": "Festivalul de datini și obiceiuri „De urat v-am tot ura” la Soroca",
-    "rezumat": "Piața Libertății din Soroca a găzduit un festival dedicat tradițiilor de iarnă. Evenimentul a reunit participanți din raion care au adus în atenție colindele, urăturile și portul popular strămoșesc.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93590/magia-sarbatorilor-de-iarna-la-soroca-festivalul-de-urat-v-am-tot-ura-a-readus-in-atentie-colindele-si-traditiile-stramosesti",
-    "imagine": "https://storage.moldova1.md/images/62c99bec-4fea-4c22-b498-a3fb0b51d932.jpg",
-    "data": "2026-12-26T20:32:27Z"
-  },
-  {
-    "titlu": "Mercedes-Benz anunță schimbări majore în modelul de afaceri",
-    "rezumat": "Directorul executiv al companiei a declarat că politica comercială și concurența din China impun adaptarea strategiei de export. Constructorul auto trebuie să își reconsidere modelul de business pentru a face față noilor provocări.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/mercedes-benz-ceo-ola-kallenius-interview-business-model-auto-industry-2026-12",
-    "imagine": "https://i.insider.com/6b300a4f0d57e526fdfcee10?width=1200&format=jpeg",
-    "data": "2026-12-26T20:32:27Z"
-  },
-  {
-    "titlu": "Jurnalistă PressOne, amenințată de Poliție să-și dezvăluie sursele",
-    "rezumat": "Poliția Sectorului 5 o obligă pe jurnalista Luiza Popovici să predea datele despre femeile care l-au reclamat pe psihologul Ion Duvac. În caz de refuz, aceasta riscă un dosar penal pentru nestihorirea secretului profesional.",
-    "sursa": "PressOne",
-    "regiune": "RO",
-    "link": "https://pressone.ro/jurnalista-pressone-care-a-scris-despre-ion-duvac-amenintata-de-politie-cu-dosar-penal-daca-nu-isi-dezvaluie-sursele",
-    "imagine": "https://img.pressone.ro/LB8zGSglW5K6oDtc_ldWBliXBX8=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F22110656%2Fcolaj-pressone-v2.jpg",
-    "data": "2026-12-26T20:22:47Z"
   }
 ]
