@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Scădere ușoară a accidentelor rutiere și a deceselor în Moldova",
+    "rezumat": "În primele zece luni ale anului, numărul accidentelor rutiere din Republica Moldova s-a redus cu 2%, iar cel al deceselor a scăzut cu peste 6%. Ministerul Afacerilor Interne subliniază că siguranța rutieră rămâne o prioritate fundamentală.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/accidentele-rutiere-in-scadere-cu-2-ministra-daniella-misail-nichitin-siguranta-rutiera-reprezinta-o-prioritate-a-mai",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798386995577-uu64vf1q1j.jpg",
+    "data": "2026-12-27T16:02:26Z"
+  },
+  {
+    "titlu": "Google Gemini introduce o funcție utilă pentru utilizatori",
+    "rezumat": "Asistentul AI Google Gemini poate aplica automat instrucțiunile salvate de utilizatori. Noua funcție Skills este disponibilă gratuit atât pe telefoane, cât și pe computere.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/google-gemini-scapa-utilizatorii-de-una-dintre-cele-mai-enervante-probleme-ale-inteligentei-artificiale-functia-este-disponibila-si-gratuit",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Google-AI-Gemini.jpg",
+    "data": "2026-12-27T16:02:26Z"
+  },
+  {
+    "titlu": "Moș Crăciun împarte cadouri dintr-un tanc în Belarus",
+    "rezumat": "În Belarus, tradiționalul Moș Crăciun a renunțat la sania trasă de reni în favoarea unui tanc militar. Cu acest vehicul neobișnuit, el le duce cadouri copiilor, atrăgând atenția presei internaționale.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/mos-craciun-da-sania-pe-tanc-in-belarus-1922403927362026121723093184",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23093184/1/belarus-mos-craciun-eur.jpg?width=640",
+    "data": "2026-12-27T16:02:26Z"
+  },
+  {
+    "titlu": "Comisia Europeană propune dreptul la deconectare pentru angajați",
+    "rezumat": "Angajații din Uniunea Europeană ar putea primi dreptul legal de a ignora apelurile, mesajele și e-mailurile de serviciu în afara orelor de program. Inițiativa își propune să protejeze timpul liber al salariaților.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/economie/angajatii-din-ue-ar-putea-avea-dreptul-sa-nu-mai-raspunda-la-apelurile-si-mesajele-de-serviciu-in-afara-programului-de-lucru-4096451",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwNiUyRjExJTJGMjI4MDk4Nl8yMjgw/OTg2X3NodXR0ZXJzdG9ja18xODM1MzEy/OTM1LmpwZyZ3PTEyMDAmaD02MzAmemM9/MSZoYXNoPTQ1YmE5YWViMjhmY2M0NTYzNzE1YTkxOWU1MmM5ZjNk.thumb.jpg",
+    "data": "2026-12-27T16:02:26Z"
+  },
+  {
+    "titlu": "Eroare mare comisă de portarul italian în Premier League",
+    "rezumat": "În meciul câștigat de Manchester City împotriva celor de la Newcastle United, portarul Gianluigi Donnarumma a comis o gafă uriașă. Evoluția slabă riscă să-i pună în pericol statutul de titular la echipă.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93625/gianluigi-donnarumma-risca-sa-si-piarda-locul-de-titular-in-poarta-lui-manchester-city",
+    "imagine": "https://storage.moldova1.md/images/4f23de13-c9af-4eb2-b589-8e95601c4afc.jpg",
+    "data": "2026-12-27T16:02:26Z"
+  },
+  {
+    "titlu": "Fotbalist nigerian decedat la antrenament, la o săptămână după nuntă",
+    "rezumat": "Fotbalistul Godfrey Stephen a încetat din viață la doar 26 de ani, după ce i s-a făcut rău în timpul unui antrenament. Tragedia a șocat lumea sportivă, venind la doar șapte zile după ce acesta se căsătorise.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/tragedie-de-neimaginat-fostul-coleg-al-lui-alex-maxim-a-murit-la-antrenament-acum-7-zile-si-a-facut-nunta-4683387",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyNyUyRjMxNDQzMTJfMzE0NDMxMl9j/Y2MucG5nJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9M2Y0ZjkxMGZhMzI0M2ZhZjdjN2JhN2U2MmM4MGExZTQ=.thumb.jpg",
+    "data": "2026-12-27T16:02:26Z"
+  },
+  {
     "titlu": "Zeci de drone și bombe rusești lansate asupra Ucrainei într-o singură săptămână",
     "rezumat": "Președintele Volodimir Zelenski a anunțat că Rusia a intensificat atacurile, lansând peste 1.750 de drone și aproape 1.000 de bombe ghidate în ultima săptămână. Bombardamentele au provocat moartea a zece persoane și au generat incidente în țările vecine.",
     "sursa": "CBS News World",
@@ -6244,59 +6298,5 @@
     "link": "https://www.digisport.ro/fotbal/asta-e-marius-sumudica-cum-l-au-numit-jurnalistii-din-strainatate-dupa-ce-si-a-gasit-echipa-4681921",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyNiUyRjMxNDM4NDVfMzE0Mzg0NV9z/dW11ZGljYS0zLnBuZyZ3PTEyMDAmaD02/MzAmemM9MSZoYXNoPWRiZGIzY2ZhNzNjNzU2ZWFjMTQwMTNmMmFmMmFkZWNk.thumb.jpg",
     "data": "2026-12-26T16:42:10Z"
-  },
-  {
-    "titlu": "Premieră medicală la Torino: maxilar din titan pentru un pacient de 18 ani",
-    "rezumat": "Medicii de la spitalul Molinette din Torino au creat un maxilar din titan personalizat pentru un tânăr de 18 ani. Datorită acestui implant, pacientul care suferea de o malformație rară poate din nou să deschidă gura.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/26/at-turins-molinette-hospital-a-custom-titanium-jaw-lets-18-year-old-open-his-mouth",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/92/06/1200x675_cmsv2_e0e77ef5-3ffb-5c80-8527-72c99ed57db4-10049206.jpg",
-    "data": "2026-12-26T16:42:10Z"
-  },
-  {
-    "titlu": "Insulele Maldive interzic accesul turiștilor cu pașaport israelian",
-    "rezumat": "Autoritățile din Maldive au decis să interzică definitiv intrarea în țară a persoanelor care dețin pașapoarte israeliene. Această destinație de vacanță de lux ia o măsură drastică în plină dispută geopolitică.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/3c320703ab4b58e6/persoanele-cu-pasaport-israelian-nu-mai-pot-intra-in-insulele-maldive-decizia-luata-de-autoritati.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261226161248/5a43a20aad987b1894db23d1fab2eb2e35311875050b5c8ef4b00ea0b968a4f5.png",
-    "data": "2026-12-26T16:32:27Z"
-  },
-  {
-    "titlu": "Primăria Chișinău ignoră avertismentele și promite artificii de durată record",
-    "rezumat": "Primăria capitalei anunță un foc de artificii spectaculos pentru noaptea dintre ani, în ciuda criticilor venite din partea activiștilor civici și a recomandărilor Avocatului Poporului de a renunța la astfel de practici.",
-    "sursa": "Diez.md",
-    "regiune": "MD",
-    "link": "https://diez.md/2026/12/26/primaria-chisinau-promite-un-spectacol-de-artificii-de-o-durata-record-in-pofida-avertizarilor-avocatului-poporului",
-    "imagine": "https://diez.md/wp-content/uploads/2025/12/artificii.jpg",
-    "data": "2026-12-26T16:32:27Z"
-  },
-  {
-    "titlu": "Campanie MAI inedită: „Condu ca și cum ai avea borcanele de la mamaie”",
-    "rezumat": "Ministerul Afacerilor Interne a lansat o campanie originală de prevenire a accidentelor rutiere provocate de viteză. Mesajul principal face apel la prudența șoferilor folosind o comparație amuzantă, dar practică.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/condu-ca-si-cand-ai-avea-borcanele-de-la-mamaie-in-portbagaj-o-campanie-a-ministerului-afacerilor-interne-de-prevenire-a-vitezei-in-trafic-21099841",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/borcane-mai-jpg.jpeg",
-    "data": "2026-12-26T16:32:27Z"
-  },
-  {
-    "titlu": "Accident rutier grav pe DN 28 în județul Iași: Trei răniți",
-    "rezumat": "Trei persoane au fost rănite în urma unei coliziuni între două autoturisme produse lângă localitatea Războieni. În urma accidentului, traficul rutier pe DN 28 se desfășoară cu dificultate.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/eveniment/iasi-trei-persoane-ranite-dupa-ce-doua-autoturisme-s-au-ciocnit-pe-dn-28-traficul-in-zona-ingreunat-1922400426412026121823090964",
-    "imagine": "https://i0.1616.ro/media/2/2701/33631/23090964/1/335490385-1213689449289726-159593402081784026-n.jpg?width=640",
-    "data": "2026-12-26T16:32:27Z"
-  },
-  {
-    "titlu": "Cele mai inovatoare startup-uri din domeniul auto și spațial",
-    "rezumat": "TechCrunch a publicat selecția celor mai importante 200 de startup-uri din sectoarele auto, transporturi și tehnologie spațială înscrise în competiția Disrupt Startup Battlefield.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-    "data": "2026-12-26T16:32:27Z"
   }
 ]
