@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Retailerul asiatic MR. DIY se extinde și face angajări în mai multe orașe",
+    "rezumat": "Lanțul de magazine cu articole pentru casă MR. DIY pregătește deschideri la Timișoara și Reghin, continuând în același timp recrutările în Bacău, București și Sibiu. Compania oferă salarii nete începând de la 2.600 de lei.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/lantul-asiatic-de-magazine-mr-diy-cu-produse-ieftine-pentru-casa-ofera-salarii-de-la-2-600-de-lei-net-si-face-angajari_1008653.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/mr-diy-II.jpg",
+    "data": "2026-12-28T21:02:39Z"
+  },
+  {
+    "titlu": "Tragedie în Vâlcea: Un adolescent a murit după ce triciclul lor a fost lovit de o mașină",
+    "rezumat": "Un băiat de 15 ani și-a pierdut viața, iar altul de 17 ani a fost rănit după ce triciclul pe care se aflau a fost lovit de un autoturism în comuna Racovița. Șoferul mașinii este un tânăr de 18 ani.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/valcea-un-adolescent-a-murit-si-altul-a-fost-ranit-dupa-ce-triciclul-cu-care-circulau-a-fost-lovit-in-plin-de-un-autoturism-condus-de-un-tanar-fara-experienta-1922405428072026122223097187",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23097187/1/accident-vl-28-dec-26.jpg?width=640",
+    "data": "2026-12-28T21:02:39Z"
+  },
+  {
+    "titlu": "Deputatul Radu Miruță comentează fondurile din PNRR și lansează o provocare pentru PSD",
+    "rezumat": "Radu Miruță atribuie fostului guvern încasarea a 4,19 miliarde de euro prin PNRR. El solicită reprezentanților PSD să prezinte rezultate concrete până în anul 2027.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/radu-miruta-pnrr-419-miliarde-euro-mesaj-psd-21101314",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/8053359-mediafax_foto-alexandru_dobre-scaled-1.jpg",
+    "data": "2026-12-28T21:02:39Z"
+  },
+  {
+    "titlu": "Incendiul din Mureș în care au murit patru persoane a fost provocat de un coș de fum",
+    "rezumat": "Tragedia din comuna Apold, unde trei copii și o femeie și-au pierdut viața, a fost cauzată probabil de un coș de fum izolat greșit. Specialiștii ISU Mureș au stabilit că acesta a intrat în contact direct cu structura din lemn a casei.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/incendiu/aflat-cauza-foc-luat-viata-4-persoane-2056203",
+    "imagine": "https://s2.ziareromania.ro/?mmid=5f94e56b44b786ffde",
+    "data": "2026-12-28T21:02:39Z"
+  },
+  {
+    "titlu": "Comandant militar yemenit, ucis în luptele împotriva rebelilor Houthi la Taiz",
+    "rezumat": "Generalul-maior Hamdi Shukri, care conducea operațiunile pentru ridicarea asediului asupra orașului Taiz, și-a pierdut viața. Anunțul a fost făcut de către președinția yemenită.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b32b94ebf9b5-1798486350.jpg?resize=1920%2C1440",
+    "data": "2026-12-28T21:02:39Z"
+  },
+  {
+    "titlu": "Știri și actualități despre mediu, ecologie și dezastre naturale la nivel mondial",
+    "rezumat": "Secțiunea dedicată naturii și mediului înconjurător aduce informații despre fenomene naturale, poluare și inițiative de protecție a mediului din întreaga lume.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/sci-tech/natura-si-mediu",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
+    "data": "2026-12-28T21:02:39Z"
+  },
+  {
     "titlu": "Gadgeturi inovatoare de dictare lansate pentru noul an",
     "rezumat": "Noile dispozitive de dictare apar pe piață sub diverse forme, precum inele inteligente, tastaturi compacte și căști wireless. Aceste gadgeturi sunt concepute pentru a facilita dictarea rapidă și precisă în orice moment.",
     "sursa": "TechCrunch",
@@ -6244,59 +6298,5 @@
     "link": "https://www.ziarulnational.md/parintii-creeaza-telefoane-fixe-pentru-copii-ca-sa-amane-folosirea-smartphoneurilor",
     "imagine": "https://www.ziarulnational.md/getimages/1024x576x2/large/6b321acf34194_53cea120-f48e-11f1-95e4-7551c3b45a6e.webp",
     "data": "2026-12-28T09:42:34Z"
-  },
-  {
-    "titlu": "Protest al angajaților CNAIR la Ministerul Finanțelor",
-    "rezumat": "Drumarii cer indexarea salariilor cu rata inflației, conform unei înțelegeri anterioare cu Ministerul Transporturilor. Protestatarii susțin că vor continua manifestațiile până la soluționarea revendicărilor.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/drumarii-protesteaza-fata-ministerului-finantelor-cerand-asigurari-salariile-le-vor-indexate-rata-inflatiei-au-convenit-ministrul-transporturilor-continuam-pana-vedem-banii-conturi-1922403428182026121123094705",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23094705/3/drumari-1.jpg?width=640",
-    "data": "2026-12-28T09:42:34Z"
-  },
-  {
-    "titlu": "Contextul istoric al tensiunilor dintre SUA și Cuba",
-    "rezumat": "Atacul american din decembrie 2026 marchează un nou capitol în relațiile diplomatice tensionate dintre Washington și Havana. Situația vine pe fondul presiunilor economice și militare tot mai mari.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/cronologie-istoria-tensiunilor-dintre-sua-si-cuba",
-    "imagine": "https://www.datocms-assets.com/43475/1798449606-steaguri-sua-cuba-profimedia.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-28T09:42:34Z"
-  },
-  {
-    "titlu": "Tren de mare viteză între Beijing și Shanghai",
-    "rezumat": "China a inaugurat o rută feroviară de mare viteză fără opriri între Beijing și Shanghai. Distanța de peste 1.300 de kilometri este parcursă în puțin peste patru ore.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/cale-ferata-de-mare-viteza-1-318-kilometri-in-patru-ore-si-opt-minute-beijing-shanghai-cat-costa-cel-mai-ieftin-bilet_1008575.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/TREN-BEIJING-SHANGHAI-673241.jpg",
-    "data": "2026-12-28T09:32:02Z"
-  },
-  {
-    "titlu": "Profesorul Radomir Saicic a câştigat preşedinţia Serbiei",
-    "rezumat": "Profesorul de chimie Radomir Saicic și-a adjudecat victoria în alegerile prezidențiale din Serbia. Succesul marchează o premieră pentru mișcarea politică susținută de studenți în fața naționaliștilor.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/candidatul-listei-studentilor-profesorul-de-chimie-radomir-saicic-a-castigat-detasat-alegerile-prezidentiale-din-serbia/33929131.html",
-    "imagine": "https://gdb.rferl.org/6D789F12-84B6-4277-8917-27F4C4E96971.jpg",
-    "data": "2026-12-28T09:32:02Z"
-  },
-  {
-    "titlu": "Bloc de locuințe prăbușit în Germania",
-    "rezumat": "Cel puțin o persoană și-a pierdut viața după prăbușirea unui imobil de locuințe în Germania. Mai mulți rezidenți au fost scoși în viață din dărâmături de către echipele de salvare.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/germany-leverkusen-explosion-apartment-flats-b3109029.html",
-    "imagine": "https://static.independent.co.uk/2026/12/28/09/2026-12-28T081143Z_136472564_RC2WGPA5T9TX_RTRMADP_3_GERMANY-COLLAPSE.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-28T09:32:02Z"
-  },
-  {
-    "titlu": "Prima replică a Cubei după intervenția militară a SUA",
-    "rezumat": "Autoritățile din Cuba au condamnat ferm atacul ordonat de Washington asupra Havanei. Oficialii cubanezi au transmis că națiunea se va apăra, în timp ce populația resimte o puternică stare de incertitudine.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/externe/primele-reactii-din-cuba-dupa-atacul-ordonat-de-donald-trump-patrie-sau-moarte-vom-invinge-havana-avertizeaza-ca-se-va-apara-23866458",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8177967-hepta_mediafax_foto-abacapress_hepta-scaled.jpg",
-    "data": "2026-12-28T09:32:02Z"
   }
 ]
