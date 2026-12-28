@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Un tânăr fotbalist dorit de granizii din SuperLiga și-a decis viitorul",
+    "rezumat": "Unul dintre cei mai promițători tineri jucători din fotbalul românesc a ales noua sa echipă și a semnat deja contractul. Transferul a fost disputat între echipe de top precum FCSB, Dinamo și Rapid.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/disputat-de-fcsb-dinamo-si-rapid-decarul-autentic-a-ales-si-a-semnat-deja-contractul.html",
+    "imagine": "https://www.sport.ro/img/2026/07/03/103723/fcsb-dinamo-rapid.jpg?fm=jpg&q=80&fit=crop&crop=1280%2C720%2C0%2C0&w=1280",
+    "data": "2026-12-28T08:52:42Z"
+  },
+  {
+    "titlu": "Japonia a executat doi deținuți condamnați la moarte",
+    "rezumat": "Autoritățile din Japonia au dus la îndeplinire două condamnări la moarte. Printre cei executați se numără și autorul unui masacru soldat cu 19 morți.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/japonia-a-executat-doi-condamnati-printre-care-autorul-masacrului-in-care-au-murit-19-persoane",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x890x2/large/6b320c100d024_satoshi-uematsu.webp",
+    "data": "2026-12-28T08:52:42Z"
+  },
+  {
+    "titlu": "Record istoric: Aeroportul Chișinău a depășit șapte milioane de pasageri",
+    "rezumat": "Aeroportul Chișinău a înregistrat un record absolut pentru aviația din Republica Moldova, depășind pragul de șapte milioane de pasageri. Performanța se datorează extinderii rețelei de zboruri și cererii crescute de transport.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/trafic-aerian-la-altitudine-istorica-aeroportul-chisinau-a-spart-bariera-de-sapte-milioane-de-pasageri",
+    "imagine": "https://bani.md/wp-content/uploads/2026/11/aeroport_.jpg",
+    "data": "2026-12-28T08:52:42Z"
+  },
+  {
+    "titlu": "Managerii români prevăd o ușoară scădere economică la începutul anului",
+    "rezumat": "Reprezentanții din industrie și comerț estimează o contracție moderată a activității economice pentru perioada următoare. De asemenea, sunt așteptate scumpiri în sectoarele prelucrător, construcții și servicii.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/cum-vad-managerii-inceputul-anului-2027-sondaj-ins_1008600.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/viitor-prognoza-future-423565.webp",
+    "data": "2026-12-28T08:52:42Z"
+  },
+  {
+    "titlu": "Datoria uriașă pe care Cuba o are față de statul român",
+    "rezumat": "Cuba are de achitat României o datorie de peste 1,74 miliarde, acumulată în perioada comunistă. Havana refuză în continuare să plătească această sumă istorică.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/stirile-zilei/cuba-tara-atacata-de-donald-trump-are-o-datorie-uriasa-fata-de-romania-174-miliarde-de-dolari-de-ce-havana-refuza-sa-plateasca-23866438",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8117535-hepta_mediafax_foto-abacapress_hepta-scaled.jpg",
+    "data": "2026-12-28T08:52:42Z"
+  },
+  {
+    "titlu": "Soți din Vadul lui Vodă, cercetați pentru trafic de droguri",
+    "rezumat": "Un cuplu de 36 și 40 de ani este anchetat de poliție după ce și-ar fi transformat locuința într-un loc pentru consumul de substanțe interzise. Cei doi riscă dosar penal pentru faptele comise.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/video-si-ar-fi-transformat-apartamentul-in-spelunca-pentru-consumul-drogurilor-doi-soti-in-vizorul-politiei",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798446061817-6wco09djp6a.jpg",
+    "data": "2026-12-28T08:52:42Z"
+  },
+  {
+    "titlu": "Tragedie în Mureș: O femeie și trei copii au murit într-un incendiu",
+    "rezumat": "Patru persoane și-au pierdut viața în urma unui incendiu violent izbucnit la o locuință din localitatea Angofa. Printre victime se află o femeie de 55 de ani și trei copii cu vârste fragede.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/incendiu-devastator-in-mures-o-femeie-si-trei-copii-au-murit",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/09/pompierii-ISU.jpg",
+    "data": "2026-12-28T08:52:42Z"
+  },
+  {
+    "titlu": "Guvernul a numit o nouă șefă la conducerea CNAS",
+    "rezumat": "Svetlana Dascal a fost numită oficial în funcția de directoare generală a Casei Naționale de Asigurări Sociale. Aceasta asigura deja interimatul conducerii instituției începând din luna octombrie.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93666/cnas-are-o-noua-directoare-iar-agentia-pentru-tineret-a-ramas-fara-director-adjunct",
+    "imagine": "https://storage.moldova1.md/images/91aba468-bdc7-4cc6-ba9e-a55e8ad54859.jpg",
+    "data": "2026-12-28T08:52:42Z"
+  },
+  {
+    "titlu": "Accident grav în București: Două femei, lovite pe trecerea de pietoni",
+    "rezumat": "Un șofer a lovit două femei angajate în traversarea străzii pe o trecere de pietoni din Piața Unirii. După producerea accidentului, conducătorul auto a fugit de la fața locului.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/doua-femei-spulberate-pe-trecerea-de-pietoni-in-piata-unirii-din-bucuresti-soferul-lea-lovit-si-a-fugit-676931.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F28%2F676931%2Fcaptura-de-ecran-din-2026-12-28-la-10-26-19-da307717.png",
+    "data": "2026-12-28T08:52:42Z"
+  },
+  {
+    "titlu": "Critici dure din partea Ministerului Mediului privind focurile de artificii",
+    "rezumat": "Ministrul Mediului din Republica Moldova critică intenția primăriei de a organiza un spectacol pirotehnic de amploare de Revelion. Acesta propune înlocuirea artificiilor poluante cu alternative moderne, precum dronele și jocurile de lumini.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/ministrul-mediului-critica-focurile-de-artificii-planificate-de-primaria-chisinau-exista-si-alte-alternative-video---2775160.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/28/1798446671-a0795680-20bc-4a3d-9216-a429bc8664f9.webp",
+    "data": "2026-12-28T08:52:42Z"
+  },
+  {
     "titlu": "NASA a surprins peste 10 milioane de stele într-o galaxie vecină",
     "rezumat": "Universul a oferit unul dintre cele mai spectaculoase tablouri cosmice ale anului 2026. Performanța a fost reușită grație celui mai nou observator spațial al NASA.",
     "sursa": "Playtech",
@@ -78,15 +168,6 @@
     "regiune": "MD",
     "link": "https://www.ziarulnational.md/trump-sustine-ca-sua-au-distrus-o-instalatie-militara-din-portul-havana-intrun-atac-asupra-cubei",
     "imagine": "https://www.ziarulnational.md/getimages/1032x625x2/large/6b3219b9b4ea3_trump-amenintator.webp",
-    "data": "2026-12-28T08:42:07Z"
-  },
-  {
-    "titlu": "Restructurări masive în guvern: peste 160 de posturi eliminate",
-    "rezumat": "Guvernul a decis reducerea personalului din administrația publică centrală. Primele vizate de aceste tăieri sunt agențiile guvernamentale.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/guvernul-reduce-din-cadre-buzu-anunta-ca-peste-160-de-angajati-isi-vor-pierde-locurile-de-munca",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798446859740-qobx70heo48.jpeg",
     "data": "2026-12-28T08:42:07Z"
   },
   {
@@ -6217,86 +6298,5 @@
     "link": "https://stirileprotv.ro/stiri/actualitate/aglomeratie-pe-dn-1-pe-valea-prahovei-in-ambele-sensuri-soferii-sunt-sfatuiti-sa-verifice-traseul-inainte-de-plecare.html",
     "imagine": "https://stirileprotv.ro/img/2026/04/10/140117/vlcsnap-2026-04-10-17h00m44s412.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
     "data": "2026-12-27T10:32:36Z"
-  },
-  {
-    "titlu": "Cuba a aprobat un medicament autohton pentru tratarea Alzheimerului",
-    "rezumat": "Autoritățile din Cuba au aprobat tratamentul NeuralCIM, în timp ce sistemul de sănătate se confruntă cu dificultăți majore din cauza blocajului petrolier impus de SUA. Medicamentul este produs local pentru a sprijini pacienții afectați.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/s1-1798365412.jpg?resize=1200%2C675",
-    "data": "2026-12-27T10:32:36Z"
-  },
-  {
-    "titlu": "Mărturia unui dezertor rus: 60.000 de dolari pentru a scăpa de front",
-    "rezumat": "Un fost soldat rus care a luptat 18 luni în Ucraina dezvăluie că și-a cheltuit toate economiile pentru a mitui comandanții. El a plătit zeci de mii de dolari pentru a evita trimiterea pe linia întâi a frontului.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/opinii-si-analize/cat-costa-sa-ramai-in-viata-in-armata-lui-putin-marturia-unui-dezertor-rus-care-a-platit-60-000-de-dolari-ca-sa-scape-de-linia-intai",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/09/soldati-drona-Ucraina-Statul-Major-al-Fortelor-Armate-ale-Ucrainei.jpg",
-    "data": "2026-12-27T10:32:36Z"
-  },
-  {
-    "titlu": "Importurile de utilaje agricole din Republica Moldova au crescut spectaculos",
-    "rezumat": "Republica Moldova a importat echipamente agricole de peste 86 de milioane de euro în primele zece luni ale anului. Această valoare reprezintă o creștere de aproape 60% comparativ cu aceeași perioadă precedentă.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/agricultura-se-plange-de-lipsa-banilor-dar-importurile-de-utilaje-au-explodat-peste-86-de-milioane-de-euro",
-    "imagine": "https://bani.md/wp-content/uploads/2022/11/tractor.jpg",
-    "data": "2026-12-27T10:32:36Z"
-  },
-  {
-    "titlu": "Piața imobiliară de lux din Londra va înregistra scăderi în 2027",
-    "rezumat": "În timp ce orașe precum Monaco sau Madrid își vor scumpi locuințele de lux, Londra va consemna o ieftinire a proprietăților scumpe. Tendința este influențată de modificările fiscale și de costurile mari de finanțare.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/5af0fd005b13ba51/capitala-europeana-in-care-locuintele-de-lux-se-vor-ieftini-in-2027-piata-este-in-declin-in-timp-ce-alte-orase-se-scumpesc-harta-marilor-cresteri.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261227111212/c5ce6eaed2274776872cac3dd67ec8b8d718c24f32bee029390e48b26b66dfcf.png",
-    "data": "2026-12-27T10:32:36Z"
-  },
-  {
-    "titlu": "Omega lansează ediția Observatory pentru colecția clasică Constellation",
-    "rezumat": "Producătorul de ceasuri de lux Omega readuce în atenție celebrul model Constellation prin intermediul noii ediții Observatory. Lansarea consolidează poziția brandului în preferințele colecționarilor de ceasuri exclusiviste.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/ceasuri-analog/omega-readuce-la-viata-gloria-clasica-a-modelului-constellation-prin-lansarea-editiei-observatory-19292057",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/Omega-Constellation-Observatory.jpg",
-    "data": "2026-12-27T10:32:36Z"
-  },
-  {
-    "titlu": "Cristi Chivu pregătește primele mutări importante pe piața transferurilor la Inter",
-    "rezumat": "Tehnicianul român în vârstă de 46 de ani a creionat deja lista de achiziții pentru perioada de transferuri din această iarnă. Presa italiană notează că acesta are planuri clare pentru întărirea lotului la Inter Milano.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/anglia/cristi-chivu-l-a-pus-in-capul-listei-de-transferuri-anuntul-facut-de-gazzetta-dello-sport.html",
-    "imagine": "https://www.sport.ro/img/2026/10/11/065555/chivu-6.jpg?fm=jpg&q=80&fit=crop&crop=1920%2C1080%2C0%2C0&w=1280",
-    "data": "2026-12-27T10:32:36Z"
-  },
-  {
-    "titlu": "Președintele Cubei exclude capitularea în fața unei eventuale agresiuni americane",
-    "rezumat": "Liderul cubanez Miguel Diaz-Canel a declarat că țara sa nu va ceda în fața Statelor Unite. Reacția vine pe fondul zvonurilor tot mai intens circulate privind o posibilă intervenție militară americană pe insulă.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/cuba-nu-se-va-preda-unei-agresiuni-a-sua-anunta-presedintele-cubanez-miguel-diaz-canel-in-urma-unei-multiplicari-a-unor-speculatii-cu-privire-la-o-eventuala-interventie-militara-americana-1922400627202026121223092388",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23092388/1/miguel-diaz-canel-pinar-del-rio-73-de-ani-de-la-rev-26-iul-afp.jpg?width=640",
-    "data": "2026-12-27T10:32:36Z"
-  },
-  {
-    "titlu": "Copiii lui Virat Kohli, speriați după ce fanii au blocat mașina familiei",
-    "rezumat": "Fostul căpitan al naționalei Indiei a relatat că mai multe persoane au înconjurat vehiculul în timpul unei vacanțe. Aceștia s-au agățat de mașină și au lovit geamurile, provocând panică în rândul minorilor.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/asia/india/virat-kohli-family-mobbed-indian-cricketer-b3108777.html",
-    "imagine": "https://static.independent.co.uk/2026/12/27/09/download..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-27T10:22:42Z"
-  },
-  {
-    "titlu": "Șefa Bose spune că inteligența artificială a schimbat criteriile de angajare",
-    "rezumat": "Directorul executiv Lila Snyder susține că, deși inteligența artificială simplifică pregătirea pentru interviuri, pasiunea candidatului este cea care lasă o impresie puternică. Aceasta a devenit principalul factor care iese în evidență.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/bose-ceo-first-impression-ai-2026-12",
-    "imagine": "https://i.insider.com/6b1c3d26cc2b68f64e732b0d?width=1200&format=jpeg",
-    "data": "2026-12-27T10:22:42Z"
   }
 ]
