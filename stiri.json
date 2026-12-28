@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Cele mai recente știri și noutăți din tehnologia de business",
+    "rezumat": "Platforma BBC oferă actualizări în timp real și conținut dedicat mediului de afaceri și tehnologiei. Utilizatorii pot urmări cele mai noi tendințe și analize din domeniu.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/business/technology-of-business",
+    "imagine": "https://ichef.bbci.co.uk/images/ic/raw/p0pk35zn.jpg",
+    "data": "2026-12-28T19:42:33Z"
+  },
+  {
+    "titlu": "Oamenii de știință au transformat celule de pește în lasere",
+    "rezumat": "Cercetătorii au reușit o premieră neobișnuită, utilizând celule biologice de pește pentru a crea dispozitive laser. Detaliile privind comportamentul celulelor în timpul experimentului rămân deocamdată neclare.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
+    "data": "2026-12-28T19:42:33Z"
+  },
+  {
+    "titlu": "Adrian Năstase trage un semnal de alarmă privind bazele militare",
+    "rezumat": "Fostul premier avertizează că intervenția SUA din Cuba poate crea un precedent periculos. Situația ar putea avea implicații și asupra bazelor militare amplasate pe teritoriul României.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/adrian-nastase-avertisment-atacul-sua-asupra-cubei-bazele-militare-din-romania-21101263",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/https___www-gandul-ro_wp-content_uploads_2024_11_adrian-nastase-despre-relatia-de-tensiune-intre-romania-si-kosovo.webp",
+    "data": "2026-12-28T19:42:33Z"
+  },
+  {
+    "titlu": "Reacții împărțite și panică după atacul militar din Cuba",
+    "rezumat": "Atacul din Havana a generat panică în rândul populației locale și bucurie în diaspora cubaneză din SUA. Locuitorii au urmărit exploziile cu groază, în timp ce exilații speră la o schimbare politică.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93733/atacul-din-cuba-a-provocat-panica-si-confuzie-in-randul-populatiei--trebuie-sa-gasim-o-cale-de-dialog-",
+    "imagine": "https://storage.moldova1.md/images/dc2e137a-3e94-46fe-8770-da4bb342a448.jpg",
+    "data": "2026-12-28T19:42:33Z"
+  },
+  {
+    "titlu": "Ministerul Mediului a trimis în avizare noul Cod Silvic",
+    "rezumat": "Ministerul Mediului a inițiat modificarea Codului Silvic printr-o ordonanță de urgență. De asemenea, a fost înaintat proiectul pentru operaționalizarea sistemului informatic „Radarul Balastierelor”.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/mmap-a-transmis-in-avizare-interministeriala-proiectul-de-oug-pentru-modificarea-codului-silvic-si-proiectul-de-hg-pentru-operationalizarea-radarului-balastierelor_1008884.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/09/padure-copaci-munte-67890000.jpg",
+    "data": "2026-12-28T19:42:33Z"
+  },
+  {
+    "titlu": "Un nou cutremur slab s-a produs în zona Moldovei",
+    "rezumat": "Un seism cu magnitudinea de 2,1 a avut loc luni seară în apropiere de Vaslui. Este al doilea cutremur înregistrat recent într-o zonă seismică mai puțin obișnuită din țară.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/cutremur/pamantul-miscat-din-nou-romania-2056191",
+    "imagine": "https://s1.ziareromania.ro/?mmid=0c23856b40f4057842",
+    "data": "2026-12-28T19:42:33Z"
+  },
+  {
+    "titlu": "Avertisment privind facturile uriașe la energie pentru milioane de români",
+    "rezumat": "Sebastian Burduja avertizează că românii ar putea plăti facturi considerabil mai mari la curent din 2027. Creșterea este atribuită trecerii la contractele de furnizare în regim de serviciu universal.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/romanii-care-risca-facturi-la-curent-cu-1400-de-2582362.html",
+    "imagine": "https://cdn.adh.reperio.news/image-9/9568cc5a-c76b-477c-a1fd-e32a7ce107ff/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-28T19:42:33Z"
+  },
+  {
+    "titlu": "Ladislau Boloni l-a premiat pe Cristiano Ronaldo la Dubai",
+    "rezumat": "Antrenorul român Laszlo Boloni i-a înmânat lui Cristiano Ronaldo trofeul „The Greatest” la gala Globe Soccer Awards. Fotbalistul portughez a fost distins cu premiul acordat celui mai bun jucător din istorie.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/globe-soccer-awards-boloni-l-a-premiat-pe-cristiano-ronaldo-la-gala-lusitanul-a-castigat-trofeul-pentru-cel-mai-mare-jucator-al-tuturor-timpurilor-video-1922402828472026122123096845",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23096845/1/hapmlt2xiaep35l.png?width=640",
+    "data": "2026-12-28T19:42:33Z"
+  },
+  {
     "titlu": "Accident grav la Moscova: Un acrobat a căzut de la șase metri pe gheață",
     "rezumat": "Un tânăr acrobat în vârstă de 22 de ani s-a prăbușit de la o înălțime de șase metri direct pe gheața unui patinoar, în timpul unui spectacol de Crăciun la Moscova. Incidentul a transformat evenimentul festiv într-o scenă de coșmar.",
     "sursa": "UNIMEDIA",
@@ -6226,77 +6298,5 @@
     "link": "https://www.ziarulnational.md/trump-sustine-ca-sua-au-distrus-o-instalatie-militara-din-portul-havana-intrun-atac-asupra-cubei",
     "imagine": "https://www.ziarulnational.md/getimages/1032x625x2/large/6b3219b9b4ea3_trump-amenintator.webp",
     "data": "2026-12-28T08:42:07Z"
-  },
-  {
-    "titlu": "România rămâne profund europeană în ciuda nemulțumirilor interne",
-    "rezumat": "Un consilier prezidențial susține că apartenența la Uniunea Europeană a transformat profund România în bine. Oficialul subliniază importanța politicilor publice, a economiei și a valorilor europene asumate de societate.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/ue/consilier-prezidential-romania-este-o-tara-profund-europeana-dincolo-de-nemultumirile-fata-de-performantele-noastre-4097023",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI4JTJGMzE0NDkwOF8zMTQ0/OTA4X3ZhbGVudGluLW5hdW1lc2N1Lmpw/ZyZ3PTEyMDAmaD02MzAmemM9MSZoYXNo/PTQ5YTk4YmI3MTJhNWEzYTExODMxOWJlNTZmNzFkMmQ2.thumb.jpg",
-    "data": "2026-12-28T08:32:09Z"
-  },
-  {
-    "titlu": "Simona Halep vrea să practice un nou sport",
-    "rezumat": "Fosta lideră WTA a dezvăluit că intenționează să încerce o altă disciplină sportivă. Aceasta s-a apropiat tot mai mult de golf în ultimul an.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/tenis/dupa-golf-simona-halep-e-gata-sa-se-aventureze-in-alt-sport-mi-a-fost-teama-de-a-lungul-anilor.html",
-    "imagine": "https://www.sport.ro/img/assets/sport/2024/02/07/image_galleries/805375/simona-halep-a-ajuns-la-tas-cel-mai-greu-meci-din-cariera-constantencei-a-inceput_17.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C576%2C0%2C85&w=1280",
-    "data": "2026-12-28T08:32:09Z"
-  },
-  {
-    "titlu": "Singapore acuză compania Megaspeed de transfer ilegal de cipuri Nvidia",
-    "rezumat": "Orașul-stat este prima jurisdicție care aduce acuzații oficiale în scandalul privind contrabanda cu cipuri Nvidia. Compania Megaspeed se află în centrul acestei investigații internaționale.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261224__E3CD7ZQ__v1__MidRes__FilesSingaporeUsNvidiaProbeEspionage-1798427770_d7a9e5-1798427875.jpg?resize=1200%2C630&quality=80",
-    "data": "2026-12-28T08:32:09Z"
-  },
-  {
-    "titlu": "Omnis devine aplicația preferată a șoferilor moldoveni pentru asigurări",
-    "rezumat": "Platforma digitală Omnis este cea mai folosită opțiune de către șoferii din Republica Moldova pentru achiziționarea rapidă a asigurărilor auto. Aceasta elimină necesitatea deplasărilor la ghișee.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/ea8d1a217e874be1/omnis-1-in-asigurari-online-din-republica-moldova.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261223091244/b5eb62e5-49f6-4ea7-9ac3-bb1c60f3e673.jpg",
-    "data": "2026-12-28T08:32:09Z"
-  },
-  {
-    "titlu": "Moscova avertizează că va continua războiul fără un acord cu Kievul",
-    "rezumat": "Ministrul rus de Externe, Serghei Lavrov, afirmă că Rusia va continua ofensiva din Ucraina până la obținerea unei înțelegeri. El a reiterat că Ucraina și aliații săi trebuie să accepte situația militară și teritorială actuală.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93664/moscova-nu-renunta-la-razboi-in-lipsa-unui-acord-cu-kievul-declaratiile-lui-serghei-lavrov",
-    "imagine": "https://storage.moldova1.md/images/f65a2c15-c1af-47a1-b6bc-fc32b0e98825.jpg",
-    "data": "2026-12-28T08:32:09Z"
-  },
-  {
-    "titlu": "Încep înscrierile pentru ajutorul de încălzire de 1.500 de lei în Chișinău",
-    "rezumat": "Locuitorii din Chișinău pot depune cereri pentru sprijinul financiar de iarnă în valoare de 1.500 de lei. Primăria primește dosarele până la data de 22 ianuarie.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/01ac9e1980c3685b/chisinauienii-pot-solicita-de-astazi-ajutorul-de-1-500-de-lei-pentru-sezonul-rece-unde-si-pana-cand-pot-fi-depuse-cererile.html",
-    "imagine": "https://media.unimedia.info/unimedia/2026122810124/dea9dcc432c86da93b893146de847bb6afc5d5f2a4fc35e76a256818b2175bea.png",
-    "data": "2026-12-28T08:32:09Z"
-  },
-  {
-    "titlu": "Codul galben de alertă teroristă a fost prelungit în Transnistria",
-    "rezumat": "Administrația de la Tiraspol a prelungit starea de alertă de securitate cu încă 60 de zile. Decretul a fost semnat de liderul regiunii separatiste.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/tiraspolul-prelungeste-cu-inca-60-de-zile-codul-galben-de-alerta-terorista",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798446582921-yas2ruwjnpi.jpg",
-    "data": "2026-12-28T08:32:09Z"
-  },
-  {
-    "titlu": "Donald Trump anunță un atac militar american în Cuba",
-    "rezumat": "Președintele SUA a declarat că armata americană a lovit o facilitate militară și un șantier naval din Havana. Liderul de la Casa Albă a subliniat că SUA sunt pregătite pentru astfel de acțiuni.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/stirile-zilei/trump-anunta-un-atac-al-sua-asupra-cubei-si-lanseaza-un-avertisment-suntem-pregatiti-23866387",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/hepta_9229691-scaled.jpg",
-    "data": "2026-12-28T08:32:09Z"
   }
 ]
