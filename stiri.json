@@ -1,5 +1,131 @@
 [
   {
+    "titlu": "Lupta pentru titlu în Superliga: Universitatea Craiova încheie anul pe primul loc",
+    "rezumat": "Universitatea Craiova a terminat anul 2026 pe poziția de lider în Superliga României. Fótibaliștii Pulhac și Lobonț au comentat situația din campionat, remarcând echilibrul accentuat din acest sezon.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/care-e-surpriza-anului-pulhac-si-lobont-au-dat-raspunsuri-diferite-e-cel-mai-dezechilibrat-an.html",
+    "imagine": "https://www.sport.ro/img/2026/12/28/172951/vlcsnap-2026-12-28-19h29m39s937.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&w=1280",
+    "data": "2026-12-28T17:32:28Z"
+  },
+  {
+    "titlu": "România a primit peste 4 miliarde de euro de la Uniunea Europeană",
+    "rezumat": "Comisia Europeană a virat în conturile României suma de 4,19 miliarde de euro. Fondurile sunt destinate modernizării infrastructurii, spitalelor, școlilor, digitalizării și implementării unor reforme esențiale.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93727/romania-a-primit-inca-4-19-miliarde-de-euro-de-la-ue-inainte-de-sfarsitul-anului-pentru-ce-sunt-destinati-banii",
+    "imagine": "https://storage.moldova1.md/images/f87e42d6-e125-492e-a288-8cf223cf3246.jpg",
+    "data": "2026-12-28T17:32:28Z"
+  },
+  {
+    "titlu": "Escaladare istorică: Statele Unite au lansat atacuri directe asupra Cubei",
+    "rezumat": "Acesta este cel mai direct atac al Statelor Unite asupra Cubei de la eșuata invazie din Golful Porcilor, din anul 1961. Evenimentul marchează o tensiune majoră în relațiile bilaterale.",
+    "sursa": "Channel 4 News",
+    "regiune": "INT",
+    "link": "https://www.channel4.com/news/us-strikes-cuba-in-historic-escalation",
+    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/CKLEAN.jpg",
+    "data": "2026-12-28T17:32:28Z"
+  },
+  {
+    "titlu": "Modificări temporare pe ruta de autobuz nr. 33 din Sîngera",
+    "rezumat": "Trei curse ale autobuzului suburban nr. 33 nu vor mai ajunge la stația de la Primăria Sîngera în perioada 29 decembrie – 6 ianuarie. Măsura se aplică în zilele lucrătoare, pentru cursele matinale care pleacă din satul Dobrogea.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/schimbari-pe-ruta-suburbana-nr-33-in-perioada-sarbatorilor-de-iarna-ce-trebuie-sa-stie-calatorii",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/autobuz-2.jpg",
+    "data": "2026-12-28T17:32:28Z"
+  },
+  {
+    "titlu": "Parlamentul completează ordinea de zi pentru ședința plenară din 29 decembrie",
+    "rezumat": "Deputații au completat agenda ședinței plenare programate pentru data de 29 decembrie. Pe ordinea de zi figurează noi subiecte de interes politic și economic.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/parlamentul-completeaza-ordinea-de-zi-a-sedintei-plenare-din-29-decembrie",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b3288b86e1bd_6b3281a7c3a5f_parlament.webp",
+    "data": "2026-12-28T17:32:28Z"
+  },
+  {
+    "titlu": "Un mineral comun ar putea reduce inflamația intestinală cronică",
+    "rezumat": "Cercetătorii au descoperit că seleniul ajută la activarea unui mecanism biologic prin care sistemul imunitar combate inflamația. Această descoperire ar putea duce la tratamente mai eficiente pentru bolile intestinale inflamatorii.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/human-body-digestive-system-boost.webp",
+    "data": "2026-12-28T17:32:28Z"
+  },
+  {
+    "titlu": "Noi reguli stricte pentru bateriile externe în avioane din 1 ianuarie",
+    "rezumat": "Companiile aeriene interzic transportul bateriilor externe cu o capacitate mai mare de 100Wh începând cu 1 ianuarie. Pasagerii sunt sfătuiți să își verifice dispozitivele, deoarece valoarea în mAh marcată pe carcasă poate fi înșelătoare.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/home-and-office/power-banks-banned-new-airline-rules-2027",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/IMG_7411.jpg",
+    "data": "2026-12-28T17:32:28Z"
+  },
+  {
+    "titlu": "Noi detalii despre incendiul devastator de la terasa Argo din Mamaia",
+    "rezumat": "Autoritățile din Constanța efectuează cercetări după ce terasa Argo din stațiunea Mamaia a ars complet. Incidentul a avut loc la scurt timp după tragedia de la Zoom Beach.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/ce-s-a-vazut-pe-camere-inainte-de-izbucnirea-incendiului-la-terasa-argo-din-mamaia-au-fost-niste-persoane.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/28/170614/incendiu-terasa-argo.png?fm=jpg&q=80&fit=crop&crop=1141%2C642%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-28T17:32:28Z"
+  },
+  {
+    "titlu": "Companiile aeriene își suspenda zborurile spre Cuba după atacurile americane",
+    "rezumat": "Administrația Federală a Aviației din SUA a prelungit restricțiile de spațiu aerian. Mai multe companii aeriene majore au decis să își redirecționeze cursele pentru a evita teritoriul cubanez.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b328d38-1798475064.jpg?resize=1920%2C1440",
+    "data": "2026-12-28T17:32:28Z"
+  },
+  {
+    "titlu": "Performanță de excepție la olimpiadă pentru o elevă din Bistrița",
+    "rezumat": "O elevă în clasa a X-a de la un colegiu din Bistrița a obținut locul I la etapa județeană a Olimpiadei de Franceză. Aceasta demonstrează că profilul real de studiu și pasiunea pentru limbi străine se pot îmbina cu succes.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/emanuela-maria-horga-eleva-in-clasa-a-x-a-la-colegiul-national-andrei-muresanu-din-bistrita-care-a-obtinut-locul-i-la-etapa-judeteana-a-olimpiadei-de-franceza-profilul-real-si-p",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/Horga-Emanuela.jpg",
+    "data": "2026-12-28T17:32:28Z"
+  },
+  {
+    "titlu": "Dublă crimă în Sectorul 4: Un bărbat și o femeie, găsiți decedați",
+    "rezumat": "Un bărbat și o femeie au fost descoperiți fără viață într-un apartament din Capitală, în urma unui apel la numărul de urgență făcut de fiica acestora. Primele indicii arată că ambele victime ar fi fost strangulate.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/crima-bucuresti/dubla-moarte-suspecta-sectorul-4-victime-strangulate-2056169",
+    "imagine": "https://s1.ziareromania.ro/?mmid=9228656b44ad01ef1e",
+    "data": "2026-12-28T17:32:28Z"
+  },
+  {
+    "titlu": "Cuba neagă orice negocieri cu SUA și cere intervenția Consiliului de Securitate",
+    "rezumat": "Ministrul de Externe cubanez a declarat că Guvernul nu a avut niciun contact cu Washingtonul în legătură cu atacurile recente. Havana solicită o reuniune de urgență a Consiliului de Securitate al ONU.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/cuba-dezminte-ca-ar-fi-purtat-discutii-cu-sua-inainte-in-timpul-sau-dupa-atacul-asupra-sa-havana-cere-reunirea-de-urgenta-a-consiliului-de-securitate-al-onu_1008868.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/06/bruno-rodriguez_7.jpg",
+    "data": "2026-12-28T17:32:28Z"
+  },
+  {
+    "titlu": "Cuba solicită reuniuni urgente la ONU în urma loviturilor americane",
+    "rezumat": "Ambasadorul Cubei la ONU a cerut convocarea de urgență a Consiliului de Securitate și a Adunării Generale. Solicitarea vine ca răspuns direct la atacurile recente lansate de Statele Unite.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/cuba-cere-reuniuni-de-urgenta-ale-consiliului-de-securitate-si-adunarii-generale-ale-onu-cu-privire-la-atacurile-sua",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798478685949-9e5hb7359sh.jpg",
+    "data": "2026-12-28T17:32:28Z"
+  },
+  {
+    "titlu": "Igor Dodon critică audierea unui nou martor în dosarul „Kuliok”",
+    "rezumat": "Fostul președinte Igor Dodon a acuzat procurorii de tergiversarea procesului prin introducerea unui nou martor. Acesta susține că acuzarea se află în disperare de cauză din lipsă de probe.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/1a8763da0306aa6f/video-dupa-spravka-credeam-ca-le-am-vazut-pe-toate-igor-dodon-indignat-de-demersul-procurorilor-de-a-audia-un-nou-martor-in-dosarul-kuliok-a-primit-si-indicatii-ce-sa-declare.html",
+    "imagine": "https://media.unimedia.info/unimedia/2026122818120/cded199bbfbf8fe9f0a120d1ee1cd1af537766c5c3d6b334ed522f928b476295.jpg",
+    "data": "2026-12-28T17:32:28Z"
+  },
+  {
     "titlu": "Chișinău: Licitație de 309 milioane lei pentru taxarea electronică în transport",
     "rezumat": "Primăria Chișinău a lansat o licitație internațională pentru implementarea unui sistem modern de taxare electronică în transportul public. Proiectul vizează eficientizarea plății călătoriilor în troleibuze și autobuze.",
     "sursa": "Deschide.md",
@@ -60,15 +186,6 @@
     "regiune": "MD",
     "link": "https://unimedia.info/ro/news/2125438c00d978b5/alti-32000-de-cetateni-au-solicitat-compensatii-la-energie-pentru-luna-decembrie-cand-vor-afla-daca-sunt-eligibili",
     "imagine": "https://media.unimedia.info/unimedia/20261228171220/b837162bf36dc1ed729b63a647516866eba6cfe102e47d6eec4a1c37241316ef.png",
-    "data": "2026-12-28T17:22:35Z"
-  },
-  {
-    "titlu": "Ciprian Ciucu critică conceptul actual al Târgului de Crăciun",
-    "rezumat": "Primarul Ciprian Ciucu a anunțat o reducere a costurilor pentru Târgul de Crăciun din București față de anul trecut. Acesta și-a exprimat rezervele privind utilitatea și formatul actual al evenimentului pentru oraș.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/ciucu-nu-crede-ca-targul-de-craciun-e-ceea-ce-i-trebuie-bucurestiului-ce-plan-are-pentru-anul-viitor-4097997",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOSUyRjI2JTJGMjk3ODAzOV8yOTc4/MDM5X0lEMjY2MDI4LUlOUVVBTS1QSE9U/T1MtR1lPWk8tQkFHSElVLmpwZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPWU2MDMz/MDU3ZTUyNzg3YWNmNjI0ZjQ2OGY5NDM0MjA1.thumb.jpg",
     "data": "2026-12-28T17:22:35Z"
   },
   {
@@ -6181,122 +6298,5 @@
     "link": "https://zonait.ro/tcl-x11l-tv-review",
     "imagine": "https://zonait.ro/wp-content/uploads/2026/12/Televizor-TCL-X11L.jpg",
     "data": "2026-12-28T06:52:14Z"
-  },
-  {
-    "titlu": "Adrian Caragea vorbește despre perioada Dinamo și transferul la PAOK Salonic",
-    "rezumat": "Atacantul Adrian Caragea, legitimat în prezent la PAOK Salonic și student, a discutat despre experiența sa unică la Dinamo. Jucătorul a vorbit și despre regretul că nu a simțit mai mult sprijin din partea clubului bucureștean.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/stranieri/adrian-caragea-acum-fotbalist-la-paok-salonic-si-student-dinamo-o-experienta-unica-dar-mi-as-fi-dorit-sprijinul-clubului.html",
-    "imagine": "https://www.sport.ro/img/2026/12/17/112830/caragea-paok-1.jpeg?fm=jpg&q=80&fit=crop&crop=1071%2C601%2C0%2C22&w=1280",
-    "data": "2026-12-28T06:52:14Z"
-  },
-  {
-    "titlu": "Emisiile de CO2 ale Chinei au scăzut în premieră datorită energiei curate",
-    "rezumat": "Pentru prima dată în istorie, emisiile de dioxid de carbon ale Chinei au scăzut pe fondul creșterii producției de energie curată. Acest declin a avut loc în ciuda unei cereri tot mai mari de electricitate la nivel național.",
-    "sursa": "Carbon Brief",
-    "regiune": "INT",
-    "link": "https://www.carbonbrief.org/analysis-clean-energy-just-put-chinas-co2-emissions-into-reverse-for-first-time",
-    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2025/05/3AN9G2G.webp",
-    "data": "2026-12-28T06:52:14Z"
-  },
-  {
-    "titlu": "Noua metodă de fraudă online care imită magazinele celebre",
-    "rezumat": "Cyberinfracționalitatea folosește site-uri false care imită comercianți cunoscuți precum Amazon și Walmart. Cumpărăturile online se pot transforma rapid într-un coșmar financiar pentru utilizatorii neatenți.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/noua-escrocherie-care-face-ravagii-pe-internet-magazinele-online-false-imita-amazon-si-walmart-pentru-a-ti-fura-datele-cardului",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/03/lista-de-cumparaturi.jpg",
-    "data": "2026-12-28T06:42:36Z"
-  },
-  {
-    "titlu": "Radomir Saicic este noul președinte al Serbiei",
-    "rezumat": "Candidatul mișcării studențești a câștigat alegerile prezidențiale anticipate din Serbia încă din primul tur. Scrutinul a avut o prezență redusă la urne, pe fondul tensiunilor recente din țară.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/serbia-candidatul-miscarii-studentesti-radomir-saicic-ales-presedinte",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798437021781-hxmwzw68z0q.jpg",
-    "data": "2026-12-28T06:42:36Z"
-  },
-  {
-    "titlu": "Bucătăria Parlamentului are echipamente de milioane, dar nu funcționează",
-    "rezumat": "Cantina Parlamentului din Chișinău deține aparatură și veselă în valoare de peste 3,7 milioane de lei. Cu toate acestea, mâncarea nu poate fi preparată din cauza problemelor semnalate de Curtea de Conturi.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/la-parlament-milioane-in-oale-si-utilaje-dar-bucataria-nu-functioneaza",
-    "imagine": "https://bani.md/wp-content/uploads/2026/12/cantina.jpg",
-    "data": "2026-12-28T06:42:36Z"
-  },
-  {
-    "titlu": "Zeci de victime într-o busculadă la un concert în Camerun",
-    "rezumat": "Cel puțin 21 de persoane și-au pierdut viața și alte zeci au fost rănite într-o îmbulzeală. Tragedia s-a produs la intrarea pe un stadion din capitala Camerunului, înaintea unui concert.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/international/tragedie-la-concertul-unui-rapper-francez-zeci-de-oameni-au-murit-si-au-fost-raniti-in-imbulzeala-de-la-intrarea-pe-stadion---2775145.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/28/1798439587-1aeb1bf2-62f0-43e3-ba24-1df570ad2c00.webp",
-    "data": "2026-12-28T06:42:36Z"
-  },
-  {
-    "titlu": "Cele mai interesante inovații din tehnologia medicală în 2026",
-    "rezumat": "Tehnologia medicală avansează rapid prin dispozitive inovatoare, cum ar fi oglinzile care evaluează starea de sănătate. De asemenea, roboții medicali își fac tot mai mult loc în sălile de operație.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/28/from-longevity-mirrors-to-robotic-surgeons-the-new-tech-changing-healthcare-in-2026",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/86/14/1200x675_cmsv2_4e4e1417-bdd5-562d-8bb0-59a89e43d289-10038614.jpg",
-    "data": "2026-12-28T06:42:36Z"
-  },
-  {
-    "titlu": "Finlanda confirmă doborârea unei rachete rusești KH-101",
-    "rezumat": "Autoritățile finlandeze au stabilit prin7 anchete tehnice că obiectul aerian interceptat era o rachetă rusească. Incidentul a avut loc în spațiul aerian al țării la sfârșitul lunii decembrie.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/finlanda-confirma-ca-a-doborat-o-racheta-ruseasca-kh-101-ce-arata-ancheta-tehnica",
-    "imagine": "https://www.datocms-assets.com/43475/1798438465-ap26357548306738.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-28T06:42:36Z"
-  },
-  {
-    "titlu": "Japonia: Criminalul în masă din 2016 a fost executat",
-    "rezumat": "Autoritățile japoneze au dus la îndeplinire două condamnări la moarte prin spânzurare. Printre cei executați se află și bărbatul care a ucis 19 persoane cu dizabilități mintale.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/executii-prin-spanzurare-in-japonia-barbatul-care-a-ucis-cu-sange-rece-19-persoane-cu-dizabilitati-mintale-a-fost-spanzurat-4096901",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI4JTJGMzE0NDQ2OV8zMTQ0/NDY5X3Byb2ZpbWVkaWEtMTE2MjYwNTE1/My5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1jZDQ1NTdkYjFiMDE1MWJlM2Q3OTJmYzQ2MmMxMTRkYw==.thumb.jpg",
-    "data": "2026-12-28T06:42:36Z"
-  },
-  {
-    "titlu": "România are cel mai scump curent electric din Uniunea Europeană",
-    "rezumat": "Prețul mediu al energiei electrice pe piața spot din România a ajuns la un nivel record în decembrie. Țara noastră a depășit restul statelor membre cu o valoare de 283 euro/MWh.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/romania-campioana-europei-la-pretul-energiei-electrice-cat-a-ajuns-sa-coste-un-mwh-in-decembrie-21100609",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/https___www-gandul-ro_wp-content_uploads_2025_10_facturile-la-energie-se-majoreaza-de-la-1-noiembrie-2025-1280x864-1.webp",
-    "data": "2026-12-28T06:42:36Z"
-  },
-  {
-    "titlu": "Angajamentele climatice ale Republicii Democrate Congo pentru 2035",
-    "rezumat": "Republica Democrată Congo și-a propus să reducă semnificativ emisiile de gaze cu efect de seră până în 2035. Măsurile vizează în principal protejarea fondului forestier din această țară.",
-    "sursa": "Carbon Brief",
-    "regiune": "INT",
-    "link": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
-    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/12/2F8RKJJ.webp",
-    "data": "2026-12-28T06:42:36Z"
-  },
-  {
-    "titlu": "Avertisment privind criza inteligenței artificiale în Europa",
-    "rezumat": "Uniunea Europeană întâmpină dificultăți majore în crearea unei strategii eficiente pentru inteligența artificială. Experții avertizează că SUA și China avansează accelerat în acest domeniu competitiv.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/56ddeee78b5fe84f/inteligenta-artificiala-pune-europa-in-fata-unei-crize-fara-precedent-in-timp-ce-sua-si-china-accelereaza-cursa-suntem-condamnati.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261228081236/d9f20602788b6d1be07f8e33108bfb9088a117cfe71575378a14dccc16057efc.png",
-    "data": "2026-12-28T06:42:36Z"
-  },
-  {
-    "titlu": "Polonia: Drona căzută în spațiul aerian este un model Geran-5",
-    "rezumat": "Parchetul din Polonia a confirmat că drona care a traversat granița este, cel mai probabil, de fabricație rusă. Investigațiile continuă pentru a stabili circumstanțele exacte ale incidentului.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/polonia-crede-ca-drona-ruseasca-care-i-a-incalcat-spatiul-aerian-sambata-este-un-model-geran-5_1008568.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/08/drona-shahed-geran-2-5476.jpg",
-    "data": "2026-12-28T06:42:36Z"
   }
 ]
