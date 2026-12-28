@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Atac armat sângeros în Nigeria cu puțin timp înainte de alegeri",
+    "rezumat": "Cel puțin 21 de persoane au fost ucise în nord-vestul Nigeriei, în statul Zamfara. Incidentul face parte dintr-un val recent de atacuri violente care au provocat zeci de victime în regiune.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b32da08-1798494728.jpg?resize=1200%2C675",
+    "data": "2026-12-28T23:32:31Z"
+  },
+  {
+    "titlu": "Cuba se confruntă cu instabilitate majoră în urma atacurilor americane",
+    "rezumat": "Guvernul SUA intensifică presiunile asupra Cubei prin atacuri aeriene recente lângă Havana. Specialiștii avertizează că această strategie riscă să destabilizeze insula și să provoace o criză regională.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/analiza-cuba-intr-o-incertitudine-tot-mai-mare-dupa-atacurile-americane-1922402029442026120123097384",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23097384/1/little-havana-trump-atac-cuba-28-dec-afp.jpg?width=640",
+    "data": "2026-12-28T23:32:31Z"
+  },
+  {
     "titlu": "Trump îi cere lui Macron să se concentreze pe Franța, nu pe Cuba",
     "rezumat": "Președintele Donald Trump l-a criticat pe omologul său francez, Emmanuel Macron. El i-a cerut să își îndrepte atenția spre problemele interna interne din Franța, în loc să se ocupe de Cuba.",
     "sursa": "Ziarul Național",
@@ -6279,24 +6297,6 @@
     "regiune": "RO",
     "link": "https://adevarul.ro/stiri-interne/evenimente/cati-romani-se-afla-in-cuba-dupa-atacul-sua-2582184.html",
     "imagine": "https://cdn.adh.reperio.news/image-c/c811b7ab-ced6-4708-954b-0011abd426a6/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-28T10:22:37Z"
-  },
-  {
-    "titlu": "Prețurile carburanților cresc în Republica Moldova pe 29 decembrie",
-    "rezumat": "Agenția Națională pentru Reglementare în Energetică a anunțat scumpiri pentru benzină și motorină. Noile tarife intră în vigoare pe data de 29 decembrie 2026.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/28/benzina-si-motorina-mai-scumpe-in-moldova-cat-vor-costa-carburantii-pe-29-decembrie-2026/315230",
-    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F03%2F08%2F66aac6f4-ad95-4fc9-8b2d-070c5fb828a5_carburanibenzinmotorin5.webp&width=1200&height=630",
-    "data": "2026-12-28T10:22:37Z"
-  },
-  {
-    "titlu": "Andrei Martin, noul antrenor al echipei Turan Tovuz",
-    "rezumat": "Tehnicianul moldovean Andrei Martin a fost numit oficial antrenor principal al clubului azer Turan Tovuz. Acesta are 52 de ani și a preluat conducerea tehnică a echipei.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/oficialino-andrei-martin-vozglavil-klub",
-    "imagine": "https://moldfootball.com/upfiles/info_line/8174feb61e93e698ee4ce1dcfdbbc4b664722183.jpg",
     "data": "2026-12-28T10:22:37Z"
   }
 ]
