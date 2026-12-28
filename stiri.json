@@ -1,5 +1,122 @@
 [
   {
+    "titlu": "Ultimele trenuri Alstom Coradia Stream au ajuns în România",
+    "rezumat": "Producătorul francez Alstom a anunțat sosirea ultimelor două trenuri Coradia Stream destinate României. Garniturile au ajuns deja în țară.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/trenuri-alstom-coradia_1008768.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/alstom-371.jpg",
+    "data": "2026-12-28T15:22:35Z"
+  },
+  {
+    "titlu": "Donald Trump amenință Cuba după operațiunea militară americană",
+    "rezumat": "Președintele SUA a declarat că atacul nocturn din Cuba a fost un succes total. El a acuzat Havana că își oferă teritoriul inamicilor americani și a precizat că toate opțiunile rămân pe masă.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/atac-sua-cuba-donald-trump-havana-oferit-teritoriul-inamicilor-sua-avem-rabdare-vrem-tara-fie-libera-toate-optiunile-raman-masa-proteja-poporul-american-dispusi-discutii-1922400628002026121723095849",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23095849/1/trump-conferinta-cuba.jpg?width=640",
+    "data": "2026-12-28T15:22:35Z"
+  },
+  {
+    "titlu": "Accident rutier grav în raionul Dubăsari cu cinci răniți",
+    "rezumat": "Cinci persoane, inclusiv un copil de 10 ani și o femeie de 81 de ani, au fost rănite într-un accident produs în Dubăsari. Vârstnica a fost internată în stare gravă la terapie intensivă.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/accident-grav-la-dubasari-cinci-persoane-printre-care-un-copil-ranite-dupa-ce-doua-masini---2775192.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/28/1798471126-2df3014d-2c0f-49cf-ab86-03c9850ae901.webp",
+    "data": "2026-12-28T15:22:35Z"
+  },
+  {
+    "titlu": "Imagini din Havana în urma atacurilor militare lansate de SUA",
+    "rezumat": "Președintele Donald Trump a anunțat că Statele Unite au atacat un șantier naval din Cuba. Loviturile aeriene au vizat obiective strategice de pe insulă.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos",
+    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/dc4ea182-9348-40f1-b185-337b10bab7cd/thumbnail/1200x630/e55ce7d355ac904a367c432a71ce3993/gettyimages-2310971956-1.jpg",
+    "data": "2026-12-28T15:22:35Z"
+  },
+  {
+    "titlu": "Aeroportul din Chișinău a depășit șapte milioane de pasageri",
+    "rezumat": "Aeroportul Internațional „Eugen Doga” din Chișinău a înregistrat șapte milioane de pasageri într-un singur an, la data de 28 decembrie. Este o premieră absolută în istoria aerogării.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93709/aeroportul-din-chisinau-a-atins-pragul-de-sapte-milioane-de-pasageri-in-2026",
+    "imagine": "https://storage.moldova1.md/images/0bbb8148-c559-473d-b24e-d64433d3177b.jpg",
+    "data": "2026-12-28T15:22:35Z"
+  },
+  {
+    "titlu": "O mare editură științifică este nefuncțională din cauza unui atac cibernetic",
+    "rezumat": "Platforma unei importante edituri științifice este căzută de cinci zile în urma unui incident cibernetic. Momentan nu există detalii despre cauze sau despre reluarea serviciilor.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911.jpg",
+    "data": "2026-12-28T15:22:35Z"
+  },
+  {
+    "titlu": "Bursele au scăzut pe fondul tensiunilor din SUA și Cuba",
+    "rezumat": "Indicele S&P 500 a pierdut 0,6% în primele tranzacții de luni, iar cel al semiconductorilor a coborât cu 1,3%. Evoluția vine în contextul atacurilor din Cuba și al deciziilor privind China.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/stocks-slip-trump-china-chip-curbs-cuba-strike-122826",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/us-stocks-markets-nyse-122826.jpg",
+    "data": "2026-12-28T15:22:35Z"
+  },
+  {
+    "titlu": "Rusia critică dur intervenția militară a Statelor Unite în Cuba",
+    "rezumat": "Moscova a condamnat oficial atacul lansat de SUA asupra Cubei și a emis un avertisment la adresa Casei Albe. Situația generează noi tensiuni diplomatice internaționale.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/rusia-condamna-atacul-sua-asupra-cubei-si-avertizeaza-casa-alba",
+    "imagine": "https://www.ziarulnational.md/getimages/860x541x2/large/6b326e10534af_kremlin-tw.webp",
+    "data": "2026-12-28T15:22:35Z"
+  },
+  {
+    "titlu": "Trump acuză Cuba că găzduiește baze de spionaj împotriva Americii",
+    "rezumat": "Liderul de la Casa Albă a declarat că operațiunea militară din Cuba a fost impecabilă. El a acuzat regimul comunist că a permis Chinei, Rusiei și Iranului să folosească insula pentru activități ostile.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/externe/trump-dupa-atacurile-asupra-cubei-a-devenit-o-baza-de-spionaj-impotriva-americii-acuzatii-la-adresa-chinei-rusiei-si-iranului-23866739",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8118165-hepta_mediafax_foto-abacapress_hepta-scaled.jpg",
+    "data": "2026-12-28T15:22:35Z"
+  },
+  {
+    "titlu": "Bogdan Lobonț laudă strategia lui Cristi Chivu la Inter",
+    "rezumat": "Fostul portar Bogdan Lobonț a analizat planurile lui Cristi Chivu pentru un nou transfer la Inter Milano. El consideră că tehnicianul român este printre cei mai buni din lume.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/italia/bogdan-lobont-convins-despre-lovitura-pe-care-vrea-sa-o-dea-cristi-chivu-la-inter-unul-dintre-cei-mai-buni-din-lume.html",
+    "imagine": "https://www.sport.ro/img/2026/12/28/143529/snapgramio-jpovu557lexv.jpg?fm=jpg&q=80&fit=crop&crop=1080%2C609%2C0%2C229&w=1280",
+    "data": "2026-12-28T15:22:35Z"
+  },
+  {
+    "titlu": "PSD nu exclude posibile majorări de taxe în anul 2027",
+    "rezumat": "Social-democrații nu mai garantează menținerea taxelor la nivelul actual pentru anul viitor. Sorin Grindeanu a precizat că, deși se discută despre o relaxare fiscală din iulie, predicțiile sunt dificile.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/psd-nu-mai-exclude-cresteri-de-taxe-in-2027-grindeanu-nimeni-nu-poate-garanta-asta-ar-fi-absurd-sa-fac-predictii-4097775",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIxJTJGMzEzODk2MF8zMTM4/OTYwX0lOU1RBTlRfQ09ORkVSSU5UQV9H/UklOREVBTlVfMDQ5X0lOUVVBTV9QaG90/b3NfT2N0YXZfR2FuZWEuanBnJnc9MTIw/MCZoPTYzMCZ6Yz0xJmhhc2g9ZDMzMDYw/MGEyNGY4MTIxNzA0N2U0ZmM4MmE4ZWQwMzk=.thumb.jpg",
+    "data": "2026-12-28T15:22:35Z"
+  },
+  {
+    "titlu": "Analiză: Cele mai bune servicii de televiziune prin streaming live",
+    "rezumat": "O comparație detaliată între platforme populare precum YouTube TV, Hulu și Sling TV arată care opțiune oferă cel mai bun raport calitate-preț. Alegerea depinde de bugetul și preferințele fiecărui utilizator.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/home-and-office/best-value-live-tv-streaming-services",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/IMG_8882.jpeg",
+    "data": "2026-12-28T15:22:35Z"
+  },
+  {
+    "titlu": "Igor Dodon a cerut amânarea audierilor în dosarul „Kuliok”",
+    "rezumat": "Fostul președinte Igor Dodon a invocat motive legate de sărbători pentru a nu fi audiat. Judecătoarea a calificat însă această atitudine drept o lipsă de respect față de instanță.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/igor-dodon-a-cerut-sa-fie-audiat-dupa-sarbatori-in-dosarul-kuliok-reactia-judecatoarei",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/02/cover-igor-dodon.jpg",
+    "data": "2026-12-28T15:22:35Z"
+  },
+  {
     "titlu": "Tânăr trimis în judecată pentru spargeri de biserici cu prejudicii uriașe",
     "rezumat": "Un tânăr de 19 ani va fi judecat pentru furturi din mai multe lăcașuri de cult din țară. Valoarea bunurilor și banilor sustrasi depășește jumătate de milion de lei.",
     "sursa": "Jurnal.md",
@@ -42,15 +159,6 @@
     "regiune": "RO",
     "link": "https://stirileprotv.ro/cautare/plata-pensii-2027",
     "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
-    "data": "2026-12-28T15:12:10Z"
-  },
-  {
-    "titlu": "Soluții pentru școlile supraaglomerate din Capitală",
-    "rezumat": "Ministerul Educației propune măsuri pentru reducerea numărului mare de elevi din unele clase din Chișinău. Autoritățile planifică transferul unor clădiri suplimentare pentru a îmbunătăți condițiile de studiu.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93701/chiar-si-40-de-elevi-intr-o-clasa-ministerul-educatiei-propune-solutii-pentru-scolile-aglomerate-din-chisinau",
-    "imagine": "https://storage.moldova1.md/images/b7b4fef1-c7c3-4366-9c71-fb3cf7ef542e.jpg",
     "data": "2026-12-28T15:12:10Z"
   },
   {
@@ -6190,113 +6298,5 @@
     "link": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
     "imagine": "https://images.euronews.com/articles/stories/10/04/99/19/1200x675_cmsv2_c9e97701-559a-5440-bed2-8152bb8565d9-10049919.jpg",
     "data": "2026-12-27T21:22:41Z"
-  },
-  {
-    "titlu": "Petru Popescu, desemnat cel mai bun fotbalist moldovean din 2026",
-    "rezumat": "Suporterii l-au ales pe Petru Popescu cel mai bun jucător moldovean al anului, în urma unui sondaj pe Moldfootball. Este pentru prima dată când această distincție revine unui fotbalist din campionatul intern.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/kto-luchsii-futbolist-moldovy-2026-golos",
-    "imagine": "https://moldfootball.com/upfiles/info_line/04bf76256319a1320e8a8ab6872ff01e81535735.png",
-    "data": "2026-12-27T21:22:41Z"
-  },
-  {
-    "titlu": "Arsenal, remiză cu Crystal Palace în Premier League",
-    "rezumat": "Arsenal Londra a obținut doar un rezultat de egalitate în deplasarea din etapa a 17-a a campionatului englez. Tunarii au remizat cu rivala locală Crystal Palace.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/premier-league-semiesec-pentru-arsenal-doar-1-1-cu-crystal-palace-1922405327492026122223093843",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23093843/1/premier-league-01.jpg?width=640",
-    "data": "2026-12-27T21:22:41Z"
-  },
-  {
-    "titlu": "Programul pensiilor și alocațiilor pentru ianuarie 2027",
-    "rezumat": "Zilele libere de la începutul anului ar putea modifica calendarul obișnuit al plăților de la stat. Pensionarii care primesc banii pe card îi așteaptă în jurul datelor de 12 și 13 ianuarie.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/pensiile-si-alocatiile-din-ianuarie-2027-cand-sunt-programate-viramentele-bancare-si-cand-ar-putea-ajunge-postasii-la-beneficiari",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/profimedia-1158795278.jpg",
-    "data": "2026-12-27T21:22:41Z"
-  },
-  {
-    "titlu": "Prognoza meteo pentru ultima săptămână din an",
-    "rezumat": "Meteorologii anunță vreme mai blândă și ploi slabe pentru intervalul 28 decembrie – 3 ianuarie. Consultă cele mai noi știri economice, sociale și politice din Republica Moldova.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/vreme-mai-blanda-si-ploi-slabe-28-decembrie3-ianuarie",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b317099bcc7e_ComfyUIu048.webp",
-    "data": "2026-12-27T21:12:41Z"
-  },
-  {
-    "titlu": "Radomir Saicic este favorit să câștige prezidențialele din Serbia",
-    "rezumat": "Institutul de sondare Crta și Lista Studenților indică victoria lui Radomir Saicic în alegerile prezidențiale din Serbia. Scrutinul a fost marcat de un boicot al opoziției și de o explozie recentă la o fabrică de muniții.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/update-radomir-saicic-castigator-alegerilor-prezidentiale-serbia-conform-institutului-sondare-crta-listei-studentilor-cred-sincer-toti-cei-au-votat-astazi-au-dorit-serbie-buna-frumoasa-1922403027002026122223093748",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23093748/1/saicic-x.jpg?width=640",
-    "data": "2026-12-27T21:12:41Z"
-  },
-  {
-    "titlu": "Bilanț tragic în Himalaya după ninsori și avalanșe record",
-    "rezumat": "Cel puțin 12 persoane și-au pierdut viața în ultimele 48 de ore în vestul munților Himalaya, din cauza ninsorilor și ploilor abundente. În unele zone din Kashmirul administrat de India, stratul de zăpadă a atins niveluri istorice.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/ninsori-record-in-vestul-muntilor-himalaya-cel-putin-12-persoane-au-murit-in-urma-avalanselor-si-alunecarilor-de-teren-4096749",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjMl/MkYwOSUyRjAxJTJGMTc5MjYwNV8xNzky/NjA1X2hpbWFsYXlhLmpwZyZ3PTEyMDAm/aD02MzAmemM9MSZoYXNoPWQ3MWRiN2NkMjI3MjM5ODM0OWNiNGU5ZmE5ODEwMDMy.thumb.jpg",
-    "data": "2026-12-27T21:12:41Z"
-  },
-  {
-    "titlu": "Dezvăluirile lui Dan Alexa despre problemele medicale din carieră",
-    "rezumat": "Antrenorul formației Poli Timișoara, Dan Alexa, a recunoscut că s-a confruntat cu un handicap fizic în perioada în care era fotbalist. Acesta a suferit de platfus, afecțiune care i-a influențat evoluțiile pe teren.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/dan-alexa-eu-am-avut-un-handicap-fizic-4683685",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDgl/MkYyMSUyRjI5MjAyNjVfMjkyMDI2NV9k/YW4tYWxleGEuanBnJnc9MTIwMCZoPTYz/MCZ6Yz0xJmhhc2g9MTcxZTZhNjViZWJiYzFmOTc2ODk5NjVlNTkzYzBlMmM=.thumb.jpg",
-    "data": "2026-12-27T21:12:41Z"
-  },
-  {
-    "titlu": "Amenințările lui Trump privind remitențele către comunitatea somaleză",
-    "rezumat": "Președintele american amenință cu interzicerea transferurilor de bani către Somalia pentru a opri presupusele fraude cu ajutoare sociale. Liderul de la Casa Alba susține, fără a aduce dovezi, că fondurile furate ajung la grupări armate.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2023-02-27T030105Z_359168_RC28SY9Y5TFD_RTRMADP_3_CLIMATE-CHANGE-KENYA-SOMALIA-1798402820.jpg?resize=1920%2C1440",
-    "data": "2026-12-27T21:12:41Z"
-  },
-  {
-    "titlu": "Ilie Dumitrescu, despre transferul pregătit de FCSB în această iarnă",
-    "rezumat": "Ilie Dumitrescu a analizat strategia de transferuri a celor de la FCSB. Echipa negociază în prezent aducerea mijlocașului brazilian Ronald de la Gremio.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-intern/ilie-dumitrescu-nu-are-niciun-dubiu-despre-fcsb-dupa-ultima-oferta-trimisa-de-becali-in-brazilia.html",
-    "imagine": "https://www.sport.ro/img/2026/12/24/190551/ilie-dumitrescu.jpg?fm=jpg&q=80&fit=crop&crop=2560%2C1440%2C0%2C0&w=1280",
-    "data": "2026-12-27T21:02:37Z"
-  },
-  {
-    "titlu": "Radomir Saicic este favorit să câștige alegerile prezidențiale din Serbia",
-    "rezumat": "Radomir Saicic conduce în sondaje la alegerile prezidențiale din Serbia. Scrutinul a fost marcat de un boicot al opoziției și de o explozie tragică la o fabrică de muniție.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/alegerile-din-serbia-radomir-saicic-castigator-al-alegerilor-prezidentiale-sondaj-4096705",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI3JTJGMzE0NDQyNV8zMTQ0/NDI1X3Byb2ZpbWVkaWEtMTE2MjU3NTQ1/NS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD01OWQxNmQ3YTczODRhNWU4YTMwYWJmYjgyZDk2MmJmOA==.thumb.jpg",
-    "data": "2026-12-27T21:02:37Z"
-  },
-  {
-    "titlu": "Zeci de morți într-o busculadă pe un stadion din Camerun",
-    "rezumat": "Cel puțin 21 persoane și-au pierdut viața și alte 31 au fost rănite într-o busculadă. Tragedia s-a produs pe un stadion din Camerun înaintea unui concert susținut de rapperul Tiakola.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/entertainment/peste-20-de-morti-si-31-de-raniti-intr-o-busculada-pe-un-stadion-din-camerun-inainte-de-concertul-rapperului-francez-tiakola-1922405727192026122223093848",
-    "imagine": "https://i0.1616.ro/media/2/2701/33647/23093848/1/captura-de-ecran-2026-12-27-225907.png?width=640",
-    "data": "2026-12-27T21:02:37Z"
-  },
-  {
-    "titlu": "Sudanul acuză Etiopia de atacuri transfrontaliere și cere explicații",
-    "rezumat": "Tensiunile dintre Sudan și Etiopia cresc după recentele ciocniri de la graniță. Există temeri că războiul civil din Sudan s-ar putea extinde în regiune.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/99/05/1200x675_cmsv2_485c8452-563c-5ef3-9635-cb2511baeca5-10049905.jpg",
-    "data": "2026-12-27T20:52:08Z"
   }
 ]
