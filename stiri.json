@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Salarii mai mari pentru zeci de mii de medici din 2027",
+    "rezumat": "Guvernul a aprobat o hotărâre prin care salariile angajaților din instituțiile medicale publice vor crește începând cu 1 ianuarie 2027. Măsura vizează peste 45 de mii de lucrători din sistemul de sănătate.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/de-la-1-ianuarie-se-vor-majora-salariile-a-peste-45-de-mii-de-angajati-din-sistemul-medical",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798450855439-iu0ve9ae8dd.jpg",
+    "data": "2026-12-28T09:52:14Z"
+  },
+  {
+    "titlu": "Creșteri salariale anunțate pentru sistemul medical din Republica Moldova",
+    "rezumat": "Peste 45 de mii de angajați din sectorul medical vor beneficia de venituri mai mari. Decizia a fost luată oficial pentru a sprijini personalul din instituțiile publice de sănătate.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/peste-45-de-mii-de-angajati-din-sanatate-vor-avea-salarii-mai-mari-din-2027",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b32264961448_6b321e0beb1a9_20261228-1ES_3921.webp",
+    "data": "2026-12-28T09:52:14Z"
+  },
+  {
+    "titlu": "Noi scumpiri la carburanți anunțate de ANRE pentru marți",
+    "rezumat": "Agenția Națională pentru Reglementare în Energetică a stabilit prețurile la carburanți pentru ziua de mâine. Benzina se scumpește cu 11 bani, în timp ce motorina va costa cu 6 bani în plus.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/28584f7e773d39a5/inceput-de-saptamana-cu-scumpiri-la-pompa-ce-preturi-a-afisat-anre-pentru-maine.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261228111244/74fad91fbbee7a25809b0e30048e26dfaca8acae78e21555ac32fe13b8ca2e09.png",
+    "data": "2026-12-28T09:52:14Z"
+  },
+  {
+    "titlu": "Explozii și scene dramatice pe străzile din Havana",
+    "rezumat": "Pe rețelele sociale au apărut primele imagini cu presupuse atacuri ale SUA asupra Cubei. Cel puțin șase explozii au fost auzite în capitala cubaneză în timpul nopții.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/primele-imagini-din-havana-dupa-ce-sua-au-atacat-cuba",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/cover-cuba.jpg",
+    "data": "2026-12-28T09:52:14Z"
+  },
+  {
+    "titlu": "Protest spontan al drumarilor în fața Ministerului Finanțelor",
+    "rezumat": "Sindicaliștii din cadrul CNAIR au organizat un nou protest la București. Aceștia cer Guvernului asigurarea fondurilor necesare pentru indexarea salariilor.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/drumarii-ies-din-nou-in-strada-sindicalistii-cer-guvernului-sa-asigure-fondurile-pentru-indexarea-salariilor-marturiile-drumarilor-23866405",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/protest-drumari-02.jpeg",
+    "data": "2026-12-28T09:52:14Z"
+  },
+  {
+    "titlu": "Tragedie după un accident rutier grav în Capitală",
+    "rezumat": "Șoferul care a accidentat două tinere pe o trecere de pietoni din zona Pieței Unirii ar fi continuat atacul. Acesta ar fi pătruns într-un bloc, unde a ucis o persoană și a rănit alta.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/soferul-care-a-spulberat-doua-femei-pe-trecerea-de-pieton-a-batut-la-o-usa-dintr-un-bloc-si-a-ucis-persoana-care-i-a-deschis-21100759",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/11/shutterstock_1970150425-scaled-1.jpg",
+    "data": "2026-12-28T09:52:14Z"
+  },
+  {
+    "titlu": "Ericsson propune o alianță europeană împotriva rețelei Starlink",
+    "rezumat": "Șeful producătorului suedez de echipamente de telecomunicații consideră că operatorii europeni trebuie să își unească forțele. Scopul este contracararea influenței tot mai mari a serviciului de internet prin satelit condus de Elon Musk.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/un-gigant-european-vrea-sa-doboare-imperiul-celui-mai-bogat-om-din-lume-in-razboiul-satelitilor-ce-spune-seful-ericsson-despre-lupta-cu-starlink-compania-lui-elon-musk_1008627.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/08/starlink-5346547.webp",
+    "data": "2026-12-28T09:52:14Z"
+  },
+  {
+    "titlu": "Avertisment din Rusia privind România și Polonia în caz de conflict",
+    "rezumat": "Serviciul rus de spionaj extern susține că România și Polonia ar putea deveni ținte principale în cazul unui conflict militar între NATO și Rusia. Moscova invocă planuri de amplasare a unor stații radar pe teritoriul celor două țări.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-extern/svr-serviciul-rus-de-spionaj-extern-avertizeaza-ca-romania-si-polonia-vor-fi-tinta-primelor-lovituri-de-riposta-in-cazul-unei-confruntari-militare-intre-nato-si-rusia-1922404628552026121123094746",
+    "imagine": "https://i0.1616.ro/media/2/2701/33635/23094746/1/serghei-nariskin-tw.png?width=640",
+    "data": "2026-12-28T09:52:14Z"
+  },
+  {
+    "titlu": "Provocările tehnologice pe care producătorii de OLED trebuie să le depășească",
+    "rezumat": "Deși oferă o calitate excelentă a imaginii, televizoarele OLED se confruntă cu obstacole majore. Producătorii trebuie să îmbunătățească luminozitatea și eficiența energetică a ecranelor.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/oled-urile-mai-au-trei-obstacole-importante-de-depasit-ce-trebuie-sa-imbunatateasca-producatorii-pentru-televizoare-mai-luminoase-si-mai-eficiente",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/OLED-urile-mai-au-trei-obstacole-importante-de-depasit.jpg",
+    "data": "2026-12-28T09:52:14Z"
+  },
+  {
+    "titlu": "Noi prețuri maxime la benzină și motorină stabilite de ANRE",
+    "rezumat": "Carburanții se scumpesc la sfârșit de an, conform noilor tarife afișate de ANRE. Un litru de benzină 95 va costa cel mult 28,37 lei, iar cel de motorină va ajunge la 27,97 lei.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/carburantii-se-scumpesc-la-final-de-an-benzina-va-costa-cu-11-bani-mai-mult-pe-litru-iar-motorina-cu-6-bani",
+    "imagine": "https://bani.md/wp-content/uploads/2022/09/pret-benzina-motorina.jpg",
+    "data": "2026-12-28T09:52:14Z"
+  },
+  {
     "titlu": "Antonio Guterres exclude revenirea în politica portugheză după mandatul ONU",
     "rezumat": "După zece ani la conducerea ONU, Antonio Guterres dorește să revină la Lisabona pentru a trăi o viață liniștită alături de familie. Oficialul a evitat să ofere detalii despre planurile sale de viitor.",
     "sursa": "Euronews Green",
@@ -6208,95 +6298,5 @@
     "link": "https://www.economica.net/grecia-a-exportat-iaurt-de-640-de-milioane-de-euro-in-2026-la-ce-produse-alimentare-exceleaza-romania_1008480.html",
     "imagine": "https://www.economica.net/wp-content/uploads/2026/12/iaurt-grecesc-scaled-e1798371207141.jpg",
     "data": "2026-12-27T11:52:24Z"
-  },
-  {
-    "titlu": "Ambasadorul României la Chișinău condamnă încălcarea spațiului aerian",
-    "rezumat": "Cristian-Leon Țurcanu a condamnat incidentul recent din raionul Briceni, unde o dronă s-a prăbușit și a explodat. Oficialul a subliniat că cetățenii moldoveni au dreptul la siguranță și pace.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/politic/cristian-leon-turcanu-condamna-incalcarile-spatiului-aerian-al-republicii-moldova-cetatenii-au-dreptul-la-un-viitor-in-pace-si-siguranta-23866152",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/romania-moldova.jpeg",
-    "data": "2026-12-27T11:52:24Z"
-  },
-  {
-    "titlu": "Mirel Rădoi este pregătit să revină în antrenorat",
-    "rezumat": "Fostul tehnician al echipei Gaziantep poartă discuții pentru preluarea unei noi formații la începutul anului 2027. Antrenorul este liber de contract din luna august a anului trecut.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/mirel-radoi-gata-sa-revina-echipa-cu-care-a-inceput-negocierile.html",
-    "imagine": "https://www.sport.ro/img/2026/04/24/134006/radoi.jpg?fm=jpg&q=80&fit=crop&crop=1060%2C596%2C0%2C40&w=1280",
-    "data": "2026-12-27T11:52:24Z"
-  },
-  {
-    "titlu": "Dezvăluiri despre finalul tensionat al lui Cristiano Ronaldo la națională",
-    "rezumat": "Colegii de echipă descriu atmosfera din ultimele zile ale starului portughez la lotul național ca fiind una dificilă. Neînțelegerile cu selecționerul au pus capăt carierei sale internaționale impresionante.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/fotbal-ultimele-zile-ale-lui-cristiano-ronaldo-la-nationala-portugaliei-au-fost-apasatoare-spune-diogo-costa-1922404627512026121323091540",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23091540/1/ronaldo-7.jpg?width=640",
-    "data": "2026-12-27T11:52:24Z"
-  },
-  {
-    "titlu": "Trafic aglomerat pe Valea Prahovei la întoarcerea din vacanța de Crăciun",
-    "rezumat": "Mii de turiști se întorc de la munte, generând coloane de mașini pe DN 1, între Predeal și Bușteni. Poliția recomandă șoferilor rute alternative pentru a evita întârzierile majore.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/coloane-de-masini-pe-valea-prahovei-intre-predeal-2582015.html",
-    "imagine": "https://cdn.adh.reperio.news/image-1/10c7220c-17d5-4090-a39b-91f3f6b6cd25/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-27T11:42:19Z"
-  },
-  {
-    "titlu": "IPCC a evitat o criză financiară majoră și a aprobat bugetul pentru 2027",
-    "rezumat": "Grupul interguvernamental pentru schimbări climatice a reușit să adopte un buget parțial pentru anul 2027. Anunțul a fost făcut de președintele instituției, profesorul Jim.",
-    "sursa": "Carbon Brief",
-    "regiune": "INT",
-    "link": "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next",
-    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/12/Jim-Skea-Chair-Intergovernmental-Panel-on-Climate-Change-IPCC_IPCC65_14Oct2026_photo-1.jpg",
-    "data": "2026-12-27T11:42:19Z"
-  },
-  {
-    "titlu": "Avioane F-16 ridicate de la Fetești în urma unei tinte radar la Periprava",
-    "rezumat": "O nouă alertă de securitate a fost declanșată la granița de est, după ce radarele MApN au detectat un contact în spațiul aerian ucrainean. Două avioane F-16 au decolat pentru monitorizare.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/alerta-in-judetul-tulcea-doua-avioane-f-16-au-decolat-de-la-fetesti-dupa-ce-radarele-mapn-au-detectat-o-tinta-in-apropiere-de-periprava_1008483.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/09/f-16-4789876543.jpg",
-    "data": "2026-12-27T11:42:19Z"
-  },
-  {
-    "titlu": "Povestea emoționantă a ansamblului „Mărgăritare”, reunit după 34 de ani",
-    "rezumat": "Membrii ansamblului folcloric fondat în Briceni de Crăciun s-au reunit după mai bine de trei decenii. Deși viețile i-au dus pe drumuri diferite, pasiunea pentru cântec i-a adus din nou împreună.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93577/uniti-prin-cantec-dupa-34-de-ani-povestea-ansamblului-margaritare-",
-    "imagine": "https://storage.moldova1.md/images/cd7e2e4a-f33a-4d33-97f6-262ffcd0f3cf.jpg",
-    "data": "2026-12-27T11:42:19Z"
-  },
-  {
-    "titlu": "Președintele libanez condamnă noile atacuri israeliene din estul țării",
-    "rezumat": "Israelul a lansat raiduri aeriene în Valea Bekaa, zonă controlată de Hezbollah. Liderul libanez a calificat aceste acțiuni drept o escaladare periculoasă și o încălcare a suveranității naționale.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/ultimele-atacuri-ale-israelului-in-estul-libanului-condamnate-de-presedintele-joseph-aoun-o-escaladare-periculoasa-4096161",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNCUyRjI3JTJGMjcwMDI5NF8yNzAw/Mjk0X0pvc2VwaC1Bb3VuLmpwZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPWNlMmMy/ZTg4ZDcyMzY4ODdmZDlkN2RhYzQzYjYxMjQz.thumb.jpg",
-    "data": "2026-12-27T11:42:19Z"
-  },
-  {
-    "titlu": "Alerte de securitate aeriană în Tulcea: Avioane F-16 în misiune",
-    "rezumat": "Sistemul radar al Ministerului Apărării a detectat un contact în apropiere de Periprava, în Ucraina. Două aeronave F-16 au fost trimise în aer de la Baza 86 Fetești.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/alerta-aeriana-in-judetul-tulcea-doua-aeronave-f-16-au-decolat-de-la-baza-86-fetesti-23866157",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/drona-scaled.jpg",
-    "data": "2026-12-27T11:42:19Z"
-  },
-  {
-    "titlu": "Experiența zborului la clasa Premium Economy cu Emirates",
-    "rezumat": "Un pasager descrie cabina elegantă și mesele de calitate superioară oferite de compania aeriană. Singura surpriză neplăcută a fost costul suplimentar pentru conexiunea Wi-Fi.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/flew-emirates-premium-economy-cabin-review-long-haul-2026-11",
-    "imagine": "https://i.insider.com/6b06fd3d0b69407d788a6859?width=1200&format=jpeg",
-    "data": "2026-12-27T11:42:19Z"
   }
 ]
