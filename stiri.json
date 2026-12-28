@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Ucraina a folosit în luptă noua rachetă balistică FP-7",
+    "rezumat": "Ucraina a utilizat în luptă, încă din luna octombrie, noua sa rachetă balistică dezvoltată intern, numită FP-7. Această armă reprezintă un sprijin important pentru capacitățile de apărare ale Kievului.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/ukraine-fp-7-homemade-ballistic-missile-russia-strike-b3109038.html",
+    "imagine": "https://static.independent.co.uk/2026/12/24/11/33/fp-7-698f196f.jpeg?trim=0,1,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-28T11:22:38Z"
+  },
+  {
+    "titlu": "Un kilometru din drumul M1 spre Leușeni va fi modernizat",
+    "rezumat": "Sectorul de drum M1 din zona Leușeni va intra în reabilitare. Investiția se ridică la aproape 2,9 milioane de euro.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/un-kilometru-din-drumul-m1-la-leuseni-va-fi-reabilitat-cu-aproape-29-milioane-de-euro",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x900x2/large/6b323761f3ed8_0_981871778_2952525218468213_1024161895586000053_n-1647x_.webp",
+    "data": "2026-12-28T11:22:38Z"
+  },
+  {
+    "titlu": "Primarul din Slănic Moldova și-a recunoscut fapta în fața DNA",
+    "rezumat": "Edilul orașului Slănic Moldova, Moraru Benone, a recunoscut că a primit mită 21.000 de euro de la reprezentantul unei firme. Acesta a încheiat un acord de recunoaștere a vinovăției cu procurorii DNA.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/primarul-din-slanic-moldova-recunoaste-ca-a-luat-2582221.html",
+    "imagine": "https://cdn.adh.reperio.news/image-c/c02d2660-1c50-462f-80a8-bd548f945c6a/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0.082%252C1%252C0.898",
+    "data": "2026-12-28T11:22:38Z"
+  },
+  {
+    "titlu": "Microsoft recomandă reinstalarea Windows după o eroare de actualizare",
+    "rezumat": "O actualizare recentă a sistemului de operare Windows a dezactivat funcția de update pe anumite calculatoare. Mai mulți utilizatori de Windows 11 se confruntă cu această problemă neobișnuită.",
+    "sursa": "Zona IT",
+    "regiune": "RO",
+    "link": "https://zonait.ro/microsoft-reinstalare-windows-11",
+    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/windows11-2-installing.njaKTTku_N9wVq.webp",
+    "data": "2026-12-28T11:22:38Z"
+  },
+  {
+    "titlu": "Tony Popovic a demisionat din funcția de selecționer al Australiei",
+    "rezumat": "Tony Popovic a renunțat la conducerea tehnică a naționalei de fotbal a Australiei pentru a antrena din nou la nivel de club. El își încheie mandatul început în septembrie 2024, în plină campanie de calificare la Cupa Mondială.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93681/echipa-australiei-a-ramas-fara-selectioner",
+    "imagine": "https://storage.moldova1.md/images/d22d97c0-22a9-46da-96b8-8ce03e5097d2.jpg",
+    "data": "2026-12-28T11:22:38Z"
+  },
+  {
+    "titlu": "Crimă șocantă în ziua de Crăciun la Buzău",
+    "rezumat": "O tânără de 29 de ani a fost ucisă în bătaie de concubinul ei în prima zi de Crăciun. Tragedia s-a produs în ciuda faptului că victimă ceruse anterior un ordin de protecție împotriva agresorului.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/crima-anuntata-la-buzau-o-femeie-de-29-de-ani-a-fost-ucisa-in-chinuri-groaznice-de-catre-concubin-in-ziua-de-craciun-dupa-ce-tanara-ceruse-ordin-de-protectie-inca-din-aprilie-21100852",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/04/https___www-gandul-ro__wp-content_uploads_2024_09_crima.webp",
+    "data": "2026-12-28T11:22:38Z"
+  },
+  {
+    "titlu": "Evoluția surprinzătoare a aurului, dolarului și petrolului în 2026",
+    "rezumat": "Piața financiară a înregistrat evoluții neașteptate în 2026 pentru principalele active. Prețul petrolului aproape s-a dublat, dolarul s-a apreciat, în timp ce aurul a scăzut după ce atinsese un nivel record.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/economic/aurul-dolarul-si-petrolul-cine-a-castigat-in-2026-23866495",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/1000g-goldbarren-umicore-scaled.jpg",
+    "data": "2026-12-28T11:22:38Z"
+  },
+  {
+    "titlu": "Tensiuni la protestul fermierilor din Republica Moldova",
+    "rezumat": "Ministrul Agriculturii, Eugeniu Osmochescu, a fost contestat dur de un fermier în cadrul unui protest. Agricultorul nemulțumit i-a reproșat ministrului că nu susține interesele producătorilor locali.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/66e710ac852c7a1f/stop-cadru-un-fermier-catre-osmochescu-la-protest-dumneata-nu-esti-ministrul-nostru-esti-al-ucrainei.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261228131216/309bc944-5572-4e3b-b1a2-a54aadf110ce.png",
+    "data": "2026-12-28T11:22:38Z"
+  },
+  {
+    "titlu": "Varșovia promite un răspuns după pătrunderea dronei rusești în Polonia",
+    "rezumat": "Ministrul polonez de Externe, Radoslaw Sikorski, a declarat că încălcarea spațiului aerian polonez nu va rămâne fără consecințe. O dronă rusă încărcată cu exploziv s-a prăbușit sâmbătă seara în sud-estul țării.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/incursiunea-dronei-rusesti-nu-va-ramane-fara-raspuns-promite-ministrul-polonez-de-externe-radoslaw-sikorski",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798456525775-vxs86t808e.jpg",
+    "data": "2026-12-28T11:22:38Z"
+  },
+  {
+    "titlu": "Scădere alarmantă a populației de insecte în Marea Britanie",
+    "rezumat": "Cercetătorii semnalează un declin masiv la nivelul speciilor de insecte din Regatul Unit. Noile date ecologice evidențiază o scădere îngrijorătoare a biodiversității locale.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/23011954/Episyrphus-balteatusMaleSc-Steven-Falk.jpg",
+    "data": "2026-12-28T11:22:38Z"
+  },
+  {
+    "titlu": "Consiliul Fiscal estimează o datorie publică de 62,8% din PIB",
+    "rezumat": "Instituția apreciază că ținta de deficit pentru 2026 este realizabilă dacă măsurile de control continuă. Astfel, datoria publică ar urma să se stabilizeze la un nivel mult mai redus decât estimările anterioare.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/consiliul-fiscal-daca-stapanim-deficitul-datoria-publica-ajunge-la-doar-628-din-pib-nu-peste-80-cat-se-aprecia-anterior_1008660.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/bani-500-lei-75855756.jpg",
+    "data": "2026-12-28T11:22:38Z"
+  },
+  {
     "titlu": "Rusia redirecționează livrările de GNL pe fondul sancțiunilor UE",
     "rezumat": "Vicepremierul rus Aleksandr Novak a anunțat că Moscova va redirecționa către alte piețe gazele naturale lichefiate destinate anterior Uniunii Europene. Această decizie vine în contextul interdicției europene asupra importurilor de GNL rusesc, care va intra în vigoare la 1 ianuarie.",
     "sursa": "Bani.md",
@@ -6199,104 +6298,5 @@
     "link": "https://www.economica.net/guvernul-irlandez-ar-putea-prezenta-noi-initiative-privind-reunificarea-irlandei-in-2027_1008499.html",
     "imagine": "https://www.economica.net/wp-content/uploads/2026/12/irlanda.jpg",
     "data": "2026-12-27T14:02:33Z"
-  },
-  {
-    "titlu": "Noul Yoto Mini, apreciat pentru durabilitate și sunet îmbunătățit",
-    "rezumat": "Modelul Yoto Mini din 2026 devine cel mai rezistent și dotat player muzical pentru copii lansat de companie. Dispozitivul folosește aceleași carduri ca versiunile anterioare, dar oferă o calitate superioară a sunetului.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&strip=all&crop=13.6%2C23.344192225089%2C68.799993896484%2C54.03161795955&w=1200",
-    "data": "2026-12-27T14:02:33Z"
-  },
-  {
-    "titlu": "Deces tragic al unui minor bolnav de gripă",
-    "rezumat": "Un băiat de 14 ani diagnosticat cu gripă de tip A s-a stins din viață duminică dimineață la Spitalul Marie Curie. Medicii au confirmat că pacientul dezvoltase o miocardită.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/sanatate/un-baiat-de-14-ani-confirmat-cu-gripa-de-tip-a-a-murit-la-spitalul-marie-curie-a-facut-miocardita-1922404527002026121523093026",
-    "imagine": "https://i0.1616.ro/media/2/2701/33588/23093026/2/spitalul-marie-curie-inq-octav-ganea.jpg?width=640",
-    "data": "2026-12-27T14:02:33Z"
-  },
-  {
-    "titlu": "Nave cu GNL rusesc se grăbesc să ajungă în UE",
-    "rezumat": "Două vase cu gaz natural lichefiat din Arctica rusă încearcă să intre în porturile Uniunii Europene înainte de intrarea în vigoare a noilor interdicții. Acestea ar putea fi ultimele transporturi de acest fel permise.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/navele-incarcate-cu-gnl-rusesc-sa-grabesc-sa-ajunga-in-ue-in-ultimele-zile-ale-anului-inainte-de-interdictia-iminenta",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/nave-transport.webp",
-    "data": "2026-12-27T14:02:33Z"
-  },
-  {
-    "titlu": "Vreme deosebit de caldă de Revelion și Bobotează",
-    "rezumat": "Meteorologii anunță o încălzire semnificativă a vremii chiar înainte de Revelion. Temperaturile vor depăși considerabil valorile normale pentru această perioadă a anului.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/vremea/cum-va-fi-vremea-de-revelion-boboteaza-si-sfantul-ion-schimbare-radicala-de-temperaturi-676889.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F27%2F676889%2Fdecembrie-in-bucuresti-9b40b6b4.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-27T13:53:14Z"
-  },
-  {
-    "titlu": "Apel pentru reevaluarea neutralității Republicii Moldova",
-    "rezumat": "Expertul internațional Ian Brzezinski susține că Republica Moldova ar trebui să-și reconsidere statutul de neutralitate. Măsura este necesară în fața intensificării amenințărilor venite din partea Rusiei.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/ian-brzezinski-republica-moldova-trebuie-sa-si-reevalueze-neutralitatea-in-contextul-amenintarilor-rusiei",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/Ian-Brzezinski.png",
-    "data": "2026-12-27T13:53:14Z"
-  },
-  {
-    "titlu": "Un coechipier de la națională vorbește despre retragerea lui Ronaldo",
-    "rezumat": "Un fost coleg din naționala Portugaliei a rupt tăcerea cu privire la finalul carierei internaționale a lui Cristiano Ronaldo. Acesta a menționat că semnele retragerii începuseră să apară treptat.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/colegul-lui-cristiano-ronaldo-din-nationala-portugaliei-a-rupt-tacerea-incepusem-sa-observam.html",
-    "imagine": "https://www.sport.ro/img/2026/11/17/101338/cristiano-ronaldo.jpg?fm=jpg&q=80&fit=crop&crop=4017%2C2260%2C0%2C84&w=1280",
-    "data": "2026-12-27T13:53:14Z"
-  },
-  {
-    "titlu": "Curtea de Conturi critică gestionarea bazelor sportive",
-    "rezumat": "Agenția Națională pentru Sport nu deține o evidență clară a bazelor sportive aflate în subordinea sa încă din 1989. Multe dintre aceste obiective au fost demolate sau transformate fără aprobări legale.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/curtea-de-conturi-agentia-nationala-pentru-sport-nu-are-o-evidenta-a-bazelor-sportive-pe-care-trebuia-sa-le-supravegheze-din-1989-iar-unele-au-fost-demolate-sau-transformate-aceeasi-agentie-a-prim",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/Stadionul-Faur.jpg",
-    "data": "2026-12-27T13:53:14Z"
-  },
-  {
-    "titlu": "Strategia Kremlinului în spatele sabotajelor din Europa",
-    "rezumat": "Oficialii europeni investighează zeci de incidente de sabotaj puse pe seama Rusiei începând din 2022. Scopul acestor acțiuni este slăbirea sprijinului militar acordat Ucrainei.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/de-ce-rusia-isi-intensifica-actiunile-de-intimidare-in-europa-comandorul-r-sandu-valentin-mateiu-explica-strategia-kremlinului-4096349",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE4JTJGMzEzNjI1Ml8zMTM2/MjUyX3ZsYWRpbWlyLXB1dGluLWluZ2Fu/ZHVyYXQuanBnJnc9MTIwMCZoPTYzMCZ6/Yz0xJmhhc2g9YTVlMmU3NTg3MzQ0YzVjZjMzZTllZDYwYzI5ZDZkMTY=.thumb.jpg",
-    "data": "2026-12-27T13:53:14Z"
-  },
-  {
-    "titlu": "Fostul fotbalist Marius Tomozei își pregăti cariera de antrenor",
-    "rezumat": "Ajuns la 35 de ani și retras din activitate, fostul jucător din SuperLiga vrea să devină antrenor principal. Acesta a obținut deja Licența A și este gata pentru noi provocări în fotbal.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/a-facut-practica-la-fcsb-iar-acum-e-gata-de-o-noua-provocare-4683219",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI1JTJGMDUl/MkYwOSUyRjIyNTQ3ODFfMjI1NDc4MV9m/Y3NiMS5qcGcmdz0xMjAwJmg9NjMwJnpj/PTEmaGFzaD1hM2I5YTY1ZTFmOWFhZmVmZTA2ZjhmYmI0MTZkMzc5YQ==.thumb.jpg",
-    "data": "2026-12-27T13:53:14Z"
-  },
-  {
-    "titlu": "Proteste violente la Tel Aviv: zeci de persoane arestate și rănite",
-    "rezumat": "Aproximativ 100 de persoane au fost arestate în urma unor violențe majore izbucnite la un protest în Tel Aviv. Premierul Gadi Eisenkot a promis o reacție fermă împotriva celor care apelează la violență.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/aproximativ-100-persoane-arestate-zeci-politisti-cal-fortelor-ordine-zeci-manifestanti-raniti-manifestatie-tel-aviv-patata-violente-impotriva-guvernului-eisenkot-ameninta-fermitate-1922403527542026121523092890",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23092890/1/tel-aviv-manifestatie-26-dec-afp1.jpg?width=640",
-    "data": "2026-12-27T13:42:16Z"
-  },
-  {
-    "titlu": "Testul cartofilor prăjiți: care lanț de fast-food oferă cel mai bun mic dejun",
-    "rezumat": "Un test culinar comparativ a pus la încercare produsele de tip hash browns de la McDonald's, Chick-fil-A și Taco Bell. Scopul a fost identificarea celui mai gustos preparat pentru micul dejun.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/best-hash-browns-fast-food-chain-comparison-clear-winner-2026-12",
-    "imagine": "https://i.insider.com/6b2adc31f01f46e4f1d6db20?width=1200&format=jpeg",
-    "data": "2026-12-27T13:42:16Z"
   }
 ]
