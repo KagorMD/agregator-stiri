@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Tesla domină în continuare piața mașinilor electrice din România și Europa",
+    "rezumat": "Constructorul american Tesla se menține în fruntea înmatriculărilor de autoturisme 100% electrice, atât pe piața românească, cât și la nivel european.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/tesla-isi-mentine-suprematia-in-segmentul-masinilor-electrice_1008607.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/09/Tesla-2.jpg",
+    "data": "2026-12-28T08:22:36Z"
+  },
+  {
+    "titlu": "Tragedie în Mureș: Trei copii au murit într-un incendiu violent",
+    "rezumat": "Un incendiu izbucnit într-o locuință din localitatea Angofa, județul Mureș, s-a soldat cu moartea a trei copii. Mama a reușit să intre pe geam și să salveze o fetiță din calea flăcărilor.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/trei-copii-morti-intrun-incendiu-de-groaza-in-mures-mama-a-intrat-pe-geam-si-a-salvat-o-fetita-676932.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F28%2F676932%2Fincendiu-b8c4d90e.jpg&w=1200&h=630&c=1",
+    "data": "2026-12-28T08:22:36Z"
+  },
+  {
+    "titlu": "Schimbare politică în Serbia: Un candidat susținut de studenți a câștigat președinția",
+    "rezumat": "Candidatul anticorupție Radomir Saicic a fost ales președinte al Serbiei, punând astfel capăt lungii perioade în care puterea a fost deținută de Aleksandar Vucic.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3214cba99e-1798444235.jpg?resize=1920%2C1440",
+    "data": "2026-12-28T08:22:36Z"
+  },
+  {
+    "titlu": "Proiect pentru școli în 2027: Costul standard per elev rămâne neschimbat",
+    "rezumat": "Valoarea standard per elev pentru finanțarea de bază a școlilor va fi menținută la 9.620 de lei în anul 2027. În același timp, fondurile alocate pentru bunuri și servicii vor înregistra o ușoară creștere.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/finantarea-scolilor-in-2027-costul-standard-per-elev-ramane-la-9-620-de-lei-iar-suma-pentru-bunuri-si-servicii-creste-cu-75-adica-5-lei-in-plus-pe-luna-pentru-un-elev-de-gimnaziu-dintr-o-scoala-di",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2022/12/dreamstime_s_105574621.jpg",
+    "data": "2026-12-28T08:22:36Z"
+  },
+  {
+    "titlu": "Restructurări în administrație: Guvernul desființează peste 900 de posturi pe hârtie",
+    "rezumat": "Executivul pregătește un nou val de reduceri de personal în administrația publică centrală, vizând peste 900 de funcții, dintre care majoritatea neocupate. Măsura va aduce economii substanțiale la bugetul de stat.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/statul-taie-posturi-pe-hartie-din-cele-peste-900-de-functii-vizate-doar-168-sunt-ocupate",
+    "imagine": "https://bani.md/wp-content/uploads/2026/11/concediere.webp",
+    "data": "2026-12-28T08:22:36Z"
+  },
+  {
+    "titlu": "Guvernul a numit un nou director la conducerea CNAS",
+    "rezumat": "Executivul a desemnat o nouă persoană la conducerea Casei Naționale de Asigurări Sociale, instituție responsabilă cu acordarea pensiilor.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/cine-le-va-acorda-pensii-moldovenilor-guvernul-a-numit-o-noua-sefa-la-cnas",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/07/cnas.jpg",
+    "data": "2026-12-28T08:22:36Z"
+  },
+  {
+    "titlu": "Arsenal Londra a obținut doar o remiză pe terenul celor de la Crystal Palace",
+    "rezumat": "Liderul din Premier League a remizat scor 1-1 în derby-ul londonez cu Crystal Palace. „Tunarii” au deschis scorul prin Kai Havertz, însă gazdele au reușit să egaleze și să obțină un punct important.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93663/premier-league-arsenal-a-obtinut-doar-o-remiza-in-derby-ul-londonez-cu-crystal-palace",
+    "imagine": "https://storage.moldova1.md/images/b0f289c0-cdf6-4208-a13e-0174dee5eda6.jpg",
+    "data": "2026-12-28T08:22:36Z"
+  },
+  {
+    "titlu": "Recomandările Poliției pentru siguranța elevilor în timpul vacanței de iarnă",
+    "rezumat": "Polițiștii au lansat o serie de avertismente și sfaturi utile pentru copii și părinți pe perioada vacanței școlare. Printre recomandări se numără evitarea interacțiunii cu persoane necunoscute pentru prevenirea situațiilor de risc.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/4ec1acc99552299d/nu-deschideti-usa-persoanelor-necunoscute-recomandarile-politiei-pentru-elevi-si-parinti-in-vacanta-de-iarna.html",
+    "imagine": "https://media.unimedia.info/unimedia/20230724190712/aaaa848a6ed73f6ecda072b957fbb6353dd064e772207fdf34b5b0a11c3b1dad.jpg",
+    "data": "2026-12-28T08:22:36Z"
+  },
+  {
+    "titlu": "Un bărbat este plasat în arest la domiciliu într-un dosar de corupție",
+    "rezumat": "Autoritățile au dispus măsuri preventive într-un dosar care vizează o mită de 5.000 de euro. În cadrul aceleiași anchete au fost instituite sechestre de zeci de milioane de lei.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/un-barbat-in-arest-la-domiciliu-in-dosarul-mitei-de-5-000-de-euro-sechestre-de-peste-238-milioane-de-lei",
+    "imagine": "https://www.ziarulnational.md/getimages/1070x533x2/large/6b320f8b0a9bd_28.12.2026.webp",
+    "data": "2026-12-28T08:22:36Z"
+  },
+  {
+    "titlu": "Mistere subacvatice descoperite în lumea jocului GTA 6",
+    "rezumat": "Explorarea zonelor ascunse din jocul celor de la Rockstar Games a scos la iveală un labirint subacvatic. Jucătorii pot găsi aici pietre extraterestre și un cuțit special.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/am-descoperit-un-labirint-subacvatic-plin-de-meteoriti-in-gta-6-unde-gasesti-cinci-pietre-extraterestre-si-un-cutit-special-ascuns-de-rockstar",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/scuba-diving-gta6.jpeg",
+    "data": "2026-12-28T08:22:36Z"
+  },
+  {
+    "titlu": "Noi scumpiri pentru șoferi: Rovinieta, motorina și amenzile ar putea crește din 2027",
+    "rezumat": "Conducătorii auto vor scoate mai mulți bani din buzunar pentru tarifele de drum începând din 2027. De asemenea, sunt vizate majorări de preț la carburanți și sancțiuni rutiere mai mari.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/soferii-loviti-de-noi-scumpiri-in-2027-rovinieta-motorina-amenzi-21100685",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2024/07/https___www.gandul.ro_wp-content_uploads_2022_04_rovinieta-control-Promotor-e1685635573485.webp",
+    "data": "2026-12-28T08:22:36Z"
+  },
+  {
     "titlu": "Renault cere proprietarilor să oprească imediat mașinile Alpine",
     "rezumat": "Producătorul auto francez a emis un avertisment urgent pentru mii de proprietari de vehicule electrice Alpine. Măsura vine din cauza unui risc major de incendiu la motor.",
     "sursa": "Realitatea.md",
@@ -6199,104 +6298,5 @@
     "link": "https://www.go4it.ro/content/periferice/tastaturi-si-mouse/logitech-mobi-fold-review-19292064",
     "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/Logitech-Mobi-Fold-Review.jpg",
     "data": "2026-12-27T10:02:15Z"
-  },
-  {
-    "titlu": "Statele în care sărbătorirea Crăciunului este strict interzisă sau penalizată",
-    "rezumat": "Există regiuni în lume unde Crăciunul este sever restricționat prin lege. Autoritățile locale interzic decorațiunile festive și aplică pedepse aspre, inclusiv închisoarea, pentru manifestări religioase.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/de-la-decoratiuni-interzise-la-pedepse-cu-inchisoarea-tarile-in-care-craciunul-este-restrictionat-21100208",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/de-la-decoratiuni-interzise-la-pedepse-cu-inchisoarea-tarile-in-care-craciunul-este-restrictionat.jpg",
-    "data": "2026-12-27T10:02:15Z"
-  },
-  {
-    "titlu": "Speculații privind o posibilă intervenție a SUA în Cuba",
-    "rezumat": "Mișcările recente de trupe și prezența navală în apropierea Cubei ridică semne de întrebare privind planurile externe ale administrației Trump. Susținătorii politicii externe ferme exprimă deja îngrijorări legate de o nouă criză.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/cu-ochii-pe-cuba-lui-donald-trump-ii-place-sa-inceapa-noul-an-cu-o-miscare-spectaculoasa-va-apasa-pe-tragaci-4095919",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNCUyRjA4JTJGMjY3NzQ2M18yNjc3/NDYzX0dldHR5SW1hZ2VzLTIyNTY1NDMz/NDYuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9YmU4YjFjNGNmNjdmYjg5MTk1Zjc3MmM3OGExOGZhY2M=.thumb.jpg",
-    "data": "2026-12-27T10:02:15Z"
-  },
-  {
-    "titlu": "Sistemul electronic al Parlamentului depinde de un furnizor extern",
-    "rezumat": "Un raport al Curții de Conturi arată că platforma digitală a Parlamentului depinde de un furnizor străin. Sistemul, evaluat la milioane de lei, a fost implementat anterior cu sprijin internațional.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/capcana-digitalizarii-parlamentului-un-sistem-de-67-milioane-de-lei-dependent-de-un-furnizor-strain",
-    "imagine": "https://bani.md/wp-content/uploads/2025/05/Parlament.jpg",
-    "data": "2026-12-27T10:02:15Z"
-  },
-  {
-    "titlu": "Imagini video cu momentul exploziei dronei căzute la Briceni",
-    "rezumat": "O cameră video a surprins momentul în care o dronă a explodat pe un teren agricol din satul Mihăileni, raionul Briceni. Deflagrația s-a produs la o distanță de 250 de metri față de cea mai apropiată locuință.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/d15dfc9a65ad2948/video-momentul-exploziei-dronei-de-la-briceni-surprins-in-imagini-exclusive-a-cazut-la-250-de-metri-de-o-gospodarie.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261227111244/a4649a15-2ae6-4088-a155-07fb95404337.jpg",
-    "data": "2026-12-27T09:52:10Z"
-  },
-  {
-    "titlu": "Dronă prăbușită în Republica Moldova și avioane F-16 ridicate în Vrancea",
-    "rezumat": "O dronă s-a prăbușit și a explodat pe un teren agricol din Republica Moldova, în apropierea unei localități. În același context, două avioane F-16 au fost ridicate de la sol în județul Vrancea.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/eveniment/o-drona-sa-prabusit-la-250-de-metri-de-case-in-republica-moldova-doua-f16-ridicate-de-la-sol-in-vrancea-676872.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F27%2F676872%2Ffragment-al-dronei-prabusite-in-apropiere-de-gospodariile-din-48739906.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-27T09:52:10Z"
-  },
-  {
-    "titlu": "Riscurile legate de inteligența artificială îngrijorează NATO",
-    "rezumat": "Organizația Tratatului Atlanticului de Nord analizează cu îngrijorare riscurile majore asociate utilizării inteligenței artificiale. Estimările indică provocări importante în acest domeniu pentru perioada următoare.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/avertismentele-din-2026-riscurile-ia-ingrijoreaza-inclusiv-nato",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x675x2/large/6b30d66241c0c_inteligenta-artificiala-si-securitate-globala.webp",
-    "data": "2026-12-27T09:52:10Z"
-  },
-  {
-    "titlu": "Armata sârbă a doborât o dronă în apropierea unei fabrici",
-    "rezumat": "Forțele armate din Serbia au interceptat și doborât o dronă necunoscută în apropierea unei fabrici afectate recent de o explozie. Echipele de intervenție efectuează căutări pentru a recupera resturile aparatului.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/externe/incident-grav-de-craciun-armata-sarba-a-doborat-o-drona-necunoscuta-in-apropierea-fabricii-care-a-explodat-pe-12-decembrie-23866113",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8177057-mediafax_foto-abacapress_hepta-1-1-scaled.jpg",
-    "data": "2026-12-27T09:52:10Z"
-  },
-  {
-    "titlu": "Cod galben de ceață densă emis pentru întreg teritoriul Moldovei",
-    "rezumat": "Meteorologii au emis o avertizare de Cod galben din cauza cetții dense care reduce vizibilitatea sub 200 de metri. Avertizarea este valabilă la nivelul întregii țări.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/1ddc1bcd1fd43abb/ceata-pune-stapanire-pe-moldova-cod-galben-cu-vizibilitate-de-200-m-si-mai-putin-emis-de-meteorologi-cand-intra-in-vigoare.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261227111240/3514cfe308bd9cf24cc04dd67bc7f9da07cd944f334bfb57e0b67596b7137752.jpg",
-    "data": "2026-12-27T09:52:10Z"
-  },
-  {
-    "titlu": "OSCE negociază noua conducere rotativă pe o perioadă de patru ani",
-    "rezumat": "Statele membre OSCE analizează o nouă formulă de conducere pentru Norvegia, Azerbaidjan, Austria și Armenia. Decizia finală privind această structură urmează să fie adoptată.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/27/osce-reaches-deal-for-future-chairmanship-after-diplomatic-deadlock",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/95/22/1200x675_cmsv2_4196e77f-207e-5e17-baa4-42ac42b6b284-10049522.jpg",
-    "data": "2026-12-27T09:52:10Z"
-  },
-  {
-    "titlu": "Proiect AUR pentru parcări gratuite la supermarketuri pe timp de noapte",
-    "rezumat": "Alianța pentru Unirea Românilor a depus un proiect legislativ care prevede deschiderea gratuită a parcărilor comerciale mari pe timpul nopții. Măsura vine în sprijinul locatarilor din zonele adiacente marilor magazine.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/proiect-de-lege-prin-care-parcarile-supermarketurilor-si-ale-centrelor-comerciale-sa-poata-fi-folosite-gratuit-pe-timpul-noptii-depus-de-aur-1922404527562026121123092384",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23092384/1/poza-sigla-aur.jpg?width=640",
-    "data": "2026-12-27T09:52:10Z"
-  },
-  {
-    "titlu": "Nave cu GNL rusesc se grăbesc spre UE înainte de interdicție",
-    "rezumat": "Transporturile de gaz natural lichefiat din Rusia încearcă să ajungă în Uniunea Europeană până la finalul anului. Începând cu 1 ianuarie, blocul comunitar va sista complet importurile acestor resurse.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/gazele-lichefiate-rusesti-se-grabesc-sa-ajunga-in-ue-inainte-de-intrarea-in-vigoare-a-interdictiei-de-import_1008456.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/04/rusia-port-primorsk-gnl-lng-54567.jpeg",
-    "data": "2026-12-27T09:52:10Z"
   }
 ]
