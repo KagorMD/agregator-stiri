@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Trafic blocat pe DN 2D din cauza unui copac căzut",
+    "rezumat": "Circulația rutieră pe DN 2D, între Focșani și Târgu Secuiesc, este oprită temporar după ce un copac a căzut pe carosabil. Incidentul nu s-a soldat cu victime sau pagube materiale.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/covasna-trafic-blocat-pe-dn-2d-focsani-targu-secuiesc-dupa-ce-un-copac-a-cazut-pe-carosabil-circulatia-ar-urma-sa-fie-reluata-dupa-ora-9-00-1922402428142026120823094247",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23094247/1/politia-noua.jpg?width=640",
+    "data": "2026-12-28T06:32:35Z"
+  },
+  {
+    "titlu": "Dispozitiv inedit disponibil în magazinele Lidl din România",
+    "rezumat": "Lidl a adus la raft o foarfecă electrică Parkside cu acumulator de 12V, destinată tăierii țevilor. Noul produs este comercializat la prețul de 299 de lei.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/oferte-din-magazine/unealta-neobisnuita-cu-baterie-la-lidl-foarfeca-electrica-de-taiat-tevi-19292092",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/dispozitiv-taiat-tevi-acumulator-parkside.jpg",
+    "data": "2026-12-28T06:32:35Z"
+  },
+  {
+    "titlu": "Misiune contracronometru pentru salvarea unor persoane dintr-un incendiu",
+    "rezumat": "Pompierii intervin în județul Mureș pentru căutarea unei femei și a trei copii mici, după ce locuința acestora a fost cuprinsă de flăcări. O fetiță a reușit să iasă din casă împreună cu mama ei.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/o-femeie-si-trei-copii-mici-au-ramas-blocati-in-casa-cuprinsa-de-flacari-mama-copiilor-a-reusit-sa-iasa-cu-o-fetita.html",
+    "imagine": "https://stirileprotv.ro/img/2025/08/17/210000/62568014.jpg?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-28T06:32:35Z"
+  },
+  {
+    "titlu": "Zeci de cetățeni străini oprite la frontiera Republicii Moldova",
+    "rezumat": "Poliția de Frontieră a interzis intrarea în țară pentru 22 de cetățeni străini în ultimele 24 de ore. În aceeași perioadă, s-au înregistrat peste 71.000 de traversări ale frontierei.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/stop-la-frontiera-22-de-cetateni-straini-au-primit-interdictie-de-intrare-in-r-moldova",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798438382585-rwwd51isae.jpg",
+    "data": "2026-12-28T06:32:35Z"
+  },
+  {
+    "titlu": "Un nou incendiu a izbucnit la o terasă din Mamaia",
+    "rezumat": "Un beach bar din stațiunea Mamaia a fost distrus de flăcări, la doar o săptămână după un incident similar. Proprietarii susțin că localul nu era racordat la rețeaua electrică.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/un-beach-bar-din-mamaia-a-ars-pentru-a-doua-oara-in-jumatate-de-an-nu-era-curent-nu-era-absolut-nimic-676923.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/28/t9TKTqOF2WE_3O.jpg",
+    "data": "2026-12-28T06:32:35Z"
+  },
+  {
+    "titlu": "Poziția lui Donald Trump privind legea exportului de cipuri",
+    "rezumat": "Președintele american a declarat că nu va semna proiectul de lege privind restricționarea exporturilor de cipuri AI. Cu toate acestea, el a precizat că va permite intrarea actului normativ în vigoare.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/trump-spune-ca-nu-va-semna-legea-privind-restrictionarea-exporturilor-de-cipuri-dar-o-va-lasa-sa-intre-in-vigoare-4096883",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIxJTJGMzEzNzY2OF8zMTM3/NjY4X2RvbmFsZC10cnVtcC1wcm9maW1l/ZGlhLTEtMS5qcGcmdz0xMjAwJmg9NjMw/JnpjPTEmaGFzaD00MzJlODJiZTlhMDg1ZjhlMGMwMDM0YWVmYzliNjBmNw==.thumb.jpg",
+    "data": "2026-12-28T06:32:35Z"
+  },
+  {
     "titlu": "Olimpiu Moruțan, dorit în străinătate după un an la Rapid",
     "rezumat": "Mijlocașul Olimpiu Moruțan ar putea pleca de la Rapid București. Un club a înaintat o ofertă de două milioane de euro pentru transferul său.",
     "sursa": "Sport.ro",
@@ -6243,60 +6297,6 @@
     "regiune": "MD",
     "link": "https://www.jurnal.md/ro/news/5eebb9f5145a19c8/fragmente-de-drona-depistate-la-briceni-dupa-o-explozie-si-un-incendiu-armata-a-raportat-doua-survoluri-neautorizate.html",
     "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261227091224/af23e92e-dd18-427c-9072-ee4572c61800.jpg",
-    "data": "2026-12-27T07:32:28Z"
-  },
-  {
-    "titlu": "Secțiile de votare s-au deschis pentru alegerile prezidențiale din Serbia",
-    "rezumat": "Aproape 6,4 milioane de alegători sârbi sunt chemați duminică la urne pentru a-și alege noul președinte. În cursa electorală pentru această funcție s-au înscris trei candidați.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/alegeri-in-serbia-sarbii-isi-aleg-noul-presedinte_1008419.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/alegeri-serbia.png",
-    "data": "2026-12-27T07:32:28Z"
-  },
-  {
-    "titlu": "O dronă a căzut și a explodat aproape de o locuință din Briceni",
-    "rezumat": "O explozie puternică a avut loc pe un teren agricol din apropierea satului Mihăileni, lăsând în urmă un crater de cinci metri. Poliția a confirmat prăbușirea unei drone în contextul atacurilor recente din Ucraina.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93591/explozie-si-incendiu-la-250-de-metri-de-o-gospodarie-din-raionul-briceni-politia-confirma-caderea-unei-drone",
-    "imagine": "https://storage.moldova1.md/images/c1f0a8d1-ef53-4a51-b64f-8f5ee914eea5.jpg",
-    "data": "2026-12-27T07:32:28Z"
-  },
-  {
-    "titlu": "Horoscopul zilei: Provocări importante și decizii financiare pentru nativi",
-    "rezumat": "Astăzi este o zi în care mulți nativi trebuie să își rezolve urgent restanțele și să cântărească bine fiecare decizie. Contextul astrologic favorizează clarificarea unor situații amânate.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/2a27d6468fd8ea66/sagetatorii-isi-descopera-forta-interioara-iar-capricornii-dau-lovitura-in-afaceri-afla-ce-ti-rezerva-ziua-de-astazi.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261226221244/96b3c55ac357bc63d2e956bcba0082617eba7f4bc0e6d3219ff31936569f9342.png",
-    "data": "2026-12-27T07:32:28Z"
-  },
-  {
-    "titlu": "Avioane F-16 ridicate de la Fetești în urma unei alerte radar",
-    "rezumat": "Două aeronave F-16 ale Forțelor Aeriene Turce, aflate în misiune de poliție aeriană în România, au decolat în urgență de la Baza Fetești. Avioanele au zburat cu viteză supersonică deasupra zonei Focșani.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/eveniment/alerta-radar-langa-romania-avioane-f-16-au-zburat-cu-viteza-supersonica-deasupra-focsaniului",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2025/03/F16-Falcon-escadrila-avioane-vanatoare-mapn-foto-Facebook-MApN.jpg",
-    "data": "2026-12-27T07:32:28Z"
-  },
-  {
-    "titlu": "Amazon pierde teren în cursa internetului prin satelit în fața Starlink",
-    "rezumat": "Piața serviciilor de internet prin satelit devine tot mai competitivă, compania Amazon întâmpinând dificultăți majore. Gigantul american pierde teren considerabil în fața concurentului său principal, Starlink.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/internet/cursa-de-furnizare-a-serviciilor-de-internet-prin-satelit-amazon-pierde-tot-mai-mult-teren-in-fata-starlink-19292050",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/07/Amazon-Leo.jpg",
-    "data": "2026-12-27T07:32:28Z"
-  },
-  {
-    "titlu": "Cele mai spectaculoase jocuri video din 2026 optimizate cu tehnologia NVIDIA",
-    "rezumat": "Tehnologia DLSS 4.5 aduce îmbunătățiri majore pentru cele mai recente și solicitante titluri lansate în 2026. Noile plăci grafice din seria 50 de la NVIDIA oferă o experiență vizuală superioară.",
-    "sursa": "Zona IT",
-    "regiune": "RO",
-    "link": "https://zonait.ro/cele-mai-bune-jocuri-din-2026-powered-by-dlss-si-seria-50-de-la-nvidia",
-    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/image-10.png",
     "data": "2026-12-27T07:32:28Z"
   }
 ]
