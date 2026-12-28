@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Bogdan Lobonț și Cristian Pulhac, invitați la emisiunea VoyoSport Live",
+    "rezumat": "Foștii fotbaliști Bogdan Lobonț și Cristian Pulhac sunt invitații emisiunii VoyoSport Live. Producția este difuzată zilnic, de luni până vineri, pe platforma VOYO.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-intern/bogdan-lobont-si-cristian-pulhac-azi-la-voyosport-live-pe-voyo-sport-1.html",
+    "imagine": "https://www.sport.ro/img/2026/08/23/095743/bogdan-lobont.jpg?fm=jpg&q=80&fit=crop&crop=1452%2C816%2C0%2C0&w=1280",
+    "data": "2026-12-28T14:32:38Z"
+  },
+  {
+    "titlu": "Consumul de carne de vită în Argentina, la un minim istoric",
+    "rezumat": "Argentina se confruntă cu o scădere drastică a consumului de carne de vită, marcând un nivel minim pentru acest secol. Cauza principală este scăderea puterii de cumpărare, care a forțat populația să se orienteze către alimente mai accesibile.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/argentienii-nu-si-mai-permit-sa-cumpere-carne-de-vita-consumul-a-scazut-drmatic-pana-la-minimul-din-acest-secol_1008775.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Vacas_Liniers_-_6053.jpg",
+    "data": "2026-12-28T14:32:38Z"
+  },
+  {
+    "titlu": "Accident grav în Piața Unirii: Două femei lovite pe trecerea de pietoni",
+    "rezumat": "Două femei au fost spulberate pe o trecere de pietoni din Piața Unirii, incident surprins de camerele de supraveghere. Anchetatorii investighează acum dacă șoferul a acționat cu intenție.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/doua-femei-spulberate-pe-trecerea-de-pietoni-din-piata-unirii-imagini-21101020",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/accident-jpg.jpeg",
+    "data": "2026-12-28T14:32:38Z"
+  },
+  {
+    "titlu": "SUA au lansat atacuri asupra unor obiective militare din Cuba",
+    "rezumat": "Donald Trump a confirmat un atac de precizie american asupra facilităților militare și navale din Havana. În replică, președintele cubanez Díaz-Canel a declarat că forțele armate sunt pregătite de luptă.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/stirile-zilei/statele-unite-au-atacat-cuba-trump-nu-cedeaza-dupa-ce-rusia-si-china-au-condamnat-loviturile-ar-putea-urma-si-altele-riposta-presedintelui-diaz-canel-fortele-armate-sun-23866387",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/hepta_9229691-scaled.jpg",
+    "data": "2026-12-28T14:32:38Z"
+  },
+  {
+    "titlu": "România interzice software-ul rusesc pentru instituțiile publice până în 2035",
+    "rezumat": "Statul român a prelungit interdicția privind utilizarea softurilor controlate de Rusia până în 2035. Măsura vizează reducerea riscurilor de securitate cibernetică în sectorul public și privat.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/romania-prelungeste-pana-in-2035-interdictia-pentru-software-ul-rusesc-ce-programe-nu-mai-pot-fi-folosite-de-institutiile-publice-si-de-anumite-firme",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/software-rusesc-romania-lege-senat.jpg",
+    "data": "2026-12-28T14:32:38Z"
+  },
+  {
+    "titlu": "O mașină a ars complet în fața unui local din Chișinău",
+    "rezumat": "Un autoturism a fost distrus de un incendiu violent pe strada Bogdan Petriceicu Hașdeu din capitală. Pompierii au intervenit prompt pentru a stinge flăcările care au cuprins vehiculul.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/48e6aec2c2ebb91b/video-o-masina-parcata-in-fata-unui-local-din-capitala-surprinsa-arzand-ca-o-torta-pompierii-la-fata-locului.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261228161224/5a675b04af07ea04ae006444a30934b0b3d820a5c67550fa13ad6478ab27d77c.jpg",
+    "data": "2026-12-28T14:32:38Z"
+  },
+  {
+    "titlu": "Amenzi de 9.000 de lei pentru pescuit ilegal pe Nistru",
+    "rezumat": "Inspectorii de mediu au sancționat 15 pescari surprinși în neregulă pe lacul Dubăsari și fluviul Nistru. În timpul controalelor au fost confiscate numeroase plase și unelte de pescuit interzise.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/incalcari-la-pescuit-sanctionate-cu-amenzi-de-9-000-de-lei-unde-au-avut-loc-controalele",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/pescari.jpg",
+    "data": "2026-12-28T14:32:38Z"
+  },
+  {
+    "titlu": "ANRE analizează impactul prosumatorilor asupra tarifelor de distribuție",
+    "rezumat": "Un studiu ANRE avertizează că extinderea energiei fotovoltaice pentru autoconsum ar putea reduce veniturile necesare pentru întreținerea rețelelor electrice. Instituția evaluează un deficit estimat la 268 de milioane de lei.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/curent-de-la-soare-dar-cine-plateste-reteaua-anre-pune-pe-masa-o-dilema-de-268-milioane-de-lei",
+    "imagine": "https://bani.md/wp-content/uploads/2022/09/panouri-fotovoltaice-electricitate.jpg",
+    "data": "2026-12-28T14:32:38Z"
+  },
+  {
     "titlu": "Cel mai mic obiect din Univers ar putea fi o gaură neagră",
     "rezumat": "Deși definirea unui obiect în univers este complexă, specialiștii sugerează că cea mai mică structură posibilă ar putea fi, cel mai probabil, o gaură neagră.",
     "sursa": "New Scientist",
@@ -6226,77 +6298,5 @@
     "link": "https://www.jurnal.md/ro/news/ec114a6e4dd0a928/doi-pensionari-din-cruzesti-si-au-schimbat-masina-de-spalat-cu-ajutorul-ecovoucher-aparatul-vechi-avea-peste-20-de-ani.html",
     "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261226171228/66a31c95-c778-4591-9c93-86e4da9351e0.png",
     "data": "2026-12-27T19:12:50Z"
-  },
-  {
-    "titlu": "Lucrările la Centura Sighișoara au ajuns la un stadiu de 19%",
-    "rezumat": "Asociația Pro Infrastructură avertizează că șantierul Centurii Sighișoara avansează foarte lent, ajungând la doar 19% din totalul lucrărilor. Specialiștii estimează că noua șosea nu va putea fi deschisă circulației mai devreme de luna octombrie 2028.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/foto-centura-sighisoara-a-ajuns-la-doar-19-din-lucrari-inaugurarea-ar-putea-avea-loc-cel-mai-devreme-in-octombrie-2028_1008530.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/centura-sighisoara3.jpeg",
-    "data": "2026-12-27T19:12:50Z"
-  },
-  {
-    "titlu": "Accident rutier cu patru persoane implicate pe DN 7, în județul Sibiu",
-    "rezumat": "Două autoturisme au fost colțite într-un accident produs duminică seară pe DN 7, în județul Sibiu. Mai multe echipaje de poliție și ambulanțe s-au deplasat de urgență la fața locului pentru a acorda îngrijiri celor patru persoane implicate.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/eveniment/accident-pe-dn-7-in-judetul-sibiu-patru-persoane-sunt-implicate-1922405127002026122023093566",
-    "imagine": "https://i0.1616.ro/media/2/2701/33631/23093566/1/335490385-1213689449289726-159593402081784026-n.jpg?width=640",
-    "data": "2026-12-27T19:12:50Z"
-  },
-  {
-    "titlu": "Două străzi din Ialoveni, modernizate prin programul „Europa este aproape”",
-    "rezumat": "Orașul Ialoveni a modernizat două artere rutiere importante prin intermediul unui program guvernamental, una dintre ele primind numele compozitorului Eugen Doga. Noile drumuri asfaltate îmbunătățesc considerabil legătura între mai multe sectoare ale localității.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93644/din-glod-si-baltoace-pe-drumuri-moderne-doua-strazi-din-ialoveni-reabilitate",
-    "imagine": "https://storage.moldova1.md/images/9915001e-d138-4320-bc2c-dec1b9f1fc5a.jpg",
-    "data": "2026-12-27T19:12:50Z"
-  },
-  {
-    "titlu": "Explozibili din al Doilea Război Mondial descoperiți în Polonia",
-    "rezumat": "Mai multe obuze și materiale explozibile din al Doilea Război Mondial, cântărind până la o tonă, au fost găsit în garajele din orașul Toruń din nordul Poloniei. Descoperirea a impus evacuarea de urgență a peste 50 de rezidenți, în urma unui incident fatal.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/27/wwii-explosives-found-in-torun-poland-nearly-one-tonne-discovered-residents-evacuated",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/97/76/1200x675_cmsv2_f2dafca2-c58c-5881-91a6-7db71dd9ed18-10049776.jpg",
-    "data": "2026-12-27T19:12:50Z"
-  },
-  {
-    "titlu": "Portarul Alisson a ieșit în apărarea coechipierului său de la Liverpool",
-    "rezumat": "Fotbalistul Alisson a făcut declarații publice pentru a-și susține colegul de echipă, Alexander Isak, care trece printr-o perioadă dificilă din punct de vedere al eficacității pe teren. Portarul a comentat situația actuală din cadrul lotului condus de Liverpool.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/anglia/problema-de-la-liverpool-l-a-facut-pe-alisson-sa-intervina-public-nu-se-intampla-ceea-ce-ne-doream-noi.html",
-    "imagine": "https://www.sport.ro/img/2026/05/23/150352/gettyimages-2266755140-alisson-becker.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C576%2C0%2C43&w=1280",
-    "data": "2026-12-27T19:12:50Z"
-  },
-  {
-    "titlu": "Dronă cu propulsie reactivă, depistată în spațiul aerian al Republicii Moldova",
-    "rezumat": "Ministerul Apărării de la Chișinău a anunțat că o dronă a pătruns neautorizat dinspre Ucraina. Acesta este al patrulea incident aerian înregistrat într-o singură zi.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/moldova/patru-incalcari-ale-spatiului-aerian-al-republicii-moldova-intr-o-singura-zi-o-drona-cu-propulsie-reactiva-a-patruns-dinspre-ucraina-4096613",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwNyUyRjIxJTJGMjMxMTEwMl8yMzEx/MTAyX1N0ZWFnLVJlcHVibGljYS1Nb2xk/b3ZhLmpwZyZ3PTEyMDAmaD02MzAmemM9/MSZoYXNoPTE5OGU5OTc0NDM4M2Y3MTI4NDQ3YTE1NDljYzg4MzU3.thumb.jpg",
-    "data": "2026-12-27T19:02:36Z"
-  },
-  {
-    "titlu": "Elon Musk oferă acțiuni SpaceX gratuit pentru copiii din SUA",
-    "rezumat": "SpaceX va transfera câte două acțiuni fiecărui copil american cu un cont de investiții activ. Măsura vine după o primă distribuire efectuată săptămâna trecută.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/elon-musk-extinde-programul-de-distribuire-gratuita-de-actiuni-spacex-copiilor-americani-1922405327002026122023093568",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23093568/1/donald-trump-elon-musk-medalia-nationala-a-stiintei-afp.jpg?width=640",
-    "data": "2026-12-27T19:02:36Z"
-  },
-  {
-    "titlu": "O nouă alertă aeriană în Republica Moldova din cauza unei drone",
-    "rezumat": "O dronă cu propulsie reactivă a survolat neautorizat spațiul aerian moldovenesc duminică seară. Centrul Operații Aeriene a consemnat incidentul la ora 19:28.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/o-noua-drona-a-survolat-neautorizat-spatiul-aerian-al-r-moldova",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798395580569-8o8bjdb294k.jpg",
-    "data": "2026-12-27T19:02:36Z"
   }
 ]
