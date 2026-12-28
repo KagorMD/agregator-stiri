@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Sistemul educațional pregătește elevii pentru o lume dispărută",
+    "rezumat": "Sistemul de învățământ riscă să aplice modele depășite. Copiii sunt pregătiți pentru o realitate care s-ar putea să nu mai existe peste două decenii.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/educatie/scoala-ii-pregateste-pe-copii-pentru-o-lume-care-s-ar-putea-sa-nu-mai-existe-avertismentul-unui-specialist-in-neurostiinte-4096697",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjI5JTJGMzAzNjMzNF8zMDM2/MzM0X0NhbmQtc2UtaW50b3JjLWVsZXZp/aS1sYS1zY29hbGFfLUdldHR5LUltYWdl/cy5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1iNDEzN2VkNTJmZmQzOGUxMWJiNzVmNTlmNDg0MjE3Mw==.thumb.jpg",
+    "data": "2026-12-28T05:12:39Z"
+  },
+  {
+    "titlu": "Atacuri aeriene israeliene în estul Libanului",
+    "rezumat": "Israelul a lansat un nou val de bombardamente în regiunea Bekaa. Atacurile vin ca replică după uciderea unui lider militar Hezbollah.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/israelul-a-lansat-un-val-de-atacuri-in-estul-libanului-dupa-uciderea-unui-lider-m",
+    "imagine": "https://www.datocms-assets.com/43475/1798393531-ap26361474074449.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-28T05:12:39Z"
+  },
+  {
+    "titlu": "Explozii în sudul Beirutului atribuite unui accident",
+    "rezumat": "Gruparea Hezbollah a catalogat exploziile recente drept un accident industrial. Incidentul a avut loc în sudul capitalei libaneze.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/hezbollah-invoca-un-accident-industrial-dupa-exploziile-din-sudul-beirutului",
+    "imagine": "https://www.ziarulnational.md/getimages/900x1200x2/large/6b31e17009e97_beirut-noapte-fum.webp",
+    "data": "2026-12-28T05:12:39Z"
+  },
+  {
+    "titlu": "Capturarea momentului pe ecran în detrimentul trăirii",
+    "rezumat": "Petrecerile de Revelion sunt dominate de camerele de filmat. Oamenii aleg să imortalizeze evenimentul în loc să se bucure de el.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/tehnologia-care-ne-fura-revelionul-de-ce-am-ajuns-sa-filmam-petrecerea-in-loc-sa-ne-bucuram-de-ea",
+    "imagine": "https://playtech.ro/wp-content/uploads/2025/12/profimedia-0746146974.jpg",
+    "data": "2026-12-28T05:12:39Z"
+  },
+  {
+    "titlu": "Prognoză meteo: Vreme blândă, ceață și ploi slabe",
+    "rezumat": "Republica Moldova are parte de o iarnă blândă la începutul săptămânii. Meteorologii anunță ceață densă dimineața și ploi slabe izolate.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/737df58297dfea1a/vreme-de-iarna-blanda-meteorologii-anunta-ceata-si-ploi-slabe-astazi.html",
+    "imagine": "https://media.unimedia.info/unimedia/20230724200740/bdfcf471ce02e85350b96f1700c130430be4ef10d0ef427fb5052bc7d6f19201.jpg",
+    "data": "2026-12-28T05:12:39Z"
+  },
+  {
+    "titlu": "Donald Trump numește Rezerva Federală inamicul public numărul unu",
+    "rezumat": "Donald Trump susține că Fed-ul este cel mai periculos inamic al Americii. El consideră banca centrală mai amenințătoare decât Rusia sau China.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/rezerva-federala-un-inamic-mai-rau-pentru-america-decat-rusia-sau-china-spune-donald-trump_1008543.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/09/Federal_Reserve.jpg",
+    "data": "2026-12-28T05:12:39Z"
+  },
+  {
+    "titlu": "Retragerea lui Messi și Ronaldo din echipele naționale",
+    "rezumat": "Cei doi fotbaliști au pus capăt carierei la națională. Decizia marchează sfârșitul unei ere glorioase în fotbalul mondial.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/retrospectiva-sfarsitul-unei-ere-lionel-messi-si-cristiano-ronaldo-s-au-retras-din-echipele-nationale-1922400028002026120723086029",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23086029/1/twitter.jpg?width=640",
+    "data": "2026-12-28T05:12:39Z"
+  },
+  {
+    "titlu": "Cursul valutar oficial stabilit de Banca Națională a Moldovei",
+    "rezumat": "Un euro este cotat la 20,07 lei, iar dolarul american la 18,77 lei. Leul românesc a ajuns la valoarea de 3,75 lei.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/curs-valutar-28-decembrie-2026-cat-valoreaza-un-euro-si-un-dolar",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/06/euro.jpg",
+    "data": "2026-12-28T05:12:39Z"
+  },
+  {
     "titlu": "Creștere record a exporturilor navale în Republica Moldova",
     "rezumat": "Republica Moldova a înregistrat o creștere de 50% a exporturilor pe cale navală în 2026. Cu toate acestea, 90% din volumul transportat este reprezentat de materii prime agricole.",
     "sursa": "Mold-Street",
@@ -6226,77 +6298,5 @@
     "link": "https://www.digi24.ro/stiri/externe/comandantul-militar-al-hezbollah-mohammed-ali-sharf-cunoscut-drept-abu-issa-a-fost-ucis-de-armata-israeliana-4095865",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI3JTJGMzE0Mzk2OF8zMTQz/OTY4X2FidS1pc3NhLmpwZyZ3PTEyMDAm/aD02MzAmemM9MSZoYXNoPTFmNzUxZThmYjVlYzc1NTZlOTk1Y2IzMmQyOTU0MmE3.thumb.jpg",
     "data": "2026-12-27T06:22:32Z"
-  },
-  {
-    "titlu": "Cinci modalități ecologice de reciclare a bradului de Crăciun",
-    "rezumat": "Brazii uzați pot fi refolosiți pentru refacerea dunelor de nisip, ca hrană pentru animale sau chiar testați drept materiale de construcții.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/27/millions-of-christmas-trees-will-end-up-in-landfill-this-year-heres-what-to-do-with-them-i",
-    "imagine": "https://images.euronews.com/articles/stories/09/59/95/85/1200x675_cmsv2_252d1131-8182-5d9a-b223-54d20b6815a5-9599585.jpg",
-    "data": "2026-12-27T06:22:32Z"
-  },
-  {
-    "titlu": "Andrei Burcă își schimbă echipa în perioada de iarnă",
-    "rezumat": "Fundașul în vârstă de 33 de ani va evolua la o altă echipă, după expirarea înțelegerii contractuale cu formația Yunnan Yukun.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/stranieri/ce-surpriza-i-au-anuntat-transferul-lui-andrei-burca-in-toiul-noptii.html",
-    "imagine": "https://www.sport.ro/img/2026/12/27/060926/andrei-burca-2.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C576%2C0%2C64&w=1280",
-    "data": "2026-12-27T06:22:32Z"
-  },
-  {
-    "titlu": "Cele mai importante evenimente din turismul mondial în 2026",
-    "rezumat": "O trecere în revistă a principalelor știri și momente care au marcat industria globală a călătoriilor și a turismului în ultimele 12 luni.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/27/icymi-from-the-entryexit-system-to-the-iran-war-these-are-the-biggest-stories-in-travel-fr",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/34/07/1200x675_cmsv2_b5bc4002-34d0-5215-abb1-c3dc8529773a-10043407.jpg",
-    "data": "2026-12-27T06:22:32Z"
-  },
-  {
-    "titlu": "Mașină suspendată deasupra prăpastiei după surparea unui drum în Bacău",
-    "rezumat": "Un șofer a scăpat ca prin minune după ce o porțiune din Drumul Național 12B s-a surpat. Autoturismul a rămas suspendat deasupra unei prăpastii adânci.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/eveniment/un-sofer-a-ramas-cu-masina-suspendata-deasupra-prapastiei-dupa-ce-un-drum-national-din-bacau-sa-surpat-676856.html",
-    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/27/qfWQPAkaYD9_3O.jpg",
-    "data": "2026-12-27T06:12:12Z"
-  },
-  {
-    "titlu": "Riscurile și costurile ascunse ale amânării vizitei la veterinar",
-    "rezumat": "Proprietarii de animale amână adesea consultul medical din cauza semnelor minore. Această întârziere poate duce însă la costuri mult mai mari ulterior.",
-    "sursa": "Start-up.ro",
-    "regiune": "RO",
-    "link": "https://start-up.ro/cat-te-poate-costa-amanarea-preventiei",
-    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/6/39603/image-39603-760x400-00-65.jpg?v=1798351552",
-    "data": "2026-12-27T06:12:12Z"
-  },
-  {
-    "titlu": "Comandantul militar al Hezbollah, ucis într-un atac israelian lângă Beirut",
-    "rezumat": "Gruparea Hezbollah a confirmat moartea comandantului Abu Issa în urma unui atac aerian israelian în sudul Beirutului. Este prima acțiune de acest gen sub noul executiv din Israel.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/eveniment/israelul-l-a-ucis-pe-comandantul-militar-al-hezbollah-primul-atac-de-acest-fel-de-la-schimbarea-guvernului-israelian",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/04/Liban-Beirut-31-martie-hepta_8779333-scaled.jpg",
-    "data": "2026-12-27T06:12:12Z"
-  },
-  {
-    "titlu": "De ce războiul din Ucraina nu se va decide doar pe front",
-    "rezumat": "Liderul de la Kremlin întâmpină dificultăți majore, însă sprijinul extern îi prelungește rezistența. Experții avertizau că soluția nu depinde exclusiv de confruntările militare.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/russia-putin-ukraine-war-ceasefire-b3107773.html",
-    "imagine": "https://static.independent.co.uk/2026/12/23/17/download..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-27T06:12:12Z"
-  },
-  {
-    "titlu": "PressOne denunță presiuni din partea poliției în investigația Ion Duvac",
-    "rezumat": "Redacția PressOne a primit o solicitare oficială din partea Poliției Sectorului 5 care vizează activitatea unei jurnaliste. Instituția este acuzată de exercitarea unor presiuni nejustificate.",
-    "sursa": "Context.ro",
-    "regiune": "RO",
-    "link": "https://context.ro/redactia-pressone-acuza-presiuni-din-partea-politiei-in-cazul-ion-duvac",
-    "imagine": "https://context.ro/wp-content/uploads/2026/12/https2F2Fimages.webp",
-    "data": "2026-12-27T06:12:12Z"
   }
 ]
