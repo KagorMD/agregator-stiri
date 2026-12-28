@@ -1,5 +1,122 @@
 [
   {
+    "titlu": "Forțele Aeriene Italiene retrag avioanele Tornado ECR din serviciu",
+    "rezumat": "După aproape 45 de ani de utilizare, avioanele Tornado ECR sunt scoase din uz în Italia. Misiunile acestora vor fi preluate de noile aparate F-35.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/28/italian-air-force-retires-tornado-ecr-as-the-f-35-inherits-its-missions",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/01/77/1200x675_cmsv2_2f5bf905-bdcd-5878-99f4-7dadfc1bf7b6-10050177.jpg",
+    "data": "2026-12-28T10:22:37Z"
+  },
+  {
+    "titlu": "Puțini turiști români se află în prezent în Cuba",
+    "rezumat": "ANAT anunță că numărul turiștilor români din Cuba este foarte mic. În prezent, nu există zboruri charter directe către această destinație.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/cati-romani-se-afla-in-cuba-dupa-atacul-sua-2582184.html",
+    "imagine": "https://cdn.adh.reperio.news/image-c/c811b7ab-ced6-4708-954b-0011abd426a6/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-28T10:22:37Z"
+  },
+  {
+    "titlu": "Prețurile carburanților cresc în Republica Moldova pe 29 decembrie",
+    "rezumat": "Agenția Națională pentru Reglementare în Energetică a anunțat scumpiri pentru benzină și motorină. Noile tarife intră în vigoare pe data de 29 decembrie 2026.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/28/benzina-si-motorina-mai-scumpe-in-moldova-cat-vor-costa-carburantii-pe-29-decembrie-2026/315230",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F03%2F08%2F66aac6f4-ad95-4fc9-8b2d-070c5fb828a5_carburanibenzinmotorin5.webp&width=1200&height=630",
+    "data": "2026-12-28T10:22:37Z"
+  },
+  {
+    "titlu": "Andrei Martin, noul antrenor al echipei Turan Tovuz",
+    "rezumat": "Tehnicianul moldovean Andrei Martin a fost numit oficial antrenor principal al clubului azer Turan Tovuz. Acesta are 52 de ani și a preluat conducerea tehnică a echipei.",
+    "sursa": "Moldfootball",
+    "regiune": "MD",
+    "link": "https://moldfootball.com/ru/news/oficialino-andrei-martin-vozglavil-klub",
+    "imagine": "https://moldfootball.com/upfiles/info_line/8174feb61e93e698ee4ce1dcfdbbc4b664722183.jpg",
+    "data": "2026-12-28T10:22:37Z"
+  },
+  {
+    "titlu": "Politica de imigrare blochează revitalizarea industriei stridiilor în Texas",
+    "rezumat": "Eforturile activistei Diane Wilson de a resuscita industria locală a stridiilor cu 20 de milioane de dolari sunt îngreunate. Măsurile drastice împotriva imigrației afectează forța de muncă necesară proiectului.",
+    "sursa": "Inside Climate News",
+    "regiune": "INT",
+    "link": "https://insideclimatenews.org/news/28122026/immigration-crackdown-undermines-a-20-million-bid-to-revive-texas-fishery",
+    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/oysterman-lede.jpg",
+    "data": "2026-12-28T10:22:37Z"
+  },
+  {
+    "titlu": "Efectul invers al creșterii vârstei de pensionare pentru magistrați",
+    "rezumat": "Avertismentele CSM privind un posibil exod al judecătorilor nu s-au confirmat. În schimb, instituțiile înregistrează un grad de ocupare ridicat și un număr minim istoric de pensionări.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/varsta-pensionare-magistrati/crestere-grad-ocupare-instante-csm-2056034",
+    "imagine": "https://s1.ziareromania.ro/?mmid=c22df56aec32013dcb",
+    "data": "2026-12-28T10:22:37Z"
+  },
+  {
+    "titlu": "Șase sateliți radar au fost lansați pentru constelația italiană Iride",
+    "rezumat": "Lansarea a avut loc cu succes din Guyana Franceză. Aceasta este o nouă etapă în dezvoltarea rețelei de sateliți Iride, aflată pe orbita Pământului.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/28/italys-iride-constellation-adds-six-radar-satellites-launched-from-kourou",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/03/95/1200x675_cmsv2_38d64c74-9d91-5ae4-b6b8-4b95e6f31083-10050395.jpg",
+    "data": "2026-12-28T10:22:37Z"
+  },
+  {
+    "titlu": "România la 20 de ani de la aderarea în Uniunea Europeană",
+    "rezumat": "După două decenii în UE, economia României a trecut printr-o transformare profundă. PIB-ul pe cap de locuitor și salariile au crescut semnificativ față de momentul integrării din 2007.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/20-de-ani-de-la-aderarea-romaniei-la-ue-salarii-mai-mari-investitii-in-crestere-si-mai-putini-oameni-expusi-riscului-de-saracie",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798452085845-69uarzsig6x.jpg",
+    "data": "2026-12-28T10:22:37Z"
+  },
+  {
+    "titlu": "Rusia amenință România și Polonia în contextul tensiunilor cu NATO",
+    "rezumat": "Serviciul de Informații Externe al Rusiei a lansat un avertisment la adresa Bucureștiului și Varșoviei. Moscova vorbește despre consecințe negative în cazul implicării directe în conflicte.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/moscova-ameninta-romania-si-polonia-cu-represalii-in-cazul-unui-conflict-direct-cu-nato",
+    "imagine": "https://www.datocms-assets.com/43475/1780082771-betexion-flag-2845376.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-28T10:22:37Z"
+  },
+  {
+    "titlu": "Luxul extravagant al familiei Kardashian de Crăciun",
+    "rezumat": "Familia Kardashian-Jenner a organizat și anul acesta o petrecere fastuoasă. Evenimentul a inclus decoruri tematice scumpe, cafenele private și bijuterii de mare valoare.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/0e4f10829caf18f4/foto-craciunul-familiei-kardashian-la-un-nivel-greu-de-imaginat-corturi-de-catifea-rosie-cafenea-starbucks-privata-si-diamante-de-peste-200-de-carate.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261228121216/fdeb6713dbe3d97701dabab1280b08cc04f53fac3c13dd24316cdebc448c596c.png",
+    "data": "2026-12-28T10:22:37Z"
+  },
+  {
+    "titlu": "Pariul unui boxer cubanez legat de Donald Trump",
+    "rezumat": "Sportivul Gustavo Trujillo promite că își va tatua numele sau chipul lui Donald Trump dacă acesta va reuși eliberarea Cubei. Boxerul și-a anunțat intenția pe rețelele sociale.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/stiri/promisiunea-surprinzatoare-facuta-de-un-cunoscut-boxer-cubanez-inainte-ca-donald-trump-sa-ii-atace-tara.html",
+    "imagine": "https://www.sport.ro/img/2026/11/04/090833/donald-trump-gettyimages-2256103700.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C576%2C0%2C43&w=1280",
+    "data": "2026-12-28T10:22:37Z"
+  },
+  {
+    "titlu": "SUA atacă Cuba; Rusia condamnă ofensiva militară",
+    "rezumat": "Donald Trump a anunțat un atac de precizie american asupra unor ținte militare din Havana. Rusia a reacționat critic, condamnând acțiunea întreprinsă de forțele SUA.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/stirile-zilei/trump-anunta-un-atac-al-sua-asupra-cubei-si-lanseaza-un-avertisment-suntem-pregatiti-rusia-condamna-atacul-23866387",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/hepta_9229691-scaled.jpg",
+    "data": "2026-12-28T10:22:37Z"
+  },
+  {
+    "titlu": "Sute de șoferi sancționați pentru viteză excesivă în weekend",
+    "rezumat": "Poliția a aplicat numeroase amenzi în urma neregulilor din trafic. Peste 750 de șoferi au depășit limita de viteză, iar 42 au fost prinși conducând sub influența alcoolului.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/peste-750-de-soferi-au-depasit-limita-de-viteza-in-weekend-cati-au-fost-prinsi-bauti-la-volan",
+    "imagine": "https://realitatea.md/wp-content/uploads/2021/07/viteza.png",
+    "data": "2026-12-28T10:22:37Z"
+  },
+  {
     "titlu": "Creditul neguvernamental a crescut în noiembrie 2026, arată datele BNR",
     "rezumat": "Soldul creditului neguvernamental a ajuns la aproape 489,7 miliarde de lei în noiembrie 2026. Banca Națională a României a raportat o majorare de 0,4% față de luna anterioară.",
     "sursa": "Economica.net",
@@ -6181,122 +6298,5 @@
     "link": "https://www.digi24.ro/magazin/timp-liber/divertisment/care-sunt-cele-mai-asteptate-concerte-din-2027-artisti-legendari-din-toate-genurile-si-au-confirmat-prezenta-in-romania-4096197",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjE3JTJGMzA3NDMzNF8zMDc0/MzM0X3Byb2ZpbWVkaWEtMTE0OTY3MzY5/OC5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1hYjgyYjgxNTdkM2U2ZTY3YmE1OWUwMTQ1OTljODAyMg==.thumb.jpg",
     "data": "2026-12-27T12:32:35Z"
-  },
-  {
-    "titlu": "Ianis Hagi este aproape de un transfer surpriză în această iarnă",
-    "rezumat": "Fotbalistul român este la un pas să schimbe echipa, aflându-se în ultimele luni de contract cu formația turcă Alanyaspor. Presa străină a catalogat deja mutarea drept una neașteptată.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/franta/presa-din-scotia-a-facut-anuntul-despre-ianis-hagi-transfer-surprinzator.html",
-    "imagine": "https://www.sport.ro/img/2026/09/04/103437/ianis-hagi-deschidere.jpg?fm=jpg&q=80&fit=crop&crop=835%2C469%2C0%2C0&w=1280",
-    "data": "2026-12-27T12:32:35Z"
-  },
-  {
-    "titlu": "Depozitele bancare versus titlurile de stat: unde este mai profitabil să-ți plasezi banii",
-    "rezumat": "Pentru a proteja economiile de inflație, românii au la dispoziție opțiunea de a depune banii la bancă sau de a-i investi în titluri de stat. Analizele financiare arată diferențele de randament dintre cele două variante.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/economic/calcul-cat-castigi-daca-depui-10000-de-lei-la-banca-si-cat-daca-ii-investesti-in-titluri-de-stat-676884.html",
-    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/27/sdOj1plpSRk_3O.jpg",
-    "data": "2026-12-27T12:32:35Z"
-  },
-  {
-    "titlu": "Tânăr reținut la Buzău după ce a furat o boxă sub pretextul colindatului",
-    "rezumat": "Un tânăr de 26 de ani a fost reținut de polițiști după ce ar fi sustras o boxă portabilă evaluată la 1.000 de lei. Acesta ar fi intrat în curtea unei locuințe din Buzău alături de un grup de colindători.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/tanar-retinut-in-buzau-dupa-ce-ar-fi-furat-o-boxa-de-1-000-de-lei-din-curtea-unei-case-sub-pretextul-ca-merge-la-colindat.html",
-    "imagine": "https://stirileprotv.ro/img/2026/09/07/153815/politia-politie.jpg?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-27T12:32:35Z"
-  },
-  {
-    "titlu": "Creștere alarmantă a rănilor la copii cauzate de articole pirotehnice",
-    "rezumat": "Ministrul Sănătății trage un semnal de alarmă privind numărul tot mai mare de copii ajunși la spital cu arsuri și traumatisme severe provocate de petarde și artificii. Oficialul subliniază că aceste răni pot provoca traume pe viață.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/ministrul-sanatatii-numarul-copiilor-ajung-spitale-arsuri-traumatisme-provocate-petarde-artificii-materiale-pirotehnice-crescut-semnificativ-niciun-moment-distractie-merita-viata-schimbata-totdeauna-1922401327302026121423092646",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23092646/1/rogobete.jpg?width=640",
-    "data": "2026-12-27T12:22:23Z"
-  },
-  {
-    "titlu": "Presiuni crescute din partea Moscovei asupra Moldovei, Serbiei și Armeniei",
-    "rezumat": "Republica Moldova, Serbia și Armenia se confruntă cu presiuni tot mai mari din partea Rusiei pe fondul apropierii lor de Occident. Experții avertizează că Moscova lasă din ce în ce mai puțin spațiu de manevră acestor state.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/politic/moldova-serbia-si-armenia-tot-mai-presate-de-moscova-avertismentul-expertilor-despre-riscurile-apropierii-de-occident---2775111.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/27/1798373600-0d3e1079-2408-44c7-876f-4b6c4506e021.webp",
-    "data": "2026-12-27T12:22:23Z"
-  },
-  {
-    "titlu": "Ajutorul pentru energie se dublează începând din ianuarie 2027",
-    "rezumat": "Valoarea tichetului de energie va crește la 100 de lei lunar în perioada ianuarie-martie 2027. Măsura vine în sprijinul categoriilor vulnerabile în sezonul rece.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/tichetul-de-energie-se-dubleaza-de-la-1-ianuarie-2027-cine-poate-primi-100-de-lei-lunar-21100306",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/tichetul-de-energie-se-dubleaza-de-la-1-ianuarie-2027-cine-poate-primi-100-de-lei-lunar2-scaled.jpg",
-    "data": "2026-12-27T12:22:23Z"
-  },
-  {
-    "titlu": "Incendiu la o pensiune din Suceava în perioada sărbătorilor",
-    "rezumat": "Aproape 50 de persoane s-au autoevacuat dintr-o pensiune din județul Suceava, după izbucnirea unui incendiu în bucătăria restaurantului. Intervenția rapidă a prevenit rănirea vreunei persoane.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/suceava/molid-pensiune-incendiu-bucatarie-restaurant-evacuare-2055931",
-    "imagine": "https://s2.ziareromania.ro/?mmid=9112156b2e49055dcd",
-    "data": "2026-12-27T12:22:23Z"
-  },
-  {
-    "titlu": "Casă de cultură din Ialoveni, renovată prin programul Satul European",
-    "rezumat": "Fosta Casă de Cultură din satul Costești a devenit un centru multifuncțional modern, în urma unor investiții de peste 30 de milioane de lei. Clădirea a fost reabilitată complet prin Programul Național „Satul European”.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93575/centrul-multifunctional-socio-cultural-din-costesti-al-60-lea-edificiu-cultural-reabilitat-prin-programul-satul-european-",
-    "imagine": "https://storage.moldova1.md/images/e4ae8764-8f11-4014-952f-724dc1f757a3.jpg",
-    "data": "2026-12-27T12:22:23Z"
-  },
-  {
-    "titlu": "Cum folosește directorul Anthropic inteligența artificială pentru decizii strategice",
-    "rezumat": "Dario Amodei, directorul general al Anthropic, folosește asistentul Claude pentru a-și depăși propriile prejudecăți în luarea deciziilor. Tehnologia îl ajută să observe aspecte pe care le-ar putea rata în mod obișnuit.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/anthropic-ceo-dario-amodei-uses-claude-to-make-company-decisions-2026-12",
-    "imagine": "https://i.insider.com/6b29405c5ca1195eb9666dae?width=1200&format=jpeg",
-    "data": "2026-12-27T12:22:23Z"
-  },
-  {
-    "titlu": "Principalele riscuri și amenințări economice și climatice prognozate pentru 2027",
-    "rezumat": "Experții analizează cele mai mari pericole ale anului 2027, de la spargerea bulei inteligenței artificiale și atacuri cibernetice bancare, până la fenomene meteo extreme. Aceste crize pot avea un impact direct și asupra României.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/fricile-anului-2027-de-la-spargerea-bulei-ai-si-atacurile-cibernetice-care-pot-paraliza-bancile-pana-la-un-el-nino-de-proportii-istorice",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/O-reinterpretare-Skrik-Strigatul-1893-de-Edvard-Munch.jpg",
-    "data": "2026-12-27T12:22:23Z"
-  },
-  {
-    "titlu": "Avioane F-16 ridicate de la sol după un nou incident radar în Tulcea",
-    "rezumat": "Ministerul Apărării a emis un mesaj Ro-Alert în județul Tulcea și a trimis două avioane F-16 în misiune. Măsura a fost luată după detectarea unui contact radar în apropierea graniței, în spațiul aerian ucrainean.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/evenimente/mesaj-ro-alert-in-jduetul-tulcea-doua-f-16-au-decolat-de-la-fetesti-dupa-ce-un-contact-radar-a-fost-detectat-la-nord-est-de-periprava-4096217",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjE1JTJGMzEyOTY0OF8zMTI5/NjQ4X2F2aW9hbmUtZi0xNi1nZXR0eWlt/YWdlcy5qcGcmdz0xMjAwJmg9NjMwJnpj/PTEmaGFzaD00NTI0MGU0YmFhYjAyNDE4MTFjN2JiYTlhYjIyOGY0MQ==.thumb.jpg",
-    "data": "2026-12-27T12:22:23Z"
-  },
-  {
-    "titlu": "Uniunea Europeană pregătește interzicerea cuștilor în zootehnie",
-    "rezumat": "O nouă lege europeană va elimina treptat folosirea cuștilor pentru scroafe și găini, ca răspuns la presiunea publică privind protecția animalelor. De asemenea, practica eutanasierii puilor de sex masculin va fi interzisă.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/economie/agricultura/noi-reguli-in-zootehnie-in-ue-custile-de-fatare-pentru-scroafe-cele-pentru-gaini-si-uciderea-puilor-de-sex-masculin-vor-fi-interzise-4096203",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI3JTJGMzE0NDE4Ml8zMTQ0/MTgyX3Byb2ZpbWVkaWEtMDU3MzI5NTEx/Ny5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD00N2JlYjBjYjYzODRiMzk3NTkyNTZjOWY3MzRkM2YxYg==.thumb.jpg",
-    "data": "2026-12-27T12:12:07Z"
-  },
-  {
-    "titlu": "Garsonieră record de sub 6 metri pătrați în centrul Capitalei",
-    "rezumat": "O cameră minusculă de nici șase metri pătrați, situată lângă Parcul Cișmigiu din București, a fost scoasă la vânzare pentru suma de 12.000 de euro. Prețul pe metru pătrat ajunge astfel la aproximativ 2.024 de euro.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/foto-cea-mai-mica-locuinta-scoasa-la-vanzare-in-centrul-bucurestiului-are-sub-6-mp-si-costa-12-000-de-euro_1008463.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/camera-brezoianu.jpg",
-    "data": "2026-12-27T12:12:07Z"
   }
 ]
