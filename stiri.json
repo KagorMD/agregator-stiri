@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Accident grav la Dubăsari: cinci persoane rănite, printre care un copil",
+    "rezumat": "Un accident rutier produs la periferia orașului Dubăsari s-a soldat cu rănirea a cinci persoane. Printre victime se află un copil de 10 ani și o pensionară, care a fost internată la reanimare.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/accident-violent-la-dubasari-cinci-persoane-ranite-una-dintre-ele-internata-la-reanimare",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/accident-dubasari.jpg",
+    "data": "2026-12-28T14:12:06Z"
+  },
+  {
+    "titlu": "Porumbeii monitorizați digital arată cum se răspândesc alertele despre prădători",
+    "rezumat": "Studiul comportamentului la porumbei sugerează că vigilența față de prădători se transmite rapid în grup prin intermediul privirilor. Atenția și semnalele de alarmă se propagă în rețea ca o contagiune.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834.jpg",
+    "data": "2026-12-28T14:12:06Z"
+  },
+  {
+    "titlu": "Noi dezvăluiri despre ritualurile funerare ale neanderthalienilor",
+    "rezumat": "Un studiu recent indică faptul că neanderthalienii îndepărtau carnea de pe corpurile celor decedați din motive care nu țineau neapărat de canibalism sau hrană. Descoperirea ar putea schimba perspectiva asupra practicii lor funerare.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/teoria-canibalismului-la-neanderthalieni-ar-putea-fi-gresita-21101029",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/silhouette-of-people-working-in-a-rural-field-2026-09-23-06-22-37-utc-scaled.jpg",
+    "data": "2026-12-28T14:12:06Z"
+  },
+  {
+    "titlu": "Ghid pentru școli privind planul de școlarizare 2027-2028",
+    "rezumat": "Instituțiile de învățământ de stat și private trebuie să introducă în platforma SIIIR datele pentru planul de școlarizare 2027-2028. Termenul limită stabilit pentru finalizarea acestui proces este 15 ianuarie 2027.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/ghid-pentru-scoli-proiectul-planului-de-scolarizare-2027-2028-pasii-de-completare-in-siiir-numarul-de-elevi-la-clasa-si-documentele-necesare",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2023/11/dreamstime_s_8266181.jpg",
+    "data": "2026-12-28T14:12:06Z"
+  },
+  {
+    "titlu": "Atacurile cibernetice asupra sistemelor de inteligență artificială au explodat",
+    "rezumat": "Tentativele de acces neautorizat la programele de inteligență artificială au crescut de nouă ori între ianuarie și septembrie 2026. Hackerii vizează sistemele bazate pe IA mai des decât orice altă tehnologie digitală.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/amazon-web-services-atacurile-cibernetice-asupra-sistemelor-de-inteligenta-artificiala-au-crescut-de-noua-ori-in-2026_1008758.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/atac-cibernetic-AI.jpeg",
+    "data": "2026-12-28T14:12:06Z"
+  },
+  {
+    "titlu": "Zeci de mii de dolari și monede nedeportate, descoperite la Aeroportul Chișinău",
+    "rezumat": "Poliția de frontieră a descoperit la Aeroportul Chișinău o sumă de 20.000 de dolari și monede suspectate a fi din aur, care nu fuseseră declarate oficial. Incidentul a atras atenția autorităților vamale asupra fluxului de nereguli.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/20000-de-dolari-si-monede-presupuse-din-aur-nedeclarate-la-aeroportul-chisinau",
+    "imagine": "https://www.ziarulnational.md/getimages/666x500x2/large/6b3265cae1250_1.webp",
+    "data": "2026-12-28T14:12:06Z"
+  },
+  {
+    "titlu": "Samsung, lovită de un atac cibernetic prin intermediul unui furnizor",
+    "rezumat": "Hackerii au reușit să compromită sistemele gigantului sud-coreean Samsung printr-o breșă de securitate la un terț. Incidentul demonstrează că investițiile masive nu garantează protecția totală împotriva atacurilor informatice.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/samsung-victima-unui-atac-cibernetic-prin-intermediul-unui-furnizor-ce-date-au-reusit-hackerii-sa-fure-din-sistemele-gigantului-sud-coreean",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/07/samsung-s26.jpg",
+    "data": "2026-12-28T14:12:06Z"
+  },
+  {
+    "titlu": "Noua cântar inteligent Wyze măsoară grăsimea corporală și masa musculară",
+    "rezumat": "Gadgetul lansat de Wyze, prevăzut cu mâner retractabil, ajută utilizatorii să își urmărească evoluția masei musculare. Dispozitivul este util în special persoanelor care urmează tratamente pentru slbit, monitorizând retenția de mușchi.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1062174/wyze-smart-muscle-scale-protection-score-segmental",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wyze1.jpg?quality=90&strip=all&crop=0%2C10.743314999773%2C100%2C78.513370000455&w=1200",
+    "data": "2026-12-28T14:12:06Z"
+  },
+  {
+    "titlu": "BNR introduce noi reguli stricte pentru plățile internaționale în valută",
+    "rezumat": "Banca Națională a României modifică legislația privind tranzacțiile valutare în contextul digitalizării serviciilor. Instituțiile bancare vor putea verifica plățile efectuate deja de clienți și le vor putea solicita documente justificative suplimentare.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/economic/bnr-schimba-regulile-pentru-platile-in-euro-si-alte-valute-romanii-vor-putea-fi-verificati-si-dupa-ce-au-transferat-banii-23866697",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2025/05/76459788-l.jpg",
+    "data": "2026-12-28T14:12:06Z"
+  },
+  {
+    "titlu": "Acțiunile companiilor aeriene și de croazieră au scăzut după atacul din Cuba",
+    "rezumat": "Titlurile United Airlines au înregistrat o scădere de 3% în tranzacțiile de pre-deschidere a pieței. Această evoluție vine după ce Administrația Federală a Aviației a interzis zborurile companiilor americane în spațiul aerian cubanez.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/cruise-airline-stocks-fall-us-strike-cuba-122826",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/american-airlines-plane-122826.jpg",
+    "data": "2026-12-28T14:12:06Z"
+  },
+  {
     "titlu": "Sistemele Poliției și Probațiunii rămân incompatibile",
     "rezumat": "Sistemele informatice ale Poliției și Probațiunii nu sunt complet interconectate, din cauza cerințelor diferite de securitate. Astfel, polițiștii nu pot vizualiza în timp real toate alertele transmise de brățările electronice.",
     "sursa": "Moldova 1 (TRM)",
@@ -96,15 +186,6 @@
     "regiune": "INT",
     "link": "https://spectrum.ieee.org/top-semiconductor-news-2026",
     "imagine": "https://spectrum.ieee.org/media-library/close-up-of-a-patterned-microchip-die-with-intricate-gold-circuitry-on-a-dark-background.jpg?id=68963293&width=1200&height=600&coordinates=0%2C341%2C0%2C271",
-    "data": "2026-12-28T14:02:36Z"
-  },
-  {
-    "titlu": "Centrul de Civilizație Islamică din Uzbekistan, un succes internațional",
-    "rezumat": "Muzeul din Tașkent a atras peste un milion de vizitatori în doar opt luni de la deschidere. Instituția a fost recunoscută la nivel global pentru patrimoniul său cultural și parteneriatele de cercetare.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/28/uzbekistans-islamic-civilisation-centre-brings-central-asian-heritage-to-a-global-audience",
-    "imagine": "https://images.euronews.com/articles/stories/10/04/48/23/1200x675_cmsv2_932bac57-4651-5fe4-a39f-e1b2c34ad809-10044823.jpg",
     "data": "2026-12-28T14:02:36Z"
   },
   {
@@ -6217,86 +6298,5 @@
     "link": "https://www.news.ro/sport/premier-league-victorie-pentru-manchester-united-care-paraseste-ultimul-loc-2-0-cu-nottingham-forest-1922402227252026122023093511",
     "imagine": "https://i0.1616.ro/media/2/2701/33670/23093511/1/premier-league-02.jpg?width=640",
     "data": "2026-12-27T18:32:12Z"
-  },
-  {
-    "titlu": "Spitalele din România, copleșite de cazurile grave de gripă și COVID",
-    "rezumat": "Valul de infecții respiratorii generează o presiune uriașă asupra spitalelor românești. Locurile de internare, în special cele de la Terapie Intensivă, sunt epuizate complet, avertizează medicii.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/sanatate/spitalele-fara-locuri-pentru-pacientii-cu-forme-grave-de-gripa-si-covid-adrian-marinescu-locurile-de-ati-lipsesc-cu-desavarsire-4096589",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA3dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjEl/MkYxMCUyRjEyJTJGMTM5ODE2M18xMzk4/MTYzX2Fkcmlhbi1tYXJpbmVzY3UuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/Njk1NzUwMGI4ZjQ2ZDViZWVlNGIyOTVhY2Y1MmQ1M2M=.thumb.jpg",
-    "data": "2026-12-27T18:32:12Z"
-  },
-  {
-    "titlu": "Elon Musk anunță noi donații de acțiuni SpaceX pentru conturile Trump",
-    "rezumat": "Elon Musk a declarat că mai mulți copii americani vor primi acțiuni SpaceX adăugate în conturile Trump. Această măsură va fi implementată cât de curând posibil.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/trump-accounts-elon-musk-spacex-shares-2026-12",
-    "imagine": "https://i.insider.com/6b3141a70d57e526fdfcef11?width=1200&format=jpeg",
-    "data": "2026-12-27T18:22:30Z"
-  },
-  {
-    "titlu": "Un brad din Sankt Petersburg a stârnit controverse după ce a apărut în culorile Ucrainei",
-    "rezumat": "Un brad de 20 de metri, instalat în Sankt Petersburg pentru a simboliza unitatea Rusiei, a fost surprins iluminat în culorile drapelului ucrainean. Imaginile, distribuite pe rețelele sociale, au stârnit reacții aprinse și au atras atenția presei internaționale.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93637/surpriza-de-sarbatori-la-sankt-petersburg-un-brad-in-culorile-ucrainei-face-inconjurul-internetului",
-    "imagine": "https://storage.moldova1.md/images/0c700c44-679b-4e46-93e3-9bee683e65cd.jpg",
-    "data": "2026-12-27T18:22:30Z"
-  },
-  {
-    "titlu": "Tendința „Christmas haul” ia amploare pe rețelele de socializare",
-    "rezumat": "Videoclipurile în care tinerii își prezintă cadourile de Crăciun au devenit virale, acumulând milioane de vizualizări. Fenomenul stârnește însă semne de întrebare în rândul specialiștilor privind impactul expunerii excesive.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/economie/fenomenul-christmas-haul-viral-pe-retelele-sociale-ce-spun-specialistii-despre-expunerea-cadourilor-primite-de-craciun-4096569",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA2dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjAl/MkYxMiUyRjE2JTJGMTI2NDY4OV8xMjY0/Njg5X2NhZG91cmktY3JhY2l1bi1HZXR0/eUltYWdlcy0xMTg5NzgwNDkxLmpwZyZ3/PTEyMDAmaD02MzAmemM9MSZoYXNoPWZi/MDE3MTg0MjQwNGNkZjQzZDk0YmYyMjZlNzkwNzhl.thumb.jpg",
-    "data": "2026-12-27T18:22:30Z"
-  },
-  {
-    "titlu": "Medicii militari vin cu recomandări pentru protejarea sănătății în sezonul rece",
-    "rezumat": "Reprezentanții Spitalului Universitar de Urgenţă Militar Central „Dr. Carol Davila” au publicat o serie de sfaturi utile pentru perioada cu temperaturi scăzute. Atenția specialiștilor este îndreptată în special spre categoriile vulnerabile ale populației.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/sanatate/recomandari-ale-medicilor-de-la-spitalul-universitar-de-urgenta-militar-central-dr-carol-davila-atentie-la-frig-protejati-va-sanatatea-in-sezonul-rece-1922404727002026121923093444",
-    "imagine": "https://i0.1616.ro/media/2/2701/33588/23093444/1/zapada-bucuresti-31-inquam-octav-ganea.jpg?width=640",
-    "data": "2026-12-27T18:22:30Z"
-  },
-  {
-    "titlu": "Atacuri rusești cu victime și premieră militară în Rusia",
-    "rezumat": "Bombardamentele din Kiev și Kremenciuk s-au soldat cu doi morți și zeci de răniți. Autoritățile de la Kiev au revendicat primul atac efectuat cu o dronă FP-7 pe teritoriul Rusiei.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/atacuri-rusesti-la-kiev-si-kremenciuk-doi-morti-si-27-de-raniti-kievul-revendica-primul-atac-cu-fp7-in-rusia",
-    "imagine": "https://www.ziarulnational.md/getimages/860x483x2/large/6b3146c151743_kiev-atac-tw.webp",
-    "data": "2026-12-27T18:12:33Z"
-  },
-  {
-    "titlu": "O nouă dronă a survolat spațiul aerian al Moldovei",
-    "rezumat": "Un aparat de zbor reactiv a pătruns neautorizat pe teritoriul Republicii Moldova. Drona a survolat zona timp de aproximativ un minut.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/27/inca-o-drona-in-spatiul-aerian-al-moldovei-aparatul-reactiv-a-survolat-zona-timp-de-un-minut/315209",
-    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F10%2F15%2F3338ece8-1ef0-4da9-b0f0-9d8a7c7b1a49_cristi44.webp&width=1200&height=630",
-    "data": "2026-12-27T18:12:33Z"
-  },
-  {
-    "titlu": "Avertismentul medicilor militari pentru zilele geroase de iarnă",
-    "rezumat": "Specialistii de la Spitalul Militar Central au publicat recomandări pentru sezonul rece. Măsurile vizează în special protejarea persoanelor vulnerabile împotriva hipotermiei și degerăturilor.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/recomandarile-medicilor-pentru-zilele-geroase-greseala-care-poate-creste-riscul-de-hipotermie-si-degeraturi.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/27/180520/shutterstock-2409602987.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C563%2C0%2C42&watermark=og&w=1280",
-    "data": "2026-12-27T18:12:33Z"
-  },
-  {
-    "titlu": "Lucrările la Centura Sighișoara avansează extrem de lent",
-    "rezumat": "Asociația Pro Infrastructură semnalează că stadiul șantierului a ajuns la doar 19%. Inaugurarea drumului este estimată cel mai devreme în toamna anului 2028.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/politic/transport/centura-sighisoara-a-ajuns-la-doar-19-din-lucrari-asociatia-pro-infrastructura-estimeaza-inaugurarea-cel-mai-devreme-in-octombrie-2028-23866248",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/980897802_1702847551309998_4949857919478022042_n.jpeg",
-    "data": "2026-12-27T18:12:33Z"
   }
 ]
