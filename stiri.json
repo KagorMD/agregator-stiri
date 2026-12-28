@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Apel la responsabilitate în spitalele din Capitală din cauza virozelor",
+    "rezumat": "Ministerul Sănătății a discutat cu managerii spitalelor din București în urma numărului mare de prezentări la Urgențe. Oficialii fac apel la responsabilitate și recomandă purtarea măștilor în cazul simptomelor de gripă sau răceală.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/rogobete-teleconferinta-managerii-spitalelor-bucuresti-contextul-prezentarilor-foarte-numeroase-urgenta-fac-apel-responsabilitate-solidaritate-aveti-simptome-gripa-raceala-protejati-protejati-i-cei-1922400828502026122123096787",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23096787/1/rogobete-28-dec-26.jpg?width=640",
+    "data": "2026-12-28T22:22:09Z"
+  },
+  {
+    "titlu": "Interviuri exclusive online cu lideri de opinie la Digi24",
+    "rezumat": "Platforma digitală propune discuții video cu importanți formatori de opinie, politicieni și reprezentanți ai societății civile. Seria de interviuri poate fi urmărită integral pe site-ul postului.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/interviurile-digi24-ro",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
+    "data": "2026-12-28T22:22:09Z"
+  },
+  {
+    "titlu": "Travis Kalanick propune un set de drepturi pentru utilizatorii de AI",
+    "rezumat": "Antreprenorul susține că marile companii de inteligență artificială nu protejează suficient consumatorii. În replică, acesta a redactat un proiect propriu destinat apărării drepturilor utilizatorilor în fața marilor laboratoare de profil.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/travis-kalanick-proposes-ai-bill-of-rights-protect-against-labs-2026-12",
+    "imagine": "https://i.insider.com/6b32bedf0d57e526fdfcf22c?width=1200&format=jpeg",
+    "data": "2026-12-28T22:22:09Z"
+  },
+  {
     "titlu": "Declarațiile lui Donald Trump privind intervenția din Cuba",
     "rezumat": "Donald Trump a invocat Doctrina Monroe pentru a justifica loviturile recente din Cuba. El a susținut că aceste acțiuni sunt esențiale pentru securitatea națională a Statelor Unite.",
     "sursa": "Al Jazeera",
@@ -6270,33 +6297,6 @@
     "regiune": "MD",
     "link": "https://unimedia.info/ro/news/0e4f10829caf18f4/foto-craciunul-familiei-kardashian-la-un-nivel-greu-de-imaginat-corturi-de-catifea-rosie-cafenea-starbucks-privata-si-diamante-de-peste-200-de-carate.html",
     "imagine": "https://media.unimedia.info/unimedia/20261228121216/fdeb6713dbe3d97701dabab1280b08cc04f53fac3c13dd24316cdebc448c596c.png",
-    "data": "2026-12-28T10:22:37Z"
-  },
-  {
-    "titlu": "Pariul unui boxer cubanez legat de Donald Trump",
-    "rezumat": "Sportivul Gustavo Trujillo promite că își va tatua numele sau chipul lui Donald Trump dacă acesta va reuși eliberarea Cubei. Boxerul și-a anunțat intenția pe rețelele sociale.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/stiri/promisiunea-surprinzatoare-facuta-de-un-cunoscut-boxer-cubanez-inainte-ca-donald-trump-sa-ii-atace-tara.html",
-    "imagine": "https://www.sport.ro/img/2026/11/04/090833/donald-trump-gettyimages-2256103700.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C576%2C0%2C43&w=1280",
-    "data": "2026-12-28T10:22:37Z"
-  },
-  {
-    "titlu": "SUA atacă Cuba; Rusia condamnă ofensiva militară",
-    "rezumat": "Donald Trump a anunțat un atac de precizie american asupra unor ținte militare din Havana. Rusia a reacționat critic, condamnând acțiunea întreprinsă de forțele SUA.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/stirile-zilei/trump-anunta-un-atac-al-sua-asupra-cubei-si-lanseaza-un-avertisment-suntem-pregatiti-rusia-condamna-atacul-23866387",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/hepta_9229691-scaled.jpg",
-    "data": "2026-12-28T10:22:37Z"
-  },
-  {
-    "titlu": "Sute de șoferi sancționați pentru viteză excesivă în weekend",
-    "rezumat": "Poliția a aplicat numeroase amenzi în urma neregulilor din trafic. Peste 750 de șoferi au depășit limita de viteză, iar 42 au fost prinși conducând sub influența alcoolului.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/peste-750-de-soferi-au-depasit-limita-de-viteza-in-weekend-cati-au-fost-prinsi-bauti-la-volan",
-    "imagine": "https://realitatea.md/wp-content/uploads/2021/07/viteza.png",
     "data": "2026-12-28T10:22:37Z"
   }
 ]
