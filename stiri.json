@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Gadgeturi inovatoare de dictare lansate pentru noul an",
+    "rezumat": "Noile dispozitive de dictare apar pe piață sub diverse forme, precum inele inteligente, tastaturi compacte și căști wireless. Aceste gadgeturi sunt concepute pentru a facilita dictarea rapidă și precisă în orice moment.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2025/11/Sandbar_stream_ring-feat.jpg?resize=1200,675",
+    "data": "2026-12-28T20:52:28Z"
+  },
+  {
+    "titlu": "Atac armat la un templu sikh din California",
+    "rezumat": "Șase persoane au fost rănite în urma unui atac armat considerat a fi țintit, comis la un templu din California. Autoritățile locale au precizat că este vorba despre un incident izolat și că nu există o amenințare la adresa siguranței publice.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26362585131614-1798485430.jpg?resize=1920%2C1440",
+    "data": "2026-12-28T20:52:28Z"
+  },
+  {
+    "titlu": "România donează 3 milioane de dolari pentru muzeul comunismului",
+    "rezumat": "Guvernul României a aprobat o contribuție financiară de 3 milioane de dolari destinată Muzeului Memorial al Victimelor Comunismului din Washington D.C. Această inițiativă reprezintă un gest simbolic de recunoaștere și comemorare a victimelor regimului comunist.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/romania-aloca-3-milioane-de-dolari-pentru-un-spatiu-dedicat-victimelor-comunismului-la-washington.html",
+    "imagine": "https://stirileprotv.ro/img/2021/07/11/210000/62201238.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C575%2C0%2C108&watermark=og&w=1280",
+    "data": "2026-12-28T20:52:28Z"
+  },
+  {
+    "titlu": "Cine sunt cei șapte oameni care conduc efectiv Cuba",
+    "rezumat": "Puterea politică din Cuba este împărțită între mai mulți lideri-cheie, nefiind concentrată exclusiv în mâinile președintelui. Această dinamică persistă la aproape opt ani de la retragerea oficială a lui Raúl Castro.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/cine-conduce-de-fapt-cuba-cei-sapte-oameni-cheie-ai-puterii-de-la-havana",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/Cuba-hepta_9260677-scaled.jpg",
+    "data": "2026-12-28T20:52:28Z"
+  },
+  {
+    "titlu": "Pranav Venkatesh l-a învins pe Magnus Carlsen la șah rapid",
+    "rezumat": "Șahistul indian Pranav Venkatesh a cucerit titlul mondial la șah rapid în cadrul competiției desfășurate la Istanbul. El l-a detronat astfel pe celebrul Magnus Carlsen, potrivit agenției Reuters.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/indianul-venkatesh-a-castigat-titlul-mondial-la-sah-rapid-detronandu-l-pe-carlsen-1922404428442026122223097123",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23097123/1/prana-sah-fb-fide.jpg?width=640",
+    "data": "2026-12-28T20:52:28Z"
+  },
+  {
+    "titlu": "Incident cibernetic la Carrefour România: date de clienți compromise",
+    "rezumat": "Infrastructura cloud a companiei Carrefour România a fost ținta unui atac informatic în ziua de Crăciun. Există riscul ca anumite date personale din conturile clienților să fi fost accesate neautorizat.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/atac-informatic-la-carrefour-romania-viitoarea-zece-a-fratilor-paval-dedeman-mesaj-transmis-clientilor_1008900.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/carrefour2.webp",
+    "data": "2026-12-28T20:52:28Z"
+  },
+  {
     "titlu": "Rapid București riscă să piardă un jucător esențial",
     "rezumat": "După ce a încheiat anul 2026 pe locul secund în Superligă, Rapid se confruntă cu posibila plecare a unuia dintre cei mai importanți fotbaliști.",
     "sursa": "Sport.ro",
@@ -6243,60 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.mediafax.ro/externe/primele-reactii-din-cuba-dupa-atacul-ordonat-de-donald-trump-patrie-sau-moarte-vom-invinge-havana-avertizeaza-ca-se-va-apara-23866458",
     "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8177967-hepta_mediafax_foto-abacapress_hepta-scaled.jpg",
-    "data": "2026-12-28T09:32:02Z"
-  },
-  {
-    "titlu": "Donald Trump critică dur Rezerva Federală a SUA",
-    "rezumat": "Președintele american Donald Trump a descris banca centrală a țării drept cel mai periculos inamic al națiunii. El a reluat presiunile asupra instituției pentru a reduce ratele dobânzilor.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/28/trump-calls-federal-reserve-the-biggest-enemy-of-the-us-ahead-of-china-and-russia-as-he-de",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/03/05/1200x675_cmsv2_590d51c4-9a7e-5b7f-936a-a99c79b0401c-10050305.jpg",
-    "data": "2026-12-28T09:32:02Z"
-  },
-  {
-    "titlu": "Mărfuri contrafăcute de 32 milioane lei în Portul Constanța",
-    "rezumat": "Polițiștii de frontieră au descoperit bunuri susceptibile a fi contrafăcute în valoare de zeci de milioane de lei. Cea mai mare parte a mărfurilor confiscate constă în articole de încălțăminte.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/contrabanda/produse-contrafacute-port-constanta-2056023",
-    "imagine": "https://s2.ziareromania.ro/?mmid=89b3c56b0d450a138b",
-    "data": "2026-12-28T09:32:02Z"
-  },
-  {
-    "titlu": "Reacția oficială a Havanei după loviturile americane",
-    "rezumat": "Un oficial cubanez a reacționat pe rețelele de socializare la scurt timp după atacul de precizie lansat de SUA. Mesajul transmis a fost centrat pe sloganul „Patria sau moartea, vom învinge”.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/prima-reactie-oficiala-din-partea-cubei-dupa-atacul-de-precizie-al-sua",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798449633072-nw2d59dq2oa.jpg",
-    "data": "2026-12-28T09:32:02Z"
-  },
-  {
-    "titlu": "Protest al fermierilor în fața Guvernului",
-    "rezumat": "Agricultorii au ieșit în stradă pentru a protesta față de măsurile autorităților și a cere soluții pentru criză. Ministrul de resort a precizat că unele dintre solicitările înaintate nu pot fi onorate.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/politic/fermierii-au-iesit-la-protest-in-fata-guvernului-ce-spune-ministrul-agriculturii-despre-revendicarile-acestora-video---2775157.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/28/1798448874-fd4cb72f-46b9-4451-89b5-1200efb29690.webp",
-    "data": "2026-12-28T09:32:02Z"
-  },
-  {
-    "titlu": "De ce există asemănări matematice în fizică",
-    "rezumat": "Ecuații din domenii complet diferite ale fizicii prezintă adesea similitudini izbitoare. Fenomenul este explicat prin coincidențe, adevăruri universale și natura umană.",
-    "sursa": "Quanta Magazine",
-    "regiune": "INT",
-    "link": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218",
-    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Social.jpg",
-    "data": "2026-12-28T09:32:02Z"
-  },
-  {
-    "titlu": "A murit expertul judiciar Anatolie Gușan",
-    "rezumat": "Comunitatea juridică deplânge trecerea în neființă a specialistului Anatolie Gușan. Colegii de la Centrul Național de Expertize Judiciare i-au adus un omagiu cald pentru carieră și caracter.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/5c4486ca0952889a/drum-lin-spre-lumina-maestre-expertul-judiciar-anatolie-gusan-s-a-stins-din-viata-un-om-de-o-aleasa-tinuta-morala-si-un-profesionist-desavarsit.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261228101212/f668552ccfa213b40a82b59bfaf9a5cdc7209fe40772ce1b18073e19d95f59c2.jpg",
     "data": "2026-12-28T09:32:02Z"
   }
 ]
