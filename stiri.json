@@ -1,12 +1,93 @@
 [
   {
-    "titlu": "Sorin Grindeanu critică acțiunea AUR privind bugetul țării la CCR",
-    "rezumat": "Liderul PSD, Sorin Grindeanu, califică drept iresponsabilitate politică majoră încercarea partidului AUR de a bloca bugetul pe 2027 la Curtea Constituțională. El susține că, după perioada de austeritate promovată de Ilie Bolojan, acțiunile lui George Simion riscă să blocheze întreaga țară.",
+    "titlu": "Diferențele dintre intervenția militară a SUA în Cuba și cea din Venezuela",
+    "rezumat": "Atacul militar al SUA asupra Cubei are loc în condiții diferite față de operațiunea din Venezuela. Aceasta este analizată prin prisma desfășurării forțelor și a obiectivelor urmărite de administrația Trump.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/externe/atacul-sua-asupra-cubei-difera-de-operatiunea-din-venezuela-ce-arata-desfasurarea-fortelor-militare-americane-si-ce-urmareste-donald-trump-23866530",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8177868-hepta_mediafax_foto-dpa_hepta-scaled.jpg",
+    "data": "2026-12-28T11:42:22Z"
+  },
+  {
+    "titlu": "Mesaj de sărbători din partea Poliției de Frontieră",
+    "rezumat": "Poliția de Frontieră transmite urări de Crăciun cetățenilor. Platforma oferă acces la știri de ultimă oră și evenimente din diverse domenii din Republica Moldova.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/politia-de-frontiera-va-ureaza-un-craciun-fericit",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x670x2/large/6b323b65d868d_Poza_colind.webp",
+    "data": "2026-12-28T11:42:22Z"
+  },
+  {
+    "titlu": "Programul Pieței Centrale din Chișinău în perioada sărbătorilor de iarnă",
+    "rezumat": "Administrația Pieței Centrale din Chișinău anunță că aceasta va fi închisă timp de trei zile la începutul lunii ianuarie. Măsura vine cu ocazia sărbătorilor de iarnă pentru comercianți și cumpărători.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/ff5ff6c2739e68a3/piata-centrala-din-chisinau-inchisa-in-primele-zile-ale-anului-vezi-programul-pentru-perioada-sarbatorilor.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261228121240/1aae488f7e98229af3882b4af4322da67d6610bd44ba8238ec27501bf11bb1db.png",
+    "data": "2026-12-28T11:42:22Z"
+  },
+  {
+    "titlu": "Creștere de 14% a infracțiunilor grave în Republica Moldova",
+    "rezumat": "Infracțiunile grave și deosebit de grave au crescut în primele nouă luni ale anului. Șeful IGP, Viorel Cernăuțeanu, explică faptul că aceste cifre nu înseamnă neapărat o scădere a siguranței publice.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/tot-mai-multe-infractiuni-grave-in-republica-moldova-numarul-acestora-a-crescut-cu-14-in-noua-luni",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/politia-5.jpg",
+    "data": "2026-12-28T11:42:22Z"
+  },
+  {
+    "titlu": "Principalele tendințe tehnologice urmărite de investitori în 2027",
+    "rezumat": "Investitorii din Silicon Valley mizează pe noi direcții și indicatori de performanță în industrie. Un studiu recent evidențiază 16 tendințe tech majore pentru anul 2027.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/tech-trends-to-watch-2027-vc-predictions-2026-12",
+    "imagine": "https://i.insider.com/6b24429690e9e288ffb0c93e?width=1200&format=jpeg",
+    "data": "2026-12-28T11:42:22Z"
+  },
+  {
+    "titlu": "China sporește controlul asupra industriei pământurilor rare",
+    "rezumat": "Beijingul aplică măsuri dure și amenzi companiilor care depășesc cota de producție. Decizia vine pe fondul intensificării războiului tehnologic dintre China și Statele Unite.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/china-strange-surubul-in-industria-pamanturilor-rare-amenzi-uriase-si-fabrici-inchise-pentru-companiile-care-produc-mai-mult-decat-permite-beijingul",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/03/Asteroid-Ryugu-viata-Pamant.jpg",
+    "data": "2026-12-28T11:42:22Z"
+  },
+  {
+    "titlu": "Aproape jumătate dintre deținătorii de carduri din Moldova renunță la plastic",
+    "rezumat": "Un studiu Mastercard arată că plățile digitale sunt tot mai populare în Republica Moldova. 64% dintre utilizatori folosesc dispozitive NFC, iar mulți sunt deschiși utilizării agenților AI pentru cumpărături.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/58346e5f434c9877/fiecare-al-saselea-detinator-de-card-din-moldova-este-gata-sa-incredinteze-cumparaturile-unui-agent-ai-studiu-mastercard.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261223121240/0ccd6814-2687-4a2c-a330-3c991f0c4e9d.png",
+    "data": "2026-12-28T11:42:22Z"
+  },
+  {
+    "titlu": "Noua pasiune sportivă a lui Bogdan Stelea după retragere",
+    "rezumat": "Fostul portar al Generației de Aur, Bogdan Stelea, a început să practice un nou sport la vârsta de 50 de ani. Această activitate i-a adus o bucurie pe care nu o putea experimenta în timpul carierei de fotbalist.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-intern/sportul-de-care-s-a-indragostit-bogdan-stelea-dupa-retragere-am-inceput-la-50-de-ani-n-aveam-voie-cand-jucam-fotbal.html",
+    "imagine": "https://www.sport.ro/img/2026/12/28/112537/stelea.jpg?fm=jpg&q=80&fit=crop&crop=2560%2C1440%2C0%2C213&w=1280",
+    "data": "2026-12-28T11:42:22Z"
+  },
+  {
+    "titlu": "Andreea Prisăcariu s-a impus la turneul ITF din Antalya",
+    "rezumat": "Tenismena Andreea Prisăcariu a câștigat trofeul la turneul ITF din Antalya, fiind cap de serie numărul 1. În aceeași competiție, Filip Jianu a pierdut finala probei masculine.",
     "sursa": "News.ro",
     "regiune": "RO",
-    "link": "https://www.news.ro/economic/sorin-grindeanu-consideram-incercarea-celor-aur-bloca-intregul-buget-tarii-ccr-reprezinta-gest-iresponsabilitate-politica-majora-dupa-austeritatea-ilie-bolojan-aur-vine-blocajul-simion-1922401828002026121323095126",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23095126/1/screenshot-2026-09-23-171903.png?width=640",
-    "data": "2026-12-28T11:32:39Z"
+    "link": "https://www.news.ro/sport/andreea-prisacariu-a-castigat-turneul-itf-din-antalya-filip-jianu-invins-in-finala-masculina-1922402928432026121323095134",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23095134/2/prisacariu-fb-fr-tenis.jpg?width=640",
+    "data": "2026-12-28T11:42:22Z"
+  },
+  {
+    "titlu": "Peste 195 de milioane de lei acordate fermierilor la sfârșit de an",
+    "rezumat": "Ministerul Agriculturii distribuie fonduri pentru subvenționarea motorinei și a energiei electrice pentru irigații. Banii vor ajunge la fermieri și la organizațiile utilizatorilor de apă până la finalul anului.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/peste-195-de-milioane-de-lei-pentru-fermieri-la-final-de-an-agricultura-face-platile-pentru-motorina-si-energia-electrica-consumata-pentru-irigatii1008666_1008666.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/irigatii-5345765754.jpg",
+    "data": "2026-12-28T11:42:22Z"
   },
   {
     "titlu": "Mihai Manea explică contextul istoric al tensiunilor dintre SUA și Cuba",
@@ -60,15 +141,6 @@
     "regiune": "MD",
     "link": "https://unimedia.info/ro/news/921efaaf56a1785f/totul-era-in-ruine-si-cenusa-un-bloc-de-locuinte-prabusit-dupa-o-explozie-in-germania-cel-putin-un-mort-patru-raniti-si-cautari-sub-daramaturi.html",
     "imagine": "https://media.unimedia.info/unimedia/20261228131228/f613805d9d733928c8dfecd32141c9fecb47d7d7b46e41a1f8376f67ca977879.jpg",
-    "data": "2026-12-28T11:32:39Z"
-  },
-  {
-    "titlu": "Secretele preparării tradiționale a gözleme-ului găgăuz în satul Congaz",
-    "rezumat": "Gospodinele din satul Congaz păstrează cu sfințenie rețetele tradiționale pentru prepararea delicioaselor plăcinte gözleme. În cadrul etnocomplexului Gagauz Sofrası sunt promovate secretele culinare transmise din generație în generație.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/video-framantat-cu-traditie-secretele-gozleme-ului-gagauz",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/gozleme.jpg",
     "data": "2026-12-28T11:32:39Z"
   },
   {
@@ -6226,77 +6298,5 @@
     "link": "https://www.digi24.ro/stiri/sport/doliu-in-lumea-sportului-fosta-vedeta-a-atletismului-lyukman-adams-a-murit-la-38-de-ani-4096369",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI3JTJGMzE0NDI1N18zMTQ0/MjU3X2FkYW1zLXguanBnJnc9MTIwMCZo/PTYzMCZ6Yz0xJmhhc2g9YWZiZmQ5NjI3NmJjMzM4NjJjYjMyYzgwOTMwZTYzMDk=.thumb.jpg",
     "data": "2026-12-27T14:32:15Z"
-  },
-  {
-    "titlu": "Vladimir Putin vorbește despre relația sa specială cu Donald Trump",
-    "rezumat": "Vladimir Putin a declarat într-un interviu că există o chimie aparte între el și Donald Trump. Liderul de la Kremlin și-a exprimat încrederea în președintele american și a comentat și relațiile cu statele europene.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/rusia/putin-se-lauda-ca-exista-o-anumita-chimie-in-relatia-sa-cu-donald-trump-am-incredere-in-el-4096381",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI3JTJGMzE0NDI1OV8zMTQ0/MjU5X3Byb2ZpbWVkaWEtMTE1MzYxMTcx/Ni5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1iYWQzNWZmZDczNDMxNGIwNDg5ZjE2ZWNmYzFkNDU5ZA==.thumb.jpg",
-    "data": "2026-12-27T14:22:36Z"
-  },
-  {
-    "titlu": "Intervenție de urgență pe DN 12B, în Slănic Moldova, după o surpare",
-    "rezumat": "Drumarii intervin de urgență pentru stabilizarea terasamentului pe DN 12B, în stațiunea Slănic Moldova. Lucrările au fost impuse de surparea provocată de ploile abundente din ultimele zile.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/drumarii-intervin-pentru-stabilizarea-terasamentului-surpat-pe-dn-12-b-pe-raza-statiunii-slanic-moldova-cedarea-a-avut-loc-pe-fondul-ploilor-abundente-din-ultimele-zile-foto-video-1922401127002026121623093089",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23093089/1/980837076-4957169657905557-652606163758087531-n.jpg?width=640",
-    "data": "2026-12-27T14:22:36Z"
-  },
-  {
-    "titlu": "Avertisment de ceață densă și vizibilitate redusă în Republica Moldova",
-    "rezumat": "Poliția a emis un avertisment privind instalarea unui strat de ceață densă pe întreg teritoriul țării. Șoferii și pietonii sunt îndemnați să circule cu prudență maximă pentru prevenirea accidentelor.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/ceata-densa-si-vizibilitate-redusa-pe-drumuri-ce-recomandari-are-politia-pentru-participantii-la-trafic---2775114.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/27/1798381121-f70ca68e-69f8-429b-ad09-f450e1902388.webp",
-    "data": "2026-12-27T14:22:36Z"
-  },
-  {
-    "titlu": "Reparații de urgență pe drumul afectat de ploi în Slănic Moldova",
-    "rezumat": "DRDP Iași intervine pe DN 12B, în județul Bacău, unde o porțiune de drum s-a surpat. Echipele lucrează pentru remedierea pagubelor provocate de intemperii.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/drumul-surpat-in-statiunea-slanic-moldova-dupa-ploile-abundente-este-reparat-23866190",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/drum-surpat-bacau.png",
-    "data": "2026-12-27T14:22:36Z"
-  },
-  {
-    "titlu": "Explozie într-un bloc din Suceava: Trei persoane rănite",
-    "rezumat": "O deflagrație s-a produs într-un imobil din Suceava, rănind trei persoane care au fost transportate la spital cu arsuri. O a patrulea victimă a suferit un atac de panică.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/explozie-intr-un-bloc-din-suceava-trei-persoane-au-ajuns-la-spital-cu-arsuri",
-    "imagine": "https://www.datocms-assets.com/43475/1798380786-explozie.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-27T14:22:36Z"
-  },
-  {
-    "titlu": "Prezență scăzută la vot în cadrul alegerilor prezidențiale din Serbia",
-    "rezumat": "Participarea la scrutinul prezidențial din Serbia este mai redusă comparativ cu cel parlamentar. Observatorii au semnalat absența unor membri din comisiile de votare, în contextul unui îndemn la boicot din partea partidului guvernamental.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/alegeri-serbia-prezenta-la-votul-pentru-alegerile-prezidentiale-mai-scazuta-decat-la-scrutinul-parlamentar_1008496.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/steag-serbia.jpg",
-    "data": "2026-12-27T14:22:36Z"
-  },
-  {
-    "titlu": "Fostul atlet Lyukman Adams a încetat din viață la 38 de ani",
-    "rezumat": "Fostul atlet rus Lyukman Adams a murit sâmbătă, la vârsta de 38 de ani, în urma unui atac de cord. Vestea a fost confirmată de publicația franceză Le Figaro.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/lyukman-adams-fosta-vedeta-a-atletismului-a-murit-in-urma-unui-atac-de-cord-la-varsta-de-38-de-ani-1922404127302026121523092983",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23092983/1/adams-x.jpg?width=640",
-    "data": "2026-12-27T14:12:31Z"
-  },
-  {
-    "titlu": "Testarea aplicației de rețete culinare Paprika 4",
-    "rezumat": "Aplicația Paprika 4 aduce noutăți importante pentru organizarea rețetelor pe diverse platforme digitale. O parte dintre funcțiile avansate sunt disponibile contra unui abonament accesibil.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1061679/a-deep-dive-into-the-big-changes-to-my-favorite-recipe-app",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/paprikalead.jpg?quality=90&strip=all&crop=0%2C10.728752477728%2C100%2C78.542495044544&w=1200",
-    "data": "2026-12-27T14:12:31Z"
   }
 ]
