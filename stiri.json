@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Prognoză meteo: Vreme caldă în Republica Moldova la final de an",
+    "rezumat": "Meteorologii anunță o perioadă cu vreme blândă pentru sfârșitul lunii decembrie și începutul lui ianuarie. Cetățenii au la dispoziție știri actualizate despre evenimentele politice, economice și sociale.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/vreme-blanda-de-iarna-in-republica-moldova-29-decembrie4-ianuarie",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b32c21a2aaa6_ComfyUIu770.webp",
+    "data": "2026-12-28T21:12:15Z"
+  },
+  {
+    "titlu": "Eforturile administrației Trump de a salva industria cărbunelui eșuează",
+    "rezumat": "Producția de cărbune a scăzut cu peste 6% față de anul trecut. Între timp, sectorul energiei eoliene și solare continuă să se extindă.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481.jpg",
+    "data": "2026-12-28T21:12:15Z"
+  },
+  {
+    "titlu": "Studenți indieni de la Medicină au adus colindele la Inspectoratul pentru Migrație",
+    "rezumat": "Tinerii din India care studiază la Universitatea „Nicolae Testemițanu” au colindat angajații IGM. Aceștia au adus atmosfera sărbătorilor de iarnă în sediul instituției.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/studenti-din-india-au-colindat-la-inspectoratul-general-pentru-migratie",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/colindatori-studenti-indieni.png",
+    "data": "2026-12-28T21:12:15Z"
+  },
+  {
+    "titlu": "Dan Alexa exclude FCSB din lupta pentru titlul în SuperLiga",
+    "rezumat": "Antrenorul Dan Alexa a analizat situația din SuperLiga României. Acesta a făcut propriile pronosticuri privind principalele echipe favorite la câștigarea campionatului.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/dan-alexa-a-numit-principala-favorita-la-titlu-pe-fcsb-nu-o-vad.html",
+    "imagine": "https://www.sport.ro/img/2026/09/06/113428/dan-alexa.jpg?fm=jpg&q=80&fit=crop&crop=3985%2C2243%2C0%2C77&w=1280",
+    "data": "2026-12-28T21:12:15Z"
+  },
+  {
+    "titlu": "Bărbatul rănit grav în explozia din Suceava va fi transferat în Belgia",
+    "rezumat": "Victima exploziei din cartierul sucevean Burdujeni, care are arsuri pe 90% din corp, va fi dusă miercuri la un spital specializat. Transferul se va face către o unitate medicală din Belgia.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/social/suceava-barbatul-cu-arsuri-pe-90-din-suprafata-corpului-in-urma-exploziei-din-burdujeni-va-fi-transferat-la-un-centru-de-arsi-din-belgia-1922404828372026122223097146",
+    "imagine": "https://i0.1616.ro/media/2/2701/33586/23097146/1/explozie-suceava-27-dec-26.jpg?width=640",
+    "data": "2026-12-28T21:12:15Z"
+  },
+  {
+    "titlu": "Ultimele noutăți și analize despre fondul de rezerva bugetară",
+    "rezumat": "Portalul de știri oferă informații de ultimă oră și transmisiuni live despre alocările din fondul de rezervă. Publicul poate urmări anchete și reportaje detaliate pe această temă.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/cautare/fondul-de-rezerva",
+    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
+    "data": "2026-12-28T21:12:15Z"
+  },
+  {
+    "titlu": "Companii americane care au în continuare permisiunea să afacerizeze în Cuba",
+    "rezumat": "Mai multe corporații din SUA pot derula în continuare operațiuni comerciale în Cuba. Această excepție persistă în ciuda embargoului comercial impus de Washington încă din 1962.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/major-us-companies-allowed-to-do-business-in-cuba-2026-12",
+    "imagine": "https://i.insider.com/6b32b2950d57e526fdfcf1c0?width=1200&format=jpeg",
+    "data": "2026-12-28T21:12:15Z"
+  },
+  {
+    "titlu": "A murit criticul și istoricul literar Magdalena Popescu-Bedrosian",
+    "rezumat": "Cunoscutul critic literar Magdalena Popescu-Bedrosian s-a stins din viață la vârsta de 83 de ani. Anunțul a fost făcut de președintele Uniunii Scriitorilor, Varujan Vosganian.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/magdalena-popescu-bedrosian-critic-si-istoric-literar-a-murit-la-varsta-de-83-de-ani-4098209",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOSUyRjI3JTJGMjk3ODYxNV8yOTc4/NjE1X3Byb2ZpbWVkaWEtMDg3MDA3MDIx/MS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD03MzUzNjMxNTAxYTE1YjYwOGRlNjllNTE0ZGZiYzgxOA==.thumb.jpg",
+    "data": "2026-12-28T21:12:15Z"
+  },
+  {
+    "titlu": "Ladislau Boloni l-a premiat pe Cristiano Ronaldo la Globe Soccer Awards",
+    "rezumat": "Antrenorul Ladislau Boloni i-a înmânat trofeul „The Greatest” starului portughez Cristiano Ronaldo. Evenimentul a avut loc în cadrul galei Globe Soccer Awards.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/a-spus-o-clar-in-direct-cristiano-ronaldo-nu-e-in-top-50-all-time-il-consider-un-maniac-cel-mai-bun-11-din-istorie-4684713",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyOCUyRjMxNDc2NjVfMzE0NzY2NV9w/cm9maW1lZGlhLTExNjI2NzM0MzYuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/OGJkMDYxZTc0ZTA2YzAxNGI2NmJmZjBlMjZiZGI2MmY=.thumb.jpg",
+    "data": "2026-12-28T21:12:15Z"
+  },
+  {
     "titlu": "Retailerul asiatic MR. DIY se extinde și face angajări în mai multe orașe",
     "rezumat": "Lanțul de magazine cu articole pentru casă MR. DIY pregătește deschideri la Timișoara și Reghin, continuând în același timp recrutările în Bacău, București și Sibiu. Compania oferă salarii nete începând de la 2.600 de lei.",
     "sursa": "Economica.net",
@@ -6217,86 +6298,5 @@
     "link": "https://bani.md/carburantii-se-scumpesc-la-final-de-an-benzina-va-costa-cu-11-bani-mai-mult-pe-litru-iar-motorina-cu-6-bani",
     "imagine": "https://bani.md/wp-content/uploads/2022/09/pret-benzina-motorina.jpg",
     "data": "2026-12-28T09:52:14Z"
-  },
-  {
-    "titlu": "Antonio Guterres exclude revenirea în politica portugheză după mandatul ONU",
-    "rezumat": "După zece ani la conducerea ONU, Antonio Guterres dorește să revină la Lisabona pentru a trăi o viață liniștită alături de familie. Oficialul a evitat să ofere detalii despre planurile sale de viitor.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/28/guterres-longing-for-a-normal-life-rules-out-return-to-public-life-in-portugal-after-un-te",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/01/81/1200x675_cmsv2_d8dbe0fc-6709-57ec-8af3-0c58ccd3c153-10050181.jpg",
-    "data": "2026-12-28T09:42:34Z"
-  },
-  {
-    "titlu": "Statul scoate la licitație peste 180 de hectare de teren agricol",
-    "rezumat": "Agenția Proprietății Publice va scoate la licitație zece loturi de teren agricol pentru arendă și superficie. Evenimentul este programat pentru începutul anului 2027.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/statul-scoate-la-licitatie-peste-183-de-hectare-de-teren-agricol-trei-loturi-pornesc-de-la-300-000-de-lei-pe-an",
-    "imagine": "https://bani.md/wp-content/uploads/2025/08/licitatiee.jpg",
-    "data": "2026-12-28T09:42:34Z"
-  },
-  {
-    "titlu": "Ce venituri declară noua șefă a Casei Naționale de Asigurări Sociale",
-    "rezumat": "Svetlana Dascal, proaspăt numită director general al CNAS, a încasat un salariu lunar mediu de aproape 59.000 de lei în funcția anterioară. Informațiile reies din ultima sa declarație de avere.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/doc-aproape-59-000-de-lei-lunar-ce-venituri-declara-noua-sefa-a-cnas",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/cnas-svetlana-dascal.jpg",
-    "data": "2026-12-28T09:42:34Z"
-  },
-  {
-    "titlu": "Salariile medicilor din sistemul public cresc cu cel puțin 10%",
-    "rezumat": "Guvernul a anunțat majorări salariale pentru peste 45.000 de angajați din sistemul medical începând cu 1 ianuarie 2027. Tinerii specialiști vor beneficia de creșteri mai consistente.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93668/aproape-20-000-de-lei-pentru-un-medic-de-familie-la-inceput-de-cariera-guvernul-modifica-grilele-salariale-din-sanatate",
-    "imagine": "https://storage.moldova1.md/images/464e9aed-f5d0-44c9-bf27-c9d89872c3a9.jpg",
-    "data": "2026-12-28T09:42:34Z"
-  },
-  {
-    "titlu": "Firma unei consiliere municipale MAN, implicată în curățenia la SIS",
-    "rezumat": "O companie de salubrizare afiliată politic a avut acces în birourile Serviciului de Informații și Securitate timp de mai mulți ani. Firma este deținută de soția unui consilier municipal din partea Partidului Mișcarea Alternativă Națională.",
-    "sursa": "CU SENS",
-    "regiune": "MD",
-    "link": "https://cusens.md/ro/investigatii/companie-afiliata-man-a-facut-curat-la-sis",
-    "imagine": "https://cusens.md/wp-content/uploads/2026/11/cover-clean-7-2.jpg",
-    "data": "2026-12-28T09:42:34Z"
-  },
-  {
-    "titlu": "Rusia și Iranul critică atacul SUA asupra Cubei",
-    "rezumat": "Oficialii din Moscova și Teheran au condamnat acțiunea militară a Statelor Unite împotriva Cubei. Reprezentanții celor două țări au catalogat atacul drept o agresiune neprovocată.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/primele-reactii-din-rusia-si-iran-dupa-atacul-sua-asupra-cubei-4097145",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYxMSUyRjEyJTJGMjEyNTk0MF8yMTI1/OTQwX3J1c2lhLWlyYW4uanBnJnc9MTIw/MCZoPTYzMCZ6Yz0xJmhhc2g9MmM0NzI3/ZjU5NjI0MmYwNDdkYTQyYzkxMmNhNmRlNWM=.thumb.jpg",
-    "data": "2026-12-28T09:42:34Z"
-  },
-  {
-    "titlu": "Tragedie în București: Șofer violent a atacat locatarii unui bloc",
-    "rezumat": "Un șofer a provocat un accident rutier în zona Piața Unirii, după care a intrat într-un imobil și a început să atace oamenii cu un obiect tăios. Autoritățile au intervenit în urma incidentului de o violență extremă.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/eveniment/macel-in-bucuresti-a-lovit-2-tinere-cu-masina-apoi-a-intrat-intrun-bloc-si-a-inceput-sa-injunghie-locatarii-676944.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F28%2F676944%2Fcrima-783479b8.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-28T09:42:34Z"
-  },
-  {
-    "titlu": "FRF respinge propunerea lui Gică Hagi de a extinde SuperLiga",
-    "rezumat": "Conducerea Federației Române de Fotbal a refuzat ideea revenirii la un format de campionat cu 18 echipe. Oficialii forului fotbalistic consideră că schimbarea nu este oportună în prezent.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/raspuns-oficial-din-partea-frf-dupa-propunerea-lui-gica-hagi-nu-marim-numarul-de-echipe-in-acest-moment.html",
-    "imagine": "https://www.sport.ro/img/2026/12/02/071524/deschidere-hagi.png?fm=jpg&q=80&fit=crop&crop=1369%2C772%2C0%2C0&w=1280",
-    "data": "2026-12-28T09:42:34Z"
-  },
-  {
-    "titlu": "Părinții recurg la telefoane fixe pentru a limita utilizarea smartphone-urilor",
-    "rezumat": "Tot mai mulți părinți aleg să ofere copiilor telefoane fixe, încercând astfel să amâne expunerea acestora la tehnologia modernă și la pericolele din mediul online.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/parintii-creeaza-telefoane-fixe-pentru-copii-ca-sa-amane-folosirea-smartphoneurilor",
-    "imagine": "https://www.ziarulnational.md/getimages/1024x576x2/large/6b321acf34194_53cea120-f48e-11f1-95e4-7551c3b45a6e.webp",
-    "data": "2026-12-28T09:42:34Z"
   }
 ]
