@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Sorin Grindeanu critică acțiunea AUR privind bugetul țării la CCR",
+    "rezumat": "Liderul PSD, Sorin Grindeanu, califică drept iresponsabilitate politică majoră încercarea partidului AUR de a bloca bugetul pe 2027 la Curtea Constituțională. El susține că, după perioada de austeritate promovată de Ilie Bolojan, acțiunile lui George Simion riscă să blocheze întreaga țară.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/sorin-grindeanu-consideram-incercarea-celor-aur-bloca-intregul-buget-tarii-ccr-reprezinta-gest-iresponsabilitate-politica-majora-dupa-austeritatea-ilie-bolojan-aur-vine-blocajul-simion-1922401828002026121323095126",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23095126/1/screenshot-2026-09-23-171903.png?width=640",
+    "data": "2026-12-28T11:32:39Z"
+  },
+  {
+    "titlu": "Mihai Manea explică contextul istoric al tensiunilor dintre SUA și Cuba",
+    "rezumat": "Atacul recent al SUA asupra Havanei face parte dintr-o istorie complexă care durează de peste 125 de ani. Președintele Asociației Profesorilor de Istorie, Mihai Manea, a analizat evoluția relațiilor americano-cubaneze, de la conflictul din 1898 până la criza rachetelor.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/mihai-manea-presedintele-asociatiei-profesorilor-de-istorie-despre-atacul-sua-cuba-este-o-problema-veche-pentru-politica-americana-de-la-1898-la-criza-rachetelor-si-doctrina-donroe",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2025/03/mihai-manea-Antena3-Ytb-e1742239365252.png",
+    "data": "2026-12-28T11:32:39Z"
+  },
+  {
+    "titlu": "Muntele Fuji și vulcanii Japoniei, monitorizați permanent de specialiști",
+    "rezumat": "Japonia adăpostește 111 vulcani activi, reprezentând 7% din totalul mondial, jumătate dintre aceștia fiind supravegheați non-stop. Autoritățile japoneze urmăresc îndeaproape orice semn prevestitor pentru a preveni eventuale dezastre naturale.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/japan/mount-fuji-volcano-eruption-tokyo-b3109015.html",
+    "imagine": "https://static.independent.co.uk/2026/12/28/08/2026-12-28T022829Z_1408937907_RC230OAHZXJM_RTRMADP_3_JAPAN-FUJI-MONITORING.JPG?trim=106,0,106,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-28T11:32:39Z"
+  },
+  {
+    "titlu": "Sistemul de Garanție-Returnare va permite recuperarea banilor pe ambalaje",
+    "rezumat": "Începând din 25 mai 2027, cetățenii vor putea returna ambalajele de băuturi în orice magazin din rețeaua SGR, indiferent de locul cumpărării. Aparatele automate de preluare vor fi amplasate obligatoriu în toate magazinele cu o suprafață mai mare de 100 de metri pătrați.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93682/-toata-lumea-va-fi-impacata--cum-vor-putea-cetatenii-sa-recupereze-banii-pentru-ambalaje",
+    "imagine": "https://storage.moldova1.md/images/86385856-9859-4bce-9ef6-14cf6a2f419e.jpg",
+    "data": "2026-12-28T11:32:39Z"
+  },
+  {
+    "titlu": "A murit Tatiana Tarasova, legendară antrenoare de patinaj artistic",
+    "rezumat": "Tatiana Tarasova, una dintre cele mai titrate antrenoare de patinaj artistic din Rusia, s-a stins din viață la vârsta de 79 de ani. Vestea tristă a fost confirmată duminică de Federația Rusă de Patinaj Artistic.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/tatiana-tarasova-legenda-patinajului-artistic-rus-a-murit-la-79-de-ani",
+    "imagine": "https://www.datocms-assets.com/43475/1798456285-profimedia-1162559677.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-28T11:32:39Z"
+  },
+  {
+    "titlu": "Ministerul Educației a aprobat calendarul pentru înscrierile la creșe și grădinițe",
+    "rezumat": "Ministerul Educației a dat publicității calendarul oficial pentru înscrierea copiilor în învățământul preșcolar și antepreșcolar pentru anul școlar 2027-2028. Părinții își pot înscrie copiii în grupele de creșă și grădiniță respectând termenele stabilite de autorități.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/educatie/calendarul-inscrierilor-la-crese-si-gradinite-pentru-anul-scolar-2027-2028-a-fost-aprobat-datele-anuntate-de-ministerul-educatiei-4097347",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNCUyRjIxJTJGMjY5MTcyOF8yNjkx/NzI4X0luc2NyaWVyaS1sYS1jcmVzYS1z/aS1ncmFkaW5pdGFfLUZvdG8tR2V0dHkt/SW1hZ2VzLmpwZyZ3PTEyMDAmaD02MzAm/emM9MSZoYXNoPTBiMzRhNjhiYTEwODNjZTEwZWFmZjg2MTUxNTQ5MWRl.thumb.jpg",
+    "data": "2026-12-28T11:32:39Z"
+  },
+  {
+    "titlu": "Explozie puternică și prăbușirea unui bloc de locuințe în Germania",
+    "rezumat": "Un bloc de apartamente din orașul german Leverkusen a suferit prăbușiri parțiale în urma unei deflagrații produse luni dimineață. Bilanțul indică cel puțin un mort și patru răniți, în timp ce sute de pompieri și salvatori intervin la fața locului.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/921efaaf56a1785f/totul-era-in-ruine-si-cenusa-un-bloc-de-locuinte-prabusit-dupa-o-explozie-in-germania-cel-putin-un-mort-patru-raniti-si-cautari-sub-daramaturi.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261228131228/f613805d9d733928c8dfecd32141c9fecb47d7d7b46e41a1f8376f67ca977879.jpg",
+    "data": "2026-12-28T11:32:39Z"
+  },
+  {
+    "titlu": "Secretele preparării tradiționale a gözleme-ului găgăuz în satul Congaz",
+    "rezumat": "Gospodinele din satul Congaz păstrează cu sfințenie rețetele tradiționale pentru prepararea delicioaselor plăcinte gözleme. În cadrul etnocomplexului Gagauz Sofrası sunt promovate secretele culinare transmise din generație în generație.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/video-framantat-cu-traditie-secretele-gozleme-ului-gagauz",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/gozleme.jpg",
+    "data": "2026-12-28T11:32:39Z"
+  },
+  {
+    "titlu": "Cuba amenință cu un răspuns ferm după atacul ordonat de Donald Trump",
+    "rezumat": "Liderul cubanez Miguel Díaz-Canel a lansat un avertisment dur la adresa Statelor Unite după intervenția militară dispusă de Donald Trump. Havana a subliniat că va riposta categoric la orice formă de agresiune externă.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/28/cuba-avertizeaza-sua-dupa-atacul-ordonat-de-donald-trump-miguel-diaz-canel-vom-raspunde-ferm-oricarei-agresiuni/315236",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F28%2F5a4966fa-f36f-4a91-afff-838bac52abdd_Emilia-2026-12-28T132417.158.webp&width=1200&height=630",
+    "data": "2026-12-28T11:32:39Z"
+  },
+  {
+    "titlu": "Dificultățile desprinderii societății de moștenirea simbolică a fostului imperiu",
+    "rezumat": "Disputa legată de atribuirea numelui lui Grigore Vieru unei străzi din Bălți evidențiază dificultatea cu care societatea se rupe de trecutul imperial. În paralel, la Moscova, un general rus din trecut a fost inclus recent în calendarul sfinților.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/alexandru-tanase-sfintii-de-serviciu-ai-imperiului",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798456439342-rmi399s9pb.jpg",
+    "data": "2026-12-28T11:32:39Z"
+  },
+  {
+    "titlu": "Bărbat din Buzău arestat preventiv pentru violență extremă și femicid",
+    "rezumat": "Un bărbat în vârstă de 44 de ani din Buzău a fost arestat preventiv pentru omor calificat, fiind acuzat că și-a bătut mortal concubina. Potrivit procurorilor, violențele repetate la care a fost supusă femeia i-ar fi provocat anterior și pierderea fătului.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/femicid/barbat-arestat-omor-calificat-atacuri-partenera-2056063",
+    "imagine": "https://s2.ziareromania.ro/?mmid=cbccb56afb360e9545",
+    "data": "2026-12-28T11:32:39Z"
+  },
+  {
     "titlu": "Ucraina a folosit în luptă noua rachetă balistică FP-7",
     "rezumat": "Ucraina a utilizat în luptă, încă din luna octombrie, noua sa rachetă balistică dezvoltată intern, numită FP-7. Această armă reprezintă un sprijin important pentru capacitățile de apărare ale Kievului.",
     "sursa": "Independent World",
@@ -6199,104 +6298,5 @@
     "link": "https://www.theverge.com/tech/1061679/a-deep-dive-into-the-big-changes-to-my-favorite-recipe-app",
     "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/paprikalead.jpg?quality=90&strip=all&crop=0%2C10.728752477728%2C100%2C78.542495044544&w=1200",
     "data": "2026-12-27T14:12:31Z"
-  },
-  {
-    "titlu": "Sute de șoferi, prinși bătuți la volan de Crăciun",
-    "rezumat": "Polițiștii au depistat 262 de șoferi care au consumat alcool în perioada 24-27 decembrie. Acțiunea a făcut parte dintr-o campanie națională de combatere a conducerii sub influența substanțelor interzise.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/cati-soferi-au-fost-depistati-sub-influenta-alcoolului-in-zilele-de-craciun-4096389",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjIxJTJGMzA4MTI5M18zMDgx/MjkzX3BvbGl0aWEtbWFzaW5hLWlucXVh/bS1nZW9yZ2UtY2FsaW4uanBnJnc9MTIw/MCZoPTYzMCZ6Yz0xJmhhc2g9MDU1ODFk/ZmRjY2E0ZDQxNGFhZTBmNWY2NjNhZDdmZTk=.thumb.jpg",
-    "data": "2026-12-27T14:12:31Z"
-  },
-  {
-    "titlu": "Guvernatorul Băncii Israelului renunță la funcție înainte de termen",
-    "rezumat": "Amir Yaron va părăsi conducerea Băncii Israelului înainte de finalul celui de-al doilea mandat. El s-a aflat la conducerea băncii centrale timp de aproximativ opt ani.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/economic/guvernatorul-bancii-israelului-demisioneaza-inainte-de-incheierea-celui-de-al-doilea-mandat-23866182",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/amir-yaron-scaled.jpg",
-    "data": "2026-12-27T14:12:31Z"
-  },
-  {
-    "titlu": "Performanță istorică pentru un tânăr jucător în NBA",
-    "rezumat": "Cooper Flagg a devenit cel mai tânăr baschetbalist din NBA care a marcat peste 40 de puncte și a oferit mai mult de 15 pase decisive. Jucătorul de la Dallas Mavericks a reușit această performanță în meciul cu Phoenix Suns.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93620/record-in-liga-nord-americana-de-baschet-masculin",
-    "imagine": "https://storage.moldova1.md/images/5fe6d839-555a-4ad2-8758-34a78a355e21.jpg",
-    "data": "2026-12-27T14:12:31Z"
-  },
-  {
-    "titlu": "Costurile estimate pentru hrana câinilor și pisicilor de-a lungul vieții",
-    "rezumat": "O analiză recentă arată că hrana uscată pentru o pisică costă în medie 16.700 de lei pe parcursul vieții. În cazul unui câine de talie mare, cheltuielile pot ajunge până la 57.000 de lei.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/hrana-animale-pe-viata_1006416.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/caini-si-pisici.jpg",
-    "data": "2026-12-27T14:12:31Z"
-  },
-  {
-    "titlu": "Recomandările medicilor pentru combaterea exceselor alimentare de sărbători",
-    "rezumat": "Medicii explică ce se întâmplă în organism după trei zile de mese copioase și consum de alcool. Aceștia oferă sfaturi utile pentru recuperare și menționează simptomele care necesită un consult medical.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/cum-iti-revii-dupa-excesele-alimentare-de-sarbatori-21100385",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/cum-iti-revii-dupa-excesele-alimentare-de-sarbatori-ce-se-intampla-in-organism-dupa-3-zile-de-mese-grele-si-consum-de-alcool-si-ce-recomanda-medicii5-scaled.jpg",
-    "data": "2026-12-27T14:12:31Z"
-  },
-  {
-    "titlu": "Modificări în programul transportului public din Chișinău",
-    "rezumat": "Mai multe rute de autobuz din capitală vor circula după un orar diferit în perioada vacanței de iarnă. Primăria a anunțat că programul va fi adaptat și pentru linia numărul 11 în zilele lucrătoare.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/a6691ce5789cd8b2/atentie-calatori-schimbari-in-programul-transportului-public-din-capitala-cinci-rute-de-autobuz-vor-circula-dupa-un-orar-diferit.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261227111220/49c16057f0e2483587babd333c6bf02b90c1dbba184bcbe6c06089ef8da800d1.png",
-    "data": "2026-12-27T14:02:33Z"
-  },
-  {
-    "titlu": "Copil de 14 ani răpus de gripă la București",
-    "rezumat": "Un adolescent în vârstă de 14 ani a decedat duminică la Spitalul Marie Curie din Capitală. Decesul a fost provocat de o formă severă de miocardită, o complicație a gripei de tip A.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/un-copil-de-14-ani-a-murit-la-spitalul-marie-curie-din-bucuresti-dupa-complicatii-ale-gripei-tip-a-23866186",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/spital-scaled.jpg",
-    "data": "2026-12-27T14:02:33Z"
-  },
-  {
-    "titlu": "Adolescent decedat din cauza unei complicații severe a gripei",
-    "rezumat": "Un băiat de 14 ani a murit la Spitalul Marie Curie din București, diagnosticat cu gripă de tip A. Acesta a suferit o miocardită acută, care i-a afectat grav mușchiul inimii.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/un-baiat-de-14-ani-diagnosticat-cu-gripa-de-tip-a-a-murit-la-spitalul-marie-curie-din-bucuresti-a-facut-miocardita.html",
-    "imagine": "https://stirileprotv.ro/img/2025/11/03/220000/62588398.jpg?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-27T14:02:33Z"
-  },
-  {
-    "titlu": "Cele mai importante evenimente din domeniul energiei",
-    "rezumat": "Rețelele electrice, energia curată și o turbină eoliană istorică au atras cel mai mult atenția cititorilor în acest an. Topul reflectă evoluțiile majore din sectorul energetic.",
-    "sursa": "IEEE Spectrum",
-    "regiune": "INT",
-    "link": "https://spectrum.ieee.org/top-power-energy-news-2026",
-    "imagine": "https://spectrum.ieee.org/media-library/colorful-overlapping-silhouettes-of-electrical-transmission-towers.jpg?id=68953855&width=1200&height=600&coordinates=0%2C146%2C0%2C350",
-    "data": "2026-12-27T14:02:33Z"
-  },
-  {
-    "titlu": "Adolescent arestat în Pitești după un conflict armat",
-    "rezumat": "Un tânăr de 17 ani din Pitești a fost reținut preventiv în prima zi de Crăciun. Acesta este suspectat că ar fi împușcat un bărbat de 28 de ani folosind un pistol cu bile de cauciuc.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/adolescent-17-ani-arestat-pitesti-tanar-impuscat-pistol-bile-cauciuc-21100401",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/11/shutterstock_1970150425-scaled-1.jpg",
-    "data": "2026-12-27T14:02:33Z"
-  },
-  {
-    "titlu": "Noi inițiative privind reunificarea Irlandei, pregătite pentru 2027",
-    "rezumat": "Executivul de la Dublin ar urma să lanseze la începutul anului viitor o serie de măsuri pregătitoare pentru reunificare. Anunțul a fost făcut de vicepremierul Simon Harris.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/guvernul-irlandez-ar-putea-prezenta-noi-initiative-privind-reunificarea-irlandei-in-2027_1008499.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/irlanda.jpg",
-    "data": "2026-12-27T14:02:33Z"
   }
 ]
