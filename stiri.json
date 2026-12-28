@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Cum afectează frigul iernii mașinile clasice și hibride",
+    "rezumat": "Temperaturile scăzute nu afectează doar autovehiculele electrice. O analiză recentă arată cum frigul influențează negativ bateriile, consumul de combustibil și costurile de întreținere pentru mașinile cu ardere internă și hibride.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/masinile-motoare-termice-si-hibride-iarna-consum_1008584.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/02/iarna-6754839845784392.jpg",
+    "data": "2026-12-28T09:12:14Z"
+  },
+  {
+    "titlu": "SUA anunță un atac militar de precizie asupra Cubei",
+    "rezumat": "Președintele american Donald Trump a declarat că armata SUA a lovit o facilitate militară și un șantier naval din portul Havana. Liderul de la Casa Albă a lansat un avertisment ferm, afirmând că SUA sunt pregătite.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/stirile-zilei/trump-anunta-un-atac-al-sua-asupra-cubei-si-lanseaza-un-avertisment-suntem-pregatiti-primele-reactii-din-cuba-23866387",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/hepta_9229691-scaled.jpg",
+    "data": "2026-12-28T09:12:14Z"
+  },
+  {
+    "titlu": "Volvo returnează bani șoferilor pentru energia folosită acasă",
+    "rezumat": "Producătorul auto Volvo oferă o compensație financiară pentru fiecare kilowatt-oră consumat la încărcarea mașinii acasă, în cadrul unui program derulat în Marea Britanie. Proprietarii pot recupera sume importante pe parcursul unui an.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/volvo-iti-da-bani-inapoi-cand-incarci-masina-acasa-unde-poti-recupera-pana-la-448-de-euro-intr-un-an",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Volvo-home-EV-charging-cheaper-16x9-1.jpg",
+    "data": "2026-12-28T09:12:14Z"
+  },
+  {
+    "titlu": "Record istoric de pasageri pe Aeroportul din Chișinău",
+    "rezumat": "Aeroportul Internațional „Eugen Doga” din Chișinău a depășit pragul de șapte milioane de pasageri pe 28 decembrie. Creșterea traficului se datorează în principal extinderii rețelei de zboruri directe.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/numar-record-de-pasageri-la-aeroportul-chisinau-pragul-de-sapte-milioane-atins-pe-28-decembrie",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/chisinau-aeroport.png",
+    "data": "2026-12-28T09:12:14Z"
+  },
+  {
+    "titlu": "Guvernul comasează Oficiul Turismului cu Agenția de Investiții",
+    "rezumat": "Executivul a decis comasarea mai multor structuri statale cu activități similare, începând de anul viitor. Măsura face parte dintr-un plan de eficientizare a cheltuielilor publice.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/decis-la-guvern-oficiul-national-al-turismului-va-fi-comasat-cu-agentia-de-investitii",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798448807767-aauhvs2l6fm.jpeg",
+    "data": "2026-12-28T09:12:14Z"
+  },
+  {
+    "titlu": "Interesul Generației Z pentru inteligența artificială și tarot",
+    "rezumat": "Tinerii din Generația Z explorează noi modalități de a îmbina tehnologia inteligenței artificiale cu practici tradiționale precum citirea în tarot. Tendința reflectă o căutare inedită de conexiune spirituală prin intermediul digitalului.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/generatia-z-cauta-conexiune-intre-inteligenta-artificiala-si-tarot",
+    "imagine": "https://www.ziarulnational.md/getimages/1024x576x2/large/6b321aedd1599_aa0de720-f886-11f1-9640-53a78e398cb4.webp",
+    "data": "2026-12-28T09:12:14Z"
+  },
+  {
+    "titlu": "Ce se știe despre intervenția militară a SUA în Cuba",
+    "rezumat": "Președintele Donald Trump a confirmat că SUA au atacat o facilitate navală în Havana. Această acțiune vine după zile în care au existat speculații privind o intervenție militară americană în regiune.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/articles/ckz66p2x3lzeo",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg",
+    "data": "2026-12-28T09:12:14Z"
+  },
+  {
+    "titlu": "Tragedie în Mureș: O femeie și trei copii au murit într-un incendiu",
+    "rezumat": "O casă din județul Mureș a fost distrusă de un incendiu violent izbucnit luni dimineață. Patru persoane, printre care trei copii cu vârste între 5 și 7 ani, și-au pierdut viața în flăcări.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/incendiu-devastator-in-mures-trei-copii-si-o-femeie-si-au-pierdut-viata-21100741",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2021/01/pompieri-mediafax-1024x682-1.jpg",
+    "data": "2026-12-28T09:12:14Z"
+  },
+  {
+    "titlu": "Reacții dure după atacul american asupra Cubei",
+    "rezumat": "Atacul lansat de SUA împotriva Cubei a fost comparat de analiști cu agresiunea Rusiei asupra Ucrainei. Specialiștii subliniază că statul cubanez nu dispune de o aviație militară sau de aliați regionali care să amenințe puterea Statelor Unite.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/analist-dupa-ce-trump-a-ordonat-un-atac-de-precizie-impotriva-cubei-o-tara-de-10",
+    "imagine": "https://www.datocms-assets.com/43475/1798448865-trump-atac-cuba.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-28T09:12:14Z"
+  },
+  {
+    "titlu": "Evoluția piețelor financiare în 2026 și perspectivele pentru 2027",
+    "rezumat": "Anul 2026 a fost marcat de volatilitate pe piețele financiare, de la prețuri record la petrol până la fluctuații ale acțiunilor din tehnologie. Inteligența artificială, costul energiei și evoluția dolarului american vor continua să influențeze economia și în 2027.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/28/the-market-winners-and-losers-of-2026-will-the-same-trends-continue-in-2027",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/87/90/1200x675_cmsv2_648b1e04-a443-5eb5-a490-4b3a5ac355d2-10038790.jpg",
+    "data": "2026-12-28T09:12:14Z"
+  },
+  {
     "titlu": "Accident matinal între o Tesla și un Volkswagen în Chișinău",
     "rezumat": "Un accident rutier a avut loc pe strada Petru Rareș din capitală, implicând două automobile. Un pasager de 43 de ani a necesitat îngrijiri medicale la fața locului.",
     "sursa": "UNIMEDIA",
@@ -6208,95 +6298,5 @@
     "link": "https://www.ziarulnational.md/horoscopul-zilei-27122026",
     "imagine": "https://www.ziarulnational.md/getimages/1024x1024x2/large/6b30df4a0dc02_horoscop_1.webp",
     "data": "2026-12-27T11:02:11Z"
-  },
-  {
-    "titlu": "Mesajul de Crăciun transmis de Călin și Cristela Georgescu",
-    "rezumat": "Călin și Cristela Georgescu au publicat un mesaj de sărbători pentru susținătorii lor, vorbind despre credință și greutățile vieții. Fostul candidat la președinție se află în prezent sub măsură de arest la domiciliu.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/sa-fie-paine-pe-masa-calin-si-cristela-2582007.html",
-    "imagine": "https://cdn.adh.reperio.news/image-e/e677c196-7302-491f-b1ca-f62c9962f553/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-27T10:52:30Z"
-  },
-  {
-    "titlu": "Trafic infernal pe Valea Prahovei, între Predeal și Bușteni",
-    "rezumat": "Centrul Infotrafic anunță că circulația auto este intensă pe DN 1, spre Ploiești, formându-se coloane de mașini între Predeal și Bușteni. Șoferii sunt sfătuiți să folosească rute ocolitoare.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/trafic-aglomerat-pe-dn-1-intre-predeal-si-busteni-soferii-sunt-sfatuiti-sa-foloseasca-rute-alternative_1008461.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/04/drum-masini.jpg",
-    "data": "2026-12-27T10:52:30Z"
-  },
-  {
-    "titlu": "Premierul britanic cere confiscarea activelor rusești pentru Ucraina",
-    "rezumat": "Oficialul britanic face presiuni asupra aliaților europeni pentru a folosi fondurile rusești înghețate în sprijinul Ucrainei. Soluția ar putea schimba radical situația pe front și finanța efortul de război.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/de-ce-insista-premierul-britanic-pe-confiscarea-activelor-rusesti-solutii-inovatoare-si-speranta-unui-craciun-fara-razboi-in-ucraina",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798367899988-b07cky63404.jpg",
-    "data": "2026-12-27T10:52:30Z"
-  },
-  {
-    "titlu": "Studiu: Data nașterii influențează șansele de a deveni fotbalist profesionist",
-    "rezumat": "O cercetare recentă arată o discrepanță mare în datele de naștere ale fotbaliștilor din top cinci campionate europene. Mai multe federații caută soluții pentru a combate acest dezavantaj legat de vârsta relativă.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/pentru-a-deveni-fotbalist-profesionist-este-preferabil-sa-te-nasti-la-inceputul-anului-arata-un-studiu-1922403927112026121223091465",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23091465/1/fotbal-inq-george-calin.jpg?width=640",
-    "data": "2026-12-27T10:52:30Z"
-  },
-  {
-    "titlu": "Atacuri rusești masive: Infrastructură energetică avariată în opt regiuni ucrainene",
-    "rezumat": "Președintele Volodimir Zelenski a anunțat că mai multe rețele energetice din opt regiuni au fost grav afectate de bombardamente. În urma atacurilor, patru persoane și-au pierdut viața, iar alte 12 au fost rănite.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/zelenski-infrastructura-energetica-din-opt-regiuni-ale-ucrainei-avariata-in-urma-atacurilor-rusesti/33928640.html",
-    "imagine": "https://gdb.rferl.org/bfe19da2-2d16-46ce-f335-08df5c400b87_w1200_h630.jpg",
-    "data": "2026-12-27T10:52:30Z"
-  },
-  {
-    "titlu": "Imagini cu momentul exploziei unei drone în raionul Briceni",
-    "rezumat": "O cameră de la distanță a surprins momentul în care o dronă a explodat în apropierea unei localități din Republica Moldova. Deflagrația a fost extrem de puternică și a luminat cerul pe timp de noapte.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/a7a3929b2f9068a8/video-bubuitura-puternica-si-o-lumina-uriasa-pe-cer-momentul-exploziei-dronei-de-la-briceni-surprins-la-kilometri-distanta-vuiet-infiorator-inregistrat-in-comuna-iarova.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261227121248/34f0ad1fefc8a50c77d80c6270d7258033f228e687730257a6562829ffe16f0e.jpg",
-    "data": "2026-12-27T10:52:30Z"
-  },
-  {
-    "titlu": "Dronă căzută în Republica Moldova: Crater de cinci metri lângă case",
-    "rezumat": "O dronă a explodat la mică distanță de o zonă locuită din Republica Moldova, lăsând în urmă un crater imens. Ministerul Afacerilor Externe de la Chișinău a condamnat ferm acest incident.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/crater-de-cinci-metri-dupa-ce-a-explodat-o-drona-in-republica-moldova-21100242",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/colaj-moldova-jpg.jpeg",
-    "data": "2026-12-27T10:52:30Z"
-  },
-  {
-    "titlu": "Val de turiști pe Valea Prahovei: Aglomerație și coloane pe DN 1",
-    "rezumat": "Traficul rutier este blocat parțial pe DN 1, în zona stațiunilor montane, pe ambele sensuri de mers. Poliția le recomandă conducătorilor auto să se informeze din timp despre starea drumurilor.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/economie/transporturi/aglomeratie-pe-dn-1-intre-statiunile-de-pe-valea-prahovei-pe-ce-sectoare-de-drum-se-circula-in-coloana-4096137",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI3JTJGMzE0NDE1M18zMTQ0/MTUzX0lEMjY4MzcwLUlOUVVBTS1QSE9U/T1MtR1lPWk8tQkFHSElVLmpwZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPWM3MDlj/NmY5NGNmMDJlOGJmYjllZjdlYTJiYWU4ZGE5.thumb.jpg",
-    "data": "2026-12-27T10:52:30Z"
-  },
-  {
-    "titlu": "Milioane de lei plătite de Parlament pentru chirii, deși existau apartamente libere",
-    "rezumat": "Parlamentul Republicii Moldova a cheltuit aproape 5 milioane de lei pe indemnizații de chirie pentru deputați, deși mai multe apartamente de serviciu erau neocupate. Situația a fost semnalată într-un raport al Curții de Conturi.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/apartamente-goale-dar-chirii-platite-din-bani-publici-aproape-5-milioane-de-lei-pentru-cazarea-deputatilor",
-    "imagine": "https://bani.md/wp-content/uploads/2021/11/lei-moldovenesti-1.jpg",
-    "data": "2026-12-27T10:42:23Z"
-  },
-  {
-    "titlu": "Rusia este acuzată că a bruiat mii de zboruri cu semnale GPS false",
-    "rezumat": "Vladimir Putin a fost criticat pentru acțiuni iresponsabile după ce interferențele electronice au făcut ca aeronavele să primească date rătăcite despre propria poziție. Zborurile au fost induse în eroare cu locații GPS false.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/russia-hacking-gps-locations-commercial-flights-b3108783.html",
-    "imagine": "https://static.independent.co.uk/2026/12/18/9/25/iStock-538562013.jpeg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-27T10:42:23Z"
   }
 ]
