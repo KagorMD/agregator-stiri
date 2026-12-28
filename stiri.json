@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Un cuplu britanic închis în Iran cere ajutor internațional",
+    "rezumat": "Craig și Lindsay Foreman, aflați în greva foamei în penitenciarul Evin, fac apel la guverne și organizații internaționale pentru a fi eliberați.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2025/02/AFP__20250215__36XX3AT__v2__HighRes__BritainIranPoliticsDiplomacy-1739897337.jpg?resize=1920%2C1440",
+    "data": "2026-12-28T23:52:16Z"
+  },
+  {
+    "titlu": "Dovezitile prezentate de Casa Albă privind dronele din Cuba lasă experții sceptici",
+    "rezumat": "Administrația de la Washington a justificat un atac prin amenințarea reprezentată de dronele cubaneze. Cu toate acestea, mai mulți cercetători și foști oficiali de la Pentagon consideră probele neconvingătoare.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1063131/trumps-cuban-drone-evidence-hasnt-convinced-these-experts",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/17811f3e7ab2c6be.jpg?quality=90&strip=all&crop=0,14.107375238326,100,71.785249523348",
+    "data": "2026-12-28T23:52:16Z"
+  },
+  {
+    "titlu": "Vladimir Putin și-a cerut scuze Finlandei după incidentul aerian",
+    "rezumat": "Liderul de la Kremlin i-a transmis scuze omologului său finlandez, Alexander Stubb. Gestul vine după ce o rachetă rusească a intrat în spațiul aerian al Finlandei și a fost doborâtă.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/externe/putin-isi-cere-scuze-unei-tari-europene-dupa-ce-o-racheta-ruseasca-a-patruns-in-spatiul-sau-aerian-23866886",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/04/8120586-hepta_mediafax_foto-dpa_hepta-e1781710108259.jpg",
+    "data": "2026-12-28T23:52:16Z"
+  },
+  {
     "titlu": "Trump invocă motive contradictorii pentru intervenția din Cuba",
     "rezumat": "Președintele Donald Trump a oferit explicații fluctuante privind atacul din Cuba. El a invocat atât o amenințare militară iminentă, cât și necesitatea unei schimbări de regim pe insulă.",
     "sursa": "News.ro",
@@ -6270,33 +6297,6 @@
     "regiune": "MD",
     "link": "https://realitatea.md/program-special-la-piata-centrala-de-sarbatori-in-ce-zile-nu-va-activa",
     "imagine": "https://realitatea.md/wp-content/uploads/2026/12/piata-centrala.jpg",
-    "data": "2026-12-28T10:32:26Z"
-  },
-  {
-    "titlu": "Guvernul reduce peste 900 de posturi prin reorganizarea administrației",
-    "rezumat": "Executivul a decis reorganizarea structurilor administrației centrale pentru eficientizarea activității. În urma acestor măsuri, peste 915 posturi vor fi eliminate din sistemul bugetar.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/guvernul-reorganizeaza-administratia-centrala-si-elimina-peste-915-posturi",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b32265e49e73_6b322190ac9da_20261228-1ES_4024.webp",
-    "data": "2026-12-28T10:32:26Z"
-  },
-  {
-    "titlu": "Primele imagini cu șoferul implicat în accidentul grav de la Piața Unirii",
-    "rezumat": "Au apărut primele imagini cu tânărul de 25 de ani considerat responsabil pentru accidentul rutier devastator din zona Piața Unirii. Incidentul s-a soldat cu decesul a patru femei lovite în timp ce traversau strada.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/eveniment/prima-imagine-cu-autorul-masacrului-din-bucuresti-patru-femei-iau-cazut-victime-676945.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F28%2F676945%2Fcriminalul-1-6af8a3e1.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-28T10:32:26Z"
-  },
-  {
-    "titlu": "SUA confirmă atacul cu avioane F-35 asupra unor ținte din Cuba",
-    "rezumat": "Secretarul american al Apărării, Pete Hegseth, a declarat că avioane F-35 au efectuat un atac în Cuba pentru a distruge drone ofensive. Oficialul a avertizat că orice încercare de represalii va primi un răspuns ferm din partea Statelor Unite.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/atacul-sua-asupra-cubei-a-fost-executat-de-avioane-f-35-a-anuntat-pete-hegseth-orice-represalii-vor-fi-intampinate-cu-forta",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798450389477-2fckbzoz0di.jpeg",
     "data": "2026-12-28T10:32:26Z"
   }
 ]
