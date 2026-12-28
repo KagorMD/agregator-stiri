@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Unde să călătorești în 2027 pentru un buget avantajos",
+    "rezumat": "Aprecierea dolarului american le oferă turiștilor americani posibilitatea unor vacanțe mai avantajoase în străinătate. Mexicul se numără printre principalele destinații recomandate pentru un raport bun calitate-preț.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/places-travel-get-most-bang-for-us-dollar-2026-12",
+    "imagine": "https://i.insider.com/6b25409e666adb1ee15a3d66?width=1200&format=jpeg",
+    "data": "2026-12-28T14:42:08Z"
+  },
+  {
+    "titlu": "Opt survolări neautorizate ale spațiului aerian moldovenesc",
+    "rezumat": "Opt încălcări ale spațiului aerian au fost înregistrate în Republica Moldova de la începutul lunii decembrie. Printre acestea se numără o dronă cu încărcătură explozivă care s-a prăbușit în raionul Soroca.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/opt-survolari-neautorizate-ale-spatiului-aerian-inregistrate-de-la-inceputul-lunii-decembrie",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798468543772-egouyjpdq97.jpg",
+    "data": "2026-12-28T14:42:08Z"
+  },
+  {
+    "titlu": "Licitație de 309 milioane de lei pentru e-ticketing în Chișinău",
+    "rezumat": "Primăria Chișinău a inițiat o licitație internațională pentru introducerea sistemului de taxare electronică în transportul public. Valoarea estimată a contractului depășește 309 milioane de lei.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93703/taxare-electronica-in-transportul-public-din-chisinau-licitatie-de-peste-309-milioane-de-lei",
+    "imagine": "https://storage.moldova1.md/images/4cf77da3-9649-4ba2-9e86-d5419bc4e894.jpg",
+    "data": "2026-12-28T14:42:08Z"
+  },
+  {
+    "titlu": "Cuba rupe legăturile diplomatice cu Statele Unite",
+    "rezumat": "Ministrul cubanez de Externe a calificat recentele evenimente drept un atac militar perfid din partea Washingtonului. În urma acestora, Havana a decis întreruperea relațiilor diplomatice cu SUA.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/cuba-rupe-relatiile-diplomatice-cu-sua-dupa-atacul-de-la-havana",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/Bruno-Rodriguez-Parrilla.jpg",
+    "data": "2026-12-28T14:42:08Z"
+  },
+  {
+    "titlu": "Model de inteligență artificială vocală inclus într-un cod QR",
+    "rezumat": "Un laborator din Nepal a reușit să comprime un model complex de generare a vocii într-un cod QR compact. Tehnologia permite funcționarea directă, fără a fi nevoie de descărcări prealabile.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/un-laborator-a-introdus-un-model-ai-de-voce-intr-un-cod-qr-de-doar-2-795-de-octeti-functioneaza-fara-descarcare",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Inteligenta-artificiala-prompt-aprobare.jpg",
+    "data": "2026-12-28T14:42:08Z"
+  },
+  {
+    "titlu": "Ultimele știri și evenimente locale din Iași",
+    "rezumat": "Platforma de știri oferă actualizări constante, noutăți și informații de ultimă oră dedicate exclusiv orașului Iași și regiunii.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/regional/digi24-iasi",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwcyUzQSUyRiUy/Rnd3dy5kaWdpMjQucm8lMkZzdGF0aWMl/MkZ0aGVtZS1yZXBvJTJGYmluJTJGaW1h/Z2VzJTJGZGlnaTI0LXJvLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTMyOTg3/N2FkNmU5OGJkNmM2YzhhMWUyMzlmOWNkMDYw.thumb.jpg",
+    "data": "2026-12-28T14:42:08Z"
+  },
+  {
+    "titlu": "Nouă vizită a lui Ozerov la Tiraspol și discuțiile cu Neagu",
+    "rezumat": "Ozerov a efectuat o nouă vizită de inspecție la Tiraspol, unde a abordat subiectul vremurilor dificile actuale. Oficialul a purtat discuții pe această temă cu Neagu.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/ozerov-intr-o-noua-inspectie-la-tiraspol-vorbeste-despre-vremuri-dificile-ce-i-a-spus-neagu",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/neagu-1.jpg",
+    "data": "2026-12-28T14:42:08Z"
+  },
+  {
+    "titlu": "Atac militar american în Cuba și ruperea relațiilor diplomatice",
+    "rezumat": "Armata SUA a efectuat un atac de precizie împotriva portului Havana, vizând infrastructura militară, conform anunțului făcut de Donald Trump. În replică, Cuba a condamnat ferm acțiunea și a întrerupt relațiile diplomatice.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/update-armata-sua-lansat-atac-precizie-impotriva-cubei-anunta-donald-trump-32-bombe-ghidate-au-vizat-portul-havana-cuba-rupe-relatiile-diplomatice-sua-avertisment-ambasadei-sua-cuba-spune-moscova-1922402528002026120923094364",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23094364/1/trump-amenintator.jpg?width=640",
+    "data": "2026-12-28T14:42:08Z"
+  },
+  {
+    "titlu": "Tradiția germană a porcșișorilor din marțipan pentru Anul Nou",
+    "rezumat": "Cofetarii din Germania pregătesc tradiționalii porcușori din marțipan pentru a aduce noroc de Anul Nou. Această specialitate dulce este legată istoric de orașul hanseatic Lübeck și vechile rute comerciale baltice.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/28/germanys-confectioners-prepare-lucky-marzipan-pigs-for-new-year",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/01/30/1200x675_cmsv2_5dc6fc05-e429-5461-8573-a33a0565b310-10050130.jpg",
+    "data": "2026-12-28T14:42:08Z"
+  },
+  {
+    "titlu": "Presiunile crescute ale administrației Trump asupra Cubei",
+    "rezumat": "Statele Unite și-au intensificat măsurile coercitive împotriva Cubei, trecând de la blocada petrolieră la acțiuni militare directe. Această escaladare vine pe fondul schimbărilor politice recente din regiune și al înlăturării aliaților de la Caracas.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/de-la-blocada-petroliera-la-atacul-militar-cum-a-intensificat-donald-trump-presiu",
+    "imagine": "https://www.datocms-assets.com/43475/1798467110-profimedia-1162658551.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-28T14:42:08Z"
+  },
+  {
     "titlu": "Bogdan Lobonț și Cristian Pulhac, invitați la emisiunea VoyoSport Live",
     "rezumat": "Foștii fotbaliști Bogdan Lobonț și Cristian Pulhac sunt invitații emisiunii VoyoSport Live. Producția este difuzată zilnic, de luni până vineri, pe platforma VOYO.",
     "sursa": "Sport.ro",
@@ -33,15 +123,6 @@
     "regiune": "RO",
     "link": "https://www.mediafax.ro/stirile-zilei/statele-unite-au-atacat-cuba-trump-nu-cedeaza-dupa-ce-rusia-si-china-au-condamnat-loviturile-ar-putea-urma-si-altele-riposta-presedintelui-diaz-canel-fortele-armate-sun-23866387",
     "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/hepta_9229691-scaled.jpg",
-    "data": "2026-12-28T14:32:38Z"
-  },
-  {
-    "titlu": "România interzice software-ul rusesc pentru instituțiile publice până în 2035",
-    "rezumat": "Statul român a prelungit interdicția privind utilizarea softurilor controlate de Rusia până în 2035. Măsura vizează reducerea riscurilor de securitate cibernetică în sectorul public și privat.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/romania-prelungeste-pana-in-2035-interdictia-pentru-software-ul-rusesc-ce-programe-nu-mai-pot-fi-folosite-de-institutiile-publice-si-de-anumite-firme",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/software-rusesc-romania-lege-senat.jpg",
     "data": "2026-12-28T14:32:38Z"
   },
   {
@@ -6217,86 +6298,5 @@
     "link": "https://moldova1.md/p/93640/de-la-ceaiuri-din-plante-la-baba-neagra-bunatati-si-daruri-la-targul-de-craciun-din-soroca",
     "imagine": "https://storage.moldova1.md/images/ac7e78e1-4e65-4014-934f-024919dce293.jpg",
     "data": "2026-12-27T19:32:14Z"
-  },
-  {
-    "titlu": "Dronă neidentificată, surprinsă în spațiul aerian al Republicii Moldova",
-    "rezumat": "O dronă cu propulsie reactivă a traversat frontiera moldoveană venind dinspre regiunea ucraineană Odesa. Aparatul a intrat neautorizat în spațiul aerian și s-a îndreptat spre localitatea Carmanova.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/aparare/un-nou-zbor-neautorizat-in-spatiul-aerian-al-republicii-moldova-o-drona-cu-propulsie-reactiva-a-traversat-frontiera-dinspre-regiunea-odesa-23866262",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/07/hepta_7795796-scaled.jpg",
-    "data": "2026-12-27T19:22:39Z"
-  },
-  {
-    "titlu": "Un cetățean român, găsit fără viață într-o clădire din Italia",
-    "rezumat": "Un român în vârstă de 35 de ani a fost descoperit decedat într-o construcție abandonată din apropierea Romei. Anchetatorii iau în calcul ipoteza ca decesul să fi fost provocat de frig.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/roman-gasit-mort-cladire-abandonata-italia-21100554",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/politie-italia-copie.jpg",
-    "data": "2026-12-27T19:22:39Z"
-  },
-  {
-    "titlu": "Avertisment privind spionajul chinezesc pe rețelele de socializare",
-    "rezumat": "Serviciile secrete occidentale avertizează că agenții chinezi vizează experți europeni prin intermediul platformelor LinkedIn și WhatsApp. Aceștia folosesc profiluri false pentru a stabili contacte și a obține informații.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/spionajul-la-un-click-distanta-cum-vaneaza-retelele-chinei-experti-europeni-pe-linkedin-si-whatsapp",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/china-spionaj.webp",
-    "data": "2026-12-27T19:22:39Z"
-  },
-  {
-    "titlu": "Transferul lui Andrei Burcă la Liaoning Tieren stârnește controverse",
-    "rezumat": "Mutarea fotbalistului român Andrei Burcă la echipa chineză Liaoning Tieren a generat dezbateri aprinse în rândul suporterilor. Fanii analizează randamentul defensiv al jucătorului în contextul rezultatelor anterioare.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/stranieri/uneori-trebuia-sa-faca-si-pe-portarul-chinezii-s-au-aprins-dupa-ce-andrei-burca-a-schimbat-echipa.html",
-    "imagine": "https://www.sport.ro/img/2026/10/26/165223/interior-burca.jpg?fm=jpg&q=80&fit=crop&crop=1157%2C651%2C20%2C0&w=1280",
-    "data": "2026-12-27T19:22:39Z"
-  },
-  {
-    "titlu": "Elon Musk estimează că inteligența artificială va depăși omul până în 2027",
-    "rezumat": "Miliardarul american prevede că sistemele de inteligență artificială vor deveni mai inteligente decât orice om până la sfârșitul anului 2026 sau 2027. De asemenea, el estimează că până la începutul anilor 2030 AI-ul ar putea depăși inteligența întregii umanități.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/mapamond/citatul-anului-de-la-elon-musk-pana-la-sfarsitul-lui-2026-vom-avea-o-ai-mai-inteligenta-decat-oricare-om-ce-predictii-mai-face-4096629",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI3JTJGMzE0NDM4NV8zMTQ0/Mzg1X3Byb2ZpbWVkaWEtMTA2ODM0OTk4/Mi0xLmpwZyZ3PTEyMDAmaD02MzAmemM9/MSZoYXNoPTJlZTQxOGNkMGY0MTk2ZTllOGU3Mjk1NTRiZmQ2MzZm.thumb.jpg",
-    "data": "2026-12-27T19:22:39Z"
-  },
-  {
-    "titlu": "Beneficiile consumului zilnic de afine pentru sănătatea creierului",
-    "rezumat": "Un studiu recent arată că un consum zilnic de afine, timp de trei luni, poate îmbunătăți semnificativ fluxul sanguin la nivelul creierului. Cercetătorii subliniază că acest obicei simplu ajută la menținerea sănătății cognitive odată cu înaintarea în vârstă.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/ce-efect-au-afinele-asupra-creierului-daca-sunt-consumate-zilnic-timp-de-trei-luni-descoperirea-cercetatorilor",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/medic-creier.webp",
-    "data": "2026-12-27T19:12:50Z"
-  },
-  {
-    "titlu": "O româncă și un albanez, prinși după un jaf bancar în Spania",
-    "rezumat": "Poliția spaniolă a reținut doi suspecți, o româncă și un cetățean albanez, la doar câteva zile după ce ar fi furat 800.000 de euro dintr-o bancă de lângă Barcelona. Deși jaful a fost planificat, o greșeală comisă de aceștia i-a dat de gol.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/mapamond/greseala-incredibila-care-a-dat-de-gol-o-romanca-implicata-intr-un-jaf-de-800-000-de-euro-la-o-banca-din-spania-4096609",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI3JTJGMzE0NDM3OV8zMTQ0/Mzc5X3Byb2ZpbWVkaWEtMDEwMzk2NDMz/NS0yLmpwZyZ3PTEyMDAmaD02MzAmemM9/MSZoYXNoPWY4ZDRlMjcxY2VkNjgxNWFhMThjNDdhM2IzNDQwOWNk.thumb.jpg",
-    "data": "2026-12-27T19:12:50Z"
-  },
-  {
-    "titlu": "Bilete de avion de 500 de euro pentru moldovenii din diasporă",
-    "rezumat": "Moldovaenii stabiliți în străinătate plătesc sume considerabile pentru a reveni acasă de sărbători, prețurile biletelor de avion spre Chișinău fiind de până la trei ori mai mari decât în mod normal. În ciuda costurilor ridicate, dorul de familie îi determină să facă acest sacrificiu.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/se-merita-daca-familia-e-acasa-moldovenii-din-diaspora-platesc-sute-de-euro-pentru-a-reveni-de-sarbatori-video---2775136.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/27/1798398207-043048d3-c4da-4849-a5a7-665bcc015e69.webp",
-    "data": "2026-12-27T19:12:50Z"
-  },
-  {
-    "titlu": "Pensionari din Cruzești și-au înlocuit mașina de spălat prin programul EcoVoucher",
-    "rezumat": "Un cuplu de pensionari din comuna Cruzești a reușit să își reducă facturile la energie electrică după ce a schimbat o mașină de spălat veche de peste două decenii. Noua achiziție a fost realizată cu sprijinul programului guvernamental EcoVoucher.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/ec114a6e4dd0a928/doi-pensionari-din-cruzesti-si-au-schimbat-masina-de-spalat-cu-ajutorul-ecovoucher-aparatul-vechi-avea-peste-20-de-ani.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261226171228/66a31c95-c778-4591-9c93-86e4da9351e0.png",
-    "data": "2026-12-27T19:12:50Z"
   }
 ]
