@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Politica financiară a Marii Britanii în vizor",
+    "rezumat": "Ultimele analize și știri privind intersecția dintre politicile financiare, reglementările și scena politică din Marea Britanie. Informații actualizate despre măsurile economice luate la nivel guvernamental.",
+    "sursa": "Politico Europe",
+    "regiune": "INT",
+    "link": "https://www.politico.eu/section/financial-services-uk",
+    "imagine": "https://www.politico.eu/wp-content/themes/politico/assets/images/politico-billboard.png",
+    "data": "2026-12-28T20:12:09Z"
+  },
+  {
+    "titlu": "Critici internaționale după atacul SUA în Cuba",
+    "rezumat": "Experții în drept internațional susțin că intervenția militară a SUA în Cuba încalcă legislația internă și internațională. Democrații din Congres promit acțiuni, în timp ce comunitatea globală este chemată să condamne incidentul.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b32aedada38a-1798483674.jpg?resize=1920%2C1440",
+    "data": "2026-12-28T20:12:09Z"
+  },
+  {
+    "titlu": "Bogdan Lobonț a desemnat cel mai valoros tehnician român",
+    "rezumat": "Fostul internațional român și-a exprimat clar preferințele privind cel mai bun antrenor român al momentului. Declarațiile au fost făcute în cadrul unei emisiuni difuzate în direct pe o platformă sportivă.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-extern/bogdan-lobont-a-numit-cel-mai-bun-antrenor-roman-fara-doar-si-poate.html",
+    "imagine": "https://www.sport.ro/img/2026/12/28/200957/lobont.jpg?fm=jpg&q=80&fit=crop&crop=7087%2C3987%2C0%2C148&w=1280",
+    "data": "2026-12-28T20:12:09Z"
+  },
+  {
+    "titlu": "Secretarul general ONU condamnă intervenția SUA în Cuba",
+    "rezumat": "Antonio Guterres a reacționat ferm la atacul lansat de SUA în Cuba. Acesta a cerut tuturor părților implicate să evite o nouă escaladare a tensiunilor.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/guterres-condamna-atacul-sua-in-cuba-si-cere-evitarea-unei-noi-escaladari",
+    "imagine": "https://www.ziarulnational.md/getimages/860x564x2/large/6b32b45a272d8_guterres-cuba-ap.webp",
+    "data": "2026-12-28T20:12:09Z"
+  },
+  {
+    "titlu": "Noi investiții guvernamentale în Baza Aeriană de la Borcea",
+    "rezumat": "Ministrul Apărării a anunțat suplimentarea fondurilor pentru infrastructura militară de la Borcea. Oficialul le-a mulțumit aviatorilor români pentru profesionalismul de care dau dovadă în misiune.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/stefan-radu-oprea-investitii-baza-aeriana-borcea-21101270",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/niculescu-oprea.jpg",
+    "data": "2026-12-28T20:12:09Z"
+  },
+  {
+    "titlu": "NASA pregătește racheta pentru misiunea Artemis III",
+    "rezumat": "Agenția spațială americană a mutat racheta SLS pe platforma de lansare 39B. Urmează o serie de teste cruciale pentru sistemul de alimentare cu combustibil înaintea misiunii Artemis III.",
+    "sursa": "NASA News",
+    "regiune": "INT",
+    "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
+    "imagine": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg",
+    "data": "2026-12-28T20:12:09Z"
+  },
+  {
+    "titlu": "Temeri în Silicon Valley privind industria de apărare",
+    "rezumat": "Startup-urile din domeniul tehnologiilor militare sunt îngrijorate de evoluția pieței sub noua administrație. Boom-ul așteptat în sectorul producătorilor de armament high-tech întârzie să apară.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/silicon-valleys-defense-startups-worry-trump-bet-might-go-bust-2026-12",
+    "imagine": "https://i.insider.com/6b32ba45616bd8d572a4689f?width=1200&format=jpeg",
+    "data": "2026-12-28T20:12:09Z"
+  },
+  {
+    "titlu": "Efectele războiului se resimt pe mesele de sărbători în Rusia",
+    "rezumat": "Pe fondul conflictului din Ucraina și al inflației, mulți cetățeni ruși sunt nevoiți să renunțe la produsele tradiționale scumpe. Mesele festive de Anul Nou devin mult mai modeste, cu reduceri la caviar și somon.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/ue/razboiul-din-ucraina-se-simte-si-la-mesele-de-sarbatori-rusii-renunta-la-somon-si-reduc-portiile-de-caviar-4098127",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjI5JTJGMzAzNTY4NF8zMDM1/Njg0X09XVXdNV1EzTkdGaFkyWmtOV1kw/T0RNd09EYzFaR0UyWkRjNE5ERTJPQV90/aHVtYl8uanBnJnc9MTIwMCZoPTYzMCZ6/Yz0xJmhhc2g9Njc5NzU2NWRlMDRmODQxNWM0YzhiMjAxNmM5NWJjNjA=.thumb.jpg",
+    "data": "2026-12-28T20:12:09Z"
+  },
+  {
+    "titlu": "Audiențe remarcabile pentru postul public de Crăciun",
+    "rezumat": "Televiziunea publică din Republica Moldova a atras zeci de mii de telespectatori pe minut în ziua de Crăciun. Oferta editorială variată a menținut ridicat interesul publicului pentru programele tradiționale.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93735/moldova-1-in-casele-telespectatorilor-de-craciun-aproape-64-000-de-spectatori-pe-minut",
+    "imagine": "https://storage.moldova1.md/images/575d68fe-cb46-4b50-8e24-13d03803e86b.jpg",
+    "data": "2026-12-28T20:12:09Z"
+  },
+  {
+    "titlu": "Reacția Bucureștiului față de situația din Cuba",
+    "rezumat": "Ministerul Afacerilor Externe a subliniat că România sprijină aspirațiile la pace ale poporului cubanez. Oficialii români au reiterat angajamentul ferm față de normele dreptului internațional și Carta ONU.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/pozitia-oficiala-a-romaniei-fata-de-atacul-sua-in-cuba-sus-inem-aspira-iile-poporului-cubanez-de-a-trai-in-pace.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/28/074908/06_sua_cuba-t2768.webp?fm=jpg&q=80&fit=crop&crop=602%2C339%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-28T20:12:09Z"
+  },
+  {
+    "titlu": "Tânăr trimis în judecată pentru furturi masive din lăcașuri de cult",
+    "rezumat": "Un suspect în vârstă de 19 ani este acuzat că a prădat mai multe biserici din Chișinău și diverse raioane. Prejudiciul total din furturile comise într-o singură lună depășește jumătate de milion de lei.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/b73a0d3170fb6993/peste-500000-de-lei-furati-din-biserici-intr-o-singura-luna-un-tanar-de-19-ani-trimis-in-judecata.html",
+    "imagine": "https://media.unimedia.info/unimedia/2026122814124/b250b771884a1b580fb8ae92620865ee7aa7180f72d1558c11f59dbd342f3b13.png",
+    "data": "2026-12-28T20:12:09Z"
+  },
+  {
+    "titlu": "CSO Voluntari încheie anul pe primul loc în baschetul masculin",
+    "rezumat": "Echipa ilfoveană s-a impus dramatic în prelungiri pe terenul celor de la CS Vâlcea, scor 103-102. În urma acestui succes obținut în Liga Națională, CSO Voluntari își menține poziția de lider la finalul lui 2026.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/baschet-masculin-cso-voluntari-victorie-in-prelungiri-cu-cs-valcea-in-liga-nationala-si-incheie-lider-anul-2026-1922400628072026122223096924",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23096924/1/vol-enbl-2.jpg?width=640",
+    "data": "2026-12-28T20:12:09Z"
+  },
+  {
     "titlu": "Donald Trump îi cere lui Emmanuel Macron să se concentreze pe Franța",
     "rezumat": "Președintele american Donald Trump l-a îndemnat pe omologul său francez să ignore situația din Cuba. Liderul de la Casa Albă i-a sugerat lui Emmanuel Macron să se ocupe de problemele interne ale Franței.",
     "sursa": "Economica.net",
@@ -6190,113 +6298,5 @@
     "link": "https://www.euronews.com/2026/12/28/the-market-winners-and-losers-of-2026-will-the-same-trends-continue-in-2027",
     "imagine": "https://images.euronews.com/articles/stories/10/03/87/90/1200x675_cmsv2_648b1e04-a443-5eb5-a490-4b3a5ac355d2-10038790.jpg",
     "data": "2026-12-28T09:12:14Z"
-  },
-  {
-    "titlu": "Accident matinal între o Tesla și un Volkswagen în Chișinău",
-    "rezumat": "Un accident rutier a avut loc pe strada Petru Rareș din capitală, implicând două automobile. Un pasager de 43 de ani a necesitat îngrijiri medicale la fața locului.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/7da29a509d011897/video-o-tesla-si-un-volkswagen-avariate-dupa-un-accident-matinal-pe-strada-petru-rares-un-pasager-a-primit-ingrijiri-medicale.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261228101228/814e2817cdc0ec44d5b3ed6eaca47a38d41b6d0a48b1053401ae8f456eb64ce4.jpg",
-    "data": "2026-12-28T09:02:29Z"
-  },
-  {
-    "titlu": "O școală din Neamț a fost salvată de un singur elev",
-    "rezumat": "Înscrierea unui singur copil la clasa pregătitoare a salvat de la desființare o școală din comuna Vulpășești, județul Neamț. Datele Ministerului Educației arată că sute de școli rurale au un număr extrem de mic de elevi.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/scoala-salvata-de-un-elev-intr-o-comuna-din-neamt-transferul-unui-copil-de-la-gradinita-la-clasa-pregatitoare-a-oprit-desfiintarea-unei-scoli-in-ultima-clipa-aproape-600-de-scoli-de-la-sat-au-cel-m",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/clasa-carti-banci-scoala-Vulpasesti-Neamt.jpg",
-    "data": "2026-12-28T09:02:29Z"
-  },
-  {
-    "titlu": "Donald Trump anunță un atac militar american asupra Cubei",
-    "rezumat": "Președintele SUA a declarat că armata americană a lansat un atac de precizie împotriva portului Havana pentru a distruge programul de rachete și drone al Cubei.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/update-armata-sua-lansat-atac-precizie-impotriva-cubei-anunta-donald-trump-statele-unite-au-vizat-portul-havana-primele-reactii-surse-planificate-atacuri-exceptia-cazului-cuba-riposteaza-video-foto-1922402528002026120923094364",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23094364/1/trump-amenintator.jpg?width=640",
-    "data": "2026-12-28T09:02:29Z"
-  },
-  {
-    "titlu": "Prețul energiei electrice crește din nou în România și Moldova",
-    "rezumat": "După ieftinirile de Crăciun, energia electrică s-a scumpit semnificativ pe piețele angro. Prețul de bază pe piața spot a crescut cu aproape 50% pentru livrările recente.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/dupa-ieftinirile-de-craciun-energia-electrica-se-scumpeste-din-nou-pe-bursele-din-moldova-si-romania",
-    "imagine": "https://realitatea.md/wp-content/uploads/2025/12/cover-lumina.jpg",
-    "data": "2026-12-28T09:02:29Z"
-  },
-  {
-    "titlu": "Prima reacție a Cubei după atacul militar lansat de SUA",
-    "rezumat": "Un oficial cubanez a publicat un mesaj sfidător pe rețelele de socializare la scurt timp după anunțul președintelui american Donald Trump privind loviturile din portul Havana.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/patria-sau-moartea-prima-reactie-oficiala-din-partea-cubei-dupa-atacul-de-precizie-al-sua-4097065",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjA1JTJGMzA1NDk5M18zMDU0/OTkzX3N1YS1jdWJhLXN0ZWFndXJpLWRy/YXBlbGUtcHJvZmltZWRpYS0wMzEzNjk4/NzE1LnBuZyZ3PTEyMDAmaD02MzAmemM9/MSZoYXNoPTQ4ZTI3OGJjZjcxYjQ3YTRhZWE2OTA1ODIyYWU3YzE5.thumb.jpg",
-    "data": "2026-12-28T09:02:29Z"
-  },
-  {
-    "titlu": "Ce venituri a declarat noua șefă a CNAS din Republica Moldova",
-    "rezumat": "Svetlana Dascal, recent numită la conducerea Casei Naționale de Asigurări Sociale, a încasat anul trecut peste 700.000 de lei din funcția de adjunctă a instituției, potrivit declarației de avere.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/cat-de-bogata-este-noua-sefa-a-pensiilor-din-republica-moldova",
-    "imagine": "https://bani.md/wp-content/uploads/2026/12/dascal_.jpg",
-    "data": "2026-12-28T09:02:29Z"
-  },
-  {
-    "titlu": "Lovituri americane vizând baze militare din portul Havana",
-    "rezumat": "Statele Unite au atacat obiective militare din Cuba, președintele Donald Trump anunțând distrugerea unor arme și lansând avertismente la adresa regimului.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/tehnologie-militara/sua-au-atacat-cuba-donald-trump-anunta-lovirea-unor-facilitati-militare-din-portul-havana-care-ar-fi-fost-utilizate-pentru-dezvoltarea-de-drone-si-rachete-19292103",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/distrugator-uss-mitscher-lansare-racheta-antinava-harpoon.jpg",
-    "data": "2026-12-28T09:02:29Z"
-  },
-  {
-    "titlu": "Jucătorii de GTA VI riscă suspendarea contului pe Xbox",
-    "rezumat": "Mai mulți utilizatori de Xbox s-au trezit cu conturile blocate după ce au deblocat o anumită performanță în jocul GTA VI, care a declanșat sisteme de raportare.",
-    "sursa": "Zona IT",
-    "regiune": "RO",
-    "link": "https://zonait.ro/grand-theft-auto-vi-gta",
-    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/Grand-Theft-Auto-VI-GTA.jpg",
-    "data": "2026-12-28T09:02:29Z"
-  },
-  {
-    "titlu": "Svetlana Dascal preia conducerea Casei Naționale de Asigurări Sociale",
-    "rezumat": "Guvernul a aprobat numirea Svetlanei Dascal în funcția de director general al CNAS. Aceasta a ocupat anterior poziția de adjunct al instituției încă din anul 2020.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/04510a48ec0fd99d/svetlana-dascal-numita-director-general-al-casei-nationale-de-asigurari-sociale.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026122810120/2804e1ae-f17d-4eb2-9a4b-49f72da1c00c.jpg",
-    "data": "2026-12-28T09:02:29Z"
-  },
-  {
-    "titlu": "Un tânăr fotbalist dorit de granizii din SuperLiga și-a decis viitorul",
-    "rezumat": "Unul dintre cei mai promițători tineri jucători din fotbalul românesc a ales noua sa echipă și a semnat deja contractul. Transferul a fost disputat între echipe de top precum FCSB, Dinamo și Rapid.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/disputat-de-fcsb-dinamo-si-rapid-decarul-autentic-a-ales-si-a-semnat-deja-contractul.html",
-    "imagine": "https://www.sport.ro/img/2026/07/03/103723/fcsb-dinamo-rapid.jpg?fm=jpg&q=80&fit=crop&crop=1280%2C720%2C0%2C0&w=1280",
-    "data": "2026-12-28T08:52:42Z"
-  },
-  {
-    "titlu": "Japonia a executat doi deținuți condamnați la moarte",
-    "rezumat": "Autoritățile din Japonia au dus la îndeplinire două condamnări la moarte. Printre cei executați se numără și autorul unui masacru soldat cu 19 morți.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/japonia-a-executat-doi-condamnati-printre-care-autorul-masacrului-in-care-au-murit-19-persoane",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x890x2/large/6b320c100d024_satoshi-uematsu.webp",
-    "data": "2026-12-28T08:52:42Z"
-  },
-  {
-    "titlu": "Record istoric: Aeroportul Chișinău a depășit șapte milioane de pasageri",
-    "rezumat": "Aeroportul Chișinău a înregistrat un record absolut pentru aviația din Republica Moldova, depășind pragul de șapte milioane de pasageri. Performanța se datorează extinderii rețelei de zboruri și cererii crescute de transport.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/trafic-aerian-la-altitudine-istorica-aeroportul-chisinau-a-spart-bariera-de-sapte-milioane-de-pasageri",
-    "imagine": "https://bani.md/wp-content/uploads/2026/11/aeroport_.jpg",
-    "data": "2026-12-28T08:52:42Z"
   }
 ]
