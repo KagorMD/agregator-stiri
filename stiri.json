@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "SUA atacă Cuba, iar Trump avertizează: „Suntem pregătiți!”",
+    "rezumat": "Președintele american Donald Trump a anunțat un atac de precizie al armatei SUA asupra Cubei, soldat cu distrugerea unor obiective militare din portul Havana. Rusia a condamnat ferm intervenția, calificând-o drept un act de agresiune neprovocat.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/stirile-zilei/statele-unite-au-atacat-cuba-iar-trump-lanseaza-un-avertisment-suntem-pregatiti-rusia-condamna-lovitura-un-act-de-agresiune-neprovocat-reactiile-de-la-havan-23866387",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/hepta_9229691-scaled.jpg",
+    "data": "2026-12-28T10:42:36Z"
+  },
+  {
+    "titlu": "Modificările privind creditele pentru studenți afectează bugetele americane",
+    "rezumat": "Debitorii care au credite pentru studenți s-au confruntat cu schimbări majore în planul de rambursare. Aceste modificări au avut un impact direct asupra economiilor personale, bugetelor și deciziilor de viață.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/trump-student-loan-repayment-overhaul-shaped-borrowers-pslf-relief-2026-12",
+    "imagine": "https://i.insider.com/6b22c5756a13df8526f5455c?width=1200&format=jpeg",
+    "data": "2026-12-28T10:42:36Z"
+  },
+  {
+    "titlu": "Noi tensiuni în conflictul istoric dintre SUA și Cuba",
+    "rezumat": "Atacul militar lansat recent de Statele Unite împotriva Cubei marchează escaladarea unui conflict de durată. Cele două state se află în dispută de aproape șapte decenii.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/istoria-conflictului-dintre-sua-si-cuba-21100786",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2024/07/profimedia-0313698715.jpg",
+    "data": "2026-12-28T10:42:36Z"
+  },
+  {
+    "titlu": "Detaliile atacului din Havana: „Fiecare bombă și-a atins ținta”",
+    "rezumat": "Donald Trump a declarat că avioanele militare americane au folosit 32 de bombe cu ghidaj de precizie în cadrul atacului de la Havana. Liderul de la Casa Albă a subliniat eficiența misiunii executate de armata SUA.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/53d4885c8a10f81b/trump-noi-detalii-despre-atacul-sua-asupra-cubei-fiecare-bomba-si-a-atins-tinta.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261228121232/35bc0e17a835a0a61c62833ac1d4812cab37ad4605310faf0bc13324e19db1c9.png",
+    "data": "2026-12-28T10:42:36Z"
+  },
+  {
+    "titlu": "Crimă comisă de șoferul implicat într-un accident rutier",
+    "rezumat": "După ce a lovit două femei pe trecerea de pietoni, un șofer a intrat într-un bloc din Capitală. Individul a înjunghiat mortal o locatară și a rănit o alta.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/doua-tinere-grav-ranite-pe-o-trecere-de-pietoni-din-bucuresti-soferul-a-fugit-de-la-locul-accidentului",
+    "imagine": "https://www.datocms-assets.com/43475/1729944321-poli-ia.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-28T10:42:36Z"
+  },
+  {
+    "titlu": "Ajutor pentru încălzire de 1.500 de lei la Chișinău",
+    "rezumat": "Primăria Chișinău a dat startul unei noi etape de depunere a cererilor pentru ajutorul unic de 1.500 de lei. Această sumă este destinată sprijinului cetățenilor în perioada rece a anului.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/d6e9cfc9f82c8893/mai-multe-categorii-de-persoane-din-chisinau-pot-solicita-ajutorul-unic-de-1500-de-lei-pentru-caldura.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026122812128/23379ebd-3f1c-4c51-a95c-8b1aa913fb6e.jpg",
+    "data": "2026-12-28T10:42:36Z"
+  },
+  {
+    "titlu": "Triumf pentru tenismena Andreea Prisăcariu în Turcia",
+    "rezumat": "Jucătoarea română de tenis Andreea Prisăcariu a reușit să se impună la turneul desfășurat la Antalya. Sportiva a obținut un nou succes important în carieră.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/tenis/andreea-prisacariu-a-castigat-turneul-de-la-antalya.html",
+    "imagine": "https://www.sport.ro/img/2025/06/07/121115/prisacariu-andreea.jpg?fm=jpg&q=80&fit=crop&crop=703%2C395%2C0%2C13&w=1280",
+    "data": "2026-12-28T10:42:36Z"
+  },
+  {
+    "titlu": "Noi prețuri la carburanți: Se scumpesc benzina și motorina",
+    "rezumat": "Șoferii vor plăti mai mult pentru carburanți începând de marți. Agenția Națională pentru Reglementare în Energetică a stabilit scumpiri de 11 bani pentru benzină și 6 bani pentru motorină.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/benzina-se-scumpeste-marti-cu-11-bani-iar-motorina-cu-6-bani",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798454143169-ilrmytjc6uo.jpg",
+    "data": "2026-12-28T10:42:36Z"
+  },
+  {
+    "titlu": "Permisul internațional de conducere va include o categorie nouă",
+    "rezumat": "Începând cu 31 martie 2027, șoferii din Republica Moldova vor putea obține un nou model de permis internațional. Documentul va atesta și dreptul de a conduce mopede sau scutere.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93676/schimbare-pentru-soferi-o-noua-categorie-va-fi-inclusa-in-permisul-international",
+    "imagine": "https://storage.moldova1.md/images/36cee5af-cd8a-42ca-8163-00eec1729d8b.jpg",
+    "data": "2026-12-28T10:42:36Z"
+  },
+  {
+    "titlu": "Piața diamantelor, zguduită de producția masivă din China",
+    "rezumat": "Fabricele din China produc cantități uriașe de diamante artificiale, provocând prăbușirea prețurilor la nivel global. În același timp, cererea pentru pietre prețioase naturale este în continuă scădere.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/china-produce-diamante-artificiale-in-cantitati-uriase-iar-preturile-se-prabusesc-cererea-pentru-bijuterii-naturale-scade-si-ea",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/diamante-china.jpg",
+    "data": "2026-12-28T10:42:36Z"
+  },
+  {
+    "titlu": "Previziuni astrologice pentru data de 28 decembrie 2026",
+    "rezumat": "Consultați horoscopul zilei pentru a afla ce v-au rezervat astrele. Portalul oferă zilnic informații actualizate despre evenimente politice, sociale și mondene.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/horoscopul-zilei-28122026",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b3230c965ee0_horoscop_10.webp",
+    "data": "2026-12-28T10:42:36Z"
+  },
+  {
     "titlu": "Vladimir Putin l-a primit la Kremlin pe premierul slovac Robert Fico",
     "rezumat": "Președintele rus Vladimir Putin a avut o întâlnire la Kremlin cu premierul Slovaciei, Robert Fico. Aceasta reprezintă o vizită rară a unui lider din Uniunea Europeană la Moscova, în contextul în care conflictul din Ucraina se apropie de împlinirea a cinci ani.",
     "sursa": "Independent World",
@@ -6199,104 +6298,5 @@
     "link": "https://www.gandul.ro/actualitate/brad-craciun-sankt-petersburg-culorile-drapelului-ucrainean-21100330",
     "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/brad-jpg-1.jpeg",
     "data": "2026-12-27T13:12:31Z"
-  },
-  {
-    "titlu": "Simone Inzaghi se întoarce în Arabia Saudită după o operație",
-    "rezumat": "Tehnicianul Simone Inzaghi va reveni la echipa Al-Hilal în patru zile. Soția sa a confirmat că acesta a suferit o intervenție chirurgicală pentru apendicită.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/anuntul-facut-de-sotia-lui-simone-inzaghi-dupa-ce-antrenorul-a-ajuns-de-urgenta-la-spital-4683105",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyNyUyRjMxNDQxOThfMzE0NDE5OF9n/YWlhbHVjYXJpZWxsb18xNzE3MzM1MzI2/XzMzODE1NzYyNjc1NzM5MjI4ODRfMjQ2/NDU4NzUuanBnJnc9MTIwMCZoPTYzMCZ6/Yz0xJmhhc2g9OTZjMjBlYTA2ZWUzY2UyNTYzNjI3ODg4Y2VkNDIyZTI=.thumb.jpg",
-    "data": "2026-12-27T13:03:00Z"
-  },
-  {
-    "titlu": "Aproape două milioane de turiști străini au vizitat România",
-    "rezumat": "România a atras aproape două milioane de vizitatori din afara țării în primele nouă luni ale anului 2026. Aceștia au generat cheltuieli totale de 6,97 miliarde de lei.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/romania-aproape-2-milioane-de-turisti-straini-primele-9-luni-2026-cat-au-cheltuit-21100352",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/romania-printre-preferintele-turistilor-straini-aproape-2-milioane-de-persoane-au-vizitat-tara-in-primele-9-luni-din-2026-cat-au-cheltuit-scaled.jpg",
-    "data": "2026-12-27T13:03:00Z"
-  },
-  {
-    "titlu": "Premierul israelian cere toleranță zero după violențele din Tel Aviv",
-    "rezumat": "Gadi Eisenkot a condamnat incidentele violente din Tel Aviv, soldate cu zeci de polițiști răniți. Aproximativ 100 de persoane au fost reținute în urma confruntărilor.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/externe/gadi-eisenkot-dupa-violentele-din-tel-aviv-vom-avea-toleranta-zero-fata-de-violenta-aproximativ-100-de-persoane-au-fost-arestate-23866168",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/proteste-tel-aviv-scaled.jpg",
-    "data": "2026-12-27T13:03:00Z"
-  },
-  {
-    "titlu": "Supermarketurile care își recompensează angajații cu un sfert din profit",
-    "rezumat": "Un lanț comercial din Brazilia aplică un model de succes prin care împarte 25% din profitul net cu cei 14.000 de salariați. Banii sunt achitați de două ori pe an.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/mapamond/lantul-de-supermarketuri-care-imparte-25-din-profit-cu-cei-14-000-de-angajati-banii-sunt-distribuiti-de-doua-ori-pe-an-4096253",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI3JTJGMzE0NDIyNF8zMTQ0/MjI0X3Byb2ZpbWVkaWEtMDI4NjYzMDA0/NC5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD0wNjg2ODljNTQ4MzUwMTBlOTcyOWQyN2YzMzkxMTkxYg==.thumb.jpg",
-    "data": "2026-12-27T13:03:00Z"
-  },
-  {
-    "titlu": "Prezență slabă la urne în cadrul alegerilor prezidențiale din Serbia",
-    "rezumat": "Cetățenii sârbi își aleg duminică președintele, însă interesul este scăzut comparativ cu scrutinul din octombrie. Scrutinul este marcat de boicotul formațiunii conduse de Aleksandar Vučić.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/politica/sarbii-nu-se-inghesuie-la-urne-prezenta-foarte-scazuta-la-alegerile-prezidentiale-boicotate-de-partidul-lui-vucic",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/10/alegeri-Serbia.jpg",
-    "data": "2026-12-27T13:03:00Z"
-  },
-  {
-    "titlu": "Moldovenii își vor putea recupera banii pe ambalaje din mai 2027",
-    "rezumat": "Sistemul de garanție-returnare pentru sticle și alte ambalaje va deveni funcțional din luna mai 2027. Parlamentul a prelungit termenul de lansare prin modificarea legislației privind deșeurile.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/46053294fa2a0a51/moldovenii-vor-putea-returna-sticlele-si-primi-bani-inapoi-cand-va-functiona-noul-sistem.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261226171244/2c513dda75f03cc73772c49f8fe5e7f3ebddda6e0f83427e36483f99764a4c09.png",
-    "data": "2026-12-27T13:03:00Z"
-  },
-  {
-    "titlu": "Atacuri rusești ample în mai multe regiuni din Ucraina",
-    "rezumat": "Bombardamentele lansate de armata rusă asupra a peste zece regiuni ucrainene s-au soldat cu cel puțin șapte morți. Atacurile au avariat grav locuințe și infrastructura energetică.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93607/rusia-a-atacat-ucraina-in-mai-multe-regiuni-cel-putin-sapte-oameni-au-murit",
-    "imagine": "https://storage.moldova1.md/images/e393f3ca-aee0-4833-b961-4e618e2d2967.jpg",
-    "data": "2026-12-27T13:03:00Z"
-  },
-  {
-    "titlu": "Avertismentul Ministerului Sănătății privind pericolele petardelor de Revelion",
-    "rezumat": "Autoritățile trag un semnal de alarmă în pragul sărbătorilor, avertizând că tot mai mulți copii ajung la spital. Utilizarea petardelor și a artificiilor poate provoca arsuri grave, traumatisme și chiar pierderea vederii.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/ministrul-sanatatii-avertisment-inainte-de-revelion-petardele-pot-lasa-copiii-mutilati-sau-fara-vedere-21100316",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/celebrating-with-sparkler-at-night-in-the-city-2026-09-22-15-59-25-utc-scaled.jpg",
-    "data": "2026-12-27T12:52:33Z"
-  },
-  {
-    "titlu": "Scădere abruptă a profiturilor în industria auto din China",
-    "rezumat": "Producătorii auto din China au înregistrat un declin de 28,5% al profiturilor în primele unsprezece luni ale anului. Această contracție vine în pofida creșterii spectaculoase a exporturilor înregistrate în aceeași perioadă.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/china-profiturile-producatorilor-auto-au-scazut-cu-285-in-pofida-boom-ului-exporturilor_1008487.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/06/China-masini-in-Europa.jpg",
-    "data": "2026-12-27T12:52:33Z"
-  },
-  {
-    "titlu": "Val de nemulțumiri printre români din cauza prețurilor ridicate la frizerie",
-    "rezumat": "Costul unei tunsori a crescut considerabil în ultimii ani, ajungând la peste 200 de lei în anumite saloane din capitală. Tarifele au crescut semnificativ și în frizeriile de cartier, stârnind reacții negative în rândul clienților.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/cat-costa-acum-un-tuns-la-frizerie-romanii-se-2582026.html",
-    "imagine": "https://cdn.adh.reperio.news/image-7/79142ba5-99e0-4591-afdc-09dfe1ba3928/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-27T12:52:33Z"
-  },
-  {
-    "titlu": "Kabulul respinge cererile Islamabadului și cere mediere internațională",
-    "rezumat": "Ministrul de Externe al Afganistanului a calificat drept inacceptabile solicitările Pakistanului. Oficialul a salutat însă eforturile de mediere în conflictul bilateral și a exprimat deschiderea pentru îmbunătățirea relațiilor cu Statele Unite.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2023/05/AP23127424791913-1683532561.jpg?resize=1920%2C1440",
-    "data": "2026-12-27T12:52:33Z"
   }
 ]
