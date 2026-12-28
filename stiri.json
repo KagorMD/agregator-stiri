@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Noua metodă de fraudă online care imită magazinele celebre",
+    "rezumat": "Cyberinfracționalitatea folosește site-uri false care imită comercianți cunoscuți precum Amazon și Walmart. Cumpărăturile online se pot transforma rapid într-un coșmar financiar pentru utilizatorii neatenți.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/noua-escrocherie-care-face-ravagii-pe-internet-magazinele-online-false-imita-amazon-si-walmart-pentru-a-ti-fura-datele-cardului",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/03/lista-de-cumparaturi.jpg",
+    "data": "2026-12-28T06:42:36Z"
+  },
+  {
+    "titlu": "Radomir Saicic este noul președinte al Serbiei",
+    "rezumat": "Candidatul mișcării studențești a câștigat alegerile prezidențiale anticipate din Serbia încă din primul tur. Scrutinul a avut o prezență redusă la urne, pe fondul tensiunilor recente din țară.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/serbia-candidatul-miscarii-studentesti-radomir-saicic-ales-presedinte",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798437021781-hxmwzw68z0q.jpg",
+    "data": "2026-12-28T06:42:36Z"
+  },
+  {
+    "titlu": "Bucătăria Parlamentului are echipamente de milioane, dar nu funcționează",
+    "rezumat": "Cantina Parlamentului din Chișinău deține aparatură și veselă în valoare de peste 3,7 milioane de lei. Cu toate acestea, mâncarea nu poate fi preparată din cauza problemelor semnalate de Curtea de Conturi.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/la-parlament-milioane-in-oale-si-utilaje-dar-bucataria-nu-functioneaza",
+    "imagine": "https://bani.md/wp-content/uploads/2026/12/cantina.jpg",
+    "data": "2026-12-28T06:42:36Z"
+  },
+  {
+    "titlu": "Zeci de victime într-o busculadă la un concert în Camerun",
+    "rezumat": "Cel puțin 21 de persoane și-au pierdut viața și alte zeci au fost rănite într-o îmbulzeală. Tragedia s-a produs la intrarea pe un stadion din capitala Camerunului, înaintea unui concert.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/international/tragedie-la-concertul-unui-rapper-francez-zeci-de-oameni-au-murit-si-au-fost-raniti-in-imbulzeala-de-la-intrarea-pe-stadion---2775145.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/28/1798439587-1aeb1bf2-62f0-43e3-ba24-1df570ad2c00.webp",
+    "data": "2026-12-28T06:42:36Z"
+  },
+  {
+    "titlu": "Cele mai interesante inovații din tehnologia medicală în 2026",
+    "rezumat": "Tehnologia medicală avansează rapid prin dispozitive inovatoare, cum ar fi oglinzile care evaluează starea de sănătate. De asemenea, roboții medicali își fac tot mai mult loc în sălile de operație.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/28/from-longevity-mirrors-to-robotic-surgeons-the-new-tech-changing-healthcare-in-2026",
+    "imagine": "https://images.euronews.com/articles/stories/10/03/86/14/1200x675_cmsv2_4e4e1417-bdd5-562d-8bb0-59a89e43d289-10038614.jpg",
+    "data": "2026-12-28T06:42:36Z"
+  },
+  {
+    "titlu": "Finlanda confirmă doborârea unei rachete rusești KH-101",
+    "rezumat": "Autoritățile finlandeze au stabilit prin7 anchete tehnice că obiectul aerian interceptat era o rachetă rusească. Incidentul a avut loc în spațiul aerian al țării la sfârșitul lunii decembrie.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/finlanda-confirma-ca-a-doborat-o-racheta-ruseasca-kh-101-ce-arata-ancheta-tehnica",
+    "imagine": "https://www.datocms-assets.com/43475/1798438465-ap26357548306738.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-28T06:42:36Z"
+  },
+  {
+    "titlu": "Japonia: Criminalul în masă din 2016 a fost executat",
+    "rezumat": "Autoritățile japoneze au dus la îndeplinire două condamnări la moarte prin spânzurare. Printre cei executați se află și bărbatul care a ucis 19 persoane cu dizabilități mintale.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/executii-prin-spanzurare-in-japonia-barbatul-care-a-ucis-cu-sange-rece-19-persoane-cu-dizabilitati-mintale-a-fost-spanzurat-4096901",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI4JTJGMzE0NDQ2OV8zMTQ0/NDY5X3Byb2ZpbWVkaWEtMTE2MjYwNTE1/My5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1jZDQ1NTdkYjFiMDE1MWJlM2Q3OTJmYzQ2MmMxMTRkYw==.thumb.jpg",
+    "data": "2026-12-28T06:42:36Z"
+  },
+  {
+    "titlu": "România are cel mai scump curent electric din Uniunea Europeană",
+    "rezumat": "Prețul mediu al energiei electrice pe piața spot din România a ajuns la un nivel record în decembrie. Țara noastră a depășit restul statelor membre cu o valoare de 283 euro/MWh.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/romania-campioana-europei-la-pretul-energiei-electrice-cat-a-ajuns-sa-coste-un-mwh-in-decembrie-21100609",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/https___www-gandul-ro_wp-content_uploads_2025_10_facturile-la-energie-se-majoreaza-de-la-1-noiembrie-2025-1280x864-1.webp",
+    "data": "2026-12-28T06:42:36Z"
+  },
+  {
+    "titlu": "Angajamentele climatice ale Republicii Democrate Congo pentru 2035",
+    "rezumat": "Republica Democrată Congo și-a propus să reducă semnificativ emisiile de gaze cu efect de seră până în 2035. Măsurile vizează în principal protejarea fondului forestier din această țară.",
+    "sursa": "Carbon Brief",
+    "regiune": "INT",
+    "link": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
+    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/12/2F8RKJJ.webp",
+    "data": "2026-12-28T06:42:36Z"
+  },
+  {
+    "titlu": "Avertisment privind criza inteligenței artificiale în Europa",
+    "rezumat": "Uniunea Europeană întâmpină dificultăți majore în crearea unei strategii eficiente pentru inteligența artificială. Experții avertizează că SUA și China avansează accelerat în acest domeniu competitiv.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/56ddeee78b5fe84f/inteligenta-artificiala-pune-europa-in-fata-unei-crize-fara-precedent-in-timp-ce-sua-si-china-accelereaza-cursa-suntem-condamnati.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261228081236/d9f20602788b6d1be07f8e33108bfb9088a117cfe71575378a14dccc16057efc.png",
+    "data": "2026-12-28T06:42:36Z"
+  },
+  {
+    "titlu": "Polonia: Drona căzută în spațiul aerian este un model Geran-5",
+    "rezumat": "Parchetul din Polonia a confirmat că drona care a traversat granița este, cel mai probabil, de fabricație rusă. Investigațiile continuă pentru a stabili circumstanțele exacte ale incidentului.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/polonia-crede-ca-drona-ruseasca-care-i-a-incalcat-spatiul-aerian-sambata-este-un-model-geran-5_1008568.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/08/drona-shahed-geran-2-5476.jpg",
+    "data": "2026-12-28T06:42:36Z"
+  },
+  {
     "titlu": "Trafic blocat pe DN 2D din cauza unui copac căzut",
     "rezumat": "Circulația rutieră pe DN 2D, între Focșani și Târgu Secuiesc, este oprită temporar după ce un copac a căzut pe carosabil. Incidentul nu s-a soldat cu victime sau pagube materiale.",
     "sursa": "News.ro",
@@ -6199,104 +6298,5 @@
     "link": "https://www.newscientist.com/article/2605109-japans-moon-lander-has-found-a-rock-from-the-lunar-mantle-for-the-first-time",
     "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324510157.jpg",
     "data": "2026-12-27T07:52:09Z"
-  },
-  {
-    "titlu": "Crater uriaș după prăbușirea unei drone în Republica Moldova",
-    "rezumat": "O dronă s-a prăbușit și a explodat la doar 250 de metri de locuințele din satul Mihăileni. Explozia a lăsat un crater de cinci metri în zonă, incidentul având loc în timpul nopții.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/externe/crater-de-cinci-metri-dupa-ce-a-explodat-o-drona-la-doar-250-de-metri-de-case-in-republica-moldova-23866086",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/drona-moldova-1.jpg",
-    "data": "2026-12-27T07:52:09Z"
-  },
-  {
-    "titlu": "O nouă dronă a survolat spațiul aerian al Republicii Moldova",
-    "rezumat": "Un aparat de zbor neidentificat a intrat în țară dinspre Ucraina. Drona a trecut pe deasupra mai multor localități din raioanele Soroca și Ocnița, părăsind ulterior teritoriul național.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/o-noua-drona-a-survolat-republica-moldova-ce-traseu-a-urmat-aparatul-de-zbor---2775102.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/27/1798356362-0020d288-e68a-464d-9c03-5f170d016f90.webp",
-    "data": "2026-12-27T07:42:19Z"
-  },
-  {
-    "titlu": "Explozie și incendiu la Briceni după prăbușirea unei drone",
-    "rezumat": "Poliția a fost sesizată în această dimineață despre o deflagrație în extravilanul satului Mihăileni. La fața locului au fost găsite fragmente care provin de la o dronă de tip „Geran”.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/322bdf834c298a67/foto-explozie-urmata-de-un-incendiu-in-toiul-noptii-la-briceni-o-drona-geran-s-a-prabusit-la-aproximativ-250-m-de-o-gospodarie.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261227091228/ee4e67eae4701a6d11895d41be374e626af5551f5606d31461bbfe006c88f8a8.jpg",
-    "data": "2026-12-27T07:42:19Z"
-  },
-  {
-    "titlu": "Deflagrație într-un bloc din Suceava: Patru victime rănite",
-    "rezumat": "O explozie a avut loc într-un apartament dintr-un bloc sucevean, fără să fie urmată de un incendiu. Trei persoane au suferit arsuri, iar a patra a primit îngrijiri medicale pentru atac de panică.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/explozie/bloc-suceava-persoane-spital-arsuri-2055883",
-    "imagine": "https://s2.ziareromania.ro/?mmid=667bb56b445f8b4524",
-    "data": "2026-12-27T07:42:19Z"
-  },
-  {
-    "titlu": "Ar putea deveni Titan prima destinație pentru scufundări extraterestre?",
-    "rezumat": "Un scafandru experimentat analizează alături de cercetători posibilitatea unor explorări subacvatice pe alte corpuri cerești. Deși momentan imposibil, discuția deschide perspective noi pentru știința viitorului.",
-    "sursa": "New Scientist",
-    "regiune": "INT",
-    "link": "https://www.newscientist.com/article/2603699-will-titan-be-the-first-place-humans-dive-in-the-ocean-of-another-world",
-    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323499962.jpg",
-    "data": "2026-12-27T07:42:19Z"
-  },
-  {
-    "titlu": "Crimă cutremurătoare în Florida: O mamă și trei copii uciși",
-    "rezumat": "O tragedie familială a avut loc în a doua zi de Crăciun, într-un apartament din SUA. O mamă și cei trei copii ai săi au fost ucisi cu armă albă.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/crima-oribila-in-sua-in-a-doua-zi-de-craciun-o-mama-si-trei-copii-ucisi-cu-cutitul-intr-un-apartament-din-florida-21100066",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2023/01/police-850054_1280.jpg",
-    "data": "2026-12-27T07:42:19Z"
-  },
-  {
-    "titlu": "Aproape 120 de pacienți internați cu gripă și COVID la „Victor Babeș”",
-    "rezumat": "Spitalul de Boli Infecțioase din Capitală se confruntă cu un număr mare de internări din cauza infecțiilor respiratorii. Potrivit conducerii unității medicale, niciunul dintre acești pacienți nu era vaccinat.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/sanatate/aproape-120-de-pacienti-internati-cu-gripa-si-covid-la-spitalul-victor-babes-din-bucuresti-manager-toti-sunt-nevaccinati-4095917",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI3JTJGMzE0NDAwN18zMTQ0/MDA3X0lEMTMwOTI0LUlOUVVBTS1QSE9U/T1MtVklSR0lMLVNJTU9ORVNDVS5qcGcm/dz0xMjAwJmg9NjMwJnpjPTEmaGFzaD00/MWVkNWIyMGQ5MmVlOWY3YzAwN2RiZWIyNjFiNWU5OQ==.thumb.jpg",
-    "data": "2026-12-27T07:42:19Z"
-  },
-  {
-    "titlu": "O nouă incursiune a unei drone în spațiul aerian moldovenesc",
-    "rezumat": "Ministerul Apărării a confirmat un nou zbor neautorizat pe teritoriul țării. Aparatul a traversat raionul Briceni și s-a îndreptat spre regiunea Cernăuți din Ucraina.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/inca-o-drona-depistata-in-spatiul-aerian-al-republicii-moldova",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798356769113-0hhsnxd1pbto.jpg",
-    "data": "2026-12-27T07:42:19Z"
-  },
-  {
-    "titlu": "Bilanțul politic al anului 2026 în viziunea lui Cristian Pîrvulescu",
-    "rezumat": "Politologul susține că schimbarea guvernului a adus doar o mutare a responsabilității, nu o reformă reală. Societatea a avut cel mai mult de suferit de pe urma acestei crize prelungite.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/bilantul-politic-2026-politologul-cristian-pirvulescu-schimbarea-guvernului-insemnat-schimbare-politicii-ci-mutarea-raspunderii-societatea-cea-castigat-cel-putin-toata-aceasta-criza-1922400027002026120923091783",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23091783/1/ns2.jpg?width=640",
-    "data": "2026-12-27T07:42:19Z"
-  },
-  {
-    "titlu": "Explozii sonice deasupra Vrancei provocate de avioane F-16",
-    "rezumat": "Locuitorii din Focșani și din alte zone ale județului au auzit zgomote puternice și au sunat la 112. MApN a clarificat că două aeronave militare au depășit viteza sunetului în timpul unei misiuni.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/de-ce-s-au-auzit-zgomote-puternice-in-focsani-mapn-doua-avioane-f-16-au-trecut-in-regim-supersonic-23866075",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/08/avion-f-16.jpg",
-    "data": "2026-12-27T07:42:19Z"
-  },
-  {
-    "titlu": "Fragmente de dronă și incendiu semnalate în raionul Briceni",
-    "rezumat": "Resturile unui aparat de zbor asemănător unei drone Geran au fost găsite pe un teren agricol din satul Mihăileni. Incidentul a survenit în urma unei explozii, iar autoritățile militare au raportat și două survoluri neautorizate.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/5eebb9f5145a19c8/fragmente-de-drona-depistate-la-briceni-dupa-o-explozie-si-un-incendiu-armata-a-raportat-doua-survoluri-neautorizate.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261227091224/af23e92e-dd18-427c-9072-ee4572c61800.jpg",
-    "data": "2026-12-27T07:32:28Z"
   }
 ]
