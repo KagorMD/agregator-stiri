@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Singapore este prima țară care îl acuză penal pe Megaspeed în scandalul Nvidia",
+    "rezumat": "Autoritățile din Singapore au formulat acuzații penale împotriva companiei Megaspeed. Cazul este legat de controversa recentă privind cipurile produse de Nvidia.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/singapore-devine-prima-tara-care-il-acuza-penal-pe-megaspeed-in-scandalul-cipurilor-nvidia",
+    "imagine": "https://www.ziarulnational.md/getimages/1024x576x2/large/6b31d47fb3889_a6d1e250-ff52-11f1-a507-d7db742bae3e.webp",
+    "data": "2026-12-28T04:12:24Z"
+  },
+  {
+    "titlu": "EuroQCI: Este rețeaua cuantică europeană o necesitate actuală sau o investiție riscantă?",
+    "rezumat": "Europa investește masiv în sateliți și în securizarea rețelelor cuantice, precum cea a României. Specialiștii analizează utilitatea practică și momentul în care aceste conexiuni devin rentabile.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/euroqci-si-internetul-cuantic-european-infrastructura-utila-astazi-sau-investitie-pentru-un-risc-inca-indepartat",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/euroqci-internet-cuantic-european.jpg",
+    "data": "2026-12-28T04:12:24Z"
+  },
+  {
+    "titlu": "Explozii puternice în sudul Beirutului, atribuite de Hezbollah unui accident industrial",
+    "rezumat": "Periferia sudică a Beirutului a fost zguduită de trei deflagrații puternice în zori. Mișcarea Hezbollah susține că a fost vorba despre un accident industrial, blocând totodată mai multe artere principale din capitală.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/mai-multe-explozii-au-zguduit-sudul-beirutului-hezbollah-sustine-ca-ar-fi-un-accident-industrial-1922405428002026120523094025",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23094025/1/beirut-noapte-fum.jpg?width=640",
+    "data": "2026-12-28T04:12:24Z"
+  },
+  {
     "titlu": "Scenariile-surpriză ale băncii Syz pentru piețele financiare în 2027",
     "rezumat": "Banca privată elvețiană Syz Group a publicat o listă cu zece scenarii ipotetice pentru 2027. Printre acestea se numără un atac cibernetic bazat pe inteligență artificială asupra unei bănci centrale și mutarea UBS în SUA.",
     "sursa": "News.ro",
@@ -6271,32 +6298,5 @@
     "link": "https://www.mediafax.ro/externe/o-drona-cu-propulsie-reactiva-a-patruns-in-spatiul-aerian-al-republicii-moldova-23866032",
     "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/drona-scaled.jpg",
     "data": "2026-12-27T05:52:42Z"
-  },
-  {
-    "titlu": "O fabrică rusă de armament, atacată cu rachete ucrainene",
-    "rezumat": "Conflictul din Ucraina a ajuns la a 1.767-a zi. O unitate de producție militară de pe teritoriul Rusiei a fost lovită de rachete balistice dezvoltate de Ucraina.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/razboi-in-ucraina-ziua-1-767-fabrica-de-armament-din-rusia-lovita-cu-rachete-de-productie-ucraineana-21100061",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/11/atac-drone-rusia.jpg",
-    "data": "2026-12-27T05:52:42Z"
-  },
-  {
-    "titlu": "Ultima seară de distracție la Târgul de Crăciun din Drumul Taberei",
-    "rezumat": "Sute de bucureșteni au sfidat ploaia măruntă pentru ultima seară de distracție la patinoarul din Drumul Taberei. În timp ce Târgul și-a încheiat porțile, iubitorii gheții se vor putea bucura în continuare de patinoar până în ianuarie.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/ultima-seara-de-distractie-la-targul-de-craciun-din-drumul-taberei-patinoarul-ramane-deschis-pana-in-ianuarie.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/27/054707/vlcsnap-2026-12-27-07h46m58s625.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-27T05:52:42Z"
-  },
-  {
-    "titlu": "Mii de zboruri comerciale, perturbate de bruiajul GPS atribuit Rusiei",
-    "rezumat": "Peste 2.300 de incidente de manipulare a semnalelor GPS au fost raportate de marile companii aeriene britanice în ultimul an. Din cauza acestor interferențe, aeronavele aflate în zbor în apropierea zonelor de conflict au fost poziționate greșit pe radare.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/eveniment/un-avion-zbura-in-apropierea-bulgariei-dar-gps-ul-il-plasa-in-crimeea-mii-de-zboruri-afectate-de-interferente-atribuite-rusiei",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/10/bagaj-aeroport-3-pexels-jeshoots-com-147458-1201995-scaled.jpg",
-    "data": "2026-12-27T05:42:33Z"
   }
 ]
