@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Donald Trump îi cere lui Emmanuel Macron să se concentreze pe Franța",
+    "rezumat": "Președintele american Donald Trump l-a îndemnat pe omologul său francez să ignore situația din Cuba. Liderul de la Casa Albă i-a sugerat lui Emmanuel Macron să se ocupe de problemele interne ale Franței.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/trump-il-sfatuieste-pe-macron-se-concentreze-asupra-revolutiei-franceze-care-pare-sa-se-desfasoare-in-acest-moment-si-nu-asupra-cubei_1008886.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Macron-si-Trump.jpg",
+    "data": "2026-12-28T20:02:35Z"
+  },
+  {
+    "titlu": "Vreme caldă de Revelion, cu temperaturi de până la 10 grade",
+    "rezumat": "Ultima săptămână din an aduce vreme neobișnuit de caldă, cu temperaturi de până la 10 grade Celsius. Meteorologii prognozează cer variabil și ploi slabe izolate, în special în nordul țării.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/temperaturi-pozitive-de-revelion-cum-va-fi-vremea-in-urmatoarele-zile",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798475066182-1noee416i13.jpg",
+    "data": "2026-12-28T20:02:35Z"
+  },
+  {
+    "titlu": "Liderul studenților sârbi anticipează arestarea fostului președinte Aleksandar Vučić",
+    "rezumat": "Jovo Bakić se așteaptă la reținerea lui Aleksandar Vučić în urma victoriei obținute de candidatul susținut de studenți. Declarația vine după succesul înregistrat în alegerile prezidențiale din Serbia.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/liderul-parlamentar-al-listei-studentilor-din-serbia-se-asteapta-la-arestarea-lui-aleksandar-vucic-21101275",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/vucic.jpg",
+    "data": "2026-12-28T20:02:35Z"
+  },
+  {
+    "titlu": "Mirel Rădoi preia o echipă din Emiratele Arabe Unite",
+    "rezumat": "Antrenorul român Mirel Rădoi a ajuns la un acord preliminar cu formația Khorfakkan. Tehnicianul era liber de contract din luna august, după despărțirea de turcii de la Gaziantep.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/mirel-radoi-semneaza-au-un-stadion-de-doar-6-000-de-locuri-4684719",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDgl/MkYzMSUyRjI5MzIxMzJfMjkzMjEzMl9j/cm9zc3AtMTcuanBnJnc9MTIwMCZoPTYz/MCZ6Yz0xJmhhc2g9YWJjMTE3YmY5ZjIwZjNlMzNhZTUwYWEzZTAyZDI4YmE=.thumb.jpg",
+    "data": "2026-12-28T20:02:35Z"
+  },
+  {
+    "titlu": "Directorul muzeului implicat în scandalul tabloului subevaluat riscă demiterea",
+    "rezumat": "Șeful unui muzeu județean de artă ar putea fi demis din funcție. Aceasta după ce a obținut un punctaj nesatisfăcător la evaluarea managerială anuală.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/scandalul-tabloului-lui-grigorescu-evaluat-la-2582363.html",
+    "imagine": "https://cdn.adh.reperio.news/image-1/11f3156f-f197-45f8-934d-7885d882cf34/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-28T20:02:35Z"
+  },
+  {
+    "titlu": "Agenția Moody's a îmbunătățit ratingul de țară al Azerbaidjanului",
+    "rezumat": "Moody's a ridicat ratingul Azerbaidjanului de la Baa3 la Baa2, cel mai înalt din istoria statului. Agenția de rating a atribuit, de asemenea, o perspectivă stabilă economiei azere.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/28/moodys-upgrades-azerbaijan-to-baa2-its-highest-rating-on-record",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/08/14/1200x675_cmsv2_6442252e-d3d7-55b2-8273-9fcbc9941040-10050814.jpg",
+    "data": "2026-12-28T20:02:35Z"
+  },
+  {
+    "titlu": "Volodimir Zelenski avertizează că Rusia pregătește un atac masiv",
+    "rezumat": "Președintele ucrainean susține că Moscova planifică o nouă ofensivă majoră înainte de Revelion. Potrivit serviciilor secrete, Rusia ar pregăti aproximativ 70 de rachete pentru acest atac.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/externe/zelenski-anunta-ca-are-informatii-ca-rusia-pregateste-un-atac-masiv-inainte-de-revelion-23866857",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/09/volodimir-zelenski.jpg",
+    "data": "2026-12-28T20:02:35Z"
+  },
+  {
     "titlu": "Ladislau Boloni l-a premiat pe Cristiano Ronaldo la Globe Soccer Awards",
     "rezumat": "Antrenorul român Ladislau Boloni i-a înmânat trofeul „The Greatest” atacantului portughez Cristiano Ronaldo. Distincția recunoaște parcursul legendar al fotbalistului considerat cel mai bun din istorie.",
     "sursa": "Digi24",
@@ -6234,69 +6297,6 @@
     "regiune": "MD",
     "link": "https://bani.md/trafic-aerian-la-altitudine-istorica-aeroportul-chisinau-a-spart-bariera-de-sapte-milioane-de-pasageri",
     "imagine": "https://bani.md/wp-content/uploads/2026/11/aeroport_.jpg",
-    "data": "2026-12-28T08:52:42Z"
-  },
-  {
-    "titlu": "Managerii români prevăd o ușoară scădere economică la începutul anului",
-    "rezumat": "Reprezentanții din industrie și comerț estimează o contracție moderată a activității economice pentru perioada următoare. De asemenea, sunt așteptate scumpiri în sectoarele prelucrător, construcții și servicii.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/cum-vad-managerii-inceputul-anului-2027-sondaj-ins_1008600.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/viitor-prognoza-future-423565.webp",
-    "data": "2026-12-28T08:52:42Z"
-  },
-  {
-    "titlu": "Datoria uriașă pe care Cuba o are față de statul român",
-    "rezumat": "Cuba are de achitat României o datorie de peste 1,74 miliarde, acumulată în perioada comunistă. Havana refuză în continuare să plătească această sumă istorică.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/stirile-zilei/cuba-tara-atacata-de-donald-trump-are-o-datorie-uriasa-fata-de-romania-174-miliarde-de-dolari-de-ce-havana-refuza-sa-plateasca-23866438",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8117535-hepta_mediafax_foto-abacapress_hepta-scaled.jpg",
-    "data": "2026-12-28T08:52:42Z"
-  },
-  {
-    "titlu": "Soți din Vadul lui Vodă, cercetați pentru trafic de droguri",
-    "rezumat": "Un cuplu de 36 și 40 de ani este anchetat de poliție după ce și-ar fi transformat locuința într-un loc pentru consumul de substanțe interzise. Cei doi riscă dosar penal pentru faptele comise.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/video-si-ar-fi-transformat-apartamentul-in-spelunca-pentru-consumul-drogurilor-doi-soti-in-vizorul-politiei",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798446061817-6wco09djp6a.jpg",
-    "data": "2026-12-28T08:52:42Z"
-  },
-  {
-    "titlu": "Tragedie în Mureș: O femeie și trei copii au murit într-un incendiu",
-    "rezumat": "Patru persoane și-au pierdut viața în urma unui incendiu violent izbucnit la o locuință din localitatea Angofa. Printre victime se află o femeie de 55 de ani și trei copii cu vârste fragede.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/eveniment/incendiu-devastator-in-mures-o-femeie-si-trei-copii-au-murit",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/09/pompierii-ISU.jpg",
-    "data": "2026-12-28T08:52:42Z"
-  },
-  {
-    "titlu": "Guvernul a numit o nouă șefă la conducerea CNAS",
-    "rezumat": "Svetlana Dascal a fost numită oficial în funcția de directoare generală a Casei Naționale de Asigurări Sociale. Aceasta asigura deja interimatul conducerii instituției începând din luna octombrie.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93666/cnas-are-o-noua-directoare-iar-agentia-pentru-tineret-a-ramas-fara-director-adjunct",
-    "imagine": "https://storage.moldova1.md/images/91aba468-bdc7-4cc6-ba9e-a55e8ad54859.jpg",
-    "data": "2026-12-28T08:52:42Z"
-  },
-  {
-    "titlu": "Accident grav în București: Două femei, lovite pe trecerea de pietoni",
-    "rezumat": "Un șofer a lovit două femei angajate în traversarea străzii pe o trecere de pietoni din Piața Unirii. După producerea accidentului, conducătorul auto a fugit de la fața locului.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/eveniment/doua-femei-spulberate-pe-trecerea-de-pietoni-in-piata-unirii-din-bucuresti-soferul-lea-lovit-si-a-fugit-676931.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F28%2F676931%2Fcaptura-de-ecran-din-2026-12-28-la-10-26-19-da307717.png",
-    "data": "2026-12-28T08:52:42Z"
-  },
-  {
-    "titlu": "Critici dure din partea Ministerului Mediului privind focurile de artificii",
-    "rezumat": "Ministrul Mediului din Republica Moldova critică intenția primăriei de a organiza un spectacol pirotehnic de amploare de Revelion. Acesta propune înlocuirea artificiilor poluante cu alternative moderne, precum dronele și jocurile de lumini.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/ministrul-mediului-critica-focurile-de-artificii-planificate-de-primaria-chisinau-exista-si-alte-alternative-video---2775160.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/28/1798446671-a0795680-20bc-4a3d-9216-a429bc8664f9.webp",
     "data": "2026-12-28T08:52:42Z"
   }
 ]
