@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "American Airlines anulează zborurile spre Cuba după o decizie FAA",
+    "rezumat": "Compania aeriană a anulat zborurile de luni în urma atacului lansat de SUA asupra Cubei. De asemenea, grupul Lufthansa a decis suspendarea curselor care traversează spațiul aeriene cubanez.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/american-airlines-cancels-cuba-flights-faa-airspace-ban-122826",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/American%20Airlines%20jet.jpg",
+    "data": "2026-12-28T13:02:11Z"
+  },
+  {
+    "titlu": "Patru cetățeni străini, expulzați din Republica Moldova pentru ilegalități",
+    "rezumat": "Patru persoane din India, Bangladesh și Rusia au fost îndepărtate de pe teritoriul moldovean după ce au încălcat regimul de ședere. Trei dintre acestea fuseseră depistate în tentativă de trecere ilegală a frontierei de stat.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/8e8f9695f6a628ea/video-patru-cetateni-straini-scosi-sub-escorta-din-tara-ce-au-incalcat.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261228141256/3552a1eeef6ad699725209598c4b6be1d8d18189d67a890d796c8c6f93d20632.png",
+    "data": "2026-12-28T13:02:11Z"
+  },
+  {
+    "titlu": "Aplicații Android Auto utile pentru șoferi",
+    "rezumat": "Un set de cinci aplicații Android Auto poate simplifica semnificativ experiența la volan. Aceste instrumente oferă beneficii practice pentru deplasările zilnice.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/article/top-android-auto-apps-help-driving",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/6a37bfb6-0f3d-40b7-8b03-13d9eaeb0c45.jpg",
+    "data": "2026-12-28T13:02:11Z"
+  },
+  {
+    "titlu": "Șeful ISJ Cluj propune salarizarea profesorilor în funcție de performanță",
+    "rezumat": "Adrian Magdaș susține că remunerația cadrelor didactice ar trebui să fie diferențiată pe baza performanței. El a adus în discuție discrepanțele salariale dintre profesorii de la diferite materii.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/adrian-magdas-seful-isj-cluj-salarizarea-profesorilor-ar-trebui-sa-fie-putin-diferentiata-si-in-functie-de-performanta-oare-un-profesor-de-limba-romana-foarte-cautat-ar-trebui-sa-castige-tot-atat",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/Adrian-Magdas.jpg",
+    "data": "2026-12-28T13:02:11Z"
+  },
+  {
+    "titlu": "Soluții bazate pe inteligență artificială pentru gestionarea e-mailurilor",
+    "rezumat": "Gestionarea căsuței de e-mail poate deveni mai ușoară cu ajutorul inteligenței artificiale. Asistenții virtuali preiau eficient această sarcină cotidiană obositoare.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-28T13:02:11Z"
+  },
+  {
+    "titlu": "Amenzi de 1,8 milioane de lei aplicate de ANSVSA în preajma sărbătorilor",
+    "rezumat": "Inspectorii sanitar-veterinari au controlat mii de unități și mijloace de transport în perioada 18-22 decembrie. În urma neregulilor constatate, au fost aplicate sute de amenzi și avertismente.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/ansvsa-peste-2-600-unitati-inregistrate-autorizate-sanitar-veterinar-438-mijloace-auto-verificate-perioada-18-22-decembrie-amenzi-1-8-milioane-lei-159-avertismente-aplicate-1922405528252026121423095457",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23095457/1/ansvsa.jpg?width=640",
+    "data": "2026-12-28T13:02:11Z"
+  },
+  {
+    "titlu": "Emmanuel Macron critică dur intervenția militară a SUA în Cuba",
+    "rezumat": "Președintele Franței a condamnat atacul american, calificându-l drept o încălcare a dreptului internațional. Reacția vine după operațiunea militară lansată luni de Washington.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/macron-reactie-dura-dupa-atacul-sua-asupra-cubei-actiunea-militara-a-fost-desfasurata-cu-incalcarea-dreptului-international-4097533",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwOCUyRjE4JTJGMjMzMTIxOF8yMzMx/MjE4X21hY3Jvbi1zaS10cnVtcC1wcm9m/aW1lZGlhLTEwMzAxNDc4MTEucG5nJnc9/MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9NzI2/MDM4ZjQ1NTc5MzE4Y2YzNjRjZGNjMWQ2MzVkMzA=.thumb.jpg",
+    "data": "2026-12-28T13:02:11Z"
+  },
+  {
+    "titlu": "Microfluidica ar putea rezolva problemele de răcire din centrele de date",
+    "rezumat": "Tehnologia microfluidică de precizie îmbunătățește răcirea directă a cipuurilor pentru serverele utilizate în inteligența artificială. Această metodă combate eficient provocările termice actuale.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+    "imagine": "https://spectrum.ieee.org/media-library/row-of-illuminated-server-racks-in-a-modern-blue-lit-data-center.jpg?id=68941052&width=1200&height=600&coordinates=0%2C6%2C0%2C7",
+    "data": "2026-12-28T13:02:11Z"
+  },
+  {
+    "titlu": "Sezamo atacă poziția Lidl prin prețuri competitive la mărcile proprii",
+    "rezumat": "Supermarketul online Sezamo își vinde produsele sub marcă proprie la nivelul de preț practicat de discounteri. Retailerul intră astfel în concurență directă cu liderul pieței fizice.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/atac-la-lidl-in-romania-supermarketul-online-sezamo-isi-vinde-marcile-proprii-la-nivelul-de-pret-al-discounterilor-in-mai-multe-categorii_1007347.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-23.02.37.jpeg",
+    "data": "2026-12-28T13:02:11Z"
+  },
+  {
+    "titlu": "SUA au atacat Cuba, iar comunitatea internațională reacționează",
+    "rezumat": "Armata americană a efectuat un atac de precizie care a distrus o facilitate militară din Havana. Liderii Rusiei și Chinei au condamnat acțiunea, în timp ce Donald Trump avertizează că SUA sunt pregătite.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/stirile-zilei/statele-unite-au-atacat-cuba-iar-trump-lanseaza-un-avertisment-suntem-pregatiti-rusia-si-china-condamna-lovitura-reactiile-de-la-havana-23866387",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/hepta_9229691-scaled.jpg",
+    "data": "2026-12-28T13:02:11Z"
+  },
+  {
     "titlu": "Scenă de Crăciun controversată în Ucraina cu Trump reprezentat ca măgar",
     "rezumat": "O scenă a Nașterii Domnului din Liov înfățișează politicieni europeni oferind arme Pruncului Iisus. Președintele SUA, Donald Trump, a fost reprezentat în această compoziție sub forma unui măgar.",
     "sursa": "Deschide.md",
@@ -33,15 +123,6 @@
     "regiune": "RO",
     "link": "https://www.gandul.ro/actualitate/taiwanul-reactioneaza-dupa-ce-trump-a-numit-insula-drept-parte-a-chinei-21100877",
     "imagine": "https://www.gandul.ro/wp-content/uploads/2026/05/profimedia-0808679266.jpg",
-    "data": "2026-12-28T12:52:33Z"
-  },
-  {
-    "titlu": "Poluare severă și întârzieri la închiderea unei termocentrale din Missouri",
-    "rezumat": "O centrală pe cărbune din Missouri continuă să polueze aerul și își amână planurile de închidere. Această decizie vine pe fondul relaxării normelor de sănătate publică promovate de administrația Trump.",
-    "sursa": "Inside Climate News",
-    "regiune": "INT",
-    "link": "https://insideclimatenews.org/news/28122026/life-near-americas-deadliest-coal-plant",
-    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/labadie-6662c.jpg",
     "data": "2026-12-28T12:52:33Z"
   },
   {
@@ -6217,86 +6298,5 @@
     "link": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
     "imagine": "https://www.sciencedaily.com/images/1920/supernova-over-moonlit-earth.webp",
     "data": "2026-12-27T16:42:27Z"
-  },
-  {
-    "titlu": "Trafic aglomerat și vizibilitate redusă pe Autostrada A1",
-    "rezumat": "Centrul Infotrafic semnalează trafic intens pe sensul de intrare în București, duminică după-amiază. Șoferii sunt sfătuiți să circule cu prudență din cauza cetții dense de pe Autostrada București-Pitești.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/eveniment/ceata-densa-pe-autostrada-bucuresti-pitesti-valorile-de-trafic-sunt-intense-pe-sensul-catre-capitala-1922405827002026121723093275",
-    "imagine": "https://i0.1616.ro/media/2/2701/33631/23093275/1/571211472-1151983423778567-8005958328838314102-n-2.jpg?width=640",
-    "data": "2026-12-27T16:42:27Z"
-  },
-  {
-    "titlu": "Trafic intens la frontiera cu Republica Moldova, în vămile Sculeni și Albița",
-    "rezumat": "Punctele de trecere a frontierei Sculeni și Albița înregistrează valori ridicate de trafic pe sensul de ieșire din țară. Poliția de Frontieră a suplimentat personalul și echipamentele pentru a reduce timpul de așteptare.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/trafic-in-crestere-la-iesirea-din-romania-in-punctele-de-frontiera-sculeni-si-albita-23866205",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/ptf-sculeni.jpeg",
-    "data": "2026-12-27T16:42:27Z"
-  },
-  {
-    "titlu": "Atac premieră în Rusia cu rachete fabricate în Ucraina",
-    "rezumat": "Președintele Volodimir Zelenski a anunțat că Ucraina a lovit o fabrică de armament din Rusia folosind exclusiv rachete de producție propriă. Este prima operațiune de acest fel care vizează industria militară rusă cu armament autohton.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/premiera-in-razboiul-din-ucraina-kievul-a-atacat-o-fabrica-de-armament-din-rusia-folosind-exclusiv-rachete-de-productie-proprie-4096489",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI3JTJGMzE0NDMyNV8zMTQ0/MzI1X3Byb2ZpbWVkaWEtMTE2MjUzNDkx/Mi5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1hNGU3YWFkZmM0ODQ1NGEzMzc3ZDYzZjg2NTNmYTNiNw==.thumb.jpg",
-    "data": "2026-12-27T16:42:27Z"
-  },
-  {
-    "titlu": "Copil de 10 ani din Italia și-a salvat mama",
-    "rezumat": "Un băiat român a sunat la poliție pentru a-și salva mama, amenințată cu moartea de propriul tată. Agresorul, în vârstă de 40 de ani, a fost reținut de carabinieri.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/mapamond/un-copil-roman-de-10-ani-din-italia-si-a-salvat-mama-dupa-ce-a-sunat-la-politie-tatal-sau-a-fost-arestat-4096467",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI3JTJGMzE0NDMxNV8zMTQ0/MzE1X3Byb2ZpbWVkaWEtMTE2MjQxMTk0/OS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD01ODEwZTc1ZTlmY2ZmM2Y4OTdmZTVlOTFmNDIwODkxMw==.thumb.jpg",
-    "data": "2026-12-27T16:32:11Z"
-  },
-  {
-    "titlu": "Mister arheologic vechi de 3.800 de ani în Spania",
-    "rezumat": "Descoperirea unor morminte antice din sudul Spaniei arată că monumentele funerare au fost folosite mai mult timp decât se credea. Cercetătorii cred că aceste structuri ar putea schimba istoria preistorică a Iberiei.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/aerial-view-of-tomb-ii.webp",
-    "data": "2026-12-27T16:32:11Z"
-  },
-  {
-    "titlu": "Conflictele majore care amenință stabilitatea globală",
-    "rezumat": "Războaiele din Ucraina și Orientul Mijlociu rămân fără o rezolvare clară la începutul anului 2027. Situația subliniază dificultatea marilor puteri de a transforma avantajele militare în reușite politice.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/3aac5293d66f3b29/marile-conflicte-care-vor-marca-anul-2027-de-ce-razboaiele-din-ucraina-si-orientul-mijlociu-nu-se-apropie-de-final.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261227171248/103f8d2fc9cec73b5b406d8a2271424de3908801c0550d70a81b48c5be900622.png",
-    "data": "2026-12-27T16:32:11Z"
-  },
-  {
-    "titlu": "Tragedie cu 21 de morți înainte de concertul lui Tiakola",
-    "rezumat": "Autoritățile investighează decesele survenite în urma unei busculade produse înaintea spectacolului susținut de artistul rap în Africa. Incidentul a avut loc la o săptămână după ce tulburările de masă au întrerupt un alt show al acestuia.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3128ecd31d-1798383852.jpg?resize=1920%2C1440",
-    "data": "2026-12-27T16:32:11Z"
-  },
-  {
-    "titlu": "Secretul unui mariaj fericit: 20 de minute pe zi",
-    "rezumat": "Un cuplu dezvăluie că un ritual zilnic de scurtă durată, fără telefoane, le-a întărit relația și i-a ajutat să se deconecteze de stresul cotidian.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/regular-sundowner-time-helps-wife-husband-truly-connect-ritual-2026-12",
-    "imagine": "https://i.insider.com/6afc6bca5aab055bb64428b4?width=1200&format=jpeg",
-    "data": "2026-12-27T16:32:11Z"
-  },
-  {
-    "titlu": "Braconier din Leova, prins cu armă ilegală la vânătoare",
-    "rezumat": "Unbărbat a fost surprins de inspectorii de mediu în timp ce vâna iepuri fără autorizație, folosind o armă deținută ilegal. Oamenii legii au confiscat atât armamentul, cât și muniția.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/62d95f018784c82e/braconaj-in-raionul-leova-un-barbat-prins-la-vanatoare-de-iepuri-fara-acte-si-cu-o-arma-detinuta-ilegal.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261227181228/8efb57a2-1fc8-4478-b419-28a6e906edfe.jpg",
-    "data": "2026-12-27T16:32:11Z"
   }
 ]
