@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Maia Sandu admite că salariile din Republica Moldova cresc prea lent",
+    "rezumat": "Președinta Maia Sandu a declarat că veniturile cetățenilor nu țin pasul cu nevoile zilnice. Șefa statului a vorbit despre aceste dificultăți economice în cadrul unei emisiuni televizate.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/5b38096d14ca280a/stop-cadru-maia-sandu-salariile-din-moldova-nu-reusesc-sa-creasca-suficient.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261229211228/62616edee14b3f36fd790c3cacf834ddbecf47b7b6ec6d852038366c74e646ec.png",
+    "data": "2026-12-29T20:02:33Z"
+  },
+  {
+    "titlu": "Numerele neutre pentru mașinile din Transnistria, valabile până în 2028",
+    "rezumat": "Parlamentul a prelungit cu doi ani mecanismul de înmatriculare cu numere neutre pentru vehiculele din regiunea transnistreană. Facilitatea se aplică mașinilor care nu sunt folosite în scopuri economice.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/inmatricularea-cu-numere-neutre-a-masinilor-din-regiunea-transnistreana-prelungita-pana-in-2028",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798560873709-04vm4uk4yrcs.jpg",
+    "data": "2026-12-29T20:02:33Z"
+  },
+  {
+    "titlu": "Google, vizat de un atac cibernetic asupra sistemelor AI Gemini",
+    "rezumat": "Un hacker a reușit să pătrundă într-unul dintre sistemele interne în care Google își testează cele mai recente tehnologii de inteligență artificială. Incidentul a avut loc în perioada sărbătorilor de iarnă.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/google-a-fost-spart-de-hackeri-ce-a-reusit-sa-fure-un-atacator-din-doua-dintre-cele-mai-noi-modele-de-inteligenta-artificiala-gemini",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Gemini-AI-Google-hack-google.jpg",
+    "data": "2026-12-29T20:02:33Z"
+  },
+  {
+    "titlu": "Republica Moldova se va putea împrumuta pe piața internă și în valută",
+    "rezumat": "Parlamentul a adoptat în lectură finală un proiect care permite statului să contracteze împrumuturi interne și în valută străină. Msura face posibilă emiterea de valori mobiliare de stat denominate în valută.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93815/parlamentul-a-votat-r-moldova-va-putea-contracta-imprumuturi-de-pe-piata-financiara-interna-si-in-valuta-straina",
+    "imagine": "https://storage.moldova1.md/images/1377b89a-c20a-4101-80d3-9263b37feccb.jpg",
+    "data": "2026-12-29T20:02:33Z"
+  },
+  {
+    "titlu": "SUA, izolate în Consiliul de Securitate ONU după atacul din Cuba",
+    "rezumat": "Comunitatea internațională a criticat dur acțiunea Statelor Unite în Cuba în cadrul unei ședințe ONU. Washingtonul a justificat intervenția prin necesitatea de a-și proteja teritoriul.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/sua-izolate-consiliul-securitate-onu-sustinute-columbia-argentina-dupa-atacul-havana-nebenzia-acuza-sua-ceea-face-rusia-ucraina-china-cere-incetarea-operatiunilor-mike-walz-prezinta-cuba-drept-huthi-1922403629552026122123100023",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23100023/1/unsc-cuba-29-dec-afp.jpg?width=640",
+    "data": "2026-12-29T20:02:33Z"
+  },
+  {
+    "titlu": "Startup-urile nucleare mizează pe reactoare modulare de dimensiuni mai mari",
+    "rezumat": "Companiile din domeniul nuclear speră că noile reactoare modulare vor reduce costurile de producție. Rămâne însă neclar dacă această abordare va oferi avantaje financiare majore față de centralele convenționale.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2024/10/GettyImages-531153042-e1729096517914.jpeg?resize=1200,660",
+    "data": "2026-12-29T20:02:33Z"
+  },
+  {
+    "titlu": "Edi Iordănescu, misiune dificilă pe banca tehnică a echipei Watford",
+    "rezumat": "Antrenorul român conduce formația Watford într-un nou meci din campionatul englez de fotbal Championship. Tehnicianul se află în fața unei provocări majore în cariera sa.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/stranieri/watford-wolverhampton-de-la-21-45-edward-iordanescu-vs-echipa-de-pe-locul-2-din-championship.html",
+    "imagine": "https://www.sport.ro/img/2026/12/29/105233/iordanescu-watford-imago1086765141h.jpg?fm=jpg&q=80&fit=crop&crop=4085%2C2295%2C0%2C0&w=1280",
+    "data": "2026-12-29T20:02:33Z"
+  },
+  {
     "titlu": "Lobby intens pentru transferul unui fotbalist român în Premier League",
     "rezumat": "Florin Motroc a vorbit la emisiunea Poveștile Sport.ro despre calitățile unui internațional român care este foarte căutat în campionatul Angliei.",
     "sursa": "Sport.ro",
@@ -6234,69 +6297,6 @@
     "regiune": "MD",
     "link": "https://bani.md/scumpiri-la-pompa-inainte-de-revelion-motorina-urca-cu-11-bani-benzina-cu-7-bani",
     "imagine": "https://bani.md/wp-content/uploads/2026/07/motorina-benzinarie.jpg",
-    "data": "2026-12-29T09:42:23Z"
-  },
-  {
-    "titlu": "Obiectivul conducerii ANS: mai mulți copii spre sport, nu doar medalii",
-    "rezumat": "Președintele Agenției Naționale pentru Sport, Bogdan Matei, a declarat că prioritatea sa nu este numărarea medaliilor, ci atragerea copiilor către activitatea sportivă. Declafrația a fost făcută în cadrul bilanțului anual al instituției.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/bogdan-matei-scopul-meu-ca-presedinte-al-agentiei-nationale-pentru-sport-nu-este-acela-de-a-numara-medaliile-ci-de-a-numara-copiii-care-aleg-sa-vina-catre-sport-1922403429102026121123098265",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23098265/1/fb-bogdan-matei.jpg?width=640",
-    "data": "2026-12-29T09:42:23Z"
-  },
-  {
-    "titlu": "Suspecți identificați după vandalizarea sculpturii „Micul Prinț” din Chișinău",
-    "rezumat": "Un tânăr și o tânără de 18 ani sunt bănuiți că au deteriorat sculptura „Micul Prinț” din parcul Valea Morilor. Tânărul a fost reținut pentru 72 de ore, iar tânăra este cercetată în libertate.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/doi-tineri-de-18-ani-identificati-in-cazul-vandalizarii-sculpturii-micul-print-din-parcul-valea-morilor-unul-a-fost-retinut-video---2775238.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/29/1798535779-ced91b7c-3512-4bb2-9e7f-860febcf0816.webp",
-    "data": "2026-12-29T09:42:23Z"
-  },
-  {
-    "titlu": "Presiuni asupra administrației Trump după atacul din Cuba",
-    "rezumat": "Mai mulți aliați tradiționali ai Statelor Unite, printre care Marea Britanie și Italia, s-au distanțat de atacurile recente din Cuba. Liderul de la Casa Albă se confruntă cu critici tot mai mari în Congres și pe plan internațional.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/trump-se-confrunta-cu-presiuni-crescande-in-congres-la-onu-si-printre-aliati-dupa-atacul-din-cuba/33929878.html",
-    "imagine": "https://gdb.rferl.org/62D7991A-5FCB-4C3C-805B-191F8DC0E727.jpg",
-    "data": "2026-12-29T09:42:23Z"
-  },
-  {
-    "titlu": "Tehnologiile care au marcat anul 2026 dincolo de inteligența artificială",
-    "rezumat": "Deși inteligența artificială a dominat anul 2026, alte domenii, precum exoscheletele și noile tipuri de baterii, au înregistrat progrese majore. Aceste invenții vor avea un impact direct asupra vieții de zi cu zi.",
-    "sursa": "PressOne",
-    "regiune": "RO",
-    "link": "https://pressone.ro/exoschelete-personale-si-baterii-revolutionare-cele-mai-interesante-tehnologii-noi-ale-lui-2026",
-    "imagine": "https://img.pressone.ro/7yngA2xhvaBhVvUHyWGzvlERo7I=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F21134414%2FExoschelet.jpg",
-    "data": "2026-12-29T09:42:23Z"
-  },
-  {
-    "titlu": "Şapte morți în urma unor noi violențe etnice în India",
-    "rezumat": "Conflictele interetnice din statul indian Manipur au provocat noi victime. Un fost oficial din regiune cere măsuri urgente după o ambuscadă sângeroasă.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-05-03T130613Z_775110828_RC2P1LA0CNZW_RTRMADP_3_INDIA-MANIPUR-1798525189.jpg?resize=1920%2C1440",
-    "data": "2026-12-29T09:42:23Z"
-  },
-  {
-    "titlu": "Când vor fi virate alocațiile și indemnizațiile în ianuarie 2027",
-    "rezumat": "ANPIS a publicat calendarul plăților pentru prima lună a anului 2027. Banii pentru alocații și indemnizații vor ajunge în conturile beneficiarilor vineri, 8 ianuarie.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/social/cand-intra-alocatiile-si-indemnizatiile-in-ianuarie-2027-de-ce-s-ar-putea-modifica-data-la-care-parintii-primesc-banii-4096331",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI3JTJGMzE0NDI1MF8zMTQ0/MjUwX0Fsb2NhdGlpLXNpLWluZGVtbml6/YXRpaS0yMDI3Xy1HZXR0eS1JbWFnZXMu/anBnJnc9MTIwMCZoPTYzMCZ6Yz0xJmhh/c2g9OWE5MDEyZWE2NWY4NzFkOTcwZGEzYWM2ODI4YmMxMGI=.thumb.jpg",
-    "data": "2026-12-29T09:42:23Z"
-  },
-  {
-    "titlu": "Sculptura „Micul Prinț” revine în parcul Valea Morilor",
-    "rezumat": "Lucrarea vandalizată va fi reinstalată în parcul din Chișinău. Între timp, poliția a identificat doi tineri de 18 ani bănuiți de comiterea faptei.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93748/-micul-print-revine-in-parcul-valea-morilor-politia-a-identificat-doi-suspecti-in-cazul-vandalizarii-sculpturii",
-    "imagine": "https://storage.moldova1.md/images/453eee90-4c70-497c-a2cc-f6b0dc16e6bd.jpg",
     "data": "2026-12-29T09:42:23Z"
   }
 ]
