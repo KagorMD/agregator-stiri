@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Alertă cu bombă la Aeroportul din Chișinău: Pasageri evacuați",
+    "rezumat": "O alertă cu bombă a fost semnalată la Aeroportul Internațional „Eugen Doga” din Chișinău. Pasagerii și angajații au fost evacuați de urgență, iar înregistrările au fost suspendate.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/alerta-cu-bomba-la-aeroportul-international-eugen-doga-chisinau-pasagerii-si-angajatii-au-fost-evacuati",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/05/aeroport-noaptea.jpg",
+    "data": "2026-12-29T22:22:32Z"
+  },
+  {
+    "titlu": "Alertă cu bombă falsă la Aeroportul Chișinău",
+    "rezumat": "Amenințarea cu bombă de la Aeroportul Chișinău s-a dovedit a fi falsă. Activitatea obișnuită a fost reluată.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/29/alerta-falsa-cu-bomba-la-aeroportul-chisinau-regimul-de-activitate-a-fost-reluat/315346",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2025%2F12%2F01%2F121dc856-7dd1-4d22-b982-827f2018aa36_AEROPORTAIRPORT-3.webp&width=1200&height=630",
+    "data": "2026-12-29T22:22:32Z"
+  },
+  {
+    "titlu": "Înfrângeri pentru fotbaliștii români Andrei Coubiș și Lisav Eissat în Anglia",
+    "rezumat": "Echipele românilor Andrei Coubiș și Lisav Eissat au pierdut meciurile disputate în a 24-a etapă din Championship. Formațiile celor doi au cedat în fața celor de la Stoke, respectiv Burnley.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/esecuri-pentru-andrei-coubis-si-lisav-eissat-in-anglia-notele-primite-de-romani-4686135",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYzMCUyRjMxNDkyODVfMzE0OTI4NV9D/YXB0dXJhLWRlLWVjcmFuLTIwMjYtMTIt/MzAtMDAxNDE5LnBuZyZ3PTEyMDAmaD02/MzAmemM9MSZoYXNoPTc0YjgzODQ4ZDQ0YTMwZGU0MzhhNjBjZGY2MzViZmU4.thumb.jpg",
+    "data": "2026-12-29T22:22:32Z"
+  },
+  {
+    "titlu": "False alarme cu bombă la Chișinău: Aeroportul și-a reluat activitatea",
+    "rezumat": "Verificările efectuate de echipele specializate au arătat că alarma cu bombă de la aeroport a fost falsă. Accesul în terminal și procedurile de îmbarcare au fost reluate la miezul nopții.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93818/alerta-cu-bomba-la-aeroportul-chisinau-a-fost-falsa-activitatea-a-fost-reluata-la-miezul-noptii",
+    "imagine": "https://storage.moldova1.md/images/5c8591bd-7520-4921-ba02-68faa0aecbb0.jpg",
+    "data": "2026-12-29T22:22:32Z"
+  },
+  {
+    "titlu": "Accident grav în Bacău: Planul roșu de intervenție activat",
+    "rezumat": "Un accident rutier grav între un microbuz și un autoturism a avut loc în localitatea Traian din Bacău. Unsprezece persoane, printre care și copii, au fost transportate la spital.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/accident-intre-un-microbuz-si-o-masina-in-bacau-doi-adulti-si-un-copil-dusi-la-spital-in-stare-de-inconstienta-23867343",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/buzau-plan-rosu-accident.jpeg",
+    "data": "2026-12-29T22:22:32Z"
+  },
+  {
+    "titlu": "Apel la ONU pentru ca SUA să evite noi atacuri în Cuba",
+    "rezumat": "Comunitatea internațională a cerut Statelor Unite să renunțe la acțiuni militare împotriva Cubei. În același timp, Washingtonul a invocat din nou amenințarea reprezentată de regimul de pe insulă.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/sua-indemnate-la-onu-sa-se-abtina-de-lam-orice-nou-atac-in-cuba-1922400430272026120023100343",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23100343/1/fidel-castro-ambasada-sua-atac-cuba-afp.jpg?width=640",
+    "data": "2026-12-29T22:22:32Z"
+  },
+  {
     "titlu": "Remiză pentru echipa lui Edi Iordănescu în Championship",
     "rezumat": "Formația Watford, antrenată de Edi Iordănescu, a terminat la egalitate pe teren propriu, scor 0-0, meciul disputat împotriva celor de la Wolverhampton în etapa a 24-a.",
     "sursa": "Digi Sport",
@@ -6243,60 +6297,6 @@
     "regiune": "MD",
     "link": "https://protv.md/jurnale-de-stiri/stirile-pro-tv-de-la-ora-13-00-cu-daniela-andreev-29-12-2026---2775243.html",
     "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/29/1798541101-0d8448ff-eb18-4094-a947-44abebf89a67.webp",
-    "data": "2026-12-29T11:02:33Z"
-  },
-  {
-    "titlu": "Percheziții în Constanța și București într-un dosar de studii falsificate",
-    "rezumat": "Șeful Asociației Naționale pentru Pescuit și Acvacultură este bănuit că ar fi folosit acte de studii false pentru a ocupa funcții publice. Polițiștii au efectuat zece percheziții domiciliare în cadrul anchetei.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/constanta-presedintele-asociatiei-nationale-pentru-pescuit-si-acvacultura-suspectat-ca-a-folosit-acte-de-studii-falsificate-pentru-ocuparea-unor-functii-publice-politistii-au-facut-zece-perchezitii-1922404529132026121223098546",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23098546/1/perchezitii.jpg?width=640",
-    "data": "2026-12-29T11:02:33Z"
-  },
-  {
-    "titlu": "Maia Sandu se menține pe primul loc în topul încrederii politice",
-    "rezumat": "Cele mai recente date din sondajul realizat de compania IData arată că președinta Republicii Moldova rămâne politicianul care se bucură de cea mai mare susținere din partea cetățenilor.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/23ae1f440827f99c/sondaj-idata-maia-sandu-continua-sa-conduca-in-topul-increderii-in-politicieni.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261229121228/a3418ba7-1011-4d83-8f96-d8c1549c65e4.jpg",
-    "data": "2026-12-29T11:02:33Z"
-  },
-  {
-    "titlu": "Rețea audio cu inteligență artificială pentru monitorizarea faunei din Pantanal",
-    "rezumat": "Specialiștii în știința mediului folosesc tehnologii bazate pe sunet pentru a analiza impactul schimbărilor climatice asupra animalelor sălbatice din regiunea Pantanal.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/24014516/IMG_6857-scaled.jpg",
-    "data": "2026-12-29T11:02:33Z"
-  },
-  {
-    "titlu": "Doar trei partide ar intra în Parlament în cazul unor alegeri anticipate",
-    "rezumat": "Barometrul iData indică faptul că, dacă duminica viitoare ar avea loc scrutinul legislativ, pragul electoral ar fi depășit doar de PAS, PSRM și partidul Democrația Acasă.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/sondaj-doar-trei-partide-ar-accede-in-parlament-in-caz-de-anticipate-care-sunt-acestea",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/Parlament.jpg",
-    "data": "2026-12-29T11:02:33Z"
-  },
-  {
-    "titlu": "Reflecții despre libertate și reziliență în vremuri dificile",
-    "rezumat": "O trecere în revistă a unor citate și idei fundamentale despre conceptul de libertate. Materialul aduce în prim-plan învățăminte utile pentru perioadele de criză.",
-    "sursa": "Europa Liberă România",
-    "regiune": "RO",
-    "link": "https://romania.europalibera.org/a/vom-muri-si-vom-fi-liberi-sau-dictionar-politic-10-cuvinte-invatate-in-vremuri-bune-de-tinut-minte-in-vremuri-grele/33713525.html",
-    "imagine": "https://gdb.rferl.org/41f05258-3c90-4bab-a97a-6b1521eb9def_cx10_cy5_cw88_w1200_h630.jpg",
-    "data": "2026-12-29T11:02:33Z"
-  },
-  {
-    "titlu": "Analiză: Strategia Statelor Unite în Havana și impactul ei regional",
-    "rezumat": "Experții compară politica administrației americane față de Cuba cu o tactică de izolare menită să preseze conducerea de la Havana. Totodată, sunt evaluate efectele asupra Americii Latine, Rusiei și Chinei.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/29/us-bombing-of-havana-seen-as-anaconda-plan-to-force-cuba-into-deal-analyst-says",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/08/80/1200x675_cmsv2_6341b8af-8d15-5cd2-959c-62da4bc33db1-10050880.jpg",
     "data": "2026-12-29T11:02:33Z"
   }
 ]
