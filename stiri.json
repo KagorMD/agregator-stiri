@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Explozia prețurilor imobiliare în Pipera față de începutul anilor 2000",
+    "rezumat": "Zona Pipera a cunoscut o apreciere spectaculoasă, prețurile ajungând în prezent la peste 2.000 de euro pe metru pătrat. Valorile pot urca până la 2.700 de euro în zonele exclusiviste din nordul Capitalei.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/imobiliare-pipera/investitie-termen-lung-evolutie-preturi-2027205",
+    "imagine": "https://s2.ziareromania.ro/?mmid=200a956b236604cb4e",
+    "data": "2026-12-29T06:02:56Z"
+  },
+  {
+    "titlu": "Inteligența artificială transformă topul popularității limbajelor de programare",
+    "rezumat": "Python rămâne cel mai utilizat limbaj de programare, însă integrarea AI schimbă radical modul în care dezvoltatorii scriu cod. Tehnologia redefinește necesitățile industriei și influențează preferințele actuale ale programatorilor.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/top-programming-languages",
+    "imagine": "https://spectrum.ieee.org/media-library/image.jpg?id=61631330&width=1200&height=600&coordinates=0%2C236%2C0%2C384",
+    "data": "2026-12-29T06:02:56Z"
+  },
+  {
+    "titlu": "Actualitate privind alertele RO-Alert în județul Galați",
+    "rezumat": "Știrile ProTV monitorizează constant situația alertelor emise prin sistemul RO-Alert în județul Galați. Platforma oferă rapoarte și analize detaliate despre principalele evenimente din regiune.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/cautare/ro-alert-galati",
+    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
+    "data": "2026-12-29T06:02:56Z"
+  },
+  {
+    "titlu": "Donald Trump amenință cu noi acțiuni militare împotriva Cubei",
+    "rezumat": "După atacul limitat asupra unor instalații militare din Havana, președintele Trump a avertizat că ar putea ordona noi intervenții. Oficialii americani confirmă că au în vedere măsuri suplimentare pentru a menține presiunea.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/nu-ne-vom-opri-trump-avertizeaza-ca-ar-putea-ordona-noi-atacuri-asupra-cubei",
+    "imagine": "https://www.datocms-assets.com/43475/1798523305-ap-donald-trump-rubio-hegseth.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-29T06:02:56Z"
+  },
+  {
+    "titlu": "Om de afaceri moldovean căutat de Interpol, implicat în afaceri strategice",
+    "rezumat": "Un afacerist moldovean, urmărit internațional prin Interpol de 14 ani, a început să preia controlul unor companii strategice în România. Acesta a fost surprins recent în anturajul ambasadorului rus.",
+    "sursa": "RISE Moldova",
+    "regiune": "MD",
+    "link": "https://www.rise.md/articol/fugarul-moldovean-de-langa-ambasadorul-rus",
+    "imagine": "https://www.rise.md/wp-content/uploads/2026/11/tripadus_rise_zezvaz_16x9_2.jpg",
+    "data": "2026-12-29T06:02:56Z"
+  },
+  {
+    "titlu": "Inovații tehnologice pentru accelerarea adopției mașinilor electrice",
+    "rezumat": "Compania Splitvolt dezvoltă soluții menite să simplifice procesul de încărcare și adoptare a vehiculelor electrice. Aceste investiții sunt esențiale pentru depășirea barierelor actuale din piață.",
+    "sursa": "CleanTechnica",
+    "regiune": "INT",
+    "link": "https://cleantechnica.com/ev-fast-home-charging",
+    "imagine": "https://cleantechnica.com/wp-content/uploads/2023/11/SplitvoltLifestyle-1.Blkfinal-scaled.jpg",
+    "data": "2026-12-29T06:02:56Z"
+  },
+  {
+    "titlu": "Echipă specializată pentru monitorizarea tranzacțiilor suspecte cu criptomonede",
+    "rezumat": "O nouă subdiviziune a Serviciului Prevenirea și Combaterea Spălării Banilor va investiga fluxurile financiare suspecte în criptomonede. Obiectivul este identificarea beneficiarilor reali și a traseului banilor utilizați ilicit.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93707/tranzactiile-suspecte-cu-criptomonede-vor-fi-analizate-de-o-echipa-specializata",
+    "imagine": "https://storage.moldova1.md/images/7916ce8e-dab0-44c0-9e00-6f19de6a120b.jpg",
+    "data": "2026-12-29T06:02:56Z"
+  },
+  {
+    "titlu": "Două seisme înregistrate în România în ultimele ore",
+    "rezumat": "Institutul pentru Fizica Pământului a raportat două cutremure produse în județele Vrancea și Vaslui. Activitatea seismică a avut loc într-un interval scurt, în cursul nopții de marți.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/cutremur-in-vrancea-in-timpul-noptii-un-alt-seism-s-a-produs-in-judetul-vaslui-23866917",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/cutremur-vrancea-29-decembrie.jpg",
+    "data": "2026-12-29T06:02:56Z"
+  },
+  {
+    "titlu": "Companii tech străine își extind operațiunile în România în 2026",
+    "rezumat": "Piața locală de tehnologie atrage tot mai mulți jucători internaționali, inclusiv un grup IT croat și un startup polonez axat pe studenți. Aceste companii vizează Bucureștiul ca hub regional strategic.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/romania-pe-radarul-companiilor-internationale-de-tehnologie-cine-a-venit-pe-piata-locala-in-2026-si-ce-planuri-are",
+    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/6/39630/image-39630-760x400-00-65.jpg?v=1798451636",
+    "data": "2026-12-29T06:02:56Z"
+  },
+  {
     "titlu": "Producătorii de hârtie, beneficiarii neașteptați ai atacurilor cibernetice",
     "rezumat": "Companiile care produc hârtie și imprimante înregistrează creșteri surprinzătoare. Situația este generată de criza de securitate cibernetică amplificată de inteligența artificială.",
     "sursa": "Digi24",
@@ -6217,86 +6298,5 @@
     "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
     "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
     "data": "2026-12-28T12:13:05Z"
-  },
-  {
-    "titlu": "Actualizări și știri despre drumul surpat din Bacău",
-    "rezumat": "Platforma de știri oferă relatări permanente și transmisiuni live despre situația infrastructurii rutiere afectate. Cetățenii pot urmări evoluția lucrărilor și măsurile luate de autorități.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/cautare/drum-surpat-bacau",
-    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
-    "data": "2026-12-28T12:13:05Z"
-  },
-  {
-    "titlu": "Reacții internaționale vehemente după acțiunea militară din Cuba",
-    "rezumat": "Președintele Franței, Emmanuel Macron, a condamnat intervenția militară, calificând-o drept o încălcare gravă a dreptului internațional. Criticile internaționale la adresa acțiunilor recente continuă să crească.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/28/international-condemnation-of-trumps-attack-on-cuba-grows-as-eu-stays-silent",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/03/74/1200x675_cmsv2_ab8558fb-cbac-5e9d-9050-105fec1d2dd7-10050374.jpg",
-    "data": "2026-12-28T12:13:05Z"
-  },
-  {
-    "titlu": "Calendarul de înscriere la creșă și grădiniță a fost aprobat",
-    "rezumat": "Ministerul Educației a stabilit regulile pentru următorul an școlar, oferind părinților posibilitatea a trei opțiuni. Copiii de 4 și 5 ani vor beneficia de prioritate la ocuparea locurilor.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/educatie/ministerul-educatiei-a-aprobat-calendarul-2582208.html",
-    "imagine": "https://cdn.adh.reperio.news/image-8/854ee097-db3d-4891-9598-ae4e7737db06/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-28T12:13:05Z"
-  },
-  {
-    "titlu": "SpaceX a primit brevet pentru comunicații laser între sateliții Starlink",
-    "rezumat": "Compania SpaceX a obținut un brevet în SUA pentru o tehnologie ce permite sateliților Starlink să transfere date direct între ei prin intermediul unor legături laser.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/spacex-a-brevetat-o-tehnologie-prin-care-satelitii-starlink-pot-transmite-date-intre-ei-cu-ajutorul-laserelor",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/07/SpaceX.jpg",
-    "data": "2026-12-28T12:02:37Z"
-  },
-  {
-    "titlu": "Reacția Cubei după atacul SUA considerat complet nejustificat",
-    "rezumat": "Președintele cubanez Miguel Díaz-Canel a condamnat loviturile americane asupra Havanei, soldate cu o persoană rănită și un incendiu. Liderul a calificat acțiunea drept un atac limitat, dar nejustificat.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/atac-sua-in-cuba-presedintele-cubei-afirma-ca-atacul-sua-a-fost-intru-totul-nejustificat-o-persoana-a-fost-ranita-iar-un-incendiu-provocat-de-lovituri-a-fost-stins-1922405528482026121323095184",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23095184/1/diaz-canel.jpg?width=640",
-    "data": "2026-12-28T12:02:37Z"
-  },
-  {
-    "titlu": "Cursa în domeniul inteligenței artificiale și lipsa unei direcții clare",
-    "rezumat": "Dorința de a câștiga cu orice preț a devenit o scuză pentru comportamente iresponsabile în industria tehnologică. În prezent, însă, este neclar ce înseamnă cu adevărat această victorie.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-28T12:02:37Z"
-  },
-  {
-    "titlu": "Tragedie în Sectorul 4: Un șofer a provocat un accident mortal și a rănit trei persoane",
-    "rezumat": "Un accident rutier grav urmat de o crimă a avut loc în această dimineață în Capitală. Un șofer care lucra ca agent de pază a spulberat mai multe persoane.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/eveniment/filmul-macelului-din-bucuresti-ce-a-spus-atacatorul-dupa-ce-a-ucis-o-femeie-in-bloc-si-a-ranit-alta-676957.html",
-    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/28/ZoQZj1P8vMn_3O.jpg",
-    "data": "2026-12-28T12:02:37Z"
-  },
-  {
-    "titlu": "Bilanțul justiției în Moldova: Sentințe grele pronunțate în dosare de Corupție",
-    "rezumat": "Anul 2026 a adus condamnări importante în dosare de rezonanță care au marcat ultimul deceniu în Republica Moldova. Printre acestea se numără frauda bancară și concesionarea aeroportului.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93616/top-trm--evenimentele-anului-2026-plahotniuc-la-inchisoare-leanca-in-cautare--dosarele-de-rezonanta-in-care-au-fost-pronuntate-sentinte",
-    "imagine": "https://storage.moldova1.md/images/36397d36-4198-408b-9ba4-c2d9d6523a12.jpg",
-    "data": "2026-12-28T12:02:37Z"
-  },
-  {
-    "titlu": "Liderul de la Havana vrea să evite escaladarea militară după loviturile SUA",
-    "rezumat": "Președintele Cubei a declarat că țara sa iubește pacea și va face tot posibilul pentru a preveni o escaladare militară. Reacția vine după ce Donald Trump a ordonat un atac de precizie.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/prima-reactie-a-liderului-de-la-havana-dupa-ce-sua-au-atacat-cuba-vom-face-tot-po",
-    "imagine": "https://www.datocms-assets.com/43475/1798457865-ap-miguel-diaz-canel.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-28T12:02:37Z"
   }
 ]
