@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Vladimir Putin reacționează după atacul american asupra Cubei",
+    "rezumat": "Forțele americane au atacat Cuba în noaptea de duminică spre luni pentru a distruge programul de rachete și drone al Havanei. Președintele rus Vladimir Putin a intervenit în această criză printr-un mesaj transmis liderului cubanez.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/international/putin-intervine-in-criza-cubei-ce-mesaj-i-a-transmis-liderului-de-la-havana---2775286.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/29/1798571434-f166d704-4ea6-4fa5-8519-73dd7790a3b6.webp",
+    "data": "2026-12-29T19:42:36Z"
+  },
+  {
+    "titlu": "Accident grav în județul Bacău: 15 persoane transportate la spital",
+    "rezumat": "Un microbuz și un autoturism s-au ciocnit marți seară în comuna Traian din județul Bacău, în cele două vehicule aflându-se 25 de persoane. Autoritățile au activat Planul Roșu de Intervenție, iar 15 victime, printre care trei copii, au fost dus la spital.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/update-bacau-accident-au-implicate-microbuz-autoturism-comuna-traian-declansat-planul-rosu-interventie-cincisprezece-persoane-intre-trei-copii-transportate-spital-foto-video-1922405729002026121923099824",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23099824/3/accident-bacau-29-dec-26.jpg?width=640",
+    "data": "2026-12-29T19:42:36Z"
+  },
+  {
+    "titlu": "Atac ciberic majore la Google: Codul pentru modelele Gemini, furat",
+    "rezumat": "Alphabet a anunțat că un atacator cibernetic a reușit să fure codul sursă a două modele de inteligență artificială Gemini. Incidentul s-a produs după ce hackerul a obținut acces neautorizat într-un mediu de testare în cloud.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/atac-cibernetic-la-google-codul-a-doua-modele-de-inteligenta-artificiala-gemini-a-fost-furat",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798572210742-njee44fitmg.webp",
+    "data": "2026-12-29T19:42:36Z"
+  },
+  {
+    "titlu": "Magistrații români se declară trădați și abandonați la un an de la discuții",
+    "rezumat": "Jurnaliștii Recorder au stat de vorbă cu magistrații care au participat anul trecut la consultările cu președintele României. Aceștia afirmă că sistemul de justiție nu s-a schimbat în bine și că se simt abandonați.",
+    "sursa": "Recorder",
+    "regiune": "RO",
+    "link": "https://recorder.ro/video-un-an-de-la-intalnirea-presedintelui-cu-magistratii-ne-simtim-tradati-si-abandonati",
+    "imagine": "https://recorder.ro/wp-content/uploads/2026/12/Magistrati-la-un-an-de-la-intalnirea-cu-Nicusor-Dan.jpg",
+    "data": "2026-12-29T19:42:36Z"
+  },
+  {
+    "titlu": "SUA extind investigația asupra mânerelor electronice de la Tesla",
+    "rezumat": "Autoritățile din SUA au extins ancheta care vizează mânerele electronice ale mașinilor Tesla. Măsura afectează aproape 3,7 milioane de vehicule de pe piața americană.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b33d49b-1798558875.jpg?resize=1920%2C1440",
+    "data": "2026-12-29T19:42:36Z"
+  },
+  {
+    "titlu": "Zelenski îi mulțumește României pentru sprijinul financiar oferit Ucrainei",
+    "rezumat": "Președintele ucrainean Volodimir Zelenski i-a mulțumit României pentru contribuția de 56 de milioane de euro la mecanismul PURL. Mesajul a fost transmis pe Telegram în urma unei discuții purtate cu președintele Nicușor Dan.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/zelenski-a-multumit-romaniei-pentru-contributia-de-56-de-milioane-de-euro-la-mecanismul-purl_1009253.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/01/Zelenski.jpg",
+    "data": "2026-12-29T19:42:36Z"
+  },
+  {
+    "titlu": "Întreruperi programate de energie electrică în mai multe zone din Republica Moldova",
+    "rezumat": "Compania Premier Energy Distribution anunță deconectări masive de curent miercuri, 30 decembrie 2026. Măsura este necesară pentru efectuarea unor lucrări programate de întreținere și modernizare a rețelelor electrice.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/3f46b1351933a88e/deconectari-masive-de-lumina-maine-in-moldova-lista-adreselor-care-nu-vor-avea-curent-electric.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261229161224/2cf9a9dc006ddfe0259ad7bfab0f1f5b47032c6c0c00fd16cc2a0dfe213fe05a.png",
+    "data": "2026-12-29T19:42:36Z"
+  },
+  {
+    "titlu": "Vaccinarea antigripală în farmacii devine o măsură permanentă în România",
+    "rezumat": "Secretarul de stat Alexandru Rogobete a semnat ordinul prin care vaccinarea antigripală în farmacii devine permanentă. Decizia a fost luată pe fondul unei creșteri puternice a numărului de cazuri de gripă.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/vaccinarea-antigripala-in-farmacii-devine-permanenta-in-romania-alexandru-rogobete-21102000",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/rogobete-1.jpg",
+    "data": "2026-12-29T19:42:36Z"
+  },
+  {
+    "titlu": "Planul Roșu de Intervenție activat în urma unui accident rutier în Buzău",
+    "rezumat": "Un accident grav între un microbuz și un autoturism s-a produs în localitatea Traian din județul Buzău. Echipajele ISU au activat Planul Roșu de Intervenție, 11 persoane fiind transportate de urgență la spital.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/accident-intre-un-microbuz-si-o-masina-in-buzau-planul-rosu-de-interventie-activat-23867343",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/buzau-plan-rosu-accident.jpeg",
+    "data": "2026-12-29T19:42:36Z"
+  },
+  {
     "titlu": "Operațiune dificilă de salvare în Munții Făgăraș după o avalanșă",
     "rezumat": "Patru turiști surprinși de o avalanșă în Munții Făgăraș așteaptă de peste 12 ore să fie recuperați. O primă tentativă de intervenție a eșuat din cauza vremii, iar salvamontiștii pregătesc o nouă acțiune în timpul nopții.",
     "sursa": "UNIMEDIA",
@@ -6217,86 +6298,5 @@
     "link": "https://romania.europalibera.org/a/rferl-radio-free-europe-75-years-history-photos/33463136.html",
     "imagine": "https://gdb.rferl.org/fb74e0f1-6514-40be-190b-08ddb85f8d7b_cx0_cy13_cw0_w1200_h630.jpg",
     "data": "2026-12-29T09:32:14Z"
-  },
-  {
-    "titlu": "Guvernul pregătește majorări salariale pentru angajații din învățământ",
-    "rezumat": "Personalul din universități și colegii ar putea beneficia de salarii mai mari de la 1 ianuarie. Proiectul prevede însă și plafonarea anumitor sporuri și prime.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/salarii-mai-mari-in-universitati-si-colegii-dar-cu-sporuri-limitate-ce-schimbari-pregateste-guvernul",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/salarii.jpg",
-    "data": "2026-12-29T09:32:14Z"
-  },
-  {
-    "titlu": "Tânăr de 18 ani reținut cu un kilogram de heroină în Capitală",
-    "rezumat": "Poliția a prins un tânăr care transporta heroină ascunsă într-un pachet de șervețele. Valoarea stupefiantelor pe piața neagră depășește 800.000 de lei.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/a108741f059a8bc6/video-un-kilogram-de-heroina-ascuns-intr-un-pachet-de-servetele-umede-ridicat-de-la-un-tanar-de-18-ani-in-capitala-captura-valoreaza-peste-800-000-de-lei.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261229111216/d8b9ebba75724a350b327dc9ac7df1b988bfbb9165a6f794e28af41cd40c1c01.jpg",
-    "data": "2026-12-29T09:32:14Z"
-  },
-  {
-    "titlu": "Alerte aeriene în Tulcea și Galați; avioane F-16 ridicate de la sol",
-    "rezumat": "Locuitorii din județele Tulcea și Galați au primit mesaje RO-Alert în timpul nopții. Mai multe obiecte aeriene au fost detectate în apropierea graniței.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/alerte-aeriene-repetate-in-tulcea-si-galati-avioane-f-16-ridicate-de-la-sol-de-trei-ori",
-    "imagine": "https://www.datocms-assets.com/43475/1787547783-ap-avioane-f-16.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-29T09:32:14Z"
-  },
-  {
-    "titlu": "Noi reguli privind facturile la energie și despăgubirile pentru consumatori",
-    "rezumat": "Românii vor avea un control mai mare asupra consumului de energie electrică și a sumelor achitate lunar. Noile reguli permit verificarea facturilor și acordarea de despăgubiri în caz de suprataxare.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/se-schimba-regulile-pentru-facturile-la-energie-electrica-cum-vei-putea-verifica-daca-furnizorul-iti-factureaza-mai-mult-decat-consumi-si-cand-primesti-despagubiri",
-    "imagine": "https://playtech.ro/wp-content/uploads/2025/10/Cu-cat-se-scumpeste-factura-finala-la-curent.-Hidroelectrica-mesaj-catre-clienti.jpg",
-    "data": "2026-12-29T09:22:18Z"
-  },
-  {
-    "titlu": "ISMB a publicat calendarul inspecțiilor pentru gradele didactice în Capitală",
-    "rezumat": "Inspectoratul Școlar al Municipiului București a făcut publică planificarea inspecțiilor curente și speciale pentru cadrele didactice. Vizate sunt aproape 2.800 de cadre didactice pentru anul școlar 2026-2027.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/grade-didactice-an-scolar-2026-2027-planificarea-inspectiilor-pentru-profesorii-din-bucuresti-publicata-de-ismb-cand-au-loc-inspectiile-curente-si-cele-speciale-document",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/captura-ismb.jpg",
-    "data": "2026-12-29T09:22:18Z"
-  },
-  {
-    "titlu": "Impactul economic al crizei politice dintre PNL și PSD din 2026",
-    "rezumat": "Jurnalistul Doru Bușcu analizează efectele negative ale conflictului politice izbucnit în primăvara anului 2026. Acesta susține că blocajul guvernamental a afectat grav economia națională.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/retrospectiva-crizei-politice-din-2026-doru-buscu-explica-de-unde-a-pornit-conflictul-bolojan-psd-si-cine-a-gresit-blocajul-asta-a-franat-o-economie-si-asa-franata-21101460",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/captura-de-ecran-2026-12-29-104408.png",
-    "data": "2026-12-29T09:22:18Z"
-  },
-  {
-    "titlu": "Bilanțul tragic al conflictului din Gaza depășește 75.000 de morți",
-    "rezumat": "Războiul din Fâșia Gaza a ajuns la un prag sumbru de victime în rândul palestinienilor. Israelul susține că nu se va retrage până la dezarmarea completă a grupării Hamas.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93742/razboiul-din-gaza-75-000-de-morti-printre-palestinieni-israelul-nu-se-retrage-pana-la-dezarmarea-hamas",
-    "imagine": "https://storage.moldova1.md/images/1616f5f7-4e8f-4cb3-b0de-895a68f250f4.jpg",
-    "data": "2026-12-29T09:22:18Z"
-  },
-  {
-    "titlu": "Reacția amuzantă a actorului Cătălin Lungu la un cadou politic de Secret Santa",
-    "rezumat": "Actorul Cătălin Lungu a primit de la Secret Santa un hanorac cu mesajul „PAS-ist plătit”. Acesta a tratat cadoul cu umor și a declarat că îl va purta la proteste.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/3ec00e860f6e19ec/video-pas-ist-platit-pe-un-hanorac-galben-cum-a-reactionat-catalin-lungu-la-cadoul-primit-de-secret-santa-internautii-precis-e-de-la-cretu.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261229101248/38b0543b6c9b5eb3fd4706759c93e3810cab69fcebba3b1ddc4a4848931cafb9.png",
-    "data": "2026-12-29T09:22:18Z"
-  },
-  {
-    "titlu": "Cele mai citite articole de mediu din Asia de Sud în 2026",
-    "rezumat": "Publicația Mongabay prezintă o retrospectivă a celor mai importante materiale dedicate științei mediului și conservării naturii în regiune. Acestea au atras un interes major din partea cititorilor.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/09/03053019/Foto-3-Rahmi-Carolina.jpeg",
-    "data": "2026-12-29T09:22:18Z"
   }
 ]
