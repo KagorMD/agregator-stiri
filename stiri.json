@@ -1,5 +1,14 @@
 [
   {
+    "titlu": "Abonează-te la newsletterul POLITICO Pro despre tehnologie și inteligență artificială",
+    "rezumat": "POLITICO oferă un buletin informativ zilnic dedicat politicilor digitale și tehnologiei de viitor. Abonații pot primi analize și știri esențiale în fiecare dimineață, începând de la ora 6:00.",
+    "sursa": "Politico Europe",
+    "regiune": "INT",
+    "link": "https://www.politico.eu/politico-pro-technologie-newsletter-trial",
+    "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2025/10/21/Technology-FA.png",
+    "data": "2026-12-29T00:42:46Z"
+  },
+  {
     "titlu": "Furtună puternică în SUA: Mii de zboruri anulate sau întârziate",
     "rezumat": "O furtună violentă de tip nor'easter a dat peste cap traficul aerian din Statele Unite după sărbători. Mii de zboruri au fost anulate sau au înregistrat întârzieri majore.",
     "sursa": "Business Insider",
@@ -6288,15 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.news.ro/economic/bnr-soldul-creditului-neguvernamental-acordat-institutiile-credit-s-majorat-noiembrie-0-4-fata-octombrie-pana-489-7-miliarde-lei-masa-monetara-sens-larg-sold-830-25-miliarde-lei-noiembrie-1922402628442026121223094925",
     "imagine": "https://i0.1616.ro/media/2/2701/33613/23094925/1/bnr-inq-octav-ganea.jpg?width=640",
-    "data": "2026-12-28T10:32:26Z"
-  },
-  {
-    "titlu": "Statele Unite și China prelungesc armistițiul comercial",
-    "rezumat": "Washingtonul și Beijingul au decis să prelungească înțelegerea comercială existentă. Măsura vine în timp ce administrația americană analizează noi reglementări privind cipurile destinate inteligenței artificiale.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/ai-encryption-cloudflare-openai-anthropic-122826",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/ai%20hacking%20security%20encryption.jpg",
     "data": "2026-12-28T10:32:26Z"
   }
 ]
