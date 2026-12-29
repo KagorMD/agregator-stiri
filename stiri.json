@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Ultimele informații despre accidentul rutier de pe DN 67",
+    "rezumat": "Platforma prezintă știri de ultimă oră, transmisiuni în direct și analize despre evenimentele rutiere de pe DN 67. Publicul poate urmări actualizări constante și reportaje detaliate.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/cautare/accident-dn-67",
+    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
+    "data": "2026-12-29T06:32:30Z"
+  },
+  {
+    "titlu": "Tragedie în Călărași: O fetiță de 7 ani, găsită ucigată",
+    "rezumat": "O fetiță de 7 ani din raionul Călărași a fost găsită fără suflare, prezentând răni la cap. O femeie în vârstă de 85 de ani, în locuința căreia se afla copila, a fost reținută de autorități pentru 72 de ore.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/caz-cutremurator-la-calarasi-o-fetita-de-7-ani-gasita-moarta-o-batrana-de-85-de-ani-retinuta---2775220.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/29/1798525282-c4e70e24-fc5b-43fc-aa34-0ef556288c1d.webp",
+    "data": "2026-12-29T06:32:30Z"
+  },
+  {
+    "titlu": "Alertă aeriană în județul Galați emisă marți dimineață",
+    "rezumat": "Autoritățile au instituit starea de alertă aeriană în județul Galați după detectarea unor ținte aeriene neidentificate. Locuitorii din zona vizată au fost avertizați rapid prin intermediul sistemului RO-Alert.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/judetul-galati-in-alerta-aeriana-anuntul-transmis-de-autoritati-marti-dimineata-23866945",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/avion-f16.jpg",
+    "data": "2026-12-29T06:32:30Z"
+  },
+  {
+    "titlu": "Buletin informativ săptămânal despre influența politică în Uniunea Europeană",
+    "rezumat": "O publicație periodică analizează campaniile electorale, activitățile de lobby și dinamica influenței politice la nivelul Uniunii Europene. Materialul oferă o perspectivă detaliată asupra deciziilor comunitare.",
+    "sursa": "Politico Europe",
+    "regiune": "INT",
+    "link": "https://www.politico.eu/newsletter/politico-eu-influence",
+    "imagine": "https://www.politico.eu/wp-content/uploads/2025/02/04/EU-Influence.png",
+    "data": "2026-12-29T06:32:30Z"
+  },
+  {
+    "titlu": "Străbunica unei fetițe din Călărași, suspectată de omor",
+    "rezumat": "O fetiță aflată în vacanță la străbunica sa a fost găsită decedată cu semne de violență. Femeia de 85 de ani este principalul suspect în acest caz și a fost reținută de poliție.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93737/strabunica-unei-fetite-de-sapte-ani-banuita-de-uciderea-acesteia-minora-se-afla-in-vacanta-la-femeie",
+    "imagine": "https://storage.moldova1.md/images/4d18757c-8b6d-4759-b1b2-945e00555c6b.jpg",
+    "data": "2026-12-29T06:32:30Z"
+  },
+  {
+    "titlu": "Curtea Constituțională analizează sesizarea AUR privind bugetul",
+    "rezumat": "Magistrații Curții Constituționale dezbat sesizarea depusă de AUR împotriva Legii bugetului de stat. Formațiunea susține că legea este neconstituțională după angajarea răspunderii de către Guvern.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/curtea-constitutionala-dezbate-astazi-sesizarea-aur-privind-legea-bugetului-de-st",
+    "imagine": "https://www.datocms-assets.com/43475/1771444848-constitutia-romaniei-pe-masa-de-sedinte-din-ccr.jpeg?auto=format&fit=max&w=1200",
+    "data": "2026-12-29T06:32:30Z"
+  },
+  {
+    "titlu": "Platformă dedicată viitorului muncii și impactului inteligenței artificiale",
+    "rezumat": "Un spațiu de resurse analizează modul în care inteligența artificială și noile competențe transformă piața muncii. Inițiativa urmărește creșterea stării de bine și succesul organizațional.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/sc/introducing-the-better-work-project-hub",
+    "imagine": "https://cdn.prod.website-files.com/68f82a2343ed7bfc9219a959/69446e623389185b8dd9e416_Indeed_Hub_2x1.png",
+    "data": "2026-12-29T06:32:30Z"
+  },
+  {
+    "titlu": "Fetiță ucigată la Călărași: O octogenară este suspectă de omor",
+    "rezumat": "O fetiță de șapte ani a fost găsită moartă în raionul Călărași, prezentând răni grave. O femeie de 85 de ani este bănuită de comiterea crimei și se află în atenția autorităților.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/29/fetita-de-7-ani-gasita-moarta-la-calarasi-o-femeie-de-85-de-ani-este-suspectata-de-omor/315277",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F29%2F7b6e288b-51c9-4a04-8f2e-fda0de6e94a4_Emilia-2026-12-29T082332.279.webp&width=1200&height=630",
+    "data": "2026-12-29T06:32:30Z"
+  },
+  {
+    "titlu": "Revoltă în Congresul SUA după atacul militar asupra Cubei",
+    "rezumat": "Democrații din Congresul SUA pregătesc o rezoluție pentru a bloca noi operațiuni militare împotriva Cubei. Aceștia acuză administrația că nu a oferit dovezi privind o amenințare reală.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/atacul-statelor-unite-ale-americii-asupra-cubei-provoaca-o-revolta-in-congres-21101350",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/profimedia-1161544027.jpg",
+    "data": "2026-12-29T06:32:30Z"
+  },
+  {
+    "titlu": "Startup-uri românești care au atras milioane în 2026",
+    "rezumat": "Mai multe companii locale din domeniul tehnologiei au obținut investiții importante în 2026. Fondurile au fost direcționate către produse inovatoare bazate pe inteligență artificială și software bancar.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/6-startup-uri-romanesti-care-au-primit-investitii-de-peste-2-milioane-de-dolari-in-2026",
+    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/6/39622/image-39622-760x400-00-65.jpg?v=1798356629",
+    "data": "2026-12-29T06:32:30Z"
+  },
+  {
+    "titlu": "Valul de critici stârnit de cadourile luxoase ale unei tinere",
+    "rezumat": "O tânără din familia Kardashian a stârnit controverse după ce a primit cadouri de lux în valoare de peste 200.000 de dolari. Opinia publică a reacționat dur pe rețelele sociale față de această opulență.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/d7705a86c523d977/lux-orbitor-si-opulenta-fara-masura-fiica-vitrega-a-lui-kourtney-kardashian-cadouri-de-peste-200-000-de-dolari-reactiile-dure-eu-pun-apa-in-sampon-ca-sa-ma-tina-mai-mult.html",
+    "imagine": "https://media.unimedia.info/unimedia/2026122822128/2ef50b65aae35190a877f24313d145be43696ecb350db0eec5cf693f9bac20df.png",
+    "data": "2026-12-29T06:32:30Z"
+  },
+  {
     "titlu": "Horoscopul zilei: Surprize pentru Săgetători și echilibru pentru Vărsători",
     "rezumat": "Sezonul Capricornului aduce momente neașteptate pentru Săgetători, în timp ce Vărsătorii își regăsesc echilibrul interior. Astrologii recomandă atenție sporită la detaliile aparent nesemnificative ale zilei.",
     "sursa": "UNIMEDIA",
@@ -33,15 +132,6 @@
     "regiune": "RO",
     "link": "https://green-report.ro/parcul-national-fagaras-intre-promisiunea-prosperitatii-si-temerile-comunitatilor-locale",
     "imagine": "https://green-report.ro/wp-content/uploads/2026/07/Dezbatere-Fagaras-Fest-ok.jpg",
-    "data": "2026-12-29T06:22:27Z"
-  },
-  {
-    "titlu": "Emisiunile de divertisment generate de inteligența artificială cuceresc China",
-    "rezumat": "După succesul microdramelor, piața din China este luată cu asalt de emisiuni de dating, concursuri de supraviețuire și jocuri realizate integral cu inteligență artificială. Tehnologia redefinește formatul divertismentului TV.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/forget-microdramas-ai-generated-variety-shows-china-reality-tv-2026-12",
-    "imagine": "https://i.insider.com/6b3344543b3f4da208658ce5?width=1200&format=jpeg",
     "data": "2026-12-29T06:22:27Z"
   },
   {
@@ -6208,95 +6298,5 @@
     "link": "https://www.economica.net/romania-a-primit-42-miliarde-euro-de-la-ue-ajungand-la-89-din-alocarea-totala-din-mrr-date-ce_1008692.html",
     "imagine": "https://www.economica.net/wp-content/uploads/2026/11/romania-67493489575645-1.jpg",
     "data": "2026-12-28T12:32:45Z"
-  },
-  {
-    "titlu": "Un tânăr de 19 ani este judecat pentru prădarea mai multor lăcașuri de cult",
-    "rezumat": "Procuratura Generală din Republica Moldova a trimis în judecată un tânăr de 19 ani acuzat de furturi din biserici și case de rugăciuni din Chișinău și din alte raioane. Prejudiciul cauzat depășește jumătate de milion de lei.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/ar-fi-pradat-mai-multe-biserici-si-case-de-rugaciuni-un-tanar-de-19-ani-trimis-in-judecata",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798460637864-wnzs24wvpi9.jpg",
-    "data": "2026-12-28T12:32:45Z"
-  },
-  {
-    "titlu": "Sorin Grindeanu acuză partidul AUR că blochează adoptarea bugetului de stat",
-    "rezumat": "Președintele PSD, Sorin Grindeanu, a criticat dur formațiunea AUR și pe liderul acesteia, George Simion, acuzându-i de blocarea adoptării bugetului național. Social-democrații susțin că și-au asumat răspunderea tocmai pentru a evita întârzierile din Parlament.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/sorin-grindeanu-acuza-aur-ca-blocheaza-bugetul-romaniei-dupa-austeritatea-lui-bol",
-    "imagine": "https://www.datocms-assets.com/43475/1798459048-grindeanu.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-28T12:32:45Z"
-  },
-  {
-    "titlu": "Semnalul discret de ajutor care a salvat o femeie însărcinată a devenit viral",
-    "rezumat": "Peste 85.000 de persoane au căutat pe internet ce înseamnă gestul internațional cu palma folosit de victimele violenței domestice. Interesul a crescut după ce o femeie însărcinată din Marea Britanie a fost salvată datorită acestui semnal făcut într-un magazin.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/semnalul-cu-palma-care-poate-salva-vieti-peste-85-000-de-oameni-au-cautat-ce-inseamna",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/semn-palma.jpg",
-    "data": "2026-12-28T12:32:45Z"
-  },
-  {
-    "titlu": "Noul permis de conducere internațional va include și subcategoria AM",
-    "rezumat": "Noul format al permisului de conducere internațional va fi actualizat pentru a include subcategoria AM. Modificarea le va permite șoferilor să conducă vehicule din această categorie conform normelor internaționale actualizate.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/noul-permis-de-conducere-international-va-include-subcategoria-am",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x394x2/large/6b32367392ede_slide281226.webp",
-    "data": "2026-12-28T12:32:45Z"
-  },
-  {
-    "titlu": "Mircea Miclea despre impactul neglijării educației asupra viitorului statului",
-    "rezumat": "Fostul ministru al Educației, Mircea Miclea, avertizează că un stat care ignoră sistemul educațional își slăbește continuu capacitatea de funcționare. Acesta subliniază consecințele negative grave generate de o educație de slabă calitate.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/exclusiv-mircea-miclea-educatia-si-statul-falimentar",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/09/Mircea-Miclea.jpeg",
-    "data": "2026-12-28T12:32:45Z"
-  },
-  {
-    "titlu": "Cum a afectat expansiunea inteligenței artificiale încrederea în textul scris",
-    "rezumat": "Răspândirea conținutului generat de inteligența artificială a slăbit încrederea cititorilor în materialele scrise. În același timp, instrumentele de detectare a textelor generate de IA stârnesc dezbateri aprinse în lumea literară.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-28T12:32:45Z"
-  },
-  {
-    "titlu": "Cererea pentru „Conturile Trump” a explodat în urma ofertei de acțiuni SpaceX",
-    "rezumat": "Peste un milion de „Conturi Trump” au fost revendicate într-o singură zi după anunțul privind alocarea de acțiuni SpaceX. În total, peste 10 milioane de astfel de conturi au fost create, aproape 9 milioane dintre ele primind acțiuni în compania lui Elon Musk.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/trump-account-claims-record-spacex-stock-musk-122826",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/Elon%20Musk%20and%20Donald%20Trump.jpg",
-    "data": "2026-12-28T12:32:45Z"
-  },
-  {
-    "titlu": "Noutăți și informații privind proprietățile și achizițiile lui Sam Altman",
-    "rezumat": "Fondatorul OpenAI, Sam Altman, rămâne în atenția presei internaționale odată cu publicarea noilor detalii despre proprietățile sale imobiliare. Subiectul atrage interesul publicului prin prisma investițiilor și a stilului de viață al acestuia.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/cautare/sam-altman-casa",
-    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
-    "data": "2026-12-28T12:32:45Z"
-  },
-  {
-    "titlu": "Reguli noi pentru cetățenii străini cu acte expirate în R. Moldova",
-    "rezumat": "Străinii aflați în Republica Moldova care și-au pierdut sau le-au expirat actele de călătorie pot acum părăsi țara în baza unor documente provizorii. Guvernul a aprobat modificarea procedurilor de trecere a frontierei pentru aceste cazuri.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93687/noi-reguli-la-frontiera-pentru-cetatenii-straini-ramasi-fara-acte-de-calatorie-valabile",
-    "imagine": "https://storage.moldova1.md/images/20992908-bb02-4de4-aa1a-a6d2d9695e21.jpg",
-    "data": "2026-12-28T12:22:27Z"
-  },
-  {
-    "titlu": "Donald Trump anunță un atac american asupra Cubei",
-    "rezumat": "Statele Unite au lansat un atac de precizie asupra Cubei, vizând infrastructura pentru drone și rachete. Președintele cubanez, Miguel Diaz-Canel, a condamnat intervenția, calificând-o drept nejustificată.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/update-armata-sua-lansat-atac-precizie-impotriva-cubei-anunta-donald-trump-au-lansate-32-bombe-ghidate-fiind-vizat-portul-havana-reactia-presedintelui-cubanez-surse-planificate-atacuri-video-foto-1922402528002026120923094364",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23094364/1/trump-amenintator.jpg?width=640",
-    "data": "2026-12-28T12:22:27Z"
   }
 ]
