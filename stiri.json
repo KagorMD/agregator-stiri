@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Risc extrem de incendii de vegetație în sudul Australiei",
+    "rezumat": "Autoritățile au impus interdicții totale privind focurile în regiunile Victoria și Australia de Sud. Temperaturile ridicate și vântul puternic amplifică semnificativ pericolul izbucnirii unor incendii devastatoare.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-02-14T024002Z_1201556981_RC2KFJAGATEU_RTRMADP_3_TRAVEL-CM-MELBOURNE-1798503116.jpg?resize=1920%2C1440",
+    "data": "2026-12-29T01:12:18Z"
+  },
+  {
+    "titlu": "Unde putem dona cărțile în plus pentru a fi utile",
+    "rezumat": "Bibliotecile din penitenciare au mare nevoie de donații de carte pentru deținuții care își doresc să citească. Aceasta este o soluție excelentă pentru volumele care aglomerează locuințele și nu mai își găsesc locul în anticariate.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/ce-facem-cu-cartile-din-casa-care-ne-prisosesc-2579061.html",
+    "imagine": "https://cdn.adh.reperio.news/image-3/339733b6-15ca-4cb6-ad40-51391621f18f/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-29T01:12:18Z"
+  },
+  {
+    "titlu": "Avertisment financiar: Nu dați acces agenților IA la conturi",
+    "rezumat": "Regulatorul financiar din Marea Britanie le interzice consumatorilor să dezvăluie parole sau date bancare asistenților IA. Utilizatorii sunt sfătuiți să verifice cu atenție permisiunile acordate acestor programe înainte de a le permite să acționeze în numele lor.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/tehnologie/avertisment-pentru-utilizatorii-de-agenti-ia-nu-partajati-parolele-si-datele-de-acces-la-conturile-bancare-23866890",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/houstonrs-credit-card-7006464_1920.jpg",
+    "data": "2026-12-29T01:12:18Z"
+  },
+  {
     "titlu": "Abonează-te la newsletterul POLITICO Pro despre tehnologie și inteligență artificială",
     "rezumat": "POLITICO oferă un buletin informativ zilnic dedicat politicilor digitale și tehnologiei de viitor. Abonații pot primi analize și știri esențiale în fiecare dimineață, începând de la ora 6:00.",
     "sursa": "Politico Europe",
@@ -6271,32 +6298,5 @@
     "link": "https://www.ziarulnational.md/horoscopul-zilei-28122026",
     "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b3230c965ee0_horoscop_10.webp",
     "data": "2026-12-28T10:42:36Z"
-  },
-  {
-    "titlu": "Vladimir Putin l-a primit la Kremlin pe premierul slovac Robert Fico",
-    "rezumat": "Președintele rus Vladimir Putin a avut o întâlnire la Kremlin cu premierul Slovaciei, Robert Fico. Aceasta reprezintă o vizită rară a unui lider din Uniunea Europeană la Moscova, în contextul în care conflictul din Ucraina se apropie de împlinirea a cinci ani.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/vladimir-putin-russia-robert-fico-ukraine-moscow-b3109048.html",
-    "imagine": "https://static.independent.co.uk/2026/12/28/10/Russia_Slovakia_36691.jpg?width=1200&height=800&crop=1200:800",
-    "data": "2026-12-28T10:32:26Z"
-  },
-  {
-    "titlu": "A fost aprobat calendarul de înscriere la creșă și grădiniță pentru 2027",
-    "rezumat": "Ministerul Educației a aprobat calendarul oficial pentru reînscrieri și înscrieri la creșe și grădinițe pentru anul 2027. Reînscrierile se vor desfășura între 17 și 21 mai, urmând ca ulterior să fie depuse cererile pentru locurile rămase libere.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/calendarul-de-inscriere-la-cresa-si-gradinita-2027-a-fost-aprobat-anunta-ministerul-educatiei-cand-se-depun-cererile-si-cand-se-afiseaza-rezultatele",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2023/11/dreamstime_m_220783053-e1700853622754.jpg",
-    "data": "2026-12-28T10:32:26Z"
-  },
-  {
-    "titlu": "Creditul neguvernamental a crescut în noiembrie, anunță BNR",
-    "rezumat": "Banca Națională a României a informat că soldul creditului neguvernamental a urcat în noiembrie cu 0,4% față de luna anterioară, ajungând la 489,7 miliarde de lei. Totodată, masa monetară în sens larg a înregistrat un sold de 830,25 miliarde de lei.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/bnr-soldul-creditului-neguvernamental-acordat-institutiile-credit-s-majorat-noiembrie-0-4-fata-octombrie-pana-489-7-miliarde-lei-masa-monetara-sens-larg-sold-830-25-miliarde-lei-noiembrie-1922402628442026121223094925",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23094925/1/bnr-inq-octav-ganea.jpg?width=640",
-    "data": "2026-12-28T10:32:26Z"
   }
 ]
