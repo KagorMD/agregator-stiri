@@ -1,5 +1,122 @@
 [
   {
+    "titlu": "Ford pregătește o nouă generație pentru pick-up-ul său popular",
+    "rezumat": "Un oficial al companiei Ford a oferit detalii despre viitoarea redesignare a celebrelor sale camionete. Lansarea noului model ar putea avea loc în anul 2028.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/fords-truck-boss-f-150-pickup-redesign-2026-12",
+    "imagine": "https://i.insider.com/6b32b5d73b3f4da208658b38?width=1200&format=jpeg",
+    "data": "2026-12-29T12:12:27Z"
+  },
+  {
+    "titlu": "Inteligența artificială afectează grav piața muncii din Marea Britanie",
+    "rezumat": "Posturile destinate absolvenților în Marea Britanie au scăzut dramatic cu 80%. Șeful unei mari companii de recrutare avertizează asupra unei ajustări masive provocate de avansul tehnologic.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/inteligenta-artificiala-devoreaza-piata-muncii-din-marea-britanie-posturile-pentru-absolventi-au-scazut-cu-80",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/Carolin-Fourie-Kunstliche-Intelligenz-in-der-Arbeitswelt.jpg",
+    "data": "2026-12-29T12:12:27Z"
+  },
+  {
+    "titlu": "Noua legislație vamală din Republica Moldova a fost aliniată la normele UE",
+    "rezumat": "Autoritățile au adaptat legislația vamală la cerințele și acquis-ul Uniunii Europene. Măsura face parte din procesul continuu de integrare europeană.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/legislatia-vamala-aliniata-la-acquisul-uniunii-europene",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b3393f567d1c_6b338cdbb61c5_parlament.webp",
+    "data": "2026-12-29T12:12:27Z"
+  },
+  {
+    "titlu": "Un studiu recent arată că 30% dintre tinerii români au consumat droguri",
+    "rezumat": "Prima cercetare oficială realizată de ANPCDDA indică faptul că trei din zece tineri au încercat substanțe interzise cel puțin o dată. Canasul rămâne cel mai consumat drog în rândul tinerilor din România.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/studiu/trei-din-zece-tineri-romani-au-consumat-droguri-cel-putin-odata-2056301",
+    "imagine": "https://s1.ziareromania.ro/?mmid=c421256a5829026b51",
+    "data": "2026-12-29T12:12:27Z"
+  },
+  {
+    "titlu": "MM Stoica recunoaște că ar colabora oricând cu Marius Șumudică",
+    "rezumat": "Oficialul roș-albaștrilor a surprins lumea fotbalului declarând că nu ar avea nicio problemă să lucreze alături de Marius Șumudică. Colaborarea ar putea vizita o echipă din străinătate.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/mm-stoica-anunta-o-posibila-colaborare-surpriza-cu-un-fost-rival-as-lucra-cu-el-fara-probleme-4685199",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDUl/MkYwNyUyRjI3MTY0NDdfMjcxNjQ0N19w/cm9maW1lZGlhLTA5NjgzNjM1MTUuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/NzRiMmQ2MTdiZDdlMGZjZGNhNGRjOTgzY2IzOWFlODg=.thumb.jpg",
+    "data": "2026-12-29T12:12:27Z"
+  },
+  {
+    "titlu": "Europa domină topul global al proprietăților înregistrate pe platforma Airbnb",
+    "rezumat": "Opt dintre primele 15 țări din lume cu cele mai multe anunțuri pe Airbnb sunt din Europa. Nu doar statele mari reușesc să conducă această piață turistică.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/29/which-countries-in-europe-have-the-most-airbnb-listings",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/16/00/1200x675_cmsv2_15e2797e-75f9-544b-a01d-7744927d6686-10051600.jpg",
+    "data": "2026-12-29T12:12:27Z"
+  },
+  {
+    "titlu": "O eroare de firmware la AirPods Pro blochează memoria iPhone-urilor",
+    "rezumat": "Un bug legat de cel mai recent software pentru căștile AirPods Pro ocupă pe furiș spațiul de stocare al telefoanelor Apple. Utilizatorii se confruntă cu probleme neașteptate legate de memoria internă.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/accesorii/un-bug-de-firmware-ul-airpods-pro-3-umple-spatiul-de-stocare-al-iphone-urilor-ce-se-intampla-in-spatele-problemei-19292150",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/01/airpods-pro-3-purple.jpeg",
+    "data": "2026-12-29T12:12:27Z"
+  },
+  {
+    "titlu": "Consumul de substanțe interzise și alcool ridică semne de întrebare în rândul tinerilor",
+    "rezumat": "Un sondaj realizat la festivaluri și pe litoral arată că mulți tineri consumă alcool, țigări electronice și droguri. Aproape 60% dintre respondenți au recunoscut utilizarea vapatului.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/consumul-de-droguri-alcool-si-tigari-electronice-in-randul-tinerilor-din-romania-ce-arata-un-studiu-realizat-la-festivaluri-si-pe-lit-4098771",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI5JTJGMzE0ODU1MV8zMTQ4/NTUxX3RpbmVyaS1sYS1mZXN0aXZhbC5q/cGcmdz0xMjAwJmg9NjMwJnpjPTEmaGFz/aD1iMDg1ZDNlN2ZkYzAwMmVjZGJlMzJiNzdjYzQ4NTFlMg==.thumb.jpg",
+    "data": "2026-12-29T12:12:27Z"
+  },
+  {
+    "titlu": "Papa Leon al XIV-lea a primit un cățel pufos drept cadou de Crăciun",
+    "rezumat": "Vaticanul are un nou oaspete blănos, un cățel din rasa Chow Chow pe nume Max. Patrupedul îl va însoți pe suveranul pontif în timpul retragerilor sale la reședința de vară.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/29/pawntiff-maximus-pope-leo-xiv-welcomes-a-chow-chow-dog-into-the-vatican",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/15/90/1200x675_cmsv2_c6a8edb3-1174-5066-aa26-e6d066f5aa6e-10051590.jpg",
+    "data": "2026-12-29T12:12:27Z"
+  },
+  {
+    "titlu": "Un bilanț îngrijorător arată 65 de conflicte armate înregistrate în 2026",
+    "rezumat": "Jurnalistul Răzvan Dumitrescu a prezentat o statistică alarmantă privind numărul mare de războaie din anul 2026. Acesta avertizează și asupra unui risc major de escaladare în viitorul apropiat.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/razvan-dumitrescu-bilant-2026-65-de-conflicte-armate-in-lume-21101597",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/sursa-foto-razvan-dumitrescu.jpeg",
+    "data": "2026-12-29T12:12:27Z"
+  },
+  {
+    "titlu": "Proiectele eoliene offshore din Brazilia stârni îngrijorare în rândul pescarilor",
+    "rezumat": "Dezvoltarea parcurilor eoliene maritime în Brazilia generează temeri profunde în comunitățile locale de pescari tradiționali. Experții în mediu monitorizează impactul acestor inițiative energetice.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/brazils-offshore-wind-push-raises-concerns-for-traditional-fishing-communities",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29082444/Sao-Cristovao-beach-1.jpg",
+    "data": "2026-12-29T12:12:27Z"
+  },
+  {
+    "titlu": "Seria de crime brutale care au marcat Republica Moldova în 2026",
+    "rezumat": "Mai multe omoruri odioase, inclusiv uciderea unei mame și a fiicei sale în Chișinău, au zguduit opinia publică. Cazurile tragice au scos în evidență probleme legate de siguranța cetățenilor.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93605/top-trm--evenimentele-anului-2026-crimele-care-au-zguduit-r-moldova",
+    "imagine": "https://storage.moldova1.md/images/29f16f8b-5c2a-4a55-9b2c-87d86389120e.jpg",
+    "data": "2026-12-29T12:12:27Z"
+  },
+  {
+    "titlu": "Cele mai bune producții cinematografice care au marcat anul 2026",
+    "rezumat": "Anul 2026 a adus o diversitate impresionantă de filme, de la comedii și drame până la producții sci-fi și documentare. Criticii au selectat cele mai importante pelicule care au meritat văzute.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-movies-2026.jpg",
+    "data": "2026-12-29T12:12:27Z"
+  },
+  {
     "titlu": "Salariile parlamentarilor americani: Cât câștigă membrii din Camera Reprezentanților și Senat",
     "rezumat": "Congresul SUA nu și-a mai majorat remunerația din anul 2009. Următoarea legislatură își va prelua mandatul la începutul lunii ianuarie 2027.",
     "sursa": "Business Insider",
@@ -6181,122 +6298,5 @@
     "link": "https://www.ziarulnational.md/trump-spune-ca-j-d-vance-nu-sa-opus-atacurilor-din-cuba",
     "imagine": "https://www.ziarulnational.md/getimages/860x569x2/large/6b329864a105e_trump-cuba-ap.webp",
     "data": "2026-12-28T18:32:15Z"
-  },
-  {
-    "titlu": "Guvernul a alocat 173 de milioane de lei pentru consiliile județene",
-    "rezumat": "Executivul a aprobat luni alocarea a 172,96 milioane de lei din Fondul de rezervă bugetară pentru 41 de consilii județene, din bugetul pe 2026.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/guvernul-a-decis-alocarea-sumei-de-172-968-milioane-de-lei-din-fondul-de-rezerva-bugetara-prevazut-in-bugetul-de-stat-pe-2026-pentru-41-de-consilii-judetene-1922402428152026122023096625",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23096625/1/luca1.jpg?width=640",
-    "data": "2026-12-28T18:32:15Z"
-  },
-  {
-    "titlu": "Buletin informativ despre politica energetică și climatică europeană",
-    "rezumat": "Publicația oferă știri exclusive, analize și perspective privind politicile energetice și climatice din Germania și Europa, adresate decidenților politici.",
-    "sursa": "Politico Europe",
-    "regiune": "INT",
-    "link": "https://www.politico.eu/politico-pro-energie-klima-am-morgen-newsletter-trial",
-    "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/05/12/Vertical-Cover-EK.png",
-    "data": "2026-12-28T18:32:15Z"
-  },
-  {
-    "titlu": "Verificări ANAF: Cum au fost controlați cântăreții de manele",
-    "rezumat": "Inspectorii ANAF au folosit instrumente moderne pentru a verifica dacă 25 de artiști, inclusiv interpreți de manele, și-au declarat toate veniturile.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/ce-instrumentele-moderne-au-fost-folosite-de-anaf-ca-sa-verifice-cati-bani-luau-cantaretii-de-manele.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/28/172703/adi-minune-19.png?fm=jpg&q=80&fit=crop&crop=1616%2C909%2C85%2C0&watermark=og&w=1280",
-    "data": "2026-12-28T18:32:15Z"
-  },
-  {
-    "titlu": "Măsuri drastice după demascarea falșilor vindecători de cancer",
-    "rezumat": "Un medic a fost demis și este cercetat de Colegiul Medicilor în urma unei investigații privind tratamentele false împotriva cancerului. Totodată, autoritățile pregătesc noi norme legislative mult așteptate de pacienți.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/anchete-observator/falsii-vindecatori-de-cancer-demascati-de-observator-un-medic-a-fost-demis-iar-legea-ar-putea-fi-abrogata-677003.html",
-    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/28/hn02DFSPvpJ_3O.jpg",
-    "data": "2026-12-28T18:22:41Z"
-  },
-  {
-    "titlu": "Igor Dodon a refuzat să facă declarații în dosarul „punga neagră”",
-    "rezumat": "Fostul președinte Igor Dodon nu a depus declarații la noua ședință de judecată în dosarul „punga neagră”, iar audierea sa a fost amânată. Instanța a respins solicitarea procurorilor de a audia un nou martor în acest caz.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/26d67ba5307d18de/o-noua-sedinta-in-dosarul-punga-neagra-dodon-a-refuzat-sa-faca-declaratii-iar-audierea-sa-a-fost-amanata-video.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026122820128/9b7531e9-fa45-4d46-bede-793e802c4af2.jpg",
-    "data": "2026-12-28T18:22:41Z"
-  },
-  {
-    "titlu": "Marco Rubio va coordona o conferință cu liderii Congresului",
-    "rezumat": "Reprezentantul Mike Johnson a anunțat că Marco Rubio va conduce o conferință telefonică importantă alături de liderii din Congresul american.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/rubio-va-coordona-o-conferinta-telefonica-cu-liderii-din-congres-anunta-mike-johnson",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x1649x2/large/6b3298451d8e1_wikimedia.webp",
-    "data": "2026-12-28T18:22:41Z"
-  },
-  {
-    "titlu": "Resursele minerale ale Cubei, miza strategică a marilor puteri",
-    "rezumat": "Atacul lansat de Statele Unite readuce în atenție importanța zăcămintelor de nichel și cobalt din Cuba. Aceste materii prime sunt esențiale pentru siderurgie și producția de baterii auto.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/international/ce-resurse-minerale-ascunde-cuba-nichelul-si-cobaltul-in-centrul-intereselor-strategice-ale-marilor-puteri---2775206.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/28/1798481683-4f29e179-a544-490e-a9d5-42406c25ce93.webp",
-    "data": "2026-12-28T18:22:41Z"
-  },
-  {
-    "titlu": "Declarație contondentă a ambasadorului Rusiei despre NATO și România",
-    "rezumat": "Ambasadorul rus la București, Vladimir Lipaev, a susținut într-un interviu recent că Alianța Nord-Atlantică ar reprezenta o amenințare directă pentru România. Declarațiile au fost publicate oficial de ambasadă.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/tupeu-rusesc-ambasadorul-rusiei-la-bucuresti-declara-ca-tocmai-nato-reprezinta-o-amenintare-pentru-romania-4098007",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI4JTJGMzE0NzQwOF8zMTQ3/NDA4X1ZsYWRpbWlyLUxpcGFldi1mb3Rv/LWZiLmpwZyZ3PTEyMDAmaD02MzAmemM9/MSZoYXNoPTRhZGE5MGZmNDFlNmNlMjc0NzBhYjI2MWI4MTU4M2E4.thumb.jpg",
-    "data": "2026-12-28T18:22:41Z"
-  },
-  {
-    "titlu": "Transformarea Cubei: De la hoteluri de lux la crize energetice",
-    "rezumat": "Imagini de arhivă ilustrează cum s-a schimbat Cuba începând cu anii 1950, trecând de la o perioadă strălucitoare la decenii de dificultăți economice. Țara se confruntă în prezent cu tensiuni majore în relația cu Statele Unite.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/cuba-life-1950s-today-photos",
-    "imagine": "https://i.insider.com/6b328531616bd8d572a4673d?width=1200&format=jpeg",
-    "data": "2026-12-28T18:22:41Z"
-  },
-  {
-    "titlu": "Procurori din Constanța acuzați de corupție repuși în funcție de CSM",
-    "rezumat": "Consiliul Superior al Magistraturii a dispus încetarea suspendării pentru procurorii Teodor Niță și Gigi Valentin Ștefan. Deși sunt anchetați pentru corupție și purtând brățări electronice, aceștia se pot întoarce la anchete.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/doi-procurori-din-constanta-acuzati-de-coruptie-se-pot-intoarce-la-anchete-csm-21101223",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/https___www-gandul-ro_wp-content_uploads_2026_05_nita-stefan.webp",
-    "data": "2026-12-28T18:22:41Z"
-  },
-  {
-    "titlu": "Proiect de lege pentru interzicerea blocării roților mașinilor parcate neregulamentar",
-    "rezumat": "Mai mulți parlamentari au inițiat un proiect legislativ care vizează interzicerea blocării roților autovehiculelor parcate neregulamentar. Inițiativa urmărește să pună capăt acestei practici administrative.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/cum-explica-initiatorul-legii-motivul-pentru-care-blocarea-rotilor-masinilor-parcate-neregulamentar-ar-trebui-interzisa.html",
-    "imagine": "https://stirileprotv.ro/img/2026/05/27/101850/shutterstock-2756900089.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C561%2C0%2C21&watermark=og&w=1280",
-    "data": "2026-12-28T18:22:41Z"
-  },
-  {
-    "titlu": "Nouă emisiune de valori mobiliare de stat cu dobânzi de până la 9,2%",
-    "rezumat": "Cetățenii pot investi până pe 11 ianuarie în titluri de stat cu randamente anuale cuprinse între 9,05% și 9,20%. Dobânzile variaza în funcție de maturitatea aleasă pentru plasament.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/o-noua-emisiune-de-valori-mobiliare-de-stat-cu-dobanzi-de-pana-la-92-anual",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798475150016-mmtcyq7hhg.jpg",
-    "data": "2026-12-28T18:22:41Z"
-  },
-  {
-    "titlu": "Întreruperi programate de curent în Chișinău și alte localități",
-    "rezumat": "Premier Energy anunță deconectări temporare de la rețeaua electrică pentru marți, 29 decembrie. Măsura afectează mai mulți consumatori din capitală și suburbii din cauza unor lucrări de modernizare.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/9e98eda29222bb9e/verifica-daca-vei-avea-lumina-maine-locuitori-din-capitala-si-zeci-de-localitati-afectati-de-intreruperi-adresele-vizate.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261228191228/b8631bfaf4dec73023c50aa649437c1b28826ba40deee723e8e502a548de1b8a.jpg",
-    "data": "2026-12-28T18:22:41Z"
   }
 ]
