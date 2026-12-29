@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Cum folosește Google DeepMind inteligența artificială pentru siguranță",
+    "rezumat": "Google DeepMind și alte laboratoare importante de inteligență artificială înceapă să folosească agenți AI pentru a câștiga încrederea publicului și a legiuitorilor. Măsurile vin pe fondul presiunilor tot mai mari privind securitatea sistemelor.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/how-google-deepmind-uses-ai-scrutinize-agents-safety-trust-monitor-2026-12",
+    "imagine": "https://i.insider.com/6b3258e8616bd8d572a466e6?width=1200&format=jpeg",
+    "data": "2026-12-29T05:12:20Z"
+  },
+  {
+    "titlu": "Film de Bollywood cenzurat după protestele grupurilor hinduse",
+    "rezumat": "O scenă dintr-un film cu Shah Rukh Khan a fost tăiată în urma contestațiilor venite din partea unor grupuri hinduse. Secvența respectivă prezenta luptătoare îmbrăcate precum zeița Durga.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/india/king-movie-shah-rukh-khan-durga-fight-scene-b3109082.html",
+    "imagine": "https://static.independent.co.uk/2026/12/28/11/2241632349..?trim=0,1,0,1&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-29T05:12:20Z"
+  },
+  {
+    "titlu": "Consiliul de Securitate al ONU se reunește în urgență",
+    "rezumat": "Consiliul de Securitate al Organizației Națiunilor Unite a fost convocat de urgență. Reuniunea are loc în urma atacului lansat de Statele Unite asupra Cubei.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/consiliul-de-securitate-al-onu-convocat-de-urgenta-marti-dupa-atacul-sua-asupra-cubei",
+    "imagine": "https://www.ziarulnational.md/getimages/860x578x2/large/6b3332febaf7a_onu-shutterstock.webp",
+    "data": "2026-12-29T05:12:20Z"
+  },
+  {
+    "titlu": "Evoluția frontului din Ucraina în anul 2026",
+    "rezumat": "În cel de-al cincilea an de război, ofensivele Ucrainei au reușit să încetinească avansul trupelor ruse. Câmpul de luptă a reprezentat o zonă favorabilă pentru Kiev, în ciuda problemelor interne și a tensiunilor cu SUA.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/rusia/ucraina-a-intors-situatia-pe-front-in-2026-ofensivele-kievului-au-incetinit-avansul-armatei-ruse-4098207",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMSUyRjEwJTJGMjQzNDM4MF8yNDM0/MzgwX3Byb2ZpbWVkaWEtMDg3MDU4NTE2/OC5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD01MTEzZDg2ZDhlMTQ2NmI4Nzk0NDYxZTUxYmE0MzdlMg==.thumb.jpg",
+    "data": "2026-12-29T05:12:20Z"
+  },
+  {
+    "titlu": "Curtea Constituțională dezbate sesizarea AUR privind bugetul",
+    "rezumat": "Judecătorii CCR analizează marți sesizarea depusă de formațiunea AUR împotriva Legii bugetului de stat pentru anul 2027. Actul normativ fusese adoptat prin angajarea răspunderii.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/bugetul-romaniei-pe-2027-la-mana-ccr-judecatorii-analizeaza-astazi-sesizarea-aur",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/03/SalaDeliberareCCR-scaled.jpg",
+    "data": "2026-12-29T05:12:20Z"
+  },
+  {
+    "titlu": "Calendarul oficial pentru admiterea la universități în 2026",
+    "rezumat": "Sesiunea de bază pentru admiterea în învățământul superior din 2026 se va desfășura între 27 iulie și 14 august. Depunerea dosarelor se face online în prima parte a intervalului.",
+    "sursa": "Diez.md",
+    "regiune": "MD",
+    "link": "https://diez.md/tot-ce-trebuie-sa-stii-despre-admiterea-2026",
+    "imagine": "https://diez.md/wp-content/uploads/2026/07/admitere.jpg",
+    "data": "2026-12-29T05:12:20Z"
+  },
+  {
+    "titlu": "Prognoza meteo pentru Republica Moldova: Vreme stabilă și ceață",
+    "rezumat": "Meteorologii anunță o vreme stabilă în Republica Moldova, marcată de ceață matinală și absența precipitațiilor. Temperaturile vor fi în creștere treptată pe parcursul zilei.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/73957ec2574249ad/zi-cu-ceata-ce-temperaturi-ne-promit-meteorologii.html",
+    "imagine": "https://media.unimedia.info/unimedia/20230724200740/bdfcf471ce02e85350b96f1700c130430be4ef10d0ef427fb5052bc7d6f19201.jpg",
+    "data": "2026-12-29T05:12:20Z"
+  },
+  {
+    "titlu": "Bilanțul agriculturii românești după două decenii de UE",
+    "rezumat": "În cei 20 de ani de la aderarea la Uniunea Europeană, România a devenit un important producător de cereale, beneficiind de miliarde de euro în subvenții. Cu toate acestea, zootehnia și industria alimentară au pierdut teren în această perioadă.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/20-de-ani-de-ue-agricultura-romaniei-miliarde-de-euro-in-subventii-exporturi-de-cereale-si-o-industrie-alimentara-care-nu-tine-pasul-1922400529002026120723092868",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23092868/1/steag-ue.jpg?width=640",
+    "data": "2026-12-29T05:12:20Z"
+  },
+  {
+    "titlu": "Nou schimb de prizonieri între Ucraina și Rusia",
+    "rezumat": "Un nou schimb de prizonieri între Ucraina și Rusia va avea loc miercuri, 30 decembrie. Aproximativ 700 de cetățeni ucraineni se vor întoarce acasă înainte de Anul Nou, conform anunțului făcut de negociatorul ucrainean David Arakhamia.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/ucraina-si-rusia-pregatesc-un-nou-schimb-de-prizonieri-700-de-ucraineni-vor-reveni-acasa-inainte-de-anul-nou",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/prizonieri-schimb.jpg",
+    "data": "2026-12-29T05:12:20Z"
+  },
+  {
     "titlu": "Furtună violentă pe Coasta de Est a SUA: cel puțin trei morți",
     "rezumat": "O furtună puternică a doborât copaci și linii de înaltă tensiune în SUA. Căderea unor copaci a provocat decesul a două persoane în Virginia și a uneia în New York.",
     "sursa": "Al Jazeera",
@@ -6217,86 +6298,5 @@
     "link": "https://moldova1.md/p/93682/-toata-lumea-va-fi-impacata--cum-vor-putea-cetatenii-sa-recupereze-banii-pentru-ambalaje",
     "imagine": "https://storage.moldova1.md/images/86385856-9859-4bce-9ef6-14cf6a2f419e.jpg",
     "data": "2026-12-28T11:32:39Z"
-  },
-  {
-    "titlu": "A murit Tatiana Tarasova, legendară antrenoare de patinaj artistic",
-    "rezumat": "Tatiana Tarasova, una dintre cele mai titrate antrenoare de patinaj artistic din Rusia, s-a stins din viață la vârsta de 79 de ani. Vestea tristă a fost confirmată duminică de Federația Rusă de Patinaj Artistic.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/tatiana-tarasova-legenda-patinajului-artistic-rus-a-murit-la-79-de-ani",
-    "imagine": "https://www.datocms-assets.com/43475/1798456285-profimedia-1162559677.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-28T11:32:39Z"
-  },
-  {
-    "titlu": "Ministerul Educației a aprobat calendarul pentru înscrierile la creșe și grădinițe",
-    "rezumat": "Ministerul Educației a dat publicității calendarul oficial pentru înscrierea copiilor în învățământul preșcolar și antepreșcolar pentru anul școlar 2027-2028. Părinții își pot înscrie copiii în grupele de creșă și grădiniță respectând termenele stabilite de autorități.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/educatie/calendarul-inscrierilor-la-crese-si-gradinite-pentru-anul-scolar-2027-2028-a-fost-aprobat-datele-anuntate-de-ministerul-educatiei-4097347",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNCUyRjIxJTJGMjY5MTcyOF8yNjkx/NzI4X0luc2NyaWVyaS1sYS1jcmVzYS1z/aS1ncmFkaW5pdGFfLUZvdG8tR2V0dHkt/SW1hZ2VzLmpwZyZ3PTEyMDAmaD02MzAm/emM9MSZoYXNoPTBiMzRhNjhiYTEwODNjZTEwZWFmZjg2MTUxNTQ5MWRl.thumb.jpg",
-    "data": "2026-12-28T11:32:39Z"
-  },
-  {
-    "titlu": "Explozie puternică și prăbușirea unui bloc de locuințe în Germania",
-    "rezumat": "Un bloc de apartamente din orașul german Leverkusen a suferit prăbușiri parțiale în urma unei deflagrații produse luni dimineață. Bilanțul indică cel puțin un mort și patru răniți, în timp ce sute de pompieri și salvatori intervin la fața locului.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/921efaaf56a1785f/totul-era-in-ruine-si-cenusa-un-bloc-de-locuinte-prabusit-dupa-o-explozie-in-germania-cel-putin-un-mort-patru-raniti-si-cautari-sub-daramaturi.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261228131228/f613805d9d733928c8dfecd32141c9fecb47d7d7b46e41a1f8376f67ca977879.jpg",
-    "data": "2026-12-28T11:32:39Z"
-  },
-  {
-    "titlu": "Cuba amenință cu un răspuns ferm după atacul ordonat de Donald Trump",
-    "rezumat": "Liderul cubanez Miguel Díaz-Canel a lansat un avertisment dur la adresa Statelor Unite după intervenția militară dispusă de Donald Trump. Havana a subliniat că va riposta categoric la orice formă de agresiune externă.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/28/cuba-avertizeaza-sua-dupa-atacul-ordonat-de-donald-trump-miguel-diaz-canel-vom-raspunde-ferm-oricarei-agresiuni/315236",
-    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F28%2F5a4966fa-f36f-4a91-afff-838bac52abdd_Emilia-2026-12-28T132417.158.webp&width=1200&height=630",
-    "data": "2026-12-28T11:32:39Z"
-  },
-  {
-    "titlu": "Dificultățile desprinderii societății de moștenirea simbolică a fostului imperiu",
-    "rezumat": "Disputa legată de atribuirea numelui lui Grigore Vieru unei străzi din Bălți evidențiază dificultatea cu care societatea se rupe de trecutul imperial. În paralel, la Moscova, un general rus din trecut a fost inclus recent în calendarul sfinților.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/alexandru-tanase-sfintii-de-serviciu-ai-imperiului",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798456439342-rmi399s9pb.jpg",
-    "data": "2026-12-28T11:32:39Z"
-  },
-  {
-    "titlu": "Bărbat din Buzău arestat preventiv pentru violență extremă și femicid",
-    "rezumat": "Un bărbat în vârstă de 44 de ani din Buzău a fost arestat preventiv pentru omor calificat, fiind acuzat că și-a bătut mortal concubina. Potrivit procurorilor, violențele repetate la care a fost supusă femeia i-ar fi provocat anterior și pierderea fătului.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/femicid/barbat-arestat-omor-calificat-atacuri-partenera-2056063",
-    "imagine": "https://s2.ziareromania.ro/?mmid=cbccb56afb360e9545",
-    "data": "2026-12-28T11:32:39Z"
-  },
-  {
-    "titlu": "Ucraina a folosit în luptă noua rachetă balistică FP-7",
-    "rezumat": "Ucraina a utilizat în luptă, încă din luna octombrie, noua sa rachetă balistică dezvoltată intern, numită FP-7. Această armă reprezintă un sprijin important pentru capacitățile de apărare ale Kievului.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/ukraine-fp-7-homemade-ballistic-missile-russia-strike-b3109038.html",
-    "imagine": "https://static.independent.co.uk/2026/12/24/11/33/fp-7-698f196f.jpeg?trim=0,1,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-28T11:22:38Z"
-  },
-  {
-    "titlu": "Un kilometru din drumul M1 spre Leușeni va fi modernizat",
-    "rezumat": "Sectorul de drum M1 din zona Leușeni va intra în reabilitare. Investiția se ridică la aproape 2,9 milioane de euro.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/un-kilometru-din-drumul-m1-la-leuseni-va-fi-reabilitat-cu-aproape-29-milioane-de-euro",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x900x2/large/6b323761f3ed8_0_981871778_2952525218468213_1024161895586000053_n-1647x_.webp",
-    "data": "2026-12-28T11:22:38Z"
-  },
-  {
-    "titlu": "Primarul din Slănic Moldova și-a recunoscut fapta în fața DNA",
-    "rezumat": "Edilul orașului Slănic Moldova, Moraru Benone, a recunoscut că a primit mită 21.000 de euro de la reprezentantul unei firme. Acesta a încheiat un acord de recunoaștere a vinovăției cu procurorii DNA.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/primarul-din-slanic-moldova-recunoaste-ca-a-luat-2582221.html",
-    "imagine": "https://cdn.adh.reperio.news/image-c/c02d2660-1c50-462f-80a8-bd548f945c6a/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0.082%252C1%252C0.898",
-    "data": "2026-12-28T11:22:38Z"
   }
 ]
