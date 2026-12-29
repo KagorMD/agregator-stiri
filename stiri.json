@@ -1,5 +1,14 @@
 [
   {
+    "titlu": "Furtună puternică în SUA: Mii de zboruri anulate sau întârziate",
+    "rezumat": "O furtună violentă de tip nor'easter a dat peste cap traficul aerian din Statele Unite după sărbători. Mii de zboruri au fost anulate sau au înregistrat întârzieri majore.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/photos-show-northeast-airport-flight-cancels-delays-2026-12",
+    "imagine": "https://i.insider.com/6b32c8cf0d57e526fdfcf25b?width=1200&format=jpeg",
+    "data": "2026-12-29T00:32:10Z"
+  },
+  {
     "titlu": "Trump îl ironizează pe Macron după criticile privind Cuba",
     "rezumat": "Președintele american Donald Trump i-a cerut omologului său francez, Emmanuel Macron, să se concentreze pe problemele interne ale Franței. Reacția vine după ce Parisul a criticat atacurile Statelor Unite la Havana și a cerut reținere.",
     "sursa": "News.ro",
@@ -6288,15 +6297,6 @@
     "regiune": "INT",
     "link": "https://qz.com/ai-encryption-cloudflare-openai-anthropic-122826",
     "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/ai%20hacking%20security%20encryption.jpg",
-    "data": "2026-12-28T10:32:26Z"
-  },
-  {
-    "titlu": "Protest al agricultorilor în fața Guvernului de la Chișinău",
-    "rezumat": "Mai mulți fermieri au organizat un protest în fața sediului Guvernului din Republica Moldova. Aceștia sunt nemulțumiți de recentele declarații oficiale referitoare la respectarea drepturilor internaționale în detrimentul agricultorilor locali.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/e9abd5e92c923990/video-a-fost-ultima-picatura-agricultori-cu-protest-la-guvern-slusari-rm-respecta-drepturile-internationale-cu-pretul-zdohnirii-fermierilor.html",
-    "imagine": "https://media.unimedia.info/unimedia/2026122812128/4b1e7865af4a276cc32bcec3b4ca8437ea1c191671eab923dbb56d21e4912431.png",
     "data": "2026-12-28T10:32:26Z"
   }
 ]
