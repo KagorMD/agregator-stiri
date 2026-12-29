@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Nouă breșă de securitate la Agenția Fiscală din Spania",
+    "rezumat": "Datele contribuabililor spanioli au fost expuse în urma unui nou incident cibernetic. Atacul face parte dintr-un val tot mai mare de breșe care afectează instituții publice la nivel global.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/29/spanish-tax-agency-suffers-new-data-breach-exposing-taxpayer-data",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/20/94/1200x675_cmsv2_27507eb6-276c-55cd-ab9c-0eb858de3668-10052094.jpg",
+    "data": "2026-12-29T21:32:19Z"
+  },
+  {
+    "titlu": "Miza reală a atacurilor rusești asupra navelor din Marea Neagră",
+    "rezumat": "Ministrul Apărării, Radu Oprea, a explicat că atacurile Rusiei vizând apele României și Bulgariei urmăresc blocarea economiei Ucrainei prin intermediul pieței de asigurări maritime.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/de-ce-ataca-rusia-navele-din-apele-romaniei-si-bulgariei-capcana-asigurarilor-maritime-care-vizeaza-economia-kievului.html",
+    "imagine": "https://stirileprotv.ro/img/2026/07/22/134113/nava-marea-neagra-dsu-2.jpeg?fm=jpg&q=80&fit=crop&crop=1600%2C900%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-29T21:32:19Z"
+  },
+  {
+    "titlu": "Dependența Ucrainei de sistemul Starlink reprezintă un semnal de alarmă",
+    "rezumat": "SpaceX a impus restricții asupra comunicațiilor prin satelit în Ucraina. Măsura vine după ce compania a descoperit utilizarea neautorizată a sistemelor pentru controlul dronelor.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/29/ukraines-reliance-on-starlink-a-significant-warning-drone-commander-says",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/21/17/1200x675_cmsv2_d9f73d51-91a2-5415-93f9-c97b517f3830-10052117.jpg",
+    "data": "2026-12-29T21:32:19Z"
+  },
+  {
+    "titlu": "Remiză între Tottenham și Brighton în etapa a 18-a din Premier League",
+    "rezumat": "Echipa Brighton a obținut un rezultat de egalitate, scor 1-1, în meciul disputat marți seară în deplasare împotriva celor de la Tottenham Hotspur.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/premier-league-egal-pentru-brighton-la-londra-cu-tottenham-scor-1-1-1922402529512026122323100383",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23100383/1/premier-league-01.jpg?width=640",
+    "data": "2026-12-29T21:32:19Z"
+  },
+  {
+    "titlu": "Fostul premier din Bangladesh, Sheikh Hasina, vrea să revină în țară",
+    "rezumat": "În timp ce Sheikh Hasina promite o nouă încercare de întoarcere în spitele unei condamnări la moarte, în Bangladesh au izbucnit proteste de amploare.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T111507Z_2111350014_RC2YGPA4J5XM_RTRMADP_3_BANGLADESH-POLITICS-HASINA-1798558771.jpg?resize=1920%2C1440",
+    "data": "2026-12-29T21:32:19Z"
+  },
+  {
+    "titlu": "Cum ne ajută observarea Pământului din spațiu să găsim oceane pe exoplanete",
+    "rezumat": "Studiul planetei noastre de la distanță oferă indicii cruciale pentru identificarea apei și a oceanelor pe exoplanete îndepărtate. Cercetarea se bazează pe progresele tehnologice din domeniul explorării spațiale.",
+    "sursa": "Știință & Tehnică",
+    "regiune": "RO",
+    "link": "https://stiintasitehnica.com/cum-ne-ajuta-observarea-pamantului-din-spatiu-sa-descoperim-oceane-pe-exoplanete",
+    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
+    "data": "2026-12-29T21:32:19Z"
+  },
+  {
+    "titlu": "Imagini inedite cu Prințul William, Kate Middleton și copiii lor",
+    "rezumat": "O selecție de fotografii surprinde momente relaxate și spontane din viața familiei regale a Marii Britanii. Imaginile ilustrează interacțiunile calde dintre părinți și copii de-a lungul anilor.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/candid-photos-of-prince-william-kate-middleton-and-their-children-2026-12",
+    "imagine": "https://i.insider.com/6b340f67616bd8d572a46c54?width=1200&format=jpeg",
+    "data": "2026-12-29T21:32:19Z"
+  },
+  {
     "titlu": "Generalul Cătălin Zisu scapă de controlul judiciar și își recuperează cauțiunea",
     "rezumat": "Curtea de Apel București a admis cererea generalului-locotenent Cătălin-Ștefăniță Zisu de ridicare a controlului judiciar. Acesta va primi înapoi cauțiunea de un milion de lei stabilită anterior de DNA.",
     "sursa": "Ziare.com",
@@ -6235,68 +6298,5 @@
     "link": "https://adevarul.ro/stiri-interne/educatie/ce-rol-are-pregatirea-suplimentara-pentru-2582506.html",
     "imagine": "https://cdn.adh.reperio.news/image-c/c8223f36-5dd9-42e5-92cb-de824c4a90b0/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
     "data": "2026-12-29T10:42:34Z"
-  },
-  {
-    "titlu": "Cele mai bune gadgeturi testate de specialiști în 2026",
-    "rezumat": "Redacția a selectat cele mai performante dispozitive testate pe parcursul anului, de la smartphone-uri și tablete până la roboți casnici. Topul include 16 produse care s-au remarcat prin utilitate și tehnologie.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/top-2026-cele-mai-bune-gadgeturi-testate-de-playtech-de-la-telefoane-tablete-sau-casti-pana-la-aspiratoare-proiectoare-si-sisteme-home-cinema",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Top-2026-gadgeturi-Playtech-scaled.jpg",
-    "data": "2026-12-29T10:42:34Z"
-  },
-  {
-    "titlu": "Primăria din Lisabona intervine pentru a salva o femeie de la evacuare",
-    "rezumat": "Autoritățile locale din Lisabona au oferit un contract de închiriere pe trei ani și o subvenție pentru o femeie de 90 de ani amenințată cu evacuarea. Familia acesteia nu a oferit încă un răspuns oficial la această propunere.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/29/lisbon-proposes-3-year-tenancy-to-avoid-eviction-of-90-year-old-cancer-patient",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/12/55/1200x675_cmsv2_aca3d6a8-01ab-5bc7-8167-0490982aae36-10051255.jpg",
-    "data": "2026-12-29T10:42:34Z"
-  },
-  {
-    "titlu": "Mitul care a ghidat liderii din Silicon Valley în 2026",
-    "rezumat": "Liderii din domeniul tehnologiei invocă frecvent proverbul conform căruia vremurile grele creează oameni puternici. Totuși, evenimentele din 2026 au conturat o realitate complet diferită în industrie.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/silicon-valley-favorite-proverb-musk-zuckerberg-huang-2026-12",
-    "imagine": "https://i.insider.com/6b2d939e0d57e526fdfceb98?width=1200&format=jpeg",
-    "data": "2026-12-29T10:42:34Z"
-  },
-  {
-    "titlu": "Prețurile mari la carburanți impulsionează achiziția de mașini electrice",
-    "rezumat": "Un studiu EY România arată că 38% dintre potențialii cumpărători de mașini iau în calcul modelele electrice din cauza costurilor ridicate cu benzină și motorină. Protecția mediului rămâne un motiv secundar în decizia de cumpărare.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/de-ce-isi-iau-romanii-masini-electrice-preturile-mari-la-carburanti-sau-protectia-mediului-analiza-ey-romania_1008990.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/06/masini-electrice-76495867.jpg",
-    "data": "2026-12-29T10:42:34Z"
-  },
-  {
-    "titlu": "Investiții de 53 milioane lei pentru fermele mici și de familie",
-    "rezumat": "Guvernul alocă peste 53 de milioane de lei pentru a susține dezvoltarea micilor producători agricoli și a fermelor familiale. Fondurile sunt menite să stimuleze economia rurală și să sprijine sustenabilitatea sectorului.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/peste-53-de-milioane-de-lei-vor-sustine-fermele-mici-si-de-familie",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x802x2/large/6b33884151ad7_WhatsApp_Image_2026-12-29_at_11.18.47.webp",
-    "data": "2026-12-29T10:32:25Z"
-  },
-  {
-    "titlu": "Noi scumpiri la carburanți înainte de Revelion",
-    "rezumat": "ANRE a anunțat majorarea prețurilor la pompă pentru ultima zi a anului. Benzina și motorina se scumpesc cu 7, respectiv 11 bani pe litru.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/scumpiri-la-pompa-inainte-de-revelion-motorina-se-scumpeste-cu-11-bani",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/06/carburanti.jpg",
-    "data": "2026-12-29T10:32:25Z"
-  },
-  {
-    "titlu": "Rolul planurilor de management în protejarea rețelei Natura 2000",
-    "rezumat": "Articolul analizează importanța planurilor de management pentru conservarea biodiversității în ariile protejate din rețeaua Natura 2000. Se pune accent pe legislație și pe măsurile necesare pentru un mediu curat.",
-    "sursa": "Green Report",
-    "regiune": "RO",
-    "link": "https://green-report.ro/reteaua-natura-2000-cum-salveaza-planurile-de-management-natura",
-    "imagine": "https://green-report.ro/wp-content/uploads/2026/01/441224311_7590623414353833_380915285292665830_n-1024x576-1.jpg",
-    "data": "2026-12-29T10:32:25Z"
   }
 ]
