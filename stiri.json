@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Imagini din satelit confirmă distrugeri în portul Havana",
+    "rezumat": "Două clădiri din portul Havana apar distruse în fotografiile din satelit. Informația vine pe fondul unor tensiuni și posibile atacuri americane în regiune.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/imagini-satelitare-arata-doua-cladiri-distruse-in-portul-havana-dupa-atacuri-americane",
+    "imagine": "https://www.ziarulnational.md/getimages/860x482x2/large/6b343008de969_havana-afac-sua-afp.webp",
+    "data": "2026-12-29T23:12:10Z"
+  },
+  {
+    "titlu": "Inteligența artificială accelerează analiza defectelor în fabrici",
+    "rezumat": "Algoritmii de inteligență artificială reduc semnificativ timpul necesar pentru investigarea defecțiunilor. Cu toate acestea, inginerii umani rămân responsabili pentru identificarea cauzei principale.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+    "imagine": "https://spectrum.ieee.org/media-library/engineer-in-chip-fabrication-lab-inspecting-a-shiny-silicon-wafer-beside-a-microscope.jpg?id=68951948&width=1200&height=600&coordinates=0%2C80%2C0%2C81",
+    "data": "2026-12-29T23:12:10Z"
+  },
+  {
     "titlu": "Nouă remiză pentru Watford-ul lui Edi Iordănescu în Championship",
     "rezumat": "Echipa lui Edi Iordănescu, Watford, a remizat alb pe teren propriu cu Wolverhampton, în etapa a 24-a din Championship. Acesta este al patrulea rezultat de egalitate obținut în ultimele șapte meciuri.",
     "sursa": "Digi Sport",
@@ -6279,24 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.economica.net/record-fidelis-cea-mai-mare-suma-intr-o-emisiune-de-titluri-de-stat-in-acest-an-in-ultima-runda-a-programului_1008975.html",
     "imagine": "https://www.economica.net/wp-content/uploads/2026/08/titluri-de-stat-fidelis.jpg",
-    "data": "2026-12-29T11:02:33Z"
-  },
-  {
-    "titlu": "Cristiano Ronaldo, premiat pentru întreaga carieră la Globe Soccer Awards",
-    "rezumat": "Starul portughez a fost distins în cadrul unei gale desfășurate la Dubai. Trofeul i-a fost înmânat de Ladislau Boloni, fostul său antrenor de la Sporting Lisabona.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93758/super-starul-portughez-cristiano-ronaldo-a-fost-premiat-pentru-intreaga-sa-cariera-in-cadrul-galei-globe-soccer-awards",
-    "imagine": "https://storage.moldova1.md/images/225fe949-658d-4281-90fa-229abc11af8c.jpg",
-    "data": "2026-12-29T11:02:33Z"
-  },
-  {
-    "titlu": "Test de performanță: Cât de repede salvează un SSD un fișier de 1 TB",
-    "rezumat": "Un laborator de testare a analizat viteza cu care cinci modele diferite de SSD reușesc să scrie un fișier masiv de un terabyte. Rezultatele scot în evidență diferențele de performanță dintre dispozitive.",
-    "sursa": "ZDNET",
-    "regiune": "INT",
-    "link": "https://www.zdnet.com/tech/ssd-performance-data-byte",
-    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/Screenshot-2026-12-21-at-10.48.17-AM.png",
     "data": "2026-12-29T11:02:33Z"
   }
 ]
