@@ -1,5 +1,122 @@
 [
   {
+    "titlu": "Anwar Ibrahim exclude revenirea lui Zahid ca vicepremier în Malaezia",
+    "rezumat": "Premierul Malaeziei a respins revenirea lui Ahmad Zahid Hamidi în funcția de vicepremier. În schimb, acesta i-a propus un post de ministru în cadrul Departamentului Primului Ministru.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1e57d52305-1797150677.jpg?resize=1920%2C1440",
+    "data": "2026-12-29T09:52:17Z"
+  },
+  {
+    "titlu": "Olguța Vasilescu, tir de replici la adresa parlamentarilor USR și PNL",
+    "rezumat": "Lia Olguța Vasilescu i-a criticat dur pe parlamentarii opoziției după blocarea legii privind Eximbank. Controversa este legată de preluarea activelor CET Craiova de către municipalitate.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/lia-olguta-vasilescu-atac-la-parlamentarii-usr-si-pnl-dupa-ce-legea-privind-eximbank-s-a-impotmolit-in-legislativ-cata-minte-aveti-ca-sa-spuneti-ca-e-devalizat-statul-21101461",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2020/11/7584777-Mediafax_Foto-Eduard_Vinatoru-scaled.jpg",
+    "data": "2026-12-29T09:52:17Z"
+  },
+  {
+    "titlu": "Avertisment privind riscul divulgarii datelor bancare către inteligența artificială",
+    "rezumat": "Autoritățile emit un avertisment ferm pentru utilizatori. Aceștia sunt sfătuiți să nu ofere niciodată parole sau date de acces bancar agenților de inteligență artificială.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/inteligenta-artificiala/avertisment-nu-oferiti-agentilor-de-inteligenta-artificiala-parolele-si-datele-de-acces-la-conturile-bancare-19292128",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2017/05/16267628/1-online-banking.jpg",
+    "data": "2026-12-29T09:52:17Z"
+  },
+  {
+    "titlu": "Maia Sandu se menține pe primul loc în topul încrederii politice",
+    "rezumat": "Președintele Republicii Moldova rămâne politicianul cu cel mai ridicat nivel de încredere din partea cetățenilor. Datele apar într-un sondaj recent realizat de compania iData.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/sondaj-maia-sandu-politicianul-in-care-moldovenii-au-cea-mai-mare-incredere",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798537224441-i78y3a32xa8.jpg",
+    "data": "2026-12-29T09:52:17Z"
+  },
+  {
+    "titlu": "Tineri reținuți după ce au vandalizat sculptura „Micul Prinț” din Chișinău",
+    "rezumat": "Poliția i-a identificat și reținut pe cei doi tineri de 18 ani bănuiți că au deteriorat sculptura din Parcul Valea Morilor. Incidentul a avut loc pe timpul nopții, cei doi părăsind imediat locul faptei.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/persoanele-care-au-vandalizat-sculptura-micul-print-identificate-de-politie-un-tanar-a-fost-retinut",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/micul-print-vandalizat.jpg",
+    "data": "2026-12-29T09:52:17Z"
+  },
+  {
+    "titlu": "Impactul negativ al canalului Bâstroe asupra Deltei Dunării",
+    "rezumat": "Lucrările pe Canalul Bâstroe afectează grav ecosistemul din Delta Dunării. Situația subliniază consecințele ecologice cu care se confruntă România în contextul regional actual.",
+    "sursa": "Green Report",
+    "regiune": "RO",
+    "link": "https://green-report.ro/65-metri-care-sufoca-delta-dunarii-cum-plateste-romania-pretul-razboiului-din-ucraina",
+    "imagine": "https://green-report.ro/wp-content/uploads/2015/06/DSC2776b.jpg",
+    "data": "2026-12-29T09:52:17Z"
+  },
+  {
+    "titlu": "Robert Fico cere discuții directe între Rusia și Uniunea Europeană",
+    "rezumat": "Premierul slovac i-a solicitat președintelui rus organizarea unor negocieri imediate privind situația din Ucraina. Fico insistă asupra implicării directe a Uniunii Europene în acest dialog.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/fico-ia-cerut-lui-putin-discutii-imediate-intre-rusia-si-ue-despre-ucraina",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x740x2/large/6b33793aa2c72_fico-putin-kremlin.webp",
+    "data": "2026-12-29T09:52:17Z"
+  },
+  {
+    "titlu": "Lecții gratuite de pregătire pentru bacalaureat destinate elevilor din Chișinău",
+    "rezumat": "Elevii din clasa a XII-a din capitală se pot înscrie la cursuri gratuite de recapitulare pentru examene. Meditațiile organizate de autorități vor începe pe 16 ianuarie și vor dura până la sfârșitul lunii aprilie.",
+    "sursa": "Diez.md",
+    "regiune": "MD",
+    "link": "https://diez.md/2026/12/29/sustii-bacalaureatul-in-acest-an-scolar-si-inveti-la-chisinau-cum-te-poti-inscrie-la-lectii-gratuite-de-pregatire-pentru-examene",
+    "imagine": "https://diez.md/wp-content/uploads/2026/02/BAC.jpg",
+    "data": "2026-12-29T09:52:17Z"
+  },
+  {
+    "titlu": "Actualizări și noutăți editoriale din lumea tehnologiei",
+    "rezumat": "Platforma de presă tehnologică continuă să ofere cititorilor analize, recenzii și știri de ultimă oră. Conținutul este disponibil prin articole dedicate, materiale video și podcasturi.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/verge-product-updates",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268925_What_we_built_what_we_learned_and_what_were_taking_into_2027_CVirginia2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "data": "2026-12-29T09:52:17Z"
+  },
+  {
+    "titlu": "Ac acord ruso-ucrainean pentru un nou schimb masiv de prizonieri",
+    "rezumat": "Rusia și Ucraina au convenit asupra listelor pentru un viitor schimb de prizonieri de război. Înțelegerea va permite sute de persoane să se întoarcă acasă.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/aebddc9e7f775813/700-de-eroi-vor-putea-sarbatori-anul-nou-acasa-ucraina-si-rusia-vor-face-un-mare-schimb-de-prizonieri.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261229111232/745ef30e-3bf8-46eb-8d6f-3050829a301a.png",
+    "data": "2026-12-29T09:52:17Z"
+  },
+  {
+    "titlu": "Jumătate de tonă de articole pirotehnice confiscate în județul Bacău",
+    "rezumat": "Polițiștii băcăuani au indisponibilizat aproape 500 de kilograme de petarde și artificii în urma unor descinderi. Oamenii legii reamintesc regulile stricte privind comercializarea produselor pirotehnice interzise.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/bacau/500-kilograme-articole-pirotehnice-confiscate-2056258",
+    "imagine": "https://s2.ziareromania.ro/?mmid=9577f56a680607cf5d",
+    "data": "2026-12-29T09:52:17Z"
+  },
+  {
+    "titlu": "Marius Budăi subliniază importanța achitării datoriilor către constructori",
+    "rezumat": "Deputatul PSD a anunțat achitarea integrală a facturilor restante pentru lucrările prin programul „Anghel Saligny”. Măsura oferă un sprijin financiar necesar companiilor din domeniul construcțiilor.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/marius-budai-despre-plata-datoriilor-statului-catre-constructori-o-factura-platita-de-stat-inseamna-oxigen-pentru-o-firma-23867026",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8178016-mediafax_foto-alexandru_dobre.jpg",
+    "data": "2026-12-29T09:52:17Z"
+  },
+  {
+    "titlu": "Un băiat de 11 ani a devenit noul lider spiritual al Mongoliei",
+    "rezumat": "Un minor a fost desemnat noua figură centrală a budismului tibetan din Mongolia. Acest proces de selecție atrage adesea tensiuni geopolitice între China și reprezentanții spirituali tibetani.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/14/08/1200x675_cmsv2_281198ec-41e7-5fe9-bb69-7f6758a058fe-10051408.jpg",
+    "data": "2026-12-29T09:52:17Z"
+  },
+  {
     "titlu": "Noi scumpiri la benzină și motorină înainte de Revelion",
     "rezumat": "Șoferii vor plăti mai mult pentru carburanți începând din 30 decembrie. Noile prețuri au fost afișate de Agenția Națională pentru Reglementare în Energetică.",
     "sursa": "UNIMEDIA",
@@ -6181,122 +6298,5 @@
     "link": "https://realitatea.md/video-tragicul-accident-de-la-rautel-familia-fetitei-decedate-este-nemultumita-de-ancheta",
     "imagine": "https://realitatea.md/wp-content/uploads/2026/12/accident-rautel.jpg",
     "data": "2026-12-28T16:02:46Z"
-  },
-  {
-    "titlu": "Tensiuni politice pe marginea unui proiect de lege privind datoriile companiilor",
-    "rezumat": "Un proiect de lege care permite marilor companii să își achite datoriile la stat prin active a stârnit controverse. Partidele PNL și USR aduc acuzații la adresa PSD în legătură cu această inițiativă.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/politica/scandal-pe-legea-care-le-ar-permite-marilor-datornici-sa-scape-de-datorii-in-schimbul-unor-active-pnl-si-usr-acuza-psd",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/psd-olguta-vasilescu-marian-neacsu-paul-stanescu-marcel-ciolacu-ID196285-INQUAM-PHOTOS-SAUL-POP-scaled.jpg",
-    "data": "2026-12-28T15:52:53Z"
-  },
-  {
-    "titlu": "O botoșăneancă își recuperează banii pierduți printr-o înșelăciune telefonică",
-    "rezumat": "O femeie din Botoșani urmează să primească înapoi suma de 181.000 de lei, pierdută în primăvară în urma unei escrocherii prin telefon. Un detaliu specific a făcut diferența în rezolvarea cazului.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/cum-isi-va-recupera-181-000-de-lei-o-femeie-din-botosani-fraudata-la-telefon-detaliul-care-a-facut-diferenta.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/28/154458/femeie-fruda-17.png?fm=jpg&q=80&fit=crop&crop=1551%2C873%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-28T15:52:53Z"
-  },
-  {
-    "titlu": "Termen limită prelungit pentru clarificarea jaloanelor din PNRR",
-    "rezumat": "România poate trimite Comisiei Europene observații și documente pentru jaloanele neîndeplinite până la 11 februarie 2027. Anunțul a fost făcut de ministrul Investițiilor și Proiectelor Europene, Mihai Ghigiu.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/mihai-ghigiu-mipe-romania-poate-transmite-pana-pe-11-februarie-2027-comsiei-europene-observatii-si-documente-privitor-la-29-de-jaloane-si-tinte-neindeplinite-din-pnrr_1008817.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/ghigiu.jpg",
-    "data": "2026-12-28T15:52:53Z"
-  },
-  {
-    "titlu": "Situația FCSB la finalul anului 2026 în Superligă",
-    "rezumat": "Echipa FCSB se află pe locul al șaselea în clasamentul Superligii României la sfârșitul anului 2026. Performanța echipei atrage analiza specialiștilor din fotbal.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/lovitura-pe-care-becali-vrea-sa-o-dea-la-fcsb-sub-lupa-profesionistilor-daca-te-intorci-trebuie-sa-faci-asta-altfel-nu-merge.html",
-    "imagine": "https://www.sport.ro/img/2026/12/28/153956/gigi-becali.jpg?fm=jpg&q=80&fit=crop&crop=5744%2C3225%2C0%2C0&w=1280",
-    "data": "2026-12-28T15:52:53Z"
-  },
-  {
-    "titlu": "Site-urile Springer Nature, nefuncționale zile întregi în urma unui atac cibernetic",
-    "rezumat": "Platformele online ale Springer Nature au fost menținute oprite timp de trei zile. Compania investighează un atac cibernetic depistat încă din data de 24 decembrie.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-28T15:52:53Z"
-  },
-  {
-    "titlu": "Reședință neconvențională pentru Moș Crăciun în Belarus",
-    "rezumat": "O reședință cu tematică militară pentru Moș Crăciun a fost deschisă în apropiere de Minsk. Personajul a sosit la eveniment la bordul unui tanc sovietic, în fața copiilor prezenți.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/b108a6c5bc22d8c1/foto-resedinta-militara-pentru-mos-craciun-deschisa-in-belarus-ded-moroz-a-sosit-cu-un-tanc-sovietic-iar-copiii-ajung-la-el-dupa-ce-parcurg-exercitiile-de-anul-nou-improvizate.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261228171248/30ef829a-e43a-4b2d-b8c0-8491c01d094d.jpg",
-    "data": "2026-12-28T15:52:53Z"
-  },
-  {
-    "titlu": "O veche fotografie NASA ascunde o posibilă explozie nucleară",
-    "rezumat": "Inteligența artificială a scos la iveală un detaliu neobservat timp de aproape șase decenii într-o imagine din misiunea Apollo 8. Este vorba despre ceea ce pare a fi o explozie nucleară surprinsă din spațiu.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/secretul-ascuns-timp-de-58-de-ani-intr-o-fotografie-nasa-inteligenta-artificiala-a-identificat-ceea-ce-pare-a-fi-o-explozie-nucleara-surprinsa-din-spatiu",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/foto-nasa.jpg",
-    "data": "2026-12-28T15:52:53Z"
-  },
-  {
-    "titlu": "Sheikh Hasina, respinsă la prima încercare de a reveni în Bangladesh",
-    "rezumat": "Fostul lider înlăturat de la putere, care se confruntă cu o condamnare la moarte, nu a primit acces în țară. Aceasta a declarat că va încerca din nou luna viitoare.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T060956Z_1469455426_RC2TGPA5JJND_RTRMADP_3_BANGLADESH-POLITICS-HASINA-1798439094.jpg?resize=1920%2C1440",
-    "data": "2026-12-28T15:52:53Z"
-  },
-  {
-    "titlu": "Oferte și prețuri pentru vacanțe în Cuba în 2027",
-    "rezumat": "În ciuda situației recente din insulă, agențiile de turism mențin Cuba în ofertele pentru 2027. Pachetele turistice pornesc de la 1.800 de euro de persoană.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/cat-costa-o-vacanta-in-cuba-insula-vizata-de-atacul-sua-ofertele-agentiilor-de-turism-pentru-2027",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/cuba-1.jpg",
-    "data": "2026-12-28T15:52:53Z"
-  },
-  {
-    "titlu": "Zeci de mii de cereri suplimentare pentru compensațiile la energie",
-    "rezumat": "Ministerul Muncii a înregistrat peste 32.000 de cereri noi pentru compensațiile aferente lunii decembrie. Beneficiarii eligibili vor fi cunoscuți în prima jumătate a lunii ianuarie 2027.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/peste-32-000-de-cereri-noi-depuse-pentru-compensatiile-la-energie-rezultatele-vor-fi-anuntate-in-ianuarie",
-    "imagine": "https://bani.md/wp-content/uploads/2026/12/compensatii.jpg",
-    "data": "2026-12-28T15:52:53Z"
-  },
-  {
-    "titlu": "De câtă memorie RAM este nevoie pentru laptopuri în 2027",
-    "rezumat": "Piața laptopurilor a trecut prin schimbări majore în ultimul an, făcând dificilă stabilirea unui nivel standard de RAM. Specialiștii analizează cerințele reale pentru utilizarea sistemelor moderne.",
-    "sursa": "ZDNET",
-    "regiune": "INT",
-    "link": "https://www.zdnet.com/article/how-much-ram-pc-mac-2026",
-    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/microsoft-surface-laptop-ultra-kucharski-4.jpg",
-    "data": "2026-12-28T15:52:53Z"
-  },
-  {
-    "titlu": "Noi produse Lorgar pregătite pentru lansare pe piață",
-    "rezumat": "Brandul Lorgar, marcă proprie a grupului internațional ASBIS Enterprises Plc lansată în 2022, pregătită pentru noi apariții pe piață. Primii în faza de testare sunt noii echipamente destinate pasionaților de tehnologie.",
-    "sursa": "Zona IT",
-    "regiune": "RO",
-    "link": "https://zonait.ro/am-pus-mana-pe-niste-gear-lorgar-mic-preview-a-ce-urmeaza-soon",
-    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/DSC09122.jpg",
-    "data": "2026-12-28T15:42:40Z"
-  },
-  {
-    "titlu": "Producătorii de alimente, evaluați după standardele europene",
-    "rezumat": "Aproximativ 500 de întreprinderi din sectorul alimentar vor fi controlate în următoarele șase luni pentru a fi încadrate în patru categorii de conformitate. Cele care nu respectă cerințele riscă suspendarea activității, primind însă un termen pentru remedierea deficiențelor.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93706/producatorii-de-alimente-evaluati-conform-standardelor-europene-unele-intreprinderi-risca-suspendarea-activitatii",
-    "imagine": "https://storage.moldova1.md/images/b775ee72-6444-4a47-be22-8d531736260d.jpg",
-    "data": "2026-12-28T15:42:40Z"
   }
 ]
