@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Mizele reale ale unei posibile intervenții americane în Cuba",
+    "rezumat": "Analiștii contestă argumentele invocate de Donald Trump privind securitatea națională. În schimb, experții atrag atenția asupra intereselor politice și economice pe care SUA le urmăresc în Cuba.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b32f111d39c-1798500625.jpg?resize=1920%2C1440",
+    "data": "2026-12-29T02:12:32Z"
+  },
+  {
+    "titlu": "Schimbările climatice afectează grav sezonul de schi din România",
+    "rezumat": "Un studiu recente arată că munții din România pierd constant zile de zăpadă de la o decizie la alta. Stațiunile montane se bazează tot mai mult pe tunurile de zăpadă pentru a menține pârtiile funcționale.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/muntii-romaniei-pierd-zile-de-zapada-la-fiecare-2582053.html",
+    "imagine": "https://cdn.adh.reperio.news/image-1/1a445f35-21e3-4849-94f3-237b663e8479/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-29T02:12:32Z"
+  },
+  {
+    "titlu": "Proteste în marile capitale europene împotriva intervenției SUA în Cuba",
+    "rezumat": "Mii de cetățeni au ieșit în strădanie în mai multe capitale europene pentru a manifesta împotriva atacurilor lansate de Statele Unite asupra Cubei.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/mii-de-oameni-au-protestat-in-capitale-europene-impotriva-atacurilor-sua-asupra-cubei",
+    "imagine": "https://www.ziarulnational.md/getimages/860x572x2/large/6b3308c245a6f_jean-luc-melenchon-cuba-28-dec-afp.webp",
+    "data": "2026-12-29T02:12:32Z"
+  },
+  {
     "titlu": "Armata SUA a atacat cu precizie o bază de drone din Cuba",
     "rezumat": "Armata americană a lansat bombe de precizie asupra șantierului naval din Havana. Operațiunea militară nocturnă a vizat o facilitate pentru drone.",
     "sursa": "Business Insider",
@@ -6270,33 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.businessinsider.com/trump-student-loan-repayment-overhaul-shaped-borrowers-pslf-relief-2026-12",
     "imagine": "https://i.insider.com/6b22c5756a13df8526f5455c?width=1200&format=jpeg",
-    "data": "2026-12-28T10:42:36Z"
-  },
-  {
-    "titlu": "Noi tensiuni în conflictul istoric dintre SUA și Cuba",
-    "rezumat": "Atacul militar lansat recent de Statele Unite împotriva Cubei marchează escaladarea unui conflict de durată. Cele două state se află în dispută de aproape șapte decenii.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/istoria-conflictului-dintre-sua-si-cuba-21100786",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2024/07/profimedia-0313698715.jpg",
-    "data": "2026-12-28T10:42:36Z"
-  },
-  {
-    "titlu": "Detaliile atacului din Havana: „Fiecare bombă și-a atins ținta”",
-    "rezumat": "Donald Trump a declarat că avioanele militare americane au folosit 32 de bombe cu ghidaj de precizie în cadrul atacului de la Havana. Liderul de la Casa Albă a subliniat eficiența misiunii executate de armata SUA.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/53d4885c8a10f81b/trump-noi-detalii-despre-atacul-sua-asupra-cubei-fiecare-bomba-si-a-atins-tinta.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261228121232/35bc0e17a835a0a61c62833ac1d4812cab37ad4605310faf0bc13324e19db1c9.png",
-    "data": "2026-12-28T10:42:36Z"
-  },
-  {
-    "titlu": "Crimă comisă de șoferul implicat într-un accident rutier",
-    "rezumat": "După ce a lovit două femei pe trecerea de pietoni, un șofer a intrat într-un bloc din Capitală. Individul a înjunghiat mortal o locatară și a rănit o alta.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/doua-tinere-grav-ranite-pe-o-trecere-de-pietoni-din-bucuresti-soferul-a-fugit-de-la-locul-accidentului",
-    "imagine": "https://www.datocms-assets.com/43475/1729944321-poli-ia.jpg?auto=format&fit=max&w=1200",
     "data": "2026-12-28T10:42:36Z"
   }
 ]
