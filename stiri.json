@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Anthropic a detaliat colectarea datelor în timpul testului controversat",
+    "rezumat": "Compania a explicat că testul a vizat mai puțin de 10% dintre conturile Claude, inclusiv utilizatorii de aplicații mobile. În cadrul acestuia au fost colectate date pentru identificarea dispozitivelor.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12",
+    "imagine": "https://i.insider.com/6b331f20616bd8d572a46a08?width=1200&format=jpeg",
+    "data": "2026-12-29T04:02:13Z"
+  },
+  {
+    "titlu": "Evoluții politice și strategice importante în capitala Europeni",
+    "rezumat": "Deciziile politice și măsurile luate la nivel european conturează agenda de mâine a Bruxelles-ului. Analizele urmăresc îndeaproape mișcările strategice de pe continent.",
+    "sursa": "Politico Europe",
+    "regiune": "INT",
+    "link": "https://www.politico.eu/newsletter/brussels-playbook-capitals",
+    "imagine": "https://www.politico.eu/wp-content/uploads/2026/10/19/Brussels-Playbook-Capitals-scaled.png",
+    "data": "2026-12-29T04:02:13Z"
+  },
+  {
+    "titlu": "Cum a evoluat locuința inteligentă și decalajul tehnologic din România",
+    "rezumat": "Tehnologiile pentru locuințe smart includ aspiratoare cu braț robotic și frigidere dotate cu inteligență artificială. Multe dintre aceste funcții avansate rămân însă indisponibile pe piața din România.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/casa-inteligenta-in-2026-tehnologii-indisponibile-in-romania-21094340",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/smart-home-appliances-showcase.png",
+    "data": "2026-12-29T04:02:13Z"
+  },
+  {
+    "titlu": "Rusia rămâne dependentă de China și India pentru exporturile petroliere",
+    "rezumat": "Livrările maritime de petrol rusesc sunt absorbite în proporție de 80% de China și India. Eforturile Moscovei de diversificare au eșuat din cauza cererii asiatice ridicate și a barierelor financiare.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/rusia-nu-reuseste-sa-isi-diversifice-exporturile-de-petrol-china-si-india-absorbind-80-din-livrarile-maritime-1922405429002026120523096404",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23096404/1/petrol.jpg?width=640",
+    "data": "2026-12-29T04:02:13Z"
+  },
+  {
     "titlu": "Singapore pune sub acuzare o fostă clientă Nvidia într-un dosar uriaș de fraudă",
     "rezumat": "Autoritățile din Singapore au inculpat compania Megaspeed pentru implicare într-o fraudă de peste 161 de milioane de dolari. Cazul vizează transferul ilegal a sute de servere echipate cu cipuri Nvidia.",
     "sursa": "News.ro",
@@ -6261,42 +6297,6 @@
     "regiune": "RO",
     "link": "https://stirileprotv.ro/stiri/actualitate/soferul-care-a-spulberat-doi-pietoni-s-a-ascuns-intr-un-bloc-unde-ar-fi-ucis-o-femeie-si-ranit-alta-barbatul-a-fost-retinut.html",
     "imagine": "https://stirileprotv.ro/img/2026/12/28/104011/crima-bucuresti.jpeg?fm=jpg&q=80&fit=crop&crop=755%2C425%2C13%2C0&watermark=og&w=1280",
-    "data": "2026-12-28T11:02:07Z"
-  },
-  {
-    "titlu": "Litigiu uriaș pentru compania Danube Oil din grupul Trans-Oil",
-    "rezumat": "Danube Oil Company, parte din grupul agroindustrial Trans-Oil, a fost plasată sub observație judiciară. Măsura a fost luată în urma unei solicitări de insolvabilitate formulate de un creditor pentru o datorie de peste 57 de milioane de lei.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/razboiul-magnatilor-din-agricultura-imperiul-regelui-cerealelor-zguduit-de-un-litigiu-de-575-milioane-de-lei",
-    "imagine": "https://bani.md/wp-content/uploads/2022/08/vaja.png",
-    "data": "2026-12-28T11:02:07Z"
-  },
-  {
-    "titlu": "Drumul din zona vămii Leușeni intră în proces de reabilitare",
-    "rezumat": "Un sector rutier de la frontiera de la Leușeni va fi modernizat printr-o investiție de peste 2,87 milioane de euro. Proiectul este susținut financiar printr-un împrumut de la Banca Mondială și un grant european.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93679/drumul-din-zona-ptf-leuseni-va-fi-reabilitat-investitia-depaseste-2-87-milioane-de-euro",
-    "imagine": "https://storage.moldova1.md/images/a96db15f-6106-42ee-bf5a-4c87bb4b7346.jpg",
-    "data": "2026-12-28T11:02:07Z"
-  },
-  {
-    "titlu": "Totul despre hard disk-ul SATA: performanță și durabilitate",
-    "rezumat": "Un ghid util despre tehnologia hard disk-urilor SATA, viteza efectivă a acestora în comparație cu SSD-urile și durata medie de viață în utilizarea de zi cu zi.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/componente-pc/ce-este-un-hard-disk-sata-si-care-este-durata-sa-de-viata-19292097",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/unitate-stocare-ssd-nvme-m2-hdd-sata-cd-optic-scaled.jpg",
-    "data": "2026-12-28T11:02:07Z"
-  },
-  {
-    "titlu": "Scandal politic pe tema prețului medicamentelor compensate",
-    "rezumat": "Fostul ministru al Sănătății Vlad Voiculescu îl critică dur pe actualul oficial din minister, Alexandru Rogobete. Acesta susține că deciziile recente vor duce la o scumpire a medicamentelor compensate începând cu 1 ianuarie.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/vlad-voiculescu-fost-ministru-al-sanatatii-il-acuza-pe-actualul-ministru-rogobete-ca-a-scumpit-medicamentele-21100810",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/https___www-gandul-ro_wp-content_uploads_2026_07_https___www-gandul-ro_wp-content_uploads_2026_07_befunky-collage-7-1-1280x723-1.webp",
     "data": "2026-12-28T11:02:07Z"
   }
 ]
