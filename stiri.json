@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Impactul inteligenței artificiale fizice în producția industrială modernă",
+    "rezumat": "Integrarea roboților controlați de inteligența artificială în fabrici schimbă radical procesele de producție. Un studiu de caz recent arată eficiența acestor tehnologii după utilizarea lor la fabricarea a zeci de mii de autovehicule.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/ai-fizic-in-fabrici-ce-se-schimba-atunci-cand-algoritmul-controleaza-roboti-nu-doar-documente",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/inteligenta-artificiala-roboti-industriali.jpg",
+    "data": "2026-12-29T04:12:20Z"
+  },
+  {
+    "titlu": "Avertismentul ambasadelor americane privind protestele internaționale",
+    "rezumat": "Misiunile diplomatice ale Statelor Unite au emis alerte pentru cetățenii americani aflați în străinătate. Sunt vizate posibile manifestații și evenimente cu potențial de risc în mai multe state.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/ambasadele-sua-avertizeaza-cetatenii-americani-privind-proteste-in-mai-multe-tari",
+    "imagine": "https://www.ziarulnational.md/getimages/960x1200x2/large/6b3324e9b2ac3_alerta-ambasada-sua-havana.webp",
+    "data": "2026-12-29T04:12:20Z"
+  },
+  {
+    "titlu": "CCR se pronunță marți asupra sesizării AUR privind bugetul",
+    "rezumat": "Curtea Constituțională va decide marți în legătură cu contestația depusă de AUR împotriva Legii bugetului de stat. Formațiunea susține că asumarea răspunderii de către Guvern a limitat rolul Parlamentului.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/curtea-constitutionala-asteptata-pronunte-marti-privire-sesizarea-aur-vizand-legea-bugetului-stat-2027-aur-guvernul-psd-luca-niculescu-incalcat-atributiile-parlamentului-angajarea-raspunderii-asupra-1922400029002026120623097363",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23097363/2/ccr.jpg?width=640",
+    "data": "2026-12-29T04:12:20Z"
+  },
+  {
+    "titlu": "Autoritatea financiară din Marea Britanie avertizează asupra agenților AI",
+    "rezumat": "Instituția le recomandă consumatorilor să nu dezvăluie datele bancare unor sisteme de inteligență artificială. Totodată, companiile de tehnologie riscă sancțiuni dacă oferă servicii financiare prin intermediul agenților virtuali.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-10-27T223201Z_640453412_RC2MKHA6HFO3_RTRMADP_3_OPENAI-RESULTS-1798511154.jpg?resize=1920%2C1440",
+    "data": "2026-12-29T04:12:20Z"
+  },
+  {
     "titlu": "Anthropic a detaliat colectarea datelor în timpul testului controversat",
     "rezumat": "Compania a explicat că testul a vizat mai puțin de 10% dintre conturile Claude, inclusiv utilizatorii de aplicații mobile. În cadrul acestuia au fost colectate date pentru identificarea dispozitivelor.",
     "sursa": "Business Insider",
@@ -6261,42 +6297,6 @@
     "regiune": "MD",
     "link": "https://www.jurnal.md/ro/news/287687d84c40082f/ministrul-mediului-indeamna-primaria-chisinau-sa-renunte-la-artificii-calitatea-aerului-in-oras-nu-este-cea-mai-inalta.html",
     "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261228121244/537c8e9b-8e11-4621-9287-94889670fa00.jpg",
-    "data": "2026-12-28T11:02:07Z"
-  },
-  {
-    "titlu": "Șeful IGP respinge acuzațiile privind protecția acordată call-centrelor",
-    "rezumat": "Șeful Inspectoratului General al Poliției, Viorel Cernăuțeanu, califică drept „bârfe” ale aplicației Telegram acuzațiile că oamenii legii ar proteja escrocheriile telefonice. Acesta a invitat orice persoană care deține dovezi să le prezinte procurorilor sau FBI-ului.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/7866c056390d18fa/video-barfele-telegramului-seful-igp-respinge-acuzatiile-ca-politia-ar-proteja-call-centrele-daca-cineva-detine-informatii-sa-le-comunice-procurorilor-sau-fbi-ului.html",
-    "imagine": "https://media.unimedia.info/unimedia/20260615210616/12bf282a8634478587ff812d5aad188a6d399837a40b8eb25d54ab1e1cea038c.png",
-    "data": "2026-12-28T11:02:07Z"
-  },
-  {
-    "titlu": "Moscova amenință România și Polonia din cauza scutului radar antirachetă",
-    "rezumat": "Serviciul de Informații Externe al Rusiei avertizează că teritoriul României și cel al Poloniei ar putea deveni ținte prioritare. Amenințarea vine pe fondul discuțiilor privind amplasarea unor radare germano-israeliene în cele două țări.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/externe/rusia-ameninta-romania-si-polonia-pe-care-le-acuza-de-implicare-in-razboiul-din-ucraina-primele-lovituri-vor-viza-teritoriile-polonez-si-romanesc-23866490",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/09/8069775-hepta_mediafax_foto-zuma_press_hepta-scaled.jpg",
-    "data": "2026-12-28T11:02:07Z"
-  },
-  {
-    "titlu": "PPC preia integral proiectele energetice dezvoltate cu METLEN",
-    "rezumat": "Grupul PPC își actualizează înțelegerea cu METLEN și preia participația partenerului său în mai multe proiecte de stocare a energiei. Este vizată o capacitate totală de 2.000 MWh în România, Bulgaria și Italia.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/ppc-preia-integral-proiectele-de-stocare-a-energiei-pe-care-voia-sa-le-dezvolte-50-50-cu-metlen-in-romania-bulgaria-si-italia_1008632.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/baterii-ppc-2.jpg",
-    "data": "2026-12-28T11:02:07Z"
-  },
-  {
-    "titlu": "Suspectul care a lovit doi pietoni, reținut după o crimă în Capitală",
-    "rezumat": "Un tânăr de 25 de ani a fost prins de polițiști în Capitală după o serie de incidente violente. Pe lângă accidentul în care a rănit doi pietoni, acesta este bănuit că a ucis o femeie într-un bloc din Sectorul 4.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/soferul-care-a-spulberat-doi-pietoni-s-a-ascuns-intr-un-bloc-unde-ar-fi-ucis-o-femeie-si-ranit-alta-barbatul-a-fost-retinut.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/28/104011/crima-bucuresti.jpeg?fm=jpg&q=80&fit=crop&crop=755%2C425%2C13%2C0&watermark=og&w=1280",
     "data": "2026-12-28T11:02:07Z"
   }
 ]
