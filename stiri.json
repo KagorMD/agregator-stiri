@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "O nouă aplicație facilitează programarea apelurilor telefonice",
+    "rezumat": "Aplicația Catch își propune să îmbunătățească modul în care comunicăm. Aceasta le arată apropiaților când ești disponibil pentru un apel, simplificând reconectarea.",
+    "sursa": "The Verge",
+    "regiune": "INT",
+    "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+    "data": "2026-12-29T14:02:28Z"
+  },
+  {
+    "titlu": "Socialiștii cer audierea ministrului Agriculturii privind noile reguli de import",
+    "rezumat": "Deputații PSRM solicită explicații în parlament după anunțul că, din 2027, alimentele vor putea fi importate doar de la companii autorizate de UE. Opoziția avertizează că măsura ar putea limita aprovizionarea din țări precum Rusia sau Belarus.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/1ab054b8b4d208ab/video-cine-va-suporta-costurile-din-nou-cetatenii-tirdea-cere-audierea-lui-osmochescu-privind-noile-reguli-pentru-alimentele-din-magazine-pas-contra.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261229151256/aa591e8a954d3ed0e4ae73cef3175fc95245879c22d9ae78d8a41f5eb1103fa8.jpg",
+    "data": "2026-12-29T14:02:28Z"
+  },
+  {
+    "titlu": "Patru militari uciși într-o avalanșă în Kashmir",
+    "rezumat": "Armata indiană a confirmat decesul a patru soldați surprinși de o avalanșă în districtul Kupwara. Aceștia se aflau în misiune operațională când s-a produs tragedia.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26361327739455-1798534491.jpg?resize=1920%2C1440",
+    "data": "2026-12-29T14:02:28Z"
+  },
+  {
+    "titlu": "Cele mai importante evoluții din domeniul inteligenței artificiale",
+    "rezumat": "Anul acesta a fost marcat de progrese tehnologice rapide în inteligența artificială. Totodată, specialiștii au atras atenția asupra riscurilor imediate generate de această expansiune.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/top-ai-news-2026",
+    "imagine": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-gift-box-containing-a-trojan-horse-with-the-word-ai-on-it.jpg?id=68963416&width=1200&height=600&coordinates=0%2C276%2C0%2C349",
+    "data": "2026-12-29T14:02:28Z"
+  },
+  {
+    "titlu": "Android 18 va permite blocarea apelurilor după prefix",
+    "rezumat": "Google dezvoltă o nouă funcție pentru viitorul sistem de operare Android. Aceasta le va permite utilizatorilor să blocheze automat toate apelurile provenite de la un anumit prefix.",
+    "sursa": "Zona IT",
+    "regiune": "RO",
+    "link": "https://zonait.ro/android-18-blocare-apeluri-dupa-prefix",
+    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/07.25_Android_SpamCall.gif",
+    "data": "2026-12-29T14:02:28Z"
+  },
+  {
+    "titlu": "Funcții secrete testate de Apple pentru ecranul principal din iOS",
+    "rezumat": "Inginerii Apple au experimentat o serie de îmbunătățiri majore pentru ecranul principal înaintea lansării oficiale. Unele dintre aceste opțiuni inovatoare au fost însă abandonate pe parcurs.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/software/video-functiile-ascunse-din-home-screen-ul-ios-27-pe-care-apple-a-ales-sa-nu-le-lanseze-19292152",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/ios-27-home-screen-unreleased.jpg",
+    "data": "2026-12-29T14:02:28Z"
+  },
+  {
+    "titlu": "Astronauții fac a treia ieșire în spațiu pentru reparații la ISS",
+    "rezumat": "Echipajul Stației Spațiale Internaționale execută o nouă ieșire în spațiu pentru a remedia o pompă defectă. Sistemul de răcire a suferit o avanie care a necesitat intervenții urgente.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/17/71/1200x675_cmsv2_d68c2796-b4ef-53cf-920e-6b99fbc58d05-10051771.jpg",
+    "data": "2026-12-29T14:02:28Z"
+  },
+  {
+    "titlu": "MApN avertizează asupra riscurilor din regiunea Mării Negre",
+    "rezumat": "Ministerul Apărării semnalează o intensificare a activităților militare în Marea Neagră. Situația generează riscuri suplimentare pentru securitatea spațiului aerian național, iar armata monitorizează permanent evoluțiile.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/ministerul-apararii-se-constata-o-intensificare-a-actiunilor-militare-in-regiunea-marii-negre-genereaza-riscuri-suplimentare-la-adresa-securitatii-spatiului-aerian-national-1922404429002026121523099047",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23099047/1/252007526-245536594278139-872377760804948511-n.jpg?width=640",
+    "data": "2026-12-29T14:02:28Z"
+  },
+  {
+    "titlu": "Prima centrală nucleară din Turcia se pregătească de pornire",
+    "rezumat": "Compania rusă Rosatom a început alimentarea cu combustibil a primului reactor de la centrala Akkuyu. Primele livrări de energie electrică în rețeaua națională sunt așteptate în primăvara anului 2027.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/prima-centrala-nucleara-a-turciei-construita-de-rusi-se-apropie-de-pornire-dupa-ani-de-intarzieri",
+    "imagine": "https://bani.md/wp-content/uploads/2026/12/8079301-hepta_mediafax_foto-abacapress_hepta-1200x809-1.webp",
+    "data": "2026-12-29T14:02:28Z"
+  },
+  {
+    "titlu": "Un copil de 11 ani, noul lider spiritual al Mongoliei",
+    "rezumat": "Un băiat de 11 ani a fost recunoscut drept a zecea reîncarnare a unei importante figure spirituale mongole. Numirea riscă să amplifice tensiunile diplomatice cu Beijingul, care a avertizat împotriva imixtiunilor externe.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/mapamond/un-copil-de-11-ani-recunoscut-drept-noul-lider-spiritual-al-mongoliei-beijingul-avertizeaza-impotriva-interferentelor-externe-4098937",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI5JTJGMzE0ODc3NF8zMTQ4/Nzc0X3Byb2ZpbWVkaWEtMTE2Mjc2NzY5/NS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1kMzc0M2NkZWM5NDlkNTY1OGJjOWU0ZWM2ZjUwODVjYg==.thumb.jpg",
+    "data": "2026-12-29T14:02:28Z"
+  },
+  {
+    "titlu": "Energia regenerabilă devansează industria cărbunelui în SUA",
+    "rezumat": "În ciuda eforturilor administrației de la Washington de a revigora sectorul minier, datele din piață arată contrariul. Sursele regenerabile de energie continuă să câștige teren în fața cărbunelui.",
+    "sursa": "Știință & Tehnică",
+    "regiune": "RO",
+    "link": "https://stiintasitehnica.com/eforturile-de-sustinere-a-carbunelui-esueaza-in-fata-energiei-regenerabile",
+    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648-1.jpg",
+    "data": "2026-12-29T14:02:28Z"
+  },
+  {
     "titlu": "Putin a prezentat scuze rare unui stat membru NATO",
     "rezumat": "Vladimir Putin a făcut un gest neobișnuit și a recunoscut public incidentul cu o rachetă doborâtă. Analiștii încearcă să afle ce motivație se ascunde în spatele acestei decizii.",
     "sursa": "Observator News",
@@ -6199,104 +6298,5 @@
     "link": "https://spotmedia.ro/stiri/opinii-si-analize/alegerile-si-confruntarile-politice-care-pot-zgudui-pietele-financiare-in-2027-sase-tari-de-urmarit",
     "imagine": "https://spotmedia.ro/wp-content/uploads/2026/02/steag-UE-SUA-hepta_8659492-scaled.jpg",
     "data": "2026-12-28T21:22:33Z"
-  },
-  {
-    "titlu": "Newsletter zilnic dedicat transformărilor din sistemul medical european",
-    "rezumat": "Publicația oferă zilnic analize și prognoze economice și strategice pentru profesioniștii din domeniul Sănătății. Înscrierile sunt deschise pentru edițiile matinale.",
-    "sursa": "Politico Europe",
-    "regiune": "INT",
-    "link": "https://www.politico.eu/politico-pro-gesundheit-newsletter-trial",
-    "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2025/10/21/Health-Care-FA.png",
-    "data": "2026-12-28T21:22:33Z"
-  },
-  {
-    "titlu": "Actorul Andrew Garfield își invită fanii la proiecția filmului despre OpenAI",
-    "rezumat": "Interpretul lui Sam Altman din lungmetrajul „Artificial” a chemat angajații companiei la o vizionare specială urmată de o dezbatere.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/openai-artificial-movie-sam-altman-andrew-garfield-invites-employees-screening-2026-12",
-    "imagine": "https://i.insider.com/6b32c4be0d57e526fdfcf23f?width=1200&format=jpeg",
-    "data": "2026-12-28T21:22:33Z"
-  },
-  {
-    "titlu": "Guvernul a suplimentat bugetele a cinci ministere importante",
-    "rezumat": "Executivul a aprobat alocarea de fonduri suplimentare din rezerva bugetară pentru ministerele Dezvoltării, Mediului, Finanțelor, Externe și Fondurilor Europene.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/guvernul-a-suplimentat-bugetele-a-cinci-ministere-din-fondul-de-rezerva_1008890.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Guvernul-Romaniei.png",
-    "data": "2026-12-28T21:22:33Z"
-  },
-  {
-    "titlu": "Apariție efervescentă a lui Budescu și Tamaș la un turneu demonstrativ",
-    "rezumat": "Cei doisprezece foști fotbaliști au participat la Turneul Vedetelor din Brașov, unde au oferit replici amuzante despre o eventuală revenire pe teren.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/imi-arata-cantarul-inaltimea-budescu-si-tamas-show-in-fata-jurnalistilor-4684771",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyOCUyRjMxNDc2OTFfMzE0NzY5MV9D/YXB0dXJhLWRlLWVjcmFuLTIwMjYtMTIt/MjgtMjI1NjI2LnBuZyZ3PTEyMDAmaD02/MzAmemM9MSZoYXNoPTU2ODk4YTc0ZWE4MDZlMWI4NDEwZWQwMGE0ZTk1MjNi.thumb.jpg",
-    "data": "2026-12-28T21:22:33Z"
-  },
-  {
-    "titlu": "Prognoză meteo: Vreme caldă în Republica Moldova la final de an",
-    "rezumat": "Meteorologii anunță o perioadă cu vreme blândă pentru sfârșitul lunii decembrie și începutul lui ianuarie. Cetățenii au la dispoziție știri actualizate despre evenimentele politice, economice și sociale.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/vreme-blanda-de-iarna-in-republica-moldova-29-decembrie4-ianuarie",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b32c21a2aaa6_ComfyUIu770.webp",
-    "data": "2026-12-28T21:12:15Z"
-  },
-  {
-    "titlu": "Eforturile administrației Trump de a salva industria cărbunelui eșuează",
-    "rezumat": "Producția de cărbune a scăzut cu peste 6% față de anul trecut. Între timp, sectorul energiei eoliene și solare continuă să se extindă.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481.jpg",
-    "data": "2026-12-28T21:12:15Z"
-  },
-  {
-    "titlu": "Studenți indieni de la Medicină au adus colindele la Inspectoratul pentru Migrație",
-    "rezumat": "Tinerii din India care studiază la Universitatea „Nicolae Testemițanu” au colindat angajații IGM. Aceștia au adus atmosfera sărbătorilor de iarnă în sediul instituției.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/studenti-din-india-au-colindat-la-inspectoratul-general-pentru-migratie",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/colindatori-studenti-indieni.png",
-    "data": "2026-12-28T21:12:15Z"
-  },
-  {
-    "titlu": "Dan Alexa exclude FCSB din lupta pentru titlul în SuperLiga",
-    "rezumat": "Antrenorul Dan Alexa a analizat situația din SuperLiga României. Acesta a făcut propriile pronosticuri privind principalele echipe favorite la câștigarea campionatului.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/dan-alexa-a-numit-principala-favorita-la-titlu-pe-fcsb-nu-o-vad.html",
-    "imagine": "https://www.sport.ro/img/2026/09/06/113428/dan-alexa.jpg?fm=jpg&q=80&fit=crop&crop=3985%2C2243%2C0%2C77&w=1280",
-    "data": "2026-12-28T21:12:15Z"
-  },
-  {
-    "titlu": "Bărbatul rănit grav în explozia din Suceava va fi transferat în Belgia",
-    "rezumat": "Victima exploziei din cartierul sucevean Burdujeni, care are arsuri pe 90% din corp, va fi dusă miercuri la un spital specializat. Transferul se va face către o unitate medicală din Belgia.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/suceava-barbatul-cu-arsuri-pe-90-din-suprafata-corpului-in-urma-exploziei-din-burdujeni-va-fi-transferat-la-un-centru-de-arsi-din-belgia-1922404828372026122223097146",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23097146/1/explozie-suceava-27-dec-26.jpg?width=640",
-    "data": "2026-12-28T21:12:15Z"
-  },
-  {
-    "titlu": "Ultimele noutăți și analize despre fondul de rezerva bugetară",
-    "rezumat": "Portalul de știri oferă informații de ultimă oră și transmisiuni live despre alocările din fondul de rezervă. Publicul poate urmări anchete și reportaje detaliate pe această temă.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/cautare/fondul-de-rezerva",
-    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
-    "data": "2026-12-28T21:12:15Z"
-  },
-  {
-    "titlu": "Companii americane care au în continuare permisiunea să afacerizeze în Cuba",
-    "rezumat": "Mai multe corporații din SUA pot derula în continuare operațiuni comerciale în Cuba. Această excepție persistă în ciuda embargoului comercial impus de Washington încă din 1962.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/major-us-companies-allowed-to-do-business-in-cuba-2026-12",
-    "imagine": "https://i.insider.com/6b32b2950d57e526fdfcf1c0?width=1200&format=jpeg",
-    "data": "2026-12-28T21:12:15Z"
   }
 ]
