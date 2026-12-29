@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Platformă online pentru recuperarea banilor pe rovinietă în România",
+    "rezumat": "O nouă aplicație le permite șoferilor din România să verifice și să solicite recuperarea sumelor aferente rovinietei. Serviciul este destinat celor care îndeplinesc anumite criterii specifice de eligibilitate.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/o-noua-aplicatie-pentru-soferii-din-romania-cine-isi-poate-recupera-banii-pe-rovinieta-si-cum-functioneaza-platforma",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Compania-Nationala-de-Administrare-a-Infrastructurii-Rutiere.jpg",
+    "data": "2026-12-29T20:22:15Z"
+  },
+  {
+    "titlu": "Zelenski avertizează Ucraina: Urmează zile și nopți critice",
+    "rezumat": "Președintele Volodimir Zelenski a avertizat populația cu privire la riscul unui atac masiv din partea Rusiei. Acesta a cerut cetățenilor să dea dovadă de vigilență și să respecte cu strictețe alertele de raid aerian.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/zelenski-avertizeaza-asupra-unui-nou-atac-masiv-al-rusiei-urmatoarele-nopti-si-zile-pot-fi-foarte-dificile",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/09/volodimir-zelenski-3-martie-imago-1.jpg",
+    "data": "2026-12-29T20:22:15Z"
+  },
+  {
+    "titlu": "România ar putea inaugura peste 120 km de autostradă în 2025",
+    "rezumat": "Anul viitor se anunță productiv pentru infrastructura rutieră, cu proiecte importante pe autostrăzile A0 și A8. Se estimează finalizarea a 120-160 de kilometri de drumuri de mare viteză.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/kilometri-de-autostrada-2027_1008109.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/a0-nord-final.png",
+    "data": "2026-12-29T20:22:15Z"
+  },
+  {
+    "titlu": "Alertă cu bombă pe Aeroportul Internațional din Chișinău",
+    "rezumat": "Aeroportul din Chișinău a fost evacuat în urma unei alerte de minare. Autoritățile au intervenit rapid pentru securizarea zonei și verificarea spațiilor.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/alerta-cu-bomba-la-aeroportul-international-eugen-dogadin-chisinau-pasagerii-si-personalul-au-fost-evacuati",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798575498493-gh3u9wmognr.jpg",
+    "data": "2026-12-29T20:22:15Z"
+  },
+  {
+    "titlu": "Accident grav în Constanța: O mașină de gunoi s-a răsturnat",
+    "rezumat": "Patru persoane, inclusiv doi copii, au fost rănite după ce o mașină de gunoi s-a răsturnat în Constanța. Șoferul implicat în accident se afla sub influența băuturilor alcoolice.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/accident-constanta-patru-persoane-ranite-masina-de-gunoi-rasturnata-sofer-alcool-21102003",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/accident-rutier-varianta-ovidiu-678x381-1.jpg",
+    "data": "2026-12-29T20:22:15Z"
+  },
+  {
+    "titlu": "Republica Moldova, pe drumul spre aderarea rapidă la Uniunea Europeană",
+    "rezumat": "Republica Moldova a înregistrat progrese semnificative în negocierile cu UE, deschizând toate pachetele de aderare. Comisia Europeană a stabilit un calendar ambițios pentru finalizarea procesului până în anul 2027.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93819/corespondenta-dan-alexe--r-moldova-si-ue-2026-anul-usilor-deschise-2027-anul-capitolelor-inchise-",
+    "imagine": "https://storage.moldova1.md/images/f75d14da-5df7-4721-af69-7cf82a34b6d1.jpg",
+    "data": "2026-12-29T20:22:15Z"
+  },
+  {
+    "titlu": "Un băiat de 11 ani a fost înscăunat lider spiritual în Mongolia",
+    "rezumat": "Învestirea noului lider spiritual al budismului mongol a avut loc în cadrul unei ceremonii istorice. Decizia ar putea genera tensiuni diplomatice cu autoritățile de la Beijing.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/un-baiat-de-11-ani-devine-liderul-spiritual-al-budismului-mongol-cu-riscul-de-a-infuria-beijingul-1922401529462026122223100143",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23100143/1/jetsun-dhampa-khutughtu-afp.jpg?width=640",
+    "data": "2026-12-29T20:22:15Z"
+  },
+  {
     "titlu": "Critici dure lansate de liderul liberal la adresa PSD",
     "rezumat": "Președintele PNL l-a criticat dur pe reprezentantul PSD, acuzând actuala guvernare că risipește fondurile economisite de cetățeni pe criterii clientelare. Liderul liberal susține că deciziile luate afectează grav echilibrul bugetar.",
     "sursa": "Digi24",
@@ -69,15 +132,6 @@
     "regiune": "INT",
     "link": "https://www.euronews.com/2026/12/29/dutch-shoppers-cross-german-border-to-buy-fireworks-despite-nationwide-ban",
     "imagine": "https://images.euronews.com/articles/stories/10/05/20/45/1200x675_cmsv2_e38a9ea2-42c4-57d6-89d7-3749cd5a9f9e-10052045.jpg",
-    "data": "2026-12-29T20:12:35Z"
-  },
-  {
-    "titlu": "Maia Sandu explică măsurile de reducere a cheltuielilor la Președinție",
-    "rezumat": "Șefa statului a precizat că instituția prezidențială și-a redus personalul încă de la începutul mandatului pentru a diminua costurile. Declarația vine în contextul recomandărilor de prudență financiară pentru perioada următoare.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/noi-am-strans-cureaua-maia-sandu-despre-economiile-de-la-presedintie",
-    "imagine": "https://realitatea.md/wp-content/uploads/2025/02/Presedintie.jpg",
     "data": "2026-12-29T20:12:35Z"
   },
   {
@@ -6243,60 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.gandul.ro/actualitate/lia-olguta-vasilescu-atac-la-parlamentarii-usr-si-pnl-dupa-ce-legea-privind-eximbank-s-a-impotmolit-in-legislativ-cata-minte-aveti-ca-sa-spuneti-ca-e-devalizat-statul-21101461",
     "imagine": "https://www.gandul.ro/wp-content/uploads/2020/11/7584777-Mediafax_Foto-Eduard_Vinatoru-scaled.jpg",
-    "data": "2026-12-29T09:52:17Z"
-  },
-  {
-    "titlu": "Avertisment privind riscul divulgarii datelor bancare către inteligența artificială",
-    "rezumat": "Autoritățile emit un avertisment ferm pentru utilizatori. Aceștia sunt sfătuiți să nu ofere niciodată parole sau date de acces bancar agenților de inteligență artificială.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/inteligenta-artificiala/avertisment-nu-oferiti-agentilor-de-inteligenta-artificiala-parolele-si-datele-de-acces-la-conturile-bancare-19292128",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2017/05/16267628/1-online-banking.jpg",
-    "data": "2026-12-29T09:52:17Z"
-  },
-  {
-    "titlu": "Maia Sandu se menține pe primul loc în topul încrederii politice",
-    "rezumat": "Președintele Republicii Moldova rămâne politicianul cu cel mai ridicat nivel de încredere din partea cetățenilor. Datele apar într-un sondaj recent realizat de compania iData.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/sondaj-maia-sandu-politicianul-in-care-moldovenii-au-cea-mai-mare-incredere",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798537224441-i78y3a32xa8.jpg",
-    "data": "2026-12-29T09:52:17Z"
-  },
-  {
-    "titlu": "Tineri reținuți după ce au vandalizat sculptura „Micul Prinț” din Chișinău",
-    "rezumat": "Poliția i-a identificat și reținut pe cei doi tineri de 18 ani bănuiți că au deteriorat sculptura din Parcul Valea Morilor. Incidentul a avut loc pe timpul nopții, cei doi părăsind imediat locul faptei.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/persoanele-care-au-vandalizat-sculptura-micul-print-identificate-de-politie-un-tanar-a-fost-retinut",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/micul-print-vandalizat.jpg",
-    "data": "2026-12-29T09:52:17Z"
-  },
-  {
-    "titlu": "Impactul negativ al canalului Bâstroe asupra Deltei Dunării",
-    "rezumat": "Lucrările pe Canalul Bâstroe afectează grav ecosistemul din Delta Dunării. Situația subliniază consecințele ecologice cu care se confruntă România în contextul regional actual.",
-    "sursa": "Green Report",
-    "regiune": "RO",
-    "link": "https://green-report.ro/65-metri-care-sufoca-delta-dunarii-cum-plateste-romania-pretul-razboiului-din-ucraina",
-    "imagine": "https://green-report.ro/wp-content/uploads/2015/06/DSC2776b.jpg",
-    "data": "2026-12-29T09:52:17Z"
-  },
-  {
-    "titlu": "Robert Fico cere discuții directe între Rusia și Uniunea Europeană",
-    "rezumat": "Premierul slovac i-a solicitat președintelui rus organizarea unor negocieri imediate privind situația din Ucraina. Fico insistă asupra implicării directe a Uniunii Europene în acest dialog.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/fico-ia-cerut-lui-putin-discutii-imediate-intre-rusia-si-ue-despre-ucraina",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x740x2/large/6b33793aa2c72_fico-putin-kremlin.webp",
-    "data": "2026-12-29T09:52:17Z"
-  },
-  {
-    "titlu": "Lecții gratuite de pregătire pentru bacalaureat destinate elevilor din Chișinău",
-    "rezumat": "Elevii din clasa a XII-a din capitală se pot înscrie la cursuri gratuite de recapitulare pentru examene. Meditațiile organizate de autorități vor începe pe 16 ianuarie și vor dura până la sfârșitul lunii aprilie.",
-    "sursa": "Diez.md",
-    "regiune": "MD",
-    "link": "https://diez.md/2026/12/29/sustii-bacalaureatul-in-acest-an-scolar-si-inveti-la-chisinau-cum-te-poti-inscrie-la-lectii-gratuite-de-pregatire-pentru-examene",
-    "imagine": "https://diez.md/wp-content/uploads/2026/02/BAC.jpg",
     "data": "2026-12-29T09:52:17Z"
   }
 ]
