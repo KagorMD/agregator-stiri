@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Harry Kane ar urma să câștige Balonul de Aur în 2026",
+    "rezumat": "Ediția din 2026 a prestigioasei distincții Balonul de Aur a fost câștigată de fotbalistul Harry Kane. Specialiștii prognozau de mult timp succesul atacantului englez.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/spania/ce-nebunie-el-e-noul-balon-de-aur-nu-va-mai-dura-mult-si-il-va-castiga.html",
+    "imagine": "https://www.sport.ro/img/2025/06/13/061453/balonul-de-aur-2023-gala-de-la-paris-incepe-la-21-45-leo-messi-asteptat-sa-cucereasca-al-optulea-trofeu-1.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C562%2C0%2C0&w=1280",
+    "data": "2026-12-29T18:42:34Z"
+  },
+  {
+    "titlu": "Maia Sandu: Nu am regretat nicio secundă că am devenit președinte",
+    "rezumat": "Șefa statului a declarat în cadrul unei emisiuni că nu a regretat niciodată că a preluat conducerea Republicii Moldova. Ea a menționat doar că și-ar fi dorit ca mandatul său să fie mai puțin complicat.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/e0a36e339ce56af1/nu-maia-sandu-nu-a-regretat-vreodata-ca-a-devenit-presedinta-republicii-moldova.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261229201220/dc7a9efc1cdfccda01b9292624f0e33e10b5d97abfd5b3dc142688b18bf53920.png",
+    "data": "2026-12-29T18:42:34Z"
+  },
+  {
+    "titlu": "Secretarul general al ONU condamnă atacul SUA asupra Cubei",
+    "rezumat": "Liderul ONU a declarat că intervenția militară americană în Cuba a încălcat dreptul internațional. Deși operațiunea a fost scurtă, tensiunile diplomatice abia au început.",
+    "sursa": "Channel 4 News",
+    "regiune": "INT",
+    "link": "https://www.channel4.com/news/strikes-on-cuba-violated-international-law-un-secretary-general-condemns-us-attack",
+    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/AP26363577338570-1.jpg",
+    "data": "2026-12-29T18:42:34Z"
+  },
+  {
+    "titlu": "Italia va prelungi ajutorul pentru Ucraina, dar oprește livrarea de arme noi",
+    "rezumat": "Guvernul italian a aprobat cadrul legal pentru continuarea sprijinului acordat Ucrainei până în 2027. Totodată, Executivul s-a angajat să nu mai trimită echipamente militare noi până la finalul actualei legislaturi.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/motivul-pentru-care-italia-intrerupe-ajutorul-militar-pentru-ucraina",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798569044455-s7gzsp437aj.jpg",
+    "data": "2026-12-29T18:42:34Z"
+  },
+  {
+    "titlu": "Noi reglementări adoptate pentru transportul combinat de mărfuri",
+    "rezumat": "Parlamentul a aprobat un nouset de reguli destinate sectorului de transport combinat de marfă. Măsurile vin în sprijinul optimizării activităților economice și logistice din țară.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/parlamentul-aproba-noi-reguli-pentru-transportul-combinat-de-marfuri",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x801x2/large/6b33e895a48a6_6b33da43561bf_parlament.webp",
+    "data": "2026-12-29T18:42:34Z"
+  },
+  {
+    "titlu": "ANRE obligă furnizorii de energie să ofere clienților variante mai ieftine",
+    "rezumat": "Furnizorii de energie electrică sunt obligați să informeze trimestrial consumatorii din serviciul universal despre ofertele avantajoase disponibile. Măsura are rolul de a-i ajuta pe cetățeni să își reducă facturile.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/anre-furnizori-energie-electrica-oferte-facturi-serviciul-universal-21101964",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/factura.jpg",
+    "data": "2026-12-29T18:42:34Z"
+  },
+  {
+    "titlu": "Tensiuni politice legate de negocierile PSD-AUR pentru șefia comisiilor",
+    "rezumat": "Partidele din opoziție acuză PSD că face înțelegeri subterane cu formațiunea AUR pentru împărțirea conducerii comisiilor parlamentare. Un ministru PSD a subliniat că negocierile țin de atribuțiile liderilor de grup.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/ministrul-ghigiu-despre-intelegerile-psd-aur-pentru-sefiile-comisiilor-banuiesc-ca-se-fac-si-negocieri-e-sarcina-liderilor-de-grup-4099367",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI5JTJGMzE0OTE4Ml8zMTQ5/MTgyX3ZvdC1jYW1lcmEtZGVwdXRhdGls/b3ItaW5xdWFtLWdlb3JnZS1jYWxpbi5q/cGcmdz0xMjAwJmg9NjMwJnpjPTEmaGFz/aD1iM2RjYzgyMGZkODNjMTAxYjJhZGNmYzY1MDkyMGVkZQ==.thumb.jpg",
+    "data": "2026-12-29T18:42:34Z"
+  },
+  {
+    "titlu": "China a achiziționat peste 700.000 de tone de soia din SUA",
+    "rezumat": "Beijingul a cumpărat 11 transporturi de soia americană, livrările fiind programate pentru perioada ianuarie-aprilie. Această achiziție ajută China să își îndeplinească angajamentul asumat privind importurile.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/china-us-soybeans-purchase-ai-chip-bill-122926",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/harvested-soybeans-122926.jpg",
+    "data": "2026-12-29T18:42:34Z"
+  },
+  {
+    "titlu": "Tradiții spectaculoase la Festivalul Urșilor din Comănești",
+    "rezumat": "Orașul Comănești din județul Bacău găzduiește celebra Paradă a Urșilor, un festival de datini de iarnă. Evenimentul reunește cete din mai multe zone ale Moldovei, care etalează costume tradiționale grele și obiceiuri străvechi.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93808/festival-cu-blanuri-care-cantaresc-pana-la-50-de-kilograme-parada-ursilor-spectacolul-traditiilor-de-iarna-din-romania",
+    "imagine": "https://storage.moldova1.md/images/0579c0e7-8fe9-41e1-8c6c-2d0e6ad79fb0.jpg",
+    "data": "2026-12-29T18:42:34Z"
+  },
+  {
+    "titlu": "Scumpirea gazelor, considerată principala problemă a românilor din Republica Moldova în 2026",
+    "rezumat": "Un sondaj recent arată că majorarea prețurilor la gaze a avut cel mai puternic Impact asupra cetățenilor în anul 2026. Pe locul al doilea în topul preocupărilor s-a situat deschiderea negocierilor de aderare la Uniunea Europeană.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/sondaj-scumpirea-gazelor-a-avut-cel-mai-mare-impact-asupra-cetatenilor-in-2026",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/03/gaze-naturale.jpg",
+    "data": "2026-12-29T18:42:34Z"
+  },
+  {
+    "titlu": "Franța menține nivelul de alertă maximă până la alegerile prezidențiale",
+    "rezumat": "Guvernul francez a decis să prelungească măsurile de securitate și alertă Vigipirate până la scrutinul prezidențial din 2027. Autoritățile rămân extrem de vigilențe și în fața riscului unor interferențe externe.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/guvernul-francez-mentine-nivelurile-actuale-ale-alertei-vigipirate-si-ale-apararii-si-securitatii-frantei-pana-la-alegerile-prezidentiale-din-2027-1922401629012026122023099805",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23099805/1/vigipirate-pdsn-afp.jpg?width=640",
+    "data": "2026-12-29T18:42:34Z"
+  },
+  {
     "titlu": "Plan roșu de intervenție activat în Bacău după un accident rutier",
     "rezumat": "Un microbuz și un autoturism au fost implicate într-un accident grav în comuna Traian. Autoritățile au activat planul roșu de intervenție, o persoană fiind încarcerată.",
     "sursa": "Digi24",
@@ -6199,104 +6298,5 @@
     "link": "https://deschide.md/ue-ofera-sprijin-republicii-moldova-pentru-evaluarea-impactului-atacului-cibernetic-din-octombrie",
     "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798532850009-hyysudfqrs.png",
     "data": "2026-12-29T08:42:07Z"
-  },
-  {
-    "titlu": "Avertismentul autorităților privind efectul artificiilor asupra animalelor",
-    "rezumat": "Agenția Națională pentru Siguranța Alimentelor avertizează că zgomotul puternic al petardelor provoacă panică gravă rândul animalelor. Speriate, acestea pot fugi de acasă sau se pot răni în timpul sărbătorilor.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/artificiile-de-sarbatori-pot-avea-urmari-grave-pentru-animale-avertismentul-specialistilor",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/animale.jpeg",
-    "data": "2026-12-29T08:42:07Z"
-  },
-  {
-    "titlu": "Povestea colindului ucrainean devenit simbol global al rezistenței",
-    "rezumat": "Cunoscut internațional ca un colind tradițional de Crăciun, „Carol of the Bells” își are originile în Ucraina. Dincolo de faima sa de la Hollywood, piesa reprezintă un mesaj de alinare și un simbol al rezistenței culturale.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/29/shchedryk-carol-of-the-bells-ukraine-christmas",
-    "imagine": "https://images.euronews.com/articles/stories/08/92/71/76/1200x675_cmsv2_d467f7b0-a298-5b80-937e-0830c7359f2d-8927176.jpg",
-    "data": "2026-12-29T08:42:07Z"
-  },
-  {
-    "titlu": "Studiu CNC: Interesul cetățenilor Republicii Moldova pentru filmele locale",
-    "rezumat": "Un sondaj realizat de Centrul Național al Cinematografiei arată că peste jumătate dintre adulții moldoveni au vizionat cel puțin un film autohton în ultimul an. De asemenea, o mare parte dintre respondenți pot numi spontan producții naționale.",
-    "sursa": "Diez.md",
-    "regiune": "MD",
-    "link": "https://diez.md/2026/12/29/studiu-cat-de-interesati-sunt-moldovenii-de-filmele-autohtone",
-    "imagine": "https://diez.md/wp-content/uploads/2026/12/Badanta_film_070926_2-1536x654-1.jpg",
-    "data": "2026-12-29T08:42:07Z"
-  },
-  {
-    "titlu": "Unde sunt cele mai ridicate costuri pentru creditele ipotecare în Europa",
-    "rezumat": "O nouă criză energetică a determinat Banca Centrală Europeană să majoreze dobânzile în repetate rânduri. O analiză recentă arată cum au evoluat costurile actuale pentru creditele imobiliare în țările din zona euro.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/29/three-ecb-hikes-later-where-in-europe-do-mortgages-cost-the-most-now",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/10/15/1200x675_cmsv2_8691f516-44b0-5ff3-9289-961f7444f8d0-10051015.jpg",
-    "data": "2026-12-29T08:42:07Z"
-  },
-  {
-    "titlu": "Antrenor sportiv condamnat la închisoare pentru hărțuirea unei eleve",
-    "rezumat": "Un fost antrenor în vârstă de 47 de ani a primit o condamnare de trei ani de închisoare. Ancheta a fost pornită în urma sesizărilor depuse de părinții victimei.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/bb766b39f12918d9/antrenor-condamnat-la-trei-ani-de-inchisoare-pentru-hartuirea-sexuala-a-unei-eleve-politia-a-fost-sesizata-de-parinti.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261229091244/e26afc27-e15d-449a-befb-80eb080a8b52.jpg",
-    "data": "2026-12-29T08:32:26Z"
-  },
-  {
-    "titlu": "ASP atenționează asupra riscurilor generate de jocurile de noroc ilegale",
-    "rezumat": "Autoritățile atrag atenția asupra pericolelor implicate de activitățile neautorizate din acest sector. De asemenea, sunt aduse în discuție aspecte legate de taxa de viciu.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/asp-avertizeaza-asupra-riscurilor-jocurilor-de-noroc-neautorizate-si-a-taxei-de-viciu",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x394x2/large/6b336bd4d59f1_slide291226.webp",
-    "data": "2026-12-29T08:32:26Z"
-  },
-  {
-    "titlu": "Cum putem adapta rețetele tradiționale pentru o masă de sărbători sănătoasă",
-    "rezumat": "Bucatele tradiționale pot fi integrate într-un meniu festiv echilibrat dacă se fac mici schimbări de ingrediente. Specialiștii subliniază importanța modului de preparare și a cantităților consumate.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93720/bucatele-traditionale-pot-fi-si-sanatoase-ce-ingrediente-pot-fi-inlocuite-in-retetele-de-sarbatori",
-    "imagine": "https://storage.moldova1.md/images/0e92b5d1-5aff-4233-889d-37a0a138aadc.jpg",
-    "data": "2026-12-29T08:32:26Z"
-  },
-  {
-    "titlu": "Director moscovit din securitatea cibernetică, acuzat de trădare pentru Ucraina",
-    "rezumat": "Un specialist în securitate cibernetică din Moscova a fost reținut de FSB sub acuzația de înaltă trădare. Acesta ar fi furnizat informații sensibile despre armata rusă și serviciile secrete.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/un-director-al-unei-companii-de-securitate-cibernetica-din-moscova-a-ajuns-sa-fie-acuzat-de-inalta-tradare-in-favoarea-ucrainei",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798533080765-82swp37ibrs.jpg",
-    "data": "2026-12-29T08:32:26Z"
-  },
-  {
-    "titlu": "Bilanț tragic în Capitală: un tânăr a lovit pietoni și a înjunghiat două femei",
-    "rezumat": "Un tânăr de 25 de ani urmează să fie prezentat în fața instanței cu propunere de arestare preventivă. Una dintre victimele atacate într-un bloc din București și-a pierdut viața.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/marturia-tanarului-care-a-lovit-doua-femei-pe-2582441.html",
-    "imagine": "https://cdn.adh.reperio.news/image-2/24a315ff-cb4c-4c7a-9644-2ea9c62f2f4a/index.png?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0%252C1%252C0.908",
-    "data": "2026-12-29T08:32:26Z"
-  },
-  {
-    "titlu": "Nou comitet consultativ numit pentru Târgul de Carte de la Frankfurt 2028",
-    "rezumat": "Ministerul Culturii a numit cinci membri în noua echipă care va pregăti participarea României la eveniment. Decizia vine după desființarea fostului for la cererea actualului ministru.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/andrei-plesu-scriitoarea-ioana-parvulescu-si-regizorul-andrei-ujica-printre-membrii-noului-comitet-consultativ-pentru-participarea-romaniei-la-targul-de-carte-de-la-frankfurt-2028-dupa-ce-actuala-m",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/Colaj-membri-comitet.jpg",
-    "data": "2026-12-29T08:32:26Z"
-  },
-  {
-    "titlu": "Peste 200 de percheziții în țară în dosarul exploziei de la Șimand",
-    "rezumat": "Polițiștii efectuează descinderi în 40 de județe și în Capitală în cadrul anchetei deschise după deflagrație. Incidentul petrecut la începutul lunii decembrie s-a soldat cu un decedat și cinci răniți.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/perchezitii/explozie-simand-arad-un-mort-cinci-raniti-2056237",
-    "imagine": "https://s2.ziareromania.ro/?mmid=be03c56b231b8a33a9",
-    "data": "2026-12-29T08:32:26Z"
   }
 ]
