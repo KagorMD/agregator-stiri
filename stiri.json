@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Alertă cu bombă falsă la Aeroportul Chișinău",
+    "rezumat": "Amenințarea cu bombă primită la Aeroportul Internațional Chișinău s-a dovedit a fi falsă. Activitatea aerogării și accesul pasagerilor au revenit la normal în miezul nopții.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93818/alerta-cu-bomba-de-la-aeroportul-chisinau-a-fost-falsa-activitatea-a-fost-reluata-la-miezul-noptii",
+    "imagine": "https://storage.moldova1.md/images/fe865691-a482-4784-a4b1-dc8d05f4b4b7.jpg",
+    "data": "2026-12-29T22:32:07Z"
+  },
+  {
+    "titlu": "Kievul se teme că SUA mută atenția spre Cuba",
+    "rezumat": "Ministrul ucrainean de Externe, Andrii Sîbiga, avertizează că acțiunile SUA în Cuba ar putea reduce sprijinul internațional pentru Ucraina. Kievul speră în continuare ca diplomația să aducă rezultate.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/atacurile-americane-cuba-deturneaza-atentia-razboiul-ucraina-teme-andrii-sibiga-kievul-condamna-atacul-american-havana-dupa-diaz-canel-i-urat-succes-putin-invazia-spera-diplomatia-dea-roade-1922402830082026120023100445",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23100445/1/zaporojie-tw15.jpg?width=640",
+    "data": "2026-12-29T22:32:07Z"
+  },
+  {
     "titlu": "Alertă cu bombă la Aeroportul din Chișinău: Pasageri evacuați",
     "rezumat": "O alertă cu bombă a fost semnalată la Aeroportul Internațional „Eugen Doga” din Chișinău. Pasagerii și angajații au fost evacuați de urgență, iar înregistrările au fost suspendate.",
     "sursa": "Realitatea.md",
@@ -6279,24 +6297,6 @@
     "regiune": "MD",
     "link": "https://deschide.md/sondaj-scumpirea-gazelor-principala-schimbare-resimtita-de-cetateni-in-2026",
     "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798541157556-afyp3kk65mi.jpg",
-    "data": "2026-12-29T11:02:33Z"
-  },
-  {
-    "titlu": "Companiile europene renunță la modelele americane de inteligență artificială",
-    "rezumat": "Mai multe firme din Europa au mutat fluxurile de lucru legate de IA pe alte sisteme. Decizia vine ca o reacție la restricțiile impuse, care au scos în evidență riscurile dependenței de furnizorii americani.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/european-ai-firms-drop-american-models-mistral-2026-12",
-    "imagine": "https://i.insider.com/6b229930633baedd742518f4?width=1200&format=jpeg",
-    "data": "2026-12-29T11:02:33Z"
-  },
-  {
-    "titlu": "Fetiță de șapte ani găsită decedată în raionul Călărași",
-    "rezumat": "O minoră a fost descoperită fără viață într-o locuință din Călărași. O femeie în vârstă de 85 de ani, în a cărei casă se afla copila, a fost reținută de autorități sub suspiciunea de omor.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/jurnale-de-stiri/stirile-pro-tv-de-la-ora-13-00-cu-daniela-andreev-29-12-2026---2775243.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/29/1798541101-0d8448ff-eb18-4094-a947-44abebf89a67.webp",
     "data": "2026-12-29T11:02:33Z"
   }
 ]
