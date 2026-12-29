@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Salariile parlamentarilor americani: Cât câștigă membrii din Camera Reprezentanților și Senat",
+    "rezumat": "Congresul SUA nu și-a mai majorat remunerația din anul 2009. Următoarea legislatură își va prelua mandatul la începutul lunii ianuarie 2027.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/congress-members-salaries-pay-house-senate-2026-12",
+    "imagine": "https://i.insider.com/6b3298ca616bd8d572a467de?width=1200&format=jpeg",
+    "data": "2026-12-29T12:02:24Z"
+  },
+  {
+    "titlu": "Regula fermoarului în trafic, adoptată de Parlament prin modificarea Codului rutier",
+    "rezumat": "Șoferii vor fi obligați să circule alternativ când o bandă este blocată sau în intersecții aglomerate. Noua lege așteaptă promulgarea șefului statului.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/regula-fermoarului-adoptata-de-parlament-cum-2582532.html",
+    "imagine": "https://cdn.adh.reperio.news/image-f/f102c8e4-7559-4153-9f52-9efa7ec9cb4e/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-29T12:02:24Z"
+  },
+  {
+    "titlu": "Bilanțul producătorului de locomotive Softronic pentru anul 2026",
+    "rezumat": "Compania românească din Oltenia își prezintă rezultatele financiare și operaționale. Anul acesta a marcat o extindere importantă pe piața feroviară europeană.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/locomotive-electrice-softronic_1009025.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/locomotive4png.png",
+    "data": "2026-12-29T12:02:24Z"
+  },
+  {
+    "titlu": "Irina Vlah cere sprijin real pentru agricultori în cadrul unei vizite la Cimișlia",
+    "rezumat": "Lidera formațiunii „INIMA MOLDOVEI” susține că o economie națională puternică nu poate fi dezvoltată fără protejarea celor care muncesc pământul. Aceasta a subliniat importanța investițiilor în sectorul agricol.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/7479c38696ad186c/irina-vlah-la-cimislia-nu-putem-construi-o-economie-puternica-ruinandu-i-pe-cei-care-muncesc-pamantul.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261229131216/e3e33fcf2e59ded8c02f06ec4d577c01f3a4a11d50bfa5f79bcba3ab5865e044.jpg",
+    "data": "2026-12-29T12:02:24Z"
+  },
+  {
+    "titlu": "Poliția investește milioane în noul complex regional din Bălți",
+    "rezumat": "Inspectoratul General al Poliției a lansat o licitație pentru demolarea unor clădiri vechi. Terenul este destinat construirii viitorului sediu al Direcției regionale Nord.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/politia-se-extinde-pe-bani-grei-aproape-200-de-milioane-pentru-un-complex-la-balti-si-7-milioane-pentru-demolari",
+    "imagine": "https://bani.md/wp-content/uploads/2021/12/leu-1.jpg",
+    "data": "2026-12-29T12:02:24Z"
+  },
+  {
+    "titlu": "Nepotul lui Gigi Becali acuză UniCredit Bank de o fraudă financiară majoră",
+    "rezumat": "Lucian Becali susține că a fost prejudiciat grav după ce o fostă angajată a băncii a fost condamnată penal. El reclamă că instituția i-a închis conturile fără a-și recupera banii.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/economic/documente-exclusive-lucian-becali-nepotul-lui-gigi-becali-reclama-o-frauda-de-proportii-la-unicredit-bank-angajata-care-ii-administra-economiile-a-fost-condamnata-insa-el-nu-si-a-recuperat-banii-23866586",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/lucian-macheta.jpg",
+    "data": "2026-12-29T12:02:24Z"
+  },
+  {
+    "titlu": "Autorul atacurilor violente din București va fi supus unei expertize psihiatrice",
+    "rezumat": "Bărbatul care a agresat două cetățene nepaleze și a ucis o pensionară va fi evaluat medical. Suspectul le-a declarat anchetatorilor că se simțea în permanență urmărit.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/barbatul-care-a-lovit-doua-femei-si-a-omorat-o-pensionara-supus-expertizei-psihiatrice-se-simtea-permanent-urmarit",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/bucuresti-barbat-retinut.jpg",
+    "data": "2026-12-29T12:02:24Z"
+  },
+  {
+    "titlu": "Șoferul care a accidentat doi copii pe trecerea de pietoni din Strășeni, condamnat la închisoare",
+    "rezumat": "Instanța l-a condamnat pe Curban Cârlig la doi ani și patru luni de detenție. Totodată, acestuia i s-a anulat dreptul de a conduce autovehicule.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/790e4ca3a1e1b922/soferul-care-a-lovit-doi-copii-pe-o-trecere-de-pietoni-din-straseni-condamnat-la-doi-ani-si-patru-luni-de-inchisoare.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261229131252/586002c3-4b7e-4bb7-adbc-6c4b63e5ba36.png",
+    "data": "2026-12-29T12:02:24Z"
+  },
+  {
+    "titlu": "Raúl Castro ar fi cerut familiei sale să-l ucidă în caz de capturare de către SUA",
+    "rezumat": "Potrivit unor surse diplomatice citate de presă, fostul lider cubanez ar fi luat această măsură extremă de teamă unei invazii americane. Informația a fost publicată inițial de cotidianul britanic „The Telegraph”.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/fostul-presedinte-cubanez-ra-l-castro-ar-fi-ordonat-familiei-sale-sa-l-ucida-in-cazul-in-care-ar-fi-capturat-de-statele-unite-presa-1922404529152026121323098668",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23098668/2/raul-castro-telegraph.jpg?width=640",
+    "data": "2026-12-29T12:02:24Z"
+  },
+  {
+    "titlu": "Luptătorul Vasile Corcodel a obținut o victorie spectaculoasă la gala K1 din Yokohama",
+    "rezumat": "Sportivul în vârstă de 23 de ani, care reprezintă România, l-a învins prin knockout pe iranianul Mahmoud Sattari. Evenimentul sportiv a avut loc în Japonia.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93766/vasile-corcodel-a-obtinut-o-victorie-rasunatoare-la-gala-k1-world-max-de-la-yokohama",
+    "imagine": "https://storage.moldova1.md/images/3127a582-dcdf-430a-ba4a-a8f90f45b501.jpg",
+    "data": "2026-12-29T12:02:24Z"
+  },
+  {
+    "titlu": "Cele mai bune televizoare cu diagonala de 75 de inch testate de experți",
+    "rezumat": "Specialiștii au evaluat modele recente de la branduri de top precum Samsung, Sony, LG și TCL. Topul ajută cumpărătorii să aleagă varianta optimă în funcție de buget.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/home-and-office/home-entertainment/best-75-inch-tv",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/0d5e5815-2131-4689-93e9-c4a2176aa757.jpg",
+    "data": "2026-12-29T12:02:24Z"
+  },
+  {
+    "titlu": "Fostul lider cubanez Raul Castro se teme de o soartă similară cu cea a lui Maduro",
+    "rezumat": "Fostul președinte al Cubei ar fi luat măsuri drastice de precauție în fața riscului de a fi capturat. Temerile sale sunt legate de evenimentele politice recente din Venezuela.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/extern/raul-castro-iar-fi-cerut-familiei-sal-ucida-daca-sua-incearca-sal-captureze-se-teme-de-soarta-lui-maduro-677035.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F29%2F677035%2Fraul-castro-20-mai-2026-970cd3e0.jpg&w=1200&h=630&c=1",
+    "data": "2026-12-29T12:02:24Z"
+  },
+  {
     "titlu": "Modificări legislative privind calculul concediului anual în zile lucrătoare",
     "rezumat": "Parlamentul a aprobat reglementări noi referitoare la modul de calculare a concediului de odihnă anual. Schimbarea vizează trecerea la un sistem bazat exclusiv pe zile lucrătoare.",
     "sursa": "Ziarul Național",
@@ -6190,113 +6298,5 @@
     "link": "https://unimedia.info/ro/news/9e98eda29222bb9e/verifica-daca-vei-avea-lumina-maine-locuitori-din-capitala-si-zeci-de-localitati-afectati-de-intreruperi-adresele-vizate.html",
     "imagine": "https://media.unimedia.info/unimedia/20261228191228/b8631bfaf4dec73023c50aa649437c1b28826ba40deee723e8e502a548de1b8a.jpg",
     "data": "2026-12-28T18:22:41Z"
-  },
-  {
-    "titlu": "Poziția României după atacul SUA în Cuba: Apel la dialog și drept internațional",
-    "rezumat": "Ministrul de Externe, Dan Neculăescu, a declarat că România rămâne fidelă principiilor Cartei ONU și dreptului internațional. Oficialul român a subliniat că dialogul este esențial pentru prevenirea unei escaladări a conflictului.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/atac-sua-cuba-dan-neculaescu-romania-ramane-angajata-fata-dreptul-international-principiile-cartei-onu-consideram-acest-moment-dialogul-contribui-abordarea-tuturor-ingrijorarilor-prevenirea-unei-1922401828042026122023096586",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23096586/1/dan-neculaescu.jpg?width=640",
-    "data": "2026-12-28T18:22:41Z"
-  },
-  {
-    "titlu": "Statele Unite au utilizat avioane invizibile pentru un atac asupra Cubei",
-    "rezumat": "Armata americană a coordonat o operațiune aeriană împotriva Cubei, folosind avioane de vânătoare stealth, avioane cisternă și aparate de recunoaștere.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/how-us-bombed-cuba-stealth-jets-2026-12",
-    "imagine": "https://i.insider.com/6b328a580d57e526fdfcf092?width=1200&format=jpeg",
-    "data": "2026-12-28T18:12:13Z"
-  },
-  {
-    "titlu": "Sectorul 1 solicită teren pentru accesul la noua școală din Greenfield",
-    "rezumat": "Consiliul Local al Sectorului 1 a votat pentru preluarea unui teren de peste 7.000 mp de la Primăria Capitalei. Scopul este amenajarea unei străzi de acces necesare noii școli din cartierul Greenfield.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/consiliul-local-al-sectorului-1-va-transmite-catre-cgmb-o-solicitare-de-preluare-a-unui-teren-din-apropierea-greenfield-baneasa-pentru-amenjarea-strazii-de-acces-catre-noua-scoala-din-cartier_1008870.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Consiliul-Local-Sector-1.jpg",
-    "data": "2026-12-28T18:12:13Z"
-  },
-  {
-    "titlu": "O nouă formă de magnetism unidimensional descoperită de cercetători",
-    "rezumat": "Oamenii de știință au identificat o formă neobișnuită de magnetism cuantic în superoxidul de sodiu. La temperaturi extrem de scăzute, materialul adoptă o stare nonmagnetică, deoarece spinurile electronilor se cuplează.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/abstract-atomic-material-quantum-magnetism.webp",
-    "data": "2026-12-28T18:12:13Z"
-  },
-  {
-    "titlu": "Fostul premier Sheikh Hasina, împiedicată să intre în Bangladesh",
-    "rezumat": "Fostul prim-ministru al Bangladeshului, Sheikh Hasina, a primit interdicția de a reveni în țară. Aceasta a încercat să traverseze frontiera venind dinspre India.",
-    "sursa": "Channel 4 News",
-    "regiune": "INT",
-    "link": "https://www.channel4.com/news/ousted-pm-sheikh-hasina-denied-entry-to-bangladesh",
-    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/XLEAN-1.jpg",
-    "data": "2026-12-28T18:12:13Z"
-  },
-  {
-    "titlu": "Prezentarea serviciilor de știri oferite de portalul Bursa.ro",
-    "rezumat": "Bursa.ro furnizează informații actualizate în timp real din domenii precum economia, finanțele, politica și tehnologia. Platforma pune accent pe rigoarea jurnalistică și sursele directe.",
-    "sursa": "Bursa.ro",
-    "regiune": "RO",
-    "link": "https://www.bursa.ro/adevarul-prima-victima",
-    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
-    "data": "2026-12-28T18:12:13Z"
-  },
-  {
-    "titlu": "Detalii despre operațiunea militară din Cuba cu avioane F-35",
-    "rezumat": "O instalație militară din Cuba a fost vizată de o misiune precisă, executată cu patru avioane F-35. Acțiunea a fost planificată în detaliu înainte de execuție.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/patru-f35-au-lovit-o-instalatie-de-armament-din-cuba-intro-operatiune-planificata-atent",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x1553x2/large/6b329857deb68_wikimedia.webp",
-    "data": "2026-12-28T18:12:13Z"
-  },
-  {
-    "titlu": "Crimă urmată de sinucidere într-un apartament din Sectorul 4",
-    "rezumat": "Două persoane au fost găsite decedate într-un apartament din Capitală. Anchetatorii suspectează că bărbatul și-a ucis fosta parteneră după ce, anterior, o amenințase.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/o-femeie-si-fostul-sau-concubin-gasiti-morti-intr-un-apartament-din-capitala-barbatul-ar-fi-amenintat-o-cu-o-zi-inainte-4098033",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOCUyRjE5JTJGMjkxNTEwMF8yOTE1/MTAwX2FuY2hldGEtcG9saXRpZS1jcmlt/YS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD04N2UzMDFmN2Q5OTU2OWU5NDYzZmQwODQ1NGY5OWI1YQ==.thumb.jpg",
-    "data": "2026-12-28T18:12:13Z"
-  },
-  {
-    "titlu": "Cele mai bune dispozitive pentru casa inteligentă testate în 2026",
-    "rezumat": "ZDNET a evaluat principalele produse de tip smart home lansate anul acesta. Două dispozitive s-au remarcat prin performanțele lor, surclasând restul competiției.",
-    "sursa": "ZDNET",
-    "regiune": "INT",
-    "link": "https://www.zdnet.com/home-and-office/zdnet-best-of-2026-smart-home",
-    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/Smart-Home-SERP-feature-image-1.jpg",
-    "data": "2026-12-28T18:12:13Z"
-  },
-  {
-    "titlu": "Programul complet al meciurilor din Liga 2, sezonul 2026-2027",
-    "rezumat": "Publicul poate consulta calendarul partidelor, rezultatele etapelor și modificările survenite în clasamentul ligii secunde de fotbal din România.",
-    "sursa": "Gazeta Sporturilor",
-    "regiune": "RO",
-    "link": "https://www.gsp.ro/rezultate-live/campionat/meciuri/369",
-    "imagine": "https://sportal365images.com/process/smp-images-production/assets/12082022/4ef82c41-1b7c-43da-b6cb-368508bc8e91.png",
-    "data": "2026-12-28T18:12:13Z"
-  },
-  {
-    "titlu": "BNR investește aproape 6 milioane lei în modernizarea infrastructurii IT",
-    "rezumat": "Banca Națională a României a demarat o licitație pentru actualizarea echipamentelor din centrele de date. Bugetul alocat vizează creșterea securității și a eficienței tehnologice.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/business/bnr-lanseaza-o-licitatie-de-aproape-58-milioane-de-lei-pentru-modernizarea-echipamentelor-care-gestioneaza-traficul-de-date-in-centrele-sale-19292116",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/tastare-tastatura-birou-tehnologie.jpg",
-    "data": "2026-12-28T18:12:13Z"
-  },
-  {
-    "titlu": "Patronii români cer zeci de mii de muncitori din Asia",
-    "rezumat": "Angajatorii din România solicită aducerea a încă 115.000 de lucrători străini din Asia. În timp ce patronii caută personal inclusiv în Nepal, autoritățile le cer să recruteze mai întâi de pe piața internă.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/economic/ce-salarii-primesc-angajatii-din-asia-cand-vin-in-romania-patronii-cer-inca-115000-de-muncitori-straini-676997.html",
-    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/28/9oXRdirF5U3_3O.jpg",
-    "data": "2026-12-28T18:02:16Z"
   }
 ]
