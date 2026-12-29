@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Artex, noua unealtă bazată pe inteligență artificială folosită în atacuri cibernetice",
+    "rezumat": "Instrumentul de hacking Artex a provocat numeroase probleme la nivel global. Directorul companiei la care lucra creatorul programului i-a justificat lansarea publică.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/artex-ai-hacking-tool-tsunami-cyberattacks-2026-12",
+    "imagine": "https://i.insider.com/6b33edd60d57e526fdfcf51f?width=1200&format=jpeg",
+    "data": "2026-12-29T23:52:08Z"
+  },
+  {
+    "titlu": "Atac cibetic masiv în Franța: zeci de milioane de date cadastrale, compromise",
+    "rezumat": "Datele a peste 35 de milioane de proprietari privați din Franța ar putea fi furate. Incidentul a vizat serviciul de consultare a planului cadastral administrat de fisc.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/peste-35-de-milioane-de-date-de-identificare-ale-unor-proprietari-ar-putea-sa-fi-fost-furate-in-franta-intr-un-atac-cibernetic-la-serviciile-de-cadastru-1922404430422026120123100624",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23100624/1/franta-min-finantelor-quai-de-bercy-afp.jpg?width=640",
+    "data": "2026-12-29T23:52:08Z"
+  },
+  {
     "titlu": "Zelenski avertizează că Rusia pregătește un atac masiv de Anul Nou",
     "rezumat": "Autoritățile de la Kiev anunță că Moscova are pregătite aproximativ 70 de rachete înainte de o posibilă armistițiu. Populația este sfătuită să își facă rezerve de apă.",
     "sursa": "Al Jazeera",
@@ -6279,24 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger",
     "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261214__E2FN74D__v2__HighRes__PalestinianIsraelConflictGazaWeather-1797494030.jpg?resize=1920%2C1440",
-    "data": "2026-12-29T11:12:21Z"
-  },
-  {
-    "titlu": "Șef din administrația centrală, suspectat de diplomă falsă",
-    "rezumat": "Un bărbat de 53 de ani cu funcție de conducere este vizat de percheziții în Constanța și București. El este suspectat că a folosit studii falsificate pentru a ocupa postul public.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/perchezitii-in-constanta-si-bucuresti-un-sef-dintr-o-institutie-centrala-suspectat-ca-a-ocupat-functia-in-baza-unei-diplome-false-23867064",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/politia-perchezitii.jpg",
-    "data": "2026-12-29T11:12:21Z"
-  },
-  {
-    "titlu": "Modificări fiscale pentru militarii americani în România",
-    "rezumat": "Guvernul pregătește schimbări legislative care le vor permite militarilor americani și civililor NATO să recupereze accizele direct de la Trezorerie. Procedura va fi simplificată și va include restituirea în numerar.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/militarii-americani-si-cei-ai-nato-ar-putea-2582515.html",
-    "imagine": "https://cdn.adh.reperio.news/image-b/bc8d89d4-a2ed-4db9-bacd-4eee35262c55/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
     "data": "2026-12-29T11:12:21Z"
   }
 ]
