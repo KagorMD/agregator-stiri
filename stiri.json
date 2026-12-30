@@ -1,5 +1,131 @@
 [
   {
+    "titlu": "Grevă EasyJet în Portugalia: Sute de zboruri anulate până în ianuarie",
+    "rezumat": "Însoțitorii de zbor ai companiei EasyJet din Portugalia au intrat în grevă, acțiune care va dura până pe 3 ianuarie. Compania aeriană intenționează să opereze doar 61% dintre zboruri, în timp ce angajații cer program de lucru stabil și salarii mai mari.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/30/easyjet-portugal-cabin-crew-strike-until-3-january-after-280-flights-cancelled",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/24/28/1200x675_cmsv2_bbfd65cb-aa68-57ce-a44b-36c344c6c16b-10052428.jpg",
+    "data": "2026-12-30T08:32:08Z"
+  },
+  {
+    "titlu": "Indignare în Polonia după ce un tramvai de sărbători a difuzat un cântec nazist",
+    "rezumat": "Un tramvai din Gdańsk decorat pentru sărbători a difuzat din greșeală marșul nazist „Erika” în loc de colinde. Primăria și-a cerut scuze public, iar membrii personalului responsabili de incident au fost concediați.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/30/gdansk-christmas-tram-plays-nazi-marching-song-instead-of-carols-prompting-city-apology",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/22/31/1200x675_cmsv2_a502c141-7333-5e59-a7bf-abf5b332c200-10052231.jpg",
+    "data": "2026-12-30T08:32:08Z"
+  },
+  {
+    "titlu": "Donald Trump a ordonat primul atac cu rachete asupra Cubei",
+    "rezumat": "Președintele american Donald Trump a decis o intervenție militară în Cuba, marcând primul atac cu rachete al SUA asupra insulei din ultimii ani. Motivul exact al acestei decizii rămâne în atenția analiștilor politici.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/extern/trump-a-prins-gustul-sangelui-cum-a-fost-pusa-la-cale-interventia-militara-americana-in-cuba-axios-677115.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F30%2F677115%2Fpresedintele-american-donald-trump-28-decembrie-2026-d62aed78.jpg&w=1200&h=630&c=1",
+    "data": "2026-12-30T08:32:08Z"
+  },
+  {
+    "titlu": "Patru fotbalişti cu origini româneşti joacă la prima echipă a lui Bayern",
+    "rezumat": "Lotul primei echipe a clubului Bayern München include patru jucători cu rădăcini în România: David Podar-Știube, Lennart Karl, Tim Binder și Tom Bischof. Toți aceștia sunt și internaționali germani de juniori.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/stranieri/careul-de-sasi-patru-fotbalisti-cu-origini-in-romania-joaca-la-prima-echipa-a-lui-bayern-munchen.html",
+    "imagine": "https://www.sport.ro/img/2026/11/25/092000/karl-binder-bischof-imago1085676857h.jpg?fm=jpg&q=80&fit=crop&crop=5337%2C3002%2C0%2C0&w=1280",
+    "data": "2026-12-30T08:32:08Z"
+  },
+  {
+    "titlu": "Băncile ar putea suporta jumătate din scumpirea creditelor „Prima Casă”",
+    "rezumat": "Premierul Vasile Tofan a anunțat că autoritățile propun ca majorarea ratelor la creditele „Prima Casă” să fie împărțită egal. Astfel, jumătate din creștere va fi acoperită de bănci, iar cealaltă jumătate de către beneficiari.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/politic/bancile-ar-urma-sa-suporte-jumatate-din-cresterea-ratelor-la-creditele-prima-casa-declaratiile-lui-vasile-tofan---2775303.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/30/1798618712-5c21129f-9f68-4b52-afbd-965c7163302f.webp",
+    "data": "2026-12-30T08:32:08Z"
+  },
+  {
+    "titlu": "Accident grav în Bacău: 15 răniți după coliziunea provocată de un șofer fără permis",
+    "rezumat": "Un grav accident rutier s-a produs pe DN 2F, lăsând în urmă 15 persoane rănite. Poliția din Bacău a confirmat că șoferul vinovat nu avea permis de conducere, iar mașina pe care o conducea era radiată și avea numere false.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/accidentul-cu-15-raniti-din-bacau-a-fost-provocat-de-un-sofer-fara-permis-care-conducea-o-masina-radiata-cu-numere-false-4099759",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI5JTJGMzE0OTE4OF8zMTQ5/MTg4XzY1NzU2NzlkLTJlOTktNDk5Ni1h/MDNjLWE4YmZhOTI5ZjliOS5qcGcmdz0x/MjAwJmg9NjMwJnpjPTEmaGFzaD01ZmU0/NmUzMjk2Y2MzZmU3M2QzODQwNDE1MmZmYjgzYQ==.thumb.jpg",
+    "data": "2026-12-30T08:32:08Z"
+  },
+  {
+    "titlu": "Trump anunță discuții avansate cu Havana după recentele lovituri militare",
+    "rezumat": "Președintele Donald Trump susține că SUA au reluat dialogul cu autoritățile din Havana, descriind discuțiile drept „extrem de bune”. Totodată, administrația americană a subliniat că nu dorește să domine statul latino-american.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/donald-trump-afirma-ca-statele-unite-au-discutii-extrem-de-bune-cu-havana-dupa-atacurile-pentru-care-nu-este-dispus-sa-si-ceara-scuze-vreodata-nu-vrem-sa-dominam-promite-marco-rubio-1922405030002026120923101289",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23101289/1/trump-rubio-scutul-americii.jpg?width=640",
+    "data": "2026-12-30T08:32:08Z"
+  },
+  {
+    "titlu": "Ministerul Mediului recomandă primăriilor să renunțe la focurile de artificii",
+    "rezumat": "Ministrul Mediului, Gheorghe Hajder, a îndemnat administrațiile locale să evite focurile de artificii de sărbători. Oficialul recomandă utilizarea unor alternative mai ecologice, în pofida planurilor grandioase anunțate de unele primării.",
+    "sursa": "Diez.md",
+    "regiune": "MD",
+    "link": "https://diez.md/2026/12/30/ministerul-mediului-indeamna-toate-primariile-din-tara-sa-renunte-la-artificii-ce-orase-au-facut-o-in-anii-precedenti",
+    "imagine": "https://diez.md/wp-content/uploads/2026/12/Copy-of-Ai-prezice-BAC-ul_-1.jpg",
+    "data": "2026-12-30T08:32:08Z"
+  },
+  {
+    "titlu": "Euro și dolarul au înregistrat scăderi pe piața valutară",
+    "rezumat": "Moneda națională a Republicii Moldova s-a apreciat în raport cu principalele valute de referință. Potrivit Băncii Naționale, cursul euro a coborât la 20,025 lei, iar cel al dolarului la 18,7518 lei.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/16f156f968501bbe/euro-si-dolarul-in-scadere-cursul-valutar-afisat-de-bnm-pentru-astazi",
+    "imagine": "https://media.unimedia.info/unimedia/20231102151128/72f04afef4d4e94d78e1f46890ee0f0c880589a331d9d00fbd8d0ed6fa2168b2.jpg",
+    "data": "2026-12-30T08:32:08Z"
+  },
+  {
+    "titlu": "Premierul moldovean: Dobânda la „Prima Casă” va rămâne sub 10%",
+    "rezumat": "Băncile comerciale vor prelua jumătate din impactul majorării dobânzilor la creditele ipotecare. Premierul Vasile Tofan a precizat că această măsură va menține rata sub pragul de 10% de la 1 ianuarie.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/bancile-vor-suporta-jumatate-din-scumpirea-creditelor-prima-casa-tofan-dobanda-va-ramane-sub-10",
+    "imagine": "https://bani.md/wp-content/uploads/2026/07/tofan_v.jpg",
+    "data": "2026-12-30T08:32:08Z"
+  },
+  {
+    "titlu": "Autoritățile de la Chișinău cer interzicerea artificiilor de Anul Nou",
+    "rezumat": "Ministerul Mediului insistă ca autoritățile locale să renunțe la spectacolele pirotehnice de iarnă. Reprezentanții instituției lucrează deja la modificări legislative pentru a înăspri reglementările în domeniu.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/scandalul-artificiilor-hajder-cere-primariilor-din-moldova-sa-renunte-la-ele-se-lucreaza-la-inasprirea-legislatiei",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/hajder.jpg",
+    "data": "2026-12-30T08:32:08Z"
+  },
+  {
+    "titlu": "NATO își sporește apărarea împotriva unei posibile amenințări spațiale ruse",
+    "rezumat": "Alianța Nord-Atlantică își consolidează capabilitățile de apărare în spațiul cosmic. Secretarul general Mark Rutte a avertizat că Rusia ar putea dezvolta o armă nucleară antisatelit, menținerea avantajului strategic fiind o prioritate.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/externe/nato-se-pregateste-pentru-o-posibila-amenintare-nucleara-a-rusiei-in-spatiu-avertismentul-transmis-de-mark-rutte-23867489",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/8172900-hepta_mediafax_foto-dpa_hepta.jpg",
+    "data": "2026-12-30T08:32:08Z"
+  },
+  {
+    "titlu": "A murit Philomena Lee, activista irlandeză pentru drepturile adopțiilor",
+    "rezumat": "Philomena Lee s-a stins din viață la vârsta de 93 de ani, lăsând în urmă o puternică moștenire civică. Povestea ei de viață a inspirat o carte și un film de succes nominalizat la Oscar, în care a fost portretizată de Judi Dench.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/philomena-lee-death-judi-dench-b3109946.html",
+    "imagine": "https://static.independent.co.uk/2025/03/12/16/3bdcaa84fa035c0f0a66333f333bc1c4Y29udGVudHNlYXJjaGFwaSwxNzQxODc5Mzc1-2.18785354.jpg?width=1200&height=800&crop=1200:800",
+    "data": "2026-12-30T08:32:08Z"
+  },
+  {
+    "titlu": "Un stol neobișnuit de mari flamingo, observat în vestul Uzbekistanului",
+    "rezumat": "O comunitate impresionantă de păsări flamingo a fost semnalată în regiunea Asiei Centrale. Specialiștii explică prezența acestora prin existența unor zone umede vitale pentru păsările migratoare, menținute de lucrările de irigații din apropierea Mării Aral.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/30/unusually-large-flock-of-flamingos-spotted-on-lakes-in-western-uzbekistan",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/14/60/1200x675_cmsv2_f3c52c81-47a0-5559-b007-d0eb35b47b35-10051460.jpg",
+    "data": "2026-12-30T08:32:08Z"
+  },
+  {
     "titlu": "Intervenții intense ale salvamontiștilor: 54 de persoane salvate în ultimele 24 de ore",
     "rezumat": "Salvamont România a gestionat 54 de apeluri de urgență în ultima zi, cele mai multe intervenții având loc în județul Maramureș. Din păcate, bilanțul recent include și un deces pe munte.",
     "sursa": "Ziare.com",
@@ -6172,131 +6298,5 @@
     "link": "https://www.news.ro/economic/ministerul-finantelor-romania-inregistreaza-cel-mic-deficit-bugetar-11-luni-raportat-pib-ultimii-patru-ani-deficit-redus-4-40-pib-28-84-miliarde-lei-mic-fata-2025-investitiile-publice-mari-26-5-1922404629002026121623099291",
     "imagine": "https://i0.1616.ro/media/2/2701/33613/23099291/1/mf.jpg?width=640",
     "data": "2026-12-29T14:52:33Z"
-  },
-  {
-    "titlu": "Topul celor mai bune rulouri cu scorțișoară din fiecare stat american",
-    "rezumat": "Platforma Yelp a analizat recenziile utilizatorilor pentru a identifica cele mai apreciate localuri care servesc rulouri cu scorțișoară. Clasamentul evidențiază preferințele consumatorilor la nivelul fiecărui stat.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/best-cinnamon-roll-every-state-yelp",
-    "imagine": "https://i.insider.com/6b2a93cebf37b7eb32ee0108?width=1200&format=jpeg",
-    "data": "2026-12-29T14:52:33Z"
-  },
-  {
-    "titlu": "Cine deține puterea reală în Cuba? Cei șase oameni cheie",
-    "rezumat": "După decenii de conducere a familiei Castro, structura puterii în Cuba a devenit mai complexă. Analiza relevă cine sunt astăzi figurile influente care decid viitorul politic al statului.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/extern/cine-conduce-de-fapt-cuba-cei-6-oameni-care-controleaza-puterea-si-viitorul-tarii-677061.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F29%2F677061%2Ffotojet-50-9a37011b.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-29T14:52:33Z"
-  },
-  {
-    "titlu": "Bilanțul MEC pentru 2026: Reforme și investiții masive în educație",
-    "rezumat": "Ministerul Educației și Cercetării a prezentat rezultatele anului 2026, subliniind modernizarea școlilor și sprijinul oferit cadrelor didactice. Obiectivul principal a fost atragerea tinerilor către sistemul educațional național.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93779/anul-reformelor-in-educatie-ce-schimbari-a-implementat-mec-in-2026",
-    "imagine": "https://storage.moldova1.md/images/ebfe488a-562e-489e-a62c-ff7c340b69d9.jpg",
-    "data": "2026-12-29T14:52:33Z"
-  },
-  {
-    "titlu": "Domnica Manole răspunde criticilor privind despăgubirile primite",
-    "rezumat": "Președinta Curții Constituționale va încasa compensații suplimentare pentru inflație, după o decizie judecătorească privind concedierea sa din 2017. Subiectul a stârnit numeroase controverse în spațiul public.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/politic/un-nou-val-de-reactii-dupa-despagubirile-acordate-domnicai-manole-sefa-cc-raspunde-criticilor---2775261.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/29/1798555727-da71b746-0ef3-4406-ae5d-667efc747ce0.webp",
-    "data": "2026-12-29T14:52:33Z"
-  },
-  {
-    "titlu": "Autostrăzile României în 2027: Noi tronsoane și proiecte complexe",
-    "rezumat": "Anul 2027 promite progrese majore pentru infrastructura rutieră a României. Se preconizează finalizarea mai multor secțiuni de autostradă și lansarea unor proiecte de anvergură pentru conectarea cu Europa.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/ce-autostrazi-ar-putea-fi-inaugurate-in-romania-in-2027-noile-legaturi-rapide-cu-europa.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/17/153733/autostrada-a0-inquam-photos-bogdan-buda.jpg?fm=jpg&q=80&fit=crop&crop=3366%2C1893%2C0%2C281&watermark=og&w=1280",
-    "data": "2026-12-29T14:52:33Z"
-  },
-  {
-    "titlu": "Ministerul Educației prezintă rezultatele reformelor implementate în 2026",
-    "rezumat": "Bilanțul activității MEC evidențiază investiții prioritare în infrastructura școlară și profesori. Autoritățile vizează consolidarea integrității academice și creșterea calității studiilor în Republica Moldova.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/mec-prezinta-bilantul-anului-2026-investitii-in-scoli-profesori-si-reforme-educationale",
-    "imagine": "https://www.ziarulnational.md/getimages/900x636x2/large/6b33a58cae1c7_dscf4830.webp",
-    "data": "2026-12-29T14:52:33Z"
-  },
-  {
-    "titlu": "Reguli mai stricte pentru articolele pirotehnice în Republica Moldova",
-    "rezumat": "Autoritățile propun înăsprirea legislației privind articolele pirotehnice. Noile măsuri prevăd restricții mai severe și introducerea unor sancțiuni penale pentru utilizarea necorespunzătoare.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/proiectul-privind-articolele-pirotehnice-prevede-restrictii-mai-dure-si-sanctiuni-penale",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x801x2/large/6b33b01491eb7_6b33a8fa0b41d_parlament.webp",
-    "data": "2026-12-29T14:42:11Z"
-  },
-  {
-    "titlu": "Evoluția felicitărilor de sărbători în era digitală",
-    "rezumat": "Modul în care transmitem urări de Crăciun și Anul Nou s-a schimbat radical odată cu dezvoltarea tehnologiei. Mesajele rapide și automatizate au înlocuit treptat tradițiile clasice de comunicare.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/urari-scurte-dar-din-suflet-cum-sa-transmiti-un-gand-frumos-de-anul-nou-si-de-craciun",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/fete-craciun.png",
-    "data": "2026-12-29T14:42:11Z"
-  },
-  {
-    "titlu": "Japonia finanțează modernizarea agriculturii din Republica Moldova",
-    "rezumat": "Parlamentul a ratificat un împrumut de 934 milioane de lei destinat fermierilor moldoveni. Fondurile vor permite achiziția de tractoare și sisteme moderne de irigare, în condițiile unei dobânzi de 3,2%.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93778/japonia-acorda-r-moldova-un-nou-imprumut-pentru-agricultura-dobanda-creste-de-la-0-1-la-3-2-",
-    "imagine": "https://storage.moldova1.md/images/4ed04f06-adff-4828-9123-90dc19885ae7.jpg",
-    "data": "2026-12-29T14:42:11Z"
-  },
-  {
-    "titlu": "Prognoze ambițioase pentru Aeroportul Chișinău în 2027",
-    "rezumat": "Aeroportul Internațional „Eugen Doga” estimează un flux de 7,7 milioane de pasageri pentru anul 2027. Administrația se așteaptă la o creștere semnificativă a veniturilor, în ciuda provocărilor operaționale curente.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/aeroportul-chisinau-deja-gafaie-dar-se-asteapta-la-inca-600-000-de-pasageri-in-2027-cheltuielile-cresc-cu-20",
-    "imagine": "https://bani.md/wp-content/uploads/2022/08/aeroport-alerta-cu-bomba.jpg",
-    "data": "2026-12-29T14:42:11Z"
-  },
-  {
-    "titlu": "„Regula fermoarului” devine obligatorie în traficul rutier",
-    "rezumat": "Deputații au adoptat o modificare a Codului Rutier pentru a fluidiza circulația. La îngustarea benzilor, șoferii vor fi obligați să alterneze trecerea, aplicând principiul fermoarului.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/se-schimba-codul-rutier-s-a-votat-introducerea-regulii-fermoarului_1009150.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/04/trafic-785904094867.jpg",
-    "data": "2026-12-29T14:42:11Z"
-  },
-  {
-    "titlu": "Vreme neobișnuit de caldă pentru începutul anului 2027",
-    "rezumat": "Meteorologii anunță temperaturi de până la 16 grade Celsius în sud-estul țării de Anul Nou. O ușoară răcire este așteptată începând cu data de 3 ianuarie, fără a atinge însă valori negative extreme.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/meteo/vreme-neobisnuit-de-calda-la-inceput-de-2027-unde-2582566.html",
-    "imagine": "https://cdn.adh.reperio.news/image-2/2a861ec1-9113-4493-97f7-a2689b72ab5f/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-29T14:42:11Z"
-  },
-  {
-    "titlu": "Bogdan Lobonț a desemnat cel mai bun antrenor din SuperLigă",
-    "rezumat": "Fostul internațional Bogdan Lobonț și-a exprimat opinia despre cel mai valoros tehnician din campionatul intern. Acesta a pus performanța antrenorului pe baza punctajului acumulat în clasament.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/nici-pancu-nici-coelho-bogdan-lobont-a-numit-cel-mai-bun-antrenor-din-superliga-are-cele-mai-multe-puncte.html",
-    "imagine": "https://www.sport.ro/img/2026/10/22/150119/bogdan-lobont-5.jpg?fm=jpg&q=80&fit=crop&crop=3839%2C2157%2C0%2C87&w=1280",
-    "data": "2026-12-29T14:42:11Z"
-  },
-  {
-    "titlu": "Deficitul bugetar, la cel mai scăzut nivel din ultimii patru ani",
-    "rezumat": "Ministerul Finanțelor a anunțat că deficitul bugetar a coborât la 4,40% din PIB în primele 11 luni ale anului 2026. Aceasta este cea mai bună performanță fiscală înregistrată în această perioadă începând cu 2022.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/deficitul-bugetar-a-coborat-la-440-din-pib-la-11-luni-ministerul-de-finante-e-cel-mai-redus-nivel-din-ultimii-4-ani-4099045",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA2dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjAl/MkYwMiUyRjEwJTJGMTE1ODk4OV8xMTU4/OTg5X2Vjb25vbWllLWRlZmljaXQtZmlz/Y2FsLWZpbmFudGUtR2V0dHlJbWFnZXMt/MTA4OTIyMjg0Ni5qcGcmdz0xMjAwJmg9/NjMwJnpjPTEmaGFzaD05M2Y3OGQwYmMzOWY0MzAxNmFiODhhNTEzMGI5NGE5NA==.thumb.jpg",
-    "data": "2026-12-29T14:42:11Z"
   }
 ]
