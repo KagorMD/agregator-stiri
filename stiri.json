@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Un restaurant spaniol a fost desemnat cel mai bun din lume",
+    "rezumat": "El Asador Etxebarri, condus de bucătarul Bittor Arginzoniz în nordul Spaniei, a câștigat titlul mondial datorită artei culinare la grătar. Maestria tehnicilor sale a transformat localul într-o destinație gastronomică de top.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/30/kings-of-the-grill-spains-asador-etxebarri-named-worlds-best-restaurant-for-2026",
+    "imagine": "https://images.euronews.com/articles/stories/09/98/08/86/1200x675_cmsv2_57380f72-8b2a-5e97-8c6d-984341171f3f-9980886.jpg",
+    "data": "2026-12-30T07:32:26Z"
+  },
+  {
+    "titlu": "Schimbări majore la conducerea a 12 companii strategice de stat",
+    "rezumat": "Republica Moldova s-a angajat să numească noi consilii de administrație la 12 întreprinderi de stat până în iunie 2027. Cel puțin o treime dintre membri vor fi independenți, conform reformelor convenite cu Uniunea Europeană.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/se-clatina-fotoliile-din-consiliile-granzilor-de-stat-12-companii-pe-lista-reformei-convenite-cu-ue",
+    "imagine": "https://bani.md/wp-content/uploads/2026/03/business.jpg",
+    "data": "2026-12-30T07:32:26Z"
+  },
+  {
+    "titlu": "România asigură energia electrică pentru Republica Moldova după atacuri",
+    "rezumat": "Alimentarea cu energie a Republicii Moldova este menținută prin interconexiunea cu România, a anunțat Ministerul Energiei de la Chișinău. Măsura vine în contextul recentei situații tensionate din Ucraina.",
+    "sursa": "Timpul.md",
+    "regiune": "MD",
+    "link": "https://timpul.md/articol/romania-asigura-alimentarea-cu-energie-a-republicii-moldova-dupa-atacurile-rusesti-din-ucraina-0c5de034.html",
+    "imagine": "https://timpul.md/wp-content/uploads/2026/12/romania-asigura-alimentarea-cu-energie-a-republicii-moldova-dupa-atacurile-ruses.webp",
+    "data": "2026-12-30T07:32:26Z"
+  },
+  {
+    "titlu": "Bilanțul tragic al prăbușirii unei clădiri în Germania a crescut",
+    "rezumat": "Autoritățile germane au confirmat că opt persoane și-au pierdut viața în urma accidentului. Echipele de salvare s-au confruntat cu dificultăți majore din cauza prezenței azbestului printre dărâmături.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/30/german-building-collapse-death-toll-rises-to-eight-police-in-leverkusen-say",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/23/45/1200x675_cmsv2_387e6745-36d6-5889-9a19-8ac90c61e0f9-10052345.jpg",
+    "data": "2026-12-30T07:32:26Z"
+  },
+  {
+    "titlu": "Progrese majore în știință: noi tratamente și soluții bazate pe AI",
+    "rezumat": "Cercetarea a înregistrat avansuri importante în domenii precum medicina anticancer și gestionarea colesterolului. Inteligența artificială joacă un rol esențial în accelerarea acestor inovații medicale.",
+    "sursa": "PressOne",
+    "regiune": "RO",
+    "link": "https://pressone.ro/noi-tratamente-anticancer-matematica-cu-ai-si-sperante-pentru-colesterolul-marit-ce-a-descoperit-stiinta-in-2026",
+    "imagine": "https://img.pressone.ro/4EQ5hUJNGvXQMZV9jMxNLaQH6SU=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F17181159%2FCele-mai-importante-descoperiri-stiintifice-2026.jpg",
+    "data": "2026-12-30T07:32:26Z"
+  },
+  {
+    "titlu": "Explozii auzite în sudul Republicii Moldova în timpul atacurilor din Ucraina",
+    "rezumat": "Mai multe zgomote puternice au fost înregistrate în raioanele Ștefan Vodă și Căușeni în timpul nopții. Ministerul Apărării a dat asigurări că exploziile provin din Ucraina și nu reprezintă un pericol direct.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/e3a6c5c072854875/exploziile-puternice-auzite-in-raioanele-stefan-voda-si-causeni-in-aceasta-noapte-ce-spune-ministerul-apararii.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261230091224/cbfff5f62226768e20260313e5ddff2ebe3be9fea9e5f169deeab23c0c1de1ce.png",
+    "data": "2026-12-30T07:32:26Z"
+  },
+  {
+    "titlu": "Kim Jong Un critică acțiunile Statelor Unite, dar laudă legătura cu Trump",
+    "rezumat": "Liderul nord-coreean a condamnat ferm raidul american din Cuba, calificându-l drept o încălcare gravă a suveranității. În același timp, el a menținut o retorică favorabilă la adresa relației sale cu Donald Trump.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/kim-jong-un-condamna-ferm-atacul-sua-asupra-cubei-dar-lauda-relatiile-personale-excelente-cu-donald-trump-4099677",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA3dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMTkl/MkYwNiUyRjMwJTJGMTA4ODkxNF8xMDg4/OTE0X3RydW1wLWtpbS1HZXR0eUltYWdl/cy0xMTU5MTYxNjUwLmpwZyZ3PTEyMDAm/aD02MzAmemM9MSZoYXNoPWMyNjYyMzZhYzI5YzdkNWJmNzZjYzllN2QzMWRkZWJj.thumb.jpg",
+    "data": "2026-12-30T07:32:26Z"
+  },
+  {
+    "titlu": "Realitatea dură de la Kiev: viața în capitala ucraineană în 2026",
+    "rezumat": "Locuitorii din Kiev se confruntă zilnic cu alerte aeriene, pene de curent și infrastructură avariată. Condițiile de viață din oraș au devenit similare celor din localitățile aflate pe linia frontului.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/la-kiev-aproape-ca-pe-front-cum-s-a-schimbat-viata-in-capitala-ucrainei-in-2026/33929957.html",
+    "imagine": "https://gdb.rferl.org/FB3F59F6-8A24-49D5-A374-0C0C249554E7.jpg",
+    "data": "2026-12-30T07:32:26Z"
+  },
+  {
+    "titlu": "Alternative turistice pentru un Revelion liniștin alături de animale",
+    "rezumat": "Mai multe aeroporturi și hoteluri europene oferă soluții pentru proprietarii de animale de companie. Acestea pun la dispoziție spații izolate, departe de zgomotul puternic al focurilor de artificii.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/life-inedit/revelion-fara-petarde-si-artificii-solutia-ingenioasa-gasita-de-aeroporturile-europene-pentru-animalele-de-companie-23867450",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8132168-mediafax_foto-sebastian_tataru.jpg",
+    "data": "2026-12-30T07:32:26Z"
+  },
+  {
+    "titlu": "Riscurile majore ale implementării grăbite a inteligenței artificiale",
+    "rezumat": "Companiile care adoptă instrumente AI fără măsuri stricte de securitate se expun atacurilor cibernetice. Hackerii pot obține astfel acces facil la date confidențiale și la infrastructura internă.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/inteligenta-artificiala-un-pericol-pentru-companiile-care-o-implementeaza-in-graba-trei-greseli-de-securitate-care-le-pot-deschide-hackerilor-accesul-la-date-confidentiale",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/03/og-image.jpg",
+    "data": "2026-12-30T07:32:26Z"
+  },
+  {
+    "titlu": "Autoritățile de la Chișinău explică zgomotele de la graniță",
+    "rezumat": "Exploziile auzite în noaptea de 29 spre 30 decembrie în sudul țării au fost generate de atacurile din Ucraina. Guvernul a precizat că populația din Republica Moldova nu se află în pericol.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/atacurile-rusiei-asupra-ucrainei-auzite-si-in-republica-moldova-precizarile-autoritatilor---2775299.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/30/1798615223-0aec7a33-42b9-4210-b771-72ff401c11d2.webp",
+    "data": "2026-12-30T07:32:26Z"
+  },
+  {
+    "titlu": "Scandal politic în jurul livrărilor de muniție pentru tancurile Abrams",
+    "rezumat": "Ministrul Apărării l-a criticat public pe predecesorul său interimar pentru lipsa de reacție. Acesta susține că nu s-a răspuns solicitărilor venite din partea companiei ROMARM.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/politic/ministrul-apararii-il-acuza-pe-radu-miruta-ca-nu-a-raspuns-solicitarii-romarm-privind-munitia-pentru-abrams-677114.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F30%2F677114%2Fministrul-apararii-il-acuza-pe-radu-miruta-ca-nu-a-c276fb04.jpg&w=1200&h=630&c=1",
+    "data": "2026-12-30T07:32:26Z"
+  },
+  {
     "titlu": "Atacuri cu drone la granițele României, semnalate de MApN",
     "rezumat": "Ministerul Apărării Naționale avertizează că acțiunile militare din regiunea Mării Negre s-au intensificat. Autoritățile subliniază că populația și spațiul aerian din zona de frontieră sunt expuse.",
     "sursa": "Jurnal.md",
@@ -6190,113 +6298,5 @@
     "link": "https://www.businessinsider.com/philadelphia-family-friendly-vacation-toddler-kid-activities-2026-12",
     "imagine": "https://i.insider.com/6b3284e90d57e526fdfcf068?width=1200&format=jpeg",
     "data": "2026-12-29T13:52:17Z"
-  },
-  {
-    "titlu": "Atacurile rusești din Zaporojie s-au soldat cu morți",
-    "rezumat": "Trei persoane și-au pierdut viața în urma unor atacuri rusești în Ucraina, chiar înainte de un nou schimb de prizonieri. Kievul și Moscova pregătesc predarea a câte 700 de deținuți fiecare.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b328a97-1798474391.jpg?resize=1920%2C1440",
-    "data": "2026-12-29T13:52:17Z"
-  },
-  {
-    "titlu": "Grecia interzice rețelele sociale pentru minorii sub 15 ani",
-    "rezumat": "Începând din ianuarie 2027, platformele social media vor fi obligate să identifice și să dezactiveze conturile copiilor sub 15 ani. Msura face parte din inițiativa guvernamentală GEN FREE.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/16/35/1200x675_cmsv2_baf0d649-e544-55e3-910a-08177255aeae-10051635.jpg",
-    "data": "2026-12-29T13:52:17Z"
-  },
-  {
-    "titlu": "Risto Radunovic, aproape de despărțirea de FCSB",
-    "rezumat": "Fotbalistul Risto Radunovic este curtat de o altă echipă după șase sezoane petrecute la FCSB. Jucătorul muntenegrean ar putea schimba clubul în perioada următoare.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-intern/radunovic-impins-la-alta-echipa-dupa-sase-ani-la-fcsb-asta-s-a-intamplat.html",
-    "imagine": "https://www.sport.ro/img/2026/12/12/194426/fcsb-sepsi-osk-sfantu-gheorghe-superliga-superbet-12122026-2.jpg?fm=jpg&q=80&fit=crop&crop=4599%2C2588%2C0%2C539&w=1280",
-    "data": "2026-12-29T13:52:17Z"
-  },
-  {
-    "titlu": "Tânărul care a provocat panică în Capitală se credea în GTA 6",
-    "rezumat": "Bărbatul de 25 de ani care a lovit pietoni și a agresat femei în București era obsedat de jocul video GTA 6. Comportamentul său violent pare să fi fost inspirat direct din lumea virtuală.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/tanarul-care-a-raspandit-groaza-in-bucuresti-a-spus-ca-era-urmarit-de-agenti-secreti-si-a-actionat-ca-in-jocul-gta-6.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/29/134425/shutterstock-4253329047.jpg?fm=jpg&q=80&fit=crop&crop=7008%2C3942%2C0%2C292&watermark=og&w=1280",
-    "data": "2026-12-29T13:52:17Z"
-  },
-  {
-    "titlu": "Norvegia angajează lucrători români pentru prelucrarea somonului",
-    "rezumat": "O companie din Norvegia recrutează 45 de persoane pentru procesarea somonului, oferind contracte permanente. Salariile lunare pot depăși pragul de 3.500 de euro brut.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/norvegia-cauta-45-de-lucratori-somon-salariu-3500-euro-contract-permanent-21101725",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/raw-salmon-being-cut-with-silver-knife-2026-09-23-04-00-44-utc-scaled.jpg",
-    "data": "2026-12-29T13:52:17Z"
-  },
-  {
-    "titlu": "Administrator de insolvabilitate, trimis în judecată pentru abuz",
-    "rezumat": "Un practician în insolvabilitate a fost acuzat de procurori că ar fi prejudiciat doi creditori cu aproximativ două milioane de lei. Acesta ar fi încălcat în mod repetat obligațiile legale de serviciu.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/un-administrator-de-insolvabilitate-risca-inchisoare-ar-fi-prejudiciat-doi-creditori-cu-2-milioane-de-lei",
-    "imagine": "https://realitatea.md/wp-content/uploads/2025/06/sarma-inchisoare.jpg",
-    "data": "2026-12-29T13:52:17Z"
-  },
-  {
-    "titlu": "Volkswagen pregăti lansarea modelului electric ID. Up",
-    "rezumat": "Constructorul german va lansa în 2027 noul model electric de serie ID. Up, bazat pe conceptul ID. EVERY1. Autoturismul va avea un preț de pornire de aproximativ 20.000 de euro.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/volkswagen-lanseaza-in-2027-id-up-la-20-000-euro_1009041.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/ID.-Every1-cVolkswagen.jpg",
-    "data": "2026-12-29T13:52:17Z"
-  },
-  {
-    "titlu": "Republica Moldova, printre principalele surse ale pieței negre de țigarete",
-    "rezumat": "Un studiu recent arată că 13,6% din țigaretele vândute ilegal în România provin din Republica Moldova. Deși ponderea acestora a scăzut comparativ cu anul trecut, țara rămâne un furnizor important pentru comerțul ilicit.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/republica-moldova-printre-principalele-surse-ale-pietei-negre-de-tigarete-din-romania-136-provin-din-tara-noastra",
-    "imagine": "https://realitatea.md/wp-content/uploads/2025/12/cover-tigari.jpg",
-    "data": "2026-12-29T13:42:34Z"
-  },
-  {
-    "titlu": "Copil de 10 ani dispărut în raionul Edineț",
-    "rezumat": "Un băiat de 10 ani din satul Fetești este căutat de poliție după ce a plecat de acasă și nu s-a mai întors. Dispariția a fost semnalată de bunica minorului, care a plecat într-o direcție necunoscută.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/370f4372634e6874/alerta-la-edinet-un-copil-de-10-ani-este-de-negasit-dupa-ce-a-plecat-de-acasa-politia-cere-ajutorul-oamenilor.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261229151220/9a8a2c4b767d0b82c52c2fe3013d86b13c5ca7fb1d41c06fc42f7219bd49060b.jpg",
-    "data": "2026-12-29T13:42:34Z"
-  },
-  {
-    "titlu": "Regula fermoarului va deveni obligatorie în traficul rutier",
-    "rezumat": "Camera Deputaților a adoptat un proiect de lege care introduce obligativitatea regulii fermoarului în trafic. Măsura impune șoferilor să permită pătrunderea alternativă a mașinilor de pe benzile care se încheie.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/regula-fermoarului-devine-obligatorie-in-trafic-ce-amenzi-risca-soferii-care-nu-o-respecta",
-    "imagine": "https://www.datocms-assets.com/43475/1790969348-masini-automobile-trafic-buuresti.jpg?auto=format&fit=max&w=1200",
-    "data": "2026-12-29T13:42:34Z"
-  },
-  {
-    "titlu": "Parlamentul simplifică procedurile birocratice pentru cetățeni",
-    "rezumat": "Un proiect de lege aprobat în prima lectură prevede extinderea schimbului automat de date între instituții. Astfel, cetățenii nu vor mai fi nevoiți să depună aceleași documente în mod repetat.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93776/-nu-cetateanul-sa-fie-postas--mai-putine-documente-solicitate-de-institutiile-statului",
-    "imagine": "https://storage.moldova1.md/images/0814f93f-a8eb-4600-aef6-603c3cbb64ab.jpg",
-    "data": "2026-12-29T13:42:34Z"
-  },
-  {
-    "titlu": "Randamentele obligațiunilor americane sunt în creștere",
-    "rezumat": "Randamentul titlurilor de stat pe 10 ani a urcat la 5,054%. Această evoluție vine în contextul unor licitații anterioare cu randamente peste așteptări și înaintea publicării minutelor Rezervei Federale.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/treasury-yields-rise-7-year-auction-fed-minutes-122926",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/Treasury%20photo.jpg",
-    "data": "2026-12-29T13:42:34Z"
   }
 ]
