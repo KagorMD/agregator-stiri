@@ -1,5 +1,122 @@
 [
   {
+    "titlu": "Accident grav în Bacău provocat de un șofer fără permis",
+    "rezumat": "Un impact violent între un microbuz și un autoturism a avut loc în județul Bacău. 15 persoane au fost rănite, iar un copil și doi adulți sunt în stare critică.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/accident-grav-in-bacau-provocat-de-un-barbat-fara-permis-15-persoane-au-fost-ranite-iar-trei-sunt-in-stare-critica.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/30/063647/accident-bacau.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-30T06:42:34Z"
+  },
+  {
+    "titlu": "Atacurile rusești au avariat linii electrice în Ucraina",
+    "rezumat": "Infrastructura energetică din Ucraina a fost lovită de atacuri rusești pe timpul nopții. Republica Moldova își menține alimentarea cu energie electrică prin interconexiunea cu România.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/94d91eac37e0a8fc/mai-multe-linii-electrice-avariate-in-urma-atacurilor-rusesti-din-ucraina-in-aceasta-noapte-cum-este-alimentata-republica-moldova.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261230081228/09ea25c09c44d26102895880e2621aae7361b885e56248757d300e8f1cfd01f2.jpg",
+    "data": "2026-12-30T06:42:34Z"
+  },
+  {
+    "titlu": "Republica Moldova preia energie din România după avariile din Ucraina",
+    "rezumat": "Liniile electrice de înaltă tensiune din Ucraina au fost deconectate în urma unor atacuri. Ministerul Energiei de la Chișinău dă asigurări că livrările din România acoperă necesarul țării.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93823/r-moldova-alimentata-cu-energie-prin-interconexiunea-cu-romania-dupa-avariile-din-reteaua-ucraineana",
+    "imagine": "https://storage.moldova1.md/images/f29d7dd3-9148-436b-95a2-15432f4a21da.jpg",
+    "data": "2026-12-30T06:42:34Z"
+  },
+  {
+    "titlu": "Un nutriționist recomandă supă iute și chipsuri pentru mahmureală",
+    "rezumat": "Specialistul Uwe Knop susține că supa instant condimentată și chipsurile cu chili sunt ideale dimineața după consumul de alcool. Acestea oferă rapid hidratare, sare și aport de energie organismului.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/30/nutritionist-uwe-knop-backs-spicy-noodles-and-chilli-chips-as-hangover-breakfast",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/23/15/1200x675_cmsv2_88cdee03-6119-5c82-b092-770551f64c52-10052315.jpg",
+    "data": "2026-12-30T06:42:34Z"
+  },
+  {
+    "titlu": "Donald Trump laudă discuțiile purtate de Marco Rubio cu Cuba",
+    "rezumat": "Președintele american a declarat că negocierile conduse de șeful diplomației sunt foarte bune. Declarația vine în contextul unor recente acțiuni militare ale Statelor Unite.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/foto-video-trump-califica-drept-extrem-de-bune-discutiile-pe-care-le-poarta-rubio-cu-cuba",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798612686225-cx6km5c5b7u.jpg",
+    "data": "2026-12-30T06:42:34Z"
+  },
+  {
+    "titlu": "Rusia lansează rachete asupra Ucrainei înainte de armistițiu",
+    "rezumat": "Bombardamentele au continuat în ciuda acordului privind o pauză temporară a atacurilor. Nu există însă progrese majore pentru o încetare pe termen lung a celui mai sângeros conflict din Europa de la Al Doilea Război Mondial.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/30/explosions-rock-ukraines-capital-as-russia-fires-missiles-ahead-of-new-year-truce",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/23/27/1200x675_cmsv2_02ee076f-69d6-5540-aafd-bd1ba1c66718-10052327.jpg",
+    "data": "2026-12-30T06:42:34Z"
+  },
+  {
+    "titlu": "Rețeaua energetică din Moldova, protejată prin interconexiunea cu România",
+    "rezumat": "Noile atacuri asupra sistemului energetic ucrainean au creat probleme regionale. Cu toate acestea, curentul electric continuă să ajungă în Republica Moldova prin intermediul României.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/atacurile-rusiei-asupra-ucrainei-afecteaza-reteaua-energetica-regionala-moldova-ramane-alimentata-cu-electricitate-prin-romania---2775294.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/30/1798612287-5196280a-10fe-4cf3-9fac-baf86d1294ee.webp",
+    "data": "2026-12-30T06:42:34Z"
+  },
+  {
+    "titlu": "Startup-uri românești inovatoare pentru sistemul educațional",
+    "rezumat": "Tinerii antreprenori lansează platforme digitale dedicate elevilor și profesorilor. Inițiativele includ ajutor pentru pregătirea examenului de Bacalaureat și instrumente moderne pentru lecții.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/startup-urile-care-vor-sa-schimbe-felul-in-care-invatam-ce-probleme-i-au-determinat-pe-antreprenori-sa-dezvolte-propriile-solutii-edtech",
+    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/6/39629/image-39629-760x400-00-65.jpg?v=1798447789",
+    "data": "2026-12-30T06:42:34Z"
+  },
+  {
+    "titlu": "Cercetătorii explorează misterele adâncurilor în Coasta Pacificului",
+    "rezumat": "Oamenii de știință și comunitățile indigene din Canada colaborează pentru a studia mediul marin profund. Proiectul aduce noi perspective privind conservarea ecosistemelor oceanice.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/off-canadas-pacific-coast-scientists-and-indigenous-nations-uncover-the-secrets-of-the-deep",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29100149/6_Behind-the-scenes_2024-expedition_credit-overlaid_29.jpg",
+    "data": "2026-12-30T06:42:34Z"
+  },
+  {
+    "titlu": "Brandul Keychron recunoaște distribuirea de malware pe site-ul oficial",
+    "rezumat": "Producătorul de tastaturi și mouse-uri a confirmat că link-urile pentru descărcarea software-ului au fost deturnate. Utilizatorii au fost direcționați din greșeală spre aplicații malițioase.",
+    "sursa": "Zona IT",
+    "regiune": "RO",
+    "link": "https://zonait.ro/tastaturi-pentru-pc-keychron",
+    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/Keychron.webp",
+    "data": "2026-12-30T06:42:34Z"
+  },
+  {
+    "titlu": "Edward Iordănescu analizează remiza din Championship",
+    "rezumat": "Antrenorul român a oferit primele impresii după meciul din liga a doua engleză. Echipa sa a obținut un punct important în partida din deplasare.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/stranieri/reactia-lui-edward-iordanescu-dupa-watford-wolverhampton-0-0-si-ce-a-remarcat-romanul.html",
+    "imagine": "https://www.sport.ro/img/2026/12/30/061920/iordanescu-imago1087599623h.jpg?fm=jpg&q=80&fit=crop&crop=2083%2C1173%2C0%2C42&w=1280",
+    "data": "2026-12-30T06:42:34Z"
+  },
+  {
+    "titlu": "Specialiștii monitorizează calitatea apei de la lacul Dănceni",
+    "rezumat": "Un proiect european analizează problemele ecologice din zona lacului Dănceni. Cercetătorii caută soluții concrete pentru a îmbunătăți starea mediului din regiune.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/lacul-danceni-sub-monitorizare-specialistii-analizeaza-calitatea-apei-si-problemele-de-mediu",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/lacul-danceni.jpg",
+    "data": "2026-12-30T06:42:34Z"
+  },
+  {
+    "titlu": "Avertisment israelian pentru Trump privind drone iraniene în Cuba",
+    "rezumat": "Informațiile arată că Iranul ar fi trimis drone în Cuba, vizând eventual interese americane. Reședința președintelui din Florida ar fi fost considerată o țintă potențială.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/donald-trump-avertizat-de-israel-asupra-faptului-ca-iranul-ar-fi-trimis-drone-in-cuba-resedinta-de-la-mar-a-lago-printre-posibilele-tinte-21102045",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/8142003-hepta_mediafax_foto-abacapress_hepta-scaled-e1798612197164.jpg",
+    "data": "2026-12-30T06:42:34Z"
+  },
+  {
     "titlu": "Alexandr Stoianoglo demisionează din Parlament la sfârșitul lunii",
     "rezumat": "Parlamentul a aprobat demisia deputatului Alexandr Stoianoglo și a declarat mandatul acestuia vacant. Activitatea sa în legislativ se încheie oficial pe 31 decembrie.",
     "sursa": "Timpul.md",
@@ -6181,122 +6298,5 @@
     "link": "https://ziare.com/avalansa/mari-dimensiuni-muntii-fagaras-ninsori-vant-puternic-2056307",
     "imagine": "https://s2.ziareromania.ro/?mmid=ccf0d56b44d800c1d8",
     "data": "2026-12-29T13:02:17Z"
-  },
-  {
-    "titlu": "Vladimir Voronin respinge planul Moscovei de federalizare",
-    "rezumat": "Liderul politic a negat existența sau plauzibilitatea unui plan rusesc de federalizare a Republicii Moldova. Acesta a respins categoric speculațiile pe această temă.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/video-voronin-nu-crede-in-planul-moscovei-de-a-federaliza-moldova-nu-stiu-de-unde-inventati-aceste-intrebari",
-    "imagine": "https://realitatea.md/wp-content/uploads/2021/08/Vladimir-Voronin-2-e1628851566615.jpg",
-    "data": "2026-12-29T13:02:17Z"
-  },
-  {
-    "titlu": "CNAIR anunță constrângeri bugetare majore pentru autostrăzi în 2027",
-    "rezumat": "Bugetul pentru construcția autostrăzilor va fi de sub 10 miliarde de lei în 2027, fiind mult sub necesar. Instituția va fi nevoită să prioritizeze proiecte esențiale din cauza fondurilor reduse.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/finantare-autostrazi-2027_1009056.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/11/pasa-sibiu-pitesti-a1-boita-dn1-54365.webp",
-    "data": "2026-12-29T13:02:17Z"
-  },
-  {
-    "titlu": "Prelungire pentru numerele neutre în Transnistria",
-    "rezumat": "Parlamentul a aprobat prelungirea mecanismului de înmatriculare cu numere neutre pentru mașinile din regiunea transnistreană. Mecanismul va fi valabil până la sfârșitul anului 2028.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93771/numere-neutre-pentru-automobilele-din-regiunea-transnistreana-inca-doi-ani-parlamentul-a-prelungit-mecanismul",
-    "imagine": "https://storage.moldova1.md/images/55a829a3-2231-4234-bb02-5bdbdeac7993.jpg",
-    "data": "2026-12-29T13:02:17Z"
-  },
-  {
-    "titlu": "Elon Musk oferă acțiuni SpaceX copiilor cu conturi Trump",
-    "rezumat": "Miliardarul american intenționează să distribuie o nouă rundă de acțiuni la compania spațială SpaceX. Acestea vor ajunge la copiii care dețin un cont înregistrat.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/elon-musk-spacex-shares-trump-accounts-giveaway-2026-12",
-    "imagine": "https://i.insider.com/6b338b6d3b3f4da208658d07?width=1200&format=jpeg",
-    "data": "2026-12-29T13:02:17Z"
-  },
-  {
-    "titlu": "Statul ar putea despăgubi salariații din firme insolvabile",
-    "rezumat": "Angajații companiilor aflate în insolvență sau incapacitate de plată ar putea primi indemnizații financiare directe de la stat.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/salariatii-angajatorilor-insolvabili-ar-putea-primi-indemnizatii-de-la-stat",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b33a1fa475ec_6b3393e0d806a_parlament.webp",
-    "data": "2026-12-29T13:02:17Z"
-  },
-  {
-    "titlu": "Bateriile portabile ar putea reduce costurile energetice pentru companii",
-    "rezumat": "Specialiștii susțin că ieftinirea producției de baterii permite crearea unor dispozitive de dimensiuni reduse. Acestea ar putea ajuta companiile să își scadă facturile la energie.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/29/how-backpack-sized-batteries-are-helping-businesses-save-on-electricity-bills",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/16/63/1200x675_cmsv2_6c08d535-7e7e-5a62-8de8-3015f4a31543-10051663.jpg",
-    "data": "2026-12-29T13:02:17Z"
-  },
-  {
-    "titlu": "Papa Leon a primit un cățeluș numit Max",
-    "rezumat": "Vaticanul a publicat imagini cu noul cățeluș al Suveranului Pontif. Patrupedul a fost oferit drept cadou și a fost surprins explorând micul stat.",
-    "sursa": "CBS News World",
-    "regiune": "INT",
-    "link": "https://www.cbsnews.com/news/pope-leo-new-chow-chow-puppy-max",
-    "imagine": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/29/3f55dac0-6f68-479e-889f-cc8b4ffd94ba/thumbnail/1200x630g8/a77b6c2854b374d6ff1ac7f0eee511dd/ap26363389009849.jpg",
-    "data": "2026-12-29T13:02:17Z"
-  },
-  {
-    "titlu": "Planurile Congresului american privind marile companii de tehnologie",
-    "rezumat": "Democrații pregătesc investigații și noi proiecte legislative vizând industria tech. Atenția se va concentra pe inteligența artificială, centrele de date și relația cu administrația.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-29T13:02:17Z"
-  },
-  {
-    "titlu": "Gol neobișnuit înscris de FC Porto împotriva lui Nacional",
-    "rezumat": "FC Porto s-a impus cu scorul de 3-1 în campionatul Portugaliei. Unul dintre goluri a venit în urma unei erori majore în defensiva adverșilor.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/gol-de-cascadorii-rasului-marcat-de-porto-impotriva-lui-nacional-4685311",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyOSUyRjMxNDg1MDFfMzE0ODUwMV9X/aGF0c0FwcC1JbWFnZS0yMDI2LTEyLTI5/LWF0LTEzXzMyXzQ4LmpwZWcmdz0xMjAw/Jmg9NjMwJnpjPTEmaGFzaD1kNzcxMjVi/ZTc4YTgxZmMxYzc1ZTIyYjQyY2FmZWY1Yw==.thumb.jpg",
-    "data": "2026-12-29T13:02:17Z"
-  },
-  {
-    "titlu": "Zodia care va avea parte de un nou început în 2027",
-    "rezumat": "Uncunoscutul numerolog Mihai Voropchievici a prezentat previziunile runelor pentru anul 2027. O anumită zodie va reuși să depășească toate dificultățile actuale.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/zodia-care-scapa-de-toate-problemele-si-renaste-din-propria-cenusa-in-2027-mihai-voropchievici-incepeti-o-viata-noua-21101678",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/3-main-25.jpg",
-    "data": "2026-12-29T13:02:17Z"
-  },
-  {
-    "titlu": "Cum va schimba inteligența artificială filmările de la Hollywood",
-    "rezumat": "Hollywoodul adoptă treptat tehnologiile bazate pe inteligență artificială, inclusiv actori generați digital. Această tranziție va transforma semnificativ industria cinematografică în viitorul apropiat.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/29/from-ai-generated-actors-to-the-future-of-filmmaking-how-ai-could-reshape-hollywood-in-202",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/13/78/1200x675_cmsv2_5fee8d29-f28f-5bc5-9d38-7b00b8a38614-10051378.jpg",
-    "data": "2026-12-29T13:02:17Z"
-  },
-  {
-    "titlu": "Apelul emoționant la pace lansat de Cristiano Ronaldo",
-    "rezumat": "Atacantul portughez a transmis un mesaj puternic adresat liderilor lumii în cadrul galei Globe Soccer Awards. El i-a îndemnat pe decizienți să oprească conflictele armate.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/05468d7a58b548bb/va-rog-liderii-lumii-opriti-va-cristiano-ronaldo-discurs-coplesitor-dupa-ce-a-primit-marele-trofeu-la-globe-soccer-awards.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261229141220/cb7e3fb3-6345-4d44-8109-b87a62d6e273.png",
-    "data": "2026-12-29T13:02:17Z"
-  },
-  {
-    "titlu": "Cele mai bune unelte multifuncționale pe care le folosesc zilnic",
-    "rezumat": "Un expert în echipamente testează zeci de unelte ieftine și recomandă două modele de înaltă calitate care își merită banii.",
-    "sursa": "ZDNET",
-    "regiune": "INT",
-    "link": "https://www.zdnet.com/home-and-office/best-cheap-multitools",
-    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/img-0139.jpg",
-    "data": "2026-12-29T12:52:31Z"
   }
 ]
