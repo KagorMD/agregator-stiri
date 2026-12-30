@@ -1,5 +1,131 @@
 [
   {
+    "titlu": "Stellantis vinde pachetul de baterii către Samsung pentru 760 de milioane de euro",
+    "rezumat": "Producătorul mărcilor Jeep, Fiat și Peugeot renunță la o nouă investiție în baterii din America de Nord. Măsura vine pe fondul reducerii planurilor pentru vehicule electrice, în încercarea de a redeveni profitabil.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/30/stellantis-to-sell-us-battery-stake-to-samsung-for-760m-in-ev-rethink",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/28/80/1200x675_cmsv2_c49af491-d80d-54ec-b0ba-c9b08009d955-10052880.jpg",
+    "data": "2026-12-30T14:42:11Z"
+  },
+  {
+    "titlu": "Schimb de prizonieri între Rusia și Ucraina înaintea sărbătorilor",
+    "rezumat": "Rusia și Ucraina au efectuat un nou schimb de câte 350 de prizonieri de război. Acesta urmează unui alt schimb amplu realizat la jumătatea lunii decembrie.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/28/83/1200x675_cmsv2_57b7cf1d-81f1-5493-9783-4f2f1f37b9bb-10052883.jpg",
+    "data": "2026-12-30T14:42:11Z"
+  },
+  {
+    "titlu": "Condiții de trecere a frontierei Republicii Moldova în perioada sărbătorilor",
+    "rezumat": "Cetățenii care intenționează să traverseze frontiera Republicii Moldova în perioada sărbătorilor de iarnă sunt informați cu privire la regulile de trecere. Autoritățile oferă detalii utile pentru a evita aglomerația și timpii mari de așteptare.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/traversarea-frontierei-in-perioada-sarbatorilor-ce-trebuie-sa-stie-calatorii",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798640591083-12ulu1qzbncg.jpg",
+    "data": "2026-12-30T14:42:11Z"
+  },
+  {
+    "titlu": "Economistul Christian Năsulea, numit consilier onorific",
+    "rezumat": "Președintele Nicușor Dan a semnat decretul prin care economistul Christian Năsulea devine consilier onorific. Acesta își va prelua noile responsabilități începând cu data de 1 ianuarie.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/christian-nasulea-consilier-onorific-nicusor-dan-21102426",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/nicusor-nasulea.jpeg",
+    "data": "2026-12-30T14:42:11Z"
+  },
+  {
+    "titlu": "Un bărbat din Bălți, rănit grav după explozia unei petarde",
+    "rezumat": "Un bărbat în vârstă de 35 de ani din Bălți a ajuns la spital cu leziuni grave la mâini. Incidentul s-a produs într-un garaj, în timp ce acesta încerca să aprindă o petardă.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93881/petardele-fac-noi-victime-un-barbat-din-balti-ranit-grav",
+    "imagine": "https://storage.moldova1.md/images/c7066831-2215-47f3-9ace-f6be17cd9b0d.jpg",
+    "data": "2026-12-30T14:42:11Z"
+  },
+  {
+    "titlu": "Jindal Steel a depus oferta finală pentru preluarea combinatului Liberty Galați",
+    "rezumat": "Jindal Steel International a înaintat oferta finală de cel puțin 200 de milioane de euro pentru achiziția combinatului siderurgic și a fabricii de țevi. Urmează ca creditorii să analizeze această propunere pentru repornirea producției.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/moment-decisiv-pentru-combinatul-liberty-galati-jindal-steel-a-depus-oferta-finala-de-cel-putin-200-de-milioane-de-euro-pentru-preluare-si-repornirea-productiei_1009435.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/liberty-galati.jpg",
+    "data": "2026-12-30T14:42:11Z"
+  },
+  {
+    "titlu": "Obiect zburător neidentificat semnalat în apropiere de Briceni",
+    "rezumat": "Un obiect zburător neidentificat a fost observat în zona localității Briceni. Acesta a ieșit ulterior din raza sistemelor de monitorizare a traficului aerian.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/30/obiect-zburator-neidentificat-observat-in-apropiere-de-briceni-a-disparut-din-raza-sistemelor-de-monitorizare/315387",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F09%2F33d598a1-1cd9-4445-93af-8e30e7188de6_DesignE.webp&width=1200&height=630",
+    "data": "2026-12-30T14:42:11Z"
+  },
+  {
+    "titlu": "Incidență de securitate raportată de platforma Linktree",
+    "rezumat": "Linktree și-a avertizat utilizatorii în urma unei breșe de securitate care a afectat sistemul Intercom. Compania analizează datele care ar putea fi fost expuse.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/securitate-informatica/utilizatorii-platformei-linktree-vizati-de-un-incident-de-securitate-prin-care-persoane-neautorizate-au-accesat-date-de-contact-si-detalii-despre-conturi-19292190",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/aplicatie-linktree-iphone-app-store.jpg",
+    "data": "2026-12-30T14:42:11Z"
+  },
+  {
+    "titlu": "Biletele STB s-ar putea scumpi semnificativ în noul an",
+    "rezumat": "Tariful pentru o călătorie cu mijloacele de transport în comun ale STB este pe cale să crească de la 3 la 5 lei. De asemenea, autoritățile au în vedere montarea unor turnicheți în stații.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/economic/calatoria-cu-stb-se-scumpeste-de-la-3-la-5-lei-turnicheti-in-statii-dupa-modelul-de-la-metrou-677158.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/30/m8JToJOI5NH_3O.jpg",
+    "data": "2026-12-30T14:42:11Z"
+  },
+  {
+    "titlu": "Mecanism temporar aprobat pentru aprovizionarea energetică a Republicii Moldova",
+    "rezumat": "Guvernul a aprobat un set de măsuri provizorii pentru asigurarea energiei electrice. Noua reglementare va fi valabilă pe parcursul primului semestru al anului 2027.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/guvernul-aproba-un-mecanism-temporar-pentru-aprovizionarea-cu-energie-electrica-in-prima-jumatate-a-anului-2027",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b3505455d28a_bl8a59291.webp",
+    "data": "2026-12-30T14:42:11Z"
+  },
+  {
+    "titlu": "Fostul inspector școlar general Marinela Marc a primit un nou post",
+    "rezumat": "Marinela Marc a fost numită director adjunct la Liceul Teoretic „Gelu Voievod” din Gilău începând din ianuarie. Numirea vine prin detașare, după ce o solicitare anterioară la un alt colegiu a fost respinsă.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/marinela-marc-fost-inspector-scolar-general-al-inspectoratului-scolar-judetean-cluj-a-fost-numita-director-adjunct-al-liceului-teoretic-gelu-voievod-din-gilau-prin-detasare-initi",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/09/Marinela-Marc.jpg",
+    "data": "2026-12-30T14:42:11Z"
+  },
+  {
+    "titlu": "Miliardarul Ray Dalio donează milioane pentru conturile copiilor din statul său",
+    "rezumat": "Ray și Barbara Dalio au investit câte 250 de dolari în conturi de economii pentru aproape 230.000 de copii din Connecticut. Valoarea totală a donației se ridică la 60 de milioane de dolari.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/ray-dalio-gives-60-million-connecticut-kids-trump-accounts-2026-12",
+    "imagine": "https://i.insider.com/6b34e2593b3f4da2086590ef?width=1200&format=jpeg",
+    "data": "2026-12-30T14:42:11Z"
+  },
+  {
+    "titlu": "Dispozitivele purtabile testate în 2026 aduc funcții avansate de sănătate",
+    "rezumat": "Noile gadgeturi testate pe parcursul anului vin cu senzori medicali inovatori. Acestea permit o monitorizare mult mai detaliată și precisă a stării de sănătate a utilizatorilor.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/tech/zdnet-best-of-2026-wearables",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/Wearables-image-1.jpg",
+    "data": "2026-12-30T14:42:11Z"
+  },
+  {
+    "titlu": "Destinația exotică unde turiștii pot petrece Revelionul de trei ori",
+    "rezumat": "Regiunea izodată Cameron Corner din deșertul australian oferă o experiență unică de Anul Nou. Datorită intersecției a trei fusuri orare, turiștii pot număra invers trecerea dintre ani de trei ori în aceeași noapte.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/un-pas-un-alt-fus-orar-si-inca-un-revelion-locul-care-atrage-turistii-de-sarbatori",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/desert-australia.png",
+    "data": "2026-12-30T14:42:11Z"
+  },
+  {
     "titlu": "Bilanțul extern al României pentru anul 2026",
     "rezumat": "Președintele Nicușor Dan a declarat că 2026 a fost un an extrem de activ în politica externă și de securitate. Șeful statului a avut peste 30 de deplasări externe și numeroase întâlniri cu lideri internaționali.",
     "sursa": "News.ro",
@@ -6172,131 +6298,5 @@
     "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
     "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
     "data": "2026-12-30T00:42:17Z"
-  },
-  {
-    "titlu": "Startup-ul 1X livrează primii roboți autonomi către apropiați",
-    "rezumat": "Compania de robotică a început livrările primului său lot de roboți Neo. Aceștia vor funcționa autonom, renunțându-se la planul inițial de control de la distanță prin operatori umani.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/1x-shipping-household-neo-robot-to-friends-and-family-teleoperation-2026-12",
-    "imagine": "https://i.insider.com/6b342cb10d57e526fdfcf684?width=1200&format=jpeg",
-    "data": "2026-12-30T00:42:17Z"
-  },
-  {
-    "titlu": "Kim Jong Un critică dur atacul SUA, dar laudă relația cu Trump",
-    "rezumat": "Liderul nord-coreean a condamnat ferm intervenția Statelor Unite în Cuba, considerând-o o gravă încălcare a suveranității. În același timp, acesta a ținut să sublinieze că păstrează relații personale excelente și sentimente pozitive față de Donald Trump.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/kim-jong-condamna-cea-mare-fermitate-atacul-sua-cuba-drept-cea-grava-forma-incalcare-suveranitatii-anunta-relatii-personale-excelente-trump-fata-sentimente-pozitive-1922403430002026120223100724",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23100724/1/kju-trump-cuba-tw.jpg?width=640",
-    "data": "2026-12-30T00:42:17Z"
-  },
-  {
-    "titlu": "Creatorul Mathematica: Oamenii ar trebui să fie rușinați de progresele AI în matematică",
-    "rezumat": "Stephen Wolfram susține că omenirea ar fi trebuit să reușească singură descoperirile matematice la care a ajuns inteligența artificială. Ac Acesta consideră că aceste realizări ale AI ar trebui să le dea de gândit cercetătorilor umani.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/stephen-wolfram-human-should-be-embarrassed-ai-math-breakthroughs-2026-12",
-    "imagine": "https://i.insider.com/6b3437160d57e526fdfcf6b0?width=1200&format=jpeg",
-    "data": "2026-12-30T00:32:25Z"
-  },
-  {
-    "titlu": "Fiica lui Fidel Castro vede Cuba mai aproape de libertate ca niciodată",
-    "rezumat": "Alina Fernandez a declarat pentru CBS News că regimul de la Havana se află în cel mai fragil moment din ultimii 67 de ani. Aceasta susține că insula este acum mai aproape de libertate decât oricând de la preluarea puterii de către tatăl său.",
-    "sursa": "CBS News World",
-    "regiune": "INT",
-    "link": "https://www.cbsnews.com/news/fidel-castro-daughter-alina-fernandez-cuba-government",
-    "imagine": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/29/c1c9f8d0-e51b-4d60-a8b7-730a6e9aac52/thumbnail/1200x630/07282dda9b1f28a75797d169956c4a9f/benavides-evening-news-cuba-day-2-rem301-sub-03-frame-12847.jpg",
-    "data": "2026-12-30T00:22:22Z"
-  },
-  {
-    "titlu": "Franța înființează o nouă unitate pentru a opri bărcile cu migranți",
-    "rezumat": "Autoritățile franceze au creat o structură specială destinată interceptării ambarcațiunilor care pleacă de pe plaje izolate. Măsura vine în contextul în care traversările Canalului Mânecii au scăzut la cel mai redus nivel anual din ultimii șase ani.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/uk/politics/france-migrant-taxi-boats-police-unit-b3109724.html",
-    "imagine": "https://static.independent.co.uk/2026/12/29/17/48/01MB0M7RRZYHXF8XBEVJ9EFHDS.jpg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-30T00:22:22Z"
-  },
-  {
-    "titlu": "Avertisment din Israel: Iranul ar fi trimis drone în Cuba",
-    "rezumat": "Serviciile israeliene l-ar fi informat pe Donald Trump că Teheranul a livrat drone Cubei. Dispozitivele ar putea fi utilizate pentru atacuri pe teritoriul SUA, inclusiv asupra reședinței Mar-a-Lago din Florida.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/externe/israelul-l-ar-fi-avertizat-pe-trump-ca-iranul-a-trimis-drone-in-cuba-care-ar-putea-lovi-mar-a-lago-23867398",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/10/8163601-hepta_mediafax_foto-dpa_hepta.jpg",
-    "data": "2026-12-30T00:22:22Z"
-  },
-  {
-    "titlu": "Explozii puternice la Kiev în timpul unei alerte de rachete",
-    "rezumat": "Mai multe explozii s-au auzit la Kiev în noaptea de marți spre miercuri. Incidentul a avut loc pe fondul unei alerte de atacuri rusești cu rachetă.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/explozii-la-kiev-in-urma-unei-alerte-cu-privire-la-atacuri-rusesti-cu-racheta-1922400330312026120223100683",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23100683/1/putin-tw6.jpg?width=640",
-    "data": "2026-12-30T00:12:33Z"
-  },
-  {
-    "titlu": "Avertisment din partea Iranului pentru Coreea de Sud",
-    "rezumat": "Teheranul a reacționat după ce parlamentul de la Seul a votat prelungirea misiunii navale în apele din sudul Omanului. Unitatea militară sud-coreeană asigură protecția navelor comerciale în zona Strâmtorii Ormuz.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20090303__Hkg2160206__v2__HighRes__SkoreaSomaliaUnrestPiracy-1795400902.jpg?resize=1920%2C1440",
-    "data": "2026-12-30T00:12:33Z"
-  },
-  {
-    "titlu": "Sîbiga avertizează că situația din Cuba poate afecta atenția asupra Ucrainei",
-    "rezumat": "Oficialul ucrainean consideră că acțiunile Statelor Unite în Cuba riscă să deturneze atenția internațională de la conflictul din Ucraina. Declanșarea unor noi crize poate diminua sprijinul occidental acordat Kievului.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/sibiga-atacurile-sua-in-cuba-pot-distrage-atentia-de-la-razboiul-din-ucraina",
-    "imagine": "https://www.ziarulnational.md/getimages/860x569x2/large/6b343e1d481ee_zaporojie-tw15.webp",
-    "data": "2026-12-30T00:12:33Z"
-  },
-  {
-    "titlu": "Rolul lui Marco Rubio și Pete Hegseth în atacurile din Cuba",
-    "rezumat": "Cei doi oficiali americani au avut contribuții esențiale, dar diferite, în stabilirea strategiei, a direcției diplomatice și a consecințelor operațiunii militare. Implicarea lor reflectă modul în care administrația de la Washington își coordonează acțiunile externe și politica de apărare.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b34219be00a2-1798578587.jpg?resize=1920%2C1440",
-    "data": "2026-12-30T00:02:27Z"
-  },
-  {
-    "titlu": "Artex, noua unealtă bazată pe inteligență artificială folosită în atacuri cibernetice",
-    "rezumat": "Instrumentul de hacking Artex a provocat numeroase probleme la nivel global. Directorul companiei la care lucra creatorul programului i-a justificat lansarea publică.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/artex-ai-hacking-tool-tsunami-cyberattacks-2026-12",
-    "imagine": "https://i.insider.com/6b33edd60d57e526fdfcf51f?width=1200&format=jpeg",
-    "data": "2026-12-29T23:52:08Z"
-  },
-  {
-    "titlu": "Atac cibetic masiv în Franța: zeci de milioane de date cadastrale, compromise",
-    "rezumat": "Datele a peste 35 de milioane de proprietari privați din Franța ar putea fi furate. Incidentul a vizat serviciul de consultare a planului cadastral administrat de fisc.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/peste-35-de-milioane-de-date-de-identificare-ale-unor-proprietari-ar-putea-sa-fi-fost-furate-in-franta-intr-un-atac-cibernetic-la-serviciile-de-cadastru-1922404430422026120123100624",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23100624/1/franta-min-finantelor-quai-de-bercy-afp.jpg?width=640",
-    "data": "2026-12-29T23:52:08Z"
-  },
-  {
-    "titlu": "Zelenski avertizează că Rusia pregătește un atac masiv de Anul Nou",
-    "rezumat": "Autoritățile de la Kiev anunță că Moscova are pregătite aproximativ 70 de rachete înainte de o posibilă armistițiu. Populația este sfătuită să își facă rezerve de apă.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2308164923-1796659786.jpg?resize=1920%2C1440",
-    "data": "2026-12-29T23:42:29Z"
-  },
-  {
-    "titlu": "Descoperire revoluționară în optică: LED-ul care sfidează fizica clasică",
-    "rezumat": "Cercetătorii au reușit să transforme nanoparticule izolatoare în surse de lumină pură cu ajutorul unor antene moleculare. Această inovație ar putea avansa semnificativ tehnologiile medicale, cum ar fi detectarea cancerului și imagistica tisulară profundă.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/lanthanide-doped-nanoparticle.webp",
-    "data": "2026-12-29T23:32:35Z"
   }
 ]
