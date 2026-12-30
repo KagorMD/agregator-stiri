@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Accident rutier la Suceava cu un microbuz din Republica Moldova",
+    "rezumat": "Un microbuz înmatriculat în Republica Moldova a fost implicat într-un accident în localitatea Salcea din județul Suceava. Două persoane au fost transportate la spital pentru îngrijiri medicale.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/be1b392d15c4493e/foto-accident-la-suceava-cu-un-microbuz-inmatriculat-in-republica-moldova-doi-pasageri-transportati-la-spital.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261230221220/61aa62156cfa7b59816dc9adbe7ae9c437f6b7c47db8b6f09a6a0b293dbc88e8.png",
+    "data": "2026-12-30T20:32:42Z"
+  },
+  {
+    "titlu": "Peste 22 de milioane de tone de mărfuri transportate rutier",
+    "rezumat": "Vehiculele de transport rutier din Republica Moldova au transportat 22,5 milioane de tone de mărfuri în primele nouă luni ale anului. Peste 84% din acest volum reprezintă transport intern, conform datelor oficiale.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/circa-225-milioane-de-tone-de-marfuri-transportate-pe-cale-rutiera-in-noua-luni",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798662725712-qgub51nu0s8.jpg",
+    "data": "2026-12-30T20:32:42Z"
+  },
+  {
+    "titlu": "Reacții dure după cererea de despăgubire a Domnicăi Manole",
+    "rezumat": "Solicitarea președintei Curții Constituționale privind compensațiile pentru inflație a stârnit controverse. Un deputat a declarat că aceasta a primit deja despăgubiri suficiente din partea statului.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/e1385e71ac0418eb/cererea-de-compensatii-a-domnicai-manole-considerata-absurda-deputat-pas-are-salariu-mare-nu-moare-de-foame-video.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026123021120/fa99be7c-03ec-4691-8104-a43af67d5c9e.jpg",
+    "data": "2026-12-30T20:32:42Z"
+  },
+  {
+    "titlu": "Operațiuni de sabotaj atribuite Rusiei în mai multe state europene",
+    "rezumat": "O investigație recentă documentează un an de sabotaje, incendieri și atacuri cibernetice în Europa. Aceste acțiuni sunt puse pe seama unor operațiuni clandestine coordonate de la Moscova.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/frontul-invizibil-sabotajul-la-comanda-cum-isi-recruteaza-rusia-executantii-operatiunilor-clandestine-in-europa",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/sabotaj-la-comanda.png",
+    "data": "2026-12-30T20:32:42Z"
+  },
+  {
+    "titlu": "Aderarea României la OCDE ar putea reduce dobânzile în câteva luni",
+    "rezumat": "Guvernul face eforturi susținute pentru finalizarea aderării României la OCDE în următoarele luni. Oficialii estimează că acest pas va facilita împrumuturi mai avantajoase și scăderea dobânzilor.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/niculescu-intram-ocde-proiectul-proiectul-acestui-guvern-cateva-luni-imi-doresc-vor-scadea-dobanzile-ne-vom-imprumuta-facem-toate-eforturile-tin-asta-1922402730422026122223104029",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23104029/1/screenshot-2026-12-23-113936.png?width=640",
+    "data": "2026-12-30T20:32:42Z"
+  },
+  {
+    "titlu": "Energia geotermală promite transformări majore în rețelele electrice",
+    "rezumat": "Sectorul energiei geotermale a înregistrat progrese semnificative în ultimul an. Specialiștii anticipează o dezvoltare majoră și o influență vizibilă asupra rețelelor energetice începând din 2027.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/11/mazama-project-athena-rig-sunset.jpeg?resize=1200,675",
+    "data": "2026-12-30T20:32:42Z"
+  },
+  {
+    "titlu": "Mirel Rădoi negociază preluarea unei noi echipe cu două condiții",
+    "rezumat": "Antrenorul Mirel Rădoi ar putea reveni pe banca tehnică la începutul anului 2027. Acesta a înaintat două condiții clare pentru a semna noul contract.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-extern/echipa-cu-care-negociaza-mirel-radoi-romanul-a-pus-doua-conditii-sa-semneze.html",
+    "imagine": "https://www.sport.ro/img/2026/09/09/194923/radoi-deschidere.jpeg?fm=jpg&q=80&fit=crop&crop=898%2C506%2C0%2C0&w=1280",
+    "data": "2026-12-30T20:32:42Z"
+  },
+  {
+    "titlu": "Facturile la energie electrică cresc pentru toți consumatorii",
+    "rezumat": "Noile tarife de transport și distribuție a energiei electrice intră în vigoare la 1 ianuarie. Toate facturile consumatorilor casnici vor crește, valoarea exactă fiind influențată de zona de rețea.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/pretul-energiei-electrice-creste-pentru-toata-lumea-de-la-1-ianuarie-cat-vom-plati-in-plus-fiecare_1008866.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/04/contor-retea.jpg",
+    "data": "2026-12-30T20:32:42Z"
+  },
+  {
     "titlu": "Avertismentul premierului privind riscul unei noi crize politice",
     "rezumat": "Premierul Luca Niculescu le cere parlamentarilor să cântărească bine înainte de a depune o moțiune de cenzură. El subliniază că o nouă criză politică nu va face decât să agraveze situația actuală, având în vedere că finalul unei astfel de crize este imprevizibil.",
     "sursa": "News.ro",
@@ -6225,78 +6297,6 @@
     "regiune": "MD",
     "link": "https://unimedia.info/ro/news/e2fa70ae4b81da93/carburantii-se-scumpesc-in-ultima-zi-din-an-ce-preturi-a-stabilit-anre-pentru-benzina-si-motorina.html",
     "imagine": "https://media.unimedia.info/unimedia/20261230111248/1ecc3b91237ad1ab1793631229919aa6989ff3e2a2f3046d68c7a1c4e2f94f5f.png",
-    "data": "2026-12-30T10:02:37Z"
-  },
-  {
-    "titlu": "Sisteme rusești S-400 nu mai sunt în Turcia",
-    "rezumat": "Ministerul Apărării a confirmat că sistemele antirachetă S-400 au fost îndepărtate din Turcia. Donald Trump a sugerat anterior că Ankara ar putea reveni în programul avioanelor F-35 dacă renunță la această tehnică.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/25/80/1200x675_cmsv2_3daf5082-8401-5908-9113-a26f4d8d4673-10052580.jpg",
-    "data": "2026-12-30T10:02:37Z"
-  },
-  {
-    "titlu": "Virgil Popescu: România va avea gaze din Marea Neagră",
-    "rezumat": "Europarlamentarul PNL susține că proiectele energetice începute în mandatul său dau roade. Anul 2027 va debuta cu introducerea gazului românesc din Marea Neagră în sistemul național.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/europarlamentarul-pnl-virgil-popescu-bilantul-real-anului-2026-arata-deciziile-bune-strategice-produc-rezultate-dupa-guvernare-2027-incepe-gaz-romanesc-marea-neagra-sistem-ceea-e-putin-lucru-1922403830002026121123101791",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23101791/1/598373639-1418972696250721-2558692675861995692-n.jpg?width=640",
-    "data": "2026-12-30T10:02:37Z"
-  },
-  {
-    "titlu": "Mai multe orașe din Republica Moldova au anulat focurile de artificii",
-    "rezumat": "Șaisprezece orașe, printre care Bălți și Cahul, au renunțat la focurile de artificii pentru noaptea de Revelion. În schimb, capitala Chișinău și alte câteva localități vor menține aceste spectacole.",
-    "sursa": "Diez.md",
-    "regiune": "MD",
-    "link": "https://diez.md/2026/12/30/lista-celor-16-orase-din-republica-moldova-care-au-renuntat-la-focurile-de-artificii-de-revelion-cine-s-a-opus-initiativei",
-    "imagine": "https://diez.md/wp-content/uploads/2026/12/img-2-din-14.12.2025-scaled-1.jpg",
-    "data": "2026-12-30T10:02:37Z"
-  },
-  {
-    "titlu": "Ungaria pregătește trecerea la moneda euro",
-    "rezumat": "Guvernul de la Budapesta și Banca Națională vor stabili anul viitor un calendar pentru adoptarea euro. Planul include și intrarea în mecanismul ratelor de schimb ERM-2, considerat anticamera zonei euro.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/ungaria-dispare-celebrul-forint-unguresc-guvernul-de-la-budapesta-si-banca-nationala-pregatesc-calendarul-aderarii-la-euro_1009341.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/04/forint-euro-54687.jpg",
-    "data": "2026-12-30T10:02:37Z"
-  },
-  {
-    "titlu": "Dmitri Mandrîcenco vorbește despre absența din naționala Moldovei",
-    "rezumat": "Atacantul moldovean a reușit o dublă istorică cu Dinamo Batumi, câștigând campionatul și cupa Georgiei. El a comentat că absența sa de la lotul național se datorează unor evoluții mai puțin reușite din trecut.",
-    "sursa": "Moldfootball",
-    "regiune": "MD",
-    "link": "https://moldfootball.com/ru/news/dmitrii-mandrychenko-o-zolotom-duble-sbo",
-    "imagine": "https://moldfootball.com/upfiles/info_line/401fbb809bf16bd967265c1d9b5a191340896894.jpg",
-    "data": "2026-12-30T10:02:37Z"
-  },
-  {
-    "titlu": "Protest al fermierilor la Basarabeasca împotriva importurilor",
-    "rezumat": "Mai mulți agricultori protestează la intrarea în localitatea Abaclia, solicitând prelungirea licențierii importurilor de cereale din Ucraina. De asemenea, aceștia cer rambursarea accizelor la motorină.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/fermierii-protesteaza-la-basarabeasca-guvernul-nu-a-prelungit-licentierea-importurilor-de-cereale",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798624742795-arajwn35ep4.jpg",
-    "data": "2026-12-30T10:02:37Z"
-  },
-  {
-    "titlu": "Noi descoperiri în cazul accidentului mortal din București",
-    "rezumat": "Anchetatorii au făcut noi descoperiri în locuința șoferului de 25 de ani implicat în accidentul grav soldat cu decesul unei bătrâni. Alte două femei au fost rănite în urma impactului.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/ce-au-descoperit-anchetatorii-in-locuinta-tanarului-de-25-de-ani-care-a-lovit-doua-femei-cu-masina-si-a-ucis-o-batrana-21102152",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/https___www-gandul-ro_wp-content_uploads_2026_12_whatsapp-image-2026-12-28-at-11-50-54-1.webp",
-    "data": "2026-12-30T10:02:37Z"
-  },
-  {
-    "titlu": "Digitalizarea sistemului medical din 2027",
-    "rezumat": "Începând cu 1 ianuarie 2027, toate documentele medicale, inclusiv biletele de trimitere, vor fi emise exclusiv în format electronic. Măsura vizează modernizarea și simplificarea birocrației din sănătate.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/anunturi/digitalizarea-sistemului-sanitar-biletele-de-trimitere-si-alte-documentele-medicale-devin-electronice-de-la-1-ianuarie-2027-19292196",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/11/Alexandru-Rogobete.jpg",
     "data": "2026-12-30T10:02:37Z"
   }
 ]
