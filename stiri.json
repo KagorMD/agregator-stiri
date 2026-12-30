@@ -1,5 +1,122 @@
 [
   {
+    "titlu": "Hotelurile spectaculoase care se vor deschide în întreaga lume în 2027",
+    "rezumat": "Printre cele mai așteptate unități de cazare din 2027 se numără o stațiune inspirată de dinozauri, o insulă privată din Brazilia și un tabăr de lux pe platourile de sare din Bolivia.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/30/17-of-the-worlds-most-exciting-new-hotels-and-places-to-stay-in-2027",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/20/17/1200x675_cmsv2_3727699b-81f7-5f7f-ae24-a2d072164a43-10052017.jpg",
+    "data": "2026-12-30T10:32:32Z"
+  },
+  {
+    "titlu": "Impactul ecologic al proiectelor de desalinizare din zona Corpus Christi",
+    "rezumat": "Locuitorii și pescarii din Texas observă îndeaproape zona de coastă, în timp ce specialiștii analizează consecințele asupra ecosistemului marin local.",
+    "sursa": "Inside Climate News",
+    "regiune": "INT",
+    "link": "https://insideclimatenews.org/news/30122026/the-environmental-consequences-of-desalination-in-corpus-christi",
+    "imagine": "https://insideclimatenews.org/wp-content/uploads/2026/12/Roberts-Point-Park.jpg",
+    "data": "2026-12-30T10:32:32Z"
+  },
+  {
+    "titlu": "Termen nou pentru finalizarea centralei energetice de la Iernut",
+    "rezumat": "Romgaz a anunțat o nouă amânare pentru punerea în funcțiune a centralei de la Iernut, noul termen fiind stabilit pentru 30 iunie 2027. Această investiție strategică este esențială pentru asigurarea securității energetice a României.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/un-nou-termen-pentru-centrala-strategica-de-la-iernut-30-iunie-2027-dupa-cel-putin-sase-amanari-romania-inca-asteapta-cei-430-mw-de-care-are-mare-nevoie_1009347.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/chisalita-iernut.jpeg",
+    "data": "2026-12-30T10:32:32Z"
+  },
+  {
+    "titlu": "Alerte de drone în mai multe județe și avioane F-16 ridicate de la Fetești",
+    "rezumat": "Ministerul Apărării a raportat noi contacte radar în județul Botoșani, fiind dispusă ridicarea de urgență a unor aeronave militare pentru monitorizarea situației.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/alerte-de-drone-in-botosani-si-tulcea-doua-aeronave-f16-ridicate-de-la-fetesti-677125.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F30%2F677125%2Ff-16-2-08dc2a68.jpg&w=1200&h=630&c=1",
+    "data": "2026-12-30T10:32:32Z"
+  },
+  {
+    "titlu": "O pacientă și-a recăpătat încrederea și zâmbetul după ani de teamă",
+    "rezumat": "După aproape două decenii în care a evitat stomatologul de teamă, o pacientă a reușit să-și recupereze sănătatea dentară și bucuria de a zâmbi în urma unei intervenții la o clinică de specialitate.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/b4250793cba7e870/one-life-un-zambet-frumos-poate-schimba-o-viata-povestea-unei-paciente-care-si-a-recapatat-increderea.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026123012124/13861e83-0e8e-4c5e-9c30-616a4d5f0a01.jpg",
+    "data": "2026-12-30T10:32:32Z"
+  },
+  {
+    "titlu": "Protestele fermierilor continuă în sudul Republicii Moldova cu tehnică agricolă",
+    "rezumat": "Agricultorii au ieșit din nou în stradă pentru a treia zi consecutiv, cerând menținerea licențierii importurilor de cereale din Ucraina și pe parcursul anului 2027.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/video-protestele-fermierilor-ajung-in-sudul-moldovei-ministrul-agriculturii-nu-vom-reveni-la-licentiere",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/protest-basarabeasca.jpg",
+    "data": "2026-12-30T10:32:32Z"
+  },
+  {
+    "titlu": "Vladimir Mitru preia mandatul de deputat lăsat vacant de Alexandr Stoianoglo",
+    "rezumat": "Candidatul de pe lista Blocului electoral „Alternativa” a confirmat că va prelua mandatul rămas vacant și va activa în Parlament ca deputat neafiliat.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/vladimir-mitru-accepta-mandatul-de-deputat-vacant-dupa-demisia-lui-alexandr-stoianoglo",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798626596164-zndgyswklc.png",
+    "data": "2026-12-30T10:32:32Z"
+  },
+  {
+    "titlu": "Noi scumpiri pentru carburanți în ultima zi din an",
+    "rezumat": "Șoferii vor plăti mai mult pentru benzină și motorină, conform noilor plafoane stabilite de ANRE pentru finalul anului.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/benzina-si-motorina-se-scumpesc-in-ultima-zi-a-anului",
+    "imagine": "https://bani.md/wp-content/uploads/2026/08/benzina.webp",
+    "data": "2026-12-30T10:32:32Z"
+  },
+  {
+    "titlu": "Vremea extremă agravează criza din taberele de refugiați din Fâșia Gaza",
+    "rezumat": "Peste 1,4 milioane de persoane strămutate se confruntă cu furtuni de iarnă și temperaturi scăzute, în timp ce adăposturile provizorii cedează, iar riscul epidemiologic crește.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261226__E3F46WJ__v2__HighRes__TopshotPalestinianIsraelConflictGaza-1798614525.jpg?resize=1920%2C1440",
+    "data": "2026-12-30T10:32:32Z"
+  },
+  {
+    "titlu": "Turcia elimină sistemele S-400 și face un pas spre avioanele F-35",
+    "rezumat": "Ministerul Apărării de la Ankara a anunțat retragerea sistemelor de apărare rusești din țară, deschizând calea spre o posibilă revenire în programul american F-35.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/turcia-anunta-ca-sistemele-rusesti-de-aparare-aeriana-s-400-au-fost-scoase-din-tara-facand-un-pas-catre-revenirea-in-programul-sua-de-furnizare-a-avioanelor-f-35-1922402730162026121223101845",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23101845/1/s-400-x.jpg?width=640",
+    "data": "2026-12-30T10:32:32Z"
+  },
+  {
+    "titlu": "Replici acide între foști și actuali demnitari pe tema stocurilor de muniție",
+    "rezumat": "Fostul ministru al Apărării l-a contrazis public pe succesorul său în funcție, respingând acuzațiile legate de gestionarea solicitărilor de echipament militar pentru tancurile Abrams.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/replica-lui-miruta-pentru-oprea-dupa-ce-gresiti-macar-nu-mai-claxonati-ca-va-faceti-si-mai-tare-de-ras-4099947",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOSUyRjE3JTJGMjk2MzYzMF8yOTYz/NjMwX0NvcHktb2YtVW50aXRsZWQtMjgu/cG5nJnc9MTIwMCZoPTYzMCZ6Yz0xJmhh/c2g9YmVlMjgyOTI2ZDNiOTkyMTBlNzdlNTRjOWQyMmRhM2U=.thumb.jpg",
+    "data": "2026-12-30T10:32:32Z"
+  },
+  {
+    "titlu": "Un studiu pe termen lung schimbă percepția despre alimentele ultraprocesate",
+    "rezumat": "Cercetările recente arată că nu toate produsele din această categorie, cum ar fi anumite tipuri de pâine integrală sau iaurturi, sunt la fel de nocive precum dulciurile industriale.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/nu-toate-alimentele-ultraprocesate-sunt-nocive-pentru-sanatate-un-studiu-realizat-pe-parcursul-a-30-de-ani-schimba-perspectiva-asupra-alimentatiei",
+    "imagine": "https://playtech.ro/wp-content/uploads/2024/07/fast-food-1-scaled.jpg",
+    "data": "2026-12-30T10:32:32Z"
+  },
+  {
+    "titlu": "Vladimir Mitru acceptă mandatul de parlamentar după plecarea lui Stoianoglo",
+    "rezumat": "Politicianul a semnat declarația de consimțământ pentru preluarea fotoliului de deputat în Parlamentul Republicii Moldova, urmând ca procedurile legale să fie finalizate.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/0e315890e83558e8/a-cerut-retragerea-din-man-dar-a-acceptat-mandatul-de-deputat-in-locul-lui-stoianoglo-vladimir-mitru-a-semnat-declaratia-de-consimtamant.html",
+    "imagine": "https://media.unimedia.info/unimedia/2026123012120/e64eda250dae961f64e198c81ee19d3d23f528cc79013e52b3a574b1a11c82a7.jpg",
+    "data": "2026-12-30T10:32:32Z"
+  },
+  {
     "titlu": "Primarul din Codru, trimis în judecată pentru deszăpezire fictivă",
     "rezumat": "Primarul orașului Codru, Stelian Manic, și administratorul unei firme au fost trimiși în judecată. Aceștia sunt acuzați că au prejudiciat bugetul local cu 327.000 de lei pentru servicii de deszăpezire neprestate.",
     "sursa": "Deschide.md",
@@ -6181,122 +6298,5 @@
     "link": "https://www.businessinsider.com/quit-job-solo-trip-find-myself-unexpected-lessons-takeaways-2026-12",
     "imagine": "https://i.insider.com/6b295bb4d127bc0570cee1d6?width=1200&format=jpeg",
     "data": "2026-12-29T16:52:06Z"
-  },
-  {
-    "titlu": "Alessandro Del Piero propune o reformă radicală în fotbal",
-    "rezumat": "În cadrul World Sports Summit, Alessandro Del Piero a discutat despre viitorul fotbalului alături de alte vedete ale sportului. Fostul campion italian a lansat o idee controversată privind schimbarea regulilor jocului.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/marele-alessandro-del-piero-a-propus-cea-mai-mare-schimbare-din-istoria-fotbalului-nu-sunt-nebun-4685719",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyOSUyRjMxNDkwODhfMzE0OTA4OF9D/YXB0dXJhLWRlLWVjcmFuLTIwMjYtMTIt/MjktMTg0MDUwLnBuZyZ3PTEyMDAmaD02/MzAmemM9MSZoYXNoPWNlNzBjNTkxNzJkYWRhNzFhN2ViMDUzZTQ0NDkxMzNl.thumb.jpg",
-    "data": "2026-12-29T16:52:06Z"
-  },
-  {
-    "titlu": "Schimb masiv de prizonieri anunțat de Trump între Rusia și Ucraina",
-    "rezumat": "Donald Trump a anunțat un plan pentru schimbul a 1.400 de prizonieri de război între Rusia și Ucraina. Operațiunea ar urma să aibă loc înainte de sfârșitul anului.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/trump-anunta-un-schimb-de-1400-de-prizonieri-intre-ucraina-si-rusia-inainte-de-anul-nou",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x675x2/large/6b33cda716bfe_prizonieri-ucraineni-x.webp",
-    "data": "2026-12-29T16:52:06Z"
-  },
-  {
-    "titlu": "Bugetul CNAS, suplimentat cu 388 milioane lei de la Guvern",
-    "rezumat": "Guvernul a alocat fonduri suplimentare din rezerva bugetară pentru Casa Națională de Asigurări de Sănătate. Ministrul Sănătății a confirmat decizia marți.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/guvernul-acorda-inca-388-de-milioane-de-lei-casei-nationale-de-asigurari-de-sanatate-din-fondul-de-rezerva_1009192.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/01/Alexandru-Rogobete.jpg",
-    "data": "2026-12-29T16:52:06Z"
-  },
-  {
-    "titlu": "Liderii tehnologiei vor depune mărturie în Congres despre AI",
-    "rezumat": "Elon Musk, Mark Zuckerberg și Sam Altman au acceptat să se prezinte în fața Congresului SUA. Audierea privind inteligența artificială va avea loc pe 9 februarie.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/musk-zuckerberg-altman-testify-congress-ai-hearing-122926",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/altman-and-zuckerberg-122926.jpg",
-    "data": "2026-12-29T16:52:06Z"
-  },
-  {
-    "titlu": "România poate extrage metale rare din reziduurile industriale",
-    "rezumat": "O nouă tehnologie permite recuperarea pământurilor rare din nămolul roșu rezultat la rafinarea aluminiului. Proiectul reprezintă o oportunitate economică majoră pentru industria electronică din România.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/deseul-industrial-pe-care-romania-l-ar-putea-2582598.html",
-    "imagine": "https://cdn.adh.reperio.news/image-f/fe70a140-7b59-4f03-b20e-19f043b3e0ac/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-29T16:52:06Z"
-  },
-  {
-    "titlu": "Băiatul dispărut din Fetești a fost găsit în siguranță",
-    "rezumat": "Poliția a anunțat recuperarea minorului de 10 ani care dispăruse după ce plecase de acasă. Copilul este teafăr și a fost înapoiat familiei.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/a60794093551d906/baiatul-de-10-ani-din-fetesti-dat-disparut-dupa-ce-a-plecat-ieri-de-acasa-si-nu-s-a-intors-a-fost-gasit-ce-spune-politia.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261229181244/1a2f14fb7fda01115d3440dc20ae3bb5ad1981b92f72485ddc3a39f3c7197548.png",
-    "data": "2026-12-29T16:52:06Z"
-  },
-  {
-    "titlu": "Controverse politice privind compensațiile Domnicăi Manole",
-    "rezumat": "Solicitarea președintei Curții Constituționale de a primi despăgubiri de peste jumătate de milion de lei a generat critici în Parlament. Opoziția contestă oportunitatea plății acestor sume în contextul inflației ridicate.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93798/compensatiile-pentru-domnica-manole-au-generat-dispute-in-parlament--inflatia-a-afectat-toata-populatia-nu-numai-pe-ea-",
-    "imagine": "https://storage.moldova1.md/images/ce06d0a3-72b0-4ccb-81fc-83b2a445d8ef.jpg",
-    "data": "2026-12-29T16:52:06Z"
-  },
-  {
-    "titlu": "Extinderea căii navigabile Paraná pune în pericol pescarii argentinieni",
-    "rezumat": "Proiectul de adâncire a fluviului Paraná stârnește îngrijorări serioase în rândul comunităților locale de pescari. Aceștia se tem că lucrările le vor distruge sursa principală de venit.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/2026/12/as-argentina-deepens-parana-waterway-fishers-fear-losing-their-livelihoods",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/27215235/Daniella-Fernandez-Realin-2656.jpg",
-    "data": "2026-12-29T16:52:06Z"
-  },
-  {
-    "titlu": "Parlamentul a încheiat sesiunea ordinară de toamnă",
-    "rezumat": "Deputații au votat marți o hotărâre privind încheierea celei de-a doua sesiuni ordinare din acest an. Lucrările s-au desfășurat pe parcursul lunilor septembrie-decembrie.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/parlamentul-a-incheiat-sesiunea-ordinara-de-toamna",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798562476601-8klfhvylfx6.jfif",
-    "data": "2026-12-29T16:42:42Z"
-  },
-  {
-    "titlu": "Cele mai frumoase șase insule grecești recomandate de un localnic",
-    "rezumat": "Un locuitor din Grecia care a vizitat peste 30 de insule recomandă șase destinații de top. Printre acestea se numără Corfu, Sifnos, Creta și Hydra.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/best-greek-islands-to-visit-from-local-frequent-traveler-2026-12",
-    "imagine": "https://i.insider.com/6b33e0170d57e526fdfcf4ca?width=1200&format=jpeg",
-    "data": "2026-12-29T16:42:42Z"
-  },
-  {
-    "titlu": "Poziția Italiei privind continuarea ajutorului militar pentru Ucraina",
-    "rezumat": "Guvernul italian a aprobat un decret care menține cadrul legal pentru sprijinirea Ucrainei până în 2027. Totuși, executivul s-a angajat să nu mai trimită echipamente militare noi în perioada următoare.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/motivul-pentru-care-italia-intrerupe-ajutorul-militar-pentru-ucraina-4099279",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMyUyRjA1JTJGMjYyNTk5OV8yNjI1/OTk5X3Bob3RvLWNvbGxhZ2VfcG5nLTgw/LnBuZyZ3PTEyMDAmaD02MzAmemM9MSZo/YXNoPThlM2ZhYWFmNGRmZjc3YmQyYzYyODdlZWZjMzU4NTZh.thumb.jpg",
-    "data": "2026-12-29T16:42:42Z"
-  },
-  {
-    "titlu": "Marea Britanie avertizează că incidentul rusesc amenință securitatea europeană",
-    "rezumat": "Îngrijorările legate de stabilitatea regională s-au amplificat. Situația tensionată survine în timp ce Ucraina și Rusia se pregătesc pentru un nou armistițiu fragil.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/russia-threatened-europe-finland-missile-ukraine-war-ceasefire-b3109662.html",
-    "imagine": "https://static.independent.co.uk/2026/12/29/14/2311130083..?trim=105,0,105,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-29T16:42:42Z"
-  },
-  {
-    "titlu": "Roci lunare din misiunea Apollo contrazic teoriile despre oceanele Terrei",
-    "rezumat": "Analiza rocilor aduse de pe Lună arată că meteoriții bogați în apă nu ar fi putut alimenta oceanele Pământului. Această descoperire pune sub semnul întrebării o teorie veche privind originea apei pe planetă.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/moon-earth-rising.webp",
-    "data": "2026-12-29T16:42:42Z"
   }
 ]
