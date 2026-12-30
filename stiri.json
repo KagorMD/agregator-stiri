@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Republica Moldova se pregătește pentru un an electoral decisiv în 2027",
+    "rezumat": "Republica Moldova încheie anul cu progrese importante în negocierile cu Uniunea Europeană. Țara se pregătește pentru un nou test electoral major în anul 2027.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/republica-moldova-incheie-2026-cu-negocierile-ue-avansate-si-un-nou-test-electoral-in-2027",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x675x2/large/6b34aecdd2f6a_maia-sandu-intre-steagurile-moldovei-si-ue-cu-putin-in-fundal.webp",
+    "data": "2026-12-30T07:42:19Z"
+  },
+  {
+    "titlu": "Breșă majoră de securitate la Google: codul modelelor Gemini 4, furat",
+    "rezumat": "Un atac cibernetic a compromis sistemele companiei Google înainte ca echipa de securitate să îl poată detecta. Hackerul a reușit să sustragă codul-sursă al modelelor de inteligență artificială Gemini 4.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/inteligenta-artificiala/bresa-de-securitate-la-google-codul-modelelor-ai-gemini-4-a-fost-furat-in-urma-unui-atac-cibernetic-19292170",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2024/08/asistentul-virtual-care-n-a-vrut-sa-asiste-peripetii-cu-gemini-la-lansarea-pixel-9.jpg",
+    "data": "2026-12-30T07:42:19Z"
+  },
+  {
+    "titlu": "Explozii în zona de frontieră a R. Moldova din cauza atacurilor asupra Ucrainei",
+    "rezumat": "Zgomotele de explozii auzite în raioanele Ștefan Vodă și Căușeni au fost provocate de atacurile rusești asupra Ucrainei. Ministerul Apărării a confirmat că incidentele au avut loc pe teritoriul statului vecin.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/explozii-auzite-in-raioanele-stefan-voda-si-causeni-in-urma-atacurilor-masive-ale-rusiei-asupra-ucrainei-precizarile-ministerului-apararii",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798615729804-ck9kr1f47m.jpg",
+    "data": "2026-12-30T07:42:19Z"
+  },
+  {
+    "titlu": "Coliziune între două avioane militare F-16 pe un aeroport din SUA",
+    "rezumat": "Un incident neobișnuit a avut loc pe aeroportul internațional din Tucson, statul Arizona. Două avioane militare F-16 aparținând Gărzii Naționale Aeriene au fost implicate într-o coliziune.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/doua-avioane-f-16-s-au-ciocnit-in-sua-video",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2023/11/avion-F16-Norvegia-1.jpg",
+    "data": "2026-12-30T07:42:19Z"
+  },
+  {
+    "titlu": "Phenianul amenință cu întărirea arsenalului nuclear după recentele atacuri",
+    "rezumat": "Liderul nord-coreean Kim a anunțat că țara sa dispune de capacitățile și voința necesare pentru a folosi arsenalul nuclear. Declarația vine în contextul atacurilor atribuite SUA asupra Cubei.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/avem-capacitati-si-vointa-de-a-le-folosi-dupa-atacurile-sua-asupra-cubei-kim-anunta-intarirea-arsenalului-nuclear",
+    "imagine": "https://realitatea.md/wp-content/uploads/2023/03/kim-jong-un-1.jpg",
+    "data": "2026-12-30T07:42:19Z"
+  },
+  {
+    "titlu": "ISJ Sibiu a publicat modelul de subiect la Matematică pentru Evaluarea Națională 2027",
+    "rezumat": "Inspectoratul Școlar Județean Sibiu a pus la dispoziția elevilor de clasa a VIII-a un model de subiect pentru proba de Matematică. Documentul este însoțit de baremul oficial de evaluare și notare.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/model-de-subiect-matematica-pentru-evaluare-nationala-2027-si-barem-de-evaluare-si-notare-pentru-luna-decembrie-publicate-de-isj-sibiu",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/12/matematica-model-subiect-evaluare-nationala-2027-isj-sibiu.jpg",
+    "data": "2026-12-30T07:42:19Z"
+  },
+  {
+    "titlu": "Noua subvariantă COVID-19 „Perijove”, detectată în Republica Moldova",
+    "rezumat": "Autoritățile din Republica Moldova raportează o creștere a numărului de cazuri de COVID-19. În cadrul testărilor recente a fost identificată și noua subvariantă virală „Perijove”.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/30/cazurile-de-covid-19-se-inmultesc-in-moldova-subvarianta-perijove-identificata-in-tara-noastra/315354",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F30%2F7c04c115-f032-4ad6-bdd3-61b0d372f6fe_Emilia-2026-12-30T090338.563.webp&width=1200&height=630",
+    "data": "2026-12-30T07:42:19Z"
+  },
+  {
+    "titlu": "Google confirmă furtul de cod sursă pentru două modele Gemini",
+    "rezumat": "Reprezentanții Google au anunțat că un hacker a sustragut codul-sursă de la două dintre modelele sale de inteligență artificială. Este primul caz în care un mare dezvoltator recunoaște o astfel debreșă de securitate.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/30/google-says-hacker-stole-code-behind-two-of-its-gemini-ai-models",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/24/73/1200x675_cmsv2_b24021dd-a5c5-5d86-ba84-48cdb33424ab-10052473.jpg",
+    "data": "2026-12-30T07:42:19Z"
+  },
+  {
+    "titlu": "Peste o tonă de articole pirotehnice confiscate de polițiști în 24 de ore",
+    "rezumat": "Poliția română a ridicat aproximativ 1,4 tone de petarde și artificii în urma a 200 de percheziții. Acțiunile fac parte dintr-o anchetă amplă privind explozia unui depozit ilegal din județul Arad.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/justitie/1-4-tone-petarde-artificii-confiscate-politisti-24-ore-2056421",
+    "imagine": "https://s2.ziareromania.ro/?mmid=dc52c56a65408b8667",
+    "data": "2026-12-30T07:42:19Z"
+  },
+  {
+    "titlu": "Autoritățile din SUA iau în vizor mânerele ascunse ale mașinilor Tesla",
+    "rezumat": "Agenția americană pentru siguranța traficului a extins investigația asupra sistemelor de deschidere a ușilor pentru aproape toate modelele Tesla vândute din 2013 încoace. O problemă similară a primit deja o soluție tehnică în China.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/manerele-ascunse-ale-masinilor-electrice-tesla-sub-lupa-autoritatilor-din-sua-in-china-solutia-a-fost-deja-gasita_1009289.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Usi-Tesla-Model-Y-1-cTesla.jpg",
+    "data": "2026-12-30T07:42:19Z"
+  },
+  {
+    "titlu": "MAE de la Chișinău: Fără pericol pentru populație în urma exploziilor de la graniță",
+    "rezumat": "Exploziile auzite în noaptea de 29 spre 30 decembrie în apropierea frontierei au fost cauzate de atacurile din Ucraina. Ministerul Afacerilor Externe a dat asigurări că acestea nu au reprezentat un pericol direct pentru cetățeni.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93828/explozii-auzite-in-raioanele-stefan-voda-si-causeni-mae-nu-au-reprezentat-un-pericol-direct-pentru-populatia-r-moldova",
+    "imagine": "https://storage.moldova1.md/images/01d54a57-8aca-4097-bb48-97fb47e52eee.jpg",
+    "data": "2026-12-30T07:42:19Z"
+  },
+  {
     "titlu": "Un restaurant spaniol a fost desemnat cel mai bun din lume",
     "rezumat": "El Asador Etxebarri, condus de bucătarul Bittor Arginzoniz în nordul Spaniei, a câștigat titlul mondial datorită artei culinare la grătar. Maestria tehnicilor sale a transformat localul într-o destinație gastronomică de top.",
     "sursa": "Euronews Green",
@@ -6199,104 +6298,5 @@
     "link": "https://spectrum.ieee.org/top-ai-news-2026",
     "imagine": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-gift-box-containing-a-trojan-horse-with-the-word-ai-on-it.jpg?id=68963416&width=1200&height=600&coordinates=0%2C276%2C0%2C349",
     "data": "2026-12-29T14:02:28Z"
-  },
-  {
-    "titlu": "Android 18 va permite blocarea apelurilor după prefix",
-    "rezumat": "Google dezvoltă o nouă funcție pentru viitorul sistem de operare Android. Aceasta le va permite utilizatorilor să blocheze automat toate apelurile provenite de la un anumit prefix.",
-    "sursa": "Zona IT",
-    "regiune": "RO",
-    "link": "https://zonait.ro/android-18-blocare-apeluri-dupa-prefix",
-    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/07.25_Android_SpamCall.gif",
-    "data": "2026-12-29T14:02:28Z"
-  },
-  {
-    "titlu": "Funcții secrete testate de Apple pentru ecranul principal din iOS",
-    "rezumat": "Inginerii Apple au experimentat o serie de îmbunătățiri majore pentru ecranul principal înaintea lansării oficiale. Unele dintre aceste opțiuni inovatoare au fost însă abandonate pe parcurs.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/software/video-functiile-ascunse-din-home-screen-ul-ios-27-pe-care-apple-a-ales-sa-nu-le-lanseze-19292152",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/ios-27-home-screen-unreleased.jpg",
-    "data": "2026-12-29T14:02:28Z"
-  },
-  {
-    "titlu": "Astronauții fac a treia ieșire în spațiu pentru reparații la ISS",
-    "rezumat": "Echipajul Stației Spațiale Internaționale execută o nouă ieșire în spațiu pentru a remedia o pompă defectă. Sistemul de răcire a suferit o avanie care a necesitat intervenții urgente.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/17/71/1200x675_cmsv2_d68c2796-b4ef-53cf-920e-6b99fbc58d05-10051771.jpg",
-    "data": "2026-12-29T14:02:28Z"
-  },
-  {
-    "titlu": "MApN avertizează asupra riscurilor din regiunea Mării Negre",
-    "rezumat": "Ministerul Apărării semnalează o intensificare a activităților militare în Marea Neagră. Situația generează riscuri suplimentare pentru securitatea spațiului aerian național, iar armata monitorizează permanent evoluțiile.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/eveniment/ministerul-apararii-se-constata-o-intensificare-a-actiunilor-militare-in-regiunea-marii-negre-genereaza-riscuri-suplimentare-la-adresa-securitatii-spatiului-aerian-national-1922404429002026121523099047",
-    "imagine": "https://i0.1616.ro/media/2/2701/33631/23099047/1/252007526-245536594278139-872377760804948511-n.jpg?width=640",
-    "data": "2026-12-29T14:02:28Z"
-  },
-  {
-    "titlu": "Prima centrală nucleară din Turcia se pregătească de pornire",
-    "rezumat": "Compania rusă Rosatom a început alimentarea cu combustibil a primului reactor de la centrala Akkuyu. Primele livrări de energie electrică în rețeaua națională sunt așteptate în primăvara anului 2027.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/prima-centrala-nucleara-a-turciei-construita-de-rusi-se-apropie-de-pornire-dupa-ani-de-intarzieri",
-    "imagine": "https://bani.md/wp-content/uploads/2026/12/8079301-hepta_mediafax_foto-abacapress_hepta-1200x809-1.webp",
-    "data": "2026-12-29T14:02:28Z"
-  },
-  {
-    "titlu": "Un copil de 11 ani, noul lider spiritual al Mongoliei",
-    "rezumat": "Un băiat de 11 ani a fost recunoscut drept a zecea reîncarnare a unei importante figure spirituale mongole. Numirea riscă să amplifice tensiunile diplomatice cu Beijingul, care a avertizat împotriva imixtiunilor externe.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/mapamond/un-copil-de-11-ani-recunoscut-drept-noul-lider-spiritual-al-mongoliei-beijingul-avertizeaza-impotriva-interferentelor-externe-4098937",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI5JTJGMzE0ODc3NF8zMTQ4/Nzc0X3Byb2ZpbWVkaWEtMTE2Mjc2NzY5/NS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1kMzc0M2NkZWM5NDlkNTY1OGJjOWU0ZWM2ZjUwODVjYg==.thumb.jpg",
-    "data": "2026-12-29T14:02:28Z"
-  },
-  {
-    "titlu": "Energia regenerabilă devansează industria cărbunelui în SUA",
-    "rezumat": "În ciuda eforturilor administrației de la Washington de a revigora sectorul minier, datele din piață arată contrariul. Sursele regenerabile de energie continuă să câștige teren în fața cărbunelui.",
-    "sursa": "Știință & Tehnică",
-    "regiune": "RO",
-    "link": "https://stiintasitehnica.com/eforturile-de-sustinere-a-carbunelui-esueaza-in-fata-energiei-regenerabile",
-    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648-1.jpg",
-    "data": "2026-12-29T14:02:28Z"
-  },
-  {
-    "titlu": "Putin a prezentat scuze rare unui stat membru NATO",
-    "rezumat": "Vladimir Putin a făcut un gest neobișnuit și a recunoscut public incidentul cu o rachetă doborâtă. Analiștii încearcă să afle ce motivație se ascunde în spatele acestei decizii.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/extern/gest-rar-facut-de-putin-a-cerut-scuze-unui-stat-nato-ce-se-ascunde-in-spate-677048.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F29%2F677048%2Fgest-rar-facut-de-putin-a-cerut-scuze-unui-stat-nato-ce-se-60dcf0d0.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-29T13:52:17Z"
-  },
-  {
-    "titlu": "Contrabanda cu țigări atinge un nivel record în România",
-    "rezumat": "Piața neagră a țigaretelor a ajuns în 2026 la cel mai ridicat nivel din ultimii șapte ani. În același timp, ponderea produselor provenite din Republica Moldova a înregistrat o scădere.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/afaceri-murdare-cu-fum-peste-prut-contrabanda-bate-recordul-ultimilor-sapte-ani-moldova-ramane-in-top",
-    "imagine": "https://bani.md/wp-content/uploads/2023/06/tigari.jpg",
-    "data": "2026-12-29T13:52:17Z"
-  },
-  {
-    "titlu": "Vladimir Voronin critică dur despăgubirile acordate Domnicăi Manole",
-    "rezumat": "Deputatul Vladimir Voronin a avut o reacție vehementă față de decizia Curții Supreme de Justiție. El a contestat suma suplimentară de 600.000 de lei oferită șefei Curții Constituționale pentru inflație.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/1df5f7aa5004f860/video-buricul-pamantului-voronin-comentariu-dur-pe-despagubirile-de-600-mii-lei-pentru-sefa-cc-nu-are-soviste-acest-om.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261229151232/034d3405fc2bc59644574245fc475e3df7e30333e5c9d302670f971be5233c98.jpg",
-    "data": "2026-12-29T13:52:17Z"
-  },
-  {
-    "titlu": "O vacanță reușită cu cel mic în Philadelphia",
-    "rezumat": "O familie care a petrecut patru zile în Philadelphia a fost surprinsă de atmosfera prietenoasă pentru copii. Orașul s-a dovedit a fi extrem de accesibil și bine adaptat pentru cei mici.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/philadelphia-family-friendly-vacation-toddler-kid-activities-2026-12",
-    "imagine": "https://i.insider.com/6b3284e90d57e526fdfcf068?width=1200&format=jpeg",
-    "data": "2026-12-29T13:52:17Z"
   }
 ]
