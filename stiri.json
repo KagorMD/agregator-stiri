@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Cum să transformi stresul cotidian într-un aliat, conform specialiștilor",
+    "rezumat": "Stresul zilnic poate fi controlat eficient prin tehnici simple de respirație și pauze binevenite. Psihologul Angelina Tănase subliniază importanța aprecierii și a echilibrului în menținerea stării de bine.",
+    "sursa": "Timpul.md",
+    "regiune": "MD",
+    "link": "https://timpul.md/articol/stresul-dusman-sau-prieten-24012.html",
+    "imagine": "https://timpul.md/wp-content/uploads/2026/12/gestionarea-stresului-psiholog.jpg",
+    "data": "2026-12-30T00:42:17Z"
+  },
+  {
+    "titlu": "Cele mai importante dezvăluiri jurnalistice din domeniul tehnologiei în 2026",
+    "rezumat": "Jurnaliștii au trecut în revistă cele mai captivante anchete publicate anul acesta. Selecția acoperă domenii cheie precum securitatea cibernetică, inteligența artificială, vehiculele autonome și tehnologiile verzi.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
+    "data": "2026-12-30T00:42:17Z"
+  },
+  {
+    "titlu": "Startup-ul 1X livrează primii roboți autonomi către apropiați",
+    "rezumat": "Compania de robotică a început livrările primului său lot de roboți Neo. Aceștia vor funcționa autonom, renunțându-se la planul inițial de control de la distanță prin operatori umani.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/1x-shipping-household-neo-robot-to-friends-and-family-teleoperation-2026-12",
+    "imagine": "https://i.insider.com/6b342cb10d57e526fdfcf684?width=1200&format=jpeg",
+    "data": "2026-12-30T00:42:17Z"
+  },
+  {
+    "titlu": "Kim Jong Un critică dur atacul SUA, dar laudă relația cu Trump",
+    "rezumat": "Liderul nord-coreean a condamnat ferm intervenția Statelor Unite în Cuba, considerând-o o gravă încălcare a suveranității. În același timp, acesta a ținut să sublinieze că păstrează relații personale excelente și sentimente pozitive față de Donald Trump.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/kim-jong-condamna-cea-mare-fermitate-atacul-sua-cuba-drept-cea-grava-forma-incalcare-suveranitatii-anunta-relatii-personale-excelente-trump-fata-sentimente-pozitive-1922403430002026120223100724",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23100724/1/kju-trump-cuba-tw.jpg?width=640",
+    "data": "2026-12-30T00:42:17Z"
+  },
+  {
     "titlu": "Creatorul Mathematica: Oamenii ar trebui să fie rușinați de progresele AI în matematică",
     "rezumat": "Stephen Wolfram susține că omenirea ar fi trebuit să reușească singură descoperirile matematice la care a ajuns inteligența artificială. Ac Acesta consideră că aceste realizări ale AI ar trebui să le dea de gândit cercetătorilor umani.",
     "sursa": "Business Insider",
@@ -6261,42 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.digi24.ro/stiri/actualitate/politica/simion-derapaj-in-parlament-v-ati-ingrasat-ca-un-porc-si-de-craciun-vad-ca-nu-v-am-taiat-replica-lui-solomon-vizat-de-atac-4098719",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjIwJTJGMzAyMjU0MF8zMDIy/NTQwX0NvcHktb2YtVW50aXRsZWQtNTgu/cG5nJnc9MTIwMCZoPTYzMCZ6Yz0xJmhh/c2g9NjczZmM2NmFkNmZjZmNhMGQ4ZmNkM2MwYzg2YTA5OTI=.thumb.jpg",
-    "data": "2026-12-29T11:22:30Z"
-  },
-  {
-    "titlu": "Anthropic elimină un modul controversat din aplicația desktop Claude",
-    "rezumat": "Compania Anthropic a retras o funcționalitate din aplicația Claude Desktop care colecta discret date de pe dispozitivele utilizatorilor. Modulul a fost considerat invaziv și a ridicat semne de întrebare privind confidențialitatea.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-29T11:22:30Z"
-  },
-  {
-    "titlu": "Iranul condamnă atacurile SUA asupra Cubei și avertizează asupra riscurilor pentru pace",
-    "rezumat": "Oficiali de rang înalt de la Teheran au criticat Washingtonul pentru acțiunile împotriva Havanei. Aceștia susțin că intervenția încalcă dreptul internațional și pune în pericol stabilitatea regională.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261209__D9XD77H__v1__HighRes__IraqIranDiplomacyUsIsraelWar-1796871907.jpg?resize=1920%2C1440",
-    "data": "2026-12-29T11:22:30Z"
-  },
-  {
-    "titlu": "Calendarul plăților sociale pentru români în luna ianuarie 2027",
-    "rezumat": "ANPIS a publicat programul oficial al plăților pentru beneficiile de asistență socială. Românii pot verifica datele la care vor intra în posesia sumelor alocate de stat pentru prima lună a anului.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/calendarul-complet-al-platilor-sociale-pe-luna-ianuarie-pe-ce-date-primesc-romanii-bani-de-la-stat-21101563",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/11/pensie-record-de-120-000-de-lei-din-romania-sefa-casei-de-pensii-explica-de-unde-vine-suma-scaled.jpg",
-    "data": "2026-12-29T11:22:30Z"
-  },
-  {
-    "titlu": "Parlamentul a votat: TVA-ul pentru băuturile din restaurante crește la 12%",
-    "rezumat": "Începând cu 1 ianuarie 2027, ceaiul, cafeaua și sucurile din unitățile de alimentație publică vor fi taxate cu 12% TVA. Proiectul adoptat limitează majorarea care fusese propusă inițial la 20%.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93760/tva-ul-pentru-ceai-si-cafea-creste-la-12--nu-la-20--proiectul-privind-politica-fiscala-adoptat-de-parlament-in-lectura-a-doua",
-    "imagine": "https://storage.moldova1.md/images/e51740f6-d587-4096-a52f-1cd65007fa66.jpg",
     "data": "2026-12-29T11:22:30Z"
   }
 ]
