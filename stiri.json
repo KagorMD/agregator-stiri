@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Sindicatele avertizează că moratoriul bugetar va suprasolicita angajații",
+    "rezumat": "Confederația Națională a Sindicatelor din Moldova critică înghețarea angajărilor la stat. Sindicaliștii avertizează asupra riscului de epuizare profesională și cer garanții guvernamentale.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/sindicatele-avertizeaza-moratoriul-la-angajari-va-supraincarca-angajatii-guvernului-i-se-cer-garantii",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/sindicate.jpg",
+    "data": "2026-12-30T14:12:41Z"
+  },
+  {
+    "titlu": "Noi alerte aeriene și drone detectate în apropierea granițelor României",
+    "rezumat": "Ministerul Apărării raportează contacte radar suspecte în Botoșani și lângă Insula Șerpilor. Au fost emise mesaje RO-Alert, iar avioane militare au zburat supersonic în mai multe județe.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/update-alerte-aeriene-dupa-detectarea-drone-spatiul-ucrainean-apropiere-insula-serpilor-aeronave-au-trecut-regim-zbor-supersonic-deasupra-zonei-targu-mures-odorhei-buzau-vrancea-alerta-tulcea-1922403430002026121123101785",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23101785/1/252007526-245536594278139-872377760804948511-n.jpg?width=640",
+    "data": "2026-12-30T14:12:41Z"
+  },
+  {
+    "titlu": "Zeci de solicitări aprobate pentru subvenții în zootehnie",
+    "rezumat": "Ministerul Agriculturii a anunțat numărul cererilor eligibile pentru plățile directe cuplate destinate sectorului zootehnic. Măsura vine în sprijinul fermierilor locali.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/39-de-cereri-eligibile-pentru-platile-directe-cuplate-in-sectorul-zootehnic",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x1500x2/large/6b3503debdfa6_Rezultatele_apelului.webp",
+    "data": "2026-12-30T14:12:41Z"
+  },
+  {
+    "titlu": "Suspecta de uciderea fetiței din Călărași, arestată preventiv",
+    "rezumat": "Femeia acuzată de uciderea copilei de șapte ani din Călărași a fost plasată în penitenciar pentru 30 de zile. Decizia a fost luată de magistrați la solicitarea autorităților.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/femeia-suspectata-de-uciderea-unei-fetite-de-sapte-ani-in-raionul-calarasi-plasata-in-arest-preventiv",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798639168718-dvwk4mzc2mo.jpg",
+    "data": "2026-12-30T14:12:41Z"
+  },
+  {
+    "titlu": "Noi tendințe tehnologice prevăzute pentru anul 2027",
+    "rezumat": "Experții estimează că piața IT se va reorienta spre robotică avansată și inteligență artificială medicală. Investitorii mizează pe o nouă etapă a securității cibernetice.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/schimbari-care-ar-putea-redefini-industria-tehnologiei-in-2027-investitorii-pariaza-pe-roboti-cu-roti-ai-medical-si-o-noua-cursa-a-securitatii",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/tendinte-tehnologice-2027-inteligenta-artificiala-roboti-umanoizi-startup-uri-AI-securitate-cibernetica-investitii-in-tehnologi.png",
+    "data": "2026-12-30T14:12:41Z"
+  },
+  {
+    "titlu": "Avioane F-16 ridicate de la sol după incidente în Marea Neagră",
+    "rezumat": "Forțele Aeriene Române au trimis două aeronave în misiune de poliție aeriană în urma unor radare suspecte. Locuitorii din Tulcea au primit avertizări prin RO-Alert.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/doua-aeronave-f-16-ridicate-de-la-sol-dupa-detectarea-unor-contacte-radar-in-mare",
+    "imagine": "https://www.datocms-assets.com/43475/1787547783-ap-avioane-f-16.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-30T14:12:41Z"
+  },
+  {
+    "titlu": "Ministrul Justiției propune reformarea și comasarea instituțiilor penitenciare",
+    "rezumat": "Radu Marinescu anunță intenția de a unifica Administrația Națională a Penitenciarelor cu direcția de probațiune. Măsura face parte dintr-o nouă strategie de eficientizare a sistemului.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/ministrul-justitiei-anunta-ca-sustine-o-reforma-care-include-comasarea-de-institutii-in-sistemul-penitenciar-4100403",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMSUyRjA1JTJGMjQyNjkxOF8yNDI2/OTE4X0NvcHktb2YtVW50aXRsZWQtNC5w/bmcmdz0xMjAwJmg9NjMwJnpjPTEmaGFz/aD03MjVmODliY2Q5ZWE2Y2UxZTE5NzlkMzJhYzU2MmUwYg==.thumb.jpg",
+    "data": "2026-12-30T14:12:41Z"
+  },
+  {
+    "titlu": "Obiect zburător neidentificat, semnalat în apropiere de Briceni",
+    "rezumat": "Un obiect aerian suspect a fost detectat de radare în zona Briceni. Autoritățile menționează că traiectoria acestuia indică posibilitatea să fie un balon meteorologic.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/7235248469b6fbe2/obiect-aerian-neidentificat-detectat-in-apropierea-orasului-briceni-ar-putea-fi-asemanator-unui-balon-cu-aer-cald.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026123016128/13cad5ae-6de1-4202-aa13-0c8d71234042.png",
+    "data": "2026-12-30T14:12:41Z"
+  },
+  {
+    "titlu": "Surpriză în Superliga: Posibila venire a lui Cristi Chivu",
+    "rezumat": "Un club din campionatul intern a încercat să-l aducă pe banca tehnică pe fostul internațional român. Negocierile au stârnit un interes uriaș în media sportivă.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-intern/ce-nebunie-cristi-chivu-in-superliga-l-am-sunat-dupa-ce-ne-a-plecat-antrenorul-dupa-trei-zile-l-am-prins-la-telefon.html",
+    "imagine": "https://www.sport.ro/img/2026/05/14/134205/chivu-copy.jpg?fm=jpg&q=80&fit=crop&crop=2737%2C1540%2C0%2C51&w=1280",
+    "data": "2026-12-30T14:12:41Z"
+  },
+  {
+    "titlu": "Universitățile ar putea verifica tezele pentru conținut generat de AI",
+    "rezumat": "Ministrul Educației anunță că sistemele antiplagiat vor fi actualizate pentru a depista lucrările scrise cu inteligență artificială. Noile reguli ar putea intra în vigoare din 2027.",
+    "sursa": "Diez.md",
+    "regiune": "MD",
+    "link": "https://diez.md/2026/12/30/din-2027-universitatile-ar-urma-sa-verifice-daca-tezele-studentilor-au-fost-scrise-cu-ai",
+    "imagine": "https://diez.md/wp-content/uploads/2026/12/AUDIO-49-1.jpg",
+    "data": "2026-12-30T14:12:41Z"
+  },
+  {
+    "titlu": "O nouă perspectivă asupra originii biologiei din chimie",
+    "rezumat": "O generație tânără de cercetători revizuiește teoriile clasice privind apariția primelor molecule vii. Oamenii de știință redefinesc granițele dintre chimie și biologie.",
+    "sursa": "Quanta Magazine",
+    "regiune": "INT",
+    "link": "https://www.quantamagazine.org/the-evolving-story-of-how-chemistry-became-biology-20261112",
+    "imagine": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Origin-of-Life-cr.Mark-Belan-Social.jpg",
+    "data": "2026-12-30T14:12:41Z"
+  },
+  {
     "titlu": "Piaţa asigurărilor din România a crescut cu 16% în primele nouă luni",
     "rezumat": "Volumul primelor brute subscrise pe piaţa asigurărilor din România a ajuns la 21,7 miliarde de lei în primele nouă luni ale anului. Această valoare reprezintă o creştere de 16% comparativ cu perioada similară a anului trecut, conform datelor publicate de Autoritatea de Supraveghere Financiară.",
     "sursa": "Economica.net",
@@ -6199,104 +6298,5 @@
     "link": "https://www.businessinsider.com/tesla-bear-turns-bullish-whitney-tilson-cybercab-experience-2026-12",
     "imagine": "https://i.insider.com/6b341f61616bd8d572a46cd3?width=1200&format=jpeg",
     "data": "2026-12-29T21:52:28Z"
-  },
-  {
-    "titlu": "Zelenski critică solidaritatea Moscovei cu Cuba și denunță noi atacuri",
-    "rezumat": "Președintele ucrainean a condamnat declarațiile Rusiei privind Cuba. El susține că Moscova pregătește noi bombardamente înainte de un posibil armistițiu.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/zelensky-putin-cuba-attack-ukraine-strikes-b3109807.html",
-    "imagine": "https://static.independent.co.uk/2026/12/29/21/21/GettyImages-2309510104.jpg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-29T21:42:29Z"
-  },
-  {
-    "titlu": "Peste 9.000 de elevi în învățământul dual, insuficiet pentru piața muncii",
-    "rezumat": "Secretarul de stat subliniază că numărul elevilor din învățământul dual a crescut față de anii trecuți, dar rămâne sub cerințele reale ale economiei.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/ministrul-delegat-invatamantul-preuniversitar-afirma-peste-9-000-elevi-urmeaza-cursuri-invatamantul-dual-putini-raportat-nevoile-pietei-muncii-multi-raportat-cifrele-anterioare-1922403629492026122323100404",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23100404/1/pict2353-schueler-beim-praktikum.jpg?width=640",
-    "data": "2026-12-29T21:42:29Z"
-  },
-  {
-    "titlu": "Rolul redus al lui JD Vance în planurile privind Cuba",
-    "rezumat": "Presa americană notează că vicepreședintele SUA nu a avut o contribuție majoră la planificarea sau executarea recentelor acțiuni militare care au vizat Havana.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/jd-vance-nu-a-participat-in-mod-semnificativ-la-planurile-de-atacare-a-cubei-dezvaluie-presa-americana-4099557",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjE0JTJGMzAxMjg5MV8zMDEy/ODkxX3RydW1wLWpkLXZhbmNlLmpwZyZ3/PTEyMDAmaD02MzAmemM9MSZoYXNoPTIx/NDhlOTJhNmU4MThjZDJjZGNhOWIxOGZjZWE5NTM3.thumb.jpg",
-    "data": "2026-12-29T21:42:29Z"
-  },
-  {
-    "titlu": "Un sătmărean declarat mort și înmormântat și-a sunat rudele de sărbători",
-    "rezumat": "Un bărbat din județul Satu Mare, pe care familia îl îngropase în urmă cu două luni și îi făcuse parastasul, și-a sunat rudele să le anunțe că trăiește.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/barbat-declarat-mort-greseala/sunat-rudele-inainte-sarbatori-vin-colindat-2056404",
-    "imagine": "https://s1.ziareromania.ro/?mmid=cca1b56b44f30b3e2b",
-    "data": "2026-12-29T21:42:29Z"
-  },
-  {
-    "titlu": "Nouă breșă de securitate la Agenția Fiscală din Spania",
-    "rezumat": "Datele contribuabililor spanioli au fost expuse în urma unui nou incident cibernetic. Atacul face parte dintr-un val tot mai mare de breșe care afectează instituții publice la nivel global.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/29/spanish-tax-agency-suffers-new-data-breach-exposing-taxpayer-data",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/20/94/1200x675_cmsv2_27507eb6-276c-55cd-ab9c-0eb858de3668-10052094.jpg",
-    "data": "2026-12-29T21:32:19Z"
-  },
-  {
-    "titlu": "Miza reală a atacurilor rusești asupra navelor din Marea Neagră",
-    "rezumat": "Ministrul Apărării, Radu Oprea, a explicat că atacurile Rusiei vizând apele României și Bulgariei urmăresc blocarea economiei Ucrainei prin intermediul pieței de asigurări maritime.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/de-ce-ataca-rusia-navele-din-apele-romaniei-si-bulgariei-capcana-asigurarilor-maritime-care-vizeaza-economia-kievului.html",
-    "imagine": "https://stirileprotv.ro/img/2026/07/22/134113/nava-marea-neagra-dsu-2.jpeg?fm=jpg&q=80&fit=crop&crop=1600%2C900%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-29T21:32:19Z"
-  },
-  {
-    "titlu": "Dependența Ucrainei de sistemul Starlink reprezintă un semnal de alarmă",
-    "rezumat": "SpaceX a impus restricții asupra comunicațiilor prin satelit în Ucraina. Măsura vine după ce compania a descoperit utilizarea neautorizată a sistemelor pentru controlul dronelor.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/29/ukraines-reliance-on-starlink-a-significant-warning-drone-commander-says",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/21/17/1200x675_cmsv2_d9f73d51-91a2-5415-93f9-c97b517f3830-10052117.jpg",
-    "data": "2026-12-29T21:32:19Z"
-  },
-  {
-    "titlu": "Remiză între Tottenham și Brighton în etapa a 18-a din Premier League",
-    "rezumat": "Echipa Brighton a obținut un rezultat de egalitate, scor 1-1, în meciul disputat marți seară în deplasare împotriva celor de la Tottenham Hotspur.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/premier-league-egal-pentru-brighton-la-londra-cu-tottenham-scor-1-1-1922402529512026122323100383",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23100383/1/premier-league-01.jpg?width=640",
-    "data": "2026-12-29T21:32:19Z"
-  },
-  {
-    "titlu": "Fostul premier din Bangladesh, Sheikh Hasina, vrea să revină în țară",
-    "rezumat": "În timp ce Sheikh Hasina promite o nouă încercare de întoarcere în spitele unei condamnări la moarte, în Bangladesh au izbucnit proteste de amploare.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T111507Z_2111350014_RC2YGPA4J5XM_RTRMADP_3_BANGLADESH-POLITICS-HASINA-1798558771.jpg?resize=1920%2C1440",
-    "data": "2026-12-29T21:32:19Z"
-  },
-  {
-    "titlu": "Cum ne ajută observarea Pământului din spațiu să găsim oceane pe exoplanete",
-    "rezumat": "Studiul planetei noastre de la distanță oferă indicii cruciale pentru identificarea apei și a oceanelor pe exoplanete îndepărtate. Cercetarea se bazează pe progresele tehnologice din domeniul explorării spațiale.",
-    "sursa": "Știință & Tehnică",
-    "regiune": "RO",
-    "link": "https://stiintasitehnica.com/cum-ne-ajuta-observarea-pamantului-din-spatiu-sa-descoperim-oceane-pe-exoplanete",
-    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
-    "data": "2026-12-29T21:32:19Z"
-  },
-  {
-    "titlu": "Imagini inedite cu Prințul William, Kate Middleton și copiii lor",
-    "rezumat": "O selecție de fotografii surprinde momente relaxate și spontane din viața familiei regale a Marii Britanii. Imaginile ilustrează interacțiunile calde dintre părinți și copii de-a lungul anilor.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/candid-photos-of-prince-william-kate-middleton-and-their-children-2026-12",
-    "imagine": "https://i.insider.com/6b340f67616bd8d572a46c54?width=1200&format=jpeg",
-    "data": "2026-12-29T21:32:19Z"
   }
 ]
