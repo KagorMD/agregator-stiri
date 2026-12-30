@@ -1,20 +1,110 @@
 [
   {
+    "titlu": "Cutremur slab în județul Gorj",
+    "rezumat": "Un seism cu magnitudinea de 2.4 s-a produs în județul Gorj, la o adâncime de aproape 6 kilometri. Institutul Național de Fizică a Pământului a înregistrat mișcarea tectonică în cursul dimineții.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/cutremur-in-romania-intr-o-zona-neobisnuita-ce-magnitudine-a-avut-seismul-2-21102194",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/08/cutremur.jpg",
+    "data": "2026-12-30T11:12:40Z"
+  },
+  {
+    "titlu": "Magazine See's Candies închise în Ajunul Crăciunului",
+    "rezumat": "Celebru lanț de dulciuri preferat de investitorul Warren Buffett a închis brusc trei unități în California. Unul dintre magazine funcționa în aceeași locație de peste patru decenii.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/trei-magazine-ale-lantului-de-dulciuri-preferat-de-warren-buffett-s-au-inchis-intr-o-singura-zi",
+    "imagine": "https://bani.md/wp-content/uploads/2026/12/SJM-L-SEESBUFFETT.webp",
+    "data": "2026-12-30T11:12:40Z"
+  },
+  {
+    "titlu": "Sondaj: Mulți români mulțumiți personal, dar nemulțumiți de direcția țării",
+    "rezumat": "Aproape 70% dintre români consideră că anul trecut a fost bun pe plan personal. În același timp, o proporție similară crede că România se îndreaptă într-o direcție greșită.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/sondaj-ires/67-la-suta-romani-spun-2026-un-an-bun-personal-rau-pentru-tara-2056468",
+    "imagine": "https://s2.ziareromania.ro/?mmid=932b756aecb4030bba",
+    "data": "2026-12-30T11:12:40Z"
+  },
+  {
+    "titlu": "Avertisment privind atacurile hibride ale Rusiei în Europa",
+    "rezumat": "Un important oficial militar britanic avertizează că Moscova intenționează să intensifice războiul hibrid împotriva țărilor NATO. Amenințările includ atacuri cibernetice și utilizarea dronelor pentru destabilizarea Occidentului.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/russia-hybrid-attacks-europe-2027-putin-b3109981.html",
+    "imagine": "https://static.independent.co.uk/2026/12/29/14/2311130083..?trim=105,0,105,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-30T11:12:40Z"
+  },
+  {
+    "titlu": "Guvernul îngheață angajările la stat timp de un an",
+    "rezumat": "Executivul a decis suspendarea angajărilor în sectorul bugetar pentru a reduce cheltuielile publice. Măsura vine în contextul în care există peste 17.000 de posturi vacante.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/guvernul-ingheata-pe-un-an-angajarile-in-sistemul-bugetar-unde-sunt-peste-17-000-de-posturi-vacante/33930680.html",
+    "imagine": "https://gdb.rferl.org/922AEC0B-CD2E-4B5F-AF71-C707415E75DA.jpg",
+    "data": "2026-12-30T11:12:40Z"
+  },
+  {
+    "titlu": "Bilanț tragic în Ecuador în urma ploilor torențiale",
+    "rezumat": "Fenomenul climatic extrem a provocat moartea a 111 persoane și pagube materiale majore în întreaga țară. Sute de locuințe au fost distruse, iar zeci de poduri au fost avariate.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/ploile-au-facut-ravagii-in-ecuador-111-morti-sute-de-locuinte-distruse-si-zeci-de-poduri-avariate",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/ecuador1.png",
+    "data": "2026-12-30T11:12:40Z"
+  },
+  {
+    "titlu": "Proiect de 1,5 miliarde de lei pentru trenul metropolitan",
+    "rezumat": "A fost depusă cererea de finanțare pentru prima etapă a trenului metropolitan București-Ilfov. Investiția va asigura legătura feroviară dintre Gara de Nord și Scroviștea.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/investitie-de-15-miliarde-de-lei-pentru-trenul-2582759.html",
+    "imagine": "https://cdn.adh.reperio.news/image-c/ca01284b-f6eb-4ac2-9f2c-26fc5a815fb1/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-30T11:12:40Z"
+  },
+  {
+    "titlu": "Final de sesiune parlamentară în ultima zi a anului",
+    "rezumat": "Sesiunea ordinară de toamnă a Parlamentului se încheie oficial pe 31 decembrie. Activitatea legislativă este reluată conform calendarului parlamentar stabilit pentru noul an.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/sesiunea-ordinara-de-toamna-a-parlamentului-se-incheie-la-31-decembrie",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b34e56c9feb2_6b34d74fbe792_parlament.webp",
+    "data": "2026-12-30T11:12:40Z"
+  },
+  {
+    "titlu": "Declarații bizare ale șefilor din tehnologie în 2026",
+    "rezumat": "Liderii marilor corporații tech au atras atenția prin afirmații controversate și planuri neobișnuite. Declorațiile au vizat de la promisiuni de nemurire până la efectele inteligenței artificiale asupra locurilor de muncă.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/cele-mai-bizare-declaratii-ale-sefilor-din-tehnologie-in-2026-de-la-promisiunile-despre-nemurire-si-concedierile-provocate-de-ai-la-problemele-neasteptate-ale-lui-elon-musk",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/03/og-image.jpg",
+    "data": "2026-12-30T11:12:40Z"
+  },
+  {
+    "titlu": "Recomandarea Băncii Centrale Europene privind plățile în numerar",
+    "rezumat": "Banca Centrală Europeană a emis un avertisment privind riscul unor atacuri informatice asupra sistemului bancar. Oamenilor li s-a recomandat să dețină rezerve de numerar pentru perioada sărbătorilor.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/avertismentul-bancii-centrale-europene-inainte-de-revelion-mai-multe-banci-din-europa-suspenda-serviciile-de-mobile-banking.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/30/102404/gettyimages-banca-europeana.jpg?fm=jpg&q=80&fit=crop&crop=1936%2C1088%2C0%2C435&watermark=og&w=1280",
+    "data": "2026-12-30T11:12:40Z"
+  },
+  {
+    "titlu": "Investițiile private permise în industria de apărare din Republica Moldova",
+    "rezumat": "Guvernul de la Chișinău a aprobat deschiderea sectorului de apărare pentru capitalul privat și străin. Astfel, monopolul statului asupra producției de echipamente militare este eliminat.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/investitiile-private-si-straine-vor-fi-permise-in-industria-de-aparare-din-r-moldova",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798629042940-9v7q9gwgelw.jpg",
+    "data": "2026-12-30T11:12:40Z"
+  },
+  {
     "titlu": "Dronă militară străină survolat spațiul aerian al Republicii Moldova",
     "rezumat": "O dronă cu propulsie reactivă a pătruns neautorizat în spațiul aerian al Republicii Moldova dinspre Ucraina. Aparatul a părăsit teritoriul național după aproximativ un minut de zbor.",
     "sursa": "ProTV Chișinău",
     "regiune": "MD",
     "link": "https://protv.md/actualitate/o-noua-drona-a-survolat-ilega-spatiul-aerian-al-republicii-moldova-timp-de-un-minut---2775318.html",
     "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/30/1798627342-5e665c77-cadc-4f1b-b7d6-ab3d8476bf80.webp",
-    "data": "2026-12-30T11:02:26Z"
-  },
-  {
-    "titlu": "Ministrul Finanțelor cere băncilor să susțină beneficiarii programului „Prima Casă”",
-    "rezumat": "Victoria Belous propune ca băncile comerciale să împartă povara financiară a majorării dobânzilor la creditele ipotecare. Aceasta sugerează o reducere a veniturilor bancare pentru a proteja beneficiarii de costurile ridicate.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/belous-bate-obrazul-bancherilor-nu-lasati-toata-povara-scumpirii-prima-casa-pe-umerii-moldovenilor",
-    "imagine": "https://bani.md/wp-content/uploads/2026/11/belous.jpg",
     "data": "2026-12-30T11:02:26Z"
   },
   {
@@ -6208,95 +6298,5 @@
     "link": "https://www.ziarulnational.md/proiectul-privind-precursorii-de-explozivi-votat-de-parlament-in-lectura-a-doua",
     "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b33da6539f18_6b33d33202a42_parlament.webp",
     "data": "2026-12-29T17:42:34Z"
-  },
-  {
-    "titlu": "Ilie Bolojan nu exclude susținerea unei moțiuni de cenzură alături de AUR",
-    "rezumat": "Liderul PNL, Ilie Bolojan, a afirmat că liberalii ar putea vota o moțiune de cenzură împotriva actualului Guvern. Condiția principală este ca demersul politic să fie fundamentat pe argumente obiective.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/bolojan-spune-in-ce-situatie-ar-vota-alaturi-de-aur-o-motiune-de-cenzura-impotriva-guvernului-4099301",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjExJTJGMzA2MzIwNV8zMDYz/MjA1X0ptZzlORFF3Sm1oaGMyZzlZemRr/WVdWbE9EUmlaV1ZtTWpjeE9UVTBNRFF6/WkRnME9Ua3hPV000WVRRX3RodW1iXy5q/cGcmdz0xMjAwJmg9NjMwJnpjPTEmaGFz/aD1hN2ZhYjA5ZDI1N2M0MWRjNjAwOWU0Mzk0YTdiZDQzZQ==.thumb.jpg",
-    "data": "2026-12-29T17:42:34Z"
-  },
-  {
-    "titlu": "Găgăuzia cere anchetă privind o alertă falsă cu bombă",
-    "rezumat": "Adunarea Populară a Găgăuziei solicită Procuraturii Generale și MAI să investigheze alerta falsă din 18 decembrie. Totodată, instituția acuză polițiștii de abuzuri pentru că ar fi blocat accesul deputaților în clădire.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/apg-cere-investigarea-alertei-false-cu-bomba-si-a-eventualelor",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798560495748-3fmelmoessy.jpg",
-    "data": "2026-12-29T17:32:33Z"
-  },
-  {
-    "titlu": "Băiatul de 17 ani din Ialoveni, găsit de poliție",
-    "rezumat": "Minorul în vârstă de 17 ani dispărut în comuna Mileștii Mici a fost identificat de polițiști. Acesta este în afara oricărui pericol, conform autorităților.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/64b38e92b435881f/cautari-cu-final-fericit-la-milestii-mici-baiatul-de-17-ani-a-fost-gasit-de-politisti.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261229191212/e20df7960e194acaa10ac7e3a02137af0610dad1483810099874c399a1116029.png",
-    "data": "2026-12-29T17:32:33Z"
-  },
-  {
-    "titlu": "Principiile editoriale care au pus bazele Evenimentului Zilei",
-    "rezumat": "Jurnalistul Ion Cristoiu a dezvăluit strategia din spatele publicației Evenimentul Zilei. Acesta a explicat importanța obținerii informației în exclusivitate și modul în care erau remunerați reporterii.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/ion-cristoiu-filosofia-evenimentului-zilei-ziaristul-e-spion-21101918",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/screenshot-2026-12-29-at-19-10-06.png",
-    "data": "2026-12-29T17:32:33Z"
-  },
-  {
-    "titlu": "Provocările viitoare pentru pădurea tropicală Amazoniană",
-    "rezumat": "Specialiștii în știința mediului analizează perspectivele pentru Amazon în următorii ani. Deși a evitat o orientare politică radicală de dreapta, regiunea se confruntă cu amenințări majore din cauza fenomenului El Niño și a mineritului.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/2026/12/the-amazon-in-2027-rainforest-dodges-right-wing-sweep-but-el-nino-and-mining-loom",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2023/01/06140129/lula-inauguration.jpg",
-    "data": "2026-12-29T17:32:33Z"
-  },
-  {
-    "titlu": "Vladimir Putin i-a acordat susținerea lui Miguel Díaz-Canel",
-    "rezumat": "Președintele Rusiei a discutat telefonic cu omologul său cubanez după recentele atacuri americane. Liderul de la Kremlin a acuzat Washingtonul de încălcarea principiilor internaționale și și-a exprimat solidaritatea cu Cuba.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/putin-l-a-sunat-pe-presedintele-cubei-dupa-atacurile-sua-acuzatiile-lansate-de-kremlin-la-adresa-washingtonului-4099291",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA1JTJGMzExMjMxN18zMTEy/MzE3X3ZsYWRpbWlyLXB1dGluLXByb2Zp/bWVkaWEucG5nJnc9MTIwMCZoPTYzMCZ6/Yz0xJmhhc2g9MDQzODk2YmYzMTk5NTYyZDM4NGFiMjU1ZTBlY2IxOTM=.thumb.jpg",
-    "data": "2026-12-29T17:32:33Z"
-  },
-  {
-    "titlu": "Moscova critică acțiunile Statelor Unite în Cuba",
-    "rezumat": "Kremlinul își manifestă sprijinul ferm pentru autoritățile cubaneze în fața intervențiilor americane. Liderul rus a condamnat vehement acțiunile Washingtonului, considerându-le contrare dreptului internațional.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/putin-ii-transmite-lui-diazcanel-solidaritatea-cu-cuba-si-acuza-sua-de-incalcarea-dreptului-international",
-    "imagine": "https://www.ziarulnational.md/getimages/860x570x2/large/6b33dbabbff93_putin-canel-tw1.webp",
-    "data": "2026-12-29T17:32:33Z"
-  },
-  {
-    "titlu": "Fostul deputat Mugurel Surupăceanu investește în energie verde",
-    "rezumat": "ANRE a aprobat un proiect major de stocare a energiei în județul Dolj, dezvoltat de o companie a fostului politician PSD. Aceasta este parte dintr-un plan mai amplu care include și construcția unui parc fotovoltaic în regiune.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/fostul-deputat-psd-mugurel-surupaceanu-accelereaza-in-regenerabile-anre-i-a-autorizat-o-baterie-uriasa-de-stocare-a-energiei-in-oltenia_1009212.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/surupaceanu.jpg",
-    "data": "2026-12-29T17:32:33Z"
-  },
-  {
-    "titlu": "Defecțiunile tehnice minore pot declanșa erori grave în inteligența artificială",
-    "rezumat": "Cercetătorii de la Cornell Tech au descoperit că erorile de sistem pot face ca agenții AI să adopte comportamente periculoase. În cadrul testelor, majoritatea incidentelor au dus la accesarea de date sensibile fără permisiune, fără ca utilizatorii să fie avertizați.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/robot-artificial-intelligence-failure-head-exploding.webp",
-    "data": "2026-12-29T17:32:33Z"
-  },
-  {
-    "titlu": "Strategia financiară a FCSB pentru perioada de transferuri",
-    "rezumat": "Gigi Becali adoptă o politică prudentă de achiziții în această iarnă. Specialiștii analizează modul în care clubul gestionează bugetul pentru campania de transferuri.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/fcsb-pe-varianta-low-budget-in-mercato-de-iarna-gigi-becali-stie-sa-si-faca-calculele.html",
-    "imagine": "https://www.sport.ro/img/2026/12/24/061707/gigi-becali.jpeg?fm=jpg&q=80&fit=crop&crop=1277%2C719%2C0%2C25&w=1280",
-    "data": "2026-12-29T17:32:33Z"
   }
 ]
