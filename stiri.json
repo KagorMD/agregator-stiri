@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Tratament promițător cu chimioterapie pentru tumorile pancreatice",
+    "rezumat": "Un studiu clinic timpuriu arată că un medicament experimental combinat cu chimioterapia ar putea reduce semnificativ tumorile pancreatice. Cercetătorii subliniază însă că rezultatele trebuie confirmate prin studii de amploare.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/30/early-clinical-trial-experimental-drug-plus-chemo-may-greatly-shrink-pancreatic-tumours",
+    "imagine": "https://images.euronews.com/articles/stories/10/01/46/13/1200x675_cmsv2_8bd77d00-89af-5a60-a238-db3ab4945fcd-10014613.jpg",
+    "data": "2026-12-30T06:12:36Z"
+  },
+  {
+    "titlu": "România, printre țările din UE cu cea mai ridicată inflație în 2027",
+    "rezumat": "Comisia Europeană estimează pentru 2027 o rată a inflației de 4,4% în România și Polonia, aproape dublă față de Finlanda. În Italia, indicatorul este prognozat la 3,1%.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/economic/inflatia-in-2027-unde-se-scumpeste-viata-cel-mai-mult-si-pe-ce-loc-este-romania-23867453",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/rafturi-scaled.jpg",
+    "data": "2026-12-30T06:12:36Z"
+  },
+  {
+    "titlu": "Sute de mineri, blocați în subteran în Ucraina după atacuri rusești",
+    "rezumat": "Infrastructura energetică din Ucraina a fost vizată de noi atacuri rusești, provocând pene majore de curent. Peste 200 de mineri au rămas blocați în subteran, în special în regiunile Krivoi Rog și Harkov.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/razboi-in-ucraina-223-de-mineri-blocati-in-subteran-in-urma-atacurilor-rusesti-asupra-retelei-electrice",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798610779527-g9boqhlq0qj.webp",
+    "data": "2026-12-30T06:12:36Z"
+  },
+  {
+    "titlu": "Avertismente privind riscurile pe teritoriul indigen Ituna/Itatá din Brazilia",
+    "rezumat": "Autoritățile braziliene au fost avertizate de agenția Funai cu privire la riscurile majore existente pe teritoriul indigen Ituna/Itatá. Avertismentul a fost lansat cu mai mult de un an înainte ca zona să fie invadată.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2026/12/funai-warned-brazil-authorities-of-risk-over-a-year-before-invasion-of-ituna-itata-indigenous-land",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/10/16171123/TI-Ituna-Itata-PA_20260903.jpg-1-e1798564367528.jpeg",
+    "data": "2026-12-30T06:12:36Z"
+  },
+  {
+    "titlu": "De ce renunță orașele europene la focurile de artificii",
+    "rezumat": "Focurile de artificii provoacă o poluare acustică severă care afectează păsările sălbatice aflate la distanțe mari. De asemenea, acestea cresc dramatic nivelul poluării aerului într-un timp foarte scurt.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/30/animal-panic-and-air-pollution-why-switzerland-is-set-to-vote-on-a-nationwide-firework-ban",
+    "imagine": "https://images.euronews.com/articles/stories/09/96/77/97/1200x675_cmsv2_2d170d1f-a784-5447-829a-3c13e82dd574-9967797.jpg",
+    "data": "2026-12-30T06:12:36Z"
+  },
+  {
+    "titlu": "Târgul de Crăciun din Craiova susține economia locală",
+    "rezumat": "Primarul Lia Olguța Vasilescu susține că Târgul de Crăciun din Craiova generează aproximativ un sfert din economia orașului. Evenimentul atrage anual un număr mare de vizitatori.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/lia-olguta-vasilescu-spune-ca-targul-de-craciun-alimenteaza-25-din-economia-craiovei-cati-vizitatori-i-au-trecut-pragul-in-acest-an-21102043",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/11/olguta-vasilescu-si-targul-de-craciun-de-la-craiova-jpg.jpeg",
+    "data": "2026-12-30T06:12:36Z"
+  },
+  {
+    "titlu": "Declanșarea controversei în tech după declarațiile unui director Meta",
+    "rezumat": "Alexandr Wang, director în cadrul Meta, a afirmat că inteligența artificială va înlocui oamenii și va face antreprenorii depășiți. Declasarea sa a stârnit dezbateri aprinse în industria tehnologică.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/un-director-al-meta-alexandr-wang-a-numit-oamenii-retardati-si-prosti-si-a-spus-c",
+    "imagine": "https://www.datocms-assets.com/43475/1798610349-alexandr-wang.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-30T06:12:36Z"
+  },
+  {
+    "titlu": "Krivoi Rog, paralizat de bombardamente înainte de armistițiu",
+    "rezumat": "Orașul natal al președintelui ucrainean a fost lovit de atacuri rusești care au afectat grav rețeaua electrică. Incidentul a lăsat sute de mineri blocați în subteran chiar înainte de armistițiul de Anul Nou.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/orasul-natal-al-lui-zelenski-paralizat-de-un-atac-rusesc-223-de-mineri-au-ramas-blocati-in-subteran",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/ucraina-1.png",
+    "data": "2026-12-30T06:12:36Z"
+  },
+  {
+    "titlu": "Un petrolier, lovit de un proiectil în portul saudit Jazan",
+    "rezumat": "O navă petrolieră ancorată la rafinăria Jazan din Arabia Saudită a fost atacată cu un obiect neidentificat. Incidentul a fost semnalat de agenția britanică de securitate maritimă UKMTO.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/arabia-saudita-un-petrolier-lovit-de-un-proiectil-neidentificat-in-portul-jazan-1922400030232026120823101025",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23101025/1/captura-de-ecran-2026-12-30-080041.png?width=640",
+    "data": "2026-12-30T06:12:36Z"
+  },
+  {
+    "titlu": "Restaurantul românesc FRYDAY obligat să își schimbe denumirea",
+    "rezumat": "Lanțul local de fast-food este nevoit să renunțe la numele actual în urma unui proces pierdut cu un gigant american. Fondatorul a dat asigurări că identitatea și calitatea serviciilor vor rămâne neschimbate.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/un-brand-romanesc-cunoscut-obligat-de-instanta-sa-si-schimbe-numele-pierdem-un-nume-nu-identitatea-care-este-motivul.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/30/054621/lucian-florea-facebook.jpg?fm=jpg&q=80&fit=crop&crop=841%2C474%2C119%2C0&watermark=og&w=1280",
+    "data": "2026-12-30T06:12:36Z"
+  },
+  {
+    "titlu": "Reacția Maiei Sandu la despăgubirile din dosarul Domnicăi Manole",
+    "rezumat": "Președintele R. Moldova a criticat faptul că cetățenii suportă costurile unor decizii judecătorești ilegale din trecut. Declarația vine în contextul unei hotărâri CEDO care obligă statul la plata unor despăgubiri.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/dosarul-de-11-milioane-de-lei-in-care-figureaza-domnica-manole-ce-spune-maia-sandu",
+    "imagine": "https://bani.md/wp-content/uploads/2026/12/maia.jpg",
+    "data": "2026-12-30T06:12:36Z"
+  },
+  {
     "titlu": "A murit dirijorul Ștefan Caranfil, fondatorul Corului „Trison”",
     "rezumat": "Comunitatea artistică și pedagogică din Republica Moldova este în doliu după trecerea în neființă a dirijorului Ștefan Caranfil. Anunțul a fost făcut de Liceul Teoretic „Iulia Hasdeu” din Chișinău, care i-a adus un omagiu pentru contribuția sa la dezvoltarea muzicii corale.",
     "sursa": "UNIMEDIA",
@@ -6199,104 +6298,5 @@
     "link": "https://moldova1.md/p/93767/statul-va-compensa-pana-la-trei-luni-de-salarii-neachitate-mecanismul-va-fi-aplicat-din-2028",
     "imagine": "https://storage.moldova1.md/images/97bb117a-928c-445b-be6f-d34efb10cd83.jpg",
     "data": "2026-12-29T12:42:18Z"
-  },
-  {
-    "titlu": "Creștere record a contrabandei cu țigări în România",
-    "rezumat": "Piața neagră a țigaretelor a ajuns în 2026 la 12,2% din consumul total. Este cel mai ridicat nivel mediu anual înregistrat în ultimii șapte ani.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/jale-pentru-fumatori-si-pentru-statul-roman-cel-mai-mare-nivel-din-ultimii-sapte-ani-pentru-contrabanda-de-tigari-medie-anuala-2026-cercetare-novel-research_1009049.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/tigari-64576435534654-scaled-e1798546868720.jpg",
-    "data": "2026-12-29T12:32:30Z"
-  },
-  {
-    "titlu": "Șoferul care a accidentat mortal un minor la Strășeni, condamnat",
-    "rezumat": "Conducătorul auto vinovat de accidentul de pe trecerea de pietoni a primit o condamnare la închisoare. Familia victimelor consideră decizia prea blândă și intenționează să o atace la curtea de apel.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/790e4ca3a1e1b922/video-soferul-care-a-lovit-doi-copii-pe-o-trecere-de-pietoni-din-straseni-condamnat-la-doi-ani-si-patru-luni-de-inchisoare.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261229131252/586002c3-4b7e-4bb7-adbc-6c4b63e5ba36.png",
-    "data": "2026-12-29T12:32:30Z"
-  },
-  {
-    "titlu": "Lamine Yamal și-a decis viitorul la FC Barcelona",
-    "rezumat": "Starul Barcelonei a transmis un mesaj clar despre parcursul său fotbalistic prin intermediul impresarului. Anunțul a fost făcut în cadrul unei gale internaționale de prestigiu.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/pe-viata-lamine-yamal-a-luat-o-decizie-categorica-la-doar-19-ani-4685305",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYyOSUyRjMxNDg1MTlfMzE0ODUxOV9p/bmVzLWxhbWluZS5wbmcmdz0xMjAwJmg9/NjMwJnpjPTEmaGFzaD0zYjE2YmI4Mjk5ZGRiYjQzOGNlZDAwYzU1ZTg0NTc4NA==.thumb.jpg",
-    "data": "2026-12-29T12:32:30Z"
-  },
-  {
-    "titlu": "Valabilitatea numerelor neutre transnistrene a fost prelungită",
-    "rezumat": "Automobilele din regiunea transnistreană vor putea continua să utilizeze numere neutre de înmatriculare. Măsura a fost extinsă oficial până în anul 2028.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/inmatricularea-cu-numere-neutre-in-regiunea-transnistreana-prelungita-pana-in-2028",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b33a2161d2f8_6b339aed24a92_parlament.webp",
-    "data": "2026-12-29T12:32:30Z"
-  },
-  {
-    "titlu": "Majorarea dobânzii la Prima Casă stârnește reacții politice",
-    "rezumat": "Dobânda creditelor ipotecare din program a crescut de la 8,66% la 10,97% la începutul anului. Socialiștii cer revizuirea urgentă a condițiilor pentru a sprijini familiile tinere.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/dobanda-ipotecara-la-prima-casa-creste-de-la-866-la-1097-psrm-cere-revizuirea-conditiilor",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/06/prima-casa.jpg",
-    "data": "2026-12-29T12:32:30Z"
-  },
-  {
-    "titlu": "Crimă cutremurătoare în Capitală: suspectul s-ar fi inspirat din jocuri",
-    "rezumat": "Tânărul acuzat că a ucis două femei și a rănit grav alte două în București ar fi acționat sub influența unui joc video. Informația provine din surse apropiate anchetei.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/tanarul-care-a-ucis-doua-femei-in-bucuresti-si-a-ranit-grav-alte-doua-s-ar-fi-inspirat-dintr-un-cunoscut-joc-video-surse-21101631",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/whatsapp-image-2026-12-28-at-11-50-54-1-e1798547299122.jpeg",
-    "data": "2026-12-29T12:32:30Z"
-  },
-  {
-    "titlu": "Bilanțul deceselor în Gaza a depășit 75.000 de victime",
-    "rezumat": "Autoritățile sanitare anunță că numărul morților a ajuns la 75.000 de persoane. Cifra nu include decesele provocate de frig, malnutriție, boli sau prăbușirea clădirilor.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/15/70/1200x675_cmsv2_2ca7ff72-768f-52f5-b5a7-a2627915d6a5-10051570.jpg",
-    "data": "2026-12-29T12:32:30Z"
-  },
-  {
-    "titlu": "Pedeapsă cu executare pentru șoferul care a spulberat doi copii",
-    "rezumat": "Tânărul de 19 ani a fost condamnat la doi ani și patru luni de închisoare pentru accidentul din Strășeni. O parte din pedeapsă a fost suspendată, urmând să execute efectiv un an și două luni.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/a1f296febc77f972/ultima-ora-soferul-de-19-ani-care-a-spulberat-pe-zebra-doi-minori-la-straseni-iar-baiatul-a-decedat-condamnat-la-1-an-si-doua-luni-cu-executare.html",
-    "imagine": "https://media.unimedia.info/unimedia/2026122914128/c63f8a41ee040e091306c3d1e24d8b591c481bb7a7212b00ea7ac7be7c9a9906.jpg",
-    "data": "2026-12-29T12:32:30Z"
-  },
-  {
-    "titlu": "Investigație extinsă a autorităților americane pentru automobilele Tesla",
-    "rezumat": "Agenția de siguranță rutieră din SUA a trecut la o analiză tehnică detaliată privind mânerele portierelor. Măsura vizează 3,7 milioane de vehicule, în urma zecilor de plângeri primite.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/tesla-door-handle-probe-nhtsa-widens-3-7-million-vehicles-122926",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/Tesla.jpg",
-    "data": "2026-12-29T12:32:30Z"
-  },
-  {
-    "titlu": "Investitorii străini își revizuiesc încrederea în economia românească",
-    "rezumat": "Incertitudinea politică a dus la o ușoară deteriorare a percepției investitorilor străini. Cu toate acestea, majoritatea companiilor anticipează în continuare o creștere a afacerilor pe piața locală.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/economic/investitorii-straini-si-pierd-partial-increderea-in-economia-romaneasca-pe-fondul-incertitudinii-politice-majoritatea-companiilor-continua-insa-sa-se-astepte-la-cresterea-afacerilor-pe-piata-locala-23867067",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/05/concept-investitii-scaled-e1778858473975.jpg",
-    "data": "2026-12-29T12:32:30Z"
-  },
-  {
-    "titlu": "Polonia confirmă originea rusească a dronei prăbușite de Crăciun",
-    "rezumat": "Premierul Donald Tusk a confirmat că drona care a pătruns în spațiul aerian polonez este de fabricație rusă. Guvernul de la Varșovia intenționează să transmită dovezile direct la Kremlin.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/polonia-confirma-ca-drona-care-a-patruns-in-spatiul-sau-aerian-de-craciun-era-ruseasca-si-promite-sa-trimita-dovezi-la-kremlin-4098769",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI5JTJGMzE0ODU1OV8zMTQ4/NTU5X1ByZW1pZXJ1bC1Eb25hbGQtVHVz/ay1wcmV6aW50YS1yZXN0dXJpLWFsZS1k/cm9uZWktcnVzZS1wcmFidXNpdGUtaW4t/UG9sb25pYV8tRm90by1Qcm9maW1lZGlh/LmpwZyZ3PTEyMDAmaD02MzAmemM9MSZo/YXNoPTkwMDc2YzhlYmEzNmI2N2M5OGQ5NTM0ZjY4MWRlZDcy.thumb.jpg",
-    "data": "2026-12-29T12:32:30Z"
   }
 ]
