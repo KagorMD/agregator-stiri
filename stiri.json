@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Ilie Bolojan critică dur actuala guvernare PSD",
+    "rezumat": "Liderul PNL, Ilie Bolojan, acuză conducerea PSD că risipește pe criterii clientelare economiile românilor. El susține că Executivul cheltuiește miliarde de lei în timp ce invocă dificultăți bugetare.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/bolojan-acuza-psd-imparte-cu-doua-maini-ceea-ce-au-economisit-romanii_1009272.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/09/Bolojan.png",
+    "data": "2026-12-30T05:12:15Z"
+  },
+  {
+    "titlu": "Statele Unite își susțin acțiunile privind Cuba în fața ONU",
+    "rezumat": "SUA și-au apărat poziția la Organizația Națiunilor Unite în urma criticilor venite din partea Chinei și Rusiei. Dezbaterea a vizat recentele tensiuni și acțiuni diplomatice din regiune.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/sua-isi-apara-atacul-asupra-cubei-la-onu-in-fata-criticilor-chinei-si-rusiei",
+    "imagine": "https://www.ziarulnational.md/getimages/860x572x2/large/6b348487d5a9d_unsc-cuba-29-dec-afp.webp",
+    "data": "2026-12-30T05:12:15Z"
+  },
+  {
+    "titlu": "Impactul programului Erasmus după două decenii de la aderare",
+    "rezumat": "Programul Erasmus a transformat parcursul a mii de studenți români în ultimii 20 de ani, oferindu-le acces la educație internațională. Cu toate acestea, sistemul educațional intern încă se confruntă cu probleme majore privind abandonul școlar.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/edu-news/20-de-ani-de-ue-erasmus-sansa-unei-generatii-si-scoala-care-inca-nu-reuseste-sa-si-duca-elevii-pana-la-finalizarea-studiilor-1922400530002026120723092547",
+    "imagine": "https://i0.1616.ro/media/2/2701/40846/23092547/1/erasmus.jpg?width=640",
+    "data": "2026-12-30T05:12:15Z"
+  },
+  {
+    "titlu": "Vreme blândă și cer noros în Republica Moldova",
+    "rezumat": "Meteorologii anunță o zi stabilă la sfârșitul lunii decembrie, fără precipitații importante. Temperaturile se vor menține la valori pozitive pe parcursul întregii zile.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/4fe9824a5ef3888f/nori-si-vreme-uscata-meteorologii-anunta-o-zi-blanda-pentru-sfarsit-de-decembrie.html",
+    "imagine": "https://media.unimedia.info/unimedia/20230724200720/dbff1cf5037c428245e9773dcdea4241a990252cb9f01f809ce4c234ee1b424f.jpg",
+    "data": "2026-12-30T05:12:15Z"
+  },
+  {
+    "titlu": "Schimbări majore pentru Pilonul II de pensii din 2027",
+    "rezumat": "Românii vor beneficia de un nou mecanism pentru încasarea banilor acumulați la pensiile private obligatorii începând din 2027. Reglementările stabilesc modalitățile exacte de plată a sumelor rămase la pensionare.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/economie/noi-reguli-privind-pilonul-ii-de-pensii-in-2027-cati-bani-vor-putea-incasa-romanii-la-pensionare-si-cum-vor-fi-platite-sumele-ramase-4099323",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMiUyRjI1JTJGMjYwNjg0Nl8yNjA2/ODQ2X0FzaWd1cmFyZWEtdm9sdW50YXJh/LXBlbnRydS1wZW5zaWlfLUZvdG8tR2V0/dHktSW1hZ2VzLmpwZyZ3PTEyMDAmaD02/MzAmemM9MSZoYXNoPTcwNDRlODU5N2IwYzU1NjIxZjUzNGU0MDY4M2Q1NTQ0.thumb.jpg",
+    "data": "2026-12-30T05:12:15Z"
+  },
+  {
+    "titlu": "ASUS pregătește computere compatibile cu era cuantică",
+    "rezumat": "Producătorul ASUS anunță că modelele de laptopuri și desktopuri din 2027 vor include tehnologii avansate de securitate. Aceste măsuri sunt necesare pentru a face față viitoarelor amenințări cibernetice.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/asus-pregateste-calculatoarele-pentru-era-cuantica-laptopurile-si-desktopurile-din-2027-vor-integra-noi-tehnologii-de-securitate",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/ExperGuardian.jpg",
+    "data": "2026-12-30T05:12:15Z"
+  },
+  {
     "titlu": "Meserii bine plătite în România fără studii superioare",
     "rezumat": "Anumite meserii care nu cer diplomă de facultate oferă venituri substanțiale în România. Electricienii, sudorii sau controlorii de trafic aerian pot ajunge la câștiguri lunare de până la 14.000 de lei.",
     "sursa": "Gândul",
@@ -6243,60 +6297,6 @@
     "regiune": "MD",
     "link": "https://unimedia.info/ro/news/7479c38696ad186c/irina-vlah-la-cimislia-nu-putem-construi-o-economie-puternica-ruinandu-i-pe-cei-care-muncesc-pamantul.html",
     "imagine": "https://media.unimedia.info/unimedia/20261229131216/e3e33fcf2e59ded8c02f06ec4d577c01f3a4a11d50bfa5f79bcba3ab5865e044.jpg",
-    "data": "2026-12-29T12:02:24Z"
-  },
-  {
-    "titlu": "Poliția investește milioane în noul complex regional din Bălți",
-    "rezumat": "Inspectoratul General al Poliției a lansat o licitație pentru demolarea unor clădiri vechi. Terenul este destinat construirii viitorului sediu al Direcției regionale Nord.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/politia-se-extinde-pe-bani-grei-aproape-200-de-milioane-pentru-un-complex-la-balti-si-7-milioane-pentru-demolari",
-    "imagine": "https://bani.md/wp-content/uploads/2021/12/leu-1.jpg",
-    "data": "2026-12-29T12:02:24Z"
-  },
-  {
-    "titlu": "Nepotul lui Gigi Becali acuză UniCredit Bank de o fraudă financiară majoră",
-    "rezumat": "Lucian Becali susține că a fost prejudiciat grav după ce o fostă angajată a băncii a fost condamnată penal. El reclamă că instituția i-a închis conturile fără a-și recupera banii.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/economic/documente-exclusive-lucian-becali-nepotul-lui-gigi-becali-reclama-o-frauda-de-proportii-la-unicredit-bank-angajata-care-ii-administra-economiile-a-fost-condamnata-insa-el-nu-si-a-recuperat-banii-23866586",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/lucian-macheta.jpg",
-    "data": "2026-12-29T12:02:24Z"
-  },
-  {
-    "titlu": "Autorul atacurilor violente din București va fi supus unei expertize psihiatrice",
-    "rezumat": "Bărbatul care a agresat două cetățene nepaleze și a ucis o pensionară va fi evaluat medical. Suspectul le-a declarat anchetatorilor că se simțea în permanență urmărit.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/barbatul-care-a-lovit-doua-femei-si-a-omorat-o-pensionara-supus-expertizei-psihiatrice-se-simtea-permanent-urmarit",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/bucuresti-barbat-retinut.jpg",
-    "data": "2026-12-29T12:02:24Z"
-  },
-  {
-    "titlu": "Șoferul care a accidentat doi copii pe trecerea de pietoni din Strășeni, condamnat la închisoare",
-    "rezumat": "Instanța l-a condamnat pe Curban Cârlig la doi ani și patru luni de detenție. Totodată, acestuia i s-a anulat dreptul de a conduce autovehicule.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/790e4ca3a1e1b922/soferul-care-a-lovit-doi-copii-pe-o-trecere-de-pietoni-din-straseni-condamnat-la-doi-ani-si-patru-luni-de-inchisoare.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261229131252/586002c3-4b7e-4bb7-adbc-6c4b63e5ba36.png",
-    "data": "2026-12-29T12:02:24Z"
-  },
-  {
-    "titlu": "Raúl Castro ar fi cerut familiei sale să-l ucidă în caz de capturare de către SUA",
-    "rezumat": "Potrivit unor surse diplomatice citate de presă, fostul lider cubanez ar fi luat această măsură extremă de teamă unei invazii americane. Informația a fost publicată inițial de cotidianul britanic „The Telegraph”.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/fostul-presedinte-cubanez-ra-l-castro-ar-fi-ordonat-familiei-sale-sa-l-ucida-in-cazul-in-care-ar-fi-capturat-de-statele-unite-presa-1922404529152026121323098668",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23098668/2/raul-castro-telegraph.jpg?width=640",
-    "data": "2026-12-29T12:02:24Z"
-  },
-  {
-    "titlu": "Luptătorul Vasile Corcodel a obținut o victorie spectaculoasă la gala K1 din Yokohama",
-    "rezumat": "Sportivul în vârstă de 23 de ani, care reprezintă România, l-a învins prin knockout pe iranianul Mahmoud Sattari. Evenimentul sportiv a avut loc în Japonia.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93766/vasile-corcodel-a-obtinut-o-victorie-rasunatoare-la-gala-k1-world-max-de-la-yokohama",
-    "imagine": "https://storage.moldova1.md/images/3127a582-dcdf-430a-ba4a-a8f90f45b501.jpg",
     "data": "2026-12-29T12:02:24Z"
   }
 ]
