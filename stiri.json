@@ -1,5 +1,104 @@
 [
   {
+    "titlu": "Cum să îmbunătățești sunetul televizorului fără să cumperi altul",
+    "rezumat": "Sunetul televizorului poate fi îmbunătățit considerabil prin simpla ajustare a setărilor audio, fără a fi nevoie să investești în echipamente noi.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/home-and-office/how-to-hear-tv-dialogue-better",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/IMG_8882.jpeg",
+    "data": "2026-12-30T17:22:23Z"
+  },
+  {
+    "titlu": "Jindal Steel a depus oferta finală pentru combinatul Liberty Galați",
+    "rezumat": "Gigantul indian Jindal Steel a făcut pasul decisiv pentru preluarea fostului Sidex. Creditorii urmează să analizeze această propunere în ianuarie 2027.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/jindal-steel-oferta-finala-preluarea-liberty-galati-21102581",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/liberty-galati.jpg",
+    "data": "2026-12-30T17:22:23Z"
+  },
+  {
+    "titlu": "Populația planetei va atinge 8,34 miliarde de oameni la finalul lui 2026",
+    "rezumat": "O prognoză publicată de Fundația Germană pentru Populația Mondială arată că doar 9 din 100 de locuitori ai Terrei vor mai trăi în Europa.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/4a4095d875494859/populatia-lumii-ajunge-la-8-34-miliarde-de-oameni-la-finalul-lui-2026-doar-9-din-100-mai-traiesc-in-europa.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261230191212/9b13533bd2918eeb276f14fd3aed6be024e87ed71527d67a7e39964dc9565034.png",
+    "data": "2026-12-30T17:22:23Z"
+  },
+  {
+    "titlu": "Secretele biologice ascunse în ADN-ul unei femei care a trăit 117 ani",
+    "rezumat": "Maria Branyas a depășit cu trei decenii speranța medie de viață din Catalonia. Cercetătorii au descoperit că organismul său păstra caracteristici biologice similare cu cele ale unor persoane mult mai tinere.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/stiinta/studii-adn-longevitate-2056532",
+    "imagine": "https://s1.ziareromania.ro/?mmid=ef18856b451c892395",
+    "data": "2026-12-30T17:22:23Z"
+  },
+  {
+    "titlu": "Apple pregătește schimbări majore pentru gama iPhone în 2027",
+    "rezumat": "Anul 2027 ar putea aduce cea mai importantă transformare a telefoanelor Apple din ultimul deceniu, inclusiv modele aniversare cu noutăți majore.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/apple-pregateste-un-2027-spectaculos-pentru-iphone-ce-telefoane-ar-putea-lansa-si-ce-noutati-vor-primi-modelele-aniversare",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/07-Apple-iPhone-Duo-scaled.jpg",
+    "data": "2026-12-30T17:22:23Z"
+  },
+  {
+    "titlu": "Obiect aerian neidentificat semnalat deasupra orașului Briceni",
+    "rezumat": "Un obiect misterios asemănător unui balon a fost observat în apropierea orașului Briceni. Acesta s-a deplasat spre est înainte de a ieși din raza de monitorizare a radarelor.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/obiect-misterios-pe-cer-langa-briceni-la-cateva-ore-dupa-drona",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/informeaza-MA.jpg",
+    "data": "2026-12-30T17:22:23Z"
+  },
+  {
+    "titlu": "Analiză dură despre atacantul urmărit îndeaproape de Gigi Becali",
+    "rezumat": "Florin Motroc a comentat situația unui jucător aflat în vizorul finanțatorului FCSB în cadrul emisiunii Poveștile Sport.ro.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-intern/ce-nu-are-atacantul-pe-care-gigi-becali-il-urmareste-cu-mare-atentie-e-pacat-ca-ajungem-sa-vorbim-despre-asta.html",
+    "imagine": "https://www.sport.ro/img/2025/11/22/062845/lisav-eissat-transfer-fcsb-gigi-becali.jpg?fm=jpg&q=80&fit=crop&crop=1060%2C596%2C0%2C20&w=1280",
+    "data": "2026-12-30T17:22:23Z"
+  },
+  {
+    "titlu": "MAE: Prezența și misiunile NATO pe Marea Neagră au crescut semnificativ",
+    "rezumat": "Ministrul de Externe, Dan Neculăescu, a prezentat bilanțul mandatului său, subliniind intensificarea monitorizării aliate în regiunea Mării Negre.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/dan-neculaescu-avem-mai-multe-misiuni-nato-pe-marea-neagra-aliatii-continua-sa-vina-in-romania-cu-capabilitati-4100739",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjI5JTJGMzAzNjI0OF8zMDM2/MjQ4X2Rhbi1uZWN1bGFlc2N1LWd1dmVy/bi5qcGVnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9MDM2ODA1N2Q5YzFiZTM2OWEwZjQxNTgyOGM3MzE2ZWY=.thumb.jpg",
+    "data": "2026-12-30T17:22:23Z"
+  },
+  {
+    "titlu": "Negocieri de pace anunțate la Abu Dhabi și pregătiri pentru un schimb de prizonieri",
+    "rezumat": "Kremlinul a anunțat că noi negocieri de pace vor avea loc la Abu Dhabi în ianuarie, în timp ce autoritățile de la Kiev pregătesc un nou schimb de prizonieri.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/kremlinul-anunta-negocieri-de-pace-la-abu-dhabi-in-ianuarie-iar-kievul-pregateste-un-nou-schimb-de-prizonieri",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x740x2/large/6b353b3cad8d0_iuri-usakov-kremlin.webp",
+    "data": "2026-12-30T17:22:23Z"
+  },
+  {
+    "titlu": "Zelenski îl acuză pe Putin de ipocrizie după atacurile rusești dinaintea armistițiului",
+    "rezumat": "Președintele ucrainean Volodimir Zelenski a criticat dur atacurile lansate de Rusia asupra Ucrainei cu doar câteva ore înainte de intrarea în vigoare a unui armistițiu.",
+    "sursa": "Channel 4 News",
+    "regiune": "INT",
+    "link": "https://www.channel4.com/news/zelenskyy-accuses-putin-of-hypocrisy-as-russia-strikes-ukraine-hours-before-ceasefire",
+    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2026/12/AP26363492904289.jpg",
+    "data": "2026-12-30T17:22:23Z"
+  },
+  {
+    "titlu": "Elveția se oferă să medieze criza diplomatică dintre SUA și Cuba",
+    "rezumat": "Guvernul elvețian și-a arătat disponibilitatea de a facilita negocierile între Washington și Havana, pe fondul criticilor tot mai aspre venite din Europa.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b352563e98a-1798645091.jpg?resize=1920%2C1440",
+    "data": "2026-12-30T17:22:23Z"
+  },
+  {
     "titlu": "Trafic de coșmar și magazine pline în Chișinău înainte de Revelion",
     "rezumat": "Ultimele zile din an au adus aglomerație uriașă și ambuteiaje în Capitală. Locuitorii se grăbesc cu pregătirile pentru trecerea dintre ani.",
     "sursa": "ProTV Chișinău",
@@ -6199,104 +6298,5 @@
     "link": "https://www.euronews.com/2026/12/30/google-says-hacker-stole-code-behind-two-of-its-gemini-ai-models",
     "imagine": "https://images.euronews.com/articles/stories/10/05/24/73/1200x675_cmsv2_b24021dd-a5c5-5d86-ba84-48cdb33424ab-10052473.jpg",
     "data": "2026-12-30T07:42:19Z"
-  },
-  {
-    "titlu": "Peste o tonă de articole pirotehnice confiscate de polițiști în 24 de ore",
-    "rezumat": "Poliția română a ridicat aproximativ 1,4 tone de petarde și artificii în urma a 200 de percheziții. Acțiunile fac parte dintr-o anchetă amplă privind explozia unui depozit ilegal din județul Arad.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/justitie/1-4-tone-petarde-artificii-confiscate-politisti-24-ore-2056421",
-    "imagine": "https://s2.ziareromania.ro/?mmid=dc52c56a65408b8667",
-    "data": "2026-12-30T07:42:19Z"
-  },
-  {
-    "titlu": "Autoritățile din SUA iau în vizor mânerele ascunse ale mașinilor Tesla",
-    "rezumat": "Agenția americană pentru siguranța traficului a extins investigația asupra sistemelor de deschidere a ușilor pentru aproape toate modelele Tesla vândute din 2013 încoace. O problemă similară a primit deja o soluție tehnică în China.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/manerele-ascunse-ale-masinilor-electrice-tesla-sub-lupa-autoritatilor-din-sua-in-china-solutia-a-fost-deja-gasita_1009289.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/Usi-Tesla-Model-Y-1-cTesla.jpg",
-    "data": "2026-12-30T07:42:19Z"
-  },
-  {
-    "titlu": "MAE de la Chișinău: Fără pericol pentru populație în urma exploziilor de la graniță",
-    "rezumat": "Exploziile auzite în noaptea de 29 spre 30 decembrie în apropierea frontierei au fost cauzate de atacurile din Ucraina. Ministerul Afacerilor Externe a dat asigurări că acestea nu au reprezentat un pericol direct pentru cetățeni.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93828/explozii-auzite-in-raioanele-stefan-voda-si-causeni-mae-nu-au-reprezentat-un-pericol-direct-pentru-populatia-r-moldova",
-    "imagine": "https://storage.moldova1.md/images/01d54a57-8aca-4097-bb48-97fb47e52eee.jpg",
-    "data": "2026-12-30T07:42:19Z"
-  },
-  {
-    "titlu": "Un restaurant spaniol a fost desemnat cel mai bun din lume",
-    "rezumat": "El Asador Etxebarri, condus de bucătarul Bittor Arginzoniz în nordul Spaniei, a câștigat titlul mondial datorită artei culinare la grătar. Maestria tehnicilor sale a transformat localul într-o destinație gastronomică de top.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/30/kings-of-the-grill-spains-asador-etxebarri-named-worlds-best-restaurant-for-2026",
-    "imagine": "https://images.euronews.com/articles/stories/09/98/08/86/1200x675_cmsv2_57380f72-8b2a-5e97-8c6d-984341171f3f-9980886.jpg",
-    "data": "2026-12-30T07:32:26Z"
-  },
-  {
-    "titlu": "Schimbări majore la conducerea a 12 companii strategice de stat",
-    "rezumat": "Republica Moldova s-a angajat să numească noi consilii de administrație la 12 întreprinderi de stat până în iunie 2027. Cel puțin o treime dintre membri vor fi independenți, conform reformelor convenite cu Uniunea Europeană.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/se-clatina-fotoliile-din-consiliile-granzilor-de-stat-12-companii-pe-lista-reformei-convenite-cu-ue",
-    "imagine": "https://bani.md/wp-content/uploads/2026/03/business.jpg",
-    "data": "2026-12-30T07:32:26Z"
-  },
-  {
-    "titlu": "România asigură energia electrică pentru Republica Moldova după atacuri",
-    "rezumat": "Alimentarea cu energie a Republicii Moldova este menținută prin interconexiunea cu România, a anunțat Ministerul Energiei de la Chișinău. Măsura vine în contextul recentei situații tensionate din Ucraina.",
-    "sursa": "Timpul.md",
-    "regiune": "MD",
-    "link": "https://timpul.md/articol/romania-asigura-alimentarea-cu-energie-a-republicii-moldova-dupa-atacurile-rusesti-din-ucraina-0c5de034.html",
-    "imagine": "https://timpul.md/wp-content/uploads/2026/12/romania-asigura-alimentarea-cu-energie-a-republicii-moldova-dupa-atacurile-ruses.webp",
-    "data": "2026-12-30T07:32:26Z"
-  },
-  {
-    "titlu": "Bilanțul tragic al prăbușirii unei clădiri în Germania a crescut",
-    "rezumat": "Autoritățile germane au confirmat că opt persoane și-au pierdut viața în urma accidentului. Echipele de salvare s-au confruntat cu dificultăți majore din cauza prezenței azbestului printre dărâmături.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/30/german-building-collapse-death-toll-rises-to-eight-police-in-leverkusen-say",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/23/45/1200x675_cmsv2_387e6745-36d6-5889-9a19-8ac90c61e0f9-10052345.jpg",
-    "data": "2026-12-30T07:32:26Z"
-  },
-  {
-    "titlu": "Progrese majore în știință: noi tratamente și soluții bazate pe AI",
-    "rezumat": "Cercetarea a înregistrat avansuri importante în domenii precum medicina anticancer și gestionarea colesterolului. Inteligența artificială joacă un rol esențial în accelerarea acestor inovații medicale.",
-    "sursa": "PressOne",
-    "regiune": "RO",
-    "link": "https://pressone.ro/noi-tratamente-anticancer-matematica-cu-ai-si-sperante-pentru-colesterolul-marit-ce-a-descoperit-stiinta-in-2026",
-    "imagine": "https://img.pressone.ro/4EQ5hUJNGvXQMZV9jMxNLaQH6SU=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F17181159%2FCele-mai-importante-descoperiri-stiintifice-2026.jpg",
-    "data": "2026-12-30T07:32:26Z"
-  },
-  {
-    "titlu": "Explozii auzite în sudul Republicii Moldova în timpul atacurilor din Ucraina",
-    "rezumat": "Mai multe zgomote puternice au fost înregistrate în raioanele Ștefan Vodă și Căușeni în timpul nopții. Ministerul Apărării a dat asigurări că exploziile provin din Ucraina și nu reprezintă un pericol direct.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/e3a6c5c072854875/exploziile-puternice-auzite-in-raioanele-stefan-voda-si-causeni-in-aceasta-noapte-ce-spune-ministerul-apararii.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261230091224/cbfff5f62226768e20260313e5ddff2ebe3be9fea9e5f169deeab23c0c1de1ce.png",
-    "data": "2026-12-30T07:32:26Z"
-  },
-  {
-    "titlu": "Kim Jong Un critică acțiunile Statelor Unite, dar laudă legătura cu Trump",
-    "rezumat": "Liderul nord-coreean a condamnat ferm raidul american din Cuba, calificându-l drept o încălcare gravă a suveranității. În același timp, el a menținut o retorică favorabilă la adresa relației sale cu Donald Trump.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/kim-jong-un-condamna-ferm-atacul-sua-asupra-cubei-dar-lauda-relatiile-personale-excelente-cu-donald-trump-4099677",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA3dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMTkl/MkYwNiUyRjMwJTJGMTA4ODkxNF8xMDg4/OTE0X3RydW1wLWtpbS1HZXR0eUltYWdl/cy0xMTU5MTYxNjUwLmpwZyZ3PTEyMDAm/aD02MzAmemM9MSZoYXNoPWMyNjYyMzZhYzI5YzdkNWJmNzZjYzllN2QzMWRkZWJj.thumb.jpg",
-    "data": "2026-12-30T07:32:26Z"
-  },
-  {
-    "titlu": "Realitatea dură de la Kiev: viața în capitala ucraineană în 2026",
-    "rezumat": "Locuitorii din Kiev se confruntă zilnic cu alerte aeriene, pene de curent și infrastructură avariată. Condițiile de viață din oraș au devenit similare celor din localitățile aflate pe linia frontului.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/la-kiev-aproape-ca-pe-front-cum-s-a-schimbat-viata-in-capitala-ucrainei-in-2026/33929957.html",
-    "imagine": "https://gdb.rferl.org/FB3F59F6-8A24-49D5-A374-0C0C249554E7.jpg",
-    "data": "2026-12-30T07:32:26Z"
   }
 ]
