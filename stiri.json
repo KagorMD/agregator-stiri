@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Peste 4.400 de morți și dispăruți pe rutele de migrație în 2023",
+    "rezumat": "Cel puțin 4.400 de persoane au murit sau sunt date dispărute pe mare începând din ianuarie, pe fondul pericolelor tot mai mari din Mediterana centrală. UNHCR avertizează că, deși numărul sosirilor a scăzut, rata mortalității este în creștere.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/onu-cel-putin-4-400-de-persoane-au-murit-sau-sunt-date-disparute-pe-mare-in-intreaga-lume-incepand-din-ianuarie-mediterana-centrala-o-zona-deosebit-de-periculoasa-1922403930222026122223104063",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23104063/1/barca-imigranti-cnn.jpg?width=640",
+    "data": "2026-12-30T21:12:27Z"
+  },
+  {
+    "titlu": "A intrat în vigoare un nou armistițiu de 48 de ore între Ucraina și Rusia",
+    "rezumat": "Un nou armistițiu de 48 de ore, valabil până în seara de 1 ianuarie, a fost instituit în conflictul ruso-ucrainean. Această pauză vine în urma unor atacuri violente lansate de ambele tabere.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/articles/ckz66dxqwvqyo",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+    "data": "2026-12-30T21:12:27Z"
+  },
+  {
+    "titlu": "Mesaj RO-Alert în județul Tulcea din cauza unei posibile incursiuni de drone",
+    "rezumat": "Locuitorii din nordul județului Tulcea au primit un avertisment RO-Alert privind o posibilă incursiune de drone în spațiul aerian. Situația a revenit la normal după ora 22:00, când alarma a fost ridicată.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/un-nou-mesaj-ro-alert-in-nordul-judetului-tulcea-dupa-o-posibila-incursiune-de-drone-21102675",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/img_7455.webp",
+    "data": "2026-12-30T21:12:27Z"
+  },
+  {
+    "titlu": "Prognoza meteo pentru prima săptămână din an indică vreme blândă",
+    "rezumat": "Meteorologii anunță temperaturi blânde pentru perioada 31 decembrie – 6 ianuarie. Platformele online oferă actualizări constante despre evenimentele politice, economice și sociale din Republica Moldova.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/vreme-blanda-la-inceput-de-an-prognoza-pentru-31-decembrie6-ianuarie",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b3565196a639_ComfyUIu132.webp",
+    "data": "2026-12-30T21:12:27Z"
+  },
+  {
+    "titlu": "Studiu inedit despre riscurile la care sunt expuși toboșarii",
+    "rezumat": "O analiză recentă readuce în discuție celebrul mit al „blestemului” trupei Spinal Tap legat de soarta toboșarilor. Materialul analizează statisticile privind riscurile neobișnuite din lumea muzicală.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1.jpg",
+    "data": "2026-12-30T21:12:27Z"
+  },
+  {
+    "titlu": "Liță Dumitru îl numește pe cel mai mare fotbalist român din istorie",
+    "rezumat": "Fostul internațional Liță Dumitru a surprins opinia publică negând că Hagi, Dobrin sau Balaci ar fi fost cei mai buni. La 76 de ani, acesta a oferit propria perspectivă asupra geniului din fotbalul românesc.",
+    "sursa": "Digi Sport",
+    "regiune": "RO",
+    "link": "https://www.digisport.ro/fotbal/surpriza-nu-hagi-dobrin-sau-balaci-lita-dumitru-cel-mai-mare-fotbalist-roman-era-genial-4687089",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYzMCUyRjMxNTAyOTRfMzE1MDI5NF9w/cm9maW1lZGlhLTA3MzQ4NzAwODMuanBn/Jnc9MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9/OGZmNzk5MTBjYWQ0YTY4ZWZjNGRiZTNiMWMyODUyY2Y=.thumb.jpg",
+    "data": "2026-12-30T21:12:27Z"
+  },
+  {
     "titlu": "Atac aerian israelian în nordul Libanului",
     "rezumat": "Armata israeliană a lovit un presupus transport de armament pentru Hezbollah în Tripoli. Armata libaneză a precizat însă că nu a găsit nicio armă la fața locului.",
     "sursa": "Al Jazeera",
@@ -6243,60 +6297,6 @@
     "regiune": "MD",
     "link": "https://deschide.md/vladimir-mitru-accepta-mandatul-de-deputat-vacant-dupa-demisia-lui-alexandr-stoianoglo",
     "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798626596164-zndgyswklc.png",
-    "data": "2026-12-30T10:32:32Z"
-  },
-  {
-    "titlu": "Noi scumpiri pentru carburanți în ultima zi din an",
-    "rezumat": "Șoferii vor plăti mai mult pentru benzină și motorină, conform noilor plafoane stabilite de ANRE pentru finalul anului.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/benzina-si-motorina-se-scumpesc-in-ultima-zi-a-anului",
-    "imagine": "https://bani.md/wp-content/uploads/2026/08/benzina.webp",
-    "data": "2026-12-30T10:32:32Z"
-  },
-  {
-    "titlu": "Vremea extremă agravează criza din taberele de refugiați din Fâșia Gaza",
-    "rezumat": "Peste 1,4 milioane de persoane strămutate se confruntă cu furtuni de iarnă și temperaturi scăzute, în timp ce adăposturile provizorii cedează, iar riscul epidemiologic crește.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261226__E3F46WJ__v2__HighRes__TopshotPalestinianIsraelConflictGaza-1798614525.jpg?resize=1920%2C1440",
-    "data": "2026-12-30T10:32:32Z"
-  },
-  {
-    "titlu": "Turcia elimină sistemele S-400 și face un pas spre avioanele F-35",
-    "rezumat": "Ministerul Apărării de la Ankara a anunțat retragerea sistemelor de apărare rusești din țară, deschizând calea spre o posibilă revenire în programul american F-35.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/turcia-anunta-ca-sistemele-rusesti-de-aparare-aeriana-s-400-au-fost-scoase-din-tara-facand-un-pas-catre-revenirea-in-programul-sua-de-furnizare-a-avioanelor-f-35-1922402730162026121223101845",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23101845/1/s-400-x.jpg?width=640",
-    "data": "2026-12-30T10:32:32Z"
-  },
-  {
-    "titlu": "Replici acide între foști și actuali demnitari pe tema stocurilor de muniție",
-    "rezumat": "Fostul ministru al Apărării l-a contrazis public pe succesorul său în funcție, respingând acuzațiile legate de gestionarea solicitărilor de echipament militar pentru tancurile Abrams.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/replica-lui-miruta-pentru-oprea-dupa-ce-gresiti-macar-nu-mai-claxonati-ca-va-faceti-si-mai-tare-de-ras-4099947",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOSUyRjE3JTJGMjk2MzYzMF8yOTYz/NjMwX0NvcHktb2YtVW50aXRsZWQtMjgu/cG5nJnc9MTIwMCZoPTYzMCZ6Yz0xJmhh/c2g9YmVlMjgyOTI2ZDNiOTkyMTBlNzdlNTRjOWQyMmRhM2U=.thumb.jpg",
-    "data": "2026-12-30T10:32:32Z"
-  },
-  {
-    "titlu": "Un studiu pe termen lung schimbă percepția despre alimentele ultraprocesate",
-    "rezumat": "Cercetările recente arată că nu toate produsele din această categorie, cum ar fi anumite tipuri de pâine integrală sau iaurturi, sunt la fel de nocive precum dulciurile industriale.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/nu-toate-alimentele-ultraprocesate-sunt-nocive-pentru-sanatate-un-studiu-realizat-pe-parcursul-a-30-de-ani-schimba-perspectiva-asupra-alimentatiei",
-    "imagine": "https://playtech.ro/wp-content/uploads/2024/07/fast-food-1-scaled.jpg",
-    "data": "2026-12-30T10:32:32Z"
-  },
-  {
-    "titlu": "Vladimir Mitru acceptă mandatul de parlamentar după plecarea lui Stoianoglo",
-    "rezumat": "Politicianul a semnat declarația de consimțământ pentru preluarea fotoliului de deputat în Parlamentul Republicii Moldova, urmând ca procedurile legale să fie finalizate.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/0e315890e83558e8/a-cerut-retragerea-din-man-dar-a-acceptat-mandatul-de-deputat-in-locul-lui-stoianoglo-vladimir-mitru-a-semnat-declaratia-de-consimtamant.html",
-    "imagine": "https://media.unimedia.info/unimedia/2026123012120/e64eda250dae961f64e198c81ee19d3d23f528cc79013e52b3a574b1a11c82a7.jpg",
     "data": "2026-12-30T10:32:32Z"
   }
 ]
