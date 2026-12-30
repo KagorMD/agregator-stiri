@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Avertismentul premierului privind riscul unei noi crize politice",
+    "rezumat": "Premierul Luca Niculescu le cere parlamentarilor să cântărească bine înainte de a depune o moțiune de cenzură. El subliniază că o nouă criză politică nu va face decât să agraveze situația actuală, având în vedere că finalul unei astfel de crize este imprevizibil.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/luca-niculescu-ma-gandesc-vor-gandi-doua-ori-cei-vor-depuna-motiune-cenzura-vad-criza-politica-stim-incepe-stim-termina-criza-politica-face-situatia-fie-buna-siguranta-1922401530212026122223104025",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23104025/1/luca-niculescu1.jpg?width=640",
+    "data": "2026-12-30T20:22:52Z"
+  },
+  {
+    "titlu": "Politica științifică a administrației Trump, criticată pentru incoerență",
+    "rezumat": "Abordarea administrației americane în domeniul științei este considerată extrem de confuză și lipsită de o direcție unitară. Experții remarcă faptul că politicile aplicate sunt fragmentate și greu de anticipat.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel.jpg",
+    "data": "2026-12-30T20:22:52Z"
+  },
+  {
+    "titlu": "Măsuri radicale la STB: turnicheți în stații și bilete mai scumpe",
+    "rezumat": "Administratorul judiciar al STB propune montarea de turnicheți pe refugiile de tramvai și dublarea amenzilor pentru e-fracție. De asemenea, se dorește majorarea prețului biletului la 5 lei, în timp ce tariful considerat corect ar fi de 10 lei.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/refugiu-tramvai/stb-inchide-turnicheti-metrou-cere-5-lei-bilet-2056560",
+    "imagine": "https://s1.ziareromania.ro/?mmid=646d456b39d68dcce6",
+    "data": "2026-12-30T20:22:52Z"
+  },
+  {
+    "titlu": "România, a doua cea mai mare creștere economică din Europa în 2027",
+    "rezumat": "Economia României ar putea înregistra un avans de 2,8% în 2027, clasându-se pe locul al doilea în Europa, după Polonia. Principalul motor al acestei creșteri îl constituie fondurile și investițiile europene.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/romania-ar-putea-avea-a-doua-cea-mai-mare-crestere-economica-din-europa-in-2027-investitiile-europene-principalul-motor_1007977.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/04/crestere-economica.jpg",
+    "data": "2026-12-30T20:22:52Z"
+  },
+  {
+    "titlu": "Intervenții ale drumarilor în șapte raioane pentru combaterea poleiului",
+    "rezumat": "Echipele de drumari au intervenit pe mai multe drumuri naționale din țară pentru a preveni formarea poleiului. În total, au fost mobilizate 17 utilaje care au împrăștiat material antiderapant pe sectoarele vizate.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/drumarii-au-intervenit-in-sapte-raioane-pentru-prevenirea-poleiului-au-fost-mobilizate-17-utilaje",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/drumari-1.jpg",
+    "data": "2026-12-30T20:22:52Z"
+  },
+  {
+    "titlu": "Este platforma Kalshi avantajoasă pentru micii investitori?",
+    "rezumat": "Deși reprezentanții Kalshi susțin că toți utilizatorii beneficiază de șanse egale, o investigație recentă arată că unii investitori instituționali de pe Wall Street au avantaje majore.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/05/Kalshi-on-mobile.jpg?w=1024",
+    "data": "2026-12-30T20:22:52Z"
+  },
+  {
+    "titlu": "Avertisment meteorologic: 2027 ar putea fi cel mai cald an din istorie",
+    "rezumat": "Temperaturile globale au depășit din nou nivelul preindustrial cu peste 2 grade Celsius, pe fondul unui fenomen El Niño fără precedent. Meteorologii avertizează că efectele s-ar putea resimți puternic la nivelul întregii planete.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/fenomenul-el-nino-de-intensitate-record-face-ravagii-meteorologii-avertizeaza-ca-2027-ar-putea-fi-cel-mai-fierbinte-an-din-istorie",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798661882480-p1fbf4ta6ce.jpeg",
+    "data": "2026-12-30T20:22:52Z"
+  },
+  {
     "titlu": "Replica premierului Luca Niculescu pentru criticii săi politici",
     "rezumat": "Premierul Luca Niculescu a răspuns acuzațiilor privind influența PSD în actul de guvernare. El a subliniat că colaborează strâns cu partidul majoritar pentru a asigura stabilitatea țării.",
     "sursa": "Gândul",
@@ -6235,68 +6298,5 @@
     "link": "https://www.go4it.ro/content/anunturi/digitalizarea-sistemului-sanitar-biletele-de-trimitere-si-alte-documentele-medicale-devin-electronice-de-la-1-ianuarie-2027-19292196",
     "imagine": "https://www.go4it.ro/wp-content/uploads/2026/11/Alexandru-Rogobete.jpg",
     "data": "2026-12-30T10:02:37Z"
-  },
-  {
-    "titlu": "Ambasadorul Canadei la UE subliniază soliditatea relațiilor bilaterale",
-    "rezumat": "Diplomatul canadian a declarat că alianța dintre Canada și Uniunea Europeană depășește administrațiile de la Washington. Oficialul a reiterat angajamentul ferm pentru cooperare internațională strânsă.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/30/our-alliance-goes-beyond-trump-canadian-ambassador-to-the-eu-tells-on-the-record",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/04/55/1200x675_cmsv2_771d6430-734c-59af-80bf-0fc09416f8df-10030455.jpg",
-    "data": "2026-12-30T10:02:37Z"
-  },
-  {
-    "titlu": "Primăria Capitalei a depus prima cerere pentru trenul metropolitan",
-    "rezumat": "Asociația de Dezvoltare Intercomunitară TPBI a depus o cerere de finanțare de 1,5 miliarde de lei. Proiectul va conecta Gara de Nord din București cu localitățile Chitila și Scroviștea.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/pe-unde-va-trece-trenul-metropolitan-al-bucurestiului-a-fost-depusa-prima-cerere-de-finantare-de-1-5-miliarde-de-lei.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/30/093530/shutterstock-2419395411.jpg?fm=jpg&q=80&fit=crop&crop=5867%2C3300%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-30T10:02:37Z"
-  },
-  {
-    "titlu": "Israelul analizează construirea a sute de case noi în Cisiordania",
-    "rezumat": "Organizația Peace Now semnalează planuri pentru legalizarea unui avanpost și construirea a aproape 400 de locuințe noi. Noile locuințe ar urma să fie ridicate în așezarea Bruchin din Cisiordania ocupată.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-07T112628Z_1535192246_RC2XIOARIBZS_RTRMADP_3_ISRAEL-PALESTINIANS-HEBRON-SETTLERS-1796166465.jpg?resize=1920%2C1440",
-    "data": "2026-12-30T10:02:37Z"
-  },
-  {
-    "titlu": "Guvernul caută soluții pentru menținerea ratelor la „Prima Casă”",
-    "rezumat": "Premierul Vasile Tofan a discutat cu reprezentanții băncilor comerciale despre majorarea dobânzilor. Se caută soluții pentru ca ratele creditelor să fie menținute sub pragul de 10% în următoarele șase luni.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/ee18810d62693850/video-dobanzile-la-creditele-prima-casa-ar-putea-fi-mentinute-sub-10-in-urmatoarele-sase-luni.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/2026123011128/0878c33e-bfe5-480c-9637-7cd2dbeb0d37.jpg",
-    "data": "2026-12-30T10:02:37Z"
-  },
-  {
-    "titlu": "Guvernul de la Chișinău deschide industria de apărare pentru investitorii privați",
-    "rezumat": "Companiile private și cele cu capital străin ar putea primi dreptul de a produce și comercializa echipamente militare în Republica Moldova. Un proiect de lege aprobat de Guvern elimină restricțiile stricte menținute încă din anul 1992.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93842/drone-si-echipamente-militare-fabricate-in-r-moldova-guvernul-deschide-industria-de-aparare-pentru-investitorii-privati",
-    "imagine": "https://storage.moldova1.md/images/ceb382bf-dc9e-42d5-997c-bddd56a1bf2f.jpg",
-    "data": "2026-12-30T09:52:08Z"
-  },
-  {
-    "titlu": "Noi reguli stricte pentru bateriile externe transportate cu avionul din 2027",
-    "rezumat": "Începând cu 1 ianuarie 2027, pasagerii companiilor aeriene vor avea voie să transporte maximum două baterii externe în bagaje. Noile reglementări IATA vin ca răspuns la riscurile de incendiu pe care le pot genera acumulatorii la bord.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/30/new-power-bank-rules-for-flights-in-2027-what-travellers-need-to-know",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/25/92/1200x675_cmsv2_479394f0-1725-5951-b18d-ce95000e21b0-10052592.jpg",
-    "data": "2026-12-30T09:52:08Z"
-  },
-  {
-    "titlu": "Parcursul lui Patrick Mouratoglou în tenis după despărțirea de Simona Halep",
-    "rezumat": "Antrenorul francez Patrick Mouratoglou își continuă cariera în circuitul profesionist de tenis alături de alte nume importante din sportul alb. Acesta a pregătit diverși sportivi de top după încheierea colaborării cu jucătoarea română.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/tenis/a-dat-chix-dar-nu-a-suferit-ce-vedete-a-antrenat-mouratoglou-dupa-colaborarea-cu-simona-halep.html",
-    "imagine": "https://www.sport.ro/img/2024/09/27/161633/Halep-Mouratoglou-indicatii-RG-22.jpg?fm=jpg&q=80&fit=crop&crop=3000%2C1686%2C0%2C56&w=1280",
-    "data": "2026-12-30T09:52:08Z"
   }
 ]
