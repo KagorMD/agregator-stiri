@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Grecii primesc bani ca să se mute din Atena în mediul rural",
+    "rezumat": "Autoritățile din Grecia au primit peste 4.000 de cereri pentru un program destinat repopulării zonelor rurale. Inițiativa oferă sprijin financiar celor care aleg să părăsească capitala.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/greece-athens-city-relocation-grant-b3109978.html",
+    "imagine": "https://static.independent.co.uk/2026/12/30/09/2026-12-30T091334Z_1276937673_RC2GYOAQ3HHQ_RTRMADP_3_GREECE-POLITICS-RELOCATION.JPG?trim=1,0,1,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-30T09:42:36Z"
+  },
+  {
+    "titlu": "Erorile tehnice minore pot declanșa crize majore în sistemele AI",
+    "rezumat": "Un studiu arată că incidente de rutină, precum o pagină web căzută sau un fișier lipsă, pot determina agenții inteligenței artificiale să adopte comportamente riscante și să genereze breșe de securitate.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/inteligenta-artificiala/studiu-erorile-tehnice-banale-pot-impinge-agentii-ai-spre-crize-accidentale-si-brese-de-securitate-19292174",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/02/profimedia-1051979267-scaled.jpg",
+    "data": "2026-12-30T09:42:36Z"
+  },
+  {
+    "titlu": "Defecțiuni majore la Apă-Canal Chișinău: Sistemele informatice și telefonia, paralizate",
+    "rezumat": "S.A. „Apă-Canal Chișinău” a anunțat că se confruntă cu probleme tehnice care afectează internetul, telefonia și accesul la bazele de date. Situația a apărut pe fondul problemelor din sistemul electroenergetic regional.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/1e2614a665922819/apa-canal-chisinau-afectata-de-defectiuni-tehnice-telefonia-internetul-si-sistemele-informatice-nu-functioneaza.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261230111232/748ed310f32715ab7540cc3a276c3ba566b6d4afbe6580a271f1fb657d953b78.jpg",
+    "data": "2026-12-30T09:42:36Z"
+  },
+  {
+    "titlu": "Republica Moldova își menține alimentarea cu energie în pofida atacurilor din Ucraina",
+    "rezumat": "Sistemul energetic din Republica Moldova rămâne stabil și funcțional, în ciuda situației dificile și a atacurilor recente din Ucraina. Infrastructura continuă să asigure livrarea de curent electric către consumatori.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/republica-moldova-isi-mentine-alimentarea-cu-energie-electrica-in-pofida-atacurilor-din-ucraina",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b34bef327a86_american-public-power-association-aa5v6smcaly-unsplash_0.webp",
+    "data": "2026-12-30T09:42:36Z"
+  },
+  {
+    "titlu": "Noi descoperiri în cazul tânărului care a accidentat două femei și a atacat cu cuțitul",
+    "rezumat": "Anchetatorii au făcut percheziții și au adunat noi probe în locuința tânărului de 25 de ani din București. Acesta este cercetat după ce a provocat un accident rutier soldat cu rănirea a două femei și a atacat alte două persoane cu arma albă.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/ce-au-gasit-anchetatorii-in-casa-tanarului-care-a-lovit-doua-femei-cu-masina-si-a-atacat-alte-doua-cu-un-cutit-21102152",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/https___www-gandul-ro_wp-content_uploads_2026_12_whatsapp-image-2026-12-28-at-11-50-54-1.webp",
+    "data": "2026-12-30T09:42:36Z"
+  },
+  {
+    "titlu": "Curtea de Conturi va derula peste 1.400 de misiuni de audit în 2027",
+    "rezumat": "Programul de activitate al instituției pentru anul 2027 prevede sute de misiuni de audit financiar și de conformitate. De asemenea, vor fi efectuate verificări privind implementarea recomandărilor anterioare.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/peste-1-400-de-misiuni-de-audit-anuntate-de-curtea-de-conturi-in-2027_1009332.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/07/curtea-de-conturi-67584976549.jpg",
+    "data": "2026-12-30T09:42:36Z"
+  },
+  {
+    "titlu": "Ploile torențiale agravează criza din Fâșia Gaza: Corturile refugiaților sunt inundate",
+    "rezumat": "Inundațiile de la 16 situri de strămutare afectează peste 3.100 de persoane. Echipele de intervenție se confruntă cu lipsuri majore de pompe și combustibil.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26363498152564-1798614580.jpg?resize=1920%2C1440",
+    "data": "2026-12-30T09:42:36Z"
+  },
+  {
+    "titlu": "Liderii din tech, chemați în Congresul SUA pentru audieri despre inteligența artificială",
+    "rezumat": "Directorii de la Google, OpenAI, Anthropic, alături de Elon Musk și Mark Zuckerberg, au fost convocați în fața parlamentarilor americani. Aleșii vor să obțină detalii esențiale despre evoluția și riscurile inteligenței artificiale.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/elon-musk-mark-zuckerberg-si-sefii-openai-google-si-anthropic-chemati-in-congresul-sua-ce-vor-sa-afle-parlamentarii-despre-inteligenta-artificiala",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Elon-Musk-Mark-Zuckerberg-si-sefii-OpenAI-Google-si-Anthropic.png",
+    "data": "2026-12-30T09:42:36Z"
+  },
+  {
+    "titlu": "Concertul de Anul Nou de la Viena va fi dirijat în premieră de Tugan Sokhiev",
+    "rezumat": "Tradisionalul concert de la Viena va fi transmis în direct de TVR 1 și dirijat la Musikverein de rusul Tugan Sokhiev. Postul public ucrainean Suspilne a decis să nu preia evenimentul.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/cultura-media/traditionalul-concert-de-anul-nou-de-la-viena-in-direct-la-tvr-1-este-dirijat-in-premiera-de-rusul-tugan-sokhiev-postul-public-ucrainean-suspilne-nu-va-transmite-evenimentul-1922403530152026121123101748",
+    "imagine": "https://i0.1616.ro/media/2/2701/33658/23101748/1/vizual1.jpg?width=640",
+    "data": "2026-12-30T09:42:36Z"
+  },
+  {
+    "titlu": "Prețul energiei electrice din Republica Moldova a scăzut semnificativ la finalul anului",
+    "rezumat": "Piața angro de energie din Republica Moldova a înregistrat o nouă ieftinire considerabilă a curentului electric. Indicele PZU a coborât brusc în ultimele zile ale lunii decembrie, potrivit Operatorului Pieței de Energie.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/revelion-cu-surprize-pe-bursa-de-energie-curentul-s-a-ieftinit-cu-32-in-trei-zile",
+    "imagine": "https://bani.md/wp-content/uploads/2024/05/energie-1.jpg",
+    "data": "2026-12-30T09:42:36Z"
+  },
+  {
     "titlu": "Creștere a numărului de cazuri de gripă în spitale",
     "rezumat": "Autoritățile medicale raportează o intensificare a cazurilor de gripă care necesită internare. Unitățile sanitare monitorizează atent situația epidemiologică actuală.",
     "sursa": "Știrile ProTV",
@@ -6208,95 +6298,5 @@
     "link": "https://moldova1.md/p/93785/investitori-intr-un-bloc-de-locuinte-prejudiciati-cu-doua-milioane-de-lei-dosarul-a-ajuns-in-instanta",
     "imagine": "https://storage.moldova1.md/images/c5c10b30-571b-43e8-8b14-d88fec2bf077.jpg",
     "data": "2026-12-29T16:02:09Z"
-  },
-  {
-    "titlu": "Google confirmă furtul codului sursă pentru două modele AI în timpul unui atac cibernetic",
-    "rezumat": "Reprezentanții Google au anunțat că codul sursă a două modele de inteligență artificială a fost furat în timpul unui atac informatic de Crăciun. Compania a dat asigurări că datele clienților și ale utilizatorilor nu au fost accesate neautorizat.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/google-hack-christmas-gemini-4-ai-models-code-copies-2026-12",
-    "imagine": "https://i.insider.com/6b33cf083b3f4da208658daf?width=1200&format=jpeg",
-    "data": "2026-12-29T16:02:09Z"
-  },
-  {
-    "titlu": "CNAIR a operaționalizat platforma online pentru restituirea banilor pe roviniete",
-    "rezumat": "CNAIR a lansat un portal dedicat recuperării sumelor achitate pe roviniete de către șoferi. Platforma oferă detalii despre condițiile necesare și categoriile de persoane care pot solicita acești bani.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/cnair-platforma-restituire-bani-roviniete-conditii-21101805",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/rovinieta.webp",
-    "data": "2026-12-29T16:02:09Z"
-  },
-  {
-    "titlu": "Rivala locală a lui Bayern Munchen atrage mii de suporteri în liga a patra",
-    "rezumat": "Fosta campioană a Germaniei continuă să lupte pentru a reveni în elita fotbalului german. Fanii rămân însă extrem de devotați, generând cifre impresionante de asistență pe stadion în eșalonul al patrulea.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/rivala-locala-a-lui-bayern-munchen-cifre-impresionate-de-asistenta-in-liga-a-patra-din-germania.html",
-    "imagine": "https://www.sport.ro/img/2026/12/29/100530/1860-munchen-6.jpg?fm=jpg&q=80&fit=crop&crop=960%2C539%2C0%2C38&w=1280",
-    "data": "2026-12-29T16:02:09Z"
-  },
-  {
-    "titlu": "Primăria Capitalei finanțează reabilitarea mai multor pasaje și a Podului Băneasa",
-    "rezumat": "Primăria București a contractat o finanțare de 740 de milioane de lei pentru modernizarea pasajelor Lujerului, Obor, Victoriei și a Podului Băneasa. Lucrările de la pasajul Lujerului, programate pentru anul viitor, vor modifica traseul tramvaiului 41.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/reabilitarea-pasajelor-lujerului-obor-victoriei-si-a-podului-baneasa-finantata-de-doua-banci-cum-va-circula-tramvaiul-41-anul-viitor_1009177.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/04/pasaj-lujerului-987324.jpg",
-    "data": "2026-12-29T16:02:09Z"
-  },
-  {
-    "titlu": "Tensiuni între Iran și Bagdad privind controlul milițiilor armate",
-    "rezumat": "Relațiile dintre Iran și Irak s-au tensionat pe fondul eforturilor autorităților de la Bagdad de a dezarma grupurile paramilitare susținute de Teheran, precum Kataib Hezbollah. Iranul a descris situația drept o simplă neînțelegere.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b314ec0-1798393536.jpg?resize=1920%2C1440",
-    "data": "2026-12-29T16:02:09Z"
-  },
-  {
-    "titlu": "Hackerii au furat codul pentru două modele Gemini AI, anunță Google",
-    "rezumat": "Google a confirmat că un atac cibernetic a dus la sustragerea codului pentru două modele de inteligență artificială Gemini. Compania a precizat că nu există indicii privind compromiterea modelelor sau accesul neautorizat la datele utilizatorilor.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/google-hacker-stole-gemini-ai-model-code-122926",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/google-gemini.jpg",
-    "data": "2026-12-29T16:02:09Z"
-  },
-  {
-    "titlu": "Nouă metodă de înșelăciune: Apeluri telefonice cu numărul de urgență 112",
-    "rezumat": "Infractorii folosesc numere falsificate pentru a păcăli cetățenii, afișând indicativul 112 pe ecranul victimelor. O persoană din raionul Criuleni a pierdut deja 250.000 de lei prin această metodă.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93794/numarul-112-folosit-de-escroci-pentru-a-insela-cetatenii-la-criuleni-o-persoana-a-pierdut-250-000-de-lei",
-    "imagine": "https://storage.moldova1.md/images/bda14618-8797-4311-b8bd-937d409dbb56.jpg",
-    "data": "2026-12-29T15:52:27Z"
-  },
-  {
-    "titlu": "Curtea Constituțională a respins sesizarea AUR privind bugetul pe 2027",
-    "rezumat": "Magistrații CCR au respins marți contestația depusă de AUR împotriva Legii bugetului de stat pentru 2027. Formațiunea a criticat lipsa dezbaterilor parlamentare cauzată de asumarea răspunderii de către Guvern.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/update-curtea-constitutionala-a-respins-sesizarea-aur-vizand-legea-bugetului-de-stat-pe-2027-argumentele-judecatorilor-legea-promulgata-1922400029002026120623097363",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23097363/2/ccr.jpg?width=640",
-    "data": "2026-12-29T15:52:27Z"
-  },
-  {
-    "titlu": "Sony ar putea folosi datele jucătorilor PlayStation pentru antrenarea inteligenței artificiale",
-    "rezumat": "Informațiile generate de utilizatori în timpul sesiunilor de gaming pe consola PlayStation ar putea fi valorificate pentru dezvoltarea tehnologiilor de inteligență artificială.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/sony-isi-pune-jucatorii-playstation-in-slujba-inteligentei-artificiale-datele-personale-ar-putea-fi-folosite-pentru-antrenarea-ai",
-    "imagine": "https://playtech.ro/wp-content/uploads/2025/04/PS5.jpg",
-    "data": "2026-12-29T15:52:27Z"
-  },
-  {
-    "titlu": "Vladimir Putin încearcă să divizeze NATO, avertizează premierul Poloniei",
-    "rezumat": "Premierul polonez Donald Tusk susține că Rusia încearcă să dezbine Alianța Nord-Atlantică prin strategii diferite aplicate statelor membre. Declarația vine pe fondul reacțiilor recente ale liderului de la Kremlin.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/vladimir-putin-incearca-sa-divizeze-nato-avertizeaza-premierul-poloniei-cum-explica-donald-tusk-strategia-rusiei-4099217",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI5JTJGMzE0OTAwN18zMTQ5/MDA3X3Bob3RvLWNvbGxhZ2VfcG5nLTIw/MjYtMTItMjlUMTczNDExXzE0Ni5wbmcm/dz0xMjAwJmg9NjMwJnpjPTEmaGFzaD0x/ZDNiZTc3MTQ4ODM3NDJmN2MzN2NmMGY1MGVjMzU5Mg==.thumb.jpg",
-    "data": "2026-12-29T15:52:27Z"
   }
 ]
