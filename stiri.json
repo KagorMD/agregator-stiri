@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Noi detalii în cazul atacului sângeros din Capitală",
+    "rezumat": "Șoferul acuzat că a ucis o femeie și a rănit alte trei persoane le-a spus anchetatorilor că a intrat în apartamente deoarece ar fi auzit voci. Cazul este în continuare investigat de autorități.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/atacatorul-din-capitala-ar-fi-spus-ca-a-intrat-in-cele-doua-apartamente-pentru-ca-ar-fi-auzit-voci-de-evrei-677237.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2026/12/31/5RHtch2b3Ug_3O.jpg",
+    "data": "2026-12-31T15:42:29Z"
+  },
+  {
+    "titlu": "Creștere semnificativă a exporturilor de vin moldovenesc pe piața africană",
+    "rezumat": "Deși volumul total al exporturilor de vin din Republica Moldova a scăzut cu 12% în 11 luni, livrările către Africa s-au majorat cu aproximativ 60%. Anunțul a fost făcut de expertul Eugeniu Osmochescu.",
+    "sursa": "Timpul.md",
+    "regiune": "MD",
+    "link": "https://timpul.md/articol/vinul-moldovenesc-exporturile-spre-africa-au-crescut-cu-circa-60-spune-eugeniu-osmochescu-c85ec3c6.html",
+    "imagine": "https://timpul.md/wp-content/uploads/2026/12/vinul-moldovenesc-exporturile-spre-africa-au-crescut-cu-circa-60-spune-eugeniu-o.webp",
+    "data": "2026-12-31T15:42:29Z"
+  },
+  {
+    "titlu": "A încetat din viață renumitul pianist român Dan Grigore",
+    "rezumat": "Pianistul Dan Grigore, unul dintre cei mai importanți muzicieni ai României și fost director al Filarmonicii „George Enescu”, s-a stins din viață la vârsta de 83 de ani. Vestea tristă a fost confirmată de familia artistului.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/a-murit-pianistul-dan-grigore-21103065",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/dan-grigore.png",
+    "data": "2026-12-31T15:42:29Z"
+  },
+  {
+    "titlu": "România reafirmă sprijinul pentru aderarea Republicii Moldova la UE",
+    "rezumat": "Cu ocazia împlinirii a 20 de ani de la integrarea europeană, oficialii români subliniază că o Europă extinsă devine mult mai sigură. Bucureștiul susține ferm parcursul european al Republicii Moldova și Ucrainei.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/romania-la-20-de-ani-de-la-aderarea-la-ue-reafirma-sprijinul-pentru-republica-moldova-dan-neculaescu-o-europa-mai-extinsa-este-o-europa-mai-sigura",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798730400706-ra7i5k6x7ws.jpeg",
+    "data": "2026-12-31T15:42:29Z"
+  },
+  {
+    "titlu": "S-a stins din viață maestrul pianului Dan Grigore",
+    "rezumat": "Personalitate a culturii românești și pianist de renume internațional, Dan Grigore a încetat din viață la vârsta de 83 de ani. Anunțul a fost făcut public de familie prin intermediul rețelelor de socializare.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/a-murit-dan-grigore-pianistul-care-a-invatat-sa-2583087.html",
+    "imagine": "https://cdn.adh.reperio.news/image-e/ef32c1c6-2e25-46aa-a481-20559c4abdb4/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-31T15:42:29Z"
+  },
+  {
+    "titlu": "Avalanșă catastrofală în India: Un sat întreg a fost îngropat",
+    "rezumat": "O avalanșă masivă din regiunea Gurez, situată în nordul Indiei, a acoperit complet o așezare, lăsând în urmă zeci de posibile victime. Echipele de salvare intervin cu dificultate din cauza ninsorilor abundente.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93956/avalansa-devastatoare-in-india-un-sat-intreg-a-fost-ingropat-sub-zapada",
+    "imagine": "https://storage.moldova1.md/images/fc3022cb-88c9-458c-a232-a0420d8d651a.jpg",
+    "data": "2026-12-31T15:42:29Z"
+  },
+  {
+    "titlu": "Doliu în lumea muzicală: A murit pianistul Dan Grigore",
+    "rezumat": "Cunoscutul pianist și fost director al Filarmonicii „George Enescu” a murit la vârsta de 83 de ani. Maestrul era cunoscut și ca un mare suporter al echipei de fotbal Rapid București.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/a-murit-dan-grigore-celebrul-pianist-era-mare-fan-rapid-bucuresti.html",
+    "imagine": "https://www.sport.ro/img/2026/12/31/153306/dan-grigore.webp?fm=jpg&q=80&fit=crop&crop=1200%2C675%2C0%2C0&w=1280",
+    "data": "2026-12-31T15:42:29Z"
+  },
+  {
+    "titlu": "A murit pianistul Dan Grigore, o legendă a culturii românești",
+    "rezumat": "Maestrul Dan Grigore, primul director al Filarmonicii „George Enescu” de după Revoluție, s-a stins din viață la 83 de ani. Pierderea sa adâncește doliul în lumea culturală din România.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/dan-grigore/murit-primul-director-dupa-1989-filarmonica-george-enescu-2056679",
+    "imagine": "https://s1.ziareromania.ro/?mmid=4862356b4548067813",
+    "data": "2026-12-31T15:42:29Z"
+  },
+  {
+    "titlu": "CIA: Dronele fabricate în Cuba nu pot ajunge în SUA",
+    "rezumat": "Serviciile de informații americane au concluzionat că dronele produse în Cuba nu dispun de autonomia necesară pentru a atinge teritoriul Statelor Unite. Informația a fost confirmată de doi oficiali americani.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/news/cia-cuba-made-drones-us",
+    "imagine": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/a3245d26-adf6-48a4-ab96-2c06890143bf/thumbnail/1200x630/f61adb4c57caaab7891f7e7f98051cc3/38049d71b832866e.jpg",
+    "data": "2026-12-31T15:42:29Z"
+  },
+  {
+    "titlu": "Povestea celebrului hotel Biltmore din Miami la un secol de existență",
+    "rezumat": "Cu o istorie de o sută de ani, Hotelul Biltmore din Miami a găzduit numeroși președinți americani și a fost asociat cu legende ale lumii interlope. Unitatea a deținut în trecut și cea mai mare piscină din lume.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/miami-biltmore-hotel-tour-photos-history-2026-2",
+    "imagine": "https://i.insider.com/697ba47fa645d1188188417f?width=1200&format=jpeg",
+    "data": "2026-12-31T15:42:29Z"
+  },
+  {
     "titlu": "Proiecte arhitecturale europene premiate pentru inovație și design",
     "rezumat": "Festivalul Mondial de Arhitectură din 2026 a premiat proiecte inovatoare care redefinesc legătura dintre clădiri și comunitate. Printre categoriile vizate se numără reconversia creativă, spațiile civice, clădirile de birouri și infrastructura de transport.",
     "sursa": "Euronews Business",
@@ -6208,95 +6298,5 @@
     "link": "https://www.sport.ro/liga-1/dina-grameni-cat-se-poate-de-sincer-ce-calitate-si-ar-dori-sa-aiba-in-teren-din-pacate-nu-am-putut-sa-ma-nasc-cu-acest-lucru.html",
     "imagine": "https://www.sport.ro/img/2024/09/14/200941/grameni-si-christensen-pot-debuta-la-rapid-contra-lui-u-cluj-ce-se-intampla-cu-boupendza-si-n-jie.png?fm=jpg&q=80&fit=crop&crop=1280%2C720%2C0%2C23&w=1280",
     "data": "2026-12-30T21:32:24Z"
-  },
-  {
-    "titlu": "Omar Daf este noul selecționer al naționalei de fotbal din Congo",
-    "rezumat": "Federația Congoleză de Fotbal a oficializat numirea lui Omar Daf la conducerea primei reprezentative. Acesta îl înlocuiește în funcție pe Claude Le Roy.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/fotbal-omar-daf-i-a-luat-locul-lui-claude-le-roy-la-conducerea-nationalei-din-congo-1922402330002026122323103908",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23103908/1/fv3vy3swiai5zqn-1.jpg?width=640",
-    "data": "2026-12-30T21:32:24Z"
-  },
-  {
-    "titlu": "O călătorie memorabilă alături de tatăl meu în parcul național Arches",
-    "rezumat": "Pentru aniversarea de 70 de ani a tatălui ei, o autoare a organizat o excursie de vis în Utah. Câteva sfaturi de planificare s-au dovedit esențiale pentru reușita acestei vacanțe tată-fiică.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/took-70-year-old-dad-bucket-list-trip-birthday-utah-2026-12",
-    "imagine": "https://i.insider.com/6b34013f0d57e526fdfcf566?width=1200&format=jpeg",
-    "data": "2026-12-30T21:32:24Z"
-  },
-  {
-    "titlu": "Avertismente privind plângerile penale formulate de AUR împotriva unor personalități",
-    "rezumat": "Acțiunile juridice inițiate de partidul AUR stârnesc îngrijorări majore în rândul analiștilor politici. Experții avertizează că aceste demersuri pot afecta grav libertatea de exprimare și pot intimida vocile critice.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/plangerea-penala-este-revolverul-de-astazi-2582915.html",
-    "imagine": "https://cdn.adh.reperio.news/image-5/58a9b4ce-68d0-4dbf-9990-a1ea662ae7ee/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-30T21:32:24Z"
-  },
-  {
-    "titlu": "Ofertă surpriză refuzată de Edi Iordănescu înainte de a prelua echipa Watford",
-    "rezumat": "Antrenorul Edi Iordănescu a primit o propunere tentantă înainte de a semna cu formația din Championship. Tehnicianul a dat un răspuns imediat, recunoscând că a fost surprins de ofertă.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/edi-iordanescu-a-primit-oferta-si-a-dat-raspunsul-pe-loc-m-a-surprins-4687291",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYzMCUyRjMxNTA0MDBfMzE1MDQwMF9w/cm9maW1lZGlhLTExNjE0MTIyMjctMS5q/cGcmdz0xMjAwJmg9NjMwJnpjPTEmaGFz/aD0zYjg0MjRjZjg0NmU4ZWNmNDA5YWJmMGE0ZGIwOWZhNw==.thumb.jpg",
-    "data": "2026-12-30T21:22:31Z"
-  },
-  {
-    "titlu": "Autoritățile din Tulcea recomandă stabilirea unor puncte de întâlnire pentru familii în caz de dezastru",
-    "rezumat": "Inspectoratul pentru Situații de Urgență Tulcea subliniază importanța ca fiecare familie să aibă un loc stabilit din timp pentru reuniune în situații de urgență. Măsura face parte din pregătirile preventive pentru diverse scenarii de criză.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/societate/tulcea-se-pregateste-pentru-situatii-de-urgenta-2582936.html",
-    "imagine": "https://cdn.adh.reperio.news/image-6/66a21a1b-3fdc-48f9-b2ad-d535c8ffd597/index.webp?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2026-12-30T21:22:31Z"
-  },
-  {
-    "titlu": "Luca Niculescu: Prețul energiei rămâne o problemă majoră pentru români și mediul de afaceri",
-    "rezumat": "Guvernanții recunosc că tarifele ridicate la energie reprezintă o preocupare majoră pentru cetățeni și companii. Premierul dă asigurări că situația energetică a României se va îmbunătăți semnificativ până anul viitor.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/luca-niculescu-despre-pretul-ridicat-al-energiei-suntem-extrem-de-constienti-ca-este-una-dintre-principalele-probleme-ale-romanilor-1922401430012026122323104167",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23104167/1/luca-niculescu1.jpg?width=640",
-    "data": "2026-12-30T21:22:31Z"
-  },
-  {
-    "titlu": "Cel mai mare lanț de farmacii din România, vizat de un atac cibernetic",
-    "rezumat": "Dr.Max a devenit ținta hackerilor, în contextul unui val de incidente de securitate cibernetică ce afectează marile companii din țară. Compania ia măsuri pentru a proteja datele clienților și a lămuri situația creată.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/cel-mai-mare-lant-de-farmacii-din-romania-victima-hackerilor-ce-date-au-fost-accesate-si-ce-trebuie-sa-stie-clientii-dr-max",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/03/og-image.jpg",
-    "data": "2026-12-30T21:22:31Z"
-  },
-  {
-    "titlu": "Peste 4.400 de morți și dispăruți pe rutele de migrație în 2023",
-    "rezumat": "Cel puțin 4.400 de persoane au murit sau sunt date dispărute pe mare începând din ianuarie, pe fondul pericolelor tot mai mari din Mediterana centrală. UNHCR avertizează că, deși numărul sosirilor a scăzut, rata mortalității este în creștere.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/onu-cel-putin-4-400-de-persoane-au-murit-sau-sunt-date-disparute-pe-mare-in-intreaga-lume-incepand-din-ianuarie-mediterana-centrala-o-zona-deosebit-de-periculoasa-1922403930222026122223104063",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23104063/1/barca-imigranti-cnn.jpg?width=640",
-    "data": "2026-12-30T21:12:27Z"
-  },
-  {
-    "titlu": "A intrat în vigoare un nou armistițiu de 48 de ore între Ucraina și Rusia",
-    "rezumat": "Un nou armistițiu de 48 de ore, valabil până în seara de 1 ianuarie, a fost instituit în conflictul ruso-ucrainean. Această pauză vine în urma unor atacuri violente lansate de ambele tabere.",
-    "sursa": "BBC News",
-    "regiune": "INT",
-    "link": "https://www.bbc.com/news/articles/ckz66dxqwvqyo",
-    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-    "data": "2026-12-30T21:12:27Z"
-  },
-  {
-    "titlu": "Mesaj RO-Alert în județul Tulcea din cauza unei posibile incursiuni de drone",
-    "rezumat": "Locuitorii din nordul județului Tulcea au primit un avertisment RO-Alert privind o posibilă incursiune de drone în spațiul aerian. Situația a revenit la normal după ora 22:00, când alarma a fost ridicată.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/un-nou-mesaj-ro-alert-in-nordul-judetului-tulcea-dupa-o-posibila-incursiune-de-drone-21102675",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/img_7455.webp",
-    "data": "2026-12-30T21:12:27Z"
   }
 ]
