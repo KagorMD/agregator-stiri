@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Autobuze gratuite în noaptea de Revelion din Piața Marii Adunări Naționale",
+    "rezumat": "Primarul capitalei, Ion Ceban, a anunțat că cinci rute speciale de autobuz vor asigura transportul gratuit din centrul orașului spre sectoare. Acestea vor circula în noaptea de Revelion, între orele 01:30 și 03:00.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/8394a30d2a25a9f8/cinci-rute-speciale-de-autobuz-vor-circula-gratuit-din-pman-in-noaptea-dintre-ani-vezi-itinerarele.html",
+    "imagine": "https://media.unimedia.info/unimedia/20230724230756/54cbaa93cba572c5baec0b9407f8b08eb54b3fdb968f374a3484aacf534a0956.jpg",
+    "data": "2026-12-31T13:32:27Z"
+  },
+  {
+    "titlu": "Cât trebuie să economisești lunar pentru a te pensiona la 50 de ani",
+    "rezumat": "O simulare recentă arată că pensionarea la 50 de ani necesită economii lunare de 2.200-4.000 de lei, bazate pe investiții. Specialiștii subliniază importanța demarării acestui proces cât mai devreme.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/cati-bani-trebuie-sa-economisesti-ca-sa-te-pensionezi-la-50-de-ani-21102961",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/pensionar-economie.jpg",
+    "data": "2026-12-31T13:32:27Z"
+  },
+  {
+    "titlu": "Republica Moldova a primit în premieră fonduri confiscate din Elveția",
+    "rezumat": "Procuratura a anunțat transferul a circa trei milioane de lei în contul Ministerului Finanțelor de la Chișinău. Aceasta este prima oară când statul recuperează bani proveniți din bunuri infracționale confiscate în străinătate, mai exact din Elveția.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/7f65643a8e69b812/republica-moldova-primeste-in-premiera-circa-3-milioane-de-lei-din-averi-confiscate-in-elvetia.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261231151224/72bbc757-82e9-44ed-be07-96068b941c73.jpg",
+    "data": "2026-12-31T13:32:27Z"
+  },
+  {
+    "titlu": "Noi reguli BNR pentru plățile în valută efectuate de români",
+    "rezumat": "Banca Națională a României a modificat regulamentul privind regimul valutar, introducând proceduri suplimentare de verificare. Băncile pot solicita explicații clienților privind tranzacțiile chiar și după finalizarea acestora.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/reguli-noi-pentru-toti-romanii-care-fac-plati-in-valuta-bnr-schimba-regulamentul-bancile-iti-pot-cere-explicatii-chiar-si-dupa-ce-ai-transferat-banii_1009643.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/lei-euro.jpeg",
+    "data": "2026-12-31T13:32:27Z"
+  },
+  {
+    "titlu": "Posturi vamale interne deschise pe 2 și 3 ianuarie pentru formalități",
+    "rezumat": "Serviciul Vamal anunță că mai multe posturi vor lucra pe 2 și 3 ianuarie pentru a procesa declarațiile vamale. Măsura vine în sprijinul importatorilor, facilitând mărfurile cu contingent tarifar deschis de la 1 ianuarie.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/zilele-de-2-si-3-ianuarie-vor-fi-lucratoare-la-mai-multe-posturi-vamale-interne",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798723770201-9pvxmzjfcb6.jpg",
+    "data": "2026-12-31T13:32:27Z"
+  },
+  {
+    "titlu": "Efectele interdicției impuse de Trump mașinilor chinezești",
+    "rezumat": "Noile restricții privind vehiculele din China oferă un respiro unor producători precum Mercedes-Benz și Volvo. În schimb, măsura pune în pericol activitatea companiei BYD pe piața autobuzelor electrice din California.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/winners-losers-trump-chinese-car-ban-byd-volvo-mercedes-ford-2026-12",
+    "imagine": "https://i.insider.com/6b3633843b3f4da20865944c?width=1200&format=jpeg",
+    "data": "2026-12-31T13:32:27Z"
+  },
+  {
+    "titlu": "Risto Radunovic pleacă de la FCSB",
+    "rezumat": "Clubul FCSB a anunțat oficial despărțirea de fundașul Risto Radunovic. Anunțul a fost făcut la scurt timp după confirmarea plecării unui alt jucător, Arnold Garita.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/dupa-garita-fcsb-a-anuntat-si-plecarea-lui-risto-radunovic-1922401831572026121523106023",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23106023/1/radunovic.jpg?width=640",
+    "data": "2026-12-31T13:32:27Z"
+  },
+  {
+    "titlu": "Avocații lui Elizabeth Holmes cer anularea condamnării pentru fraudă",
+    "rezumat": "Apărarea a depus o nouă solicitare în cazul fondatoarei Theranos, respinsă de procurori drept o reluare a argumentelor anterioare. Judecătorul Edward Davila a programat o nouă audiere pe 9 februarie.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/elizabeth-holmes-lawyers-vacate-theranos-conviction-123126",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/Elizabeth-Holmes-121726.jpg",
+    "data": "2026-12-31T13:32:27Z"
+  },
+  {
     "titlu": "Tot mai multe femei singure își cumpără proprie locuință",
     "rezumat": "Femeile din diverse regiuni explică motivele pentru care nu mai așteaptă să se căsătorească pentru a achiziționa o locuință. Trendul cumpărătoarelor singure este în creștere pe piața imobiliară.",
     "sursa": "Business Insider",
@@ -6226,77 +6298,5 @@
     "link": "https://www.businessinsider.com/epic-ceo-tim-sweeney-ai-vibe-coded-games-not-threat-2026-12",
     "imagine": "https://i.insider.com/6b3528f6616bd8d572a46f17?width=1200&format=jpeg",
     "data": "2026-12-30T19:02:24Z"
-  },
-  {
-    "titlu": "Contingent record de 80.000 de lucrători străini aprobat pentru 2027",
-    "rezumat": "Guvernul României a oficializat numărul de muncitori din afara țării admiși pe piața muncii în anul 2027. Decizia vine ca răspuns la nevoile acute ale angajatorilor din diverse domenii.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/executivul-a-aprobat-pentru-2027-un-nou-contingent-de-lucratori-straini-pe-piata-muncii-din-romania-numarul-stabilit-de-guvern-4100833",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjMwJTJGMzE1MDI5Nl8zMTUw/Mjk2X211bmNpdG9yaS1zdHJhaW5pLWNh/cHR1cmEuanBnJnc9MTIwMCZoPTYzMCZ6/Yz0xJmhhc2g9ZTJkOGFhYzE0NTIzOGRhMzEyN2QwYzEwNWUxNTAzMzQ=.thumb.jpg",
-    "data": "2026-12-30T19:02:24Z"
-  },
-  {
-    "titlu": "Mitul celor doi litri de apă: Cât ar trebui să ne hidratăm?",
-    "rezumat": "Articolul explorează recomandările reale privind consumul zilnic de apă și explică importanța hidratării corecte. Totodată, sunt detaliate semnele clinice ale deshidratării pe care oricine trebuie să le cunoască.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/cata-apa-trebuie-sa-bem-zilnic-21102612",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/shutterstock_2679812693-scaled.jpg",
-    "data": "2026-12-30T19:02:24Z"
-  },
-  {
-    "titlu": "Cerere mare pentru restaurantele de la etaj de Revelion",
-    "rezumat": "Românii se pregătesc pentru petrecerea de Revelion, iar restaurantele situate la etaj sunt la mare căutare datorită panoramei asupra orașului și a focurilor de artificii. Prețurile meniurilor pentru noaptea dintre ani ajung la sume ridicate, precum 840 de lei.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/revelion-la-inaltime-restaurantele-aflate-la-etaj-au-mare-succes-pretul-meniului-este-840-de-lei.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/30/170058/vlcsnap-02855.jpg?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-30T18:52:31Z"
-  },
-  {
-    "titlu": "Peste 17.000 de angajați în învățământul general din Chișinău",
-    "rezumat": "În instituțiile publice de învățământ din Chișinău activează peste 17.000 de persoane. Aproximativ 36% dintre aceștia au o vechime în muncă de peste 20 de ani, în timp ce tinerii de până la 39 de ani reprezintă cea mai numeroasă categorie de vârstă.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/peste-17-mii-de-angajati-muncesc-in-institutiile-de-invatamant-general-din-chisinau",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798656319755-owskmws3vw.jpg",
-    "data": "2026-12-30T18:52:31Z"
-  },
-  {
-    "titlu": "Alexandru Tănase, despre declarațiile ambasadorului Rusiei la București",
-    "rezumat": "Fostul judecător Alexandru Tănase comentează un interviu recent acordat de ambasadorul Rusiei la București. Autorul face o paralelă literară ironică la adresa diplomației ruse actuale.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/le-au-luat-cu-japca-din-prietenie-evident-op-ed-de-alexandru-tanase",
-    "imagine": "https://realitatea.md/wp-content/uploads/2025/04/alexandru-tanase.jpg",
-    "data": "2026-12-30T18:52:31Z"
-  },
-  {
-    "titlu": "Noul premier israelian locuiește temporar într-un hotel",
-    "rezumat": "Noul premier al Israelului nu se poate muta în reședința oficială din Ierusalim la aproape trei săptămâni de la preluarea mandatului. Întârzierea este cauzată de refuzul fostului prim-ministru Benjamin Netanyahu de a elibera imobilul.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/noul-prim-ministru-al-israelului-locuieste-intr-un-hotel-deoarece-netanyahu-refuza-sa-elibereze-resedinta-oficiala-1922402230142026122023103624",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23103624/2/bibi-telefon-tw.jpg?width=640",
-    "data": "2026-12-30T18:52:31Z"
-  },
-  {
-    "titlu": "Dezvăluirile Cristelei Georgescu despre sprijinul primit după alegeri",
-    "rezumat": "Soția lui Călin Georgescu a vorbit despre valul de susținere publică din perioada de după primul tur al alegerilor prezidențiale din 2024. Aceasta a menționat că volumul uriaș de mesaje primite inițial a scăzut considerabil în prezent.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/cristela-georgescu-dezvaluiri-mesaje-alegeri-prezidentiale-2024-21102608",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/10/cristela-calin-georgescu-1.jpg",
-    "data": "2026-12-30T18:52:31Z"
-  },
-  {
-    "titlu": "Situația fotbalistului român Vlad Dragomir în Cipru",
-    "rezumat": "Mijlocașul român Vlad Dragomir continuă să evolueze pentru echipa cipriotă Pafos, formație la care este legitimat încă din vara anului 2021.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/stranieri/vlad-dragomir-anunt-de-ultima-ora-din-cipru-ce-se-intampla-cu-fotbalistul-roman.html",
-    "imagine": "https://www.sport.ro/img/2026/12/30/184056/vlad-dragomir2.jpg?fm=jpg&q=80&fit=crop&crop=1170%2C657%2C0%2C72&w=1280",
-    "data": "2026-12-30T18:52:31Z"
   }
 ]
