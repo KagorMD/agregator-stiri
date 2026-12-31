@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "Cuba traversează cel mai dificil an după tensiunile cu SUA",
+    "rezumat": "Corespondența BBC din Havana arată că tensiunile rămân la cote ridicate pe străzile capitalei cubaneze. Populația se confruntă cu o perioadă extrem de dificilă, marcată de recentele evenimente.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/videos/crx22yjz8q5eo",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
+    "data": "2026-12-31T21:42:35Z"
+  },
+  {
+    "titlu": "Emmanuel Macron își apără bilanțul în ultimul discurs de Anul Nou",
+    "rezumat": "Președintele francez a declarat că istoria va decide valoarea mandatului său. În ultimul său discurs de Anul Nou, el a trecut în revistă un deceniu plin de provocări.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/istoria-va-judeca-macron-isi-apara-bilantul-in-ultimul-sau-discurs-de-anul-nou-1922403531002026122323107044",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23107044/1/macron-anul-nou.jpg?width=640",
+    "data": "2026-12-31T21:42:35Z"
+  },
+  {
+    "titlu": "Lula da Silva o exclude pe Marina Silva din noul cabinet",
+    "rezumat": "Președintele brazilian și-a motivat decizia spunând că fosta ministră a mediului este obosită. Pe de altă parte, Marina Silva contrazice această evaluare a șefului statului.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b36b42edfd9-1798747183.jpg?resize=1920%2C1440",
+    "data": "2026-12-31T21:42:35Z"
+  },
+  {
     "titlu": "Zeci de militari și combatanți uciși în violențele din Pakistan",
     "rezumat": "Bilanțul recent al confruntărilor din două provincii pakistaneze indică moartea a 23 de militari și 45 de combatanți. Printre victime se numără și 18 soldați uciși într-un atac cu dronă la granița cu Afganistanul.",
     "sursa": "Al Jazeera",
@@ -6270,33 +6297,6 @@
     "regiune": "MD",
     "link": "https://bani.md/cerealele-ucrainene-pun-presiune-pe-orzul-moldovenesc-analistii-internationali-anticipeaza-noi-ieftiniri",
     "imagine": "https://bani.md/wp-content/uploads/2024/02/orz-1.jpg",
-    "data": "2026-12-31T08:32:28Z"
-  },
-  {
-    "titlu": "Copil și tânăr răniți de petarde în județul Neamț",
-    "rezumat": "Un minor de 11 ani și un tânăr de 20 de ani au fost rniți grav de articole pirotehnice înainte de Revelion. Copilul a fost transportat la Spitalul de Urgență din Iași cu traumatisme la mână.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/un-copil-si-un-tanar-raniti-de-articole-pirotehnice-inainte-de-revelion-apelul-politistilor-catre-parinti.html",
-    "imagine": "https://stirileprotv.ro/img/2020/12/23/220000/62165760.jpg?fm=jpg&q=80&fit=crop&crop=1397%2C787%2C0%2C29&watermark=og&w=1280",
-    "data": "2026-12-31T08:32:28Z"
-  },
-  {
-    "titlu": "Apel la prudență: Instalațiile luminoase pot provoca incendii",
-    "rezumat": "Autoritățile avertizează că instalațiile de Crăciun necorespunzătoare sau cu defecțiuni reprezintă un pericol major de incendiu în locuințe. Se recomandă evitarea cablurilor deteriorate și a conexiunilor improvizate.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93910/cu-25-mai-multe-apeluri-la-112-de-sarbatori-autoritatile-suplimenteaza-numarul-operatorilor",
-    "imagine": "https://storage.moldova1.md/images/df3120f8-d400-444e-9f5e-1e243920fa81.jpg",
-    "data": "2026-12-31T08:32:28Z"
-  },
-  {
-    "titlu": "Sorin Grindeanu anunță creșterea salariului minim din iulie",
-    "rezumat": "Liderul PSD a transmis un mesaj de sfârșit de an referitor la provocările recente și perspectivele economice. Acesta a reconfirmat majorarea salariului minim începând cu luna iulie.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/politic/sorin-grindeanu-mesaj-la-sfarsit-de-an-din-iulie-urmeaza-sa-se-majoreze-salariul-minim-23867999",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/08/8144164-mediafax_foto-alexandru_nechez-1-scaled.jpg",
     "data": "2026-12-31T08:32:28Z"
   }
 ]
