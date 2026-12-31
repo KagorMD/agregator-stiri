@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Câți bani ai fi câștigat investind 100 de euro la aderarea României la UE",
+    "rezumat": "România marchează 20 de ani de la aderarea la Uniunea Europeană. Un specialist XTB analizează evoluția investițiilor și sectoarele economice care au performat cel mai bine în această perioadă.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/economic/radu-puiu-xtb-cat-ar-fi-castigat-un-roman-daca-ar-fi-investit-100-de-euro-in-ziua-aderarii-romaniei-la-uniunea-europeana-sectoarele-cele-mai-performante-din-ultimii-20-de-ani-23865388",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/7640710-mediafax_foto-zuma_press_hepta-scaled-e1797589980122.jpg",
+    "data": "2026-12-31T07:42:35Z"
+  },
+  {
+    "titlu": "Cel puțin 23 de morți într-un accident grav de autocar în Turcia",
+    "rezumat": "Un autocar a ieșit de pe carosabil și s-a răsturnat în districtul Tortum din provincia Erzurum, Turcia. În urma accidentului, cel puțin 23 de persoane și-au pierdut viața și alte 25 au fost rănite.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AA-20261231-43496846-43496837-23_KILLED_25_INJURED_AS_TOUR_BUS_PLUNGES_OFF_CLIFF_IN_EASTERN_TURKIYE-1798697631.jpg?resize=1200%2C630",
+    "data": "2026-12-31T07:42:35Z"
+  },
+  {
+    "titlu": "Bilanț tragic în Turcia: 23 de morți după prăbușirea unui autocar",
+    "rezumat": "Un grav accident rutier s-a soldat cu zeci de victime în Turcia. Autoritățile locale intervin la fața locului pentru acordarea de îngrijiri medicale supraviețuitorilor.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/23-de-morti-si-25-de-raniti-dupa-prabusirea-unui-autocar-in-turcia",
+    "imagine": "https://www.ziarulnational.md/getimages/860x600x2/large/6b36001f2f5f0_turcia-steag1-shutterstock.webp",
+    "data": "2026-12-31T07:42:35Z"
+  },
+  {
+    "titlu": "Doi moldoveni, răniți într-un accident rutier produs în județul Suceava",
+    "rezumat": "Două persoane din Republica Moldova au fost rănite în urma unui accident produs în localitatea Salcea. Victimele au fost transportate la spital, fiind conștiente și în stare stabilă.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93913/accidentul-rutier-din-judetul-suceava-cei-doi-pasageri-raniti-sunt-cetateni-ai-republicii-moldova",
+    "imagine": "https://storage.moldova1.md/images/4243c3e1-b0cd-4bc4-8dd0-4f66d65e07b1.jpg",
+    "data": "2026-12-31T07:42:35Z"
+  },
+  {
+    "titlu": "Sistem modern de taxare electronică în transportul public din Chișinău",
+    "rezumat": "Primăria Chișinău caută un furnizor pentru implementarea plății electronice în sute de autobuze și troleibuze. Călătorii vor putea achita biletele folosind cardul bancar, telefonul sau un card de transport dedicat.",
+    "sursa": "Radio Europa Liberă",
+    "regiune": "MD",
+    "link": "https://moldova.europalibera.org/a/cu-cardul-telefonul-sau-codul-qr-cum-va-arata-noul-sistem-de-plata-din-autobuzele-si-troleibuzele-chisinaului/33930756.html",
+    "imagine": "https://gdb.rferl.org/9923C55F-D5AC-4C94-AEF3-34BBFF0B615C.jpg",
+    "data": "2026-12-31T07:42:35Z"
+  },
+  {
+    "titlu": "Cum îți poate fi aflată locația pe internet chiar și fără GPS",
+    "rezumat": "Dezactivarea funcției GPS de pe dispozitive nu garantează anonimatul geografic online. Specialiștii explică metodele alternative prin care poziția unui utilizator poate fi estimată.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/site-ul-care-isi-da-seama-unde-te-afli-fara-sa-foloseasca-gps-ul-cum-iti-poate-trada-locatia-viteza-luminii",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Roughly-Here.jpg",
+    "data": "2026-12-31T07:42:35Z"
+  },
+  {
+    "titlu": "Un nou consilier onorific pentru inteligența artificială numit la Președinție",
+    "rezumat": "Președintele României a semnat decretul privind numirea unui nou consilier specializat în domeniul inteligenței artificiale. Noua structură va sprijini deciziile strategice ale instituției prezidențiale.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/inteligenta-artificiala/presedintele-nicusor-dan-si-a-numit-un-nou-consilier-pentru-inteligenta-artificiala-19292221",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/09/nicusor-dan.jpg",
+    "data": "2026-12-31T07:42:35Z"
+  },
+  {
+    "titlu": "Sondaj INSCOP: Românii privesc anul 2027 între speranță și incertitudine",
+    "rezumat": "Datele unuirecent sondaj arată că aproape o treime dintre români sunt optimisti privind anul 2027. În același timp, un sfert dintre respondenți manifestă rezerve și nesiguranță cu privire la viitor.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/sondaj-inscop-romanii-intampina-anul-2027-intre-speranta-si-nesiguranta-de-cine-c",
+    "imagine": "https://www.datocms-assets.com/43475/1765609463-vremea.png?auto=format&fit=max&w=1200",
+    "data": "2026-12-31T07:42:35Z"
+  },
+  {
+    "titlu": "Autocar cu turiști prăbușit în prăpastie în Turcia: 23 de morți",
+    "rezumat": "Un autocar plin cu turiști care se îndreptau spre Georgia a căzut într-o prăpastie în nord-estul Turciei. Tragedia s-a soldat cu zeci de victime, autoritățile raportând cel puțin 23 de morți și 26 de răniți.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/tragedie-in-turcia-un-autocar-cu-turisti-care-mergeau-sa-petreaca-revelionul-in-georgia-a-cazut-intr-o-prapastie-23-de-morti-si-26-de-raniti-video",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/autocar-prabusit.jpg",
+    "data": "2026-12-31T07:42:35Z"
+  },
+  {
+    "titlu": "Fiscul verifică veniturile freelancerilor și notifică sute de contribuabili",
+    "rezumat": "Serviciul Fiscal de Stat a emis notificări pentru 535 de contribuabili după ce a descoperit neconcordanțe în datele financiare. Persoanele vizate au la dispoziție 15 zile pentru a clarifica situația plăților.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/fiscul-a-luat-la-verificat-platile-catre-freelanceri-535-de-contribuabili-notificati",
+    "imagine": "https://realitatea.md/wp-content/uploads/2025/12/freelanceri.jpg",
+    "data": "2026-12-31T07:42:35Z"
+  },
+  {
     "titlu": "Ghidul observatorului cerului pentru anul 2027",
     "rezumat": "Anul 2027 aduce evenimente astronomice spectaculoase, de la eclipse totale de Soare la ploi de meteoriți. Noua publicație oferă sfaturi pentru planificarea observațiilor și instrucțiuni pentru construirea unui planiglob.",
     "sursa": "New Scientist",
@@ -6208,95 +6298,5 @@
     "link": "https://qz.com/tesla-cybercab-resale-ban-buyback-right-123026",
     "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/tesla-cybercab.jpg",
     "data": "2026-12-30T13:22:03Z"
-  },
-  {
-    "titlu": "Ministerul Justiției promite că tehnologia nu va aduce concedieri",
-    "rezumat": "Ministrul Justiției susține integrarea inteligenței artificiale și a noilor tehnologii pentru securizarea penitenciarelor. Oficialul a dat asigurări că modernizarea perimetrelor nu va afecta personalul angajat.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/ministrul-justitiei-putem-integram-tehnologia-resursa-personal-folosim-cat-inteligent-obiectiv-foarte-ferm-asumat-pune-problema-utilizand-noile-tehnologii-plece-cineva-sistem-1922400730512026121523102768",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23102768/1/penitenciar.jpg?width=640",
-    "data": "2026-12-30T13:22:03Z"
-  },
-  {
-    "titlu": "Investiții de peste 7 miliarde de dolari în economia creatorilor",
-    "rezumat": "Finanțările din sectorul creatorilor de conținut au depășit 7 miliarde de dolari. Deși numărul companiilor finanțate a scăzut la jumătate față de anul trecut, bugetele alocate au crescut semnificativ.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/4-key-bets-creator-economy-investors-piled-7-billion-into-2026-12",
-    "imagine": "https://i.insider.com/6b341dc53b3f4da208658f77?width=1200&format=jpeg",
-    "data": "2026-12-30T13:22:03Z"
-  },
-  {
-    "titlu": "Femeia de 85 de ani din Călărași, arestată preventiv",
-    "rezumat": "Magistrații au dispus plasarea în penitenciar a femeii în vârstă de 85 de ani din Călărași, suspectată de uciderea unei fetițe de 7 ani. Decizia a fost luată la solicitarea procurorilor de la Judecătoria Strășeni.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/batrana-din-calarasi-care-ar-fi-omorat-o-copila-de-7-ani-plasata-in-arest-in-penitenciar-imagini-de-la-judecatorie-video---2775324.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/30/1798631049-088fc8aa-dcaa-4f76-ada5-22d5de41504f.webp",
-    "data": "2026-12-30T13:22:03Z"
-  },
-  {
-    "titlu": "Rusia l-ar fi amenințat pe Elon Musk din cauza rețelei Starlink",
-    "rezumat": "Moscova ar fi amenințat cu atacuri asupra sateliților Starlink utilizați de Ucraina în scopuri militare. Tensiunile au apărut după ce serviciul Starshield a fost încetinit, afectând operațiunile Kievului.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/russia-musk-starlink-ukraine-trump-b3110071.html",
-    "imagine": "https://static.independent.co.uk/2026/12/30/11/01MAK0W7WV2RSZ4W17VGGJ7BKW.jpg?trim=92,0,92,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-30T13:22:03Z"
-  },
-  {
-    "titlu": "Bărbat din Bălți, rănit grav de o petardă în propriul garaj",
-    "rezumat": "Un bărbat de 35 de ani s-a ales cu o fractură deschisă la mâini după ce o petardă i-a explodat în timp ce o aprindea. Victima s-a prezentat la spital abia a doua zi și necesită internare.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/269c3447568dd8ad/o-petarda-a-explodat-in-mainile-unui-barbat-din-balti-acesta-a-fost-internat-cu-fractura-deschisa.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261230141224/ed2af0034d737e4685d0b6f603e9df2cf9b1ac6c8796dfd228bc61654e704d12.png",
-    "data": "2026-12-30T13:22:03Z"
-  },
-  {
-    "titlu": "Recomandările pompierilor pentru prevenirea incidentelor de Revelion",
-    "rezumat": "Inspectoratul General pentru Situații de Urgență a lansat o serie de avertismente pentru noaptea dintre ani. Aproximativ 4.500 de pompieri vor fi mobilizați în țară pentru intervenții de urgență.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/stirile-zilei/cinci-greseli-pe-care-sa-le-eviti-de-revelion-recomandarile-pompierilor-pentru-noaptea-dintre-ani-23867630",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/whatsapp-image-2026-11-08-at-16-03-10.jpeg",
-    "data": "2026-12-30T13:22:03Z"
-  },
-  {
-    "titlu": "Consiliul Concurenței analizează preluarea rețelei de benzinării Briliant",
-    "rezumat": "Compania Gaspeco L&D intenționează să preia mai multe stații de distribuție a carburanților aparținând firmei Briliant. Tranzacția se află în prezent sub lupa autorității de concurență.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/mama-lui-cristi-borcea-si-partenerul-ei-cumpara-o-retea-de-21-de-benzinarii-briliant_1009391.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/briliant.jpeg",
-    "data": "2026-12-30T13:22:03Z"
-  },
-  {
-    "titlu": "Cel mai valoros jucător al Oțelului pleacă în pauza de iarnă",
-    "rezumat": "Gruparea din Galați se pregătește să-și vândă principalul fotbalist pentru a-și redresa situația financiară. Printre posibilele destinații ale jucătorului se numără Universitatea Craiova, Rapid sau campionatul din China.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/cel-mai-bun-fotbalist-de-la-otelul-pleaca-in-aceasta-iarna-universitatea-craiova-rapid-sau-china-sunt-posibilele-destinatii.html",
-    "imagine": "https://www.sport.ro/img/2026/12/30/124648/pedro-nuno-otelul-imago1085691774h.jpg?fm=jpg&q=80&fit=crop&crop=6248%2C3515%2C0%2C439&w=1280",
-    "data": "2026-12-30T13:22:03Z"
-  },
-  {
-    "titlu": "Creatorii seriei de jocuri Metro, declarați indezirabili în Rusia",
-    "rezumat": "Autoritățile ruse au inclus studioul 4A Games pe lista organizațiilor nedorite. Măsura vine chiar înainte de lansarea noului titlu, „Metro 2039”.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/jocuri/rusia-declara-studioul-4a-games-creatorul-seriei-de-jocuri-video-metro-organizatie-nedorita-chiar-inainte-de-lansarea-unui-nou-titlu-inspirat-de-invazia-din-ucrai-19292186",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/soldati-masti-gaze-joc-video-postapocaliptic.jpg",
-    "data": "2026-12-30T13:12:22Z"
-  },
-  {
-    "titlu": "Sute de copii la un antrenament deschis susținut de FC Barcelona",
-    "rezumat": "Micii suporteri au avut parte de o surpriză plăcută când echipa a revenit pe teren după o pauză. La ședința de pregătire a participat și Lamine Yamal.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93869/fc-barcelona-a-desfasurat-un-antrenament-deschis-iar-sute-de-copii-au-fost-in-tribune",
-    "imagine": "https://storage.moldova1.md/images/066f62f6-1a56-40e2-b068-b99e5b5fb04e.jpg",
-    "data": "2026-12-30T13:12:22Z"
   }
 ]
