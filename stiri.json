@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Intervenția drumarilor în noaptea de Revelion pe drumurile din țară",
+    "rezumat": "Administrația Națională a Drumurilor a mobilizat zeci de utilaje și muncitori în noaptea de Revelion. S-a acționat pe zeci de sectoare pentru prevenirea și combaterea poleiului.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/cc232b426b6ba8fb/cum-se-circula-in-tara-in-seara-de-revelion-drumarii-au-intervenit-in-22-de-localitati.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261231191244/a1f09683-7b54-4724-94b7-6dde5c647c00.jpg",
+    "data": "2026-12-31T17:52:02Z"
+  },
+  {
+    "titlu": "Rezultatele tragerilor speciale loto organizate de Anul Nou",
+    "rezumat": "Loteria Română a organizat ultimele extrageri din an pe 31 decembrie. Participanții au beneficiat de trageri duble și fonduri suplimentate de 900.000 de lei.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/rezultate-loto-31-decembrie-2026-numerele-castigatoare-la-tragerile-speciale-de-anul-nou-23868127",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/rezultate-trageri-loto-31-dec-01.jpg",
+    "data": "2026-12-31T17:52:02Z"
+  },
+  {
+    "titlu": "Oamenii de știință au descifrat secretul unui compus anticancerigen natural",
+    "rezumat": "Cercetătorii au aflat cum produc plantele mitrofilina, o substanță rară cu proprietăți anticancerigene. Descoperirea poate duce la o producție durabilă a acestor compuși valoroși.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/bright-glowing-cancer-cell-destruction.webp",
+    "data": "2026-12-31T17:52:02Z"
+  },
+  {
+    "titlu": "Mesajul ministrului Agriculturii pentru fermieri la final de an",
+    "rezumat": "Florin Barbu a transmis un mesaj de aprectiere pentru fermieri la trecerea dintre ani. El a subliniat că sprijinirea agriculturii și deblocarea investițiilor au fost prioritare.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/ministrul-agriculturii-florin-barbu-mesaj-catre-fermieri-incheiem-un-an-cu-multe-provocari-pentru-agricultura-romaneasca-am-facut-din-sprijinirea-fermierilor-si-deblocarea-investitiilor-o-prioritate-1922402031002026121923106546",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23106546/1/screenshot-2026-10-19-120819.png?width=640",
+    "data": "2026-12-31T17:52:02Z"
+  },
+  {
+    "titlu": "Motivul pentru care noul an începe la data de 1 ianuarie",
+    "rezumat": "Materialul explică originile stabilirii Anului Nou la 1 ianuarie în loc de primăvară. De asemenea, sunt prezentate schimbările aduse de calendarul roman și adoptarea celui gregorian.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/de-ce-sarbatorim-anul-nou-pe-1-ianuarie",
+    "imagine": "https://www.datocms-assets.com/43475/1767113416-artificii-pixabay.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-31T17:52:02Z"
+  },
+  {
+    "titlu": "A murit Lia Mărăscu, crainică emblematică a Televiziunii Române",
+    "rezumat": "Televiziunea Română a pierdut o voce iubită a micului ecran în ultima zi a anului. Lia Mărăscu s-a stins din viață, lăsând în urmă o carieră emblematică.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/a-murit-lia-marascu-o-voce-emblematica-si-una-dintre-cele-mai-indragite-crainice-din-istoria-televiziunii-romane.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/31/174419/lia-marascu.webp?fm=jpg&q=80&fit=crop&crop=728%2C410%2C13%2C0&watermark=og&w=1280",
+    "data": "2026-12-31T17:52:02Z"
+  },
+  {
+    "titlu": "Discursul de Anul Nou al lui Putin: încredere în victorie, fără nicio mențiune despre pace",
+    "rezumat": "Vladimir Putin și-a exprimat încrederea în victoria din Ucraina în mesajul său tradițional de Anul Nou. Liderul rus a mulțumit militarilor, fără a face însă referire la negocieri de pace.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/putin-in-mesajul-de-anul-nou-isi-exprima-increderea-in-victoria-rusiei-in-razboiul-din-ucraina-fara-a-pomeni-nimic-despre-pace-stim-ca-impreuna-vom-invinge",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798736903489-rpfec9lz4c.jpg",
+    "data": "2026-12-31T17:52:02Z"
+  },
+  {
+    "titlu": "Riscurile dependenței guvernelor de tehnologia americană pentru sateliți",
+    "rezumat": "Guvernele adoptă în domeniul spațial aceleași politici riscante folosite deja în inteligența artificială. Furnizorii americani de sateliți ar putea oricând întrerupe serviciile critice pentru alte state.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/sovereign-ai-satellites-japan-ast-spacemobile-nvidia-122426",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/GettyImages-2301325777.jpg",
+    "data": "2026-12-31T17:52:02Z"
+  },
+  {
     "titlu": "Revelion 2027: Concerte și spectacole de lumini în orașele din țară",
     "rezumat": "România se pregătește să întâmpine noul an cu focuri de artificii, muzică și spectacole cu drone în peste 20 de orașe. În timp ce țara petrece în aer liber, Bucureștiul nu va organiza evenimente oficiale în Piața Constituției.",
     "sursa": "Euronews România",
@@ -6226,77 +6298,5 @@
     "link": "https://www.go4it.ro/content/inteligenta-artificiala/anthropic-a-blocat-temporar-accesul-spacex-si-tesla-la-claude-dupa-ce-inginerii-lui-elon-musk-au-folosit-modelul-pentru-a-antrena-grok-19292218",
     "imagine": "https://www.go4it.ro/wp-content/uploads/2026/09/elon-musk-vanat_prf.jpg",
     "data": "2026-12-31T06:22:07Z"
-  },
-  {
-    "titlu": "Zeci de localități din Republica Moldova au interzis artificiile de Revelion",
-    "rezumat": "Cel puțin 16 primării din Republica Moldova au renunțat la focurile de artificii pentru Revelionul 2027. Decizia vine în urma unui apel lansat de Avocații Poporului pentru a evita poluarea și riscurile asociate.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/16-orase-din-moldova-au-renuntat-la-focurile-de-artificii-de-revelion",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/artificii-1.jpg",
-    "data": "2026-12-31T06:22:07Z"
-  },
-  {
-    "titlu": "Un nou club intră în cursa pentru vedeta FCSB",
-    "rezumat": "FCSB a încheiat anul pe loc de play-off în Superligă, profitând de depunctarea Petrolului Ploiești. Între timp, o nouă echipă s-a arătat interesată de transferul unui jucător valoros de la gruparea roș-albastră.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/inca-un-club-a-intrat-in-lupta-pentru-vedeta-de-1-500-000-de-la-fcsb-prima-de-instalare-consistenta.html",
-    "imagine": "https://www.sport.ro/img/2024/12/05/101743/prezentarea-noului-echipament-al-fcsb-12072023-18.jpg?fm=jpg&q=80&fit=crop&crop=5568%2C3132%2C0%2C464&w=1280",
-    "data": "2026-12-31T06:22:07Z"
-  },
-  {
-    "titlu": "Loteria Română organizează Tragerile Speciale Loto de Anul Nou",
-    "rezumat": "Joi, 31 decembrie 2026, au avut loc tragerile speciale loto, cu fonduri suplimentate pentru jocurile 6/49, Joker și 5/40. Pentru fiecare categorie s-au organizat câte două extrageri, principală și suplimentară, la un program adaptat.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/social/rezultate-loto-joi-31-decembrie-2026-tragerile-speciale-loto-de-anul-nou-duble-si-cu-fonduri-suplimentate-ora-diferita-de-joc-4100851",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjIyJTJGMzE0MDkxNF8zMTQw/OTE0X0xPVE8tYmlsZS1mb3RvLWxvdGVy/aWEtcm9tYW5hLnBuZyZ3PTEyMDAmaD02/MzAmemM9MSZoYXNoPWQ1NDc4NmFkZGZkZDlkZjJiOWZhMjVjMTAyYzY0Yjdj.thumb.jpg",
-    "data": "2026-12-31T06:22:07Z"
-  },
-  {
-    "titlu": "Noi negocieri de pace ruso-ucrainene programate la Abu Dhabi",
-    "rezumat": "Emisarii americani Steve Witkoff și Jared Kushner vor coordona o nouă rundă de negocieri de pace între Rusia și Ucraina, planificată pentru luna ianuarie. Anunțul a fost făcut de Kremlin în urma unei discuții dintre Vladimir Putin și Donald Trump.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/3c33ac39a216b8c7/kremlinul-anunta-noi-negocieri-de-pace-cu-ucraina-dupa-discutia-dintre-putin-si-trump-cand-si-unde-vor-avea-loc.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261230221252/a0553d582bacfbe2aef42332ebb91709cb71e76c0b80aa4d43cd0ef5ad91261c.png",
-    "data": "2026-12-31T06:22:07Z"
-  },
-  {
-    "titlu": "Proiecte europene inovatoare de adaptare la schimbările climatice",
-    "rezumat": "În lipsa unor acțiuni ferme din partea guvernelor naționale, liderii locali preiau inițiativa pentru a-și proteja orașele. Mai multe comunități din Europa implementează proiecte curajoase de adaptare climatică.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/31/sponge-cities-and-river-powered-cooling-how-5-european-cities-adapted-to-climate-change-in",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/88/51/1200x675_cmsv2_c5ad17b3-6cb7-5635-a69f-af5d9b597aff-10038851.jpg",
-    "data": "2026-12-31T06:12:16Z"
-  },
-  {
-    "titlu": "Donald Trump analizează posibile noi lovituri împotriva Iranului",
-    "rezumat": "Președintele american ia în considerare noi acțiuni militare vizând Iranul. Decizia vine în urma unei întâlniri recente cu consilierii săi apropiați pe teme de securitate.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/trump-ia-in-calcul-noi-atacuri-asupra-iranului-dupa-o-intalnire-cu-consilierii-sai",
-    "imagine": "https://www.ziarulnational.md/getimages/821x457x2/large/6b35e3ff50513_trump-conferinta-cuba.webp",
-    "data": "2026-12-31T06:12:16Z"
-  },
-  {
-    "titlu": "Accident rutier tragic la Bălți: o mamă și doi copii au murit",
-    "rezumat": "O femeie și cei doi copii ai săi și-au pierdut viața într-un grav accident produs în satul Elizaveta din municipiul Bălți. Șoferul autoturismului BMW a fugit de la locul faptei, dar a fost identificat de poliție.",
-    "sursa": "Timpul.md",
-    "regiune": "MD",
-    "link": "https://timpul.md/articol/trei-morti-la-elizaveta-soferul-bmw-care-a-parasit-locul-a-fost-localizat-bbc0699a.html",
-    "imagine": "https://timpul.md/wp-content/uploads/2026/12/trei-morti-la-elizaveta-soferul-bmw-care-a-parasit-locul-a-fost-localizat-bbc069.webp",
-    "data": "2026-12-31T06:12:16Z"
-  },
-  {
-    "titlu": "Bilanțul celor 20 de ani de UE, privit prin ochii lui Vasile Pușcaș",
-    "rezumat": "Fostul negociator-șef Vasile Pușcaș analizează parcursul României în Uniunea Europeană la două decenii de la aderare. El afirmă că țara a valorificat doar parțial oportunitățile oferite de statutul de stat membru.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/20-ani-ue-vasile-puscas-negociator-sef-ue-romania-aderat-uniunea-europeana-facut-pasi-modesti-calea-integrarii-europene-romania-fructificat-aproximativ-20-30-oportunitatile-sansele-le-generat-1922400031002026120723089104",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23089104/3/puscas2.png?width=640",
-    "data": "2026-12-31T06:12:16Z"
   }
 ]
