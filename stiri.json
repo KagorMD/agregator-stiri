@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Gianluigi Donnarumma este dorit la Inter de Cristi Chivu",
+    "rezumat": "Portarul Gianluigi Donnarumma se află pe lista de transferuri a echipei Inter Milano, antrenată de românul Cristi Chivu.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/italia/ce-se-intampla-cu-transferul-lui-donnarumma-la-interul-lui-cristi-chivu.html",
+    "imagine": "https://www.sport.ro/img/2025/08/26/140313/donnarumma.jpg?fm=jpg&q=80&fit=crop&crop=1060%2C596%2C0%2C20&w=1280",
+    "data": "2026-12-31T14:32:32Z"
+  },
+  {
+    "titlu": "Sydney a marcat trecerea în 2027 cu un spectacol uriaș de artificii",
+    "rezumat": "Lumea a intrat în anul 2027, primele națiuni care au sărbătorit fiind cele din Pacific și Noua Zeelandă. Orașul australian Sydney a marcat momentul cu cel mai mare foc de artificii din istoria sa.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/anul-nou-2027-in-lume-ce-tari-au-intrat-in-noul-an",
+    "imagine": "https://www.datocms-assets.com/43475/1798726942-australua.jpg?auto=format&fit=max&w=1200",
+    "data": "2026-12-31T14:32:32Z"
+  },
+  {
+    "titlu": "Tradiții de Anul Nou: Urături și semănături pentru gospodării",
+    "rezumat": "În ajunul Anului Nou, gospodăriile din Moldova sunt colindate cu urături tradiționale. În prima zi a anului, oamenii merg cu semănatul pentru a aduce prosperitate familiilor-gazdă.",
+    "sursa": "Diez.md",
+    "regiune": "MD",
+    "link": "https://diez.md/2026/12/31/manati-mai-hai-hai-o-lista-cu-uraturi-si-semanaturi-traditionale-romanesti",
+    "imagine": "https://diez.md/wp-content/uploads/2026/01/Uratura.00_02_26_09.Still001-1.jpg",
+    "data": "2026-12-31T14:32:32Z"
+  },
+  {
+    "titlu": "Noi parcări de cartier amenajate în sectorul Buiucani",
+    "rezumat": "Locuitorii din sectorul Buiucani beneficiază de două noi parcări finalizate pe Calea Ieșilor. Astfel, autoritățile locale au încheiat planul anual de amenajare a spațiilor de parcare la cel puțin 16 adrese.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/16-parcari-de-cartier-amenajate-in-acest-an-la-buiucani-vezi-lista-strazilor",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/parcari-buiucani.jpg",
+    "data": "2026-12-31T14:32:32Z"
+  },
+  {
+    "titlu": "Atacuri cibernetice majore asupra unor companii cunoscute din România",
+    "rezumat": "Un nou val de atacuri cibernetice a lovit România, vizând sistemele online ale unor companii precum Dr. Max, Carrefour și Dedeman. Specialiștii din SUA au emis avertismente în acest sens.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/tehnologie/val-de-atacuri-cibernetice-in-romania-asupra-dr-max-carrefour-si-dedeman-avertismentul-venit-din-sua-677230.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F31%2F677230%2Ffotojet-2026-12-31t162257-705-48214341.jpg&w=1200&h=630&c=1",
+    "data": "2026-12-31T14:32:32Z"
+  },
+  {
+    "titlu": "Spectacol grandios de artificii la Sydney pentru noul an",
+    "rezumat": "Orașul Sydney a întâmpinat anul 2027 printr-un show de lumini și muzică recunoscut la nivel mondial. Evenimentul a atras mii de spectatori pe coasta Australiei.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/international/sydney-a-intampinat-anul-2027-cu-unul-dintre-cele-mai-spectaculoase-focuri-de-artificii---2775401.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/31/1798725807-0606475b-065a-4fb8-a1be-4ac6d72c7854.webp",
+    "data": "2026-12-31T14:32:32Z"
+  },
+  {
+    "titlu": "O fetiță de 9 ani a fost împușcată mortal în Ungaria",
+    "rezumat": "O crimă cu motiv rasist a șocat Ungaria, după ce o fetiță romă de nouă ani a fost împușcată în propria locuință de un vecin. Premierul Peter Magyar și-a întrerupt vacanța în urma tragediei.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/ue/o-crima-zguduie-ungaria-o-fetita-roma-de-9-ani-a-fost-impuscata-in-casa-ei-de-un-vecin-politia-vorbeste-de-motivatie-rasista-4101557",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjMxJTJGMzE1MTAyM18zMTUx/MDIzX2NyaW1hLXVuZ2FyaWEtcHJvZmlt/ZWRpYS0xMTYzMTM0NjgyLmpwZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTA0MmQw/M2RhMWQ4NmJmYWYwNmExN2RlMThmN2VkOWYw.thumb.jpg",
+    "data": "2026-12-31T14:32:32Z"
+  },
+  {
+    "titlu": "Declarațiile șoferului implicat în tragedia rutieră de la Bălți",
+    "rezumat": "Șoferul care a provocat accidentul mortal din Bălți, soldat cu decesul unei mame și a doi copii, a declarat că a pierdut controlul volanului. Ancheta este în desfășurare pentru a stabili circumstanțele exacte.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2026/12/31/nu-aveam-control-asupra-masinii-primele-declaratii-ale-soferului-care-a-lovit-mortal-o-mama-si-doi-copii-la-balti/315456",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F31%2F4a817799-551b-4b8b-b3c3-daa0ca21bf13_69a424d3cb67989fab339223a240dfeb.webp&width=1200&height=630",
+    "data": "2026-12-31T14:32:32Z"
+  },
+  {
+    "titlu": "Tragedie în Suceava: Un bărbat a murit după ce mașina a căzut în râpă",
+    "rezumat": "Un autoturism s-a prăbușit într-o râpă adâncă de 10 metri într-o zonă montană din județul Suceava. Un bărbat și-a pierdut viața, în ciuda intervenției echipajelor de pompieri și salvamontiști.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/o-masina-s-a-prabusit-intr-o-rapa-adanca-de-10-2583073.html",
+    "imagine": "https://cdn.adh.reperio.news/image-d/de338f45-2993-4fb9-9227-b3a7e8543983/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0.241%252C1%252C0.47",
+    "data": "2026-12-31T14:32:32Z"
+  },
+  {
     "titlu": "O nouă descoperire în oncologie poate îmbunătăți tratamentul împotriva cancerului",
     "rezumat": "Cercetătorii au descoperit că blocarea unei singure proteine poate stimula semnificativ răspunsul imunitar al organismului împotriva tumorilor. Această abordare deschide noi perspective pentru dezvoltarea unor terapii oncologice mult mai eficiente.",
     "sursa": "Playtech",
@@ -6217,86 +6298,5 @@
     "link": "https://protv.md/actualitate/soferul-bmw-ului-care-a-lovit-mortal-o-mama-si-doi-copii-ai-sai-la-balti-retinut-pentru-72-de-ore-momentul-impactului-surprins-de-camere-de-supraveghere-video---2775365.html",
     "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/30/1798660968-9277cc11-3288-4161-a38d-54c523ddbf26.webp",
     "data": "2026-12-30T20:12:44Z"
-  },
-  {
-    "titlu": "Oana Gheorghiu critică plângerile AUR și amintește de perioada comunistă",
-    "rezumat": "Oana Gheorghiu critică dur demersul partidului AUR de a depune plângeri penale împotriva unor persoane publice. Activista compară această acțiune cu listele de „dușmani ai poporului” din timpul regimului comunist.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/oana-gheorghiu-atac-aur-plangere-penala-21102654",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/oana-gheorghiu-mediafax_foto-alexandru_dobre.jpg",
-    "data": "2026-12-30T20:02:41Z"
-  },
-  {
-    "titlu": "Nouă alertă aeriană în județul Tulcea, cu recomandare de adăpostire",
-    "rezumat": "Autoritățile au emis un nou mesaj RO-Alert pentru nordul județului Tulcea, avertizând populația despre riscul prăbușirii unor obiecte din aer. Alerta vine după o zi marcată de avertizări similare și ridicarea de avioane F-16.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/mesaj-ro-alert/alarma-noua-drona-judetul-tulcea-2056557",
-    "imagine": "https://s2.ziareromania.ro/?mmid=7a4e056b45250fb0df",
-    "data": "2026-12-30T20:02:41Z"
-  },
-  {
-    "titlu": "Guvernul introduce platforma digitală obligatorie pentru relația cu Inspecția Muncii",
-    "rezumat": "Executivul a aprobat o ordonanță de urgență pentru crearea „Spațiului Privat Virtual al Inspecției Muncii”. Prin această platformă, angajatorii și cetățenii vor putea schimba documente oficiale cu instituția.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/angajatorii-obligati-sa-se-inscrie-in-platforma-spatiul-privat-virtual-al-inspectiei-muncii-guvern_1009514.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/guvern-7634.jpg",
-    "data": "2026-12-30T20:02:41Z"
-  },
-  {
-    "titlu": "Republica Moldova va construi trei centre noi pentru producția de puieți",
-    "rezumat": "Ministerul Mediului din Republica Moldova anunță dezvoltarea a trei centre regionale de creștere a puieților forestieri. Acestea vor produce anual circa 58 de milioane de puieți necesari pentru extinderea și refacerea pădurilor.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/trei-centre-regionale-pentru-producerea-anuala-a-58-de-milioane-de-puieti-forestieri-in-r-moldova",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798660896723-i7qanik572n.jpg",
-    "data": "2026-12-30T20:02:41Z"
-  },
-  {
-    "titlu": "Cristi Chivu, numit antrenor principal la Inter Milano",
-    "rezumat": "Cristi Chivu a preluat conducerea tehnică a echipei Inter Milano din postura de antrenor principal, începând din vara anului 2025. Presa sportivă apreciază ascensiunea fostului internațional român.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/italia/lovitura-pe-care-a-dat-o-cristi-chivu-la-inter-e-creatia-lui.html",
-    "imagine": "https://www.sport.ro/img/2026/12/21/083053/cristi-chivu-24.jpg?fm=jpg&q=80&fit=crop&crop=6237%2C3508%2C0%2C0&w=1280",
-    "data": "2026-12-30T20:02:41Z"
-  },
-  {
-    "titlu": "Coreea de Nord ar fi sustras criptomonede de 7 miliarde de dolari",
-    "rezumat": "Serviciul de Securitate din Coreea de Sud raportează că Phenianul a furat active virtuale în valoare de 7 miliarde de dolari de la companii externe. Aceasta reprezintă cea mai mare sumă sustrasă prin atacuri cibernetice până în prezent.",
-    "sursa": "Mold-Street",
-    "regiune": "MD",
-    "link": "https://www.mold-street.com/noutate/coreea-de-nord-ar-fi-furat-7-miliarde-de-dolari-in-criptomonede-in-2026",
-    "imagine": "https://www.mold-street.com/storage/mediu_gallery//1798660515.jpg",
-    "data": "2026-12-30T20:02:41Z"
-  },
-  {
-    "titlu": "Noi reguli în justiție pentru solicitanții cetățeniei române",
-    "rezumat": "Parlamentul României a aprobat modificări legislative care permit contestarea întârzierilor pentru obținerea cetățeniei și la instanțele din țară. Măsura vine în sprijinul solicitanților, simplificând accesul la justiție în afara Bucureștiului.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93909/persoanele-care-asteapta-cetatenia-romana-vor-putea-reclama-intarzierile-autoritatilor-si-la-instantele-din-afara-bucurestiului",
-    "imagine": "https://storage.moldova1.md/images/f5577bb5-eaa4-459b-8679-9eab5b808f76.jpg",
-    "data": "2026-12-30T20:02:41Z"
-  },
-  {
-    "titlu": "Alerte de tip RO-Alert în Tulcea din cauza riscului de drone",
-    "rezumat": "Locuitorii din județul Tulcea au primit un mesaj RO-ALERT de avertizare privind o posibilă incursiune de drone în apropierea graniței. Oamenii au fost sfătuiți să se adăpostească în beciuri sau spații sigure.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/posibila-incursiune-de-drone-in-apropierea-granitei-romaniei-mesaj-ro-alert-transmis-in-tulcea-4100895",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOSUyRjI0JTJGMjk3NjIzM18yOTc2/MjMzX2Ryb25hLXJ1c2Vhc2NhLXByb2Zp/bWVkaWEuanBnJnc9MTIwMCZoPTYzMCZ6/Yz0xJmhhc2g9NTI4YjVlZTdlYjhjNGM4NmFlMjVmMjhhOTY5OTg5MGE=.thumb.jpg",
-    "data": "2026-12-30T20:02:41Z"
-  },
-  {
-    "titlu": "Șoferul care a ucis o mamă și doi copii, reținut",
-    "rezumat": "Un șofer de 27 de ani a fost reținut pentru 72 de ore după ce a lovit mortal o femeie și cei doi copii ai săi. Suspectul circula cu viteză excesivă și a fugit de la locul accidentului.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/a35613ff8150c913/video-soferul-bmw-ului-care-a-lovit-mortal-o-femeie-si-doi-copii-retinut-pentru-72-de-ore-nu-avea-permis-moldovenesc.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261230211248/268b3ce4-83c9-40e3-b2c9-040d9abf9c19.png",
-    "data": "2026-12-30T19:52:19Z"
   }
 ]
