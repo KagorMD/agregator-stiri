@@ -1,5 +1,32 @@
 [
   {
+    "titlu": "SUA le recomandă cetățenilor să părăsească Cuba",
+    "rezumat": "Ambasada Statelor Unite în Cuba a emis o alertă prin care sfătuiește cetățenii americani să ia în calcul plecarea de pe insulă. Anunțul vine pe fondul tensiunilor actuale din regiune.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/statele-unite-le-a-recomandat-cetatenilor-sai-sa-ia-in-considerare-plecarea-din-cuba-1922400231002026120623104564",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23104564/2/cuba.png?width=640",
+    "data": "2026-12-31T04:12:29Z"
+  },
+  {
+    "titlu": "Algoritmii locali optimizează consumul de energie în timp real",
+    "rezumat": "Sistemele bazate pe inteligență artificială pot echilibra eficient producția și consumul de energie la nivel local. Acești algoritmi gestionează panourile fotovoltaice, bateriile și stațiile de încărcare pentru mașini electrice.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/ai-la-marginea-retelei-electrice-cum-pot-algoritmii-locali-echilibra-productia-si-consumul-in-timp-real",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/algoritmi-locali-retea-electrica-prosumatori.jpg",
+    "data": "2026-12-31T04:12:29Z"
+  },
+  {
+    "titlu": "Pregătirile Chinei pentru un conflict cu Taiwanul",
+    "rezumat": "Analiștii și oficialii din Apărare analizează scenariile în care Beijingul s-ar pregăti pentru o ofensivă până în 2027. Experții avertizează că un astfel de conflict ar putea schimba ordinea globală actuală.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/asia/china/taiwan-2027-invasion-china-xi-jinping-us-militaries-b3100086.html",
+    "imagine": "https://static.independent.co.uk/2025/12/30/8/12/Screenshot-from-video-released-by-Eastern-Theatre-Command-of-Chinas-Peoples-Liberation-Army-(PLA)-on.jpeg?trim=0,377,0,107&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-31T04:12:29Z"
+  },
+  {
     "titlu": "Trump a respins legea privind protejarea siturilor amerindiene",
     "rezumat": "Donald Trump și-a exercitat dreptul de veto asupra unui proiect de lege menit să protejeze siturile sacre ale amerindienilor. Decizia subliniază opoziția sa față de viitorul Congres controlat de democrați.",
     "sursa": "News.ro",
@@ -6270,33 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows",
     "imagine": "https://images.euronews.com/articles/stories/10/05/25/67/1200x675_cmsv2_6d4a5408-9552-560d-8562-6f3aea335060-10052567.jpg",
-    "data": "2026-12-30T11:32:46Z"
-  },
-  {
-    "titlu": "O companie elvețiană a lansat un mini-SUV electric pentru tinerii de 14 ani",
-    "rezumat": "Vehiculul numit Microverdi are sub trei metri lungime și poate fi transformat ușor dintr-un SUV în pick-up. Mașina vine să completeze piața europeană a alternativelor ușoare pentru transport.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/30/swiss-company-unveils-tiny-electric-suv-for-drivers-as-young-as-14",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/26/42/1200x675_cmsv2_ab35da70-0019-5d55-a496-0e9bb374fc60-10052642.jpg",
-    "data": "2026-12-30T11:32:46Z"
-  },
-  {
-    "titlu": "Critici la adresa autorităților din Republica Moldova privind comunicarea exploziilor",
-    "rezumat": "Jurnaliștii și experții consideră inacceptabil lipsa de reacție a instituțiilor statului în noaptea în care exploziile din Ucraina s-au auzit și la Chișinău. Autoritățile sunt îndemnate să fie pregătite pentru informarea promptă a cetățenilor.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/00e6ab37fca18bd3/vitalie-calugareanu-felul-cum-nu-s-a-comunicat-noaptea-trecuta-despre-exploziile-auzite-si-la-chisinau-e-inacceptabil.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261230131212/9854b795-c004-49de-90da-d2b61fb8a66a.jpg",
-    "data": "2026-12-30T11:32:46Z"
-  },
-  {
-    "titlu": "Accident grav în centrul Chișinăului: Un troleibuz și o ambulanță s-au ciocnit",
-    "rezumat": "Un troleibuz de rută și o ambulanță au intrat în coliziune violentă chiar în fața clădirii Parlamentului. În urma impactului puternic, mijlocul de transport în comun a suferit avarii considerabile.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/4c17bffa9f9429a7/accident-in-fata-parlamentului-un-troleibuz-de-ruta-si-o-ambulanta-s-au-lovit-violent.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261230121252/4fd18a7b-e53c-4183-998d-7cfcaefada90.png",
     "data": "2026-12-30T11:32:46Z"
   }
 ]
