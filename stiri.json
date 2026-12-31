@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Momentele cheie ale României din ultimele două decenii, într-un video",
+    "rezumat": "Un clip de trei minute și jumătate sintetizează cele mai importante evenimente din România ultimilor 20 de ani. De la aderarea la Uniunea Europeană și criza economică din 2009, până la tragedia din Colectiv și intrarea în Schengen.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/cele-importante-evenimente-din-romania-ultimilor-20-de-ani-intr-un-clip-video-de-doar-3-minute-si-jumatate.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/30/194955/retrospectiva-20-ani-pro-tv.jpg?fm=jpg&q=80&fit=crop&crop=3264%2C1836%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-31T06:02:24Z"
+  },
+  {
+    "titlu": "Poveștile de succes a trei români în industria globală de tech",
+    "rezumat": "Parcursul profesional a trei specialiști români în tehnologie arată cum au ajuns de la studii și competiții internaționale la cariere de succes în Elveția, Danemarca și alte centre importante.",
+    "sursa": "Start-up.ro",
+    "regiune": "RO",
+    "link": "https://start-up.ro/dintr-un-garaj-din-california-pana-in-centrul-financiar-al-elvetiei-trei-cariere-romanesti-in-tehnologie-romani-din-lume",
+    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/5/39574/image-39574-760x400-00-65.jpg?v=1797422572",
+    "data": "2026-12-31T06:02:24Z"
+  },
+  {
+    "titlu": "Sri Lanka introduce primele taxiuri aeriene autonome pentru turiști",
+    "rezumat": "Autoritățile din Sri Lanka au dat undă verde companiei EHang pentru a opera taxiuri aeriene autonome destinate turiștilor. Serviciul va fi disponibil în regiunea Sigiriya începând din luna iunie.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/auto/sri-lanka-prima-tara-din-lume-care-introduce-taxiuri-aeriene-autonome-pentru-turisti-19292215",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2026/12/ehang-vt35-aeronava-electrica-evtol.jpg",
+    "data": "2026-12-31T06:02:24Z"
+  },
+  {
+    "titlu": "Cum va fi vremea în ultima zi din an în Republica Moldova",
+    "rezumat": "Meteorologii anunță o vreme stabilă la sfârșitul săptămânii de lucru în Republica Moldova. Dimineața va fi rece, fără precipitații, dar cerul va fi înnorat pe parcursul întregii zile.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/c714d265e81d280e/cu-nori-dar-fara-ploi-cum-va-fi-vremea-in-ultima-zi-din-an.html",
+    "imagine": "https://media.unimedia.info/unimedia/20230724190756/97e3f6d7799e676faa3c53a3e06356969eda72d181ae2d687036d5ae9a4d78da.jpg",
+    "data": "2026-12-31T06:02:24Z"
+  },
+  {
+    "titlu": "Donald Trump ia în calcul noi atacuri împotriva Iranului",
+    "rezumat": "Președintele american analizează posibilitatea unor noi lovituri militare asupra Iranului. Decizia vine în urma unei reuniuni organizate la reședința sa din Florida, conform unor relatări din presă.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/trump-ia-in-considerare-o-noua-runda-de-atacuri-asupra-iranului-presa_1009533.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/05/iran-teheran-534657.jpg",
+    "data": "2026-12-31T06:02:24Z"
+  },
+  {
+    "titlu": "Avertisment: Europa trebuie să se pregătească pentru un conflict în 2027",
+    "rezumat": "Un fost oficial NATO avertizează că Europa trebuie să fie pregătită să se apere singură, fără a depinde de Statele Unite. Avertismentul vine pe fondul incidentelor aeriene recente în care rachete și avioane rusești au intrat în spațiul aerian finlandez.",
+    "sursa": "Independent World",
+    "regiune": "INT",
+    "link": "https://www.independent.co.uk/news/world/europe/putin-nato-europe-ukraine-war-b3106471.html",
+    "imagine": "https://static.independent.co.uk/2026/12/30/17/10/putin-comp.png?trim=0,1,0,0&width=1200&height=800&crop=1200:800",
+    "data": "2026-12-31T06:02:24Z"
+  },
+  {
+    "titlu": "Previziuni astrologice pentru 2027: Bani, carieră și schimbări majore",
+    "rezumat": "Anul 2027 se anunță a fi o perioadă a transformărilor profunde în plan personal și profesional. Astrologul Corina Chelaru explică la emisiunea „Next. Economia Viitorului” ce le rezervă astrele nativilor din fiecare zodie.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/next-economia-viitorului-bani-iubire-cariera-2582486.html",
+    "imagine": "https://cdn.adh.reperio.news/image-c/c07b476f-8a54-40f8-9bce-280d4f484fcf/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2026-12-31T06:02:24Z"
+  },
+  {
+    "titlu": "Alexandr Stoianoglo cere dialog între Găgăuzia și autoritățile de la Chișinău",
+    "rezumat": "Bașcanul Găgăuziei susține că problemele regiunii autonome trebuie rezolvate prin dialog constructiv cu Guvernul, și nu prin declarații politice. Ac Acesta afirmă că deschiderea spre colaborare a dat deja primele rezultate.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93908/stoianoglo-gagauzia-trebuie-sa-si-apere-interesele-prin-dialog-cu-autoritatile-de-la-chisinau-nu-prin-declaratii-politice",
+    "imagine": "https://storage.moldova1.md/images/8e889f79-6f81-4de8-b287-ad7b11f1f548.jpg",
+    "data": "2026-12-31T06:02:24Z"
+  },
+  {
     "titlu": "Cele mai utile sfaturi pentru carieră primite de la vedete în 2026",
     "rezumat": "Personalitățile marcante ale anului 2026 au împărtășit strategii valoroase pentru succesul profesional. Printre recomandările principale se numără gestionarea nesiguranței și transformarea oportunităților ratate în lecții de învățare.",
     "sursa": "Business Insider",
@@ -6225,78 +6297,6 @@
     "regiune": "MD",
     "link": "https://timpul.md/articol/executivul-aproba-proiectul-ce-deschide-industria-de-aparare-firmelor-private-si-capitalului-strain-d8285c62.html",
     "imagine": "https://timpul.md/wp-content/uploads/2026/12/executivul-aproba-proiectul-ce-deschide-industria-de-aparare-firmelor-private-si.webp",
-    "data": "2026-12-30T12:02:33Z"
-  },
-  {
-    "titlu": "Personalitățile pe care Republica Moldova le-a pierdut în cursul anului 2026",
-    "rezumat": "Anul 2026 a fost marcat de trecerea în neființă a numeroase personalități de seamă din Republica Moldova. Oameni de cultură, artiști, scriitori și savanți au lăsat în urmă o moștenire valoroasă care va dăinui în timp.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93746/top-trm--personalitatile-de-la-care-republica-moldova-si-a-luat-ramas-bun-in-2026",
-    "imagine": "https://storage.moldova1.md/images/5e18d8ad-e8cd-4889-a207-89a6dd689b8f.jpg",
-    "data": "2026-12-30T12:02:33Z"
-  },
-  {
-    "titlu": "Microbuze noi pentru două licee cu predare în română din Transnistria",
-    "rezumat": "Liceele românești „Evrica” din Râbnița și „Lucian Blaga” din Tiraspol au primit câte un microbuz școlar de 29 de locuri. Vehiculele vor asigura transportul zilnic pentru aproximativ 343 de elevi din regiune.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/doua-licee-cu-predare-in-limba-romana-din-transnistria-au-primit-cate-un-microbuz",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798631583899-ofki3zrrcwn.jpg",
-    "data": "2026-12-30T12:02:33Z"
-  },
-  {
-    "titlu": "Reguli noi și amenzi usturătoare pentru vehiculele grele în București din 2027",
-    "rezumat": "Poliția Locală București avertizează transportatorii că noul regulament privind vehiculele grele va intra în vigoare la 1 ianuarie 2027. Măsurile extind restricțiile de tonaj la nivelul întregului oraș și prevăd amenzi de până la 10.000 de lei.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/economie/transporturi/reguli-noi-pentru-vehiculele-grele-in-bucuresti-din-prima-zi-a-anului-2027-politia-locala-avertizeaza-amenzi-de-pana-la-10-000-de-lei-4100123",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjMwJTJGMzE0OTg1M18zMTQ5/ODUzX0lEMTk0MzQxLUlOUVVBTS1QSE9U/T1MtR0VPUkdFLUNBTElOLmpwZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTc3Yjdm/OGRlNjcwOGZiNWFlZDI2NDgxMTFhZjk1M2Fi.thumb.jpg",
-    "data": "2026-12-30T12:02:33Z"
-  },
-  {
-    "titlu": "Tensiuni în Cuba după atacul aerian american asupra unui șantier naval din Havana",
-    "rezumat": "Președintele american Donald Trump a anunțat că forțele americane au executat un atac de precizie asupra unui șantier naval din Havana. Acțiunea militară a stârnit îngrijorare și reacții puternice în rândul populației cubaneze.",
-    "sursa": "BBC News",
-    "regiune": "INT",
-    "link": "https://www.bbc.com/news/videos/c3qjjd9y514eo",
-    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/2b30/live/abf89570-03d1-11f2-857b-116d6e26972c.jpg",
-    "data": "2026-12-30T12:02:33Z"
-  },
-  {
-    "titlu": "Mesaj al Ursulei von der Leyen la două decenii de la aderarea României",
-    "rezumat": "Președinta Comisiei Europene a transmis un mesaj video cetățenilor români cu prilejul împlinirii a 20 de ani de la aderarea țării la Uniunea Europeană. Ursula von der Leyen a subliniat legătura strânsă dintre România și comunitatea europeană.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/ursula-von-der-leyen-mesaj-special-pentru-romania-la-20-de-ani-de-la-aderarea-la-ue-europa-s-a-indragostit-de-frumoasa-voastra-tara-21102255",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/ursula-nicusor-scaled.jpg",
-    "data": "2026-12-30T12:02:33Z"
-  },
-  {
-    "titlu": "Istvan Kovacs îl va arbitra pe Cristiano Ronaldo în derby-ul Al-Nassr - Al-Hilal",
-    "rezumat": "Arbitrul român Istvan Kovacs a primit delegarea de a conduce meciul dintre Al-Nassr și Al-Hilal, programat în prima zi din 2027. Kovacs va fi la centru într-o partidă în care evoluează starul portughez Cristiano Ronaldo.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/ce-veste-istvan-kovacs-il-va-arbitra-pe-ronaldo-in-derbyul-arabiei-saudite-chiar-in-prima-zi-din-2027-4686571",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYzMCUyRjMxNDk4MjdfMzE0OTgyN19V/VEEtQVJBRC1DT1JWSU5VTC1IVU5FRE9B/UkEtU1VQRVJMSUdBLVNVUEVSQkVULTIy/XzA4XzIwMjYuanBnJnc9MTIwMCZoPTYz/MCZ6Yz0xJmhhc2g9ZTI5NTFkODJhNmVhOTllMjA1Y2EyODQxNzNlMjNiOWU=.thumb.jpg",
-    "data": "2026-12-30T12:02:33Z"
-  },
-  {
-    "titlu": "Predicțiile experților privind evoluția inteligenței artificiale în anul 2027",
-    "rezumat": "Trei cunoscuți lideri din industria IT au formulat previziuni cu privire la evoluția inteligenței artificiale în anul 2027. Aceștia anticipează avansuri majore în domeniul agenților autonomi, al cercetării științifice și al securității cibernetice.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/ai-predictions-2027-elad-gil-jack-clark-thomas-dohmke-2026-12",
-    "imagine": "https://i.insider.com/6b33f424616bd8d572a46bed?width=1200&format=jpeg",
-    "data": "2026-12-30T12:02:33Z"
-  },
-  {
-    "titlu": "Indemnizația pentru copiii aflați în plasament familial va crește la 3.000 de lei",
-    "rezumat": "Autoritățile au decis că indemnizația lunară destinată copiilor din plasament familial va fi majorată până la 3.000 de lei. Măsura urmărește sprijinirea familiilor primitoare și asigurarea unor condiții mai bune pentru copii.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/indemnizatia-pentru-copiii-din-plasament-familial-va-creste-la-3000-de-lei",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b34e58e8fbc7_6b34e435b9c13_20261230-1ES_6116.webp",
     "data": "2026-12-30T12:02:33Z"
   }
 ]
