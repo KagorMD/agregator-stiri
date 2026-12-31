@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Armistițiul de Anul Nou a intrat în vigoare între Ucraina și Rusia",
+    "rezumat": "Acordul privind încetarea focului a devenit valabil și include zona Mării Negre. Măsura face parte din evoluțiile recente de pe front.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/armistitiul-de-anul-nou-dintre-ucraina-si-rusia-a-intrat-in-vigoare-incetarea-focului-include-marea-neagra",
+    "imagine": "https://www.ziarulnational.md/getimages/900x1200x2/large/6b358f9ba5f87_brad-din-ferestre-sparte.webp",
+    "data": "2026-12-31T00:12:25Z"
+  },
+  {
+    "titlu": "Creșterea nivelului mării va face atolii tropicali nesiguri până în 2100",
+    "rezumat": "Cel puțin o treime din terenurile în prezent sigure de pe insulele tropicale joase riscă să fie inundate permanent până la sfârșitul secolului. Fenomenul este generat de schimbările climatice și creșterea apelor oceanice.",
+    "sursa": "Carbon Brief",
+    "regiune": "INT",
+    "link": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
+    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/12/A6T74X.webp",
+    "data": "2026-12-31T00:12:25Z"
+  },
+  {
     "titlu": "Șeful AI de la Microsoft avertizează asupra unui incident major",
     "rezumat": "Mustafa Suleyman anticipează pentru anul viitor progrese medicale majore, dar și un incident grav legat de pierderea controlului asupra inteligenței artificiale. În acest context, el solicită guvernelor și laboratoarelor să acorde prioritate absolută măsurilor de siguranță.",
     "sursa": "News.ro",
@@ -6279,24 +6297,6 @@
     "regiune": "MD",
     "link": "https://www.ziarulnational.md/sesiunea-ordinara-de-toamna-a-parlamentului-se-incheie-la-31-decembrie",
     "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b34e56c9feb2_6b34d74fbe792_parlament.webp",
-    "data": "2026-12-30T11:12:40Z"
-  },
-  {
-    "titlu": "Declarații bizare ale șefilor din tehnologie în 2026",
-    "rezumat": "Liderii marilor corporații tech au atras atenția prin afirmații controversate și planuri neobișnuite. Declorațiile au vizat de la promisiuni de nemurire până la efectele inteligenței artificiale asupra locurilor de muncă.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/cele-mai-bizare-declaratii-ale-sefilor-din-tehnologie-in-2026-de-la-promisiunile-despre-nemurire-si-concedierile-provocate-de-ai-la-problemele-neasteptate-ale-lui-elon-musk",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/03/og-image.jpg",
-    "data": "2026-12-30T11:12:40Z"
-  },
-  {
-    "titlu": "Recomandarea Băncii Centrale Europene privind plățile în numerar",
-    "rezumat": "Banca Centrală Europeană a emis un avertisment privind riscul unor atacuri informatice asupra sistemului bancar. Oamenilor li s-a recomandat să dețină rezerve de numerar pentru perioada sărbătorilor.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/avertismentul-bancii-centrale-europene-inainte-de-revelion-mai-multe-banci-din-europa-suspenda-serviciile-de-mobile-banking.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/30/102404/gettyimages-banca-europeana.jpg?fm=jpg&q=80&fit=crop&crop=1936%2C1088%2C0%2C435&watermark=og&w=1280",
     "data": "2026-12-30T11:12:40Z"
   }
 ]
