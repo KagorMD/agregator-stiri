@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Armstițiu de scurtă durată între Ucraina și Rusia",
+    "rezumat": "Un al doilea armistițiu scurt între Rusia și Ucraina a intrat în vigoare cu ocazia sărbătorilor de Anul Nou. Cele două țări au efectuat, de asemenea, un nou schimb de prizonieri.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange",
+    "imagine": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/31/823f278f-b483-4413-bc65-523d1925ac1f/thumbnail/1200x630/1dcc8907fb232a7570ebf20e34efcecb/ukraine-russia-prisoner-war-swap.jpg",
+    "data": "2026-12-31T10:52:11Z"
+  },
+  {
+    "titlu": "Agent de pază trimis în judecată pentru imagini intime",
+    "rezumat": "Un tânăr de 24 de ani a fost trimis în instanță după ce a publicat imagini intime cu fosta sa iubită pe un canal de Telegram. În urma perchezițiilor, polițiștii au descoperit la domiciliul acestuia și muniții deținute ilegal.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/video-dosarul-car-vertical-un-agent-de-paza-trimis-in-judecata-pentru-publicarea-imaginilor-intime-ale-fostei-iubite",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798713108343-dwgvr5cdd64.png",
+    "data": "2026-12-31T10:52:11Z"
+  },
+  {
+    "titlu": "ANRE a anunțat noile prețuri la carburanți pentru ianuarie",
+    "rezumat": "Agenția Națională pentru Reglementare în Energetică a stabilit prețurile maxime pentru perioada 1-4 ianuarie. Benzina se scumpește ușor, în timp ce motorina înregistrează o ieftinire.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/anre-a-stabilit-preturile-carburantilor-pentru-inceputul-anului-2027-benzina-se-scumpeste",
+    "imagine": "https://realitatea.md/wp-content/uploads/2022/06/benzinarie.jpg",
+    "data": "2026-12-31T10:52:11Z"
+  },
+  {
+    "titlu": "Bilanțul tragic al exploziilor de la fabrica din Serbia",
+    "rezumat": "Numărul persoanelor decedate în urma exploziilor succesive de la uzina Prva Iskra din localitatea Barič a crescut la 21. Deflagrațiile au provocat și peste 1.700 de rniți și pagube materiale majore.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/31/death-toll-from-serbia-munitions-factory-blasts-climbs-to-21-interior-minister-says",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/38/47/1200x675_cmsv2_0a6666ae-ba2d-5341-ab30-10929c38463f-10053847.jpg",
+    "data": "2026-12-31T10:52:11Z"
+  },
+  {
+    "titlu": "Cutremur cu magnitudinea 4,2 produs în estul României",
+    "rezumat": "Un seism cu magnitudinea de 4,2 a avut loc înaintea Anului Nou, având epicentrul în apropierea municipiilor Brăila și Galați. Cutremurul s-a produs la o adâncime redusă, de 15 kilometri.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/cutremur/galati-braila-31-decembrie-2056622",
+    "imagine": "https://s2.ziareromania.ro/?mmid=40f4b56b3be28019f0",
+    "data": "2026-12-31T10:52:11Z"
+  },
+  {
+    "titlu": "Elisaveta Braguța, numită consilier prezidențial",
+    "rezumat": "Președinta Maia Sandu a semnat decretul prin care Elisaveta Braguța a fost numită consilieră pentru comunicare publică. Noua consilieră își va prelua atribuțiile la data de 1 ianuarie 2027.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/bdb4092d239e289a/elisaveta-braguta-numita-consilier-prezidential-pentru-comunicare-publica.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261231121224/1416567f-966d-4cff-b75b-7cd76e2777df.jpg",
+    "data": "2026-12-31T10:52:11Z"
+  },
+  {
+    "titlu": "Bani confiscați în Elveția, transferați la bugetul de stat",
+    "rezumat": "Aproximativ trei milioane de lei provenite din bunuri confiscate de autoritățile elvețiene într-un dosar de spălare a banilor au ajuns în bugetul Republicii Moldova. Este vorba despre o premieră anunțată de Procuratura Anticorupție.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93941/premiera-pentru-r-moldova-trei-milioane-de-lei-din-valoarea-bunurilor-confiscate-in-elvetia-au-ajuns-la-bugetul-de-stat",
+    "imagine": "https://storage.moldova1.md/images/95a9be1e-253b-440f-a848-1a6babcec1b8.jpg",
+    "data": "2026-12-31T10:52:11Z"
+  },
+  {
+    "titlu": "Cercetarea ca hobby, noua tendință în rândul tinerilor",
+    "rezumat": "Generația Z și milenialii adoptă tot mai mult „researchmaxxing-ul” pentru a combate saturația digitală provocată de inteligența artificială. Această tendință presupune transformarea cercetării într-un hobby pentru a-și antrena gândirea critică.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/research-hobby-researchmaxxing-ai-brainrot-2026-12",
+    "imagine": "https://i.insider.com/6b351452616bd8d572a46ea8?width=1200&format=jpeg",
+    "data": "2026-12-31T10:52:11Z"
+  },
+  {
+    "titlu": "Originea și semnificația cuvântului „Revelion”",
+    "rezumat": "Milioane de români sărbătoresc trecerea în noul an în noaptea de 31 decembrie. Puțină lume știe însă că termenul „Revelion” avea inițial o altă semnificație și nu era legat direct de noaptea dintre ani.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/de-ce-numim-revelion-noaptea-dintre-ani-povestea-cuvantului-care-la-origine-nu-avea-legatura-cu-anul-nou-23868023",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8180035-hepta_mediafax_foto-abacapress_hepta-scaled.jpg",
+    "data": "2026-12-31T10:52:11Z"
+  },
+  {
+    "titlu": "Proiecție specială la București pentru cei 20 de ani în UE",
+    "rezumat": "Primăria Capitalei a marcat două decenii de la aderarea României la Uniunea Europeană prin iluminarea în albastru a sediului instituției și a Arcului de Triumf. Monumentele au fost luminate până la a doua zi dimineața.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/proiectie-speciala-pe-arcul-de-triumf-din-bucuresti-pentru-implinirea-a-20-de-ani-de-cand-romania-a-aderat-la-uniunea-europeana-4101325",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjMxJTJGMzE1MDY4Ml8zMTUw/NjgyX0lEMjgwMjU4LUlOUVVBTS1QSE9U/T1MtTUFMSU5BLU5PUk9DRUEuanBnJnc9/MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9OTIx/NzI3N2QwODY0YTA1N2E5MDk3NzRlZmM2MTg4YzY=.thumb.jpg",
+    "data": "2026-12-31T10:52:11Z"
+  },
+  {
+    "titlu": "Seism de magnitudine 4,2 în județul Galați",
+    "rezumat": "Un cutremur moderat a fost înregistrat în ultima zi a anului în zona Moldovei. Seismul s-a produs la o adâncime de 17,4 kilometri și nu a fost urmat de apeluri de urgență.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/cutremur-mediu-in-ultima-zi-a-anului-in-galati-ce-magnitudine-a-avut-seismul.html",
+    "imagine": "https://stirileprotv.ro/img/2026/11/18/140830/cutremur.jpg?fm=jpg&q=80&fit=crop&crop=6720%2C3782%2C0%2C260&watermark=og&w=1280",
+    "data": "2026-12-31T10:52:11Z"
+  },
+  {
+    "titlu": "Peste 300 de kilometri de autostradă, în lucru în România",
+    "rezumat": "CNAIR are în prezent în construcție peste 330 de kilometri de drumuri de mare viteză pe diverse tronsoane. Prioritatea pentru noul an este ca aceste șantiere să își mențină ritmul de lucru și să nu fie sistate.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/cnair-autostrazi-2027_1009585.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/a13_arc.png",
+    "data": "2026-12-31T10:52:11Z"
+  },
+  {
     "titlu": "Atac cibernetic asupra instituțiilor din Franța",
     "rezumat": "Site-ul Adunării Naționale a Franței și cel al alegerilor legislative au fost vizate de un atac informatic. Premierul a anunțat măsuri de securitate suplimentare pentru toate ministerele.",
     "sursa": "Timpul.md",
@@ -6190,113 +6298,5 @@
     "link": "https://www.mediafax.ro/externe/rusia-bombardeaza-masiv-ucraina-in-timp-ce-trump-vorbeste-despre-dorinta-de-pace-a-lui-putin-23867778",
     "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/8180049-hepta_mediafax_foto-abacapress_hepta-scaled.jpg",
     "data": "2026-12-30T16:02:23Z"
-  },
-  {
-    "titlu": "Un pui de zimbru s-a născut la Rezervația Hațeg-Slivuț",
-    "rezumat": "Rezervația Hațeg-Slivuț se bucură de un nou membru: un pui de zimbru pe nume Robin. Acesta este sănătos și se află sub supravegherea atentă a îngrijitorilor Romsilva.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/magazin/stil-de-viata/animale/un-pui-de-zimbru-a-venit-pe-lume-in-rezervatia-hateg-slivut-sanatos-puternic-si-curios-nu-se-dezlipeste-de-mama-sa-4100601",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjMwJTJGMzE1MDE3Nl8zMTUw/MTc2X3ppbWJydS1pY29uLnBuZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPWEyN2E1/ZmZmZmUwY2MxNGQxODA3ZjUwYzQxYWVlOTE1.thumb.jpg",
-    "data": "2026-12-30T16:02:23Z"
-  },
-  {
-    "titlu": "Tribul Lummi dă în judecată guvernul SUA pentru protejarea siturilor sacre",
-    "rezumat": "Națiunea indigenă Lummi a inițiat o acțiune în justiție împotriva autorităților federale americane. Tribul acuză guvernul de neglijență în protejarea siturilor sale sacre din statul Washington.",
-    "sursa": "Știință & Tehnică",
-    "regiune": "RO",
-    "link": "https://stiintasitehnica.com/disputa-dintre-lummi-nation-si-guvernul-american-protejarea-siturilor-sacre",
-    "imagine": "https://stiintasitehnica.com/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion-1152x648-1.jpg",
-    "data": "2026-12-30T16:02:23Z"
-  },
-  {
-    "titlu": "Greșeli de evitat la prima întâlnire, conform experților în etichetă",
-    "rezumat": "Experții avertizează că dominarea conversației sau gesturile intime nepotrivite, precum îmbrățișările cu străini, trebuie evitate. Aceste sfaturi de etichetă sunt esențiale pentru a crea o impresie corectă în interacțiunile sociale.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/mistakes-to-avoid-when-meeting-someone-new-etiquette-expert-tips-2026-12",
-    "imagine": "https://i.insider.com/6b3426a80d57e526fdfcf658?width=1200&format=jpeg",
-    "data": "2026-12-30T16:02:23Z"
-  },
-  {
-    "titlu": "Suspectul atacurilor din București și-a recunoscut faptele în fața procurorilor",
-    "rezumat": "Tânărul de 25 de ani bănuit de implicare în atacurile din Capitală a cooperat cu anchetatorii. Acesta și-a recunoscut faptele în timpul audierilor, conform informațiilor din anchetă.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/noi-detalii-despre-atacurile-din-bucuresti-soferul-de-25-de-ani-ar-fi-virat-spre",
-    "imagine": "https://www.datocms-assets.com/43475/1695362524-masina-politie.png?auto=format&fit=max&w=1200",
-    "data": "2026-12-30T16:02:23Z"
-  },
-  {
-    "titlu": "Cum să optimizezi setările inelului inteligent Oura pentru rezultate optime",
-    "rezumat": "Inelul Oura oferă funcții avansate dincolo de monitorizarea somnului, precum detectarea stărilor de boală sau gestionarea nutriției. Utilizatorii pot activa setări specifice pentru a beneficia la maximum de datele de sănătate colectate.",
-    "sursa": "ZDNET",
-    "regiune": "INT",
-    "link": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features",
-    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/5f043965-d4e3-40e0-9e3c-0596ff218af0.jpg",
-    "data": "2026-12-30T16:02:23Z"
-  },
-  {
-    "titlu": "Restricții de trafic pentru camioane pe Valea Oltului în perioada sărbătorilor",
-    "rezumat": "CNAIR interzice circulația camioanelor de peste 7,5 tone pe DN7, între Pitești și Veștem. Restricțiile sunt valabile timp de șase zile, între 31 decembrie 2026 și 7 ianuarie 2027, pe durata sărbătorilor de iarnă.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/valea-oltului/restrictii-trafic-revelion-boboteaza-sfantul-ioan-2056524",
-    "imagine": "https://s1.ziareromania.ro/?mmid=50b2456b4519090320",
-    "data": "2026-12-30T16:02:23Z"
-  },
-  {
-    "titlu": "Guvernul pregătește renunțarea la monopolul de stat pe piața armamentului",
-    "rezumat": "Companiile private vor putea produce drone, muniție și vehicule militare în Republica Moldova. Autorizațiile vor fi eliberate gratuit pe o perioadă de cinci ani, dar vor necesita avizul Ministerului Apărării și al SIS.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/statul-vrea-sa-renunte-la-monopolul-asupra-armelor-ce-prevede-proiectul-aprobat-de-guvern/33930861.html",
-    "imagine": "https://gdb.rferl.org/8ADEEEB3-690A-4D6B-9CC9-72EBB5072A02.jpg",
-    "data": "2026-12-30T15:52:31Z"
-  },
-  {
-    "titlu": "Bogdan Lobonț a desemnat cel mai valoros portar din SuperLiga",
-    "rezumat": "Fostul internațional român și-a exprimat preferința pentru un goalkeeper din campionatul intern. Acesta l-a remarcat în mod deosebit pentru evoluțiile sale recente.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/liga-1/bogdan-lobont-a-numit-cel-mai-bun-portar-din-superliga-pe-el-in-aleg.html",
-    "imagine": "https://www.sport.ro/img/2026/03/16/190430/bogdan-lobont-wall-05.jpg?fm=jpg&q=80&fit=crop&crop=1250%2C703%2C0%2C104&w=1280",
-    "data": "2026-12-30T15:52:31Z"
-  },
-  {
-    "titlu": "Un instrument bazat pe inteligență artificială poate anticipa riscul de infarct",
-    "rezumat": "Noua tehnologie identifică semnele timpurii ale bolilor cardiovasculare folosind imagini medicale de rutină. Sistemul nu necesită substanțe de contrast sau expunere suplimentară la radiații.",
-    "sursa": "Euronews Business",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/31/02/1200x675_cmsv2_4eab7b41-0422-5044-9dd9-c310b3cf9bd1-10053102.jpg",
-    "data": "2026-12-30T15:52:31Z"
-  },
-  {
-    "titlu": "Schimb nou de prizonieri între Rusia și Ucraina înaintea unui armistițiu",
-    "rezumat": "Rusia și Ucraina au efectuat un nou schimb de prizonieri de război. Între timp, Donald Trump a declarat că a discutat telefonic cu Vladimir Putin și speră la o soluție pașnică.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/russia-ukraine-prisoners-of-war-ceasefire-b3110212.html",
-    "imagine": "https://static.independent.co.uk/2026/12/30/15/2026-12-30T145707Z_834138480_RC2EIPAZYAZJ_RTRMADP_3_UKRAINE-CRISIS-PRISONERS-EXCHANGE.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2026-12-30T15:52:31Z"
-  },
-  {
-    "titlu": "Riscurile utilizării aplicațiilor de inteligență artificială și protecția datelor",
-    "rezumat": "Asistenții virtuali bazați pe inteligență artificială sunt tot mai folosiți în activitățile zilnice. Autoritățile avertizează însă asupra riscurilor la adresa confidențialității datelor personale.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/entertainment/insolit/datele-pe-care-nu-ar-trebui-sa-le-furnizam-aplicatiilor-de-inteligenta-artificiala-cum-ne-putem-proteja-viata-privata-1924403030002026121723102951",
-    "imagine": "https://i0.1616.ro/media/2/2701/33656/23102951/1/datele-pe-care-nu-ar-trebui-sa-le-furnizezi-aplicatiilor-ai.jpg?width=640",
-    "data": "2026-12-30T15:52:31Z"
-  },
-  {
-    "titlu": "Fostul prezentator TV Petru Chicu, condamnat în dosarul de trafic de droguri",
-    "rezumat": "Fostul realizator TV Petru Chicu a primit o condamnare de trei ani de închisoare cu suspendare. Decizia a fost pronunțată de Judecătoria Orhei într-un dosar legat de trafic de cocaină.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/f1c148d92e4ff976/ex-prezentatorul-gusturile-se-discuta-de-la-protv-petru-chicu-si-a-aflat-pedeapsa-in-dosarul-pe-trafic-de-cocaina-ce-sentinta-i-au-dictat-magistratii.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261230171248/29c40d253ce5498f5dbdbe84650e66e36b5f8b87f78c073468633591b87a4228.png",
-    "data": "2026-12-30T15:52:31Z"
   }
 ]
