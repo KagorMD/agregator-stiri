@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Transport public gratuit de Revelion în Chișinău",
+    "rezumat": "Locuitorii și vizitatorii capitalei vor putea circula gratuit cu autobuzele în noaptea de Revelion. Cinci rute speciale vor asigura legătura din Piața Marii Adunări Naționale spre toate sectoarele orașului.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/autobuze-gratuite-in-noaptea-de-revelion-la-chisinau-cinci-rute-speciale-vor-duce-calatorii-spre-sectoarele-capitalei---2775372.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/31/1798698643-7a34388d-5e81-48fa-a8e3-11adc92cff2c.webp",
+    "data": "2026-12-31T06:42:21Z"
+  },
+  {
+    "titlu": "Alternativa gratuită care poate înlocui abonamentele costisitoare",
+    "rezumat": "Platforma Nextcloud oferă o soluție completă pentru stocarea fotografiilor, editarea documentelor și gestionarea fișierelor. Aceasta reduce dependența utilizatorilor de serviciile plătite oferite de giganții tehnologici.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/aplicatia-gratuita-care-poate-inlocui-patru-abonamente-platite-cum-scapi-de-dependenta-de-google-si-microsoft-cu-nextcloud",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/nextcloud20.jpg",
+    "data": "2026-12-31T06:42:21Z"
+  },
+  {
+    "titlu": "SpaceX a folosit în secret inteligența artificială de la Anthropic",
+    "rezumat": "Inginerii companiei lui Elon Musk au utilizat modelele concurente pentru a antrena chatbotul Grok. În urma plângerilor depuse, accesul angajaților la aceste instrumente a fost blocat.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/economic/spacex-a-folosit-in-secret-modelele-ai-ale-rivalei-anthropic-pentru-a-antrena-chatbotul-grok-potrivit-new-york-times-1922403831002026120823103681",
+    "imagine": "https://i0.1616.ro/media/2/2701/33613/23103681/1/grok-xai-elon-musk-afp.jpg?width=640",
+    "data": "2026-12-31T06:42:21Z"
+  },
+  {
+    "titlu": "Explozie puternică la Riad în urma unei alerte aeriene",
+    "rezumat": "O deflagrație a fost auzită în capitala Arabiei Saudite, la scurt timp după ce autoritățile au emis o alertă aeriană. Locuitorii au fost îndemnați să se adăpostească din cauza unei amenințări ostile.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/arabia-saudita-o-explozie-auzita-la-riad-la-scurt-timp-dupa-o-alerta-aeriana-emisa-de-autoritati_1009541.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/ARABIA-SAUDITA-RIAD_riyadh_saudi_arabia_82618800.jpg",
+    "data": "2026-12-31T06:42:21Z"
+  },
+  {
+    "titlu": "Armistițiu de scurtă durată pe frontul din Ucraina",
+    "rezumat": "Rusia și Ucraina au instituit un armistițiu temporar de Anul Nou, care acoperă inclusiv zona Mării Negre. Măsura vine pe fondul unor atacuri intense și al unei situații umanitare dificile.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/ziua-1772-armistitiu-de-anul-nou-inclusiv-in-marea-neagra-zelenski-ii-raspunde-lui-trump-din-kievul-cufundat-in-intuneric-18-morti-intr-un-atac-in-rusia",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/atacuri-Kiev.jpg",
+    "data": "2026-12-31T06:42:21Z"
+  },
+  {
+    "titlu": "Ionuț Radu devine coleg cu o vedetă din Premier League",
+    "rezumat": "Portarul român, legitimat la Celta Vigo din vara anului 2025, va mpărți vestiarul cu un jucător cu o vastă experiență în campionatul englez.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/spania/ce-nebunie-ionut-radu-ajunge-coleg-cu-un-fotbalist-care-a-facut-ravagii-in-premier-league.html",
+    "imagine": "https://www.sport.ro/img/2026/12/31/064037/ionut-radu.jpg?fm=jpg&q=80&fit=crop&crop=4916%2C2766%2C0%2C102&w=1280",
+    "data": "2026-12-31T06:42:21Z"
+  },
+  {
+    "titlu": "Un nou armistițiu de Anul Nou între Ucraina și Rusia",
+    "rezumat": "Cele două țări au marcat intrarea în vigoare a unui nou armistițiu temporar pe întreg teritoriul ucrainean. Încetarea focului include și apele Mării Negre și va fi respectată de ambele tabere.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/ucraina-si-rusia-au-intrat-intr-un-nou-armistitiu-de-anul-nou-cat-va-dura-linistea-pe-front",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/armistitiu.webp",
+    "data": "2026-12-31T06:42:21Z"
+  },
+  {
     "titlu": "Evoluție mixtă a valutei: euro scade, dolarul crește la BNM",
     "rezumat": "Banca Națională a Moldovei a afișat noul curs valutar, înregistrând o scădere a euro și o creștere a dolarului american. Leul moldovenesc s-a apreciat cu 4 bani în fața monedei unice europene și s-a depreciat cu 8 bani în raport cu dolarul.",
     "sursa": "UNIMEDIA",
@@ -6234,69 +6297,6 @@
     "regiune": "RO",
     "link": "https://playtech.ro/2026/internetul-se-pregateste-pentru-o-noua-criza-informatica-asemanatoare-celei-din-anul-2000-de-ce-specialistii-cer-schimbarea-urgenta-a-sistemelor-de-criptare",
     "imagine": "https://playtech.ro/wp-content/uploads/2026/10/inteligenta-artificiala-internet.jpg",
-    "data": "2026-12-30T12:32:33Z"
-  },
-  {
-    "titlu": "Suspecți de furtul unor oglinzi auto de lux, reținuți în Capitală",
-    "rezumat": "Un adolescent de 14 ani și un bărbat de 28 de ani sunt cercetați de poliție. Cei doi au furat oglinzile retrovizoare de la cel puțin 20 de mașini de lux din București.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/doi-suspecti-de-14-si-28-de-ani-ar-fi-furat-oglinzile-de-la-cel-putin-20-de-autoturisme-de-lux-din-bucuresti.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/30/122649/arestat.jpg?fm=jpg&q=80&fit=crop&crop=1600%2C900%2C0%2C0&watermark=og&w=1280",
-    "data": "2026-12-30T12:32:33Z"
-  },
-  {
-    "titlu": "Militarii din Brigada „Fulger” au donat sânge pentru micii bolnavi",
-    "rezumat": "Zeci de angajați ai Brigăzii de Poliție cu Destinație Specială „Fulger” s-au mobilizat pentru o cauză umanitară. Aceștia au donat sânge pentru copiii internați la Institutul Oncologic.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/80-de-angajati-ai-brigazii-fulger-au-donat-sange-pentru-copiii-de-la-institutul-oncologic",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x675x2/large/6b34e75176258_title_card.webp",
-    "data": "2026-12-30T12:32:33Z"
-  },
-  {
-    "titlu": "Bărbat din Capitală, arestat după ce și-a bătut fosta iubită însărcinată",
-    "rezumat": "Un bărbat de 38 de ani a fost reținut în Sectorul 5, fiind acuzat de tâlhărie și tulburarea ordinii publice. El și-a agresat fosta concubină, însărcinată în opt săptămâni, pe o stradă din București.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/eveniment/barbat-de-38-de-ani-propus-pentru-arestare-preventiva-dupa-ce-si-a-agresat-si-jefuit-fosta-concubina-insarcinata-pe-o-strada-din-sectorul-5-al-capitalei-1922402230262026121423102565",
-    "imagine": "https://i0.1616.ro/media/2/2701/33631/23102565/2/catuse-inquam-photos-virgil-simonescu.jpg?width=640",
-    "data": "2026-12-30T12:32:33Z"
-  },
-  {
-    "titlu": "Un fotbalist cu prezențe la trei Cupe Mondiale semnează în Italia",
-    "rezumat": "Un cunoscut fotbalist internațional a acceptat o ofertă din liga a doua italiană. Jucătorul a evoluat anterior la cel mai înalt nivel în Europa.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/italia/singurul-fotbalist-care-a-jucat-la-cupa-mondiala-cu-trei-nationale-diferite-semneaza-cu-echipa-care-il-vrea-pe-razvan-sava.html",
-    "imagine": "https://www.sport.ro/img/2026/12/30/121435/dejan-stankovic-2.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C575%2C0%2C0&w=1280",
-    "data": "2026-12-30T12:32:33Z"
-  },
-  {
-    "titlu": "Bărbat din Bălți, rănit grav la mâini după explozia unei petarde",
-    "rezumat": "Un bărbat în vârstă de 35 de ani a ajuns la spital în urma unui accident cu articole pirotehnice. Acesta a suferit o fractură deschisă la nivelul mâinilor.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/2fda1c6e01c22aa1/un-barbat-de-35-de-ani-a-ajuns-la-spital-in-urma-exploziei-unei-petarde.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20261230131240/e1f29548-be72-470c-8b9b-99f7500fc58e.jpg",
-    "data": "2026-12-30T12:32:33Z"
-  },
-  {
-    "titlu": "Trafic de persoane în Rusia: Un bărbat a primit 18 ani de închisoare",
-    "rezumat": "Șase cetățeni moldoveni, printre care doi minori, au fost exploatați timp de trei luni în regiunea Belgorod. Recrutorul a fost condamnat la 18 ani de detenție pentru faptele comise.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/b16451cbe799083b/sase-moldoveni-printre-care-doi-minori-dusi-la-munca-in-rusia-si-exploatati-timp-de-3-luni-barbatul-care-i-a-racolat-condamnat-la-18-ani-de-inchisoare.html",
-    "imagine": "https://media.unimedia.info/unimedia/2026123014120/2b0b4864efe6335cd865018ad10706160a18aeb2aa39297e8dc766e9ef9008ac.png",
-    "data": "2026-12-30T12:32:33Z"
-  },
-  {
-    "titlu": "Sentință aspru într-un dosar vechi de trafic de ființe umane",
-    "rezumat": "Un bărbat din Călărași a fost condamnat la 18 ani de închisoare de Judecătoria Chișinău. Acesta a fost găsit vinovat de recrutarea și exploatarea prin muncă forțată a șase moldoveni în Rusia.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/munca-fortata-acte-sechestrate-si-salarii-neachitate-un-barbat-din-calarasi-condamnat-la-18-ani",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/mere.jpeg",
     "data": "2026-12-30T12:32:33Z"
   }
 ]
