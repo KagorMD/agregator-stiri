@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Explozie puternică într-un bloc din Hunedoara: Trei persoane spitalizate",
+    "rezumat": "O deflagrație provocată probabil de o acumulări de gaze s-a produs într-un apartament din Hunedoara. Proprietarul a suferit arsuri, iar soția sa și o vecină au fost duse la spital cu atacuri de panică.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/hunedoara/explozie-bloc-trei-persoane-transportate-spital-2056592",
+    "imagine": "https://s1.ziareromania.ro/?mmid=1733156ae15e8002d0",
+    "data": "2026-12-31T08:32:28Z"
+  },
+  {
+    "titlu": "Drumari mobilizați pe traseele din Republica Moldova din cauza poleiului",
+    "rezumat": "Echipele de intervenție au acționat pe aproximativ 20 de drumuri naționale din Republica Moldova pentru combaterea ghețușului. În total, 23 de utilaje speciale au fost mobilizate pentru a asigura siguranța traficului.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/ghetus-si-ceata-pe-drumurile-din-r-moldova-drumarii-au-intervenit-pe-circa-20-de-trasee-nationale",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2026/12/1798705742857-st53hqf0eq.jpeg",
+    "data": "2026-12-31T08:32:28Z"
+  },
+  {
+    "titlu": "Alexandru Rogobete prezintă bilanțul primelor luni la Ministerul Sănătății",
+    "rezumat": "Ministrul Sănătății a prezentat principalele realizări și schimbări aduse în sistemul medical la puțin peste două luni de la revenirea sa la conducerea instituției.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/alexandru-rogobete-prezinta-bilantul-primelor-doua-luni-la-ministerul-sanatatii-ce-schimbari-sustine-ca-a-adus-in-sistemul-medical-21102763",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/rogobete.jpg",
+    "data": "2026-12-31T08:32:28Z"
+  },
+  {
+    "titlu": "Bărbat de 58 de ani, condamnat la 10 ani de închisoare pentru agresiune sexuală",
+    "rezumat": "Un individ a fost trimis după gratii pentru că a agresat sexual o fetiță de 9 ani într-un troleibuz, profitând de aglomerație. Instanța a dispus și plata unor despăgubiri morale de 50.000 de lei.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/3457072be6caa8f5/calatorie-de-cosmar-pentru-o-copila-de-9-ani-fetita-a-fost-agresata-sexual-in-troleibuz-de-un-barbat-de-58-de-ani-individul-trimis-dupa-gratii.html",
+    "imagine": "https://media.unimedia.info/unimedia/20261231091216/1234b66f-3f94-40a1-aef8-fdfcf2ca2347.png",
+    "data": "2026-12-31T08:32:28Z"
+  },
+  {
+    "titlu": "Presiune pe orzul moldovenesc din cauza cerealelor din Ucraina",
+    "rezumat": "Analiștii estimează o scădere a prețurilor la orz în Republica Moldova la începutul anului 2027. De vină sunt stocurile mari, concurența ucraineană și expirarea regimului de licențiere a importurilor.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/cerealele-ucrainene-pun-presiune-pe-orzul-moldovenesc-analistii-internationali-anticipeaza-noi-ieftiniri",
+    "imagine": "https://bani.md/wp-content/uploads/2024/02/orz-1.jpg",
+    "data": "2026-12-31T08:32:28Z"
+  },
+  {
+    "titlu": "Copil și tânăr răniți de petarde în județul Neamț",
+    "rezumat": "Un minor de 11 ani și un tânăr de 20 de ani au fost rniți grav de articole pirotehnice înainte de Revelion. Copilul a fost transportat la Spitalul de Urgență din Iași cu traumatisme la mână.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/un-copil-si-un-tanar-raniti-de-articole-pirotehnice-inainte-de-revelion-apelul-politistilor-catre-parinti.html",
+    "imagine": "https://stirileprotv.ro/img/2020/12/23/220000/62165760.jpg?fm=jpg&q=80&fit=crop&crop=1397%2C787%2C0%2C29&watermark=og&w=1280",
+    "data": "2026-12-31T08:32:28Z"
+  },
+  {
+    "titlu": "Apel la prudență: Instalațiile luminoase pot provoca incendii",
+    "rezumat": "Autoritățile avertizează că instalațiile de Crăciun necorespunzătoare sau cu defecțiuni reprezintă un pericol major de incendiu în locuințe. Se recomandă evitarea cablurilor deteriorate și a conexiunilor improvizate.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93910/cu-25-mai-multe-apeluri-la-112-de-sarbatori-autoritatile-suplimenteaza-numarul-operatorilor",
+    "imagine": "https://storage.moldova1.md/images/df3120f8-d400-444e-9f5e-1e243920fa81.jpg",
+    "data": "2026-12-31T08:32:28Z"
+  },
+  {
+    "titlu": "Sorin Grindeanu anunță creșterea salariului minim din iulie",
+    "rezumat": "Liderul PSD a transmis un mesaj de sfârșit de an referitor la provocările recente și perspectivele economice. Acesta a reconfirmat majorarea salariului minim începând cu luna iulie.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/politic/sorin-grindeanu-mesaj-la-sfarsit-de-an-din-iulie-urmeaza-sa-se-majoreze-salariul-minim-23867999",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/08/8144164-mediafax_foto-alexandru_nechez-1-scaled.jpg",
+    "data": "2026-12-31T08:32:28Z"
+  },
+  {
+    "titlu": "Importuri record de carburanți în Transnistria înainte de modificările fiscale",
+    "rezumat": "Compania Șerif a accelerat importurile de motorină în regiunea transnistreană în luna decembrie, depășind volumele cumulate din primele opt luni. Măsura vine înaintea eliminării scutirilor fiscale programate pentru 1 ianuarie 2027.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/serif-face-stocuri-record-de-carburanti-in-transnistria-inainte-de-eliminarea-scutirilor-fiscale",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/03/cover-carburanti.jpg",
+    "data": "2026-12-31T08:32:28Z"
+  },
+  {
+    "titlu": "Metode sigure pentru curățarea aplicațiilor inutile din Windows 11",
+    "rezumat": "Utilizatorii de Windows 11 pot elimina programele preinstalate nedorite folosind instrumentele native oferite de Microsoft. Aceste opțiuni exclud necesitatea instalării unor aplicații terțe nesigure.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2026/cum-scapi-de-aplicatiile-inutile-din-windows-11-fara-sa-instalezi-programe-dubioase-instrumentele-microsoft-care-iti-pot-face-ordine-in-calculator",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/07/windows-11-linux.jpg",
+    "data": "2026-12-31T08:32:28Z"
+  },
+  {
     "titlu": "Deputatul USR Ciprian Rigman cere demisia șefului ISJ Cluj",
     "rezumat": "Deputatul Ciprian Rigman critică dur declarațiile șefului ISJ Cluj, Adrian Magdaș, privind salarizarea diferențiată a profesorilor. Parlamentarul susține că un astfel de punct de vedere este inacceptabil și cere demisia de onoare a oficialului.",
     "sursa": "Edupedu",
@@ -6208,95 +6298,5 @@
     "link": "https://adevarul.ro/stiri-interne/sanatate/noi-optiuni-de-tratament-pentru-bolnavii-de-2582828.html",
     "imagine": "https://cdn.adh.reperio.news/image-b/b1906dad-ae89-4435-9b13-fa9f67dc36ea/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
     "data": "2026-12-30T14:02:07Z"
-  },
-  {
-    "titlu": "Donald Trump susţine că Vladimir Putin vrea încheierea războiului din Ucraina",
-    "rezumat": "Președintele american Donald Trump a declarat că a avut o nouă convorbire telefonică cu omologul său rus, Vladimir Putin. În urma discuției, liderul de la Casa Albă consideră că Rusia dorește oprirea conflictului din Ucraina.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/international/trump-dupa-o-noua-discutie-cu-putin-vrea-sa-incheie-razboiul---2775335.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/30/1798639225-2e460431-bb9a-4d88-9484-d0c97face979.webp",
-    "data": "2026-12-30T14:02:07Z"
-  },
-  {
-    "titlu": "Dezvăluiri despre posibile discuții privind o acțiune militară în Cuba",
-    "rezumat": "Rapoarte recente arată că Donald Trump a fost informat în 2025 despre posibile livrări de drone din Iran către Cuba, bazate pe date ale serviciilor secrete israeliene. Informațiile au generat discuții preliminare la Casa Albă, deşi agențiile americane nu au putut confirma oficial aceste transporturi.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/a961be20a822faac/secretele-care-au-precedat-atacul-sua-asupra-cubei-dezvaluiri-despre-rolul-israelului-si-temerile-privind-mar-a-lago.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261230151256/0fc1ed683b9fcb7e3a0a9d55f0033ac1913288edc143e497489d09b5fd9d3d46.jpg",
-    "data": "2026-12-30T14:02:07Z"
-  },
-  {
-    "titlu": "China ar putea adopta măsuri prudente ca răspuns la sancțiunile SUA",
-    "rezumat": "Beijingul intenționează să implementeze contramăsuri limitate inițial, păstrând opțiuni mai dure pentru viitor. Noile reglementări americane privind semiconductorii lasă loc Chinei să-și calibreze reacția pas cu pas.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/chip-stock.jpg",
-    "data": "2026-12-30T14:02:07Z"
-  },
-  {
-    "titlu": "Cât costa organizarea unei nunți în Moldova lui Ștefan cel Mare",
-    "rezumat": "O incursiune în trecut arată cum se desfășurau și cât costau nunțile în perioada medievală a Moldovei. Pe atunci, zestrea unei mirese putea atinge valoarea unui sat întreg.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/p-cat-costa-o-nunta-in-vremea-lui-stefan-cel-mare-si-cine-platea-toata-distractia-cand-zestrea-miresei-putea-valora-cat-un-sat-intreg-21102393",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/whatsapp-image-2026-12-30-at-15-44-58.jpeg",
-    "data": "2026-12-30T14:02:07Z"
-  },
-  {
-    "titlu": "Sonos lansează un asistent vocal îmbunătățit cu funcții de DJ",
-    "rezumat": "Noua versiune Sonos Voice Control aduce îmbunătățiri notabile și funcționează ca un DJ personal pentru utilizatori. Deși nu înlocuiește Alexa, noul sistem oferă o experiență audio actualizată, dar cu anumite limitări.",
-    "sursa": "ZDNET",
-    "regiune": "INT",
-    "link": "https://www.zdnet.com/home-and-office/sonos-27-voice-review",
-    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/sonosplay-5_b38472.jpg",
-    "data": "2026-12-30T14:02:07Z"
-  },
-  {
-    "titlu": "Paradoxul pieței muncii: mulți șomeri, dar și deficit de personal",
-    "rezumat": "Republica Moldova se confruntă cu un deficit de personal în timp ce 43% din populație nu lucrează și nici nu își caută un loc de muncă. Pentru a acoperi lipsa de angajați, companiile au adus deja aproximativ 6.000 de lucrători străini cu acte legale.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93868/paradoxul-pietei-muncii-din-r-moldova-43-dintre-moldoveni-nu-lucreaza-iar-companiile-recruteaza-muncitori-straini",
-    "imagine": "https://storage.moldova1.md/images/d1aa24f7-c166-4485-8f29-6c4b98c96f59.jpg",
-    "data": "2026-12-30T14:02:07Z"
-  },
-  {
-    "titlu": "Bilanțul extern al președintelui Nicușor Dan pe anul 2026",
-    "rezumat": "Președintele Nicușor Dan a efectuat peste 30 de deplasări externe în decursul anului 2026. Activitatea sa diplomatică s-a concentrat pe securitatea regională la Marea Neagră și gestionarea consecințelor războiului din Ucraina.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/politic/nicusor-dan-isi-prezinta-bilantul-de-politica-externa-pe-2026-peste-30-de-deplasari-in-strainatate-intr-un-singur-an-23867722",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/8170377-mediafax_foto-alexandru_dobre-scaled-e1796986142587.jpg",
-    "data": "2026-12-30T14:02:07Z"
-  },
-  {
-    "titlu": "Spitalul Judeţean Târgu Jiu reduce programul de vizite din cauza virozelor",
-    "rezumat": "Spitalul Judeţean de Urgenţă Târgu Jiu a decis scurtarea programului de vizite din cauza creșterii numărului de infecții respiratorii. Începând de joi, aparținătorii pot petrece maximum zece minute alături de pacienți.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/spitalul-judetean-de-urgenta-targu-jiu-reduce-programul-de-vizite-incepand-de-joi-in-contextul-cresterii-numarului-de-infectii-respiratorii-durata-vizitelor-cel-mult-10-minute-1922405630512026121523102885",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23102885/1/sju-tg-jiu.jpg?width=640",
-    "data": "2026-12-30T14:02:07Z"
-  },
-  {
-    "titlu": "Evaluarea noului ecran color E Ink lansat de SwitchBot",
-    "rezumat": "Dispozitivul AI Art Frame 2 de la SwitchBot oferă un ecran color E Ink interesant și funcții bazate pe inteligență artificială. Cu toate acestea, aplicația dificil de utilizat și lipsa unei lumini frontale fac ca versiunile mai mari să fie greu de recomandat.",
-    "sursa": "The Verge",
-    "regiune": "INT",
-    "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-    "imagine": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "data": "2026-12-30T14:02:07Z"
-  },
-  {
-    "titlu": "Microbuze noi pentru școlile cu predare în română din stânga Nistrului",
-    "rezumat": "Liceele „Lucian Blaga” din Tiraspol și „Evrika” din Rîbnița au intrat în posesia unor microbuze școlare noi. Vehiculele vor asigura transportul zilnic al elevilor care fac naveta din localități îndepărtate.",
-    "sursa": "Radio Europa Liberă",
-    "regiune": "MD",
-    "link": "https://moldova.europalibera.org/a/doua-microbuze-noi-pentru-scolile-cu-predare-in-limba-romana-din-tiraspol-si-ribnita/33930786.html",
-    "imagine": "https://gdb.rferl.org/0F62F2C1-3AA5-4D0A-A327-EF9F71EA116C.jpg",
-    "data": "2026-12-30T13:52:31Z"
   }
 ]
