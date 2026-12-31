@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Planeta întâmpină noul an cu spectacole grandioase de artificii",
+    "rezumat": "Trecerea în anul 2027 a fost marcată prin focuri de artificii și festivități în întreaga lume. Insulele din Pacific au dat startul sărbătorilor, fiind urmate de Noua Zeelandă, Australia și marile metropole ale planetei.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93966/lumea-intampina-anul-2027-de-la-primele-artificii-din-pacific-pana-la-sarbatorile-din-marile-capitale",
+    "imagine": "https://storage.moldova1.md/images/fe53b328-9291-4499-9e89-4485034de179.jpg",
+    "data": "2026-12-31T18:12:12Z"
+  },
+  {
+    "titlu": "România devine un jucător cheie pe piața gazelor",
+    "rezumat": "Presa din Ungaria notează că România a depășit Olanda la producția de gaze naturale și va juca un rol important în regiune. Budapesta își pune mari speranțe în exploatarea din perimetrul Neptun Deep, programată să înceapă în 2027.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/economic/exista-un-loc-unde-gazul-curge-din-plin-iar-o-tara-poate-sta-deja-linistita-presa-maghiara-despre-romania-23868121",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/gaze-scaled.jpg",
+    "data": "2026-12-31T18:12:12Z"
+  },
+  {
+    "titlu": "Mesajul de Anul Nou al liderului de la Kremlin",
+    "rezumat": "Presa aduce în atenție mesajul transmis de Vladimir Putin la trecerea dintre ani. Acesta a subliniat încrederea în victorie, fără a face însă nicio referire la posibile perspective de pace.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/putin-isi-exprima-increderea-in-victoria-rusiei-in-mesajul-de-anul-nou-fara-referiri-la-pace-anul-2027-dedicat-omului-muncii",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x740x2/large/6b368cbdae7e3_putin-conferinta-presa-kremlin.webp",
+    "data": "2026-12-31T18:12:12Z"
+  },
+  {
+    "titlu": "Confruntări violente la tradiționala bătaie cu mascați de la Ruginoasa",
+    "rezumat": "Tradiționala dispută de Anul Nou dintre cetele de mascați din comuna Ruginoasa a degenerat în altercații. Forțele de ordine au fost nevoite să intervină cu gaze lacrimogene pentru a separa taberele rivale.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/traditia-mascatilor-de-la-ruginoasa-cu-gaze-lacrimogene-si-altercatii-jandarmii-a",
+    "imagine": "https://www.datocms-assets.com/43475/1798729240-ruginoasa.png?auto=format&fit=max&w=1200",
+    "data": "2026-12-31T18:12:12Z"
+  },
+  {
+    "titlu": "New York introduce o lege dură pentru reglementarea inteligenței artificiale",
+    "rezumat": "Noua legislație privind siguranța AI a intrat în vigoare la New York, impunând amenzi de până la 3 milioane de dolari pentru abateri repetate. Actul normativ scurtează termenele de raportare a incidentelor și include un centru dedicat testării.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2296404467.jpg",
+    "data": "2026-12-31T18:12:12Z"
+  },
+  {
+    "titlu": "Superstiții de Revelion: Ce trebuie să porți pentru a atrage banii",
+    "rezumat": "Obiceiurile de la miezul nopții, cum ar fi purtatul unei piese vestimentare roșii, consumul a 12 boabe de struguri sau păstrarea unei bancnote în portofel, rămân populare. Deși sunt doar superstiții, ele fac parte din tradițiile nelipsite ale nopții dintre ani.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/superstitii-de-revelion-ce-trebuie-sa-ai-asupra-ta-la-miezul-noptii-pentru-a-atrage-norocul-si-banii-in-2027",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/superstitii-revelion-1.webp",
+    "data": "2026-12-31T18:12:12Z"
+  },
+  {
+    "titlu": "Apelul la unitate lansat de Volodimir Zelenski de Anul Nou",
+    "rezumat": "Președintele ucrainean le-a transmis cetățenilor un mesaj de încurajare la începutul noului an. El a adus un omagiu celor care mențin viața în mișcare în plin război și a îndemnat la solidaritate.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/care-este-cel-mai-frumos-mesaj-de-felicitare-pentru-zelenski-ce-le-a-spus-ucrainenilor-de-anul-nou-4101725",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjMxJTJGMzE1MTE2M18zMTUx/MTYzX3plbGVuc2tpLXNpLXNvdGlhLmpw/ZyZ3PTEyMDAmaD02MzAmemM9MSZoYXNo/PWE4MmI3MmQyNjg5YzJkYTY3NWMxMmU0ZTcxNjIyODFi.thumb.jpg",
+    "data": "2026-12-31T18:12:12Z"
+  },
+  {
+    "titlu": "A murit Gene Yoon, omul care a transformat Fila în brand global",
+    "rezumat": "Antreprenorul care a preluat controlul mărcii italiene de echipament sportiv Fila și a transformat-o într-un gigant internațional s-a stins din viață în Coreea de Sud la vârsta de 81 de ani. El a menținut mereu legături strânse cu orașul italian Biella, unde a luat naștere brandul.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2026/12/31/fila-entrepreneur-gene-yoon-who-made-the-brand-global-dies-in-seoul",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/42/50/1200x675_cmsv2_1dffba30-5900-5c63-be87-327f63fb5857-10054250.jpg",
+    "data": "2026-12-31T18:12:12Z"
+  },
+  {
+    "titlu": "Vânturile cosmice explică misterul galaxiilor luminoase descoperite de James Webb",
+    "rezumat": "Radiațiile ultraviolete intense emise de stelele tinere ar putea elucida modul în care telescopul James Webb a identificat galaxii extrem de strălucitoare în universul timpuriu. Fenomenul generează vânturi puternice care îndepărtează gazul și praful, scormonind la lumină aștri altfel ascunși.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261214215238.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/gas-clearing-from-star-forming-region-in-early-universe.webp",
+    "data": "2026-12-31T18:12:12Z"
+  },
+  {
+    "titlu": "Bunici din New Jersey își amână pensia pentru a-și crește nepoții",
+    "rezumat": "Mai mulți bunici au povestit despre decizia de a renunța la liniștea pensionării pentru a prelua creșterea nepoților. Aceștia se confruntă cu traumele copiilor și apelează la programe de sprijin specializate pentru a face față situației.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/grandparents-raising-grandchildren-retirement-financial-hardship-motherhood-kinship-care-2026-12",
+    "imagine": "https://i.insider.com/6b3693140d57e526fdfcfc2b?width=1200&format=jpeg",
+    "data": "2026-12-31T18:12:12Z"
+  },
+  {
+    "titlu": "Sfert de secol de la momentul în care românii au călătorit fără vize",
+    "rezumat": "Se împlinesc 25 de ani de când România a făcut un pas decisiv spre integrarea europeană prin eliminarea vizelor pentru Spațiul Schengen. Evenimentul a fost marcat atunci cu entuziasm de milioane de români.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/video-primii-romani-care-au-iesit-din-tara-dupa-ridicarea-vizelor-in-urma-cu-25-de-ani.html",
+    "imagine": "https://stirileprotv.ro/img/2026/12/31/164831/protevelion-2002.png?fm=jpg&q=80&fit=crop&crop=1577%2C887%2C0%2C0&watermark=og&w=1280",
+    "data": "2026-12-31T18:12:12Z"
+  },
+  {
+    "titlu": "Antrenorul Daniel Farke și-a prelungit contractul cu Leeds United",
+    "rezumat": "Gruparea engleză Leeds United, clasată pe locul al cincilea în Premier League, și-a asigurat serviciile tehnicianului Daniel Farke. Acesta a semnat prelungirea înțelegerii valabilă până în anul 2029.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/premier-league-antrenorul-daniel-farke-si-a-prelungit-contractul-cu-leeds-united-1922401731002026121923106366",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23106366/1/daniel-farke.jpg?width=640",
+    "data": "2026-12-31T18:12:12Z"
+  },
+  {
     "titlu": "Bilanț sumbru pentru educație la final de 2026",
     "rezumat": "Ministrul Educației, Sorin Costreie, încheie anul cu un mesaj critic privind situația din învățământ. El atrage atenția asupra problemelor cronice precum abandonul școlar și inegalitățile sociale.",
     "sursa": "Gândul",
@@ -6190,113 +6298,5 @@
     "link": "https://moldova1.md/p/93913/accidentul-rutier-din-judetul-suceava-cei-doi-pasageri-raniti-si-transportati-la-spital-sunt-cetateni-ai-republicii-moldova",
     "imagine": "https://storage.moldova1.md/images/6febc6ae-511b-497f-b8fc-3e6cbfaac632.jpg",
     "data": "2026-12-31T06:52:09Z"
-  },
-  {
-    "titlu": "Cercetătorii au transformat celulele unui pește de acvariu în lasere",
-    "rezumat": "Oamenii de știință au descoperit că celulele care dau strălucire peștilor tetra neon pot emite lumină laser. Metoda implică tratarea pielii acestora cu un colorant fluorescent.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/cercetatorii-au-transformat-celulele-unui-peste-de-acvariu-in-lasere-cum-au-obtinut-lumina-colorata-din-pielea-tetra-neon",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/Cercetatorii-au-transformat-celulele-unui-peste-de-acvariu-in-lasere.jpg",
-    "data": "2026-12-31T06:52:09Z"
-  },
-  {
-    "titlu": "Comemorarea tragică a incendiului de la un bar din Elveția",
-    "rezumat": "Supraviețuitorii se pregătesc pentru prima aniversare a tragediei de la localul Le Constellation din Crans-Montana. Incendiul a izbucnit în noaptea de Anul Nou 2026, afectând în special tineri și adolescenți.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/31/survivors-and-bereaved-brace-for-first-anniversary-of-swiss-bar-fire-that-killed-41",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/35/40/1200x675_cmsv2_7fb5e007-e457-5de3-86d9-dae6dea45eed-10053540.jpg",
-    "data": "2026-12-31T06:52:09Z"
-  },
-  {
-    "titlu": "Astrologii dezvăluie previziunile pentru ultima zi din anul 2026",
-    "rezumat": "Ziua de 31 decembrie aduce o combinație de pragmatism, armonie și emoții puternice. Este momentul ideal pentru a încheia vechile socoteli și a întâmpina noul an alături de cei dragi.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/ultima-zi-din-2026-aduce-emotii-intense-dorinta-de-impacare-si-planuri-pentru-viitor-ce-ne-rezerva-astrele",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/6c25b285-6a49-4167-b4f8-61e9e504bb7c.png",
-    "data": "2026-12-31T06:52:09Z"
-  },
-  {
-    "titlu": "Transport public gratuit de Revelion în Chișinău",
-    "rezumat": "Locuitorii și vizitatorii capitalei vor putea circula gratuit cu autobuzele în noaptea de Revelion. Cinci rute speciale vor asigura legătura din Piața Marii Adunări Naționale spre toate sectoarele orașului.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/autobuze-gratuite-in-noaptea-de-revelion-la-chisinau-cinci-rute-speciale-vor-duce-calatorii-spre-sectoarele-capitalei---2775372.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/31/1798698643-7a34388d-5e81-48fa-a8e3-11adc92cff2c.webp",
-    "data": "2026-12-31T06:42:21Z"
-  },
-  {
-    "titlu": "Alternativa gratuită care poate înlocui abonamentele costisitoare",
-    "rezumat": "Platforma Nextcloud oferă o soluție completă pentru stocarea fotografiilor, editarea documentelor și gestionarea fișierelor. Aceasta reduce dependența utilizatorilor de serviciile plătite oferite de giganții tehnologici.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/aplicatia-gratuita-care-poate-inlocui-patru-abonamente-platite-cum-scapi-de-dependenta-de-google-si-microsoft-cu-nextcloud",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/nextcloud20.jpg",
-    "data": "2026-12-31T06:42:21Z"
-  },
-  {
-    "titlu": "SpaceX a folosit în secret inteligența artificială de la Anthropic",
-    "rezumat": "Inginerii companiei lui Elon Musk au utilizat modelele concurente pentru a antrena chatbotul Grok. În urma plângerilor depuse, accesul angajaților la aceste instrumente a fost blocat.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/spacex-a-folosit-in-secret-modelele-ai-ale-rivalei-anthropic-pentru-a-antrena-chatbotul-grok-potrivit-new-york-times-1922403831002026120823103681",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23103681/1/grok-xai-elon-musk-afp.jpg?width=640",
-    "data": "2026-12-31T06:42:21Z"
-  },
-  {
-    "titlu": "Explozie puternică la Riad în urma unei alerte aeriene",
-    "rezumat": "O deflagrație a fost auzită în capitala Arabiei Saudite, la scurt timp după ce autoritățile au emis o alertă aeriană. Locuitorii au fost îndemnați să se adăpostească din cauza unei amenințări ostile.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/arabia-saudita-o-explozie-auzita-la-riad-la-scurt-timp-dupa-o-alerta-aeriana-emisa-de-autoritati_1009541.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/ARABIA-SAUDITA-RIAD_riyadh_saudi_arabia_82618800.jpg",
-    "data": "2026-12-31T06:42:21Z"
-  },
-  {
-    "titlu": "Armistițiu de scurtă durată pe frontul din Ucraina",
-    "rezumat": "Rusia și Ucraina au instituit un armistițiu temporar de Anul Nou, care acoperă inclusiv zona Mării Negre. Măsura vine pe fondul unor atacuri intense și al unei situații umanitare dificile.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/eveniment/ziua-1772-armistitiu-de-anul-nou-inclusiv-in-marea-neagra-zelenski-ii-raspunde-lui-trump-din-kievul-cufundat-in-intuneric-18-morti-intr-un-atac-in-rusia",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/12/atacuri-Kiev.jpg",
-    "data": "2026-12-31T06:42:21Z"
-  },
-  {
-    "titlu": "Ionuț Radu devine coleg cu o vedetă din Premier League",
-    "rezumat": "Portarul român, legitimat la Celta Vigo din vara anului 2025, va mpărți vestiarul cu un jucător cu o vastă experiență în campionatul englez.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/spania/ce-nebunie-ionut-radu-ajunge-coleg-cu-un-fotbalist-care-a-facut-ravagii-in-premier-league.html",
-    "imagine": "https://www.sport.ro/img/2026/12/31/064037/ionut-radu.jpg?fm=jpg&q=80&fit=crop&crop=4916%2C2766%2C0%2C102&w=1280",
-    "data": "2026-12-31T06:42:21Z"
-  },
-  {
-    "titlu": "Un nou armistițiu de Anul Nou între Ucraina și Rusia",
-    "rezumat": "Cele două țări au marcat intrarea în vigoare a unui nou armistițiu temporar pe întreg teritoriul ucrainean. Încetarea focului include și apele Mării Negre și va fi respectată de ambele tabere.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/ucraina-si-rusia-au-intrat-intr-un-nou-armistitiu-de-anul-nou-cat-va-dura-linistea-pe-front",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/armistitiu.webp",
-    "data": "2026-12-31T06:42:21Z"
-  },
-  {
-    "titlu": "Evoluție mixtă a valutei: euro scade, dolarul crește la BNM",
-    "rezumat": "Banca Națională a Moldovei a afișat noul curs valutar, înregistrând o scădere a euro și o creștere a dolarului american. Leul moldovenesc s-a apreciat cu 4 bani în fața monedei unice europene și s-a depreciat cu 8 bani în raport cu dolarul.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/c8550d26234ba878/euro-scade-in-timp-ce-dolarul-creste-cursul-valutar-afisat-de-bnm-pentru-astazi.html",
-    "imagine": "https://media.unimedia.info/unimedia/2023072500074/5b591a23394da2581c58ffc9c80d26c23fe2f792a298c7dc7b95ae2deb870900.jpg",
-    "data": "2026-12-31T06:32:13Z"
-  },
-  {
-    "titlu": "Tratament oncologic în premieră la Institutul Oncologic din Chișinău",
-    "rezumat": "Pacienții oncologici din Republica Moldova beneficiază în premieră de o radioterapie mult mai țintită. Noua metodă reduce durata tratamentului de la șapte la șase săptămâni prin concentrarea unei doze mai mari de radiații direct asupra tumorii.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93912/premiera-la-institutul-oncologic-tratament-de-radioterapie-mai-tintit-cu-durata-redusa-de-la-sapte-la-sase-saptamani",
-    "imagine": "https://storage.moldova1.md/images/2727ab5f-a620-49a0-a6f3-c95429fc8250.jpg",
-    "data": "2026-12-31T06:32:13Z"
   }
 ]
