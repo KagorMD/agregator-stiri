@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Cod galben de ceață emis pentru întreg teritoriul R. Moldova",
+    "rezumat": "Meteorologii au emis o avertizare de cod galben de ceață pentru Republica Moldova. Vizibilitatea va scădea semnificativ în intervalul menționat.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2027/01/01/alerta-meteo-cod-galben-de-ceata-in-moldova-perioada-vizata/315497",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F03%2F06%2F38a0568a-f087-43b1-a678-db45e6dc35bd_meteocea2.webp&width=1200&height=630",
+    "data": "2027-01-01T11:52:37Z"
+  },
+  {
+    "titlu": "Grecia interzice accesulminorilor sub 15 ani pe rețelele sociale",
+    "rezumat": "Grecia a devenit prima țară din Uniunea Europeană care impune o limită națională de vârstă pentru utilizarea platformelor de social media. Măsura a intrat oficial în vigoare.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/27b68ff8281518c3/grecia-a-devenit-prima-tara-din-uniunea-europeana-care-a-interzis-accesul-copiilor-sub-15-ani-pe-retelele-de-socializare.html",
+    "imagine": "https://media.unimedia.info/unimedia/2024071110078/ede37bec11bc2f1a7f1906de8bad76f37fa78e0d87baaa612ef4b9bd835f6b0b.jpg",
+    "data": "2027-01-01T11:52:37Z"
+  },
+  {
+    "titlu": "Bilanțul de Revelion: Scădere de 38% a accidentelor rutiere grave",
+    "rezumat": "Peste 25.000 de angajați MAI au fost la datorie în noaptea dintre ani, gestionând peste 4.400 de intervenții. Zeci de persoane au fost rănite din cauza petardelor și artificiilor.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/accidentele-rutiere-grave-au-scazut-cu-38-de-revelion-peste-4-400-de-interventii-ale-autoritatilor-in-noaptea-dintre-ani-43-de-persoane-au-fost-ranite-de-petarde-si-artificii-21103384",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2027/01/7748229-mediafax-foto-remus-badea-1-1024x684-1.webp",
+    "data": "2027-01-01T11:52:37Z"
+  },
+  {
+    "titlu": "Dolarul american, moneda dominantă pe plan global în 2026",
+    "rezumat": "Majorările ratei dobânzii de către Fed, tensiunile geopolitice și boom-ul inteligenței artificiale au propulsat dolarul în fruntea clasamentului valutar internațional. Acesta a depășit majoritatea monedelor din grupul G10.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/us-dollar-rally-2026-fed-rate-hikes-ai-iran-war-2027-1",
+    "imagine": "https://i.insider.com/6b366d393b3f4da2086594c5?width=1200&format=jpeg",
+    "data": "2027-01-01T11:52:37Z"
+  },
+  {
+    "titlu": "Marea Britanie interzice vânzarea de țigări pentru tinerii sub 18 ani",
+    "rezumat": "O nouă lege privind interzicerea pe viață a fumatului pentru generațiile tinere a intrat în vigoare în Marea Britanie. Statisticile arată că regatul număra aproximativ 4,9 milioane de fumători adulți.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/48/83/1200x675_cmsv2_d2aeb3e8-a596-5e23-b315-10fb1fe4334b-10054883.jpg",
+    "data": "2027-01-01T11:52:37Z"
+  },
+  {
+    "titlu": "Liga Profesionistă de Fotbal a stabilit programul pentru SuperLigă",
+    "rezumat": "LPF a anunțat oficial programul meciurilor pentru etapa a 21-a. Printre partidele programate se numără și duelul mult așteptat dintre FCSB și CFR Cluj.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/lpf-a-decis-cand-se-reia-superliga-si-cand-se-joaca-fcsb-cfr-cluj.html",
+    "imagine": "https://www.sport.ro/img/2025/11/11/093658/imago1044485270.jpg?fm=jpg&q=80&fit=crop&crop=5568%2C3132%2C0%2C464&w=1280",
+    "data": "2027-01-01T11:52:37Z"
+  },
+  {
+    "titlu": "Noapte aglomerată de Revelion: Peste 900 de apeluri la poliție",
+    "rezumat": "Oamenii legii au intervenit la aproape 930 de solicitări în noaptea dintre ani. Cele mai multe sesizări au vizat acte de violență în familie și tulburarea ordinii publice.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/peste-900-de-apeluri-la-politie-in-noaptea-de-revelion-un-omor-155-de-accidente-rutiere-si-zeci-de-cazuri-de-violenta---2775449.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2027/01/01/1798804151-ca1c2bc8-9b04-432c-80ac-2d2c206c72c7.webp",
+    "data": "2027-01-01T11:52:37Z"
+  },
+  {
+    "titlu": "Experiment AI: Transformarea unui joc vechi de 40 de ani în 3D",
+    "rezumat": "Mai multe instrumente bazate pe inteligență artificială au fost puse la încercare pentru a recrea un joc clasic în format tridimensional. Experimentul a scos în evidență diferențele de performanță dintre acestea.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2027/claude-code-google-antigravity-si-chatgpt-codex-provocate-sa-transforme-un-joc-video-vechi-de-40-de-ani-intr-unul-3d-cine-a-castigat-experimentul",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/07/claude-ai.jpg",
+    "data": "2027-01-01T11:52:37Z"
+  },
+  {
+    "titlu": "Avertizare meteo: Vizibilitate redusă sub 200 de metri din cauza cetății",
+    "rezumat": "Serviciul Hidrometeorologic de Stat a instituit cod galben de ceață pentru toată țara. Avertizarea este valabilă de pe 1 ianuarie, ora 20:00, până în dimineața zilei următoare.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/cod-galben-de-ceata-in-r-moldova-vizibilitatea-va-scadea-sub-200-de-metri",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2027/01/1798803995974-8njsxu8raba.jpg",
+    "data": "2027-01-01T11:52:37Z"
+  },
+  {
     "titlu": "Val de scumpiri la început de an pentru români",
     "rezumat": "Noul an aduce cheltuieli mai mari pentru cetățeni. Șoferii plătesc prețuri mai ridicate pentru motorină și rovinietă, iar facturile la energie au crescut.",
     "sursa": "Observator News",
@@ -6217,86 +6298,5 @@
     "link": "https://www.euronews.ro/articole/anul-nou-2027-in-lume-ce-tari-au-intrat-in-noul-an",
     "imagine": "https://www.datocms-assets.com/43475/1798726942-australua.jpg?auto=format&fit=max&w=1200",
     "data": "2026-12-31T14:32:32Z"
-  },
-  {
-    "titlu": "Tradiții de Anul Nou: Urături și semănături pentru gospodării",
-    "rezumat": "În ajunul Anului Nou, gospodăriile din Moldova sunt colindate cu urături tradiționale. În prima zi a anului, oamenii merg cu semănatul pentru a aduce prosperitate familiilor-gazdă.",
-    "sursa": "Diez.md",
-    "regiune": "MD",
-    "link": "https://diez.md/2026/12/31/manati-mai-hai-hai-o-lista-cu-uraturi-si-semanaturi-traditionale-romanesti",
-    "imagine": "https://diez.md/wp-content/uploads/2026/01/Uratura.00_02_26_09.Still001-1.jpg",
-    "data": "2026-12-31T14:32:32Z"
-  },
-  {
-    "titlu": "Noi parcări de cartier amenajate în sectorul Buiucani",
-    "rezumat": "Locuitorii din sectorul Buiucani beneficiază de două noi parcări finalizate pe Calea Ieșilor. Astfel, autoritățile locale au încheiat planul anual de amenajare a spațiilor de parcare la cel puțin 16 adrese.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/16-parcari-de-cartier-amenajate-in-acest-an-la-buiucani-vezi-lista-strazilor",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/parcari-buiucani.jpg",
-    "data": "2026-12-31T14:32:32Z"
-  },
-  {
-    "titlu": "Atacuri cibernetice majore asupra unor companii cunoscute din România",
-    "rezumat": "Un nou val de atacuri cibernetice a lovit România, vizând sistemele online ale unor companii precum Dr. Max, Carrefour și Dedeman. Specialiștii din SUA au emis avertismente în acest sens.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/tehnologie/val-de-atacuri-cibernetice-in-romania-asupra-dr-max-carrefour-si-dedeman-avertismentul-venit-din-sua-677230.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F31%2F677230%2Ffotojet-2026-12-31t162257-705-48214341.jpg&w=1200&h=630&c=1",
-    "data": "2026-12-31T14:32:32Z"
-  },
-  {
-    "titlu": "Spectacol grandios de artificii la Sydney pentru noul an",
-    "rezumat": "Orașul Sydney a întâmpinat anul 2027 printr-un show de lumini și muzică recunoscut la nivel mondial. Evenimentul a atras mii de spectatori pe coasta Australiei.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/international/sydney-a-intampinat-anul-2027-cu-unul-dintre-cele-mai-spectaculoase-focuri-de-artificii---2775401.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2026/12/31/1798725807-0606475b-065a-4fb8-a1be-4ac6d72c7854.webp",
-    "data": "2026-12-31T14:32:32Z"
-  },
-  {
-    "titlu": "O fetiță de 9 ani a fost împușcată mortal în Ungaria",
-    "rezumat": "O crimă cu motiv rasist a șocat Ungaria, după ce o fetiță romă de nouă ani a fost împușcată în propria locuință de un vecin. Premierul Peter Magyar și-a întrerupt vacanța în urma tragediei.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/ue/o-crima-zguduie-ungaria-o-fetita-roma-de-9-ani-a-fost-impuscata-in-casa-ei-de-un-vecin-politia-vorbeste-de-motivatie-rasista-4101557",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjMxJTJGMzE1MTAyM18zMTUx/MDIzX2NyaW1hLXVuZ2FyaWEtcHJvZmlt/ZWRpYS0xMTYzMTM0NjgyLmpwZyZ3PTEy/MDAmaD02MzAmemM9MSZoYXNoPTA0MmQw/M2RhMWQ4NmJmYWYwNmExN2RlMThmN2VkOWYw.thumb.jpg",
-    "data": "2026-12-31T14:32:32Z"
-  },
-  {
-    "titlu": "Declarațiile șoferului implicat în tragedia rutieră de la Bălți",
-    "rezumat": "Șoferul care a provocat accidentul mortal din Bălți, soldat cu decesul unei mame și a doi copii, a declarat că a pierdut controlul volanului. Ancheta este în desfășurare pentru a stabili circumstanțele exacte.",
-    "sursa": "TV8",
-    "regiune": "MD",
-    "link": "https://tv8.md/2026/12/31/nu-aveam-control-asupra-masinii-primele-declaratii-ale-soferului-care-a-lovit-mortal-o-mama-si-doi-copii-la-balti/315456",
-    "imagine": "https://api.tv8.md/v2/jpeg?path=2026%2F12%2F31%2F4a817799-551b-4b8b-b3c3-daa0ca21bf13_69a424d3cb67989fab339223a240dfeb.webp&width=1200&height=630",
-    "data": "2026-12-31T14:32:32Z"
-  },
-  {
-    "titlu": "Tragedie în Suceava: Un bărbat a murit după ce mașina a căzut în râpă",
-    "rezumat": "Un autoturism s-a prăbușit într-o râpă adâncă de 10 metri într-o zonă montană din județul Suceava. Un bărbat și-a pierdut viața, în ciuda intervenției echipajelor de pompieri și salvamontiști.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/evenimente/o-masina-s-a-prabusit-intr-o-rapa-adanca-de-10-2583073.html",
-    "imagine": "https://cdn.adh.reperio.news/image-d/de338f45-2993-4fb9-9227-b3a7e8543983/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover%26c%3D0%252C0.241%252C1%252C0.47",
-    "data": "2026-12-31T14:32:32Z"
-  },
-  {
-    "titlu": "O nouă descoperire în oncologie poate îmbunătăți tratamentul împotriva cancerului",
-    "rezumat": "Cercetătorii au descoperit că blocarea unei singure proteine poate stimula semnificativ răspunsul imunitar al organismului împotriva tumorilor. Această abordare deschide noi perspective pentru dezvoltarea unor terapii oncologice mult mai eficiente.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/blocarea-unei-singure-proteine-poate-amplifica-raspunsul-imunitar-impotriva-cancerului-descoperirea-care-ar-putea-imbunatati-tratamentele-oncologice",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/05/celule-canceroase.jpg",
-    "data": "2026-12-31T14:22:10Z"
-  },
-  {
-    "titlu": "Crimă șocantă în Ungaria: O fetiță de 9 ani, împușcată mortal",
-    "rezumat": "O comunitate din Ungaria este în stare de șoc după ce un individ cunoscut pentru mesaje cu caracter rasist ar fi împușcat mortal o fetiță romă de nouă ani. Autoritățile au deschis o anchetă pentru a stabili toate circumstanțele tragicului incident.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/crima-care-socheaza-ungaria-un-individ-care-publica-mesaje-rasiste-ar-fi-impuscat-mortal-o-copila-roma-de-9-ani",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/ungaria.png",
-    "data": "2026-12-31T14:22:10Z"
   }
 ]
