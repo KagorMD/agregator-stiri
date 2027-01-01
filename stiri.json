@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Inteligența artificială Claude a identificat o nouă planetă pitică",
+    "rezumat": "Sistemul nostru solar ar putea găzdui o nouă planetă pitică, descoperită cu ajutorul AI-ului Claude. Obiectul ceresc are dimensiuni estimate la o treime din cele ale lui Pluto.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/claude-planeta-pitica-sistemul-solar-21103531",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2027/01/claude-univers-1.png",
+    "data": "2027-01-01T15:52:25Z"
+  },
+  {
+    "titlu": "Andrea Compagno, pe podiumul salariilor din fotbalul sud-coreean",
+    "rezumat": "După plecarea de la FCSB, Andrea Compagno a ajuns unul dintre cei mai bine plătiți jucători din Coreea de Sud. Fotbalistul ocupă un loc pe podium în clasamentul salarial din K-League.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/fotbal-extern/compagno-salariu-incredibil-sutul-in-fund-primit-de-la-gigi-becali-i-a-facut-cel-mai-mare-bine-din-cariera.html",
+    "imagine": "https://www.sport.ro/img/2027/01/01/154743/deschidere-compagno2.png?fm=jpg&q=80&fit=crop&crop=1088%2C613%2C0%2C0&w=1280",
+    "data": "2027-01-01T15:52:25Z"
+  },
+  {
+    "titlu": "Magistrat din Ucraina, acuzat că a condus ședințe sub influența alcoolului",
+    "rezumat": "Un judecător din regiunea Kiev a provocat un scandal major după ce a fost acuzat că a venit beat la serviciu. Acesta s-a baricadat în birou și a adresat injurii unui avocat veteran de război.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/45f54be964cc6bd2/video-scandal-la-o-judecatorie-din-kiev-un-magistrat-ar-fi-venit-beat-la-sedinta-s-a-inchis-in-birou-si-l-a-jignit-pe-un-avocat-veteran-de-razboi.html",
+    "imagine": "https://media.unimedia.info/unimedia/2027010115018/35e8b1b2319b29ccf162c601a62c00b4e5bfc4e0b9ea7b667789b7e240fd434c.png",
+    "data": "2027-01-01T15:52:25Z"
+  },
+  {
+    "titlu": "Descoperire medicală: două tipuri de celule cerebrale legate de depresie",
+    "rezumat": "Cercetătorii au identificat celule cerebrale cu activitate genetică anormală în cazul persoanelor depresive. Această descoperire ar putea revoluționa metodele de tratament pentru această afecțiune.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/human-brain-activity-neuron-close-up.webp",
+    "data": "2027-01-01T15:52:25Z"
+  },
+  {
+    "titlu": "Mii de chișinăuieni au sărbătorit Revelionul în centrul capitalei",
+    "rezumat": "Locuitorii Chișinăului au ales să petreacă noaptea dintre ani în centrul orașului. Atmosfera a fost întreținută de concerte și voie bună, marcând trecerea în noul an alături de comunitate.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/93993/-am-venit-sa-simtim-atmosfera-de-sarbatoare--numerosi-chisinauieni-au-ales-sa-intalneasca-revelionul-in-inima-capitalei",
+    "imagine": "https://storage.moldova1.md/images/d68c7d4e-e817-4c5b-957a-e7b813f532e5.jpg",
+    "data": "2027-01-01T15:52:25Z"
+  },
+  {
+    "titlu": "Zeci de mii de oameni au protestat la Istanbul pentru Gaza",
+    "rezumat": "Oamenii au ieșit pe străzile din Istanbul în prima zi a anului pentru a cere încetarea războiului din Fâșia Gaza. Acesta este al patrulea miting de amploare desfășurat în Turcia în sprijinul Palestinei.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20270101__E3RP89G__v1__HighRes__TurkeyIsraelPalestinianConflictDemo-1798813447.jpg?resize=1920%2C1440",
+    "data": "2027-01-01T15:52:25Z"
+  },
+  {
+    "titlu": "Mesajul lui Raúl Castro după incidentul de la Havana",
+    "rezumat": "Raúl Castro a transmis un mesaj de optimism, susținând că țara sa va depăși toate dificultățile actuale. Reacția vine în contextul tensiunilor apărute după un atac american asupra capitalei cubaneze.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/ral-castro-primul-mesaj-dupa-atacul-american-asupra-havanei-cuba-va-depasi-toate-obstacolele",
+    "imagine": "https://www.ziarulnational.md/getimages/748x925x2/large/6b37c2218fb99_raul-castro.webp",
+    "data": "2027-01-01T15:52:25Z"
+  },
+  {
     "titlu": "Ucraina va primi primele avioane Gripen din Suedia în februarie",
     "rezumat": "Președintele Volodimir Zelenski a anunțat că primele avioane suedeze Gripen vor ajunge în Ucraina în luna februarie. Totodată, Kievul poartă negocieri pentru achiziționarea a 100 de aparate F-16 din SUA.",
     "sursa": "Deschide.md",
@@ -6235,68 +6298,5 @@
     "link": "https://www.gandul.ro/actualitate/cristela-georgescu-mesaj-revelion-2026-21103155",
     "imagine": "https://www.gandul.ro/wp-content/uploads/2026/10/cristela-georgescu-la-diicot-scaled.jpg",
     "data": "2026-12-31T18:22:41Z"
-  },
-  {
-    "titlu": "Mesajul plin de metafore sportive transmis de Elisabeta Lipă",
-    "rezumat": "Șefa canotajului românesc, Elisabeta Lipă, le-a urat românilor un an plin de liniște și succese. Ea a folosit o comparație cu sportul pe care îl conduce, dorindu-le tuturor ape line și încredere în viitor.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/elisabeta-lipa-va-doresc-ca-2027-sa-fie-un-an-cu-mult-soare-in-suflet-cu-ape-line-fara-curenti-potrivnici-pe-care-sa-vasliti-cu-incredere-1922401631222026122023106705",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23106705/1/elisabeta-lipa-fb.jpg?width=640",
-    "data": "2026-12-31T18:22:41Z"
-  },
-  {
-    "titlu": "Tradiții și superstiții respectate de români în noaptea dintre ani",
-    "rezumat": "Românii respectă o serie de obiceiuri de Revelion pentru a-și asigura norocul și prosperitatea. Printre cele mai populare gesturi se numără purtarea hainelor roșii, păstrarea banilor în buzunar și consumul celor douăsprezece boabe de strugure la miezul nopții.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/ce-sa-faci-in-noaptea-de-revelion-ca-sa-iti-mearga-bine-ce-trebuie-sa-ai-in-buzunar-la-miezul-noptii.html",
-    "imagine": "https://stirileprotv.ro/img/2026/12/31/175213/shutterstock-4216673175.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C561%2C0%2C21&watermark=og&w=1280",
-    "data": "2026-12-31T18:22:41Z"
-  },
-  {
-    "titlu": "Filmul „Dune 3” a debutat în cinematografele din China",
-    "rezumat": "Pelicula americană „Dune: Part Three” a fost lansată joi în China, evitând cenzura autorităților de la Beijing. Lansarea vine după ce avanpremiera fusese inițial anulată din cauza unor controverse legate de Dalai Lama.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/magazin/timp-liber/film/filmul-dune-3-scapa-de-cenzura-beijingului-a-fost-lansat-joi-in-china-desi-avanpremiera-fusese-anulata-din-cauza-unei-controverse-4101731",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjMxJTJGMzE1MTE2Nl8zMTUx/MTY2X3Byb2ZpbWVkaWEtMTE2MTYxMDIz/OS5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD0yMjNhMGVhZGFkNDIxZDU5NjI4NzI3YWRiMTViZjllMg==.thumb.jpg",
-    "data": "2026-12-31T18:22:41Z"
-  },
-  {
-    "titlu": "Planeta întâmpină noul an cu spectacole grandioase de artificii",
-    "rezumat": "Trecerea în anul 2027 a fost marcată prin focuri de artificii și festivități în întreaga lume. Insulele din Pacific au dat startul sărbătorilor, fiind urmate de Noua Zeelandă, Australia și marile metropole ale planetei.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93966/lumea-intampina-anul-2027-de-la-primele-artificii-din-pacific-pana-la-sarbatorile-din-marile-capitale",
-    "imagine": "https://storage.moldova1.md/images/fe53b328-9291-4499-9e89-4485034de179.jpg",
-    "data": "2026-12-31T18:12:12Z"
-  },
-  {
-    "titlu": "România devine un jucător cheie pe piața gazelor",
-    "rezumat": "Presa din Ungaria notează că România a depășit Olanda la producția de gaze naturale și va juca un rol important în regiune. Budapesta își pune mari speranțe în exploatarea din perimetrul Neptun Deep, programată să înceapă în 2027.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/economic/exista-un-loc-unde-gazul-curge-din-plin-iar-o-tara-poate-sta-deja-linistita-presa-maghiara-despre-romania-23868121",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/gaze-scaled.jpg",
-    "data": "2026-12-31T18:12:12Z"
-  },
-  {
-    "titlu": "Mesajul de Anul Nou al liderului de la Kremlin",
-    "rezumat": "Presa aduce în atenție mesajul transmis de Vladimir Putin la trecerea dintre ani. Acesta a subliniat încrederea în victorie, fără a face însă nicio referire la posibile perspective de pace.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/putin-isi-exprima-increderea-in-victoria-rusiei-in-mesajul-de-anul-nou-fara-referiri-la-pace-anul-2027-dedicat-omului-muncii",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x740x2/large/6b368cbdae7e3_putin-conferinta-presa-kremlin.webp",
-    "data": "2026-12-31T18:12:12Z"
-  },
-  {
-    "titlu": "Confruntări violente la tradiționala bătaie cu mascați de la Ruginoasa",
-    "rezumat": "Tradiționala dispută de Anul Nou dintre cetele de mascați din comuna Ruginoasa a degenerat în altercații. Forțele de ordine au fost nevoite să intervină cu gaze lacrimogene pentru a separa taberele rivale.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/traditia-mascatilor-de-la-ruginoasa-cu-gaze-lacrimogene-si-altercatii-jandarmii-a",
-    "imagine": "https://www.datocms-assets.com/43475/1798729240-ruginoasa.png?auto=format&fit=max&w=1200",
-    "data": "2026-12-31T18:12:12Z"
   }
 ]
