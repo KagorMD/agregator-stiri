@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Trump crește tarifele pentru automobilele din Canada",
+    "rezumat": "Statele Unite au majorat taxele vamale pentru mașinile importate din Canada. Experții avertizează că această decizie ar putea destabiliza industria auto din America de Nord.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/articles/cxr556j571y1o",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+    "data": "2027-01-01T01:02:40Z"
+  },
+  {
+    "titlu": "Cele mai bune laptopuri pentru afaceri mici în 2027",
+    "rezumat": "O selecție de nouă modele de laptopuri testate și recomandate de specialiști pentru antreprenori. Aceste dispozitive sunt ideale pentru a susține activitatea unei întreprinderi mici.",
+    "sursa": "ZDNET",
+    "regiune": "INT",
+    "link": "https://www.zdnet.com/tech/best-laptop-for-small-businesses",
+    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc05210_c43724.jpg",
+    "data": "2027-01-01T01:02:40Z"
+  },
+  {
+    "titlu": "Guvernul american vrea să cumpere acțiuni la un startup AI",
+    "rezumat": "Administrația SUA analizează preluarea unei participații de până la 10% dintr-un startup de inteligență artificială. Compania dezvoltă deja soluții pentru fluidizarea traficului aerian contractate de FAA.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2026/05/american-airlines-airbus.jpg?resize=1200,800",
+    "data": "2027-01-01T01:02:40Z"
+  },
+  {
+    "titlu": "Rudi: mănăstirea din pădure și atracțiile de pe Nistru",
+    "rezumat": "Un reportaj din satul Rudi, raionul Soroca, prezintă mănăstirea din valea Bulboanei și celebrul punct geodezic inclus în patrimoniul UNESCO. Materialul aduce în atenție legendele și poveștile spuse de localnici.",
+    "sursa": "Timpul.md",
+    "regiune": "MD",
+    "link": "https://timpul.md/articol/rudi-o-bijuterie-turistica-intre-divin-si-lumesc-37093.html",
+    "imagine": "https://timpul.md/wp-content/uploads/2013/08/filmari-lautarii-satul-rudi-sursa-foto-md.jpg",
+    "data": "2027-01-01T01:02:40Z"
+  },
+  {
     "titlu": "SUA majorează tarifele vamale pentru automobilele canadiene la 35%",
     "rezumat": "Administrația de la Washington a decis creșterea taxelor vamale pentru mașinile importate din Canada, invocând practici comerciale neloiale. Această măsură amplifică tensiunile economice dintre cei doi vecini nord-americani.",
     "sursa": "Al Jazeera",
@@ -6261,42 +6297,6 @@
     "regiune": "MD",
     "link": "https://bani.md/bombele-rusiei-lovesc-si-securitatea-energetica-a-moldovei-presa-ucraineana-a-descris-amploarea-avariilor",
     "imagine": "https://bani.md/wp-content/uploads/2024/05/energie-1.jpg",
-    "data": "2026-12-31T09:02:17Z"
-  },
-  {
-    "titlu": "Protestatari Hezbollah au blocat străzile în apropierea băncii centrale",
-    "rezumat": "Banca Centrală a Libanului se află în centrul unui conflict deschis între mișcarea Hezbollah și guvern. Tensiunile au generat blocaje rutiere în zonă.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b36061d-1798702621.jpg?resize=1920%2C1440",
-    "data": "2026-12-31T09:02:17Z"
-  },
-  {
-    "titlu": "Bilanț rutier: România a ajuns la 1.600 km de autostrăzi",
-    "rezumat": "Ministrul Transporturilor a prezentat bilanțul marilor proiecte de infrastructură. În cursul anului 2026 au fost dați în circulație 180 de kilometri de drum rapid.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/1-600-de-kilometri-autostrazi_1009571.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/a7-roman-sud2.png",
-    "data": "2026-12-31T09:02:17Z"
-  },
-  {
-    "titlu": "Trafic restricționat în centrul Chișinăului de Anul Nou",
-    "rezumat": "Circulația în Piața Marii Adunări Naționale va fi sistată începând din 31 decembrie. Măsura a fost luată pentru buna desfășurare a evenimentelor festive.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93924/trafic-restrictionat-in-centrul-capitalei-pe-31-decembrie-si-in-noaptea-dintre-ani",
-    "imagine": "https://storage.moldova1.md/images/ff2ed509-f841-4f0b-994b-b2eecee567eb.jpg",
-    "data": "2026-12-31T09:02:17Z"
-  },
-  {
-    "titlu": "Avertismentul ANSA privind achiziționarea cărnii în perioada sărbătorilor",
-    "rezumat": "Autoritățile îndeamnă consumatorii să cumpere carne doar din locuri autorizate. Se recomandă verificarea atentă a etichetelor pentru a preveni toxiinfecțiile alimentare.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/b16f68ee4815ca3d/evitati-sa-cumparati-carne-din-portbagajele-masinilor-sau-din-locuri-improvizate-avertismentul-ansa-pentru-consumatori.html",
-    "imagine": "https://media.unimedia.info/unimedia/20261228131212/6f7575b2be9db5c83a476ec5418c4b4b13dfe0a16574e1fad7fb149ad87883c1.png",
     "data": "2026-12-31T09:02:17Z"
   }
 ]
