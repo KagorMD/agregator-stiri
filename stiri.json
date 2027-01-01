@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Zeci de morți în urma unei avalanșe devastatoare în Kashmir",
+    "rezumat": "O avalanșă masivă a lovit un sat izolat din Kashmirul administrat de India, provocând moartea a cel puțin 65 de persoane. Autoritățile intervin pentru gestionarea situației de criză din regiune.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/cel-putin-65-de-morti-dupa-avalansa-care-a-ingropat-un-sat-din-kashmirul-indian-1922403501002027010523107344",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23107344/1/avalansa.jpg?width=640",
+    "data": "2027-01-01T03:41:58Z"
+  },
+  {
+    "titlu": "Noi scumpiri anunțate la alimente la începutul anului 2027",
+    "rezumat": "Puterea de cumpărare a românilor va fi afectată și în 2027. Prețurile produselor alimentare vor continua să crească încă din primul trimestru al anului.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/social/plugusorul-scumpirilor-pretul-alimentelor-va-continua-sa-creasca-si-in-2027-masurile-guvernului-bolojan-precum-cresterea-tva-vor-avea-efecte-negative-si-in-noul-an-explicatiile-21103064",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/preturi-2027.png",
+    "data": "2027-01-01T03:41:58Z"
+  },
+  {
     "titlu": "Vânatul comercial în Laos îngrijorează specialiștii în mediu",
     "rezumat": "Un studiu recente trage un semnal de alarmă privind tranziția alarmantă de la vânătoarea de subzistență la cea comercială în Laos. Experții în conservare avertizează asupra impactului negativ major asupra faunei sălbatice din regiune.",
     "sursa": "Mongabay",
@@ -6280,23 +6298,5 @@
     "link": "https://bani.md/firmele-vor-putea-amana-cu-30-de-zile-platile-vamale-ce-conditii-pregateste-serviciul-vamal",
     "imagine": "https://bani.md/wp-content/uploads/2026/02/lei-moldovenesti.jpg",
     "data": "2026-12-31T09:22:12Z"
-  },
-  {
-    "titlu": "Test detaliat: Monitorul de gaming ASUS ROG Strix XG27UCMG",
-    "rezumat": "Am testat monitorul ROG Strix XG27UCMG de la ASUS, un dispozitiv gândit special pentru pasionații de jocuri video. Acesta impresionează prin versatilitate și specificații tehnice de top.",
-    "sursa": "Zona IT",
-    "regiune": "RO",
-    "link": "https://zonait.ro/asus-rog-strix-xg27ucmg-monitor-gaming-review",
-    "imagine": "https://zonait.ro/wp-content/uploads/2026/12/Monitor-ASUS-ROG-Strix-XG27UCMG-deschidere.jpg",
-    "data": "2026-12-31T09:12:19Z"
-  },
-  {
-    "titlu": "Anthropic a blocat un atac cibernetic după un furt de cod",
-    "rezumat": "Compania Anthropic cere firmelor din domeniul inteligenței artificiale să investească mai mult în securitatea cibernetică. Apelul vine în contextul unor tentative recente de atac informatic.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/35/71/1200x675_cmsv2_ea7205e8-2cd4-5d40-819a-d47a2d001027-10053571.jpg",
-    "data": "2026-12-31T09:12:19Z"
   }
 ]
