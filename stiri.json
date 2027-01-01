@@ -1,5 +1,41 @@
 [
   {
+    "titlu": "Comore: Fermierii locali revitalizează pădurile prin plantarea de arbori",
+    "rezumat": "Un nou proiect de reîmpădurire din Arhipelagul Comore are succes datorită implicării directe a fermierilor locali. Aceștia aleg speciile de arbori potriviți pentru a asigura protecția mediului și a propriilor culturi.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29214055/07_Dahari_Cartier_for_Nature_Ben_Buckland-129_Grand.png",
+    "data": "2027-01-01T02:12:06Z"
+  },
+  {
+    "titlu": "Lee Zeldin, numit ambasador interimar al SUA la ONU",
+    "rezumat": "Donald Trump l-a desemnat pe șeful Agenției pentru Protecția Mediului, Lee Zeldin, ca ambasador interimar la Națiunile Unite. Numirea vine în contextul în care Mike Waltz se pregătește preia o altă funcție la Casa Albă.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/08/ap_6a723b652ac83-1785871205.jpg?resize=1920%2C1440",
+    "data": "2027-01-01T02:12:06Z"
+  },
+  {
+    "titlu": "Avalanșă devastatoare în Kashmir: Cel puțin 60 de morți",
+    "rezumat": "Cel puțin 60 de persoane și-au pierdut viața după ce o avalanșă masivă a îngropat satul Gurez din regiunea Kashmir. Operațiunile de recuperare a corpurilor neînsuflețite sunt extrem de dificile din cauza vremii nefavorabile.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/news/articles/cw0778394981o",
+    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+    "data": "2027-01-01T02:12:06Z"
+  },
+  {
+    "titlu": "Avans teritorial limitat al armatei ruse în Ucraina",
+    "rezumat": "Forțele ruse au cucerit mai puțin de 70 de kilometri pătrați din teritoriul ucrainean pe parcursul anului 2026. Câștigurile inițiale au fost contracarate de contraofensivele ucrainene, arată o analiză bazată pe datele Institutului pentru Studiul Războiului.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/armata-rusa-a-cucerit-mai-putin-de-70-km-patrati-de-teritoriu-ucrainean-in-2026-1922400001002027010423107263",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23107263/1/harta-teritoriu-cucerit.jpg?width=640",
+    "data": "2027-01-01T02:12:06Z"
+  },
+  {
     "titlu": "Noile reguli privind ambalajele din Indonezija prioritizează reciclarea și refolosirea",
     "rezumat": "Indonezija a introdus reglementări noi pentru deșeurile de ambalaje. Aceste măsuri urmăresc să stimuleze refolosirea materialelor, punând însă accentul principal pe reciclare.",
     "sursa": "Mongabay",
@@ -6262,41 +6298,5 @@
     "link": "https://www.sport.ro/liga-1/dezastru-chiar-dezastru-la-un-club-cu-pretentii-din-superliga-daca-si-anul-asta-se-intampla-asta-e-clar.html",
     "imagine": "https://www.sport.ro/img/2025/04/21/181238/minge-liga-2.jpg?fm=jpg&q=80&fit=crop&crop=1600%2C900%2C0%2C38&w=1280",
     "data": "2026-12-31T09:12:19Z"
-  },
-  {
-    "titlu": "Prețul petrolului a crescut brusc pe fondul tensiunilor cu Iranul",
-    "rezumat": "Cotația țițeiului Brent a urcat cu peste 4 la sută după apariția unor informații privind posibile operațiuni militare americane împotriva Iranului. Piețele financiare au reacționat prompt la riscurile geopolitice.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26341185432618-1798701695_423f88-1798703182.jpg?resize=1200%2C630&quality=80",
-    "data": "2026-12-31T09:12:19Z"
-  },
-  {
-    "titlu": "Ghidul vinurilor: Ce soiuri se potrivesc la masa de Revelion",
-    "rezumat": "Alegerea vinului ideal pentru sărbători depinde de preparatele servite, fie că este vorba despre pește, rață sau aperitive. Un somelier sau o bună documentare poate transforma masa festivă într-o experiență culinară reușită.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93804/vinul-potrivit-pentru-masa-de-revelion-ce-soiuri-se-potrivesc-cu-pestele-rata-si-aperitivele",
-    "imagine": "https://storage.moldova1.md/images/f32572d0-baeb-4135-867c-e0a0ad5cc8be.jpg",
-    "data": "2026-12-31T09:12:19Z"
-  },
-  {
-    "titlu": "Alocații mai mari pentru copiii moldoveni cu cetățenie română",
-    "rezumat": "Guvernul de la București a aprobat indexarea cu 7,3% a alocațiilor de stat. Sumele majorate vor fi plătite începând din luna februarie.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/alocatii-mai-mari-pentru-copiii-moldoveni-cu-cetatenie-romana-cu-cat-cresc-si-cand-vin-banii",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/12/alocatie.jpg",
-    "data": "2026-12-31T09:02:17Z"
-  },
-  {
-    "titlu": "Sorin Grindeanu exclude transferarea poverii economice pe angajați",
-    "rezumat": "Liderul PSD a declarat că formațiunea sa nu va susține politici prin care greul fiscal să fie pus pe umerii cetățenilor care muncesc și ai pensionarilor.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/politica/promisiunile-lui-grindeanu-pentru-2027-nu-vom-accepta-ca-greul-sa-fie-pus-din-nou-pe-umerii-celor-care-muncesc-4101199",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjE0JTJGMzAxMzU5MV8zMDEz/NTkxX0lOU1RBTlRfUFNEX0dSSU5ERUFO/VV8wMDZJTlFVQU1fUGhvdG9zX09jdGF2/X0dhbmVhLmpwZyZ3PTEyMDAmaD02MzAm/emM9MSZoYXNoPTBjNDQ0ZDAxNDljMmFhYWU2Y2RmNjJmNTE3M2U3NTZl.thumb.jpg",
-    "data": "2026-12-31T09:02:17Z"
   }
 ]
