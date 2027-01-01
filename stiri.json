@@ -1,5 +1,23 @@
 [
   {
+    "titlu": "Eșec la summitul climatic COP31 din Antalya privind noul pact",
+    "rezumat": "Negocierile climatice COP31 din Antalya, Turcia, s-au încheiat fără un consens asupra unui pact. Discuțiile s-au blocat din cauza lipsei unor referiri clare în textul propus.",
+    "sursa": "Carbon Brief",
+    "regiune": "INT",
+    "link": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya",
+    "imagine": "https://www.carbonbrief.org/wp-content/uploads/2026/11/55667096371_1d66b488dd_k.jpg",
+    "data": "2027-01-01T00:32:28Z"
+  },
+  {
+    "titlu": "Ghid pentru începători: Cum să practici yoga și meditația zilnic",
+    "rezumat": "Poți începe practica yoga și meditația cu doar cinci minute pe zi, fără presiune. Studiile confirmă numeroase beneficii pentru sănătate, însă este important de știut și ce precauții trebuie respectate.",
+    "sursa": "Timpul.md",
+    "regiune": "MD",
+    "link": "https://timpul.md/articol/yoga-meditatie-pas-cu-pas-37690.html",
+    "imagine": "https://timpul.md/wp-content/uploads/2012/10/yoga-2662234_960_720.jpg",
+    "data": "2027-01-01T00:32:28Z"
+  },
+  {
     "titlu": "Mesajul de Anul Nou al președintei Maia Sandu",
     "rezumat": "Șeful statului a transmis un mesaj de unitate și solidaritate cu ocazia trecerii dintre ani. Platforma online oferă cele mai noi informații politice, economice și sociale din Republica Moldova.",
     "sursa": "Ziarul Național",
@@ -6280,23 +6298,5 @@
     "link": "https://www.news.ro/eveniment/olt-doua-persoane-retinute-pentru-camata-dupa-ce-au-incasat-dobanzi-de-aproximativ-300-000-de-lei-pentru-un-imprumut-de-80-000-de-lei-acordat-unei-femei-un-barbat-a-fost-prins-in-flagrant-1922405431092026121023105164",
     "imagine": "https://i0.1616.ro/media/2/2701/33631/23105164/1/catuse.jpg?width=640",
     "data": "2026-12-31T09:02:17Z"
-  },
-  {
-    "titlu": "AIPA a autorizat prima tranșă de bani pentru fermieri",
-    "rezumat": "Agenția de Intervenție și Plăți pentru Agricultură a aprobat 18,28 milioane de lei pentru 36 de proiecte. Finanțarea este destinată tinerilor fermieri, micilor producători și fermelor de familie.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/peste-200-de-cereri-pentru-sprijin-in-agricultura-aipa-a-autorizat-prima-transa-pentru-doar-36-de-proiecte",
-    "imagine": "https://bani.md/wp-content/uploads/2025/11/agricultura.jpg",
-    "data": "2026-12-31T08:52:31Z"
-  },
-  {
-    "titlu": "Aplicația independentă care accelerează semnificativ Windows 11",
-    "rezumat": "O comunitate de dezvoltatori independenți a creat o alternativă pentru a îmbunătăți performanțele sistemului de operare Windows 11. O aplicație gratuită reușește să deschidă anumite componente de până la zece ori mai repede.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2026/windows-11-reinventat-de-programatori-independenti-aplicatia-gratuita-care-deschide-anumite-componente-de-pana-la-10-ori-mai-repede",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/07/Laptop-cu-Windows-11.jpg",
-    "data": "2026-12-31T08:52:31Z"
   }
 ]
