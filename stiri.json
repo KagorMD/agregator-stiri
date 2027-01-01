@@ -1,5 +1,14 @@
 [
   {
+    "titlu": "Vânatul comercial în Laos îngrijorează specialiștii în mediu",
+    "rezumat": "Un studiu recente trage un semnal de alarmă privind tranziția alarmantă de la vânătoarea de subzistență la cea comercială în Laos. Experții în conservare avertizează asupra impactului negativ major asupra faunei sălbatice din regiune.",
+    "sursa": "Mongabay",
+    "regiune": "INT",
+    "link": "https://news.mongabay.com/2027/01/study-cites-deeply-concerning-shift-from-subsistence-to-commercial-wildlife-hunting-in-laos",
+    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/31125917/Image_1-pig-tailed-macaques.jpg",
+    "data": "2027-01-01T03:22:27Z"
+  },
+  {
     "titlu": "Avans teritorial redus al armatei ruse în Ucraina",
     "rezumat": "Forțele ruse au înaintat pe o suprafață de sub 70 de kilometri pătrați în Ucraina. Situația rămâne sub atentă monitorizare în contextul conflictului prelungit.",
     "sursa": "Ziarul Național",
@@ -6288,15 +6297,6 @@
     "regiune": "INT",
     "link": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
     "imagine": "https://images.euronews.com/articles/stories/10/05/35/71/1200x675_cmsv2_ea7205e8-2cd4-5d40-819a-d47a2d001027-10053571.jpg",
-    "data": "2026-12-31T09:12:19Z"
-  },
-  {
-    "titlu": "Cele mai noi informații despre armistițiul de Anul Nou",
-    "rezumat": "Urmărește cele mai importante știri, transmisiuni în direct și analize privind posibilitatea unui armistițiu de Anul Nou. Rămâi la curent cu evoluția evenimentelor internaționale.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/cautare/armistitiu-anul-nou",
-    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
     "data": "2026-12-31T09:12:19Z"
   }
 ]
