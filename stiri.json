@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Lituania preia președinția UE cu accent pe apărare și extindere",
+    "rezumat": "Lituania a preluat președinția Consiliului UE. Printre principalele obiective se numără consolidarea apărării europene și susținerea aderării Republicii Moldova și Ucrainei.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/lituania-a-preluat-presedintia-consiliului-ue-apararea-europei-si-aderarea-republicii-moldova-si-ucrainei-printre-prioritati",
+    "imagine": "https://www.ziarulnational.md/getimages/647x555x2/large/6b37ec662dbb6_lituania-presedintia-ue.webp",
+    "data": "2027-01-01T19:12:32Z"
+  },
+  {
+    "titlu": "Vreme caldă duminică, urmată de un nou val de frig",
+    "rezumat": "România va înregistra temperaturi de până la 18 grade duminică, însă de luni vremea se va răci brusc. Țara noastră va resimți efectele furtunii Eric, care afectează deja Europa Centrală și de Vest.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/meteo/duminica-vor-fi-18-grade-in-romania-dar-de-luni-2583246.html",
+    "imagine": "https://cdn.adh.reperio.news/image-8/8051ad07-4168-4e60-bdec-89a7be2da575/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2027-01-01T19:12:32Z"
+  },
+  {
+    "titlu": "Bulele de săpun ajută la studiul vortexurilor cuantice",
+    "rezumat": "Cercetătorii au descoperit că ecuațiile care descriu fluxul unei soluții de săpun în jurul unui obstacol imită comportamentul cuantic. Această metodă simplifică modelarea unor fenomene fizice exstice.",
+    "sursa": "Ars Technica",
+    "regiune": "INT",
+    "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles",
+    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251.jpg",
+    "data": "2027-01-01T19:12:32Z"
+  },
+  {
+    "titlu": "Cum să preiei controlul asupra propriilor fluxuri de social media",
+    "rezumat": "Dacă vrei să reduci stresul digital fără să renunți la rețelele sociale, există metode eficiente de a-ți curăța feed-ul. Ajustarea setărilor te poate ajuta să ai o experiență online mult mai plăcută.",
+    "sursa": "TechCrunch",
+    "regiune": "INT",
+    "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
+    "imagine": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
+    "data": "2027-01-01T19:12:32Z"
+  },
+  {
+    "titlu": "Tendințele majore în inteligența artificială pentru anul 2027",
+    "rezumat": "Investitorul Michael Cembalest analizează provocările din domeniul tehnologic, de la problemele Nvidia până la excesul de putere de calcul. Investițiile în inteligența artificială își revin puternic la începutul lui 2027.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/jpmorgan-investors-top-ai-trends-to-watch-compute-nvidia-2027-1",
+    "imagine": "https://i.insider.com/6b37dfce3b3f4da20865983b?width=1200&format=jpeg",
+    "data": "2027-01-01T19:12:32Z"
+  },
+  {
+    "titlu": "SIE recrutează liceeni pentru cariere în serviciile secrete",
+    "rezumat": "Serviciul de Informații Externe a lansat o campanie de recrutare pentru elevii din clasa a XII-a. Tinerii pot candida pentru zece locuri disponibile la Academia Națională de Informații „Mihai Viteazul”.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/sie-isi-cauta-viitorii-ofiteri-printre-elevii-de-liceu-cum-poti-ajunge-in-serviciile-secrete-ale-romaniei-imediat-dupa-bacalaureat_1009798.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2027/01/https___www.g4media.ro_wp-content_uploads_2026_12_SIE-campanie-de-recrutare-e1798466523142.webp",
+    "data": "2027-01-01T19:12:32Z"
+  },
+  {
+    "titlu": "Detalii noi în accidentul din Suceava cu cetățeni moldoveni",
+    "rezumat": "Microbuzul implicat în accidentul din județul Suceava efectua transport ilegal de persoane. Șoferul ucrainean a fost sancționat, iar vehiculul a fost imobilizat pentru 180 de zile.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/international/noi-detalii-in-cazul-accidentului-din-suceava-in-care-au-fost-raniti-doi-moldoveni-soferul-microbuzului-facea-transport-ilegal-de-persoane-video---2775474.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2027/01/01/1798830042-ca378010-9f4c-415e-a8f2-a3f1042b36ea.webp",
+    "data": "2027-01-01T19:12:32Z"
+  },
+  {
+    "titlu": "Comandanți navali din patru țări se reunesc la Istanbul",
+    "rezumat": "În contextul sutelor de incidente navale înregistrate în Marea Neagră, oficialii militari din România, Bulgaria, Ucraina și Turcia vor discuta despre securitatea regională.",
+    "sursa": "Timpul.md",
+    "regiune": "MD",
+    "link": "https://timpul.md/articol/peste-570-de-nave-lovite-in-marea-neagra-in-2026-potrivit-companiei-ambrey-76465035.html",
+    "imagine": "https://timpul.md/wp-content/uploads/2027/01/peste-570-de-nave-lovite-in-marea-neagra-in-2026-potrivit-companiei-ambrey-76465.webp",
+    "data": "2027-01-01T19:12:32Z"
+  },
+  {
+    "titlu": "Nouă vulnerabilitate cibernetică pentru utilizatorii de iPhone",
+    "rezumat": "Atacul cibernetic denumit d0wnp0ur poate compromite datele de pe telefoanele Apple neactualizate. Dispozitivele pot fi exploatate fără a fi nevoie de introducerea vreunei parole.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/securitate-informatica/avertisment-din-partea-expertilor-in-securitate-cibernetica-milioane-de-iphone-uri-sunt-vulnerabile-in-fata-unui-nou-atac-care-poate-compromite-datele-personale-chiar-si-fara-parola-sau-autentificare-19292261",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2027/01/barbat-folosind-smartphone-masa-lalele-albe.jpg",
+    "data": "2027-01-01T19:12:32Z"
+  },
+  {
+    "titlu": "Debut dificil pentru fotbaliștii români din liga a doua engleză",
+    "rezumat": "Jucătorii români evoluează sub presiune în Championship, luptând pentru evitarea retrogradării. Echipele lor încearcă să își îmbunătățească parcursul în clasament.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/stranieri/lisav-eissat-meci-dezastruos-la-debutul-lui-aaron-ramsey-toti-romanii-din-championship-lupta-sa-nu-retrogradeze-in-liga-a-treia.html",
+    "imagine": "https://www.sport.ro/img/2027/01/01/184955/eissat-bristol-imago1087518369h.jpg?fm=jpg&q=80&fit=crop&crop=5480%2C3082%2C0%2C342&w=1280",
+    "data": "2027-01-01T19:12:32Z"
+  },
+  {
     "titlu": "Tăriceanu solicită un nou proiect de țară și vorbește despre Nicușor Dan",
     "rezumat": "Călin Popescu-Tăriceanu subliniază necesitatea unei noi viziuni strategice pentru România. Acesta a abordat subiectul evoluției țării și a menționat rolul actualului edil al Capitalei.",
     "sursa": "Digi24",
@@ -6208,95 +6298,5 @@
     "link": "https://www.news.ro/externe/previziuni-2027-europa-in-anul-marilor-incercari-alegeri-cruciale-ascensiunea-extremei-drepte-amenintarea-rusa-si-incertitudinea-americana-1922400001002027010623091528",
     "imagine": "https://i0.1616.ro/media/2/2701/33639/23091528/1/europa-divizata-intre-trump-si-putin.jpg?width=640",
     "data": "2027-01-01T04:12:17Z"
-  },
-  {
-    "titlu": "Internetul prin satelit în România: costuri, utilitate și acoperire în zonele izolate",
-    "rezumat": "Conectivitatea prin satelit devine o opțiune viabilă pentru zonele rurale și cabanele izolate din România. Aflați care sunt costurile implicate, cum se poate verifica semnalul și când este recomandată această tehnologie ca variantă de rezervă.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2027/conectivitatea-prin-satelit-pentru-europa-de-est-solutie-pentru-zonele-izolate-sau-infrastructura-prea-scumpa",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/internet-prin-satelit-europa-de-est.jpg",
-    "data": "2027-01-01T04:12:17Z"
-  },
-  {
-    "titlu": "SUA pregătesc evacuarea cetățenilor americani blocați în Cuba",
-    "rezumat": "Președintele american Donald Trump a anunțat că administrația sa face demersuri pentru repatrierea cetățenilor SUA rămași în Cuba. Măsura vine în contextul intervenției militare lansate de SUA în această țară la începutul săptămânii.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/trump-afirma-ca-sua-depun-eforturi-pentru-a-i-scoate-pe-cetatenii-americani-blocati-din-cuba-1922404901002027010523107384",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23107384/2/trump-congres-captura.jpg?width=640",
-    "data": "2027-01-01T04:02:05Z"
-  },
-  {
-    "titlu": "Zeci de morți în urma unei avalanșe devastatoare în Kashmir",
-    "rezumat": "O avalanșă masivă a lovit un sat izolat din Kashmirul administrat de India, provocând moartea a cel puțin 65 de persoane. Autoritățile intervin pentru gestionarea situației de criză din regiune.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/cel-putin-65-de-morti-dupa-avalansa-care-a-ingropat-un-sat-din-kashmirul-indian-1922403501002027010523107344",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23107344/1/avalansa.jpg?width=640",
-    "data": "2027-01-01T03:41:58Z"
-  },
-  {
-    "titlu": "Noi scumpiri anunțate la alimente la începutul anului 2027",
-    "rezumat": "Puterea de cumpărare a românilor va fi afectată și în 2027. Prețurile produselor alimentare vor continua să crească încă din primul trimestru al anului.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/social/plugusorul-scumpirilor-pretul-alimentelor-va-continua-sa-creasca-si-in-2027-masurile-guvernului-bolojan-precum-cresterea-tva-vor-avea-efecte-negative-si-in-noul-an-explicatiile-21103064",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/preturi-2027.png",
-    "data": "2027-01-01T03:41:58Z"
-  },
-  {
-    "titlu": "Vânatul comercial în Laos îngrijorează specialiștii în mediu",
-    "rezumat": "Un studiu recente trage un semnal de alarmă privind tranziția alarmantă de la vânătoarea de subzistență la cea comercială în Laos. Experții în conservare avertizează asupra impactului negativ major asupra faunei sălbatice din regiune.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/2027/01/study-cites-deeply-concerning-shift-from-subsistence-to-commercial-wildlife-hunting-in-laos",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/31125917/Image_1-pig-tailed-macaques.jpg",
-    "data": "2027-01-01T03:22:27Z"
-  },
-  {
-    "titlu": "Avans teritorial redus al armatei ruse în Ucraina",
-    "rezumat": "Forțele ruse au înaintat pe o suprafață de sub 70 de kilometri pătrați în Ucraina. Situația rămâne sub atentă monitorizare în contextul conflictului prelungit.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/armata-rusa-a-avansat-cu-mai-putin-de-70-de-kilometri-patrati-in-ucraina-in-2026",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x1500x2/large/6b370b4c6ac0d_harta-teritoriu-cucerit.webp",
-    "data": "2027-01-01T03:12:16Z"
-  },
-  {
-    "titlu": "Marea Britanie interzice definitiv vânzarea de țigări tinerilor",
-    "rezumat": "O nouă lege istorică intră în vigoare în Regatul Unit pentru a crea o generație fără tutun. Persoanele născute începând cu 2009 nu vor putea cumpăra niciodată legal produse din tutun.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/britanicii-nascuti-incepand-cu-anul-2009-nu-mai-pot-cumpara-tigari-in-mod-legal-nici-dupa-varsta-majoratului-1922400001002027010523107223",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23107223/1/tigarete.jpg?width=640",
-    "data": "2027-01-01T03:12:16Z"
-  },
-  {
-    "titlu": "Triceratopsul „Willard”, un colos preistoric rival pentru T. Rex",
-    "rezumat": "Cercetătorii au descoperit că un exemplar de Triceratops prorsus, numit Willard, cântărea aproximativ 13,3 tone. Acesta este considerat unul dintre cei mai mari reprezentanți ai speciei cunoscuți până în prezent.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2027/un-dinozaur-triceratops-de-133-tone-ar-fi-putut-infrunta-chiar-si-cei-mai-mari-t-rex-ce-au-descoperit-cercetatorii-despre-willard",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/09/T.-rex.jpg",
-    "data": "2027-01-01T02:22:05Z"
-  },
-  {
-    "titlu": "Comore: Fermierii locali revitalizează pădurile prin plantarea de arbori",
-    "rezumat": "Un nou proiect de reîmpădurire din Arhipelagul Comore are succes datorită implicării directe a fermierilor locali. Aceștia aleg speciile de arbori potriviți pentru a asigura protecția mediului și a propriilor culturi.",
-    "sursa": "Mongabay",
-    "regiune": "INT",
-    "link": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees",
-    "imagine": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/29214055/07_Dahari_Cartier_for_Nature_Ben_Buckland-129_Grand.png",
-    "data": "2027-01-01T02:12:06Z"
-  },
-  {
-    "titlu": "Lee Zeldin, numit ambasador interimar al SUA la ONU",
-    "rezumat": "Donald Trump l-a desemnat pe șeful Agenției pentru Protecția Mediului, Lee Zeldin, ca ambasador interimar la Națiunile Unite. Numirea vine în contextul în care Mike Waltz se pregătește preia o altă funcție la Casa Albă.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/08/ap_6a723b652ac83-1785871205.jpg?resize=1920%2C1440",
-    "data": "2027-01-01T02:12:06Z"
   }
 ]
