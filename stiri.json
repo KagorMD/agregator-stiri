@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Trump susține că Mojtaba Khamenei a fost ucis în Iran",
+    "rezumat": "Președintele american Donald Trump a declarat că liderul suprem al Iranului a fost ucis în urma unui atac. Teheranul nu a confirmat însă deocamdată această informație.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b38f1c2-1798894018.jpg?resize=1920%2C1440",
+    "data": "2027-01-02T18:32:44Z"
+  },
+  {
+    "titlu": "Premieră în România: O dronă a fost doborâtă de la sol",
+    "rezumat": "Ministerul Apărării Naționale a anunțat că o dronă intrată în spațiul aerian național a fost doborâtă în zona localității Plauru din județul Tulcea.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/premiera-in-romania-prima-drona-doborata-de-la-sol-dupa-ce-a-intrat-in-spatiul-nostru-aerian.html",
+    "imagine": "https://stirileprotv.ro/img/2027/01/02/182810/vlcsnap-2027-01-02-20h23m37s718.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
+    "data": "2027-01-02T18:32:44Z"
+  },
+  {
+    "titlu": "Escaladarea conflictului din Iran amenință economia globală",
+    "rezumat": "Analiștii avertizează că întreruperea exporturilor de petrol și gaze poate duce la scumpiri majore ale carburanților și la un șoc inflaționist. Acest context ar putea determina băncile centrale să amâne reducerile ratelor dobânzilor.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2027/01/02/iran-war-escalation-threatens-oil-price-surge-and-inflation-shock",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/59/32/1200x675_cmsv2_1d47df8f-4a95-52d5-bc3a-792d5616f4f2-10055932.jpg",
+    "data": "2027-01-02T18:32:44Z"
+  },
+  {
+    "titlu": "Noi scumpiri la carburanți pentru șoferii români, pe fondul conflictului din Orientul Mijlociu",
+    "rezumat": "Atacurile SUA și Israelului asupra Iranului ar putea împinge prețul petrolului peste 100 de dolari pe baril, existând riscul unor tarife mult mai mari la benzină și motorină.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/noi-scumpiri-la-benzina-si-motorina-la-inceput-de-2027-petrolul-ar-putea-sari-de-100-de-dolari-pe-baril-iar-scenariul-pesimist-indica-130-de-dolari-ce-ii-asteapta-pe-soferii-romani_1009970.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/10/Diesel-motorina-masini.jpg",
+    "data": "2027-01-02T18:32:44Z"
+  },
+  {
+    "titlu": "Impactul războiului din Ucraina asupra Deltei Dunării",
+    "rezumat": "Articolul analizează problemele de mediu și provocările cu care se confruntă Delta Dunării din cauza conflictului armat din Ucraina vecină.",
+    "sursa": "Green Report",
+    "regiune": "RO",
+    "link": "https://green-report.ro/65-metri-care-sufoca-delta-dunarii-cum-plateste-romania-pretul-razboiului-din-ucraina",
+    "imagine": "https://green-report.ro/wp-content/uploads/2015/06/DSC2776b.jpg",
+    "data": "2027-01-02T18:32:44Z"
+  },
+  {
+    "titlu": "Liderul suprem al Iranului ar fi fost ucis într-un atac comun",
+    "rezumat": "Premierul israelian Gadi Eisenkot l-a informat pe Donald Trump că Mojtaba Khamenei, în vârstă de 57 de ani, și-a pierdut viața în debutul operațiunii SUA-Israel.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/atacuri-in-iran-premierul-israelian-eisenkot-l-a-informat-pe-trump-ca-liderul-suprem-al-iranului-a-fost-ucis-mojtaba-khamenei-avea-57-de-ani-1922401902002027012023113403",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23113403/1/trump-eisenkot-tw2.jpg?width=640",
+    "data": "2027-01-02T18:32:44Z"
+  },
+  {
+    "titlu": "Incendiu devastator la un cunoscut restaurant din București",
+    "rezumat": "Pompierii s-au luptat timp de cinci ore pentru a stinge un incendiu puternic care a cuprins un restaurant din Capitală. Construcția din lemn a fost complet distrusă de flăcări.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/filmul-incendiului-devastator-de-la-trattoria-roz-cafe-din-capitala-restaurantul-sa-facut-scrum-677369.html",
+    "imagine": "https://ivm.antenaplay.ro/thumbs/observatornews/2027/01/02/yQE2p87dyIB_3O.jpg",
+    "data": "2027-01-02T18:32:44Z"
+  },
+  {
     "titlu": "Donald Trump anunță moartea liderului suprem al Iranului",
     "rezumat": "Președintele american Donald Trump a declarat sâmbătă că liderul suprem iranian, ayatollahul Mojtaba Khamenei, a fost ucis. Anunțul a fost făcut pe platforma Truth Social și a fost preluat de agențiile internaționale de presă.",
     "sursa": "Deschide.md",
@@ -6235,68 +6298,5 @@
     "link": "https://www.gandul.ro/actualitate/2-ianuarie-calendarul-zilei-ion-lita-dumitru-cuba-gooding-jr-primul-ziar-din-romania-21101456",
     "imagine": "https://www.gandul.ro/wp-content/uploads/2027/01/2ianuar.jpg",
     "data": "2027-01-02T05:22:19Z"
-  },
-  {
-    "titlu": "Victime în Orientul Mijlociu în urma unor noi atacuri aeriene",
-    "rezumat": "Un cetățean indian a murit în Dubai după ce fragmente dintr-o rachetă interceptată au căzut peste o clădire. În paralel, trei civili și-au pierdut viața în Iran în urma unor atacuri atribuite coaliției americano-israeliene.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/atacuri-iran-persoana-murit-dubai-urma-interceptarii-unui-atac-aerian-anunta-autoritatile-iran-trei-civili-au-ucisi-atacurile-americano-israeliene-asupra-unei-cladiri-rezidentiale-unui-obiectiv-1922401602532027010723111451",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23111451/1/atacms-afp.png?width=640",
-    "data": "2027-01-02T05:22:19Z"
-  },
-  {
-    "titlu": "Adolescent de 16 ani din Leova, reținut pentru omor de Revelion",
-    "rezumat": "Un minor în vârstă de 16 ani, suspectat că a comis o crimă în noaptea dintre ani în localitatea Cupcui, a fost plasat în arest preventiv pentru 30 de zile. Ancheta este în desfășurare pentru a stabili circumstanțele exacte.",
-    "sursa": "Timpul.md",
-    "regiune": "MD",
-    "link": "https://timpul.md/articol/30-de-zile-de-arest-pentru-un-minor-banuit-de-omor-la-cupcui-65d9708b.html",
-    "imagine": "https://timpul.md/wp-content/uploads/2027/01/30-de-zile-de-arest-pentru-un-minor-banuit-de-omor-la-cupcui-65d9708b.webp",
-    "data": "2027-01-02T05:22:19Z"
-  },
-  {
-    "titlu": "Armata Statelor Unite a lovit o insulă iraniană cu bomba MOAB",
-    "rezumat": "Forțele armate americane au lansat puternica bombă convențională cunoscută sub denumirea de MOAB asupra unei insule din Iran. Atacul face parte dintr-o serie de operațiuni recente din regiune.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/extern/momentul-in-care-armata-sua-lanseaza-mama-tuturor-bombelor-asupra-unei-insule-iraniene-677318.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2027%2F1%2F2%2F677318%2Ffotojet-20-8dafeccf.jpg&w=1200&h=630&c=1",
-    "data": "2027-01-02T05:22:19Z"
-  },
-  {
-    "titlu": "Incendiu puternic la un restaurant de pe Șoseaua Virtuții",
-    "rezumat": "Un incendiu a izbucnit la acoperișul unui restaurant din Capitală, existând riscul să se extindă. Pompierii au intervenit cu zeci de autospeciale și a fost emis un mesaj RO-Alert.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/eveniment/bucuresti-incendiu-la-un-restaurant-de-pe-soseaua-virtutii-exista-risc-de-propagare-la-un-alt-restaurant-a-fost-emis-un-mesaj-ro-alert-foto-video-1922405702002027010623111404",
-    "imagine": "https://i0.1616.ro/media/2/2701/33631/23111404/1/isu.png?width=640",
-    "data": "2027-01-02T05:12:34Z"
-  },
-  {
-    "titlu": "Fostul negociator iranian Saeed Jalili, ucis în atacurile recente",
-    "rezumat": "Saeed Jalili, fostul negociator-șef în dosarul nuclear iranian și candidat la președinție, și-a pierdut viața în urma atacurilor americano-israeliene asupra Iranului.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/cine-a-fost-saeed-jalili-fostul-negociator-in-dosarul-nuclear-iranian-ucis-in-atacurile-americano-israeliene-4102823",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjcl/MkYwMSUyRjAyJTJGMzE1MTY5NV8zMTUx/Njk1X1NhZWVkLUphbGlsaS1wcm9maW1l/ZGlhLTExNTM4ODI0NDMuanBnJnc9MTIw/MCZoPTYzMCZ6Yz0xJmhhc2g9YWIwMjZi/MTEzNTFjNjNkYmU2NmZlNjUxMGU0ODdkZWE=.thumb.jpg",
-    "data": "2027-01-02T05:12:34Z"
-  },
-  {
-    "titlu": "Intervenție amplă a pompierilor la un restaurant din București",
-    "rezumat": "Unsprezece autospeciale de stingere au fost mobilizate pe Șoseaua Virtuții din Capitală, după ce flăcările au cuprins acoperișul unui restaurant cu pericol de propagare la un bloc.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/social/incendiu-puternic-la-restaurant-din-capitala-11-autospeciale-de-stingere-au-fost-trimise-la-interventie-23868633",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2027/01/virtutii.jpg",
-    "data": "2027-01-02T05:12:34Z"
-  },
-  {
-    "titlu": "Efectele atacurilor din Iran asupra zborurilor din România",
-    "rezumat": "Ațiile militare ale SUA și Israelului din Orientul Mijlociu au generat perturbări în traficul aerian, ducând la amânarea sau anularea unor curse spre și dinspre România.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/eveniment/atacul-sua-asupra-iranului-afecteaza-direct-romania-zboruri-amanate-sau-anulate-677319.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2027%2F1%2F2%2F677319%2Favion-5ffe49d2.jpg&w=1200&h=630&c=1",
-    "data": "2027-01-02T05:12:34Z"
   }
 ]
