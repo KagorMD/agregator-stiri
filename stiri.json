@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Muzeul Armatei din Stockholm se închide pe termen nelimitat",
+    "rezumat": "Muzeul Armatei din Stockholm își închide expozițiile de la jumătatea lunii martie. Deocamdată nu se știe când și unde va fi redeschis publicului.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2027/01/02/swedish-army-museum-to-close-for-years-leaving-fate-of-polish-war-spoils-unclear",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/25/54/1200x675_cmsv2_f576b888-56f8-5d92-9e1c-630b7ca85050-10052554.jpg",
+    "data": "2027-01-02T07:02:20Z"
+  },
+  {
+    "titlu": "Reuniune navală la Istanbul privind securitatea la Marea Neagră",
+    "rezumat": "Comandanții Forțelor Navale din România, Turcia, Bulgaria și Ucraina se vor întâlni la Istanbul. Pe agenda discuțiilor se află securitatea în bazinul Mării Negre.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/romania-turcia-bulgaria-si-ucraina-reuniune-la-istanbul-pe-7-ianuarie-securitatea-la-marea-neagra-pe-agenda-discutiilor-21103750",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2027/01/864485515_3055180654817770_2617412761794471039_n.jpg",
+    "data": "2027-01-02T07:02:20Z"
+  },
+  {
+    "titlu": "Noi atacuri reciproce între SUA, Israel și Iran",
+    "rezumat": "Statele Unite și Israelul au lansat un nou val de atacuri asupra Iranului. Teheranul a răspuns prin lansarea unor rachete spre Israel și statele din Golf.",
+    "sursa": "CursDeGuvernare",
+    "regiune": "RO",
+    "link": "https://cursdeguvernare.ro/sua-si-israelul-au-lansat-un-nou-val-de-atacuri-asupra-iranului-teheranul-a-ripostat-cu-rachete-asupra-israelului-si-statelor-din-golf.html",
+    "imagine": "https://cdn.cursdeguvernare.ro/wp-content/uploads/2027/01/atac-sua-israel-iran.jpg",
+    "data": "2027-01-02T07:02:20Z"
+  },
+  {
+    "titlu": "Temperaturi neobișnuit de ridicate pentru începutul lunii ianuarie",
+    "rezumat": "Republica Moldova se bucură de o vreme stabilă și caldă pentru această perioadă. Cerul va alterna între senin și înnorat, fără a fi semnalate precipitații.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/6f22cb4073b2c892/vreme-neobisnuit-de-calda-pentru-inceput-de-ianuarie-cate-grade-vor-indica-termometrele-astazi.html",
+    "imagine": "https://media.unimedia.info/unimedia/20230724190756/97e3f6d7799e676faa3c53a3e06356969eda72d181ae2d687036d5ae9a4d78da.jpg",
+    "data": "2027-01-02T07:02:20Z"
+  },
+  {
+    "titlu": "Statul New York interzice chatboții AI pentru relații cu minorii",
+    "rezumat": "New Yorkul a scos în afara legii chatboții bazați pe inteligență artificială care simulează relații cu minorii. Companiile care nu se conformă riscă amenzi semnificative.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/content/inteligenta-artificiala/statul-new-york-a-interzis-chatbotii-ai-care-simuleaza-relatii-romantice-sau-de-prietenie-cu-minorii-sub-sanctiunea-unor-amenzi-de-pana-la-25-000-de-dolari-19292291",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2027/01/copil-telefon-mobil-canapea-timp-ecran.jpg",
+    "data": "2027-01-02T07:02:20Z"
+  },
+  {
+    "titlu": "Costurile Chișinăului pentru asigurările medicale din Transnistria",
+    "rezumat": "Statul moldovean a cheltuit 331 de milioane de lei pentru polițele medicale a peste 70.000 de locuitori din stânga Nistrului. Costul mediu este de 4.700 de lei per persoană.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/factura-reintegrarii-chisinaul-a-cheltuit-331-milioane-de-lei-pentru-politele-medicale-ale-celor-din-stanga-nistrului",
+    "imagine": "https://bani.md/wp-content/uploads/2023/03/polita-e1679904921667.jpg",
+    "data": "2027-01-02T07:02:20Z"
+  },
+  {
+    "titlu": "Zboruri spre și dinspre România, afectate de conflictul din Orientul Mijlociu",
+    "rezumat": "Mai multe curse aeriene care leagă România de Orientul Mijlociu înregistrează întârzieri sau au fost anulate. Situația a apărut pe fondul escaladării conflictului din Iran.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/lista-zborurilor-spre-romania-si-dinspre-romania-care-au-fost-anulate-sau-au-intarzieri-boarding-pass_1009856.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2027/01/aeroport-42345467.jpg",
+    "data": "2027-01-02T07:02:20Z"
+  },
+  {
+    "titlu": "Incendiu violent la un restaurant din București",
+    "rezumat": "Un restaurant din Capitală a fost curprins de flăcări în această dimineață, populația fiind alertată prin sistemul RO-Alert. Pompierii au lichidat incendiul și monitorizează zona.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/incendiu-puternic-la-un-restaurant-din-bucuresti-populatia-avertizata-cu-un-mesaj-ro-alert.html",
+    "imagine": "https://stirileprotv.ro/img/2027/01/02/062305/incendiu-restaurant-bucuresti-newsro.jpg?fm=jpg&q=80&fit=crop&crop=872%2C490%2C0%2C16&watermark=og&w=1280",
+    "data": "2027-01-02T07:02:20Z"
+  },
+  {
     "titlu": "Voluntară din Alaska, fermecată de tradițiile de iarnă din Republica Moldova",
     "rezumat": "Mary Byrnes, o voluntară a Corpului Păcii din Alaska, a descoperit farmecul sărbătorilor de iarnă și al colindelor în Republica Moldova. Aceasta îmbină peisajele de acasă cu experiența noilor tradiții locale.",
     "sursa": "Moldova 1 (TRM)",
@@ -6225,78 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.news.ro/eveniment/maramures-misiune-salvare-unui-cetatean-ucrainean-desfasurare-peste-17-ore-conditii-extreme-salvator-montan-accidentat-evacuarea-elicopterul-posibila-cauza-conditiilor-meteorologice-nefavorabile-1922400201002027011223108366",
     "imagine": "https://i0.1616.ro/media/2/2701/33631/23108366/1/mm.jpg?width=640",
-    "data": "2027-01-01T10:12:30Z"
-  },
-  {
-    "titlu": "Școală modernă de 7 milioane de euro construită la Chitila",
-    "rezumat": "O unitate de învățământ din Chitila, finanțată din fonduri europene, a fost ridicată de la zero la standarde înalte. Elevii descriu noua școală ca fiind una de nivel occidental, comparând-o cu cele din SUA.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/de-ce-elevii-din-chitila-spun-ca-merg-la-scoala-ca-n-america-povestea-unei-investitii-europene-de-top-4102007",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjcl/MkYwMSUyRjAxJTJGMzE1MTM0Nl8zMTUx/MzQ2X2NoaXRpbGEtMS5qcGcmdz0xMjAw/Jmg9NjMwJnpjPTEmaGFzaD1hZTQ5YWFi/ZjNlZDY4MDA5ZTY2YzAyNTFiMTQxYjEzZg==.thumb.jpg",
-    "data": "2027-01-01T10:12:30Z"
-  },
-  {
-    "titlu": "Început de an plin de bucurie pentru familia lui Grigore Manoli",
-    "rezumat": "Familia antreprenorului Grigore Manoli s-a mărit în prima zi a anului 2027. Soția acestuia a adus pe lume cel de-al patrulea copil al cuplului.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/9fa71b243ec779fb/video-la-noi-a-venit-mosul-bucurie-in-familia-lui-grigore-manoli-sotia-sa-a-nascut-al-patrulea-copil-in-prima-zi-din-2027.html",
-    "imagine": "https://media.unimedia.info/unimedia/20270101110156/660e8894a1d8985338db2dc9eeb2cf5b14c0f292cc9f2462e434232df5c2d466.jpg",
-    "data": "2027-01-01T10:12:30Z"
-  },
-  {
-    "titlu": "Lituania a preluat președinția Consiliului Uniunii Europene",
-    "rezumat": "Lituania asigură de la 1 ianuarie 2027 conducerea prin rotație a Consiliului UE pentru un mandat de șase luni. Printre principalele obiective se numără întărirea apărării europene, sprijinirea Ucrainei și avansarea negocierilor de aderare pentru Republica Moldova.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/lituania-preia-presedintia-consiliului-ue-apararea-europei-si-aderarea-ucrainei-si-moldovei-printre-prioritati",
-    "imagine": "https://realitatea.md/wp-content/uploads/2027/01/ue.jpg",
-    "data": "2027-01-01T10:12:30Z"
-  },
-  {
-    "titlu": "Marea Britanie interzice treptat vânzarea de tutun pentru generațiile tinere",
-    "rezumat": "O nouă lege adoptată în Marea Britanie interzice definitiv comercializarea produselor din tutun persoanelor născute după 31 decembrie 2008. Măsura are ca scop eradicarea fumatului pe termen lung în rândul noilor generații.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/lege-unica-in-lume-adoptata-in-marea-britanie-pentru-a-eradica-fumatul-in-randul",
-    "imagine": "https://www.datocms-assets.com/43475/1776866168-lege-antifumat.jpg?auto=format&fit=max&w=1200",
-    "data": "2027-01-01T10:12:30Z"
-  },
-  {
-    "titlu": "Noi reguli fiscale și salarii majorate în Republica Moldova",
-    "rezumat": "Începând cu 1 ianuarie, salariul minim a crescut la 7.000 de lei, iar bugetarii beneficiază de majorări salariale. Totodată, noua politică fiscală aduce taxe suplimentare pentru carburanți, produse din tutun și servicii de alimentație publică.",
-    "sursa": "Jurnal.md",
-    "regiune": "MD",
-    "link": "https://www.jurnal.md/ro/news/96f8eb249b40b99e/salarii-mai-mari-dar-si-taxe-noi-ce-se-schimba-de-astazi-in-buzunarele-moldovenilor.html",
-    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20270101110152/a3d6cbd5-944e-4dad-ba53-1585c13410a5.jpg",
-    "data": "2027-01-01T10:12:30Z"
-  },
-  {
-    "titlu": "Horoscopul zilei de 1 ianuarie 2027",
-    "rezumat": "Află ce rezervă astrelor semnelor zodiacale în prima zi a noului an. Previziuni astrologice complete pentru carieră, dragoste și sănătate.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/horoscopul-zilei-01012027",
-    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b3776c91ec5f_horoscop_6.webp",
-    "data": "2027-01-01T10:12:30Z"
-  },
-  {
-    "titlu": "Bilanțul echipei naționale de fotbal a Moldovei pentru anul 2026",
-    "rezumat": "Selecționata Republicii Moldova a trecut printr-un an plin de provocări și reconstrucție sub conducerea lui Lilian Popescu. Parcursul echipei a inclus atât momente bune, cât și rezultate dezamăgitoare pe parcursul preliminariilor.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93861/echipa-nationala-de-fotbal-a-republicii-moldova-in-anul-2026-de-la-ascensiunea-lui-sergiu-perciun-si-petru-popescu-pana-la-dezamagirea-din-meciul-de-",
-    "imagine": "https://storage.moldova1.md/images/6ec5712f-357b-4af4-b2cb-86d376170754.jpg",
-    "data": "2027-01-01T10:12:30Z"
-  },
-  {
-    "titlu": "Elon Musk a prezentat noua generație a robotului humanoid Optimus",
-    "rezumat": "Tesla a demonstrat capabilitățile noii generații a robotului Optimus prin intermediul unor imagini în care doi roboți joacă fotbal autonom. Inovația marchează un pas important în dezvoltarea roboticii umane.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2027/video-elon-musk-a-prezentat-noua-generatie-a-robotului-optimus-imaginile-spectaculoase-in-care-doi-roboti-tesla-joaca-fotbal-fara-interventia-oamenilor",
-    "imagine": "https://playtech.ro/wp-content/uploads/2027/01/Tesla-robot-Optimus-3.jpg",
     "data": "2027-01-01T10:12:30Z"
   }
 ]
