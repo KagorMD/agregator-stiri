@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Compania fondată de doi români în SUA a ajuns la o valoare record",
+    "rezumat": "Databricks, cofondată de românii Ion Stoica și Matei Zaharia, a încheiat anul cu o evaluare de 236 de miliarde de dolari. Compania a înregistrat o creștere spectaculoasă de la înființarea sa în 2013.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/performanta-uriasa-pentru-doi-romani-care-au-fondat-o-companie-in-sua-databricks-a-ajuns-sa-valoreze-236-de-miliarde-de-dolari-crestere-de-peste-5-000-de-ori-de-la-infiintare_1009954.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2027/01/Zaharia-si-Stoica-databricks.webp",
+    "data": "2027-01-02T15:32:29Z"
+  },
+  {
+    "titlu": "Primul zgârie-nori din lemn din lume va fi inaugurat în 2027",
+    "rezumat": "Un nou edificiu impresionant construit în întregime din lemn își va deschide porțile în anul 2027. Proiectul marchează o premieră importantă în arhitectura sustenabilă modernă.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/un-zgarie-nori-din-lemn-urmeaza-sa-fie-inaugurat-in-2027-unde-se-afla-edificiul",
+    "imagine": "https://realitatea.md/wp-content/uploads/2027/01/atlasian.jpeg",
+    "data": "2027-01-02T15:32:29Z"
+  },
+  {
+    "titlu": "Trump susține că ofensiva din Iran va continua până la victoria totală",
+    "rezumat": "În cadrul primei conferințe de presă de după recentele atacuri, Donald Trump și-a apărat campania militară. El a criticat opoziția democrată și a reluat acuzațiile la adresa regimului iranian.",
+    "sursa": "Euronews",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2027/01/02/trump-says-us-will-fight-iran-until-total-victory-despite-democratic-opposition",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/58/24/1200x675_cmsv2_73167e4c-8aee-5f84-bf31-55595e253200-10055824.jpg",
+    "data": "2027-01-02T15:32:29Z"
+  },
+  {
+    "titlu": "Trafic aglomerat pe Valea Prahovei la întoarcerea din vacanța de Revelion",
+    "rezumat": "Turiștii care și-au petrecut sfârșitul de an la munte s-au întors spre București și Ploiești, formând coloane de mașini. S-a circulat îngreunat pe Valea Prahovei, în special în stațiunile Bușteni și Sinaia.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/trafic-de-cosmar-pe-valea-prahovei-coloane-de-2583358.html",
+    "imagine": "https://cdn.adh.reperio.news/image-b/ba59ea1c-8a0d-4c4b-a71c-46e43986133e/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2027-01-02T15:32:29Z"
+  },
+  {
+    "titlu": "Marco Rubio: Trump a epuizat toate căile diplomatice în conflictul cu Iranul",
+    "rezumat": "Secretarul de stat american a susținut decizia președintelui de a relua acțiunile militare. Potrivit oficialului, regimul de la Teheran a respins constant orice efort de pace și diplomație.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/atacuri-in-iran-marco-rubio-afirma-ca-trump-a-epuizat-eforturile-diplomatice-cu-iranul-ei-resping-pacea-resping-diplomatia-1922401002002027011723112954",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23112954/1/marco-rubio-doral-13-dec-afp.jpg?width=640",
+    "data": "2027-01-02T15:32:29Z"
+  },
+  {
+    "titlu": "Incident feroviar grav în Gara de Nord din Capitală",
+    "rezumat": "Un tren de pasageri a trecut de opritoarele de la capătul liniei în Gara de Nord din București. O bucată de șină a ajuns pe peron în urma impactului care putea avea consecințe deosebit de grave.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/incident-feroviar-gara-de-nord-tren-cfr-suceava-21104054",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/10/incident-in-bucuresti-o-persoana-a-fost-lovita-de-tren-in-gara-de-nord-ce-transmite-crf-calatori-scaled.jpg",
+    "data": "2027-01-02T15:32:29Z"
+  },
+  {
+    "titlu": "Robotaxiurile ar putea circula pe străzile Londrei începând din 2027",
+    "rezumat": "Londonezii ar putea comanda primele vehicule complet autonome încă din primele luni ale anului 2027. Mai multe companii testează deja vehiculele, așteptând noile reglementări pentru transportul comercial fără șofer.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/9c9753df68fc38bb/robotaxiurile-ar-putea-ajunge-pe-strazile-londrei-in-primele-luni-ale-anului-2027-in-prezent-mai-multe-companii-testeaza-vehicule-autonome.html",
+    "imagine": "https://media.unimedia.info/unimedia/2027010216010/7816fd9a5afcf2792f4291211f97debeae439a13edf66a97ce02d78598eb6e47.png",
+    "data": "2027-01-02T15:32:29Z"
+  },
+  {
+    "titlu": "Valori de trafic ridicate și rute alternative pe Valea Prahovei",
+    "rezumat": "Șoferii care s-au întors din stațiunile montane au întâmpinat aglomerație pe DN1. Numeroși turiști au părăsit Valea Prahovei și județul Brașov, formând coloane lungi de mașini spre Capitală.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/valea-prahovei-aglomerata-dupa-vacanta-de-revelion-rutele-alternative-spre-bucuresti.html",
+    "imagine": "https://stirileprotv.ro/img/2026/08/09/133925/trafic-a2.jpg?fm=jpg&q=80&fit=crop&crop=5472%2C3080%2C0%2C568&watermark=og&w=1280",
+    "data": "2027-01-02T15:32:29Z"
+  },
+  {
+    "titlu": "Donald Trump acuză Iranul că încearcă permanent să obțină arme nucleare",
+    "rezumat": "Președintele american a catalogat regimul de la Teheran drept o dictatură fanatică și însetată de sânge. El a justificat reluarea operațiunilor militare prin amențuirile repetate și tentativele Iranului de a comite asasinate.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/trump-iranul-urmareste-fara-incetare-sa-obtina-arme-nucleare",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2027/01/1798903840459-96rcodiu0jq.jpg",
+    "data": "2027-01-02T15:32:29Z"
+  },
+  {
     "titlu": "Miniștrii de externe din UE se reunesc urgent pe fondul conflictului din Iran",
     "rezumat": "Șefa diplomației UE, Kaja Kallas, a convocat o reuniune extraordinară duminică. Măsura vine după reluarea atacurilor aeriene între SUA, Israel și Iran.",
     "sursa": "Digi24",
@@ -6217,86 +6298,5 @@
     "link": "https://moldova1.md/p/94002/mai-putine-scumpiri-venituri-mai-mari-si-locuri-de-munca-stabile-asteptarile-moldovenilor-de-la-2027",
     "imagine": "https://storage.moldova1.md/images/1c2e44eb-b111-4eec-80d2-63d79f3e6258.jpg",
     "data": "2027-01-01T19:22:33Z"
-  },
-  {
-    "titlu": "Moment tensionat între Cristiano Ronaldo și Istvan Kovacs",
-    "rezumat": "Starul portughez Cristiano Ronaldo a avut o serie de reproșuri la adresa arbitrului român Istvan Kovacs. Incidentul a avut loc în startul derby-ului din Arabia Saudită, după un gol anulat.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/international/cristiano-ronaldo-istvan-kovacs-moment-tensionat-al-nassr-al-hilal-21103613",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2027/01/ronaldo-istvan-kovacs.jpg",
-    "data": "2027-01-01T19:22:33Z"
-  },
-  {
-    "titlu": "Lituania preia președinția UE cu accent pe apărare și extindere",
-    "rezumat": "Lituania a preluat președinția Consiliului UE. Printre principalele obiective se numără consolidarea apărării europene și susținerea aderării Republicii Moldova și Ucrainei.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/lituania-a-preluat-presedintia-consiliului-ue-apararea-europei-si-aderarea-republicii-moldova-si-ucrainei-printre-prioritati",
-    "imagine": "https://www.ziarulnational.md/getimages/647x555x2/large/6b37ec662dbb6_lituania-presedintia-ue.webp",
-    "data": "2027-01-01T19:12:32Z"
-  },
-  {
-    "titlu": "Vreme caldă duminică, urmată de un nou val de frig",
-    "rezumat": "România va înregistra temperaturi de până la 18 grade duminică, însă de luni vremea se va răci brusc. Țara noastră va resimți efectele furtunii Eric, care afectează deja Europa Centrală și de Vest.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/meteo/duminica-vor-fi-18-grade-in-romania-dar-de-luni-2583246.html",
-    "imagine": "https://cdn.adh.reperio.news/image-8/8051ad07-4168-4e60-bdec-89a7be2da575/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2027-01-01T19:12:32Z"
-  },
-  {
-    "titlu": "Bulele de săpun ajută la studiul vortexurilor cuantice",
-    "rezumat": "Cercetătorii au descoperit că ecuațiile care descriu fluxul unei soluții de săpun în jurul unui obstacol imită comportamentul cuantic. Această metodă simplifică modelarea unor fenomene fizice exstice.",
-    "sursa": "Ars Technica",
-    "regiune": "INT",
-    "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles",
-    "imagine": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251.jpg",
-    "data": "2027-01-01T19:12:32Z"
-  },
-  {
-    "titlu": "Cum să preiei controlul asupra propriilor fluxuri de social media",
-    "rezumat": "Dacă vrei să reduci stresul digital fără să renunți la rețelele sociale, există metode eficiente de a-ți curăța feed-ul. Ajustarea setărilor te poate ajuta să ai o experiență online mult mai plăcută.",
-    "sursa": "TechCrunch",
-    "regiune": "INT",
-    "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
-    "imagine": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
-    "data": "2027-01-01T19:12:32Z"
-  },
-  {
-    "titlu": "Tendințele majore în inteligența artificială pentru anul 2027",
-    "rezumat": "Investitorul Michael Cembalest analizează provocările din domeniul tehnologic, de la problemele Nvidia până la excesul de putere de calcul. Investițiile în inteligența artificială își revin puternic la începutul lui 2027.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/jpmorgan-investors-top-ai-trends-to-watch-compute-nvidia-2027-1",
-    "imagine": "https://i.insider.com/6b37dfce3b3f4da20865983b?width=1200&format=jpeg",
-    "data": "2027-01-01T19:12:32Z"
-  },
-  {
-    "titlu": "SIE recrutează liceeni pentru cariere în serviciile secrete",
-    "rezumat": "Serviciul de Informații Externe a lansat o campanie de recrutare pentru elevii din clasa a XII-a. Tinerii pot candida pentru zece locuri disponibile la Academia Națională de Informații „Mihai Viteazul”.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/sie-isi-cauta-viitorii-ofiteri-printre-elevii-de-liceu-cum-poti-ajunge-in-serviciile-secrete-ale-romaniei-imediat-dupa-bacalaureat_1009798.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2027/01/https___www.g4media.ro_wp-content_uploads_2026_12_SIE-campanie-de-recrutare-e1798466523142.webp",
-    "data": "2027-01-01T19:12:32Z"
-  },
-  {
-    "titlu": "Detalii noi în accidentul din Suceava cu cetățeni moldoveni",
-    "rezumat": "Microbuzul implicat în accidentul din județul Suceava efectua transport ilegal de persoane. Șoferul ucrainean a fost sancționat, iar vehiculul a fost imobilizat pentru 180 de zile.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/international/noi-detalii-in-cazul-accidentului-din-suceava-in-care-au-fost-raniti-doi-moldoveni-soferul-microbuzului-facea-transport-ilegal-de-persoane-video---2775474.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2027/01/01/1798830042-ca378010-9f4c-415e-a8f2-a3f1042b36ea.webp",
-    "data": "2027-01-01T19:12:32Z"
-  },
-  {
-    "titlu": "Comandanți navali din patru țări se reunesc la Istanbul",
-    "rezumat": "În contextul sutelor de incidente navale înregistrate în Marea Neagră, oficialii militari din România, Bulgaria, Ucraina și Turcia vor discuta despre securitatea regională.",
-    "sursa": "Timpul.md",
-    "regiune": "MD",
-    "link": "https://timpul.md/articol/peste-570-de-nave-lovite-in-marea-neagra-in-2026-potrivit-companiei-ambrey-76465035.html",
-    "imagine": "https://timpul.md/wp-content/uploads/2027/01/peste-570-de-nave-lovite-in-marea-neagra-in-2026-potrivit-companiei-ambrey-76465.webp",
-    "data": "2027-01-01T19:12:32Z"
   }
 ]
