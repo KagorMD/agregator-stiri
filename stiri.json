@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Incendiu violent în Sectorul 6: Un restaurant a fost distrus",
+    "rezumat": "Un incendiu puternic a izbucnit sâmbătă dimineață la un restaurant din Sectorul 6 al Capitalei. Flăcările s-au extins și la un local învecinat, iar pompierii nu au putut salva construcția din lemn.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/flacarile-care-au-distrus-un-restaurant-din-sectorul-6-au-ajuns-si-la-localul-invecinat-iesea-fum-de-sub-streasina.html",
+    "imagine": "https://stirileprotv.ro/img/2027/01/02/173355/vlcsnap-2027-01-02-19h33m45s011.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
+    "data": "2027-01-02T17:42:10Z"
+  },
+  {
+    "titlu": "Donald Trump anunță moartea liderului suprem iranian Mojtaba Khamenei",
+    "rezumat": "Liderul suprem al Iranului, Mojtaba Khamenei, ar fi fost ucis în urma unor atacuri aeriene lansate de SUA și Israel pe 1 ianuarie. Informația a fost făcută publică de Donald Trump.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/news/iran-supreme-leader-mojtaba-khamenei-us-israel-strikes",
+    "imagine": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/03/09/e709747c-06e9-425d-80e7-8bff43280fd4/thumbnail/1200x630/981497e39004c3f19b3261f8983e9a46/mojtaba-khamenei.jpg",
+    "data": "2027-01-02T17:42:10Z"
+  },
+  {
+    "titlu": "Noile atacuri din Orientul Mijlociu blochează exporturile energetice",
+    "rezumat": "Escaladarea conflictului din Iran afectează grav sectorul energetic din Golful Persic. Autoritățile au oprit producția, au închis porturile și au evacuat petrolierele.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/noile-atacuri-asupra-iranului-paralizeaza-activitatea-energetica-in-toata-zona-golfului-persic-urmeaza-o-noua-criza-globala_1009966.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/03/qatarLNG.jpg",
+    "data": "2027-01-02T17:42:10Z"
+  },
+  {
+    "titlu": "Guvernul român își exprimă îngrijorarea privind situația din Orientul Mijlociu",
+    "rezumat": "Premierul a transmis un mesaj de îngrijorare cu privire la evoluțiile recente din Orientul Mijlociu. Sunt vizate impactul asupra securității naționale, sectorului energetic și alte domenii conexe.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/luca-niculescu-dupa-ce-sua-si-israel-au-reluat-atacurile-asupra-iranului-suntem-preocupati-de-evolutiile-extrem-de-ingrijoratoare-4103543",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjI4JTJGMzE0NzA1N18zMTQ3/MDU3X2x1Y2EtbmljdWxlc2N1LXNlZGlu/dGEtZ3V2ZXJuLWZvdG8tZ292LXJvLmpw/ZyZ3PTEyMDAmaD02MzAmemM9MSZoYXNo/PWRiMDY5M2YyMDZhZTM4ZTVjNDE0NTRiOTQ4MmY3M2Q0.thumb.jpg",
+    "data": "2027-01-02T17:42:10Z"
+  },
+  {
+    "titlu": "Atacuri masive ale SUA și Israelului asupra Iranului",
+    "rezumat": "Forțele americane și israeliene au lovit orașe, infrastructură critică și facilități nucleare. Operațiunea a afectat 27 din cele 31 de provincii ale Iranului.",
+    "sursa": "Channel 4 News",
+    "regiune": "INT",
+    "link": "https://www.channel4.com/news/us-israeli-strikes-hit-iran-as-conflict-escalates",
+    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2027/01/HILSUM-VT.jpg",
+    "data": "2027-01-02T17:42:10Z"
+  },
+  {
+    "titlu": "Benjamin Netanyahu cere schimbarea regimului de la Teheran",
+    "rezumat": "Prim-ministrul israelian și-a exprimat sprijinul pentru guvernul condus de Gadi Eisenkot. Totodată, acesta a solicitat înlăturarea regimului actual de la Teheran în contextul conflictului.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/netanyahu-sustine-guvernul-lui-eisenkot-dupa-atacurile-asupra-iranului-si-cere-rasturnarea-regimului-de-la-teheran",
+    "imagine": "https://www.ziarulnational.md/getimages/860x476x2/large/6b3921b5986ea_benjamin-netanyahu-gadi-eisenkot-10-nov-juramant-knesset-afp.webp",
+    "data": "2027-01-02T17:42:10Z"
+  },
+  {
+    "titlu": "Explicația psihologică a râsului nervos în situații tensionate",
+    "rezumat": "Psihologii explică motivele pentru care oamenii reacționează prin râs atunci când sunt stresați sau nervoși. Acest mecanism este corelat cu gestionarea tensiunii emoționale acumulate.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/de-ce-rad-oamenii-atunci-cand-sunt-nervosi-21104158",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2027/01/man-yelling-outdoors-in-a-field-2026-09-21-13-07-13-utc-scaled.jpg",
+    "data": "2027-01-02T17:42:10Z"
+  },
+  {
+    "titlu": "Arsenal și Liverpool se impun în etapa din Premier League",
+    "rezumat": "Arsenal Londra s-a impus în fața celor de la Ipswich cu scorul de 2-0, menținându-se pe primul loc în clasament. Victoria a fost adusă de o dublă înscrisă de Martin Ödegaard.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/premier-league-victorii-pentru-liverpool-si-arsenal-1922402802022027011923113268",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23113268/1/premier-league-01.jpg?width=640",
+    "data": "2027-01-02T17:42:10Z"
+  },
+  {
     "titlu": "Românii preferă plata ramburs: lideri în UE la coletele achitate cash",
     "rezumat": "Deși comerțul online a depășit nouă milioane de utilizatori în 2026, digitalizarea plăților rămâne în urmă. România ocupă locul opt mondial la plata coletelor în numerar, fiind prima în Uniunea Europeană.",
     "sursa": "Economica.net",
@@ -6226,77 +6298,5 @@
     "link": "https://www.mediafax.ro/externe/opozitie-fata-de-noile-atacuri-asupra-iranului-inclusiv-din-partea-unui-fost-aliat-al-lui-trump-un-exercitiu-jalnic-de-diversiune-politica-23868559",
     "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/10/8163601-hepta_mediafax_foto-dpa_hepta.jpg",
     "data": "2027-01-02T01:12:47Z"
-  },
-  {
-    "titlu": "De ce durează luni de zile o investigație RMN deși spitalele au fonduri",
-    "rezumat": "Pacienții care au nevoie de un RMN gratuit în sistemul public se confruntă cu liste de așteptare de câteva luni. Deși există finanțare, spitalele reușesc cu greu să acopere cererea mare de programări.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/sanatate/rmn-gratuit-dar-cu-luni-de-asteptare-de-ce-nu-2579064.html",
-    "imagine": "https://cdn.adh.reperio.news/image-d/d9cca559-f770-4c52-913f-92b10962b3bd/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2027-01-02T01:12:47Z"
-  },
-  {
-    "titlu": "Sirene de alarmă și avertismente pe telefoane în Israel",
-    "rezumat": "Autoritățile israeliene au emis alerte de urgență pe telefoanele mobile și au activat sirenele în urma riscului unor atacuri cu rachetă. Corespondenții de la fața locului confirmă că populația a fost avertizată să se adăpostească.",
-    "sursa": "BBC News",
-    "regiune": "INT",
-    "link": "https://www.bbc.com/news/videos/cw8dd17gjn0jo",
-    "imagine": "https://ichef.bbci.co.uk/news/1024/branded_news/6f71/live/3c26c2f0-0645-11f2-b1a7-45fae369868f.jpg",
-    "data": "2027-01-02T01:02:44Z"
-  },
-  {
-    "titlu": "Noi atacuri aeriene lansate de SUA și Israel în Iran",
-    "rezumat": "Statele Unite și Israelul au efectuat raiduri împotriva unor situri de rachete și comandanți iranieni. Președintele Donald Trump a declarat că aceste operațiuni au rolul de a opri programul nuclear al Teheranului.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/us-and-israel-strike-iranian-commanders-missile-sites-air-defenses-2027-1",
-    "imagine": "https://i.insider.com/6b384093616bd8d572a475ee?width=1200&format=jpeg",
-    "data": "2027-01-02T01:02:44Z"
-  },
-  {
-    "titlu": "Explozii în serie și riposte militare între Iran, SUA și Israel",
-    "rezumat": "Mai multe explozii au fost raportate vineri noapte în orașe iraniene precum Teheran și Isfahan, în cadrul unei noi ofensive a SUA și Israelului. În replică, Iranul susține că a lansat un atac zdrobitor, în timp ce Israelul a instituit măsuri stricte de apărare.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/update-trump-anunta-ofensiva-militara-impotriva-iranului-aduce-acuzatii-grave-democratii-vor-l-blocheze-teheranul-afirma-lansat-riposta-zdrobitoare-masuri-luate-israel-operatiunea-ar-putea-dura-1922405402002027010023110964",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23110964/3/iranmap2019.jpg?width=640",
-    "data": "2027-01-02T01:02:44Z"
-  },
-  {
-    "titlu": "Democrații americani pregătesc măsuri legislative împotriva războiului din Iran",
-    "rezumat": "Viitorul preşedinte al Camerei Reprezentanţilor, Hakeem Jeffries, a anunţat că democraţii vor iniţia o rezoluţie în noul Congres pentru a limita acţiunile preşedintelui Donald Trump legate de Iran.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/atacuri-in-iran-democratii-vor-initia-proiecte-de-lege-pentru-a-pune-capat-razboiului-anunta-viitorul-presedinte-al-camerei-reprezentantilor-1922404402282027010223111084",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23111084/1/schumer-jeffries-x.jpg?width=640",
-    "data": "2027-01-02T00:52:28Z"
-  },
-  {
-    "titlu": "Cum să folosești eficient frunzele uscate în grădină",
-    "rezumat": "Frunzele uscate nu trebuie aruncate, ci pot fi valorificate cu succes ca mulci, compost sau material organic pentru sol. Aceste soluții practice te ajută să îmbunătățești calitatea grădinii tale fără a da foc frunzelor.",
-    "sursa": "Timpul.md",
-    "regiune": "MD",
-    "link": "https://timpul.md/articol/ce-facem-cu-frunzele-uscate-99826.html",
-    "imagine": "https://timpul.md/wp-content/uploads/2016/11/leaves-3845315_960_720.jpg",
-    "data": "2027-01-02T00:52:28Z"
-  },
-  {
-    "titlu": "Trei moduri simple de a purta o broșă cu stil",
-    "rezumat": "Află cum să alegi și să asortezi o broșă pentru a transforma ținutele simple. Accesoriul poate fi purtat pe sacouri, rochii sau genți, în funcție de ocazie.",
-    "sursa": "Timpul.md",
-    "regiune": "MD",
-    "link": "https://timpul.md/articol/brosa-un-accesoriu-pentru-toate-timpurile-26789.html",
-    "imagine": "https://timpul.md/wp-content/uploads/2011/09/brosa-1.jpg",
-    "data": "2027-01-02T00:42:05Z"
-  },
-  {
-    "titlu": "Rachete lansate din Iran spre Israel; spațiul aerian a fost închis",
-    "rezumat": "Armata israeliană a detectat rachete lansate dinspre Iran și a impus restricții la nivel național. În același timp, autoritățile au decis suspendarea tuturor zborurilor comerciale.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/atacuri-in-iran-israelul-a-detectat-rachete-lansate-din-iran-catre-teritoriul-sau-israelul-suspenda-zborurile-comerciale-si-impune-restrictii-la-nivel-national-1922403502002027010123111007",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23111007/1/israel-steag.jpg?width=640",
-    "data": "2027-01-02T00:42:05Z"
   }
 ]
