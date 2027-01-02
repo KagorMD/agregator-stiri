@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Donald Trump avertizează că regimul de la Teheran vrea arme nucleare",
+    "rezumat": "Fostul președinte american declară că autoritățile din Iran încearcă în mod constant să obțină armament nuclear. Declarațiile vin pe fondul tensiunilor recente din Orientul Mijlociu.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/trump-despre-atacurile-in-iran-regimul-de-la-teheran-urmareste-fara-incetare-obtinerea-armelor-nucleare",
+    "imagine": "https://www.ziarulnational.md/getimages/1126x582x2/large/6b3913a09bcd3_trump.webp",
+    "data": "2027-01-02T16:12:22Z"
+  },
+  {
+    "titlu": "Programul matinal difuzat în direct pe platformele digitale",
+    "rezumat": "Jurnalul de știri matinal este prezentat de Errol Barnett în fiecare zi a săptămânii. Emisiunea poate fi urmărită gratuit pe aplicația dedicată și pe diverse platforme de streaming.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/cbs-news-mornings",
+    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/2025/01/07/134197a0-5bf0-4a79-927e-a83125e676c8/epg-cbs-morningnews.jpg",
+    "data": "2027-01-02T16:12:22Z"
+  },
+  {
+    "titlu": "Apel pentru susținerea presei independente dedicate educației",
+    "rezumat": "Publicația oferă zilnic analize, noutăți oficiale și interviuri din domeniul educațional. Cetățenii pot direcționa o parte din impozitul pe venit pentru a sprijini aceste proiecte.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/sustine-jurnalismul-educational-independent-redirectioneaza-35-din-impozitul-pe-venit-catre-asociatia-edupedu-pentru-educatie",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2025/05/dreamstime_m_1886303601.jpg",
+    "data": "2027-01-02T16:12:22Z"
+  },
+  {
+    "titlu": "Profilul demografic și financiar al locuitorilor din cartierul Pipera",
+    "rezumat": "Zona de nord a Capitalei atrage numeroși profesioniști cu venituri ridicate datorită noilor ansambluri rezidențiale. Cu toate acestea, datele statistice oficiale despre această comunitate sunt dificil de centralizat.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/imobiliare/profil-socio-economic-locuitori-cartier-pipera-the-district-report-2029492",
+    "imagine": "https://s2.ziareromania.ro/?mmid=ce8b056b262f0774b5",
+    "data": "2027-01-02T16:12:22Z"
+  },
+  {
+    "titlu": "Avertismentul șefului CIA privind riscul unor atacuri neconvenționale în Iran",
+    "rezumat": "Directorul CIA susține că liderii de la Teheran ar fi autorizat folosirea de armament chimic și biologic. Informația scoate în evidență escaladarea riscurilor în regiune.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/seful-cia-face-dezvaluiri-de-pe-frontul-din-iran-pericol-de-atacuri-cu-arme-chimice-si-biologice_1009957.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2027/01/ratcliffe.jpg",
+    "data": "2027-01-02T16:12:22Z"
+  },
+  {
+    "titlu": "Cercetătorii au descifrat misterul unui vulcan uriaș din Oceanul Pacific",
+    "rezumat": "Oamenii de știință au descoperit cum s-a format cel mai mare platou oceanic de pe Pământ. Fenomenul este explicat printr-o combinație rară de căldură intensă și rocă topită din adâncurile planetei.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215225741.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/deep-sea-earthquake.webp",
+    "data": "2027-01-02T16:12:22Z"
+  },
+  {
+    "titlu": "Incendiu devastator: Uncunoscută rămășița fostului local Roz Cafe Lujerului",
+    "rezumat": "Un restaurantcunoscut din zona Lujerului a fost distrus complet în urma unui incendiu violent. Imaginile surprinse de la fața locului arată că imobilul a fost ars din temelii.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/nu-a-mai-ramas-nimic-din-roz-cafe-unul-dintre-cele-mai-populare-restaurante-din-sectorul-6-21104090",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2027/01/roz-cafe.png",
+    "data": "2027-01-02T16:12:22Z"
+  },
+  {
+    "titlu": "Noi reglementări fiscale pentru companiile străine din Republica Moldova",
+    "rezumat": "Modificările aduse Legii privind investițiile obligă firmele cu capital străin să achite contribuții sociale pentru angajații din afara țării. Noile reguli au intrat deja în vigoare.",
+    "sursa": "Timpul.md",
+    "regiune": "MD",
+    "link": "https://timpul.md/articol/firmele-cu-capital-strain-din-moldova-platesc-neconditionat-contributii-sociale-pentru-cetatenii-straini-88612a0d.html",
+    "imagine": "https://timpul.md/wp-content/uploads/2027/01/firmele-cu-capital-strain-din-moldova-platesc-neconditionat-contributii-sociale-.webp",
+    "data": "2027-01-02T16:12:22Z"
+  },
+  {
+    "titlu": "Iranul amenință cu represatorii militare după noi atacuri israeliene și americane",
+    "rezumat": "Autoritățile iraniene promit un răspuns militar ferm în urma unor lovituri care au vizat oficiali și infrastructura civilă. Incidentele recente au dus și la întreruperea accesului la internet în întreaga țară.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b38a7ce-1798875086.jpg?resize=1920%2C1440",
+    "data": "2027-01-02T16:12:22Z"
+  },
+  {
+    "titlu": "Poliția din Germania o caută pe Olga Evstratova pentru sabotaj",
+    "rezumat": "O tânără în vârstă de 23 de ani este căutată de autoritățile germane fiind suspectată de sabotarea sistemelor frigorifice din magazine. Aceasta este vizată într-o anchetă privind atacuri asupra unor supermarketuri.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/securitate-informatica/o-rusoaica-de-23-de-ani-cautata-de-politia-germana-pentru-atacuri-cibernetice-asupra-frigiderelor-si-congelatoarelor-din-supermarketuri-europene-19292311",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2027/01/portret-tanara-par-lung-saten-gest-liniste.jpg",
+    "data": "2027-01-02T16:12:22Z"
+  },
+  {
     "titlu": "Macron cere încetarea loviturilor și reluarea negocierilor cu Iranul",
     "rezumat": "Președintele Franței i-a îndemnat pe americani și israelieni să oprească atacurile asupra Iranului. De asemenea, acesta a cerut Teheranului să revină la masa negocierilor privind amenințările nucleare.",
     "sursa": "Euronews",
@@ -6208,95 +6298,5 @@
     "link": "https://ziare.com/sinucidere/pacient-cazut-etaj-cladire-spital-brasov-2056886",
     "imagine": "https://s2.ziareromania.ro/?mmid=0e16556b4586872dc7",
     "data": "2027-01-01T20:32:15Z"
-  },
-  {
-    "titlu": "Misiunea ONU începe retragerea din Liban",
-    "rezumat": "Căștile albastre ale UNIFIL își încetează operațiunile și încep retragerea din Liban. Acestea au acționat ca forță de menținere a păcii între Israel și Liban încă din 1978.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b37ff81-1798832001.jpg?resize=1920%2C1440",
-    "data": "2027-01-01T20:32:15Z"
-  },
-  {
-    "titlu": "Misiune contra cronometru în Munții Maramureșului",
-    "rezumat": "Un cetățean ucrainean și un salvamontist rănit au fost coborâți în siguranță din munte. Operațiunea de salvare a durat 27 de ore.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/un-ucrainean-si-un-salvamontist-accidentat-coborati-din-muntii-maramuresului-dupa-o-interventie-de-27-de-ore-4102713",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjcl/MkYwMSUyRjAxJTJGMzE1MTY0N18zMTUx/NjQ3X3NhbHZhbW9udC1tYXJhbXVyZXMt/MWEucG5nJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9MmJlNTEzZDc3ZGUyYmEyOTljNmQ1MzNhZjUxZmE2ZmQ=.thumb.jpg",
-    "data": "2027-01-01T20:32:15Z"
-  },
-  {
-    "titlu": "Șofer de Uber, arestat după ce a furat 26.000 de dolari de la o bătrână",
-    "rezumat": "Un șofer de ridesharing a fost reținut după ce a recunoscut că a păcălit o clientă în vârstă de 90 de ani. În loc să îi ia doar prețul cursei, de 18 dolari, acesta i-a golit conturile bancare.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/sofer-uber-femeie-90-de-ani-frauda-26500-dolari-florida-21103644",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2027/01/uber.jpg",
-    "data": "2027-01-01T20:22:10Z"
-  },
-  {
-    "titlu": "Cele cinci orașe din SUA în care un călător experimentat ar alege să trăiască",
-    "rezumat": "După ce a vizitat toate cele 50 de state americane și peste 400 de orașe, un călător pasionat a dezvăluit care sunt singurele cinci locuri pe care le-ar numi „acasă”. Selecția include destinații diverse, de la Los Angeles până la New Orleans.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/cities-i-would-live-in-after-visiting-all-50-states-2027-1",
-    "imagine": "https://i.insider.com/6b197786b54e5809c74e066b?width=1200&format=jpeg",
-    "data": "2027-01-01T20:22:10Z"
-  },
-  {
-    "titlu": "Tensiunile dintre Sudan și Etiopia amenință să declanșeze un conflict regional",
-    "rezumat": "Extinderea conflictului din Sudan spre granița cu Etiopia amplifică temerile privind un război regional de amploare. Autoritățile de la Khartoum acuză vecinul etiopian că sprijină grupările paramilitare, în timp ce alte puteri regionale își manifestă interesele strategice.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/un-nou-razboi-risca-sa-izbucneasca-in-africa-tensiunile-dintre-sudan-si-etiopia-ameninta-sa-atraga-si-alte-puteri-regionale",
-    "imagine": "https://realitatea.md/wp-content/uploads/2027/01/etiopia-sudan.webp",
-    "data": "2027-01-01T20:22:10Z"
-  },
-  {
-    "titlu": "Ministrul Educației: Părinții au responsabilitatea principală pentru abandonul școlar din motive financiare",
-    "rezumat": "Ministrul Educației, Sorin Costreie, susține că vina pentru copiii care renunță la școală din cauza sărăciei aparține în primul rând familiei. Declarația a fost făcută în cadrul unui podcast recent.",
-    "sursa": "Edupedu",
-    "regiune": "RO",
-    "link": "https://www.edupedu.ro/ministrul-educatiei-sorin-costreie-despre-copiii-care-abandoneaza-scoala-pentru-ca-parintii-nu-au-bani-de-transport-sau-de-haine-cred-ca-responsabilitatea-directa-unu-este-a-parintilor",
-    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/10/836330848_1549595920541089_1217930863242298800_n.jpg",
-    "data": "2027-01-01T20:22:10Z"
-  },
-  {
-    "titlu": "Donald Trump majorează tarifele vamale pentru mașinile și piesele auto din Canada",
-    "rezumat": "Casa Albă a anunțat creșterea taxelor vamale pentru autovehiculele și componentele auto importate din Canada, de la 25% la 35%. Măsura riscă să reaprindă tensiunile comerciale dintre cele două state nord-americane.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/sua/donald-trump-reaprinde-razboiul-comercial-cu-canada-tarifele-pentru-masini-si-piese-auto-cresc-de-la-25-la-35-4102693",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMSUyRjAxJTJGMjQxMzEzNl8yNDEz/MTM2XzIwMjUtMTAtMDdUMTY1ODA4Wl8x/MzU4OTgyNTg3X1JDMjQ3SEFSWTBSOF9S/VFJNQURQXzNfVVNBLVRSVU1QLUNBTkFE/QS0xLmpwZyZ3PTEyMDAmaD02MzAmemM9/MSZoYXNoPWFkYThlODhjNmUwMzUxNzFlNDU4ODAxMGI5ZmI5NTM4.thumb.jpg",
-    "data": "2027-01-01T20:22:10Z"
-  },
-  {
-    "titlu": "Perioadă dificilă pentru Mihai Lixandru în Arabia Saudită, la scurt timp după transfer",
-    "rezumat": "Fostul mijlocaș al echipei FCSB întâmpină dificultăți majore la formația Al-Fateh, unde s-a transferat în vara anului 2026 pentru 600.000 de euro. Evoluțiile sale modeste din campionatul saudit pun deja sub semnul întrebării viitorul său la club.",
-    "sursa": "Digi Sport",
-    "regiune": "RO",
-    "link": "https://www.digisport.ro/fotbal/a-plecat-de-la-fcsb-pentru-600-000-e-si-la-noua-echipa-e-un-cosmar-zero-si-ar-urma-transferul-4689589",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDcl/MkYwNiUyRjI4MzU5NzRfMjgzNTk3NF9t/aWhhaS1saXhhbmRydS5wbmcmdz0xMjAw/Jmg9NjMwJnpjPTEmaGFzaD0wZTFjZjhl/MTUwMjIyMWY1MjFkYzRkNGUyZTViZGViMA==.thumb.jpg",
-    "data": "2027-01-01T20:22:10Z"
-  },
-  {
-    "titlu": "Cetățean ucrainean reținut după ce a zburat ilegal cu un motodeltaplan",
-    "rezumat": "Un motodeltaplan a intrat ilegal în spațiul aerian al Republicii Moldova dinspre Ucraina, îndreptându-se spre România. Ministerul Apărării a anunțat că un cetățean ucrainean a fost reținut în urma acestui incident.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/94006/un-motodeltaplan-a-survolat-ilegal-spatiul-aerian-al-r-moldova-un-cetatean-ucrainean-a-fost-retinut",
-    "imagine": "https://storage.moldova1.md/images/09b742cb-741e-4a3b-b7c9-302e1b8b6dd0.jpg",
-    "data": "2027-01-01T20:12:32Z"
-  },
-  {
-    "titlu": "Cum va influența Mercur retrograd cele 12 zodii în 2027",
-    "rezumat": "Perioadele în care Mercur este retrograd aduc adesea amânări, schimbări de planuri și situații nefinalizate. Astrologii avertizează că documentele, discuțiile și călătoriile pot necesita o atenție sporită în acest an.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/horoscopul-lui-mercur-retrograd-in-2027-ce-schimbari-si-decizii-mari-aduce-anul-nou-pentru-cele-12-zodii",
-    "imagine": "https://realitatea.md/wp-content/uploads/2027/01/horoscop.webp",
-    "data": "2027-01-01T20:12:32Z"
   }
 ]
