@@ -1,5 +1,95 @@
 [
   {
+    "titlu": "Trump susține că Iranul a încercat să-l asasineze la summituri",
+    "rezumat": "Președintele american Donald Trump acuză Iranul că ar fi pus la cale asasinarea sa în timpul unor evenimente internaționale. Liderul de la Casa Albă a folosit aceste acuzații pentru a justifica reluarea operațiunilor militare.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/trump-sustine-ca-iranul-a-incercat-sa-l-asasineze-la-summiturile-nato-si-g7-m-au",
+    "imagine": "https://www.datocms-assets.com/43475/1798901872-donald-trump.jpg?auto=format&fit=max&w=1200",
+    "data": "2027-01-02T15:12:08Z"
+  },
+  {
+    "titlu": "Aeroporturile din Dubai și Tel Aviv, închise din motive de securitate",
+    "rezumat": "Activitatea aeroporturilor din Dubai și Tel Aviv a fost suspendată pe fondul escaladării tensiunilor în Orientul Mijlociu. Autoritățile aeronautice avertizează că zborurile din regiune ar putea suferi modificări majore sau anulări.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/53c0e841f2712910/aeroporturile-din-dubai-si-tel-aviv-au-fost-inchise-pasagerii-sunt-indemnati-sa-verifice-statutul-zborurilor.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20270102120136/8a2d24a9-2c28-49a6-94dc-72ff8fd6e28d.jpg",
+    "data": "2027-01-02T15:12:08Z"
+  },
+  {
+    "titlu": "Donald Trump promite victorie totală în conflictul cu Iranul",
+    "rezumat": "Liderul de la Casa Albă a susținut o conferință de presă în urma reluării atacurilor de amploare lansate de Statele Unite și Israel împotriva Iranului. Acesta a subliniat că Washingtonul nu va renunța la acțiunile militare.",
+    "sursa": "SpotMedia",
+    "regiune": "RO",
+    "link": "https://spotmedia.ro/stiri/eveniment/trump-iese-la-rampa-dupa-atacarea-iranului-nu-renuntam-la-niciun-razboi-vom-avea-o-victorie-totala",
+    "imagine": "https://spotmedia.ro/wp-content/uploads/2027/01/Trump-zambet-The-White-House.jpeg",
+    "data": "2027-01-02T15:12:08Z"
+  },
+  {
+    "titlu": "Gărzile Revoluționare din Iran dezmint informațiile privind moartea lui Khamenei",
+    "rezumat": "Comandantul-șef al Gărzilor Revoluționare, generalul Ahmad Vahidi, a respins relatările apărute în presă despre decesul liderului suprem iranian. Acesta a calificat informațiile drept minciuni venite din partea inamicului.",
+    "sursa": "Timpul.md",
+    "regiune": "MD",
+    "link": "https://timpul.md/articol/generalul-ahmad-vahidi-califica-drept-minciuni-ale-inamicului-relatarile-despre-moartea-lui-khamenei-f8d8e6f0.html",
+    "imagine": "https://timpul.md/wp-content/uploads/2027/01/generalul-ahmad-vahidi-califica-drept-minciuni-ale-inamicului-relatarile-despre-.webp",
+    "data": "2027-01-02T15:12:08Z"
+  },
+  {
+    "titlu": "Ministrul de Externe al Iranului susține că Mojtaba Khamenei este în siguranță",
+    "rezumat": "Șeful diplomației iraniene a transmis că Mojtaba Khamenei este teafăr în urma atacurilor recente. Declarația vine pe fondul situației tensionate și al speculațiilor privind siguranța oficialilor de la Teheran.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/ministrul-de-externe-al-iranului-increzator-ca-mojtaba-khamenei-este-teafar-dupa-atacuri",
+    "imagine": "https://www.ziarulnational.md/getimages/860x474x2/large/6b390591ad551_mojtaba-khamenei-afp1.webp",
+    "data": "2027-01-02T15:12:08Z"
+  },
+  {
+    "titlu": "Trump anunță continuarea războiului cu Iranul și acuză Teheranul",
+    "rezumat": "Președintele american și-a motivat noua ofensivă militară împotriva Iranului prin ambițiile nucleare ale regimului și presupuse comploturi la adresa oficialilor SUA. Trump a afirmat că războiul va continua, în ciuda opoziției interne din Congres.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/video-trump-anunta-ca-razboiul-cu-iranul-va-continua-si-lanseaza-acuzatii-grave-ne-au-mintit-conflict-si-la-washington_1009952.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/09/D.-Trump.jpg",
+    "data": "2027-01-02T15:12:08Z"
+  },
+  {
+    "titlu": "Acuzații grave lansate de Trump la adresa Iranului",
+    "rezumat": "Liderul american susține că Iranul ar fi intenționat să răspândească substanțe periculoase asupra unor zone dens populate. Trump a criticat dur acțiunile autorităților iraniene în cadrul ultimelor declarații publice.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/sunt-bolnavi-trump-acuza-iranul-ca-voia-sa-disperseze-substante-periculoase-asupra-unor-zone-dens-populare",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/11/trump.jpg",
+    "data": "2027-01-02T15:12:08Z"
+  },
+  {
+    "titlu": "Cod portocaliu de viscol și vânt puternic în România",
+    "rezumat": "Meteorologii au emis o avertizare de vreme severă, incluzând ninsori și rafale puternice care pot ajunge la 120 km/h. Vizibilitatea în zonele vizate va scădea semnificativ, sub 50 de metri.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/vremea/cod-portocaliu-de-viscol-in-romania-unde-vor-fi-rafale-de-120-kmh-si-vizibilitate-sub-50-de-metri-677357.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2027%2F1%2F2%2F677357%2Fimagine-ilustrativa-11-dacd3004.jpg&w=1200&h=630&c=1",
+    "data": "2027-01-02T15:12:08Z"
+  },
+  {
+    "titlu": "Motivele pentru care Gadi Eisenkot a reluat războiul cu Iranul",
+    "rezumat": "La scurt timp preluarea mandatului, premierul israelian Gadi Eisenkot i s-a alăturat lui Donald Trump în reluarea operațiunilor militare împotriva Iranului. Decizia contrazice percepția că Benjamin Netanyahu ar fi fost singurul artizan al implicării Washingtonului.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2027/01/02/analysis-why-gadi-eisenkot-took-israel-back-to-war-with-iran",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/57/60/1200x675_cmsv2_bf7e2809-4d18-5f09-b3b5-41fa53bb47d6-10055760.jpg",
+    "data": "2027-01-02T15:12:08Z"
+  },
+  {
+    "titlu": "Trafic intens și timpi de așteptare la frontiera cu Serbia",
+    "rezumat": "Poliția de Frontieră raportează valori ridicate ale traficului pe sensul de intrare în țară. Șoferii întâmpină întârzieri considerabile în punctele de trecere a frontierei de la Foeni, Jimbolia și Moravița.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/trafic-intens-la-frontiera-cu-republica-serbia-pe-sensul-de-intrare-in-romania-se-inregistreaza-timpi-mari-de-asteptare-in-punctele-de-trecere-a-frontierei-foeni-jimbolia-si-moravita-1922400702002027011723112952",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23112952/1/989661759-1722037372902110-4602858569856306979-n.jpg?width=640",
+    "data": "2027-01-02T15:12:08Z"
+  },
+  {
     "titlu": "Andre Duarte dezvăluie cea mai frumoasă amintire la FCSB",
     "rezumat": "Fotbalistul portughez, legitimat la FCSB din 2026, a vorbit despre momentele sale de referință în tricoul echipei bucureștene.",
     "sursa": "Sport.ro",
@@ -6208,95 +6298,5 @@
     "link": "https://www.news.ro/social/ancheta-penala-dupa-ce-un-pacient-a-cazut-de-la-etaj-din-cladirea-spitalului-judetean-brasov-princpala-ipoteza-este-aceea-ca-barbatul-s-a-sinucis-1922404501262027012023110368",
     "imagine": "https://i0.1616.ro/media/2/2701/33586/23110368/1/spitalul-judetean-brasov.jpg?width=640",
     "data": "2027-01-01T18:52:28Z"
-  },
-  {
-    "titlu": "Început de an dificil pentru Edward Iordănescu la conducerea echipei Watford",
-    "rezumat": "Tehnicianul Edward Iordănescu se confruntă cu un start de an extrem de complicat la gruparea engleză Watford. Situația tensionată de la club a stârnit reacții vehemente din partea antrenorului român.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/stranieri/iordanescu-exploziv-comedie-nu-fotbal-anuntul-sau-arata-gravitatea-situatiei-la-watford.html",
-    "imagine": "https://www.sport.ro/img/2027/01/01/184818/iordanescu-explicatii.jpeg?fm=jpg&q=80&fit=crop&crop=960%2C540%2C0%2C0&w=1280",
-    "data": "2027-01-01T18:52:28Z"
-  },
-  {
-    "titlu": "Bursele doctoranzilor din Republica Moldova cresc la peste 12.000 de lei",
-    "rezumat": "Guvernul a aprobat o reformă a finanțării studiilor doctorale. Începând din ianuarie 2027, bursa lunară va crește de la 4.610 la 12.180 de lei.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/doctoranzii-din-moldova-vor-primi-burse-de-12-180-de-lei-lunar-noile-reguli-au-intrat-in-vigoare",
-    "imagine": "https://realitatea.md/wp-content/uploads/2027/01/doctoranzi.jpg",
-    "data": "2027-01-01T18:42:20Z"
-  },
-  {
-    "titlu": "Presa din Anglia îl critică dur pe Edward Iordănescu la Watford",
-    "rezumat": "Fostul selecționer al României se confruntă cu probleme majore la echipa sa. Formația riscă retrogradarea în liga a treia din cauza erorilor din teren.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/stranieri/eticheta-pusa-lui-edward-iordanescu-de-presa-engleza-watford-a-atins-o-borna-neagra.html",
-    "imagine": "https://www.sport.ro/img/2027/01/01/183612/deschidere-iordanescu2.jpg?fm=jpg&q=80&fit=crop&crop=960%2C540%2C0%2C0&w=1280",
-    "data": "2027-01-01T18:42:20Z"
-  },
-  {
-    "titlu": "Kelemen Hunor: Maghiarii din Transilvania au ajutat la integrarea României în UE",
-    "rezumat": "Liderul UDMR subliniază contribuția semnificativă a comunității maghiare la aderarea României la Uniunea Europeană, la două decenii de la acest moment.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/kelemen-hunor-maghiarii-din-transilvania-aderarea-romaniei-la-ue-21103609",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2027/01/images.jpeg",
-    "data": "2027-01-01T18:42:20Z"
-  },
-  {
-    "titlu": "Comandanții navali din patru țări discută despre securitatea Mării Negre",
-    "rezumat": "Șefii forțelor navale din Ucraina, Turcia, România și Bulgaria se vor reuni la Istanbul. Întalnirea programată pentru 7 ianuarie vizează coordonarea măsurilor de securitate regională.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/comandantii-fortelor-navale-din-ucrainaturcia-romania-si-bulgaria-vor-discuta-despre-securitatea-la-marea-neagra-pe-7-ianuarie",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2027/01/1798828501537-ubugpv0emsn.jpg",
-    "data": "2027-01-01T18:42:20Z"
-  },
-  {
-    "titlu": "Fotbalistul brazilian Arthur Sales a murit la vârsta de 24 de ani",
-    "rezumat": "Atacantul echipei Mamelodi Sundowns a încetat din viață la începutul anului. Clubul sud-african a confirmat decesul jucătorului care a evoluat recent în finala Cupei Intercontinentale.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/sport/arthur-sales-atacant-brazilian-al-echipei-mamelodi-sundowns-a-murit-la-doar-24-de-ani-1922402201002027012023110125",
-    "imagine": "https://i0.1616.ro/media/2/2701/33670/23110125/1/sales.jpg?width=640",
-    "data": "2027-01-01T18:42:20Z"
-  },
-  {
-    "titlu": "Prima de asigurare medicală pentru 2027 poate fi achitată",
-    "rezumat": "Începând cu 1 ianuarie, cetățenii pot achita prima de asigurare obligatorie de asistență medicală aferentă anului 2027.",
-    "sursa": "Deschide.md",
-    "regiune": "MD",
-    "link": "https://deschide.md/de-astazi-poate-fi-achitata-prima-de-asigurare-medicala-pentru-anul-2027",
-    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2027/01/1798827887273-evnppeef4rg.jpg",
-    "data": "2027-01-01T18:32:32Z"
-  },
-  {
-    "titlu": "Evoluție apreciată pentru Andrei Coubiș la Lincoln City",
-    "rezumat": "Internaționalul român a avut o prestație excelentă pe noul său post la formația din Championship, Lincoln City.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/stranieri/andrei-coubis-excelent-si-astazi-pe-noul-sau-post-de-la-lincoln-city.html",
-    "imagine": "https://www.sport.ro/img/2027/01/01/181940/coubis-lincoln-imago1087657666h.jpg?fm=jpg&q=80&fit=crop&crop=3231%2C1819%2C0%2C73&w=1280",
-    "data": "2027-01-01T18:32:32Z"
-  },
-  {
-    "titlu": "Explozie violentă și incendiu la o locuință din Reghin",
-    "rezumat": "O deflagrație produsă vineri seară, cauzată de o butelie cu gaz, a provocat rănirea unui bărbat în municipiul Reghin.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/explozie-si-incendiu-la-o-casa-din-reghin-un-barbat-ranit-dupa-detonarea-unei-butelii-cu-gaz.html",
-    "imagine": "https://stirileprotv.ro/img/2026/06/21/184823/smurd-pompieri-shutterstock-2254444171.jpg?fm=jpg&q=80&fit=crop&crop=1000%2C562%2C0%2C70&watermark=og&w=1280",
-    "data": "2027-01-01T18:32:32Z"
-  },
-  {
-    "titlu": "Copii palestinieni răniți într-un atac al coloniștilor în Cisiordania",
-    "rezumat": "Societatea Semilunii Roșii Palestiniene a anunțat că doi copii mici au fost răniți după ce au fost pulverizați cu spray cu piper de coloniști israelieni.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b37c82fef17-1798817839.jpg?resize=1920%2C1440",
-    "data": "2027-01-01T18:32:32Z"
   }
 ]
