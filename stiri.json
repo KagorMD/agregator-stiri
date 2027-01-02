@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Incendiu puternic la un restaurant de pe Șoseaua Virtuții",
+    "rezumat": "Un incendiu a izbucnit la acoperișul unui restaurant din Capitală, existând riscul să se extindă. Pompierii au intervenit cu zeci de autospeciale și a fost emis un mesaj RO-Alert.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/bucuresti-incendiu-la-un-restaurant-de-pe-soseaua-virtutii-exista-risc-de-propagare-la-un-alt-restaurant-a-fost-emis-un-mesaj-ro-alert-foto-video-1922405702002027010623111404",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23111404/1/isu.png?width=640",
+    "data": "2027-01-02T05:12:34Z"
+  },
+  {
+    "titlu": "Fostul negociator iranian Saeed Jalili, ucis în atacurile recente",
+    "rezumat": "Saeed Jalili, fostul negociator-șef în dosarul nuclear iranian și candidat la președinție, și-a pierdut viața în urma atacurilor americano-israeliene asupra Iranului.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/cine-a-fost-saeed-jalili-fostul-negociator-in-dosarul-nuclear-iranian-ucis-in-atacurile-americano-israeliene-4102823",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjcl/MkYwMSUyRjAyJTJGMzE1MTY5NV8zMTUx/Njk1X1NhZWVkLUphbGlsaS1wcm9maW1l/ZGlhLTExNTM4ODI0NDMuanBnJnc9MTIw/MCZoPTYzMCZ6Yz0xJmhhc2g9YWIwMjZi/MTEzNTFjNjNkYmU2NmZlNjUxMGU0ODdkZWE=.thumb.jpg",
+    "data": "2027-01-02T05:12:34Z"
+  },
+  {
+    "titlu": "Intervenție amplă a pompierilor la un restaurant din București",
+    "rezumat": "Unsprezece autospeciale de stingere au fost mobilizate pe Șoseaua Virtuții din Capitală, după ce flăcările au cuprins acoperișul unui restaurant cu pericol de propagare la un bloc.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/social/incendiu-puternic-la-restaurant-din-capitala-11-autospeciale-de-stingere-au-fost-trimise-la-interventie-23868633",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2027/01/virtutii.jpg",
+    "data": "2027-01-02T05:12:34Z"
+  },
+  {
+    "titlu": "Efectele atacurilor din Iran asupra zborurilor din România",
+    "rezumat": "Ațiile militare ale SUA și Israelului din Orientul Mijlociu au generat perturbări în traficul aerian, ducând la amânarea sau anularea unor curse spre și dinspre România.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/atacul-sua-asupra-iranului-afecteaza-direct-romania-zboruri-amanate-sau-anulate-677319.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2027%2F1%2F2%2F677319%2Favion-5ffe49d2.jpg&w=1200&h=630&c=1",
+    "data": "2027-01-02T05:12:34Z"
+  },
+  {
+    "titlu": "Google schimbă strategia de lansare a noilor funcții Android",
+    "rezumat": "Gigantul tehnologic a decis să nu mai ofere toate noutățile odată cu noua versiune Android, ci să distribuie funcțiile treptat pe parcursul întregului an.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2027/actualizarile-android-nu-mai-aduc-toate-noutatile-promise-google-imparte-functiile-pe-parcursul-anului",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/05/aplicatii-android-create-cu-AI-de-la-Google.jpg",
+    "data": "2027-01-02T05:12:34Z"
+  },
+  {
+    "titlu": "Reacția Teheranului: Iranul promite un răspuns ferm la atacuri",
+    "rezumat": "În urma loviturilor americano-israeliene, oficialul iranian Abbas Araghchi a declarat că țara sa se va apăra cu toată puterea pentru a riposta la agresiune.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/abbas-araghchi-dupa-atacurile-americanoisraeliene-iranul-se-va-apara-cu-toata-forta-sa",
+    "imagine": "https://www.ziarulnational.md/getimages/714x1093x2/large/6b3878ecb7922_wikimedia.webp",
+    "data": "2027-01-02T05:12:34Z"
+  },
+  {
     "titlu": "SUA și Israelul au reluat atacurile aeriene asupra Iranului",
     "rezumat": "Statele Unite și Israelul au lansat lovituri puternice împotriva Iranului în noaptea de Anul Nou. Această operațiune militară marchează o nouă escaladare a tensiunilor din regiune.",
     "sursa": "SpotMedia",
@@ -6244,59 +6298,5 @@
     "link": "https://protv.md/actualitate/republica-moldova-sub-cod-galben-de-seceta-hidrologica-nistrul-si-prutul-vor-avea-debite-mult-sub-normal---2775438.html",
     "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2027/01/01/1798793767-e80315bf-6725-4690-b1bf-fae08bfe4e33.webp",
     "data": "2027-01-01T09:02:17Z"
-  },
-  {
-    "titlu": "Influencerița Olga Barcari regretă sumele uriașe cheltuite pe articole de lux",
-    "rezumat": "Olga Barcari recunoaște că a cheltuit inutil sume mari pe haine de firmă în loc să investească în locuința proprie. Bruneta își propune acum să fie mult mai chibzuită cu finanțele.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/2d95bba22ff7b891/moldoveanca-olga-barcari-regreta-banii-cheltuiti-pe-haine-de-firma-ce-spune-despre-apartamentul-pe-care-si-ar-fi-dorit-sa-il-cumpere.html",
-    "imagine": "https://media.unimedia.info/unimedia/20270101090112/195cc6e1f0eab8ad1890ddf7a0e8d426aa7a56164be23cb007f51df539fcc5f7.png",
-    "data": "2027-01-01T08:52:44Z"
-  },
-  {
-    "titlu": "Cotrocenitul marchează două decenii de la aderarea României la blocul comunitar",
-    "rezumat": "Administrația Prezidențială a publicat un videoclip aniversar care surprinde momentele-cheie ale intrării României în Uniunea Europeană. Instituția descrie UE drept o poveste de succes scrisă zilnic de cetățeni.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/politic-intern/20-ani-ue-administratia-prezidentiala-prrezinta-clip-momentele-aderarii-romaniei-uniunea-europeana-ue-poveste-remarcabila-viitor-scrisa-zi-toti-romanii-1922404401312027011023108087",
-    "imagine": "https://i0.1616.ro/media/2/2701/33605/23108087/1/palatul-cotroceni-ue.jpg?width=640",
-    "data": "2027-01-01T08:52:44Z"
-  },
-  {
-    "titlu": "Lecțiile băncilor centrale: De ce prudența în comunicare a devenit esențială",
-    "rezumat": "Publicația The Economist arată că băncile centrale trebuie să limiteze comunicarea excesivă privind politica monetară. Șocurile economice recente au demonstrat riscurile transparenței exagerate și ale promisiunilor pe termen lung.",
-    "sursa": "Mold-Street",
-    "regiune": "MD",
-    "link": "https://www.mold-street.com/noutate/teoria-maradona-si-politica-monetara-a-bancilor-centrale",
-    "imagine": "https://www.mold-street.com/storage/mediu_gallery//1798793180.jpg",
-    "data": "2027-01-01T08:52:44Z"
-  },
-  {
-    "titlu": "Declinul carierei lui Renato Sanches, fostul mare talent al fotbalului",
-    "rezumat": "Cariera mijlocașului portughez a înregistrat o cădere neașteptată de la promisiunile unui viitor Balon de Aur. Fotbalistul este acum dorit de echipe mult mai puțin cotate.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/ce-decadere-unde-este-dorit-renato-sanches-fotbalistul-despre-care-se-spunea-ca-va-castiga-balonul-de-aur.html",
-    "imagine": "https://www.sport.ro/img/2026/12/30/180054/imago0048622237h.jpg?fm=jpg&q=80&fit=crop&crop=2215%2C1242%2C0%2C49&w=1280",
-    "data": "2027-01-01T08:52:44Z"
-  },
-  {
-    "titlu": "Marile francize revin pe marile ecran: Topul filmelor așteptate în 2027",
-    "rezumat": "Anul cinematografic 2027 aduce continuări mult așteptate ale unor producții celebre precum Avengers, Star Wars sau Shrek. De asemenea, pe marile ecrane vor apărea noi adaptări după romane și jocuri video.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/filmele-anului-2027-lansari-cinematografe",
-    "imagine": "https://www.datocms-assets.com/43475/1798536875-colaj-fjord-zelda-shrek-star-wars-profimedia.jpg?auto=format&fit=max&w=1200",
-    "data": "2027-01-01T08:52:44Z"
-  },
-  {
-    "titlu": "Averile miliardarilor continuă să crească, iar Elon Musk devine trilionar",
-    "rezumat": "Cei mai bogați 500 de oameni din lume și-au sporit considerabil averile cumulate în anul 2026. Printre aceștia, Elon Musk a marcat o premieră istorică, devenind primul trilionar.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/2026-al-patrulea-an-de-crestere-a-averilor-miliardarilor-elon-musk-a-devenit-primul-trilionar.html",
-    "imagine": "https://stirileprotv.ro/img/2026/07/20/141142/imago-elon-musk.jpg?fm=jpg&q=80&fit=crop&crop=6543%2C3684%2C0%2C0&watermark=og&w=1280",
-    "data": "2027-01-01T08:52:44Z"
   }
 ]
