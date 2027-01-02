@@ -1,5 +1,77 @@
 [
   {
+    "titlu": "Dejan Stankovic preia conducerea tehnică a echipei Pisa din Serie B",
+    "rezumat": "Fostul fotbalist sârb Dejan Stankovic a fost numit antrenor principal la Pisa. Echipa evoluează în prezent în Serie B, ocupând locul 11 în clasament.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/sport/dejan-stankovic-a-fost-numit-antrenor-al-echipei-pisa-din-serie-b-1922403402432027012023112749",
+    "imagine": "https://i0.1616.ro/media/2/2701/33670/23112749/1/dejan.jpg?width=640",
+    "data": "2027-01-02T18:42:28Z"
+  },
+  {
+    "titlu": "Rute alternative de evacuare din Israel pentru cetățenii moldoveni",
+    "rezumat": "Moldovenii aflați în Israel pot părăsi țara pe cale terestră prin Egipt și Iordania. Măsura vine în contextul tensiunilor din Orientul Mijlociu și al suspendării zborurilor.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/94042/moldovenii-din-israel-pot-iesi-din-tara-prin-egipt-si-iordania-ce-conditii-trebuie-sa-respecte",
+    "imagine": "https://storage.moldova1.md/images/bda66f3a-f3ca-430c-bc98-34fce51f835e.jpg",
+    "data": "2027-01-02T18:42:28Z"
+  },
+  {
+    "titlu": "Serghei Lavrov condamnă ofensiva SUA și Israel împotriva Iranului",
+    "rezumat": "Șeful diplomației ruse a criticat atacurile asupra Iranului în cadrul unei discuții cu omologul său din Teheran. Oficialul a pledat pentru o soluționare diplomatică a conflictului.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/ministrul-rus-de-externe-condamna-atacurile-sua-si-israel-asupra-iranului-21104205",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2027/01/1-hepta-2940759-scaled.jpg",
+    "data": "2027-01-02T18:42:28Z"
+  },
+  {
+    "titlu": "Ambasada Republicii Moldova detaliază rutele terestre pentru părăsirea Israelului",
+    "rezumat": "Misiunea diplomatică a publicat punctele de frontieră disponibile spre Egipt și Iordania. Cetățenii sunt sfătuiți să țină cont de condițiile de intrare și taxele aferente.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/moldovenii-pot-parasi-israelul-prin-egipt-si-iordania-ambasada-anunta-rutele-disponibile-si-conditiile-de-calatorie",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2027/01/1798914988423-4rtv45r8k4q.jpg",
+    "data": "2027-01-02T18:42:28Z"
+  },
+  {
+    "titlu": "Nouă morți în urma unor ciocniri violente din Bangladesh",
+    "rezumat": "Forțele de securitate sunt acuzate de moartea mai multor civili în orașul Gopalganj. Conflictele au izbucnit în timpul unor proteste organizate de susținătorii fostului premier Sheikh Hasina.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2027/1/2/nine-killed-in-bangladesh-clashes-after-ousted-pm-hasinas-failed-return",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b3918c553c9-1798904005.jpg?resize=1920%2C1440",
+    "data": "2027-01-02T18:42:28Z"
+  },
+  {
+    "titlu": "Donald Trump anunță moartea liderului suprem iranian Mojtaba Khamenei",
+    "rezumat": "Președintele SUA a declarat că liderul iranian și alte persoane au fost uciși în urma unor atacuri recente. Anunțul vine pe fondul escaladării tensiunilor regionale.",
+    "sursa": "Timpul.md",
+    "regiune": "MD",
+    "link": "https://timpul.md/articol/breaking-news-trump-anunta-ca-liderul-iranului-mojtaba-khamenei-a-fost-ucis.html",
+    "imagine": "https://timpul.md/wp-content/uploads/2027/01/oficiali-citati-de-axios-trump-analizeaza-o-noua-campanie-militara-impotriva-ira.webp",
+    "data": "2027-01-02T18:42:28Z"
+  },
+  {
+    "titlu": "Prețul petrolului este în creștere accentuată după loviturile din Orientul Mijlociu",
+    "rezumat": "Cotațiile petrolului au înregistrat majorări semnificative pe fondul conflictului amplificat din regiune. Indicatorii de la sfârșitul săptămânii arată o creștere majoră a prețului țițeiului.",
+    "sursa": "Quartz",
+    "regiune": "INT",
+    "link": "https://qz.com/oil-prices-soar-us-israel-strikes-iran-010227",
+    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/us%20israel%20iran%20war%20oil.jpg",
+    "data": "2027-01-02T18:42:28Z"
+  },
+  {
+    "titlu": "Poliția din Argeș caută un adolescent de 16 ani dispărut în Pitești",
+    "rezumat": "Un minor a plecat voluntar de la Târgul de Crăciun din Pitești și nu a mai revenit. Autoritățile au mobilizat echipe de căutare după ce acesta și-a închis telefonul.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/alerta-in-arges-politia-cauta-un-adolescent-de-16-ani-disparut-din-pitesti-targul-de-craciun-ultima-locatie-cunoscuta.html",
+    "imagine": "https://stirileprotv.ro/img/2027/01/02/183457/martin-marian-emil-disparut.jpg?fm=jpg&q=80&fit=crop&crop=874%2C492%2C0%2C0&watermark=og&w=1280",
+    "data": "2027-01-02T18:42:28Z"
+  },
+  {
     "titlu": "Trump susține că Mojtaba Khamenei a fost ucis în Iran",
     "rezumat": "Președintele american Donald Trump a declarat că liderul suprem al Iranului a fost ucis în urma unui atac. Teheranul nu a confirmat însă deocamdată această informație.",
     "sursa": "Al Jazeera",
@@ -15,15 +87,6 @@
     "regiune": "RO",
     "link": "https://stirileprotv.ro/stiri/actualitate/premiera-in-romania-prima-drona-doborata-de-la-sol-dupa-ce-a-intrat-in-spatiul-nostru-aerian.html",
     "imagine": "https://stirileprotv.ro/img/2027/01/02/182810/vlcsnap-2027-01-02-20h23m37s718.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
-    "data": "2027-01-02T18:32:44Z"
-  },
-  {
-    "titlu": "Escaladarea conflictului din Iran amenință economia globală",
-    "rezumat": "Analiștii avertizează că întreruperea exporturilor de petrol și gaze poate duce la scumpiri majore ale carburanților și la un șoc inflaționist. Acest context ar putea determina băncile centrale să amâne reducerile ratelor dobânzilor.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2027/01/02/iran-war-escalation-threatens-oil-price-surge-and-inflation-shock",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/59/32/1200x675_cmsv2_1d47df8f-4a95-52d5-bc3a-792d5616f4f2-10055932.jpg",
     "data": "2027-01-02T18:32:44Z"
   },
   {
@@ -6235,68 +6298,5 @@
     "link": "https://www.economica.net/incendiu-in-bucuresti-arde-un-restaurant-din-zona-lujerului-risc-mare-de-propagare-a-incendiului_1009836.html",
     "imagine": "https://www.economica.net/wp-content/uploads/2026/08/incendiu-pompieri-7584930-e1787287661640.jpg",
     "data": "2027-01-02T05:42:31Z"
-  },
-  {
-    "titlu": "Incendiu la un restaurant din Capitală, alertă prin RO-Alert",
-    "rezumat": "Pompierii intervin pentru stingerea unui incendiu izbucnit la un restaurant din zona Lujerului. Autoritățile au emis un mesaj RO-Alert din cauza riscului mare de propagare a focului.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/incendiu-bucuresti/restaurant-lujerului-ro-alert-emis-2056899",
-    "imagine": "https://s1.ziareromania.ro/?mmid=f0bda56b458c089f3a",
-    "data": "2027-01-02T05:42:31Z"
-  },
-  {
-    "titlu": "Ficus puternic și risc de extindere la un restaurant bucureștean",
-    "rezumat": "Un incendiu de amploare a cuprins acoperișul unui restaurant de pe Șoseaua Virtuții, în apropierea pasajului Lujerului. Populația a fost avertizată prin sistemul RO-Alert privind pericolul existent.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/eveniment/incendiu-puternic-la-un-restaurant-din-bucuresti",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/09/pompierii-ISU.jpg",
-    "data": "2027-01-02T05:42:31Z"
-  },
-  {
-    "titlu": "Trafic îngreunat de ceață densă pe numeroase drumuri și autostrăzi",
-    "rezumat": "Circulația rutieră se desfășoară în condiții de ceață sâmbătă dimineață în 27 de județe și pe cinci autostrăzi, vizibilitatea scăzând izolat sub 50 de metri. Șoferii sunt avertizați că există riscul formării poleiului pe carosabilul umed.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/eveniment/centrul-infotrafic-trafic-rutier-afectat-ceata-drumurile-27-judete-cinci-autostrazi-vizibilitatea-scade-izolat-50-metri-carosabilul-umed-fiind-posibila-formarea-poleiului-1922402902192027010723111465",
-    "imagine": "https://i0.1616.ro/media/2/2701/33631/23111465/1/979042861-1937261507243913-250367192502096717-n.jpg?width=640",
-    "data": "2027-01-02T05:42:31Z"
-  },
-  {
-    "titlu": "Ryanair lansează 180 de rute noi de zbor pentru 2027",
-    "rezumat": "Compania aeriană își extinde programul de zbor, beneficiind țări precum Italia, Spania și Marea Britanie. Pasagerii vor avea la dispoziție noi conexiuni către destinații populare de vacanță și orașe europene mai puțin cunoscute.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2027/01/02/ryanair-launches-180-new-flight-routes-for-2027-heres-where-you-can-fly",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/39/06/1200x675_cmsv2_28b63324-4b7d-5da9-9138-ddd4bd31d39b-10053906.jpg",
-    "data": "2027-01-02T05:42:31Z"
-  },
-  {
-    "titlu": "Furturile de criptomonede au explodat în 2026, ajungând la 10 miliarde de dolari",
-    "rezumat": "Pierderile cauzate de atacurile cibernetice asupra criptomonedelor s-au triplat în 2026, depășind 10 miliarde de dolari. Coreea de Nord este suspectată că a sustras o sumă uriașă de 7 miliarde din acest total.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/economic/furturile-de-criptomonede-au-atins-un-nivel-record-de-10-miliarde-de-dolari-in-2026-coreea-de-nord-este-suspectata-ca-a-sustras-7-miliarde-de-dolari-1922402802002027010723110083",
-    "imagine": "https://i0.1616.ro/media/2/2701/33613/23110083/1/cripto-tw1.png?width=640",
-    "data": "2027-01-02T05:32:08Z"
-  },
-  {
-    "titlu": "Superbogații lumii și-au majorat averile cu peste 600 de miliarde",
-    "rezumat": "Cei mai bogați 500 de oameni ai planetei au înregistrat o creștere cumulată de 617 miliarde de dolari într-un singur an. Deși ritmului de creștere a încetinit față de anul precedent, averile acestora continuă să urce.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/externe/mapamond/cei-mai-bogati-oameni-ai-planetei-si-au-sporit-averile-cu-617-miliarde-de-dolari-intr-un-singur-an-cine-a-castigat-cel-mai-mult-4102773",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA3dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjEl/MkYwMSUyRjAzJTJGMTI3MDkxN18xMjcw/OTE3X2xvbi1tdXNrLWJvZ2F0aWktbHVt/aWkuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9MjE4MDkyZjQ3YzU5M2UyNTFmYzYyMTIzYjdkZTAwZmE=.thumb.jpg",
-    "data": "2027-01-02T05:22:19Z"
-  },
-  {
-    "titlu": "Evenimentele zilei de 2 ianuarie: Aniversări și momente istorice",
-    "rezumat": "La data de 2 ianuarie, fostul fotbalist Liță Dumitru împlinește 77 de ani, iar actorul american Cuba Gooding Jr. împlinește 59 de ani. Tot în această zi, dar în 1784, a fost publicat primul ziar din România.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/2-ianuarie-calendarul-zilei-ion-lita-dumitru-cuba-gooding-jr-primul-ziar-din-romania-21101456",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2027/01/2ianuar.jpg",
-    "data": "2027-01-02T05:22:19Z"
   }
 ]
