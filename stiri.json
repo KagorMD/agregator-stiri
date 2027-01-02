@@ -1,5 +1,68 @@
 [
   {
+    "titlu": "Donald Trump avertizează că SUA vor lansa noi atacuri asupra Iranului",
+    "rezumat": "Președintele american a anunțat că Iranul va fi vizat în cursul serii de noi atacuri militare. Acesta a descris operațiunile viitoare ca fiind de o intensitate brutală.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/trump-anunta-ca-vor-avea-loc-noi-atacuri-brutale-ale-sua-asupra-iranului-1922404102112027012023113447",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23113447/2/trump-amenintator.jpg?width=640",
+    "data": "2027-01-02T19:02:21Z"
+  },
+  {
+    "titlu": "Pentagonul a confirmat utilizarea unei bombe gigant în cadrul unei operațiuni în Iran",
+    "rezumat": "Șeful Pentagonului a oferit detalii despre folosirea „mamei tuturor bombelor” într-o misiune militară. Declarațiile vin în contextul escaladării tensiunilor dintre SUA și Iran.",
+    "sursa": "TV8",
+    "regiune": "MD",
+    "link": "https://tv8.md/2027/01/02/seful-pentagonului-confirma-unde-a-aruncat-armata-sua-mama-tuturor-bombelor-si-ce-obiectiv-din-iran-a-vizat/315544",
+    "imagine": "https://api.tv8.md/v2/jpeg?path=2025%2F03%2F30%2F9d6ceae5-92fe-4236-a245-6c5fde3e0cb2_washington-dc-pentagon.webp&width=1200&height=630",
+    "data": "2027-01-02T19:02:21Z"
+  },
+  {
+    "titlu": "Andrei Rațiu, în centrul unei controverse după meciul cu Atletico Madrid",
+    "rezumat": "Fotbalistul român Andrei Rațiu a atras atenția presei sportive după un gest obscen în timpul partidei din La Liga. Jucătorul a avut o evoluție dificilă pe teren.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/spania/gestul-obscen-facut-de-andrei-ratiu-in-meciul-cu-atletico-madrid-de-ce.html",
+    "imagine": "https://www.sport.ro/img/2027/01/02/164624/screenshot-2027-01-02-183824.png?fm=jpg&q=80&fit=crop&crop=1417%2C798%2C150%2C0&w=1280",
+    "data": "2027-01-02T19:02:21Z"
+  },
+  {
+    "titlu": "Europa Liberă România, în topul celor mai citate instituții media",
+    "rezumat": "Publicația Europa Liberă România a fost inclusă constant în clasamentele de încredere media. Datele au fost furnizate de compania de monitorizare mediaTRUST.",
+    "sursa": "Europa Liberă România",
+    "regiune": "RO",
+    "link": "https://romania.europalibera.org/a/stire-citari-presa-romaniaeuropa-libera/33710612.html",
+    "imagine": "https://gdb.rferl.org/2097323f-6c7c-4c70-3795-08de3be37656_tv_w1200_h630.jpg",
+    "data": "2027-01-02T19:02:21Z"
+  },
+  {
+    "titlu": "Bilanțul pierderilor ruse în Ucraina depășește 1,7 milioane de soldați",
+    "rezumat": "Statul Major al Ucrainei a raportat cifre masive privind victimele armatei ruse. Datele centralizate vizează perioada de la începutul invaziei, februarie 2022.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/rusia-a-pierdut-1716529-de-soldati-in-ucraina-de-la-inceputul-invaziei-din-24-februarie-2022",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2027/01/1798881557114-xsdwn73wox.jpg",
+    "data": "2027-01-02T19:02:21Z"
+  },
+  {
+    "titlu": "Emmanuel Macron subliniază rolul Franței în securitatea Europei",
+    "rezumat": "Președintele francez a reafirmat angajamentul țării sale în apărarea colectivă. Acesta a făcut referire directă la interceptarea unei drone de către militarii francezi staționați în România.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/emmanuel-macron-a-invocat-drona-doborata-de-militarii-francezi-in-romania-intr-un-mesaj-franta-e-prezenta-4103607",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjI0JTJGMzA4NDk0M18zMDg0/OTQzX2VtbWFudWVsLW1hY3Jvbi5qcGcm/dz0xMjAwJmg9NjMwJnpjPTEmaGFzaD05/ZWU3ODYyOTczOTk5MmFjZWJmYTBjZjRiYWM0NjEwNw==.thumb.jpg",
+    "data": "2027-01-02T19:02:21Z"
+  },
+  {
+    "titlu": "Trump susține că liderul Iranului a murit și continuă loviturile militare",
+    "rezumat": "Președintele SUA a declarat că liderul suprem iranian, Mojtaba Khamenei, a fost ucis alături de mai mulți comandanți militari. Trump a precizat că armata americană va continua operațiunile în regiune.",
+    "sursa": "Euronews Green",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2027/01/02/trump-says-irans-supreme-leader-is-dead-and-vows-to-continue-us-strikes",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/59/28/1200x675_cmsv2_b04d9e3f-a8c1-58c3-a4c1-679911ab6ef7-10055928.jpg",
+    "data": "2027-01-02T19:02:21Z"
+  },
+  {
     "titlu": "Tensiuni între Baku și Teheran după doborârea unor drone iraniene",
     "rezumat": "Miniștrii de externe din Azerbaidjan și Iran au avut o discuție de urgență, după ce prezența unor drone a perturbat zborurile civile în apropierea capitalei Baku. Teheranul neagă orice implicare, în timp ce autoritățile azere resping acuzațiile privind utilizarea teritoriului național pentru atacuri.",
     "sursa": "Euronews Business",
@@ -6235,68 +6298,5 @@
     "link": "https://start-up.ro/7-companii-de-tehnologie-cu-romani-in-echipa-care-au-primit-finantare-in-2026",
     "imagine": "https://start-up.ro/img/thumbs/articles/3/9/6/39624/image-39624-760x400-00-65.jpg?v=1798870033",
     "data": "2027-01-02T06:12:46Z"
-  },
-  {
-    "titlu": "CENTCOM anunță utilizarea unei bombe de mare putere în Iran",
-    "rezumat": "Comandamentul Central al SUA a confirmat lansarea unui dispozitiv exploziv de mare capacitate asupra unei insule iraniene. Informația vine pe fondul escaladării tensiunilor militare din regiune.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/sua-au-lansat-mama-tuturor-bombelor-asupra-unei-insule-iraniene-anunta-centcom",
-    "imagine": "https://www.ziarulnational.md/getimages/663x690x2/large/6b38870f9e54b_iranmap2019.webp",
-    "data": "2027-01-02T06:12:46Z"
-  },
-  {
-    "titlu": "Bombardamente masive ale SUA și Israelului în Iran, urmate de riposte regionale",
-    "rezumat": "Forțele americane și israeliene au efectuat noi atacuri aeriene de amploare pe teritoriul iranian. Ca răspuns, Iranul a lansat lovituri împotriva unor state vecine și a promis rezistență totală.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/international/sua-si-israelul-lanseaza-noi-atacuri-masive-asupra-iranului-trump-e-mai-usor-sa-i-invingem-decat-sa-negociem-video---2775483.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2027/01/02/1798868989-a8c632cf-3b8a-4111-a7e8-f346fc50f00d.webp",
-    "data": "2027-01-02T06:12:46Z"
-  },
-  {
-    "titlu": "Avertisment de ceață densă și polei în zeci de județe și autostrăzi",
-    "rezumat": "Centrul Infotrafic semnalează condiții de ceață densă în 27 de județe, cu vizibilitate redusă sub 50 de metri în unele zone. Șoferii sunt sfătuiți să circule cu prudență din cauza riscului de formare a poleiului.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/infotrafic/ceata-deasa-27-judete-autostrazi-avertisment-soferi-2056901",
-    "imagine": "https://s1.ziareromania.ro/?mmid=ec7d156b438b857ba9",
-    "data": "2027-01-02T06:12:46Z"
-  },
-  {
-    "titlu": "Motodeltaplan depistat în zbor ilegal și un ucrainean reținut la frontieră",
-    "rezumat": "Un aparat de zbor a traversat ilegal frontiera din Ucraina în Republica Moldova în prima zi a anului. Un cetățean ucrainean a fost reținut în urma acestui incident de securitate aeriană.",
-    "sursa": "Timpul.md",
-    "regiune": "MD",
-    "link": "https://timpul.md/articol/ministerul-apararii-anunta-survolul-ilegal-al-unui-motodeltaplan-si-retinerea-unui-cetatean-ucrainean-813b6162.html",
-    "imagine": "https://timpul.md/wp-content/uploads/2027/01/ministerul-apararii-anunta-survolul-ilegal-al-unui-motodeltaplan-si-retinerea-un.webp",
-    "data": "2027-01-02T06:12:46Z"
-  },
-  {
-    "titlu": "Cele mai importante noutăți și evenimente despre bebeluși",
-    "rezumat": "Platforma oferă zilnic informații actualizate, analize, reportaje și transmisiuni live despre îngrijirea și noutățile legate de bebeluși.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/cautare/bebelusi-2027",
-    "imagine": "https://stirileprotv.ro/build/stirileprotv26/static/Stirileprotv-og.png",
-    "data": "2027-01-02T06:02:06Z"
-  },
-  {
-    "titlu": "Șapte evenimente sportive majore programate în 2027",
-    "rezumat": "Anul 2027 se anunță spectaculos pentru iubitorii sportului, incluzând patru Cupe Mondiale, Cupa Ryder și debutul Turului Franței în Marea Britanie.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2027/01/02/seven-of-the-biggest-sporting-events-worth-travelling-for-in-2027",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/77/27/1200x675_cmsv2_79b96d41-7e45-5798-a307-48f62a072c7d-10037727.jpg",
-    "data": "2027-01-02T06:02:06Z"
-  },
-  {
-    "titlu": "Telemedicină introdusă în Căușeni pentru pacienții din sate",
-    "rezumat": "Autoritățile din sănătate testează consultațiile medicale la distanță pentru a compensa lipsa acută de medici din mediul rural.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93998/telemedicina-la-causeni-pacientii-beneficiaza-de-consultatii-medicale-fara-a-se-deplasa-la-centrul-de-sanatate",
-    "imagine": "https://storage.moldova1.md/images/a563ab55-9d85-4ee7-84b2-8d0632782761.jpg",
-    "data": "2027-01-02T06:02:06Z"
   }
 ]
