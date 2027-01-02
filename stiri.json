@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Jurnalul de seară de la CBS News",
+    "rezumat": "Această emisiune de știri oferă reportaje și interviuri originale. Producția aduce în prim-plan contextul și perspectiva asupra celor mai importante subiecte de actualitate.",
+    "sursa": "CBS News World",
+    "regiune": "INT",
+    "link": "https://www.cbsnews.com/the-daily-report",
+    "imagine": "https://assets1.cbsnewsstatic.com/hub/i/2024/12/04/0a0c822a-8597-467d-820c-71792b80e23a/thedailyreport-keyart.jpg",
+    "data": "2027-01-02T17:12:35Z"
+  },
+  {
+    "titlu": "Povestea brancardierului care l-a învins pe Sandu Lungu",
+    "rezumat": "Alexandru Preda este invitatul ediției speciale Gândul. El vorbește despre momentul în care a devenit faimos după lupta din cușca RXF cu uriașul Sandu Lungu.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/duminica-3-ianuarie-2027-de-la-ora-19-00-gandul-prezinta-martorii-povestea-uluitoare-a-brancardierului-care-l-a-batut-pe-sandu-lungu-21103816",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2027/01/whatsapp-image-2027-01-02-at-10-46-02-am.jpeg",
+    "data": "2027-01-02T17:12:35Z"
+  },
+  {
+    "titlu": "Republicanii din SUA, divizați privind noile atacuri în Iran",
+    "rezumat": "Partidul lui Trump este tot mai împărțit în legătură cu reluarea atacurilor. Între timp, democrații se pregătiri să preia controlul Congresului și promit să conteste campania militară.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26314824504785-1798905797.jpg?resize=1920%2C1440",
+    "data": "2027-01-02T17:12:35Z"
+  },
+  {
+    "titlu": "Cele mai căutate accesorii pentru mașinile Tesla",
+    "rezumat": "Platforma Tesloid propune o gamă variată de produse unice pentru vehiculele electrice. Este un punct de plecare ideal pentru proprietarii care vor să-și personalizeze mașina.",
+    "sursa": "CleanTechnica",
+    "regiune": "INT",
+    "link": "https://cleantechnica.com/best-tesla-accessories",
+    "imagine": "https://cleantechnica.com/wp-content/uploads/2023/08/Tesla_Model_3_wheel_covers_sport-18.jpg",
+    "data": "2027-01-02T17:12:35Z"
+  },
+  {
+    "titlu": "China pregătește o lege pentru controlul inteligenței artificiale",
+    "rezumat": "Autoritățile chineze vor să limiteze activitatea sistemelor de inteligență artificială. Noua legislație propusă urmărește menținerea tehnologiei sub strict control uman.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/china-vrea-sa-limiteze-activitatea-inteligentei-artificiale-sub-control-uman-legea-propusa",
+    "imagine": "https://realitatea.md/wp-content/uploads/2023/10/shutterstock-763186900-scaled.jpg",
+    "data": "2027-01-02T17:12:35Z"
+  },
+  {
+    "titlu": "Avertismentul directorului CIA privind amenințările din Iran",
+    "rezumat": "Conducerea Iranului ar fi autorizat utilizarea de agenți chimici și biologici. Țintele vizate sunt reprezentate de obiectivele militare americane din regiune.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/directorul-cia-conducerea-iranului-a-autorizat-folosirea-agentilor-chimici-si-biologici-impotriva-tintelor-militare-americane",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x1500x2/large/6b3921c336fe7_john-ratcliffe-x.webp",
+    "data": "2027-01-02T17:12:35Z"
+  },
+  {
+    "titlu": "Noile atacuri asupra Iranului, convenite în secret la Mar-a-Lago",
+    "rezumat": "Planul de reluare a ofensivei a fost pus la cale în secret de Donald Trump și responsabili israelieni. Premierul israelian avertizează că operațiunea militară abia se află la început.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/culisele-atacurilor-iran-trump-eisenkot-acord-secret-mar-a-lago",
+    "imagine": "https://www.datocms-assets.com/43475/1798909236-trump-eisenkot.jpg?auto=format&fit=max&w=1200",
+    "data": "2027-01-02T17:12:35Z"
+  },
+  {
+    "titlu": "Calendarul modificărilor privind pensionarea femeilor în 2027",
+    "rezumat": "Vârsta de pensionare va crește de două ori în cursul anului 2027. Stagiul minim de cotizare contributiv rămâne stabilit la 15 ani, conform noilor prevederi legale.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/societate/pensionarea-femeilor-se-modifica-de-doua-ori-in-2583380.html",
+    "imagine": "https://cdn.adh.reperio.news/image-a/a63fc484-8354-48f5-ab24-c3a9236a180b/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2027-01-02T17:12:35Z"
+  },
+  {
+    "titlu": "Reacția lui Nicuşor Dan după recentele atacuri din Iran",
+    "rezumat": "Președintele României subliniază că Iranul nu trebuie să obțină arme nucleare. Siguranța cetățenilor români din Orientul Mijlociu reprezintă principala prioritate a autorităților.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/politic-intern/atacuri-iran-nicusor-dan-iranul-dobandeasca-niciodata-arma-nucleara-tratam-foarte-serios-preocuparile-securitate-sua-siguranta-cetatenilor-romani-regiune-prioritatea-noastra-principala-1922405602002027011723113044",
+    "imagine": "https://i0.1616.ro/media/2/2701/33605/23113044/1/520170347-18148981537385573-1825720892040383340-n.jpg?width=640",
+    "data": "2027-01-02T17:12:35Z"
+  },
+  {
     "titlu": "Cimitirele rămân spații verzi doar în acte din cauza legislației",
     "rezumat": "Autoritățile mențin o contradicție legislativă prin care cimitirele sunt considerate spații verzi doar pe hârtie. Situația ridică semne de întrebare privind gestionarea mediului urban și protejarea zonelor cu vegetație.",
     "sursa": "Green Report",
@@ -6217,86 +6298,5 @@
     "link": "https://www.news.ro/externe/atacuri-lansate-de-sua-si-israel-in-iran-israelul-a-detectat-rachete-lansate-din-iran-catre-teritoriul-sau-israelul-suspenda-zborurile-comerciale-si-impune-restrictii-la-nivel-national-1922403502002027010123111007",
     "imagine": "https://i0.1616.ro/media/2/2701/33639/23111007/1/israel-steag.jpg?width=640",
     "data": "2027-01-01T23:42:07Z"
-  },
-  {
-    "titlu": "Explozii raportate în mai multe orașe din Iran",
-    "rezumat": "Mai multe explozii au fost auzite în Teheran, Mashhad și alte localități iraniene. Corespondenții Al Jazeera au relatat că zeci de avioane de vânătoare israeliene au decolat de la bazele din nordul Israelului.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2026/04/AFP__20260407__A6ZE6L2__v2__HighRes__TopshotIranUsIsraelWar-1775587530.jpg?resize=1920%2C1440",
-    "data": "2027-01-01T23:42:07Z"
-  },
-  {
-    "titlu": "Explozii puternice în mai multe orașe din Iran",
-    "rezumat": "Mai multe deflagrații au fost auzite în cursul nopții la Teheran, Mashhad și Isfahan. Autoritățile investighează cauzele, în timp ce presa internațională relatează despre noi atacuri aeriene.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/update-explozii-zguduie-iranul-deflagratii-mashhad-conform-unor-relatari-presa-explozii-ar-auzite-teheran-isfahan-sua-israelul-au-reluat-atacurile-aeriene-asupra-iranului-israelul-vizeaza-lideri-1922405402002027010023110964",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23110964/3/iranmap2019.jpg?width=640",
-    "data": "2027-01-01T23:32:15Z"
-  },
-  {
-    "titlu": "Noi atacuri în Iran: Explozii în capitală și alte orașe",
-    "rezumat": "Explozii violente au zguduit marile orașe din Iran în noaptea de vineri spre sâmbătă. Potrivit unor surse citate de Axios, acțiunea ar fi vizat conducerea supremă de la Teheran.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/externe/explozii-in-trei-mari-orase-din-iran-axios-israelul-ar-fi-incercat-sa-il-asasineze-pe-liderul-suprem-mojtaba-khamenei-23868533",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2025/06/8051025-hepta_mediafax_foto-abacapress_hepta-scaled.jpg",
-    "data": "2027-01-01T23:32:15Z"
-  },
-  {
-    "titlu": "Explozii puternice semnalate în mai multe orașe din Iran",
-    "rezumat": "Mai multe explozii au fost auzite în cursul nopții la Teheran, Mashhad și Isfahan. Deocamdată nu se cunosc cauzele exacte sau locurile precise unde s-au produs deflagrațiile.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/update-explozii-zguduie-iranul-deflagratii-mashhad-conform-unor-relatari-presa-explozii-ar-auzite-teheran-isfahan-sua-israelul-au-reluat-atacurile-aeriene-asupra-iranului-cnn-1922405402002027010023110964",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23110964/3/iranmap2019.jpg?width=640",
-    "data": "2027-01-01T23:22:37Z"
-  },
-  {
-    "titlu": "Noi atacuri în Iran și suspiciuni privind liderul suprem",
-    "rezumat": "Explozii puternice au zguduit marile orașe din Iran în noaptea de vineri spre sâmbătă. Potrivit unor rapoarte media, atacul ar fi putut viza asasinarea liderului suprem Mojtaba Khamenei.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/externe/explozii-in-trei-mari-orase-din-iran-israelul-ar-fi-incercat-sa-il-asasineze-pe-liderul-suprem-mojtaba-khamenei-23868533",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2025/06/8051025-hepta_mediafax_foto-abacapress_hepta-scaled.jpg",
-    "data": "2027-01-01T23:22:37Z"
-  },
-  {
-    "titlu": "Canada reacționează la noile taxe vamale impuse de SUA",
-    "rezumat": "Canada pregătește noi negocieri comerciale după ce Donald Trump a amenințat cu majorarea tarifelor pentru autoturisme. Măsura riscă să reaprindă un conflict comercial între cei doi aliați.",
-    "sursa": "Quartz",
-    "regiune": "INT",
-    "link": "https://qz.com/canada-trump-auto-tariffs-negotiations-35-percent-010127",
-    "imagine": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/trump%20mark%20carney%20canada%20tariffs.jpg",
-    "data": "2027-01-01T23:22:37Z"
-  },
-  {
-    "titlu": "Scădere semnificativă a migranților care au traversat Canalul Mânecii",
-    "rezumat": "Numărul migranților sosiți în Marea Britanie cu ambarcațiuni mici a ajuns la cel mai redus nivel din ultimii șase ani. Traficanții au început însă să folosească bărci mai mari și rute alternative.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b381d3c42bd5-1798839612.jpg?resize=1920%2C1440",
-    "data": "2027-01-01T23:22:37Z"
-  },
-  {
-    "titlu": "Explozii puternice în mai multe orașe din Iran, inclusiv la Teheran",
-    "rezumat": "Mai multe explozii au fost auzite în noaptea de vineri spre sâmbătă în capitala iraniană Teheran, precum și în orașele Mashhad și Isfahan. Presa de stat relatează despre aceste incidente, în timp ce surse externe sugerează posibile atacuri lansate de SUA și Israel.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/externe/explozii-in-teheran-mashhad-si-isfahan-atacurile-ar-fi-fost-lansate-de-sua-si-israel-23868533",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2025/06/8051025-hepta_mediafax_foto-abacapress_hepta-scaled.jpg",
-    "data": "2027-01-01T23:12:28Z"
-  },
-  {
-    "titlu": "Cel puțin 29 de morți într-un atac al armatei columbiene asupra traficanților",
-    "rezumat": "Un bombardament efectuat de armată împotriva unei grupări de traficanți de droguri din nordul Columbiei s-a soldat cu cel puțin 29 de morți. Bilanțul provizoriu a fost confirmat vineri de președintele Abelardo de la Espriella.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/aproape-30-de-morti-intr-un-bombardament-al-armatei-impotriva-traficantilor-de-droguri-din-columbia-anunta-presedintele-1922400302412027010123110963",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23110963/1/abelardo-de-la-espriella-drona.jpg?width=640",
-    "data": "2027-01-01T23:12:28Z"
   }
 ]
