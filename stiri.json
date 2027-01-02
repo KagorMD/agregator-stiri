@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Dronă doborâtă deasupra județului Tulcea de pe cerul României",
+    "rezumat": "O dronă a fost interceptată și doborâtă deasupra județului Tulcea. Incidentul a mobilizat autoritățile române.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/interventie-pe-cerul-romaniei-o-drona-a-fost-doborata-deasupra-judetului-tulcea",
+    "imagine": "https://realitatea.md/wp-content/uploads/2026/11/drona-1.jpg",
+    "data": "2027-01-02T15:52:15Z"
+  },
+  {
+    "titlu": "Tesla a depășit pentru prima dată 500.000 de livrări trimestriale",
+    "rezumat": "Compania condusă de Elon Musk a livrat peste 500.000 de vehicule în ultimele trei luni. Este o premieră istorică pentru producătorul auto.",
+    "sursa": "Business Insider",
+    "regiune": "INT",
+    "link": "https://www.businessinsider.com/tesla-posts-bombshell-q4-numbers-2027-1",
+    "imagine": "https://i.insider.com/6b3914753b3f4da20865993f?width=1200&format=jpeg",
+    "data": "2027-01-02T15:52:15Z"
+  },
+  {
+    "titlu": "Un meteorit vechi de 4,1 miliarde de ani arată că Marte a fost asemănător Pământului",
+    "rezumat": "Un meteorit rar oferă indicii prețioase despre un Marte mai cald și mai umed în trecut. Semnăturile sale chimice indică o fostă activitate intensă a apei pe planeta roșie.",
+    "sursa": "ScienceDaily",
+    "regiune": "INT",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215225726.htm",
+    "imagine": "https://www.sciencedaily.com/images/1920/terraforming-planet-mars.webp",
+    "data": "2027-01-02T15:52:15Z"
+  },
+  {
+    "titlu": "Directorul CIA susține că Iranul a autorizat arme chimice împotriva SUA",
+    "rezumat": "John Ratcliffe a declarat că liderii iranieni au aprobat utilizarea de agenți chimici și biologici. Țintele vizate sunt reprezentate de obiectivele militare americane din regiune.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/atacuri-in-iran-directorul-cia-john-ratcliffe-conducerea-iraniana-a-autorizat-utilizarea-agentilor-chimici-si-biologici-pentru-atacuri-impotriva-tintelor-militare-americane-din-regiune-1922403902392027011723113005",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23113005/1/john-ratcliffe-x.jpg?width=640",
+    "data": "2027-01-02T15:52:15Z"
+  },
+  {
+    "titlu": "Probleme persistente privind infracțiunile de import ilegal de deșeuri",
+    "rezumat": "Autoritățile și experții trag un semnal de alarmă privind importul ilegal de deșeuri. Fenomenul afectează grav mediul înconjurător și legislația din domeniu.",
+    "sursa": "Green Report",
+    "regiune": "RO",
+    "link": "https://green-report.ro/infractiunile-de-import-ilegal-de-deseuri",
+    "imagine": "https://green-report.ro/wp-content/uploads/2025/11/Av.-otilia-Ghenici-2-scaled.jpg",
+    "data": "2027-01-02T15:52:15Z"
+  },
+  {
+    "titlu": "Bilanț grav în Iran după noi atacuri aeriene SUA-Israel",
+    "rezumat": "Cel puțin 161 de oameni au murit și 765 au fost răniți în urma unor raiduri recente. Printre victime se numără și un copil mic.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/aproape-100-de-morti-si-400-de-raniti-in-iran-dupa-noile-atacuri-ale-sua-si-israe",
+    "imagine": "https://www.datocms-assets.com/43475/1798902771-iran-razboi.jpg?auto=format&fit=max&w=1200",
+    "data": "2027-01-02T15:52:15Z"
+  },
+  {
+    "titlu": "Donald Trump promite că atacurile asupra Iranului vor continua",
+    "rezumat": "Președintele american a afirmat că ofensiva militară va continua până la victoria totală. El a subliniat că noile raiduri depășesc amploarea celor de la începutul conflictului.",
+    "sursa": "Al Jazeera",
+    "regiune": "INT",
+    "link": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference",
+    "imagine": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26362594027182-1798898487.jpg?resize=1920%2C1440",
+    "data": "2027-01-02T15:52:15Z"
+  },
+  {
+    "titlu": "Cod portocaliu de viscol puternic și rafale de 120 km/h la munte",
+    "rezumat": "Meteorologii au emis avertizări de vreme severă pentru mai multe regiuni montane. Totodată, județele Bacău și Vrancea se află sub cod galben de ceață densă.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/meteo/cod-portocaliu-de-viscol-la-munte-cu-rafale-de-2583362.html",
+    "imagine": "https://cdn.adh.reperio.news/image-a/ac77d4ee-5a04-4f1e-9227-3cede296b8ae/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2027-01-02T15:52:15Z"
+  },
+  {
+    "titlu": "Generalul Virgil Bălăceanu analizează o eroare strategică a lui Trump",
+    "rezumat": "Un general în rezervă consideră că declarațiile recente ale liderului american reprezintă o greșeală. Expertul apreciază că situația actuală reflectă mai degrabă un conflict de natură electorală.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/externe/sua/gresela-strategica-facuta-de-trump-in-timpul-conferintei-de-presa-generalul-r-balaceanu-asistam-de-fapt-la-un-razboi-electoral-4103421",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjcl/MkYwMSUyRjAyJTJGMzE1MjA0M18zMTUy/MDQzX3Byb2ZpbWVkaWEtMTE2MzM4MTMy/Ni5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD1kMWE5ZDI2ZjM4MGFlMzI0ZWJkZjI0MGQ0MjE2MGJjMw==.thumb.jpg",
+    "data": "2027-01-02T15:52:15Z"
+  },
+  {
     "titlu": "Lovitură financiară pregătită de Cristi Chivu la Inter Milano",
     "rezumat": "Antrenorul român Cristi Chivu este pregătit să dea o lovitură importantă pe piața transferurilor din Italia, dorind un jucător evaluat la 40 de milioane de euro.",
     "sursa": "Sport.ro",
@@ -6217,86 +6298,5 @@
     "link": "https://www.news.ro/externe/donald-trump-tulbura-apele-starneste-ingrijorare-dupa-prezentat-taiwanul-facand-parte-china-taiwanul-taiwan-china-china-ii-raspunde-presedintele-insulei-spune-beijingul-ue-intervine-controversa-1922404701402027012123109927",
     "imagine": "https://i0.1616.ro/media/2/2701/33639/23109927/1/trump-xi.jpg?width=640",
     "data": "2027-01-01T19:52:22Z"
-  },
-  {
-    "titlu": "Dezvăluirea lui Iker Casillas despre discuția purtată cu Xavi Hernandez",
-    "rezumat": "Fostul portar legendar al Real Madrid, Iker Casillas, a făcut publice detaliile unei discuții recente avute cu Xavi Hernandez. Cei doi au vorbit despre tinerii de mare perspectivă de la academia Barcelonei.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/spania/xavi-s-a-dus-la-iker-casillas-si-a-numit-pustiul-mai-bun-decat-lamine-yamal.html",
-    "imagine": "https://www.sport.ro/img/2026/12/16/073144/lamine-yamal-17.jpg?fm=jpg&q=80&fit=crop&crop=3846%2C2163%2C0%2C80&w=1280",
-    "data": "2027-01-01T19:52:22Z"
-  },
-  {
-    "titlu": "Furtuna Eric aduce iarna în România: ninsori și ger de până la -8 grade",
-    "rezumat": "După o perioadă cu vreme caldă, de primăvară, furtuna Eric aduce o schimbare radicală a vremii în România. Meteorologii anunță ninsori, intensificări puternice ale vântului la munte și temperaturi minime ce vor coborî până la -8 grade Celsius.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/furtuna-eric-schimba-vremea-in-romania-ninsori-temperaturi-21103629",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2027/01/viscol-si-ninsoare.webp",
-    "data": "2027-01-01T19:52:22Z"
-  },
-  {
-    "titlu": "Revelion 2027: Spectacole grandioase de lumini și focuri de artificii pe glob",
-    "rezumat": "Trecerea în anul 2027 a fost marcată în marile orașe ale lumii prin spectacole impresionante de lumini și artificii. Oamenii de pe toate continentele au întâmpinat noul an cu speranță și petreceri în aer liber.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/94004/spectacole-inedite-de-lumini-si-focuri-de-artificii-in-marile-orase-ale-lumii",
-    "imagine": "https://storage.moldova1.md/images/3a96986e-47bb-479e-bd98-2f17826b44b3.jpg",
-    "data": "2027-01-01T19:52:22Z"
-  },
-  {
-    "titlu": "China pregătește o lege dură pentru controlul inteligenței artificiale",
-    "rezumat": "Autoritățile chineze au publicat un proiect legislativ care vizează prevenirea riscurilor majore asociate inteligenței artificiale. Sistemele care devin periculoase ar putea fi oprite sau chiar distruse conform noilor reglementări.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/sci-tech/lumea-digitala/china-pregateste-o-lege-impotriva-riscurilor-extreme-ale-inteligentei-artificiale-sistemele-ar-putea-fi-oprite-sau-distruse-4102677",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOSUyRjE3JTJGMjk2MzU4Ml8yOTYz/NTgyX3NpbGljb24tYnJhaW4uanBnJnc9/MTIwMCZoPTYzMCZ6Yz0xJmhhc2g9YmRi/MWE1NDNmNmUzZWM2MzIyYzBhZjhkMzY0MDgwOWQ=.thumb.jpg",
-    "data": "2027-01-01T19:42:27Z"
-  },
-  {
-    "titlu": "Val de scumpiri pentru români la începutul anului 2027",
-    "rezumat": "Facturile la electricitate, apă și serviciile poștale cresc de la 1 ianuarie 2027. Noi majorări ale accizelor sunt programate să intre în vigoare începând din luna aprilie.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/2027-incepe-cu-scumpiri-pentru-romani-21103636",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2027/01/1-portmoneu-cu-bani.webp",
-    "data": "2027-01-01T19:42:27Z"
-  },
-  {
-    "titlu": "Roboții umanoizi Tesla Optimus au învățat să joace fotbal",
-    "rezumat": "Tesla a publicat înregistrări video cu doi roboți umanoizi Optimus Gen 3 care joacă fotbal în mod autonom. Aceștia folosesc camere video și inteligență artificială pentru a se descurca pe teren fără intervenție umană.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/diverse-2/video-robotii-umanoizi-tesla-optimus-gen-3-au-invatat-sa-joace-fotbal-cum-se-descurca-pe-teren-fara-interventia-oamenilor-19292286",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2027/01/tesla-optimus-gen-3-joaca-fotbal.png",
-    "data": "2027-01-01T19:42:27Z"
-  },
-  {
-    "titlu": "Anchetă la Brașov după ce un pacient a căzut de la etaj",
-    "rezumat": "Procurorii din Brașov investighează circumstanțele în care un pacient a căzut de la etajul Spitalului Județean la sfârșitul anului trecut. Principala ipoteză luată în calcul de Anchetatori este sinuciderea.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/un-pacient-internat-la-chirurgie-a-cazut-de-la-etaj-la-spitlul-jude-ean-brasov.html",
-    "imagine": "https://stirileprotv.ro/img/2026/08/26/065113/politie-3.jpg?fm=jpg&q=80&fit=crop&crop=6000%2C3375%2C0%2C0&watermark=og&w=1280",
-    "data": "2027-01-01T19:42:27Z"
-  },
-  {
-    "titlu": "Cel mai mic obiect din univers ar putea fi o gaură neagră",
-    "rezumat": "Definiția celui mai mic obiect din univers este complexă, însă specialiștii indică spre o gaură neagră ca fiind răspunsul cel mai probabil. Analiza subliniază limitele fizicii actuale în definirea materiei la scară microscopică.",
-    "sursa": "New Scientist",
-    "regiune": "INT",
-    "link": "https://www.newscientist.com/article/2604035-the-smallest-thing-in-the-universe-could-be-a-black-hole",
-    "imagine": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323724219.jpg",
-    "data": "2027-01-01T19:42:27Z"
-  },
-  {
-    "titlu": "Cetățean ucrainean reținut după ce a zburat cu un motodeltaplan spre România",
-    "rezumat": "Un ucrainean a încercat să treacă ilegal frontiera în România folosind un motodeltaplan. Acesta a zburat deasupra Republicii Moldova înainte de a fi interceptat și reținut în țara vecină.",
-    "sursa": "ProTV Chișinău",
-    "regiune": "MD",
-    "link": "https://protv.md/actualitate/un-ucrainean-ar-fi-incercat-sa-ajunga-in-romania-cu-un-motodeltaplan-barbatul-a-zburat-deasupra-republicii-moldova---2775476.html",
-    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2027/01/01/1798831539-26fb2815-1380-48c9-a1c3-59eefa32adaa.webp",
-    "data": "2027-01-01T19:42:27Z"
   }
 ]
