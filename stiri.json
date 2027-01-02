@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Efectele entuziasmului didactic asupra motivației elevilor",
+    "rezumat": "O analiză recentă subliniază importanța entuziasmului profesorilor în procesul educațional. Specialiștii discută despre impactul real al acestei atitudini asupra performanțelor școlare.",
+    "sursa": "Edupedu",
+    "regiune": "RO",
+    "link": "https://www.edupedu.ro/entuziasmul-profesorilor-este-o-strada-cu-dublu-sens-analiza-dacian-dolean",
+    "imagine": "https://cdn.edupedu.ro/wp-content/uploads/2026/07/Dacian-Dolean.jpeg",
+    "data": "2027-01-02T10:32:39Z"
+  },
+  {
+    "titlu": "Cercetătorii vor să folosească corpul uman drept antenă pentru 6G",
+    "rezumat": "Oameni de știință de la Universitatea Massachusetts Amherst analizează o metodă inedită prin care corpul uman ar putea funcționa ca o antenă pentru rețelele 6G. Tot ce ar fi necesar este o simplă brățară din cupru.",
+    "sursa": "Playtech",
+    "regiune": "RO",
+    "link": "https://playtech.ro/2027/oamenii-transformati-in-antene-pentru-internetul-6g-o-simpla-bratara-din-cupru-ar-putea-fi-suficienta-sustin-cercetatorii",
+    "imagine": "https://playtech.ro/wp-content/uploads/2026/03/og-image.jpg",
+    "data": "2027-01-02T10:32:39Z"
+  },
+  {
+    "titlu": "Rachete iraniene detectate în drum spre Cipru",
+    "rezumat": "Trei rachete lansate din Iran au fost direcționate spre Cipru, generând o alertă majoră. Două dintre proiectile au căzut în mare, iar al treilea a fost interceptat.",
+    "sursa": "Mediafax",
+    "regiune": "RO",
+    "link": "https://www.mediafax.ro/externe/iranul-a-lansat-rachete-in-directia-ciprului-alerta-intr-un-stat-al-uniunii-europene-populatia-indemnata-sa-se-adaposteasca-23868724",
+    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/11/hepta_2702314-scaled-e1795367674993.jpg",
+    "data": "2027-01-02T10:32:39Z"
+  },
+  {
+    "titlu": "Jurnalistă din Iași, surprinsă de atacuri armate în Tel Aviv",
+    "rezumat": "O jurnalistă româncă aflată în Tel Aviv a trecut prin momente de panică din cauza atacurilor. Aceasta a fost nevoită să se adăpostească de mai multe ori în timpul aceleiași nopți.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/o-jurnalista-din-iasi-surprinsa-de-atacuri-in-tel-aviv-a-coborat-de-mai-multe-ori-in-adapost-intro-singura-noapte",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x900x2/large/6b38bf886420f_whatsapp-image-2027-01-02-at-09-25-49.webp",
+    "data": "2027-01-02T10:32:39Z"
+  },
+  {
+    "titlu": "Presa din Italia reacționează înaintea meciului Lazio - Fiorentina",
+    "rezumat": "Jurnaliștii italieni au publicat materiale noi despre fundașul român Radu Drăgușin. Acesta este legitimat la Fiorentina din vara anului 2026.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/stranieri/ce-au-scris-italienii-despre-radu-dragusin-inainte-de-lazio-fiorentina.html",
+    "imagine": "https://www.sport.ro/img/2026/10/26/063632/radu-dragusin.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C576%2C0%2C85&w=1280",
+    "data": "2027-01-02T10:32:39Z"
+  },
+  {
+    "titlu": "Focuri de armă de Revelion la Anenii Noi",
+    "rezumat": "Poliția investighează incidente cu focuri de armă trase în noaptea dintre ani în Anenii Noi. Există suspiciuni privind implicarea unui angajat al Ministerului de Interne.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/212ecaf084d56908/focuri-de-arma-in-noaptea-de-revelion-la-anenii-noi-politia-investigheaza-posibila-implicare-a-unui-angajat-al-institutiei.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20270102120116/20c73bb1-429a-4bd4-bef9-70afe4e2d6a5.jpg",
+    "data": "2027-01-02T10:32:39Z"
+  },
+  {
+    "titlu": "Consumul de cafea s-a dublat în Republica Moldova",
+    "rezumat": "Importurile de cafea în Republica Moldova au depășit 30 de milioane de euro. Consumul intern a înregistrat o creștere semnificativă față de anul 2020.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/94015/moldovenii-beau-tot-mai-multa-cafea-importurile-au-ajuns-la-peste-30-de-milioane-de-euro-iar-consumul-estimat-s-a-dublat-fata-de-2020",
+    "imagine": "https://storage.moldova1.md/images/a8a63f92-5759-42cf-b9c4-c90551ecc462.jpg",
+    "data": "2027-01-02T10:32:39Z"
+  },
+  {
+    "titlu": "Cetățean ucrainean reținut după ce a zburat ilegal în România",
+    "rezumat": "Un ucrainean a trecut granița în România cu un deltaplan motorizat. Bărbatul a cerut oficial protecția autorităților române.",
+    "sursa": "Euronews România",
+    "regiune": "RO",
+    "link": "https://www.euronews.ro/articole/un-ucrainean-a-trecut-ilegal-prutul-cu-un-deltaplan-cu-motor-barbatul-cere-protec",
+    "imagine": "https://www.datocms-assets.com/43475/1798885091-colaj-deltaplan-prut.jpg?auto=format&fit=max&w=1200",
+    "data": "2027-01-02T10:32:39Z"
+  },
+  {
+    "titlu": "Noi bombardamente ale SUA și Israelului în Iran",
+    "rezumat": "Atacurile aeriene lansate de SUA și Israel asupra Iranului au lăsat în urmă numeroase clădiri distruse. Echipele de intervenție caută supraviețuitori sub dărâmături.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/international/iranul-sub-bombardamente-imagini-cu-distrugerile-provocate-de-atacurile-sua-si-israel-galerie-foto---2775504.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2027/01/02/1798885045-4eaa801e-0051-4326-a612-0c7a7449a9f7.webp",
+    "data": "2027-01-02T10:32:39Z"
+  },
+  {
     "titlu": "MAE a convocat celula de criză privind Orientul Mijlociu",
     "rezumat": "Ministrul Afacerilor Externe, Dan Neculăescu, a convocat sâmbătă celula de criză pe fondul deteriorării situației de securitate din regiune. Autoritățile emit recomandări pentru cetățenii români aflați în zona conflictului.",
     "sursa": "Gândul",
@@ -6217,86 +6298,5 @@
     "link": "https://www.businessinsider.com/unemployment-gave-me-time-to-rethink-habits-get-healthy-2027-1",
     "imagine": "https://i.insider.com/6b32baae3b3f4da208658b61?width=1200&format=jpeg",
     "data": "2027-01-01T13:52:07Z"
-  },
-  {
-    "titlu": "Dominic Fritz își amintește de prima sa vizită în România: „Am dat șpagă la Nădlac”",
-    "rezumat": "Liderul USR a povestit că, în 2003, când a intrat în țară ca voluntar din Germania, i s-a cerut mită la vama Nădlac. El a subliniat că aderarea la UE a schimbat definitiv aceste practici.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/20-ani-ue-dominic-fritz-nadlac-aici-intrat-prima-data-romania-2003-dat-spaga-ne-au-cerut-patru-voluntari-germania-20-euro-dat-10-acele-vremuri-au-trecut-1922404401242027011523109283",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23109283/1/915718155-1495751152475505-6392885360274619128-n.jpg?width=640",
-    "data": "2027-01-01T13:52:07Z"
-  },
-  {
-    "titlu": "Schimbare bruscă de vreme: de la temperaturi de primăvară la ninsori după Bobotează",
-    "rezumat": "România a debutat cu temperaturi neobișnuit de ridicate, de până la 16 grade. Meteorologii anunță însă o răcire accentuată și posibile ninsori după Bobotează.",
-    "sursa": "SpotMedia",
-    "regiune": "RO",
-    "link": "https://spotmedia.ro/stiri/meteo/de-la-16-grade-la-minus-8-cand-se-intoarce-iarna-si-unde-ar-putea-ninge-dupa-boboteaza",
-    "imagine": "https://spotmedia.ro/wp-content/uploads/2026/01/frig-ger-pexels-pixabay-267097-scaled.jpg",
-    "data": "2027-01-01T13:52:07Z"
-  },
-  {
-    "titlu": "Schimb de replici dur între politicieni după o tragedie rutieră la Bălți",
-    "rezumat": "Arina Spătaru și fostul deputat Boris Marcoci au intrat într-un conflict pe rețelele sociale. Disputa a pornit de la măsurile de siguranță rutieră în urma unui accident grav soldat cu morți.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/61d7d63b1af218d5/scandal-dupa-o-postare-a-arinei-spataru-pe-tragedia-de-la-elizaveta-ex-deputatul-pas-boris-marcoci-o-prosmandovaca-isi-cauta-de-grijile-unui-sat.html",
-    "imagine": "https://media.unimedia.info/unimedia/20270101150140/8e65a3169933c17da91fecc2b2fb0cb087f444829d55ba8b5534557f42c00866.png",
-    "data": "2027-01-01T13:52:07Z"
-  },
-  {
-    "titlu": "BMW, Toyota și Mercedes-Benz recheamă peste 900.000 de mașini în China",
-    "rezumat": "Trei dintre cei mai mari constructori auto mondiali vor derula campanii de rechemare în service pentru peste 900.000 de autovehicule pe piața chineză. Măsura vizează remedierea unor probleme tehnice identificate la mașinile vizate.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/bmw-toyota-mercedes-benz-recheama-900000-masini-china_1009776.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2027/01/Trafic-China-1.jpg",
-    "data": "2027-01-01T13:42:29Z"
-  },
-  {
-    "titlu": "Averile demnitarilor ar putea fi verificate cu ajutorul inteligenței artificiale",
-    "rezumat": "Autoritatea Națională de Integritate va putea folosi instrumente bazate pe inteligență artificială pentru a analiza automat declarațiile de avere. Pentru modernizarea sistemului e-Integritate au fost alocați 600.000 de euro, fonduri menite să detecteze eventuale neconcordanțe.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/0e94d3a96845bb98/averile-demnitarilor-ar-putea-fi-verificate-cu-inteligenta-artificiala-600-mii-alocati-pentru-modernizarea-sistemului-e-integritate.html",
-    "imagine": "https://media.unimedia.info/unimedia/20270101150128/5057eb4c65ae1a1f7822497cd68a7926d9e4f9d8fa745943e36b4383c17aa900.jpg",
-    "data": "2027-01-01T13:42:29Z"
-  },
-  {
-    "titlu": "Cea mai veche dovadă a parazitului Giardia, descoperită în Ierusalim",
-    "rezumat": "Cercetătorii au analizat probe prelevate din toalete vechi de 2.500 de ani din Ierusalim. În urma analizelor, aceștia au descoperit cea mai veche dovadă a prezenței parazitului Giardia duodenalis.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/content/stiinta/arheologii-au-analizat-excremente-umane-vechi-de-2-500-de-ani-din-ierusalim-si-au-descoperit-ceva-care-iti-intoarce-stomacul-pe-dos-19292278",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2027/01/toaleta-antica-piatra-ierusalim-arheologie.jpg",
-    "data": "2027-01-01T13:42:29Z"
-  },
-  {
-    "titlu": "Marea Britanie interzice vânzarea de tutun pentru tinerii sub 18 ani",
-    "rezumat": "O nouă lege intrată în vigoare în Marea Britanie stabilește că persoanele care împlinesc astăzi 18 ani nu vor mai putea cumpăra legal țigări sau produse din tutun pe parcursul vieții. Măsura face parte dintr-o strategie amplă de combatere a fumatului.",
-    "sursa": "Channel 4 News",
-    "regiune": "INT",
-    "link": "https://www.channel4.com/news/uk-law-bans-sale-of-cigarettes-and-tobacco-to-under-18s-from-today",
-    "imagine": "https://fournews-assets-prod-s3-ew1-nmprod.s3.amazonaws.com/media/2027/01/SMOKING-BAN-JJB-vtr_frame_632.jpeg",
-    "data": "2027-01-01T13:42:29Z"
-  },
-  {
-    "titlu": "Ce se întâmplă cu amenzile din România începând de la 1 ianuarie 2027",
-    "rezumat": "Autoritățile analizează posibile modificări ale contravențiilor și amenzilor aplicate în țară pentru noul an. Deși lista finală nu este încă definitivată, șoferii și cetățenii se pot aștepta la ajustări ale sancțiunilor.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/lista-amenzilor-care-se-modifica-in-romania-de-la-1-ianuarie-2027-ce-contraventii-te-pot-costa-mai-mult-in-noul-an-21103421",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2027/01/3-main.jpg",
-    "data": "2027-01-01T13:42:29Z"
-  },
-  {
-    "titlu": "Sunt persoanele cu o relație mai fericite decât cele singure?",
-    "rezumat": "Un studiu amplu efectuat pe peste 380.000 de adulți din Marea Britanie arată că relațiile romantice aduc o satisfacție mai mare față de viață. Totuși, nivelul de fericire diferă în funcție de comunitatea și mediul în care trăiește fiecare persoană.",
-    "sursa": "Ziare.com",
-    "regiune": "RO",
-    "link": "https://ziare.com/stiinta/studiu-oameni-singuri-sau-in-relatie-2056759",
-    "imagine": "https://s1.ziareromania.ro/?mmid=0871756b455f8e2836",
-    "data": "2027-01-01T13:42:29Z"
   }
 ]
