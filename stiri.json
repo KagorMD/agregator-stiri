@@ -1,5 +1,122 @@
 [
   {
+    "titlu": "Avertisment privind șansele de performanță ale echipei FCSB",
+    "rezumat": "Formația roș-albastră se va confrunta cu dificultăți majore în a doua parte a sezonului competițional.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/liga-1/lui-gigi-becali-nu-o-sa-ii-placa-fcsb-nu-poate-face-performanta-din-cauza-asta.html",
+    "imagine": "https://www.sport.ro/img/2026/12/23/161800/gigi-becali.jpeg?fm=jpg&q=80&fit=crop&crop=1280%2C721%2C0%2C24&w=1280",
+    "data": "2027-01-02T13:22:34Z"
+  },
+  {
+    "titlu": "Teheranul neagă acuzațiile lansate de Donald Trump",
+    "rezumat": "Autoritățile din Iran resping ferm acuzațiile privind presupuse planuri de asasinat și deținerea de arme chimice.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/iranul-respinge-acuzatiile-lui-trump-privind-planurile-de-asasinat-si-armele-chimice",
+    "imagine": "https://www.ziarulnational.md/getimages/1200x800x2/large/6b38e98c1fe65_iran-sua-rachete-ormuz-negocieri.webp",
+    "data": "2027-01-02T13:22:34Z"
+  },
+  {
+    "titlu": "Ce este bomba de 21.000 de livre folosită de SUA",
+    "rezumat": "Forțele americane au utilizat legendara bombă masivă în trecut, cel mai probabil o singură dată într-un atac din 2017 asupra unui complex de peșteri din Afganistan.",
+    "sursa": "Euronews Business",
+    "regiune": "INT",
+    "link": "https://www.euronews.com/2027/01/02/what-is-the-mother-of-all-bombs-that-us-forces-dropped-on-iran",
+    "imagine": "https://images.euronews.com/articles/stories/10/05/55/28/1200x675_cmsv2_8b4955f6-2608-5f83-9808-7f8d8d402fe6-10055528.jpg",
+    "data": "2027-01-02T13:22:34Z"
+  },
+  {
+    "titlu": "Pilotul ucrainean cu motodeltaplanul cere azil în România",
+    "rezumat": "Cetățeanul ucrainean care a zburat ilegal deasupra Republicii Moldova și a trecut Prutul solicită protecție în România. Autoritățile române investighează circumstanțele acestui incident.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/c3b081c824f31b4b/noi-detalii-despre-motodeltaplanul-care-a-survolat-ilegal-rm-cetateanul-ucrainean-solicita-protectie-in-romania-video.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20270102130132/379f2d33-cce0-4993-ab33-5fb7c785e6f5.jpg",
+    "data": "2027-01-02T13:22:34Z"
+  },
+  {
+    "titlu": "Bilanțul uriaș al pierderilor suferite de Rusia în Ucraina",
+    "rezumat": "Invazia rusă în Ucraina a generat pierderi masive, estimate la circa 1,7 milioane de militari și sute de mii de vehicule.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/circa-17-milioane-de-soldati-si-sute-de-mii-de-vehicule-ce-pierderi-a-suportat-rusia-dupa-invadarea-ucrainei",
+    "imagine": "https://realitatea.md/wp-content/uploads/2025/05/razboi-ucraina.webp",
+    "data": "2027-01-02T13:22:34Z"
+  },
+  {
+    "titlu": "Soluții noi pentru facilitarea adoptării mașinilor electrice",
+    "rezumat": "Compania Splitvolt investește în tehnologii moderne pentru a simplifica utilizarea și încărcarea autovehiculelor electrice.",
+    "sursa": "CleanTechnica",
+    "regiune": "INT",
+    "link": "https://cleantechnica.com/ev-fast-home-charging",
+    "imagine": "https://cleantechnica.com/wp-content/uploads/2023/11/SplitvoltLifestyle-1.Blkfinal-scaled.jpg",
+    "data": "2027-01-02T13:22:34Z"
+  },
+  {
+    "titlu": "Obiect aerian doborât în Tulcea de Armata Română",
+    "rezumat": "O țintă aeriană a fost interceptată și distrusă în județul Tulcea cu ajutorul unui sistem Mistral. Două avioane F-16 au fost ridicate de la sol, iar locuitorii au primit mesaje de avertizare RO-Alert.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/tinta-aeriana-doborata-armata-romana-mistral-tulcea-21103991",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2027/01/drona.jpg",
+    "data": "2027-01-02T13:22:34Z"
+  },
+  {
+    "titlu": "Datoria externă a Republicii Moldova a crescut considerabil",
+    "rezumat": "Datoria externă brută a statului a urcat la aproape 10,8 miliarde de euro în primele nouă luni ale anului trecut. Principalul creditor rămâne Grupul Băncii Mondiale.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/datoria-externa-a-r-moldova-a-ajuns-la-aproape-108-miliarde-de-euro-in-primele-noua-luni-ale-anului",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2027/01/1798881953976-kfeosbkq0ne.jpg",
+    "data": "2027-01-02T13:22:34Z"
+  },
+  {
+    "titlu": "Cum redefinește inteligența artificială popularitatea limbajelor de programare",
+    "rezumat": "Deși Python își menține supremația, inteligența artificială schimbă radical modul în care se scrie codul și se dezvoltă software-ul.",
+    "sursa": "IEEE Spectrum",
+    "regiune": "INT",
+    "link": "https://spectrum.ieee.org/top-programming-languages",
+    "imagine": "https://spectrum.ieee.org/media-library/image.jpg?id=61631330&width=1200&height=600&coordinates=0%2C236%2C0%2C384",
+    "data": "2027-01-02T13:22:34Z"
+  },
+  {
+    "titlu": "Tânără din România dispărută fără urmă în Țările de Jos",
+    "rezumat": "O fată originară din județul Dâmbovița a dispărut din locuința sa din Olanda, autoritățile declanșând o alertă transfrontalieră.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/o-romanca-a-disparut-in-olanda-alerta-transfrontaliera-pentru-diana-cerasela-drimba.html",
+    "imagine": "https://stirileprotv.ro/img/2027/01/02/130954/diana-cerasela-drimba-disparuta.webp?fm=jpg&q=80&fit=crop&crop=720%2C404%2C0%2C19&watermark=og&w=1280",
+    "data": "2027-01-02T13:22:34Z"
+  },
+  {
+    "titlu": "Bărbat de 57 de ani, salvat dintr-o fântână adâncă",
+    "rezumat": "Un bărbat din județul Neamț a căzut într-o fântână adâncă de 15 metri și a fost scos de pompieri. Acesta a fost preluat de medici și transportat la spital pentru îngrijiri.",
+    "sursa": "Digi24",
+    "regiune": "RO",
+    "link": "https://www.digi24.ro/stiri/actualitate/evenimente/clipe-de-panica-in-neamt-un-barbat-a-cazut-intr-o-fantana-de-15-metri-pompierii-au-reusit-sa-il-salveze-4103279",
+    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjMl/MkYxMiUyRjE0JTJGMTg2MDYzMV8xODYw/NjMxX2ZhbnRhbmEtcHJvZmltZWRpYS5q/cGcmdz0xMjAwJmg9NjMwJnpjPTEmaGFz/aD05ZjIyNjNjZGNlZGRkZmVlMjJiY2FiNWU5Mjk2ZTViNw==.thumb.jpg",
+    "data": "2027-01-02T13:22:34Z"
+  },
+  {
+    "titlu": "Prețul petrolului ar putea depăși 100 de dolari pe baril",
+    "rezumat": "Analiștii de la Eurasia Group avertizează că recentele bombardamente din Orientul Mijlociu ar putea provoca o scumpire majoră a petrolului.",
+    "sursa": "Timpul.md",
+    "regiune": "MD",
+    "link": "https://timpul.md/articol/bombardamentele-impotriva-iranului-ar-putea-duce-petrolul-peste-100-de-dolari-sustine-eurasia-group-c181a461.html",
+    "imagine": "https://timpul.md/wp-content/uploads/2027/01/bombardamentele-impotriva-iranului-ar-putea-duce-petrolul-peste-100-de-dolari-su.webp",
+    "data": "2027-01-02T13:22:34Z"
+  },
+  {
+    "titlu": "Țintă aeriană neutralizată în Tulcea de un sistem francez",
+    "rezumat": "Un sistem de apărare antiaeriană Mistral, aparținând forțelor franceze dislocate în România, a doborât o țintă aeriană care a pătruns în spațiul național.",
+    "sursa": "Observator News",
+    "regiune": "RO",
+    "link": "https://observatornews.ro/eveniment/tinta-aeriana-doborata-in-tulcea-de-un-sistem-de-aparare-mistral-al-fortelor-franceze-dislocate-in-romania-677347.html",
+    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2027%2F1%2F2%2F677347%2Fsistem-de-aparare-antiaeriana-mistral-belgia-decembrie-2026-0c423b38.jpg&w=1200&h=630&c=1",
+    "data": "2027-01-02T13:22:34Z"
+  },
+  {
     "titlu": "Rusia și China condamnă atacurile americano-israeliene din Iran",
     "rezumat": "Beijingul și Moscova au criticat dur atacurile lansate de Statele Unite și Israel împotriva Iranului. Poziția oficială a fost transmisă sâmbătă, potrivit agenției AFP.",
     "sursa": "Economica.net",
@@ -6181,122 +6298,5 @@
     "link": "https://unimedia.info/ro/news/b11f055fe7246a48/noapte-cu-intreruperi-de-curent-in-raionul-straseni-ce-localitati-sunt-vizate.html",
     "imagine": "https://media.unimedia.info/unimedia/20261110191136/5753d1657016c7ef9dee8b9c9c8d8ed50ec14f56b81e8d3945863837c5ac110d.png",
     "data": "2027-01-01T16:52:29Z"
-  },
-  {
-    "titlu": "Nouă combinații secrete de pe telecomanda Roku pentru funcții ascunse",
-    "rezumat": "Comenzile rapide mai puțin cunoscute permit accesul la un univers ascuns de setări avansate. Aceste instrumente de diagnosticare oferă utilizatorilor opțiuni suplimentare de configurare.",
-    "sursa": "ZDNET",
-    "regiune": "INT",
-    "link": "https://www.zdnet.com/home-and-office/home-entertainment/roku-tv-secret-menus-settings",
-    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/369c550c-7117-4c04-ab58-a4627d676ce5.jpg",
-    "data": "2027-01-01T16:52:29Z"
-  },
-  {
-    "titlu": "China pregătește primul cadru legislativ dedicat Inteligenței Artificiale",
-    "rezumat": "Noul proiect de lege stabilește obligații stricte de conformare pentru dezvoltatorii de tehnologie. De asemenea, inițiativa prevede măsuri pentru extinderea infrastructurii de calcul la nivel național.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/china-pregateste-prima-lege-pentru-inteligenta-artificiala-amenzi-si-inchiderea-sistemelor-neconforme_1009787.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/04/china_92006800_00973600_48571900-1.jpg",
-    "data": "2027-01-01T16:52:29Z"
-  },
-  {
-    "titlu": "Două fete de 14 și 15 ani au dispărut dintr-un centru din Tulcea",
-    "rezumat": "Polițiștii județeni din Tulcea au fost sesizați cu privire la dispariția a două minore. Acestea erau institutionalizate în Centrul de Plasament Somova din județul Tulcea.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/social/doua-minore-in-varsta-de-14-si-15-ani-au-disparut-din-centrul-de-plasament-somova-din-judetul-tulcea-1922404201392027011823109929",
-    "imagine": "https://i0.1616.ro/media/2/2701/33586/23109929/1/whatsapp-image-2027-01-01-at-18-29-26.jpg?width=640",
-    "data": "2027-01-01T16:52:29Z"
-  },
-  {
-    "titlu": "Alertă epidemiologică și estimări privind scăderea cazurilor de gripă",
-    "rezumat": "Autoritățile se așteaptă la o creștere a numărului de îmbolnăviri odată cu reluarea cursului școlar. Valul actual de gripă ar putea scădea în intensitate până la sfârșitul lunii februarie.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/sanatate/alerta-epidemiologica-inainte-de-intoarcerea-2583234.html",
-    "imagine": "https://cdn.adh.reperio.news/image-6/6b9c8fe4-3faf-4968-9a6d-6d6f5b805538/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2027-01-01T16:52:29Z"
-  },
-  {
-    "titlu": "Topul companiilor care au marcat anul 2026 prin inovații majore",
-    "rezumat": "Anul 2026 a fost marcat de contraste economice puternice, impulsionat de ascensiunea inteligenței artificiale și de progrese majore în medicină. Analiza subliniază zece companii care au redefinit domenii cheie la nivel global.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2027/cele-10-companii-care-au-marcat-anul-2026-de-la-ascensiunea-spectaculoasa-a-inteligentei-artificiale-la-o-posibila-revolutie-in-tratamentul-cancerului",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/2026-in-focus_-Chips-rockets-and-markets.png",
-    "data": "2027-01-01T16:42:30Z"
-  },
-  {
-    "titlu": "Avertisment privind creșterea cazurilor de gripă după vacanța școlară",
-    "rezumat": "Autoritățile din sănătate avertizează că numărul infecțiilor respiratorii va crește odată cu revenirea elevilor la cursuri. Valul gripal ar urma să își piardă din intensitate începând cu luna februarie.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/alexandru-rogobete-cazuri-gripa-revenirea-elevilor-la-scoala-21103544",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2027/01/https___www-gandul-ro__wp-content_uploads_2025_09_profimedia-1024161764-1280x853-1.webp",
-    "data": "2027-01-01T16:42:30Z"
-  },
-  {
-    "titlu": "Uniunea Europeană a oprit complet importurile de gaz rusesc",
-    "rezumat": "UE a interzis oficial achizițiile de gaze naturale lichefiate din Rusia, la aproape cinci ani de la izbucnirea conflictului din Ucraina. Măsura vizează eliminarea ultimelor contracte pe termen lung existente.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/externe/ue-sisteaza-complet-importurile-de-gaze-naturale-lichefiate-din-rusia-de-la-1-ianuarie-23868431",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/12/pexels-zimochen-2154849800-35158378-scaled.jpg",
-    "data": "2027-01-01T16:42:30Z"
-  },
-  {
-    "titlu": "Comparație între Roku TV și Fire Stick înainte de achiziție",
-    "rezumat": "Dispozitivele de streaming de la Roku și Amazon domină piața globală, dar vin cu diferențe tehnice importante. Ghidul analizează șase aspecte esențiale pentru a alege opțiunea potrivită.",
-    "sursa": "ZDNET",
-    "regiune": "INT",
-    "link": "https://www.zdnet.com/home-and-office/home-entertainment/roku-tv-vs-fire-stick",
-    "imagine": "https://www.zdnet.com/wp-content/uploads/sites/3/fire-tv-vs-roku_75d639.jpg",
-    "data": "2027-01-01T16:42:30Z"
-  },
-  {
-    "titlu": "Șofer de ride-sharing, arestat după o înșelătorie de 26.000 de dolari",
-    "rezumat": "O femeie în vârstă de 90 de ani a fost păcălită să plătească o sumă uriașă pentru o cursă scurtă cu taxiul. Principalul suspect în acest caz este un cetățean român care activa ca șofer.",
-    "sursa": "Observator News",
-    "regiune": "RO",
-    "link": "https://observatornews.ro/extern/sofer-de-uber-arestat-dupa-ce-a-inselat-o-batrana-cu-26000-de-pentru-o-cursa-de-18-barbatul-ar-fi-roman-677294.html",
-    "imagine": "https://img.observatornews.ro/?u=https%3A%2F%2Fobservatornews.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2027%2F1%2F1%2F677294%2Ffotojet-2027-01-01t175359-304-c5ac61f9.jpg&w=1200&h=630&c=1",
-    "data": "2027-01-01T16:42:30Z"
-  },
-  {
-    "titlu": "Apariție spectaculoasă a Biancăi Drăgușanu de Revelion în Dubai",
-    "rezumat": "Vedeta și-a petrecut trecerea dintre ani la o petrecere exclusivistă din Dubai. Ea a atras toate privirile într-o rochie roz cu paiete, ignorând criticile recente legate de imaginea sa.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/1c42c65a9140aa9c/foto-bianca-dragusanu-aparitie-de-diva-de-revelion-dupa-criticile-legate-de-aspectul-sau-esti-mai-frumoasa-decat-tot-dubaiul.html",
-    "imagine": "https://media.unimedia.info/unimedia/20270101180116/7764cc7c724b24a0569db069097b6c8d217ea8f9afef3b09f6905e3a467cac4b.png",
-    "data": "2027-01-01T16:42:30Z"
-  },
-  {
-    "titlu": "UE sistează oficial importurile de gaz lichefiat din Rusia",
-    "rezumat": "Comunitatea Europeană a blocat ultimele contracte care permiteau achiziția de GNL rusesc. Decizia vine într-o perioadă delicată pentru aprovizionarea energetică a continentului.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93995/ue-interzice-de-la-1-ianuarie-importurile-de-gaz-natural-lichefiat-din-rusia",
-    "imagine": "https://storage.moldova1.md/images/aa693f29-824e-46c7-81ee-cfc155dbbd53.jpg",
-    "data": "2027-01-01T16:42:30Z"
-  },
-  {
-    "titlu": "Băncile din Italia au suspendat serviciile online după un atac cibernetic",
-    "rezumat": "Instituțiile financiare italiene și-au oprit temporar platformele digitale ca măsură de precauție. Decizia a fost luată după ce infrastructura informatică a fost compromisă în perioada Crăciunului.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/italia-servicii-bancare-online-suspendate-pana-pe-4-ianuarie-din-ce-cauza",
-    "imagine": "https://realitatea.md/wp-content/uploads/2021/10/realitatea.md_.jpg",
-    "data": "2027-01-01T16:42:30Z"
-  },
-  {
-    "titlu": "Ce provocări financiare și legislative întâmpină profesorii în 2027",
-    "rezumat": "Personalul didactic din învățământul preuniversitar începe noul an cu salarii înghețate și o normă majorată. De asemenea, aplicarea unor drepturi prevăzute de lege a fost din nou amânată.",
-    "sursa": "Adevărul",
-    "regiune": "RO",
-    "link": "https://adevarul.ro/stiri-interne/educatie/ce-ii-asteapta-pe-profesori-in-2027-norma-2582606.html",
-    "imagine": "https://cdn.adh.reperio.news/image-6/67b9ea9c-fc78-4c3a-a93a-29e0d838c881/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
-    "data": "2027-01-01T16:42:30Z"
   }
 ]
