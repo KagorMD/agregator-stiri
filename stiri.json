@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Apariție spectaculoasă a Thaliei la o gală de Reveljon",
+    "rezumat": "Cunoscuta artistă supranumită regina telenovelelor a impresionat publicul la vârsta de 55 de ani. Aceasta a purtat o rochie remarcabilă la evenimentul festiv de la începutul anului.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/thalia-regina-telenovelelor-aparitie-anul-nou-55-de-ani-21103922",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2027/01/screenshot-2027-01-02-141901.png",
+    "data": "2027-01-02T12:32:48Z"
+  },
+  {
+    "titlu": "Dramă în Dondușeni: O familie locuiește într-un șopron după un incendiu",
+    "rezumat": "O locuință din satul Baraboi a fost distrusă complet de un incendiu la începutul lunii decembrie. Proprietara și fiul său, care este țintuit la pat, s-au mutat temporar într-o anexă.",
+    "sursa": "Timpul.md",
+    "regiune": "MD",
+    "link": "https://timpul.md/articol/dupa-incendiu-proprietara-din-baraboi-locuieste-in-sopron-cu-fiul-tintuit-la-pat-e4270510.html",
+    "imagine": "https://timpul.md/wp-content/uploads/2027/01/dupa-incendiu-proprietara-din-baraboi-locuieste-in-sopron-cu-fiul-tintuit-la-pat.webp",
+    "data": "2027-01-02T12:32:48Z"
+  },
+  {
+    "titlu": "Armata americană a folosit „mama tuturor bombelor” împotriva Iranului",
+    "rezumat": "Statele Unite au recurs la o armă extrem de puternică și rar folosită în cadrul operațiunilor militare recente. Decizia vine pe fondul reluării luptelor alături de Israel împotriva Iranului.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/4b5dbdf56f8b1862/video-ce-este-mama-tuturor-bombelor-arma-pe-care-armata-sua-spune-ca-a-folosit-o-impotriva-iranului.html",
+    "imagine": "https://media.unimedia.info/unimedia/20270102140116/09a5cd0f2af233b700673702274350937e9e64e623158d9521cd08217d3b6863.png",
+    "data": "2027-01-02T12:32:48Z"
+  },
+  {
+    "titlu": "Atacuri iraniene la Riad: 12 morți și 13 răniți",
+    "rezumat": "Bilanțul tragic a fost anunțat de Apărarea Civilă din Arabia Saudită în urma loviturilor de sâmbătă. Acesta este cel mai grav bilanț zilnic înregistrat în regat de la izbucnirea conflictului.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/arabia-saudita-12-morti-si-13-raniti-la-riad-in-urma-atacurilor-iraniene-apararea-civila-1922402702252027011423112549",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23112549/1/riad-tw.png?width=640",
+    "data": "2027-01-02T12:32:48Z"
+  },
+  {
+    "titlu": "Ucrainean sosit cu un deltaplan în România cere azil",
+    "rezumat": "Un cetățean ucrainean a trecut ilegal frontiera din Republica Moldova în România în prima zi a anului. Acesta a zburat cu un deltaplan motorizat și solicită acum o formă de protecție statului român.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/video-ucraineanul-care-a-trecut-ilegal-frontiera-cu-un-deltaplan-motorizat-solicita-protectie-in-romania",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2027/01/1798892341465-fyxmslj5g17.jpg",
+    "data": "2027-01-02T12:32:48Z"
+  },
+  {
+    "titlu": "Atac israelian de amploare asupra instalației nucleare de la Natanz",
+    "rezumat": "Forțele armate israeliene au lansat o ofensivă masivă vizează principala uzină de îmbogățire a uraniului din Iran. Informația a fost confirmată sâmbătă de surse oficiale.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/israelul-anunta-un-nou-atac-masiv-in-iran-la-natanz-cea-mai-mare-instalatie-de-imbogatire-a-uraniului_1009932.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/06/f-16-israel-5789457575.jpg",
+    "data": "2027-01-02T12:32:48Z"
+  },
+  {
+    "titlu": "Serviciile publice digitale din Republica Moldova, oprite temporar",
+    "rezumat": "Platformele guvernamentale online sunt nefuncționale până pe 4 ianuarie din cauza unor lucrări de mentenanță. Agenția de Guvernare Electronică a anunțat suspendarea temporară a accesului.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/94020/serviciile-publice-digitale-din-republica-moldova-suspendate-temporar-pana-pe-4-ianuarie-explicatiile-age",
+    "imagine": "https://storage.moldova1.md/images/a7375a05-2675-415c-97bd-5295254187f9.jpg",
+    "data": "2027-01-02T12:32:48Z"
+  },
+  {
+    "titlu": "Bărbat din Dâmbovița, arestat pentru violarea sursei minore",
+    "rezumat": "Un bărbat de 31 de ani a fost arestat preventiv după ce ar fi abuzat sexual de sora sa în vârstă de 14 ani. Autoritățile au fost sesizate chiar de către mama celor doi.",
+    "sursa": "Adevărul",
+    "regiune": "RO",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/barbat-din-dambovita-arestat-preventiv-dupa-ce-ar-2583334.html",
+    "imagine": "https://cdn.adh.reperio.news/image-0/0dced314-387f-458b-92f1-05cc83dfcffc/index.jpeg?p=f%3Djpeg%26w%3D1200%26h%3D630%26r%3Dcover",
+    "data": "2027-01-02T12:32:48Z"
+  },
+  {
+    "titlu": "Ghidul admiterii la universitate: Perioade și etape cheie",
+    "rezumat": "Sesiunea de bază pentru admiterea în învățământul superior se va desfășura între 27 iulie și 14 august. Candidații își pot depune dosarele online în prima parte a acestui interval.",
+    "sursa": "Diez.md",
+    "regiune": "MD",
+    "link": "https://diez.md/tot-ce-trebuie-sa-stii-despre-admiterea-2026",
+    "imagine": "https://diez.md/wp-content/uploads/2026/07/admitere.jpg",
+    "data": "2027-01-02T12:32:48Z"
+  },
+  {
     "titlu": "Victor Ponta ironizează criticii după fotografia de Revelion generată de AI",
     "rezumat": "Fostul premier Victor Ponta a reacționat pe rețelele de socializare după ce imaginea sa de Anul Nou, creată cu inteligența artificială, a stârnit numeroase glume. El le-a dat o replică dură celor care l-au ironizat.",
     "sursa": "Gândul",
@@ -6217,86 +6298,5 @@
     "link": "https://www.news.ro/social/pompierii-bistriteni-au-salvat-un-catel-cazut-intr-un-tomberon-semiingropat-1922405601512027011723109744",
     "imagine": "https://i0.1616.ro/media/2/2701/33586/23109744/1/984245494-1763067748779951-8083248167979373903-n.jpg?width=640",
     "data": "2027-01-01T16:02:24Z"
-  },
-  {
-    "titlu": "SUA cresc taxele vamale la 35% pentru autoturismele din Canada",
-    "rezumat": "Administrația de la Washington a decis majorarea tarifelor pentru mașinile și piesele auto importate din Canada. Această măsură riscă să reaprindă tensiunile comerciale bilaterale și să afecteze lanțurile de aprovizionare din industria auto.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/sua-majoreaza-la-35-taxele-pentru-automobilele-si-componentele-auto-din-canada_1009785.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2026/08/canada-sua-43678.jpg",
-    "data": "2027-01-01T16:02:24Z"
-  },
-  {
-    "titlu": "Ce subiecte au dominat căutările pe Google în Republica Moldova în 2026",
-    "rezumat": "O analiză bazată pe datele Google Trends arată principalele interese ale moldovenilor în 2026, de la fenomene virale și divertisment până la probleme economice. Termenul „Satalana” a fost desemnat cuvântul anului în urma unei creșteri explozive a căutărilor.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/a7f509cb5860899a/ce-au-cautat-moldovenii-pe-google-in-2026-de-la-satalana-la-motorina-escrocherii-si-cum-se-face-sex-care-a-fost-cuvantul-anului.html",
-    "imagine": "https://media.unimedia.info/unimedia/20270101150116/48c79478c6090dbea5f7675615b4dd2b5ee5d848f5b47a05bf4c30d5f3929994.png",
-    "data": "2027-01-01T16:02:24Z"
-  },
-  {
-    "titlu": "Inteligența artificială Claude a identificat o nouă planetă pitică",
-    "rezumat": "Sistemul nostru solar ar putea găzdui o nouă planetă pitică, descoperită cu ajutorul AI-ului Claude. Obiectul ceresc are dimensiuni estimate la o treime din cele ale lui Pluto.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/claude-planeta-pitica-sistemul-solar-21103531",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2027/01/claude-univers-1.png",
-    "data": "2027-01-01T15:52:25Z"
-  },
-  {
-    "titlu": "Andrea Compagno, pe podiumul salariilor din fotbalul sud-coreean",
-    "rezumat": "După plecarea de la FCSB, Andrea Compagno a ajuns unul dintre cei mai bine plătiți jucători din Coreea de Sud. Fotbalistul ocupă un loc pe podium în clasamentul salarial din K-League.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/fotbal-extern/compagno-salariu-incredibil-sutul-in-fund-primit-de-la-gigi-becali-i-a-facut-cel-mai-mare-bine-din-cariera.html",
-    "imagine": "https://www.sport.ro/img/2027/01/01/154743/deschidere-compagno2.png?fm=jpg&q=80&fit=crop&crop=1088%2C613%2C0%2C0&w=1280",
-    "data": "2027-01-01T15:52:25Z"
-  },
-  {
-    "titlu": "Magistrat din Ucraina, acuzat că a condus ședințe sub influența alcoolului",
-    "rezumat": "Un judecător din regiunea Kiev a provocat un scandal major după ce a fost acuzat că a venit beat la serviciu. Acesta s-a baricadat în birou și a adresat injurii unui avocat veteran de război.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/45f54be964cc6bd2/video-scandal-la-o-judecatorie-din-kiev-un-magistrat-ar-fi-venit-beat-la-sedinta-s-a-inchis-in-birou-si-l-a-jignit-pe-un-avocat-veteran-de-razboi.html",
-    "imagine": "https://media.unimedia.info/unimedia/2027010115018/35e8b1b2319b29ccf162c601a62c00b4e5bfc4e0b9ea7b667789b7e240fd434c.png",
-    "data": "2027-01-01T15:52:25Z"
-  },
-  {
-    "titlu": "Descoperire medicală: două tipuri de celule cerebrale legate de depresie",
-    "rezumat": "Cercetătorii au identificat celule cerebrale cu activitate genetică anormală în cazul persoanelor depresive. Această descoperire ar putea revoluționa metodele de tratament pentru această afecțiune.",
-    "sursa": "ScienceDaily",
-    "regiune": "INT",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
-    "imagine": "https://www.sciencedaily.com/images/1920/human-brain-activity-neuron-close-up.webp",
-    "data": "2027-01-01T15:52:25Z"
-  },
-  {
-    "titlu": "Mii de chișinăuieni au sărbătorit Revelionul în centrul capitalei",
-    "rezumat": "Locuitorii Chișinăului au ales să petreacă noaptea dintre ani în centrul orașului. Atmosfera a fost întreținută de concerte și voie bună, marcând trecerea în noul an alături de comunitate.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93993/-am-venit-sa-simtim-atmosfera-de-sarbatoare--numerosi-chisinauieni-au-ales-sa-intalneasca-revelionul-in-inima-capitalei",
-    "imagine": "https://storage.moldova1.md/images/d68c7d4e-e817-4c5b-957a-e7b813f532e5.jpg",
-    "data": "2027-01-01T15:52:25Z"
-  },
-  {
-    "titlu": "Zeci de mii de oameni au protestat la Istanbul pentru Gaza",
-    "rezumat": "Oamenii au ieșit pe străzile din Istanbul în prima zi a anului pentru a cere încetarea războiului din Fâșia Gaza. Acesta este al patrulea miting de amploare desfășurat în Turcia în sprijinul Palestinei.",
-    "sursa": "Al Jazeera",
-    "regiune": "INT",
-    "link": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine",
-    "imagine": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20270101__E3RP89G__v1__HighRes__TurkeyIsraelPalestinianConflictDemo-1798813447.jpg?resize=1920%2C1440",
-    "data": "2027-01-01T15:52:25Z"
-  },
-  {
-    "titlu": "Mesajul lui Raúl Castro după incidentul de la Havana",
-    "rezumat": "Raúl Castro a transmis un mesaj de optimism, susținând că țara sa va depăși toate dificultățile actuale. Reacția vine în contextul tensiunilor apărute după un atac american asupra capitalei cubaneze.",
-    "sursa": "Ziarul Național",
-    "regiune": "MD",
-    "link": "https://www.ziarulnational.md/ral-castro-primul-mesaj-dupa-atacul-american-asupra-havanei-cuba-va-depasi-toate-obstacolele",
-    "imagine": "https://www.ziarulnational.md/getimages/748x925x2/large/6b37c2218fb99_raul-castro.webp",
-    "data": "2027-01-01T15:52:25Z"
   }
 ]
