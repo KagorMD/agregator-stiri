@@ -1,5 +1,59 @@
 [
   {
+    "titlu": "Imagini virale cu aterizarea dronelor după Revelionul din Bangkok",
+    "rezumat": "Un clip video care surprinde momentul în care mii de drone se întorc la bază după spectacolul de Revelion din Bangkok a adunat 10 milioane de vizualizări pe Facebook. Imaginile au făcut înconjurul lumii, captivând utilizatorii de pe internet.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/imagini-spectaculoase-drone-revelion-thailanda-21104214",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2027/01/drone.png",
+    "data": "2027-01-02T19:12:49Z"
+  },
+  {
+    "titlu": "Alertă de călătorie emisă pentru Orientul Mijlociu de MAE",
+    "rezumat": "Ministerul Afacerilor Externe de la Chișinău a emis o alertă de călătorie pentru mai multe state din Orientul Mijlociu, în contextul în care Israelul și-a închis spațiul aerian. Activitatea aeroporturilor din Emiratele Arabe Unite este, de asemenea, grav perturbată, stârnind îngrijorare printre călători.",
+    "sursa": "Moldova 1 (TRM)",
+    "regiune": "MD",
+    "link": "https://moldova1.md/p/94044/alerta-de-calatorie-in-orientul-mijlociu-calatorii-de-pe-aeroportul-chisinau-cuprinsi-de-teama--avem-dubii-nu-stim-cum-sa-procedam-",
+    "imagine": "https://storage.moldova1.md/images/8ae76000-5845-48b3-a139-dddcf5d32e16.jpg",
+    "data": "2027-01-02T19:12:49Z"
+  },
+  {
+    "titlu": "Bărbat de 48 de ani, găsit ucis în apartamentul său din Rezina",
+    "rezumat": "Un bărbat a fost găsit decedat în propria locuință din orașul Rezina, prezentând urme de violență. Poliția a identificat deja un suspect în vârstă de 63 de ani și a descoperit un cuțit în apropierea intrării.",
+    "sursa": "Realitatea.md",
+    "regiune": "MD",
+    "link": "https://realitatea.md/crima-la-rezina-un-barbat-de-48-de-ani-gasit-mort-in-propriul-apartament-cine-l-ar-fi-ucis",
+    "imagine": "https://realitatea.md/wp-content/uploads/2024/09/cover-politie-omor.jpg",
+    "data": "2027-01-02T19:12:49Z"
+  },
+  {
+    "titlu": "Accident rutier tragic în Bacău: Un mort și un rănit",
+    "rezumat": "Un bărbat și-a pierdut viața, iar altul a fost transportat la spital în urma unei coliziuni între două autoturisme. Tragedia s-a produs sâmbătă, pe strada Chimiei din municipiul Bacău.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/accident-grav-intre-doua-autoturisme-in-bacau-un-barbat-a-murit-iar-altul-a-fost-transportat-la-spital.html",
+    "imagine": "https://stirileprotv.ro/img/2026/11/18/051457/smurd-2.jpg?fm=jpg&q=80&fit=crop&crop=4107%2C2311%2C0%2C140&watermark=og&w=1280",
+    "data": "2027-01-02T19:12:49Z"
+  },
+  {
+    "titlu": "Donald Trump anunță noi atacuri americane brutale asupra Iranului",
+    "rezumat": "Președintele Donald Trump a declarat că Statele Unite vor efectua noi atacuri împotriva Iranului. Potrivit acestuia, intervențiile planificate pentru această seară vor fi de o natură extrem de dură.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/externe/atacuri-in-iran-trump-anunta-ca-vor-avea-loc-noi-atacuri-brutale-ale-sua-asupra-iranului-1922404102002027012023113447",
+    "imagine": "https://i0.1616.ro/media/2/2701/33639/23113447/2/trump-amenintator.jpg?width=640",
+    "data": "2027-01-02T19:12:49Z"
+  },
+  {
+    "titlu": "Serghei Lavrov condamnă atacurile asupra Iranului în discuții diplomatice",
+    "rezumat": "Ministrul rus de Externe, Serghei Lavrov, a condamnat recentele atacuri îndreptate împotriva Iranului. Poziția a fost exprimată în cadrul unor convorbiri telefonice purtate cu omologul său iranian și cu miniștri din statele arabe.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/lavrov-condamna-atacurile-impotriva-iranului-in-discutii-cu-omologul-sau-iranian-si-cu-ministri-din-statele-arabe",
+    "imagine": "https://www.ziarulnational.md/getimages/720x480x2/large/6b393dd2ac18c_lavrov-serghei-2-mid-ru.webp",
+    "data": "2027-01-02T19:12:49Z"
+  },
+  {
     "titlu": "Donald Trump avertizează că SUA vor lansa noi atacuri asupra Iranului",
     "rezumat": "Președintele american a anunțat că Iranul va fi vizat în cursul serii de noi atacuri militare. Acesta a descris operațiunile viitoare ca fiind de o intensitate brutală.",
     "sursa": "News.ro",
@@ -6243,60 +6297,6 @@
     "regiune": "RO",
     "link": "https://www.digi24.ro/stiri/actualitate/evenimente/incendiu-de-amploare-la-un-restaurant-din-bucuresti-a-fost-emis-un-mesaj-ro-alert-4102877",
     "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjcl/MkYwMSUyRjAyJTJGMzE1MTcxM18zMTUx/NzEzX2luY2VuZGl1LWJ1Y3VyZXN0aS1p/c3UuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9ZDk3ZjVlNGI1YTE0NzM5N2VkMGMxN2FlODNlNzZlNzY=.thumb.jpg",
-    "data": "2027-01-02T06:12:46Z"
-  },
-  {
-    "titlu": "Spectacol-maraton de Revelion la Moldova 1, dedicat diversității muzicale",
-    "rezumat": "Programul „Melodii ce nu apun” a oferit telespectatorilor o călătorie de cinci ore prin patru universuri muzicale. Pe scenă s-au împletit muzica simfonică, ritmurile moderne, tradițiile populare și melodiile nostalgice.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/94007/revelion-in-patru-lumi-muzicale-cum-a-aratat-spectacolul-maraton-melodii-ce-nu-apun-la-moldova-1",
-    "imagine": "https://storage.moldova1.md/images/f46c78c7-1021-4908-9378-fb3dd821bb2c.jpg",
-    "data": "2027-01-02T06:12:46Z"
-  },
-  {
-    "titlu": "Reacția fermă a Teheranului după atacurile SUA și ale Israelului",
-    "rezumat": "Ministerul de Externe iranian a condamnat atacurile, calificându-le drept o încălcare gravă a Cartei ONU. Teheranul invocă dreptul la autoapărare și solicită o intervenție urgentă din partea Națiunilor Unite.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/externe/reactia-oficiala-a-teheranului-dupa-atacul-sua-si-israelului-iranul-invoca-dreptul-la-autoaparare-si-cere-interventia-onu-23868646",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2026/10/8115584-mediafax_foto-dpa_hepta-scaled.jpg",
-    "data": "2027-01-02T06:12:46Z"
-  },
-  {
-    "titlu": "Opt reguli esențiale de securitate cibernetică recomandate de Bitdefender",
-    "rezumat": "Compania Bitdefender a publicat un set de opt măsuri practice pentru protejarea banilor, a datelor personale și a conturilor online în anul 2027.",
-    "sursa": "Go4it",
-    "regiune": "RO",
-    "link": "https://www.go4it.ro/securitate-informatica/recomandari-bitdefender-opt-obiceiuri-de-securitate-cibernetica-pe-care-sa-le-adopti-in-noul-an-19292268",
-    "imagine": "https://www.go4it.ro/wp-content/uploads/2027/01/securitate-cibernetica-protectie-date-ecran.jpg",
-    "data": "2027-01-02T06:12:46Z"
-  },
-  {
-    "titlu": "Fenomenul El Niño atinge apogeul și ridică semne de întrebare pentru viitor",
-    "rezumat": "Specialiștii estimează că fenomenul El Niño va ajunge la intensitatea maximă în luna ianuarie. Efectele sale se vor resimți pe termen lung, rămânând de văzut dacă va fi urmat de răcirea adusă de La Niña.",
-    "sursa": "Euronews",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2027/01/02/will-la-nina-strike-in-2027-everything-you-need-to-know-about-el-ninos-cool-counterpart",
-    "imagine": "https://images.euronews.com/articles/stories/10/05/35/78/1200x675_cmsv2_c5c760f1-390f-5478-9cee-9178d6f0f50e-10053578.jpg",
-    "data": "2027-01-02T06:12:46Z"
-  },
-  {
-    "titlu": "Misiuni spațiale majore și tendințe tehnologice programate pentru 2027",
-    "rezumat": "Anul 2027 se anunță extrem de promițător pentru explorarea spațială și economia adiacentă. Printre principalele atracții se numără misiunea Artemis III și testarea noilor generații de rachete purtătoare.",
-    "sursa": "Euronews Green",
-    "regiune": "INT",
-    "link": "https://www.euronews.com/2027/01/02/space-2027-missions-technologies-and-trends-to-watch",
-    "imagine": "https://images.euronews.com/articles/stories/10/03/73/42/1200x675_cmsv2_3e5ea013-7f08-5477-8a66-91163c325976-10037342.jpg",
-    "data": "2027-01-02T06:12:46Z"
-  },
-  {
-    "titlu": "Șapte startupuri tehnologice cu fondatori români, finanțate consistent în 2026",
-    "rezumat": "Companii inovatoare fondate sau cofondate de români au atras finanțări de milioane de euro în 2026. Domeniile vizate includ centre de date spațiale, soluții de marketing bazate pe inteligență artificială și sisteme pentru fabrici.",
-    "sursa": "Start-up.ro",
-    "regiune": "RO",
-    "link": "https://start-up.ro/7-companii-de-tehnologie-cu-romani-in-echipa-care-au-primit-finantare-in-2026",
-    "imagine": "https://start-up.ro/img/thumbs/articles/3/9/6/39624/image-39624-760x400-00-65.jpg?v=1798870033",
     "data": "2027-01-02T06:12:46Z"
   }
 ]
