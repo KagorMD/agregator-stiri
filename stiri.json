@@ -1,5 +1,113 @@
 [
   {
+    "titlu": "Transmisiuni live cu cele mai importante știri ale zilei",
+    "rezumat": "Canalul de știri oferă relatări în direct și actualizări de ultimă oră din întreaga lume, 24 de ore din 24.",
+    "sursa": "BBC News",
+    "regiune": "INT",
+    "link": "https://www.bbc.com/watch-live-news",
+    "imagine": "https://ichef.bbci.co.uk/images/ic/raw/p0pk35zn.jpg",
+    "data": "2027-01-02T07:22:24Z"
+  },
+  {
+    "titlu": "Trafic aglomerat și cozi mari la ieșirea din țară",
+    "rezumat": "Moldovenii care pornesc la drum după sărbători provoacă aglomerație la punctele de trecere a frontierei Leușeni și Sculeni. Autoritățile le recomandă șoferilor să utilizeze și rute alternative.",
+    "sursa": "ProTV Chișinău",
+    "regiune": "MD",
+    "link": "https://protv.md/actualitate/aglomeratie-la-frontiera-republicii-moldova-cozi-la-leuseni-si-sculeni-in-timp-ce-oamenii-pleaca-in-vacanta-sau-se-intorc-peste-hotare-galerie-foto---2775490.html",
+    "imagine": "https://assets.protv.md/articles/files/thumbs/1200x/2027/01/02/1798874037-8782508f-bfaa-45d9-bb21-d071a89a9bcf.webp",
+    "data": "2027-01-02T07:22:24Z"
+  },
+  {
+    "titlu": "Zeci de persoane salvate de pe munte în prima zi din an",
+    "rezumat": "Salvamontiștii au intervenit în 47 de cazuri în ultimele 24 de ore, reușind să salveze 51 de persoane. Dintre acestea, 13 au fost transportate la spital pentru îngrijiri medicale.",
+    "sursa": "Ziare.com",
+    "regiune": "RO",
+    "link": "https://ziare.com/salvamont/51-persoane-salvate-munte-ultimele-24-ore-2056907",
+    "imagine": "https://s1.ziareromania.ro/?mmid=9cde656b440c856440",
+    "data": "2027-01-02T07:22:24Z"
+  },
+  {
+    "titlu": "Explozie subterană și asfalt surpat în centrul capitalei",
+    "rezumat": "O deflagrație produsă în subternul unei străzite din sectorul Centru a deteriorat carosabilul în seara de 1 ianuarie. Din fericire, nicio persoană nu a fost rănită în urma incidentului.",
+    "sursa": "Deschide.md",
+    "regiune": "MD",
+    "link": "https://deschide.md/asfalt-surpat-in-urma-unei-explozii-subterane-in-centrul-capitalei-politia-investigheaza-circumstantele",
+    "imagine": "https://shfjjrhcazstuiraggxk.supabase.co/storage/v1/object/public/article-images/2027/01/1798874179645-khwgqwyh5w.jpg",
+    "data": "2027-01-02T07:22:24Z"
+  },
+  {
+    "titlu": "Creștere spectaculoasă a importurilor de cafea în Republica Moldova",
+    "rezumat": "Importurile de cafea verde și prăjită au avansat cu peste 36% într-un an, ajungând la aproape 31 de milioane de euro. Moldovenii consumă cantități tot mai mari, arată o analiză economică recentă.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/moldova-fierbe-la-ibric-importurile-de-cafea-din-boabe-au-crescut-cu-36",
+    "imagine": "https://bani.md/wp-content/uploads/2022/10/se-scumpeste-cafeaua.jpg",
+    "data": "2027-01-02T07:22:24Z"
+  },
+  {
+    "titlu": "Platformă online cu actualizări rapide din politica și economia Moldovei",
+    "rezumat": "Portalul oferă acces rapid la știri de ultimă oră, evenimente politice, economice, sociale, precum și articole din domeniul sportiv și monden.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/un-mort-in-dubai-dupa-interceptarea-unui-atac-aerian-trei-civili-au-fost-ucisi-in-atacurile-asupra-orasului-tabriz",
+    "imagine": "https://www.ziarulnational.md/getimages/860x572x2/large/6b38951046b04_atacms-afp.webp",
+    "data": "2027-01-02T07:22:24Z"
+  },
+  {
+    "titlu": "Mesaj RO-Alert emis pentru populația din județul Tulcea",
+    "rezumat": "Locuitorii din Tulcea au fost avertizați prin sistemul RO-Alert cu privire la posibilitatea ca drone să pătrundă în spațiul aerian național. Alerta a fost emisă în a doua zi a anului.",
+    "sursa": "Gândul",
+    "regiune": "RO",
+    "link": "https://www.gandul.ro/actualitate/alerta-la-granita-romaniei-in-a-doua-zi-a-anului-2027-populatia-din-tulcea-avertizata-prin-ro-alert-21103762",
+    "imagine": "https://www.gandul.ro/wp-content/uploads/2024/08/Mesaj-RO-ALERT-in-Tulcea-si-Galati-noaptea-trecuta.-Localnicii-avertizati-de-„posibilitatea-caderii-unor-obiecte-din-spatiul-aerian.jpg",
+    "data": "2027-01-02T07:22:24Z"
+  },
+  {
+    "titlu": "Principalele teme dezbătute înainte de alegerile din Spania",
+    "rezumat": "Campania electorală pentru scrutinul din Spania aduce în prim-plan probleme economice majore. Locuințele, costul vieții și imigrația se numără printre principalele preocupări ale alegătorilor.",
+    "sursa": "Politico Europe",
+    "regiune": "INT",
+    "link": "https://www.politico.eu/spain-general-election-2026",
+    "imagine": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/09/15/MADRID_PB_Rectangle-scaled.png",
+    "data": "2027-01-02T07:22:24Z"
+  },
+  {
+    "titlu": "Programul complet și rezultatele meciurilor din SuperLiga",
+    "rezumat": "Suporterii pot urmări calendarul meciurilor, rezultatele actualizate etapă de etapă și modificările din clasament pentru sezonul în curs.",
+    "sursa": "Gazeta Sporturilor",
+    "regiune": "RO",
+    "link": "https://www.gsp.ro/rezultate-live/campionat/meciuri/18",
+    "imagine": "https://sportal365images.com/process/smp-images-production/sports-data-statscore-rsmg-v2/11082026/5f2254b3-fb47-42df-b234-9e0c094031aa.png?operations=fit(70:70)",
+    "data": "2027-01-02T07:22:24Z"
+  },
+  {
+    "titlu": "Armata americană a folosit cea mai puternică bombă non-nucleară",
+    "rezumat": "Forțele armate ale SUA au lansat dispozitivul GBU-43, cunoscut drept „ mama tuturor bombelor”, asupra unei insule din Iran.",
+    "sursa": "Go4it",
+    "regiune": "RO",
+    "link": "https://www.go4it.ro/tehnologie-militara/sua-au-lansat-mama-tuturor-bombelor-asupra-unei-insule-iraniene-folosind-cea-mai-puternica-arma-non-nucleara-din-arsenalul-american-pentru-prima-data-in-aproape-un-deceniu-19292299",
+    "imagine": "https://www.go4it.ro/wp-content/uploads/2027/01/bomba-gbu-43-b-moab-muzeul-armamentului-fortelor-aeriene-sua.jpg",
+    "data": "2027-01-02T07:22:24Z"
+  },
+  {
+    "titlu": "Previziuni astrale pentru zodiile Vărsător, Scorpion și Capricorn",
+    "rezumat": "Nativii din Vărsător și Scorpion au parte de oportunități favorabile și momente de răsturnare a situației. În același timp, Capricornii sunt îndemnați să ia decizii importante, cu bătaie lungă.",
+    "sursa": "UNIMEDIA",
+    "regiune": "MD",
+    "link": "https://unimedia.info/ro/news/15b8f9f8e93e286f/varsatorii-dau-peste-o-oportunitate-iar-scorpionii-rastoarna-o-situatie-nedreapta-in-favoarea-lor-afla-ce-ti-prezic-astrele.html",
+    "imagine": "https://media.unimedia.info/unimedia/20270101220144/309648c458b3e6305c7b1e8ba4faf44e29244efacb1afab50cc69eec852695e2.png",
+    "data": "2027-01-02T07:22:24Z"
+  },
+  {
+    "titlu": "Portal de presă economică și știri de ultimă oră",
+    "rezumat": "Platforma oferă relatări riguroase și actualizări în timp real din domenii precum economia, finanțele, politica, tehnologia și cultură.",
+    "sursa": "Bursa.ro",
+    "regiune": "RO",
+    "link": "https://www.bursa.ro/comunicate-de-presa",
+    "imagine": "https://www.bursa.ro/__v1/_css/responsive/_img/sigla_mare_f.jpg",
+    "data": "2027-01-02T07:22:24Z"
+  },
+  {
     "titlu": "Răzvan Lucescu laudă un antrenor din Superliga",
     "rezumat": "Tehnicianul Răzvan Lucescu a remarcat un antrenor din campionatul României, despre care prezice că va avea succes sigur anul viitor.",
     "sursa": "Sport.ro",
@@ -6190,113 +6298,5 @@
     "link": "https://www.news.ro/externe/20-de-ani-de-ue-ce-a-facut-ue-pentru-bulgaria-si-romania-analiza-politico-1922403701012027011223108243",
     "imagine": "https://i0.1616.ro/media/2/2701/33639/23108243/1/trei-steaguri-doua-decenii-europene.jpg?width=640",
     "data": "2027-01-01T10:42:31Z"
-  },
-  {
-    "titlu": "Salvator montan rănit în Munții Maramureșului în timpul unei intervenții",
-    "rezumat": "Un salvamontist s-a accidentat în timp ce încerca să salveze un cetățean ucrainean și urmează să fie evacuat pe targă din zona montană.",
-    "sursa": "Gândul",
-    "regiune": "RO",
-    "link": "https://www.gandul.ro/actualitate/salvamontist-accidentat-in-muntii-maramuresului-21103353",
-    "imagine": "https://www.gandul.ro/wp-content/uploads/2026/12/zeci-de-persoane-au-fost-salvate-de-pe-munte-in-ultimele-24-de-ore-avertismentul-lansat-de-salvamont-romania2-scaled.jpg",
-    "data": "2027-01-01T10:42:31Z"
-  },
-  {
-    "titlu": "Număr record de apeluri la 112 în noaptea dintre ani",
-    "rezumat": "Trecerea dintre ani a fost marcată de numeroase conflicte și agresiuni, generând o avalanșă de solicitări la numărul de urgență.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/ce-petrecere-fara-bataie-avalansa-de-apeluri-la-112-in-noaptea-dintre-ani-din-cauza-conflictelor-si-agresiunilor",
-    "imagine": "https://realitatea.md/wp-content/uploads/2026/06/112.jpg",
-    "data": "2027-01-01T10:42:31Z"
-  },
-  {
-    "titlu": "Grecia interzice rețelele sociale pentru minorii sub 15 ani",
-    "rezumat": "Noile reglementări interzic crearea de conturi noi și accesul la cele existente pentru minori, fără a permite excepții pe baza acordului parental.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/grecia-interzice-accesul-la-retelele-de-socializare-pentru-minorii-sub-15-ani",
-    "imagine": "https://www.datocms-assets.com/43475/1789547259-retele-de-socializare.jpg?auto=format&fit=max&w=1200",
-    "data": "2027-01-01T10:42:31Z"
-  },
-  {
-    "titlu": "Documente medicale digitale valabile pe telefon de la 1 ianuarie 2027",
-    "rezumat": "Casa Națională de Asigurări de Sănătate anunță că românii își pot prezenta actele medicale direct de pe dispozitivele mobile începând de la începutul anului.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2027/romania-incepe-anul-2027-cu-o-schimbare-importanta-pentru-pacienti-documentele-medicale-care-pot-fi-prezentate-direct-de-pe-telefon-de-la-1-ianuarie",
-    "imagine": "https://playtech.ro/wp-content/uploads/2027/01/CNAS-Casa-Asigurari-Sanatate-Romania.jpg",
-    "data": "2027-01-01T10:42:31Z"
-  },
-  {
-    "titlu": "Val de urgențe și apeluri la 112 în prima zi a anului 2027",
-    "rezumat": "Serviciile de urgență au gestionat aproape 2.000 de apeluri în primele opt ore din noul an, în creștere cu 56% față de o noapte obișnuită, din cauza urgențelor medicale, a conflictelor și a rănilor provocate de petarde.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93983/aproape-2-000-de-apeluri-la-112-in-primele-opt-ore-ale-anului-2027-cu-56-mai-multe-decat-intr-o-noapte-obisnuita",
-    "imagine": "https://storage.moldova1.md/images/70fba726-8c3e-495a-851d-639cd2f00de8.jpg",
-    "data": "2027-01-01T10:42:31Z"
-  },
-  {
-    "titlu": "Spectacol grandios cu 5.000 de drone pe cerul Hong Kongului",
-    "rezumat": "Peste 5.000 de drone au luminat cerul deasupra portului Victoria din Hong Kong în cadrul unui spectacol impresionant. Evenimentul a fost organizat cu puțin timp înainte de trecerea în noul an.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/6cada5161089f8ba/video-spectacol-impresionant-la-hong-kong-5-000-de-drone-au-creat-imagini-spectaculoase-pe-cer-intr-un-show-grandios-in-noaptea-dintre-ani.html",
-    "imagine": "https://media.unimedia.info/unimedia/20270101120112/0a6c838fc2cb575a696718b721a8d299a47b768491be0359c1976429fb3695c7.jpg",
-    "data": "2027-01-01T10:32:22Z"
-  },
-  {
-    "titlu": "Lituania preia președinția UE și avertizează asupra pericolului rus",
-    "rezumat": "Lituania a preluat președinția prin rotație a Consiliului Uniunii Europene de la Irlanda. Prioritățile pentru următoarele șase luni includ consolidarea apărării europene și sprijinirea aderării Ucrainei.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/avertismentul-lituaniei-dupa-ce-a-preluat-presedintia-ue-invazia-rusiei-e-de-fapt-un-atac-impotriva-intregii-europe-4102115",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMiUyRjE2JTJGMjU5Mzk2N18yNTkz/OTY3X3Byb2ZpbWVkaWEtMDk3NzA0MDg2/Mi5qcGcmdz0xMjAwJmg9NjMwJnpjPTEm/aGFzaD01MDU4MjIyMTNiN2I3OTExNjI4OGI1OTUzZGZkMGU2Yw==.thumb.jpg",
-    "data": "2027-01-01T10:32:22Z"
-  },
-  {
-    "titlu": "Cinci evenimente globale majore marcate în calendarul anului 2027",
-    "rezumat": "Agenția France-Presse trece în revistă cinci evenimente cruciale care vor influența anul 2027 la nivel global. Printre acestea se numără manifestarea fenomenului El Niño și o nouă eclipsă totală de soare.",
-    "sursa": "Știrile ProTV",
-    "regiune": "RO",
-    "link": "https://stirileprotv.ro/stiri/actualitate/la-ce-sa-ne-asteptam-2027-cinci-previziuni-foarte-importante-la-nivel-global.html",
-    "imagine": "https://stirileprotv.ro/img/2027/01/01/090250/eclipsa-getty.jpg?fm=jpg&q=80&fit=crop&crop=1024%2C576%2C0%2C65&watermark=og&w=1280",
-    "data": "2027-01-01T10:32:22Z"
-  },
-  {
-    "titlu": "Ascensiunea dreptei în Europa ar putea reconfigura scena politică",
-    "rezumat": "Marine Le Pen se îndreaptă spre o potențială victorie în alegerile prezidențiale din Franța. Această tendință spre dreapta este vizibilă și în Spania, Germania și Italia, în timp ce Regatul Unit caută relații mai strânse.",
-    "sursa": "Independent World",
-    "regiune": "INT",
-    "link": "https://www.independent.co.uk/news/world/europe/europe-far-right-elections-france-germany-italy-b3101039.html",
-    "imagine": "https://static.independent.co.uk/2026/12/31/13/2309819316..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-    "data": "2027-01-01T10:32:22Z"
-  },
-  {
-    "titlu": "Scădere semnificativă a accidentelor rutiere grave în noaptea de Revelion",
-    "rezumat": "Ministerul Afacerilor Interne raportează o scădere de 38% a accidentelor rutiere grave în ultima zi din 2026. Peste 25.000 de angajați ai MAI au fost la datorie și au gestionat peste 4.400 de intervenții.",
-    "sursa": "Mediafax",
-    "regiune": "RO",
-    "link": "https://www.mediafax.ro/stirile-zilei/accidentele-rutiere-grave-au-scazut-cu-38-de-revelion-peste-4-400-de-interventii-in-noaptea-dintre-ani-23868276",
-    "imagine": "https://www.mediafax.ro/wp-content/uploads/2027/01/7640358-mediafax_foto-alexandru_dobre-scaled.jpg",
-    "data": "2027-01-01T10:32:22Z"
-  },
-  {
-    "titlu": "Au renunțat la cariere de top pentru a deschide o cafenea",
-    "rezumat": "Doi prieteni din facultate au renunțat la locurile de muncă la companii mari pentru a deschide o cafenea cu influențe chinezești în Seattle. Aceștia au povestit prin ce etape au trecut pentru a-și îndeplini visul antreprenorial.",
-    "sursa": "Business Insider",
-    "regiune": "INT",
-    "link": "https://www.businessinsider.com/quit-microsoft-ey-jobs-20s-open-cafe-what-it-costs-2027-1",
-    "imagine": "https://i.insider.com/6b36a2cb3b3f4da2086595e0?width=1200&format=jpeg",
-    "data": "2027-01-01T10:32:22Z"
-  },
-  {
-    "titlu": "Grecia interzice accesul minorilor sub 15 ani pe rețelele sociale",
-    "rezumat": "Grecia a devenit prima țară din Uniunea Europeană care impune o limită de vârstă la nivel național pentru platforme precum Facebook, Instagram și TikTok. Interdicția a intrat oficial în vigoare.",
-    "sursa": "News.ro",
-    "regiune": "RO",
-    "link": "https://www.news.ro/externe/grecia-interdictia-privind-accesul-copiilor-sub-15-ani-la-retelele-sociale-a-intrat-in-vigoare-1922404401382027011123108325",
-    "imagine": "https://i0.1616.ro/media/2/2701/33639/23108325/1/copil-pe-social-media-telefon-hepta-8692783.jpg?width=640",
-    "data": "2027-01-01T10:32:22Z"
   }
 ]
