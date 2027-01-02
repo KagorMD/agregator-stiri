@@ -1,5 +1,86 @@
 [
   {
+    "titlu": "Lacul Victoria se confruntă cu o criză ecologică majoră",
+    "rezumat": "Cel mai mare lac tropical din lume se află sub o presiune uriașă din cauza poluării și a distrugerii fondului piscicol. Situația critică afectează direct peste 45 de milioane de oameni din regiune.",
+    "sursa": "Yale Environment 360",
+    "regiune": "INT",
+    "link": "https://e360.yale.edu/features/lake-victoria-photo-essay",
+    "imagine": "https://yale-threesixty.transforms.svdcdn.com/production/Lake-Victoria-33_Gattoni-HEADER.jpg?w=1200&q=60&auto=format&fit=max&dm=1794954919&s=e5e9dfcfbb56c9912452b585c6b738bf",
+    "data": "2027-01-02T06:42:09Z"
+  },
+  {
+    "titlu": "Sărbătoare de proporții pentru românii care își serbează onomastica",
+    "rezumat": "Aproape jumătate de milion de români care poartă numele Sfântului Vasile au petrecut la începutul noului an. Atmosfera a fost animată de voie bună și petreceri în stradă.",
+    "sursa": "Știrile ProTV",
+    "regiune": "RO",
+    "link": "https://stirileprotv.ro/stiri/actualitate/petrecere-in-strada-si-voie-buna-de-sfantul-vasile-cum-au-sarbatorit-romanii-in-prima-zi-din-an.html",
+    "imagine": "https://stirileprotv.ro/img/2027/01/02/054929/vlcsnap-2027-01-02-07h49m04s495.png?fm=jpg&q=80&fit=crop&crop=640%2C360%2C0%2C0&watermark=og&w=1280",
+    "data": "2027-01-02T06:42:09Z"
+  },
+  {
+    "titlu": "Cuba admite producția de drone în baza bombardată de SUA",
+    "rezumat": "Un oficial militar cubanez a recunoscut că în complexul atacat de SUA se fabricau drone aeriene și navale. Autoritățile susțin însă că echipamentele aveau un caracter strict defensiv.",
+    "sursa": "Economica.net",
+    "regiune": "RO",
+    "link": "https://www.economica.net/cuba-recunoaste-ca-fabrica-drone-in-complexul-bombardat-de-sua-dar-sustine-ca-erau-defensive-responsabil-militar_1009852.html",
+    "imagine": "https://www.economica.net/wp-content/uploads/2026/12/golf-mexic-cuba-caraibe-sua-.jpg",
+    "data": "2027-01-02T06:42:09Z"
+  },
+  {
+    "titlu": "Explozie subterană și asfalt surpat în centrul capitalei",
+    "rezumat": "O deflagrație provocată de supraîncălzirea unor cabluri electrice a avut loc în sectorul Centru, ducând la surparea asfaltului. Nu au fost înregistrate victime în urma incidentului.",
+    "sursa": "Jurnal.md",
+    "regiune": "MD",
+    "link": "https://www.jurnal.md/ro/news/9b66d2cf96a29bbb/explozie-subterana-in-sectorul-centru-al-capitalei-mai-multe-portiuni-de-asfalt-s-au-surpat.html",
+    "imagine": "https://static.cdn.jurnaltv.md/superdesk/20270101230128/1b5a32df-7dc4-4825-be28-d5b9392a6d51.jpg",
+    "data": "2027-01-02T06:42:09Z"
+  },
+  {
+    "titlu": "Mesaj RO-Alert de urgență emis pentru județul Tulcea",
+    "rezumat": "Locuitorii din județul Tulcea au primit sâmbătă dimineață un avertisment privind posibile incursiuni ale dronelor. Oamenii au fost sfătuiți să se adăpostească.",
+    "sursa": "News.ro",
+    "regiune": "RO",
+    "link": "https://www.news.ro/eveniment/alerta-privind-posibile-incursiuni-ale-dronelor-pentru-judetul-tulcea-1922400202002027010823111524",
+    "imagine": "https://i0.1616.ro/media/2/2701/33631/23111524/1/tulcea11.jpg?width=640",
+    "data": "2027-01-02T06:42:09Z"
+  },
+  {
+    "titlu": "Datoriile Moldovei către Rusia au crescut din cauza sancțiunilor",
+    "rezumat": "Restanțele de stat ale Republicii Moldova față de Moscova au ajuns la 318,1 milioane de lei. Creșterea vine pe fondul blocajelor generate de sancțiunile internaționale împotriva Rusiei.",
+    "sursa": "Bani.md",
+    "regiune": "MD",
+    "link": "https://bani.md/sanctiunile-impotriva-rusiei-tin-blocata-o-datorie-a-moldovei-la-cat-au-ajuns-restantele-chisinaului-fata-de-moscova",
+    "imagine": "https://bani.md/wp-content/uploads/2026/04/datorie.jpg",
+    "data": "2027-01-02T06:42:09Z"
+  },
+  {
+    "titlu": "Fostul negociator nuclear iranian Saeed Jalili, ucis în atacuri",
+    "rezumat": "Saeed Jalili, fostul oficial iranian implicat în negocierile nucleare, și-a pierdut viața în urma unor atacuri atribuite alianței americano-israeliene.",
+    "sursa": "Ziarul Național",
+    "regiune": "MD",
+    "link": "https://www.ziarulnational.md/saeed-jalili-fostul-negociator-nuclear-al-iranului-ucis-in-atacurile-americanoisraeliene",
+    "imagine": "https://www.ziarulnational.md/getimages/800x557x2/large/6b38870251aed_itab.webp",
+    "data": "2027-01-02T06:42:09Z"
+  },
+  {
+    "titlu": "Noi detalii despre viitorul fotbalistului Alexandru Mitriță",
+    "rezumat": "Atacantul român este legitimat în prezent în prima ligă din China, la formația Zhejiang FC. Presa internațională a oferit noi actualizări privind situația sa contractuală.",
+    "sursa": "Sport.ro",
+    "regiune": "RO",
+    "link": "https://www.sport.ro/stranieri/alexandru-mitrita-in-thailanda-anuntul-facut-de-chinezi.html",
+    "imagine": "https://www.sport.ro/img/2027/01/02/063154/mitrita.jpg?fm=jpg&q=80&fit=crop&crop=1835%2C1034%2C0%2C35&w=1280",
+    "data": "2027-01-02T06:42:09Z"
+  },
+  {
+    "titlu": "Proiectul MemoLoc digitalizează istoria și fotografiile vechi ale comunităților",
+    "rezumat": "Bibliotecile publice devin ateliere de istorie locală prin intermediul inițiativei MemoLoc. Proiectul folosește tehnologia pentru a păstra vie memoria comunităților și poveștile localnicilor.",
+    "sursa": "PressOne",
+    "regiune": "RO",
+    "link": "https://pressone.ro/memoloc-proiectul-care-transforma-fotografiile-vechi-ale-comunitatilor-intr-o-arhiva-digitala-pentru-generatiile-viitoare",
+    "imagine": "https://img.pressone.ro/lcLqx_W4BUXa8QaL7P6sWapt9R8=/845x634/smart/https%3A%2F%2Fimages.pressone.ro%2Fwp-content%2Fuploads%2F2026%2F12%2F29145742%2FMemoloc-3.jpg",
+    "data": "2027-01-02T06:42:09Z"
+  },
+  {
     "titlu": "Trafic îngreunat de ceață în 27 de județe și pe cinci autostrăzi",
     "rezumat": "Șoferii întâmpină dificultăți în trafic din cauza ceții dense care reduce vizibilitatea sub 200 de metri în numeroase județe. Autoritățile emit avertizări și cu privire la riscul de formare a poleiului.",
     "sursa": "Adevărul",
@@ -6217,86 +6298,5 @@
     "link": "https://www.news.ro/politic-intern/20-ani-ue-grindeanu-toata-lumea-tras-aceeasi-caruta-acei-ani-lucru-laudabil-toti-incercam-gasim-aceste-proiecte-tara-depaseasca-bataliile-orgoliile-politice-gasim-acest-proiect-comun-dincolo-pasiuni-1922405401252027011123108323",
     "imagine": "https://i0.1616.ro/media/2/2701/33605/23108323/1/screenshot-2026-09-23-171903.png?width=640",
     "data": "2027-01-01T10:02:30Z"
-  },
-  {
-    "titlu": "Exporturile Coreei de Sud au atins un nivel record în 2026",
-    "rezumat": "Livrările externe ale Coreei de Sud au crescut anul trecut cu 68%, ajungând la 1.190 de miliarde de dolari. Creșterea a fost impulsionată de cererea globală uriașă pentru semiconductori, pe fondul dezvoltării inteligenței artificiale.",
-    "sursa": "Economica.net",
-    "regiune": "RO",
-    "link": "https://www.economica.net/record-pentru-coreea-de-sud-exporturile-aucrescut-cu-68-si-au-ajuns-la-1-190-miliarde-de-dolari-in-2026_1009726.html",
-    "imagine": "https://www.economica.net/wp-content/uploads/2027/01/seul-seoul-coreea-de-sud-654367.jpg",
-    "data": "2027-01-01T09:52:26Z"
-  },
-  {
-    "titlu": "Specialiștii avertizează asupra unor posibile fenomene meteo extreme în 2027",
-    "rezumat": "După ce anul 2026 a fost marcat de temperaturi record și de influența fenomenului El Niño, meteorologii se așteaptă la noi anomalii climatice majore pe parcursul acestui an.",
-    "sursa": "Realitatea.md",
-    "regiune": "MD",
-    "link": "https://realitatea.md/anul-2027-ar-putea-aduce-fenomene-meteo-extreme-ce-se-intampla-cu-el-nino-si-de-ce-ii-ingrijoreaza-pe-specialisti",
-    "imagine": "https://realitatea.md/wp-content/uploads/2027/01/el-nino.png",
-    "data": "2027-01-01T09:52:26Z"
-  },
-  {
-    "titlu": "Vinicius Junior ar putea pleca de la Real Madrid în această vară",
-    "rezumat": "Gruparea madrilenă ia în calcul despărțirea de starul brazilian, care s-ar afla pe lista jucătorilor de care clubul dorește să se separe.",
-    "sursa": "Sport.ro",
-    "regiune": "RO",
-    "link": "https://www.sport.ro/spania/ce-nebunie-unde-poate-ajunge-in-vara-vinicius-junior-aflat-pe-faras-la-real-madrid.html",
-    "imagine": "https://www.sport.ro/img/2026/01/21/143006/vinicius-copy.jpg?fm=jpg&q=80&fit=crop&crop=1080%2C606%2C0%2C90&w=1280",
-    "data": "2027-01-01T09:52:26Z"
-  },
-  {
-    "titlu": "România marchează două decenii de la aderarea la Uniunea Europeană",
-    "rezumat": "Cu ocazia împlinirii a 20 de ani de la integrarea europeană, președintele Nicușor Dan a subliniat că țara noastră trebuie să adopte o poziție mai ambițioasă și implicată în deciziile comunitare.",
-    "sursa": "Digi24",
-    "regiune": "RO",
-    "link": "https://www.digi24.ro/stiri/actualitate/romania-implineste-20-de-ani-in-ue-mesajele-liderilor-politici-nicusor-dan-este-momentul-sa-facem-un-pas-mai-departe-4102071",
-    "imagine": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNSUyRjIwJTJGMjc0MDU5MF8yNzQw/NTkwX0dldHR5SW1hZ2VzLTIxODc3ODkw/NDIuanBnJnc9MTIwMCZoPTYzMCZ6Yz0x/Jmhhc2g9OWJlYTg3YzQyZDRiZDk0MmQxOGQzOWI5ZWIxYjJkZDY=.thumb.jpg",
-    "data": "2027-01-01T09:52:26Z"
-  },
-  {
-    "titlu": "Tragedie de Revelion în raionul Leova: Adolescent ucigaș la 16 ani",
-    "rezumat": "Un minor de 16 ani și-a pierdut viața în noaptea dintre ani, în urma unei altercații violente cu un alt adolescent. Incidentul s-a produs în satul Cupcui din raionul Leova.",
-    "sursa": "Moldova 1 (TRM)",
-    "regiune": "MD",
-    "link": "https://moldova1.md/p/93982/tragedie-in-noaptea-de-revelion-in-raionul-leova-adolescent-de-16-ani-ucis-de-un-baiat-de-aceeasi-varsta",
-    "imagine": "https://storage.moldova1.md/images/1fc84e80-17a9-4299-b342-82383a058632.jpg",
-    "data": "2027-01-01T09:52:26Z"
-  },
-  {
-    "titlu": "Facturile la energie cresc de la 1 ianuarie pentru consumatorii casnici",
-    "rezumat": "Majorarea tarifelor pentru transportul și distribuția energiei electrice se resimte direct în facturile finale achitate de populație. Schimbările intră în vigoare la începutul acestui an.",
-    "sursa": "Euronews România",
-    "regiune": "RO",
-    "link": "https://www.euronews.ro/articole/de-ce-cresc-facturile-la-energie-din-1-ianuarie-lista-preturilor-pentru-toate-com",
-    "imagine": "https://www.datocms-assets.com/43475/1786005233-intrerupator-lumina-canva.png?auto=format&fit=max&w=1200",
-    "data": "2027-01-01T09:52:26Z"
-  },
-  {
-    "titlu": "Zelenski l-a ironizat pe Putin în mesajul de Anul Nou",
-    "rezumat": "Președintele ucrainean a transmis un nou avertisment la adresa Moscovei și și-a încurajat compatrioții să continue rezistența. Acesta a folosit metaperi tăioase la adresa liderului de la Kremlin în discursul său festiv.",
-    "sursa": "UNIMEDIA",
-    "regiune": "MD",
-    "link": "https://unimedia.info/ro/news/772ce4dbdc3338db/volodimir-zelenski-l-a-ironizat-pe-vladimir-putin-in-discursul-de-anul-nou-gaina-rusa-ramane-o-gaina-chiar-daca-pretinde-ca-ar-fi-vultur.html",
-    "imagine": "https://media.unimedia.info/unimedia/20270101110132/4decabff-ad13-4ea2-89ce-bfa78038ec6d.png",
-    "data": "2027-01-01T09:52:26Z"
-  },
-  {
-    "titlu": "Noile taxe locale pentru locuințe și mașini intră în vigoare",
-    "rezumat": "Odată cu începutul noului an fiscal, proprietarii de bunuri imobile și autovehicule au de gestionat noile taxe și impozite locale. Specialiștii recomandă verificarea sumelor datorate încă din prima lună a anului.",
-    "sursa": "Playtech",
-    "regiune": "RO",
-    "link": "https://playtech.ro/2027/cat-costa-prima-zi-din-2027-pentru-proprietarii-de-locuinte-si-masini-taxele-si-impozitele-care-trebuie-verificate-in-ianuarie",
-    "imagine": "https://playtech.ro/wp-content/uploads/2026/12/profimedia-1113743796-1.jpg",
-    "data": "2027-01-01T09:52:26Z"
-  },
-  {
-    "titlu": "Republica Moldova înregistrează cele mai scumpe servicii de navigație aeriană",
-    "rezumat": "Spațiul aerian moldovenesc a ajuns să aibă cel mai ridicat tarif unitar din sistemul EUROCONTROL la începutul acestui an. Costurile depășesc considerabil media din regiune, inclusiv tarifele din România.",
-    "sursa": "Bani.md",
-    "regiune": "MD",
-    "link": "https://bani.md/cerul-moldovei-are-pret-de-lux-navigatia-aeriana-costa-aproape-de-patru-ori-mai-mult-decat-in-romania",
-    "imagine": "https://bani.md/wp-content/uploads/2024/09/avion-1-scaled.jpg",
-    "data": "2027-01-01T09:52:26Z"
   }
 ]
